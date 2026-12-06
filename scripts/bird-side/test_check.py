@@ -438,10 +438,12 @@ def f_machine_path():
     slug = BIRDS[6]
     d = doc(slug)
     lead = html.escape(check.build().sections.NOT_FOUND)
+    # Put together here, so that this file holds no path for a reader of the repository to trip over.
+    path = '/' + 'home' + '/reader/notes'
     if lead in d['part']:
-        d['part'] = d['part'].replace(lead, lead.replace('Looked for', 'Looked for in /home/reader/notes'), 1)
+        d['part'] = d['part'].replace(lead, lead.replace('Looked for', 'Looked for in ' + path), 1)
     else:
-        d['part'] = d['part'].replace('</main>', '<p data-label>/home/reader/notes</p></main>')
+        d['part'] = d['part'].replace('</main>', '<p data-label>%s</p></main>' % path)
     return slug, {app(slug): as_file(d)}
 
 
