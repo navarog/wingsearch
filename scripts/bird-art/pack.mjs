@@ -14,18 +14,28 @@
 import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { checkDate, checkLink, checkName, loadCards, Refusal } from './form.mjs'
+import { LICENCES, checkDate, checkLink, checkName, loadCards, Refusal } from './form.mjs'
 import { STORED } from './picture.mjs'
 import { PICTURE_PARTS, webpInfo } from './webp.mjs'
 
 export const PACK_DIR = join('src', 'assets', 'cards', 'birds-community')
 export const RECORD_FILE = join('src', 'assets', 'data', 'community-art.json')
 
-/** The licences a picture can come under, as the record names them. */
-export const RECORD_LICENCES = ['CC-BY-4.0', 'CC0-1.0']
+/**
+ * What a picture can come under, as the record names it: the two choices of the form.
+ * CC-BY-4.0 is a licence to everyone. Wingsearch-only is no licence to anyone else: the artist
+ * allowed Wingsearch to show the picture with the credit and to keep its file in this
+ * repository, and nothing more (README.md, "The two licences").
+ */
+export const RECORD_LICENCES = Object.values(LICENCES)
 
 export const ABOUT = 'Credits of the bird pictures that players sent, in assets/cards/birds-community, by card id. '
-  + 'Each picture is its artist\'s, under the licence named here, and not under the licence of the rest of the repository. '
+  + 'Each picture is its artist\'s and is not under the licence of the rest of the repository. '
+  + 'The licence of a record says what its artist allowed. CC-BY-4.0: anyone may use the picture under the Creative Commons '
+  + 'Attribution 4.0 International licence, https://creativecommons.org/licenses/by/4.0/. Wingsearch-only: the artist allowed '
+  + 'Wingsearch to show the picture with the credit and to keep its file in this repository, and allowed nothing else. '
+  + 'The repository is public, so GitHub\'s users can view the file and fork the repository on GitHub, as GitHub\'s terms have it for '
+  + 'every public repository. '
   + 'Written by scripts/bird-art/bird-art.mjs; do not edit by hand.'
 
 const REQUIRED = ['bird', 'scientific', 'name', 'licence', 'date', 'issue', 'changes', 'sha256']

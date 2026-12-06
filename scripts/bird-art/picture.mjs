@@ -159,7 +159,7 @@ function readPng(bytes) {
       }
       found.texts.push({ where: `PNG text ${keyword}`, text: printable(text.toString(type === 'iTXt' ? 'utf8' : 'latin1')) })
     } else if (type === 'eXIf') found.texts.push({ where: 'Exif', text: data.toString('latin1') })
-    // Content credentials say how a picture was made, a tool that signs its pictures among them: read like any text.
+    // Content credentials name the tool a picture came from, a tool that signs its pictures among them: read like any text.
     else if (type === 'caBX') found.texts.push({ where: 'content credentials (C2PA)', text: data.toString('latin1') })
     // Chunks a program wrote for itself: the second letter is lower case.
     else if (/^[a-z][a-z]/.test(type)) found.others.add(`a private chunk ${show(type)}`)
@@ -250,7 +250,7 @@ function jpegEnd(bytes, at) {
 }
 
 // Marks of an AI image tool, as tools and standards write them into a file. Kept to words that
-// name such a tool or say it outright; a mark is a reason to ask, and no mark proves nothing.
+// name such a tool or say it outright; a mark is for a person to look at, and no mark settles nothing.
 // The text they are tried on is the sender's and may be megabytes long, so each pattern is one
 // that is tried once from every position and gives up at once: none looks ahead through the
 // rest of the text. (One that did took 18 seconds on a file of 65 kB.)
@@ -266,7 +266,7 @@ const AI_MARKS = [
   [/ai[- ]generated|generated (by|with|using) (an? )?ai\b|generative (ai|fill)|text[- ]to[- ]image/i, 'the words "AI generated" or the like'],
 ]
 
-// Programs a picture is drawn or edited in. Not a finding: it says how the file was made. Each
+// Programs a picture is drawn or edited in. Not a finding: it names where the file came from. Each
 // is looked for once: a list of every place a name stands would be as long as the text allows.
 const EDITORS = ['photoshop', 'gimp', 'krita', 'procreate', 'clip studio', 'paint tool sai', 'medibang', 'ibis paint', 'affinity',
   'inkscape', 'illustrator', 'lightroom', 'paint.net', 'pixelmator', 'aseprite', 'corel', 'rebelle', 'artrage', 'sketchbook',

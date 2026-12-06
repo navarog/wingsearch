@@ -1160,6 +1160,11 @@ are a JPEG named `.png` or a broken file,
 are sent a second time after a resize and a re-save,
 carry metadata that must not reach the stored file,
 and come with a hostile name and link.
+One test makes the text of three issues from the form's own file (`.github/ISSUE_TEMPLATE/bird-art.yml`):
+a complete one is reviewed,
+also when it is written with the typographic apostrophe,
+and one with a box left open and one changed by hand are refused in a sentence,
+before the picture is opened.
 One test starts a server on the same machine and has the tool's browser ask it for something: the request must be refused, the server must hear nothing, and the tool must end with an error.
 One looks at the tool's browser among the machine's processes:
 where Chromium's sandbox starts it must run in it,
