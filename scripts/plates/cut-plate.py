@@ -115,9 +115,9 @@ UPSCALE_BELOW = 0.67
 # and one that repaints is farther. `worst`: the most by which a block of 8 by 8 pixels may be
 # farther from the cut than the same block of the plain enlargement; a detail that was repainted
 # shows in its block, a pixel of noise does not. Both were set on a sample of eight plates (the
-# README has the table): the network that was taken came to 0.66 to 0.79 and to 0.4 to 1.2 there,
-# three networks that were not taken to 0.95 and more, and the plain enlargement itself, made
-# twice as large first, to 3.1 in its worst block.
+# README has the table): the network that was taken came to 0.66 to 0.79 and to 0.15 to 1.81 there,
+# three networks that were not taken to 1.03 and more, and the plain enlargement itself, made
+# twice as large first, to 2.30 in its worst block.
 SMALL_AGAIN = {"mean": 0.9, "worst": 4.0}
 
 def _mode_colour(a):

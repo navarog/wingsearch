@@ -212,14 +212,14 @@ const credit = (dialog: Locator) => pagePlate(dialog).locator('figcaption')
 const facts = (dialog: Locator) => credit(dialog).locator('.credit, .source, .ground')
 /** The page of a card: what scrolls. */
 const scroller = (page: Page) => page.locator('.card-page')
-/** Tiles of the grid that are painted with a plate. */
 /**
  * The file the page's plate is drawn from, once it is drawn: the card's picture, or on a screen
- * with more device pixels the plate's larger picture, which a `<source>` beside the `<img>` names
+ * with more device pixels the plate's larger picture
  * (plate-large.spec.ts holds which screen is given which, and that every plate here has one).
  */
 const drawnFile = (img: HTMLImageElement) => img.complete && img.naturalWidth > 0 ? img.currentSrc : ''
 const pageFile = (id: number | string) => new RegExp(`/assets/cards/birds-plates/(large/)?${id}\\.webp$`)
+/** Tiles of the grid that are painted with a plate. */
 const platesInGrid = (page: Page) => page.locator('.card-grid .content-wrapper[style*="birds-plates/"]')
 /** The picture a tile or the dialog's card paints, as the address in its style. */
 const art = (card: Locator) => card.locator('.content-wrapper').first()

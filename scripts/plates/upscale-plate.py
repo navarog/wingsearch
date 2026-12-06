@@ -83,8 +83,8 @@ FACTOR = 2
 # An enlarged picture has to be clearly sharper than its cut enlarged plainly (with the cutter's
 # resize, to the same size): the mean difference between a pixel and its neighbour to the right and
 # below, over the pixels both pictures draw whole, at least this many times the plain one's. A
-# quarter stronger: on the sample the network gave 1.33 to 1.70 where it had a picture to enlarge,
-# and 1.06 and 1.15 on two plates whose page size is hardly more than their scan.
+# quarter stronger: on the sample of eight plates the network gave 1.41 to 1.76 (the README has
+# the table), and the one plate of the pack that it was tried on and that stayed under the bound came to 1.2.
 HELPS = 1.25
 # How the project's own test script builds the network for these weights (main_test_swin2sr.py,
 # task classical_sr, scale 2, training patch size 64).

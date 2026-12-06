@@ -679,3 +679,40 @@ test('the numbers the README and the project notes give for the larger pictures 
     // Under 40 MB in all: the quality was chosen for that.
     assert.ok(bytes < 40e6, `the larger pictures are ${bytes} bytes`)
 })
+
+// The cutter and the upscaler each say in a comment what the sample gave, to say why a bound is what
+// it is. The table of that sample is in the folder's README, and the comments once gave the numbers
+// of an earlier sample beside it.
+test('what the cutter and the upscaler say of the sample in their comments is the README\'s table', () => {
+    const readme = read('scripts/plates/README.md')
+    const rows = [...readme.matchAll(/^\| ([^|]+?) \| ([\d.]+) to ([\d.]+) \| ([\d.]+) to ([\d.]+) \| ([\d.]+) to ([\d.]+) \|$/gm)]
+        .map(([, name, ...cells]) => ({ name, cells }))
+    const plain = rows.find(row => row.name === 'the cut-out made twice as large plainly')?.cells
+    const taken = rows.find(row => row.name.endsWith('(taken)'))?.cells
+    const others = rows.filter(row => row.cells !== plain && row.cells !== taken).map(row => row.cells)
+    assert.ok(plain && taken, 'the README\'s table of the sample has a row for the plain enlargement and one for the network that was taken')
+    assert.equal(others.length, 3, 'and three for the networks that were not')
+    const least = others.map(cells => cells[0]).sort((a, b) => a - b)[0]
+
+    // A comment's lines as one line.
+    const said = path => read(path).replace(/\n# /g, ' ')
+    const cutter = said('scripts/plates/cut-plate.py')
+    for (const words of [
+        `the network that was taken came to ${taken[0]} to ${taken[1]} and to ${taken[2]} to ${taken[3]} there`,
+        `three networks that were not taken to ${least} and more`,
+        `twice as large first, to ${plain[3]} in its worst block`,
+    ]) assert.ok(cutter.includes(words), `cut-plate.py does not say: ${words}`)
+    // And the bounds stand where the comment says the sample puts them.
+    const [, mean, worst] = /^SMALL_AGAIN = \{"mean": ([\d.]+), "worst": ([\d.]+)\}$/m.exec(read('scripts/plates/cut-plate.py')).map(Number)
+    assert.ok(taken[1] < mean && least > mean, 'the bound on the mean is between the network that was taken and the others')
+    assert.ok(taken[3] < worst && plain[3] < worst, 'the bound on the worst block is above the plain enlargement\'s and the taken network\'s')
+
+    const upscaler = said('scripts/plates/upscale-plate.py')
+    const under = /1 was not clearly sharper \(card \d+: ([\d.]+)\)/.exec(readme.replace(/\s+/g, ' '))?.[1]
+    for (const words of [
+        `on the sample of eight plates the network gave ${taken[4]} to ${taken[5]}`,
+        `that stayed under the bound came to ${under}.`,
+    ]) assert.ok(upscaler.includes(words), `upscale-plate.py does not say: ${words}`)
+    const helps = Number(/^HELPS = ([\d.]+)$/m.exec(read('scripts/plates/upscale-plate.py'))[1])
+    assert.ok(taken[4] >= helps && under < helps)
+})
