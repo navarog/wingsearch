@@ -53,24 +53,25 @@ $link: #33627a;
     }
 }
 
-// A finger gets 44 by 44 pixels to aim at. The mark stays at the left of them, beside the source's
-// icon and in the middle of its line, and the rest reaches to the right and down, where a ruling
-// has room under its last line: 3px over the line and 17px under it, so the line is no taller.
+// A finger gets 44 by 44 pixels to aim at. The symbol stays at the left of them, beside the source's
+// icon and in the middle of its line, and the rest reaches to the right and down, where a ruling has
+// room under its last line. The margins take back all but the symbol's own 16px, so that the line
+// is as tall as without the mark.
 @media (max-width: 599px), (pointer: coarse) {
     .mark {
         align-items: flex-start;
         justify-content: flex-start;
         width: 44px;
         height: 44px;
-        margin: -3px 0 -17px;
-        padding: 7px 0 0 6px;
+        margin: -5px 0 -23px;
+        padding: 5px 0 0 6px;
         border-radius: 8px;
     }
 
     // Beside a heading the row is as tall as the heading, and the mark is in the middle of it.
     :host(.in-row) .mark {
         align-items: center;
-        margin: -12px 0;
+        margin: -14px 0;
         padding-top: 0;
     }
 }

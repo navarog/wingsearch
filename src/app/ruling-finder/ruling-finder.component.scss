@@ -178,6 +178,11 @@
             height: 12px;
         }
     }
+
+    // The source's padding reaches 8px past its icon; the mark of the note starts where that ends.
+    app-ruling-note {
+        margin-left: 8px;
+    }
 }
 
 .ruling-text {

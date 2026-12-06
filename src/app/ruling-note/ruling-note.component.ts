@@ -71,6 +71,8 @@ export class RulingNoteComponent implements OnDestroy {
   /** A press keeps the box until the next press; the mouse and the focus only show it. */
   private pinned = false
   private leaving: ReturnType<typeof setTimeout> | null = null
+  /** While Escape hands the focus back to the mark. */
+  private returning = false
   private frame = 0
   private readonly follow = () => this.placeSoon()
   private readonly pressElsewhere = (event: Event) => {
@@ -117,6 +119,7 @@ export class RulingNoteComponent implements OnDestroy {
 
   @HostListener('focusin')
   onFocus() {
+    if (this.returning) return
     this.stay()
     this.show()
   }
@@ -134,7 +137,12 @@ export class RulingNoteComponent implements OnDestroy {
     event.preventDefault()
     const inBox = this.box.nativeElement.contains(document.activeElement)
     this.hide()
-    if (inBox) this.mark.nativeElement.focus({ preventScroll: true })
+    if (!inBox) return
+    // The focus was on the link, which is gone with the box: it goes back to the mark, and that
+    // is not the keyboard arriving at the mark, which would open the box again.
+    this.returning = true
+    this.mark.nativeElement.focus({ preventScroll: true })
+    this.returning = false
   }
 
   sourceFollowed() {
