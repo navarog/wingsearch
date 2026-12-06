@@ -1001,7 +1001,7 @@ test('the keyboard scrolls the page, reaches the cross with the first Tab, and E
 
 // The focus can be seen on the cross, and it goes round inside the page: Shift+Tab from the cross,
 // the first control, is the last one of the page and not something of the list behind it.
-test('the cross shows the keyboard focus, and Shift+Tab from it stays inside the page', async ({ page, isMobile }) => {
+test('the cross shows the keyboard focus, and Shift+Tab from it stays inside the page', async ({ page }) => {
   await open(page, VULTURE)
   await page.keyboard.press('Tab')
   await expect(cross(page)).toBeFocused()
@@ -1013,13 +1013,12 @@ test('the cross shows the keyboard focus, and Shift+Tab from it stays inside the
     const inPage = at.closest('mat-dialog-container') && !at.closest('app-card-page-bar')
     return inPage ? 'in the page' : `${at.tagName.toLowerCase()}.${at.className}`
   })
-  // Known, and as it was before the bar had one control: on a page of one column the related rulings
-  // are folded, the last link of the page is inside the fold, and the dialog, which hands the focus
-  // on from its edge to the page's last link, hands it to one that cannot take it. The focus then
-  // rests on the dialog's edge, which is nothing to see; it is not out in the list. Pinned here so
-  // that a change of it is a deliberate one.
+  // On a phone as well. The page's last link is one of its "Fan art" part, which every page has
+  // and which is never folded. While a page of one column ended with the fold of the related
+  // rulings, closed, the dialog handed the focus from its edge to a link inside the fold, which
+  // cannot take it, and the focus rested on the dialog's edge, which is nothing to see.
   // Asked until it is so: the dialog hands the focus on once the page has come to rest.
-  await expect.poll(focus, 'where the focus is').toBe(isMobile ? 'the dialog\'s edge' : 'in the page')
+  await expect.poll(focus, 'where the focus is').toBe('in the page')
 })
 
 // ---- a first visit ----

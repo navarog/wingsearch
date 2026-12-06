@@ -246,11 +246,7 @@ Escape (with the focus on the dialog and on the cross) and Back each leave the c
 with its search and with the focus on the tile.
 The dialog takes the focus a moment after its page is shown, so the test waits for that before each Tab: a Tab pressed sooner is a Tab in the list.
 The cross must show the keyboard's ring (`:focus-visible`).
-Shift+Tab from it must stay inside the page on a wide screen.
-On a phone it rests on the edge of the dialog,
-because the last link of such a page is inside the closed fold of the related rulings and cannot take the focus;
-that was so before the cross and is pinned,
-with a comment that says so.
+Shift+Tab from it must stay inside the page, on a phone too: the page's last link is one of its "Fan art" part, which every page has and which is never folded.
 A page's boxes are read only once the page has its size: a dialog opens at four fifths of its size and grows for 150 ms, and the file's `shown()` waits until it has.
 With the cookie question unanswered the cross must take its own press,
 at the middle and just inside each end,
