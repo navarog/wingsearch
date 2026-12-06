@@ -17,6 +17,7 @@ import { initialState } from '../store/app.reducer'
 import { DEFAULT_ASSET_PACK, PLATES, hasPlate } from '../store/asset-packs'
 import { birdCards } from '../store/card-data'
 import { TranslatePipe } from '../translate.pipe'
+import { NOWHERE_AFTER } from '../way-back.service'
 import { answerOf, guessable } from './daily-game'
 import { CARD_DIALOG, CARD_MARK, DailyPageComponent, FROM_REVEAL } from './daily-page.component'
 import { STORAGE_KEY } from './daily-progress'
@@ -29,6 +30,9 @@ interface OpenedPage {
   instance: { data: CardPageData, showCard: jasmine.Spy }
   close: jasmine.Spy
   open: boolean
+  /** What the dialog hands on and does not act on, being opened with `disableClose`: its keys, and a click on its backdrop. */
+  keys: Subject<KeyboardEvent>
+  backdrop: Subject<MouseEvent>
 }
 
 // The page itself, drawn for real against the card data, with the clock held and Analytics
@@ -80,7 +84,7 @@ describe('DailyPageComponent', () => {
       open: (component: unknown, config: MatDialogConfig<CardPageData>) => {
         const closed = new Subject<void>()
         const opened: OpenedPage = {
-          component, config, open: true,
+          component, config, open: true, keys: new Subject<KeyboardEvent>(), backdrop: new Subject<MouseEvent>(),
           instance: { data: config.data, showCard: jasmine.createSpy('showCard').and.callFake(card => opened.instance.data.card = card) },
           close: jasmine.createSpy('close').and.callFake(() => {
             if (!opened.open) return
@@ -90,7 +94,10 @@ describe('DailyPageComponent', () => {
           }),
         }
         pages.push(opened)
-        return { componentInstance: opened.instance, close: opened.close, afterClosed: () => closed.asObservable() }
+        return {
+          componentInstance: opened.instance, close: opened.close, afterClosed: () => closed.asObservable(),
+          keydownEvents: () => opened.keys.asObservable(), backdropClick: () => opened.backdrop.asObservable(),
+        }
       },
       get afterAllClosed(): Observable<void> {
         return listCardClosing ?? of(undefined)
@@ -407,8 +414,9 @@ describe('DailyPageComponent', () => {
       expect(config).toEqual(jasmine.objectContaining(asTheList))
       expect(data.card).toBe(first)
       expect(config.data.card).toBe(first)
-      // And with a way out of its own: the page's cross closes the card, which then goes Back.
+      // And with a way out of its own, the step back: the dialog closes nothing by itself.
       expect(config.data.leave).toEqual(jasmine.any(Function))
+      expect(config.disableClose).toBe(true)
       expect(config.scrollStrategy instanceof BlockScrollStrategy).toBe(true)
       // The address is the puzzle's still; the entry is told by its mark.
       expect(location.path()).toBe(address)
@@ -433,28 +441,92 @@ describe('DailyPageComponent', () => {
       expect(mark()).toEqual({ [CARD_MARK]: second.id })
     })
 
-    it('goes Back once when the visitor closes the card, and puts the keyboard on the row\'s button', () => {
+    // The cross in the card's bar and a click beside the sheet are the way out the page was handed,
+    // and Escape and a click on the backdrop are handed on by the dialog, which does not close
+    // itself. Each is the step Back is, and the card closes when the browser has made it.
+    const WISHES: [string, (opened: OpenedPage) => void][] = [
+      ['the cross of its bar', opened => opened.config.data.leave(new MouseEvent('click', { detail: 1 }))],
+      ['Enter on the cross', opened => opened.config.data.leave(new MouseEvent('click', { detail: 0 }))],
+      ['Escape', opened => opened.keys.next(new KeyboardEvent('keydown', { key: 'Escape', cancelable: true }))],
+      ['a click on the backdrop', opened => opened.backdrop.next(new MouseEvent('click', { detail: 1, cancelable: true }))],
+    ]
+    for (const [wish, make] of WISHES) {
+      it(`goes Back once when the visitor leaves the card by ${wish}, and puts the keyboard on the row's button`, () => {
+        open()
+        start()
+        const [first, second] = wrong(2)
+        guess(first, second)
+        buttonOf(first).click()
+        fixture.detectChanges()
+        make(pages[0])
+        // The step, and nothing else: the card was closed by the entry the step ended at.
+        expect(location.back).toHaveBeenCalledTimes(1)
+        expect(pages[0].close).toHaveBeenCalledTimes(1)
+        fixture.detectChanges()
+        expect(mark()).toBeNull()
+        expect(document.activeElement).toBe(buttonOf(first))
+        expect(page.game().guesses).toEqual([first, second])
+        // The same wish again, on a card that has closed, goes no step further.
+        make(pages[0])
+        jasmine.clock().tick(NOWHERE_AFTER)
+        fixture.detectChanges()
+        expect(pages[0].close).toHaveBeenCalledTimes(1)
+        expect(location.back).toHaveBeenCalledTimes(1)
+      })
+    }
+
+    it('takes one wish for one step: not the second press of a double press, not a held key, not a wish made again before the step', () => {
       open()
       start()
       const [first, second] = wrong(2)
       guess(first, second)
       buttonOf(first).click()
       fixture.detectChanges()
-      // The cross in the card's bar and a click beside the sheet are the way out the page was
-      // handed, and Escape closes the dialog itself: all three close the dialog, and the puzzle
-      // then goes Back.
-      pages[0].config.data.leave()
-      expect(pages[0].close).toHaveBeenCalledTimes(1)
+      // No wishes of their own.
+      pages[0].config.data.leave(new MouseEvent('click', { detail: 2 }))
+      pages[0].keys.next(new KeyboardEvent('keydown', { key: 'Escape', repeat: true }))
+      // Not Escape, and Escape with a key held that makes it something else.
+      pages[0].keys.next(new KeyboardEvent('keydown', { key: 'Enter' }))
+      pages[0].keys.next(new KeyboardEvent('keydown', { key: 'Escape', altKey: true }))
+      expect(location.back).not.toHaveBeenCalled()
+      expect(pages[0].open).toBe(true)
+      // A browser that is slow to make the step: three wishes before it has.
+      const back = (location.back as jasmine.Spy).and.stub()
+      pages[0].config.data.leave(new MouseEvent('click', { detail: 1 }))
+      pages[0].keys.next(new KeyboardEvent('keydown', { key: 'Escape' }))
+      pages[0].config.data.leave(new MouseEvent('click', { detail: 1 }))
+      expect(back).toHaveBeenCalledTimes(1)
+      expect(pages[0].open).toBe(true)
+      // The step is made: the card closes, and the puzzle is where one step leads.
+      back.and.callThrough()
+      location.back()
       fixture.detectChanges()
-      expect(location.back).toHaveBeenCalledTimes(1)
+      expect(pages[0].open).toBe(false)
+      expect(mark()).toBeNull()
+      expect(location.path()).toBe('/birdle')
+      jasmine.clock().tick(NOWHERE_AFTER)
+      expect(back).toHaveBeenCalledTimes(2)   // the wish's, and the test's own
+    })
+
+    it('closes the card where it stands when the step back is not heard of, and takes the mark off its entry', () => {
+      open()
+      start()
+      const [first] = wrong(1)
+      guess(first)
+      buttonOf(first).click()
+      fixture.detectChanges()
+      // A browser that has nothing behind the entry after all goes nowhere and says nothing.
+      const back = (location.back as jasmine.Spy).and.stub()
+      pages[0].config.data.leave(new MouseEvent('click', { detail: 1 }))
+      expect(back).toHaveBeenCalledTimes(1)
+      jasmine.clock().tick(NOWHERE_AFTER - 1)
+      expect(pages[0].open).toBe(true)
+      jasmine.clock().tick(1)
+      fixture.detectChanges()
+      expect(pages[0].open).toBe(false)
+      expect(back).toHaveBeenCalledTimes(1)
       expect(mark()).toBeNull()
       expect(document.activeElement).toBe(buttonOf(first))
-      expect(page.game().guesses).toEqual([first, second])
-      // A second press of the cross, on a card that has closed, goes no step further.
-      pages[0].config.data.leave()
-      fixture.detectChanges()
-      expect(pages[0].close).toHaveBeenCalledTimes(1)
-      expect(location.back).toHaveBeenCalledTimes(1)
     })
 
     it('closes the card on Back without going back again, and opens it again on Forward', () => {
@@ -489,10 +561,12 @@ describe('DailyPageComponent', () => {
       expect(element.querySelectorAll('app-daily-row').length).toBe(2)
       // The keyboard is the card's: the guess box did not take it.
       expect(document.activeElement).not.toBe(element.querySelector('#daily-guess'))
-      // A tab whose history begins on this entry has nowhere to go back to: the mark is taken off.
+      // A tab whose history begins on this entry has nowhere to go back to: the card closes where
+      // it stands and the mark is taken off.
       tabHas(1)
-      pages[0].close()
+      pages[0].config.data.leave(new MouseEvent('click', { detail: 1 }))
       fixture.detectChanges()
+      expect(pages[0].open).toBe(false)
       expect(location.back).not.toHaveBeenCalled()
       expect(mark()).toBeNull()
       expect(document.activeElement).toBe(buttonOf(first))

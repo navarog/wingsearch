@@ -5,13 +5,12 @@ import {
   BirdCard, BonusCard, RulingCard, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
 } from '../store/app.interfaces'
 import { isRulingsUrl, selectCard, State } from '../store/router'
-import { Observable, merge } from 'rxjs'
+import { Observable } from 'rxjs'
 import { filter } from 'rxjs/operators'
-import { hasModifierKey } from '@angular/cdk/keycodes'
 import { MatDialog, MatDialogRef } from '@angular/material/dialog'
 import { scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
-import { cardPageDialog, holdWidthBehind, releaseWidthBehind } from '../bird-card/card-page-dialog'
+import { cardPageDialog, holdWidthBehind, releaseWidthBehind, wishesToLeave } from '../bird-card/card-page-dialog'
 import { BonusCardDetailComponent } from '../bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { AnalyticsService } from '../analytics.service'
 import { WayBackService } from '../way-back.service'
@@ -130,11 +129,7 @@ export class DisplayComponent implements OnInit {
   // and the address that step ends at closes the card, or shows the card before it in the dialog
   // that is open.
   private leftByTheVisitor(card: MatDialogRef<unknown>) {
-    const escape = card.keydownEvents().pipe(filter(event => event.key === 'Escape' && !hasModifierKey(event)))
-    merge(card.backdropClick(), escape).subscribe(event => {
-      event.preventDefault()
-      this.wayBack.leave(event)
-    })
+    wishesToLeave(card).subscribe(event => this.wayBack.leave(event))
   }
 
   isBirdCard(card: BirdCard | BonusCard | RulingCard): card is BirdCard {

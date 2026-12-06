@@ -12,6 +12,14 @@ import { ownHistory } from './browser-history'
 export const NOWHERE_AFTER = 1000
 
 /**
+ * Whether a press or a key is a wish of its own to leave a card. The second press of a double press
+ * and the repeats of a key that is held down are the wish the first one was, and by the time they
+ * come the first may have led to the card before, which has its cross in the same place: counted,
+ * they went one step further than was asked.
+ */
+export const ownWish = (by?: Event) => !(by instanceof MouseEvent && by.detail > 1 || by instanceof KeyboardEvent && by.repeat)
+
+/**
  * Where a card leads when the visitor closes it: back to where they came from.
  *
  * A card is open exactly while the address names it, and only the address closes it
@@ -58,15 +66,11 @@ export class WayBackService {
   /**
    * Leaves the card the address names. Does nothing while the address names no card.
    *
-   * `by` is the press or the key the wish was made with, where there was one. The second press of
-   * a double press and the repeats of a key that is held down are the wish the first one was, and
-   * by the time they come the first may have led to the card before, which has its cross in the
-   * same place: counted, they went one card further than was asked.
+   * `by` is the press or the key the wish was made with, where there was one: a press or a key
+   * that is no wish of its own (`ownWish`) is not counted.
    */
   leave(by?: Event) {
-    if (by instanceof MouseEvent && by.detail > 1 || by instanceof KeyboardEvent && by.repeat)
-      return
-    if (this.leaving || !this.router.url.startsWith('/card/'))
+    if (!ownWish(by) || this.leaving || !this.router.url.startsWith('/card/'))
       return
     this.leaving = true
     if (!ownHistory.fromSite())
