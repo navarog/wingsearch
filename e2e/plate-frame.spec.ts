@@ -39,8 +39,8 @@ const WIDEST: Framed[] = [
 // picture's own shape: they stand in it with more room at their sides.
 const TALLEST: Framed[] = [
   { id: 330, name: 'Red-Backed Fairywren', box: [176, 101, 150, 340], tall: 122 },
-  { id: 201, name: 'Red-Cockaded Woodpecker', box: [172, 101, 157, 340], tall: 122 },
   { id: 369, name: 'Brown Shrike', box: [171, 101, 159, 340], tall: 122 },
+  { id: 2023, name: 'Violet Sabrewing', box: [170, 101, 161, 340], tall: 122 },
 ]
 // Between them: a tall plate whose frame is its own (and whose credit is the longest of the pack),
 // a wide one, and a hummingbird's, which is nearly square. The first is one of the edited plates:
