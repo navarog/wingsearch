@@ -746,9 +746,11 @@ does not credit yet (two plates: the Black Vulture's, card 32, above, whose page
 clearly whom the licence asks to be named, and the Many-Colored Fruit-Dove's, card 312, which was
 found by the bird's name and whose record, written while the pack could credit no licence, does
 not hold the credit), the page says
-that the plate shows another bird than the card's (the Emu's plate, card 286, which its page calls
-a plate of the King Island emu), the cut loses a pale bird with the paper, and, for a plate from a
-book, the bird stands in a painted scene ("The cut", above):
+that the plate shows another bird than the card's (the Emu's plate, card 286: its page says the
+plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius
+baudinianus)", and that "the specimen was later shown to come from King Island instead"), the cut
+loses a pale bird with the paper, and, for a plate from a book, the bird stands in a painted scene
+("The cut", above):
 
 ```json
 "186": { "bird": "Peregrine Falcon", "why": "The file is not the scan as it was made. …", "words": "clean edges" }
