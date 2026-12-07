@@ -670,9 +670,9 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. Twenty-nine plates of that kind have had their scene taken away since (the
+  any plate was edited. Forty plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
-  border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and twenty-six more,
+  border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and thirty-seven more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
   the Australasian Shoveler, 265, the Common Chaffinch, 79,
   the Desert Wheatear, 380, the Northern Pintail, 486, the Northern Shoveler, 181, the Red
@@ -680,10 +680,15 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   White-Throated Kingfisher, 444; the Common Cuckoo and the Malleefowl,
   two of the seven named here; the Eurasian Tree Sparrow (117), the Eurasian Hoopoe (383),
   the Rock Pigeon (422), the Indian Paradise Flycatcher (463), the Rock Ptarmigan (492), the
-  Eurasian Skylark (551) and the Willow Warbler (572); and the Bearded Reedling (362), the
+  Eurasian Skylark (551) and the Willow Warbler (572); the Bearded Reedling (362), the
   Bobolink (47), the Common Starling (92), the European Golden Plover (553), the Forest Owlet
-  (388), the Pūkeko (327), the Rosy Starling (425) and the White Stork (242)). Whether the
-  twenty-seven that are not among the
+  (388), the Pūkeko (327), the Rosy Starling (425) and the White Stork (242); and the Common
+  Swift (93), the Common
+  Teal (375), the Crested Tit (507), the European Greenfinch (554), the House Sparrow (152),
+  which is one of the seven named above, the Regent Bowerbird (334), the Scarlet Macaw (675),
+  the South Island Saddleback (539), the Taiwan Blue-Magpie (471), the Twite (438) and the
+  White-Throated Dipper (248)). Whether the
+  thirty-seven that are not among the
   seven were among the 22 was not written down. A plate from a book had its scene taken away
   the same way: the Red-Breasted Merganser (199), whose plain cut had kept a bank, reeds and
   water round the two birds. Nobody has gone through all 391 for this. Those that were not edited are
@@ -889,8 +894,19 @@ masks:
 | Pūkeko (327) | the plate was kept as a block of painted reeds, wash and water behind the two birds: the scene is taken away, the adult and the young bird stay whole on a soft patch of mud under their feet | background removed, edges softened |
 | Rosy Starling (425) | the plate was kept as a block of painted sky and bush behind the bird, with a printed scale fraction under the stump: the scene is taken away, the bird stays whole on its mossy branch | background removed |
 | White Stork (242) | the plate was kept as a block of painted reeds, sky, water and bank with the white stork a hole in it and a printed 1/5 beside its foot: the scene is taken away, the stork stands whole in the scan's own cream on a soft patch of the bank under its standing foot | background removed, edges softened |
+| Common Swift (93) | pieces of the painted yellow sky that the cut had kept to the right of the bird (a blot beside its back, streaks between its wings, scraps round a wing's tip) were taken away; the bird and the rock it clings to stay as they were | background removed |
+| Common Teal (375) | the painted scene of sky, reeds, far shore, sand and water and the scale figure beside the legs were taken away; the bird stays whole, with the white belly the cut had taken for paper, and a soft patch of sand stays under its feet | background removed, edges softened |
+| Crested Tit (507) | the painted yellow sky, the fir trees and the hillside behind the bird were taken away; the bird and the oak branch it grips stay with the branch's leaves, and the white cheek and breast that the cut had taken for paper stand again as the bird's own outline has them | background removed |
+| European Greenfinch (554) | the pale yellow wash and the stippled shade round the leaves were taken away, with the faint sprigs drawn in them; the bird, the cut stem it stands on and the leaves, twigs and husk round it stay | background removed |
+| House Sparrow (152) | the painted yard behind the bird, with its houses, gate, trees and wall, was taken away; the bird stays whole, with a soft patch of the ground under its feet | background removed, edges softened |
+| Regent Bowerbird (334) | the painted sky and far trees behind the two birds, with the artist's signature in them, were taken away; the birds stay on their branches with the leaves and fruits that grow from them, and the picture was cut again from the whole scan, so that the outermost leaf and a twig at the right, which the first cut had clipped, are whole | recut, background removed |
+| Scarlet Macaw (675) | the painted wash, the far foliage, the vine with its leaves and the second limb below the bird were taken away; the bird and the forked bough it stands on stay, with the one turn of the vine that is drawn across the bough | background removed |
+| South Island Saddleback (539) | the painted grey wash behind the two birds was taken away; both birds stay with the branch they stand on, its twig, stub and knob, the vine's stem under the adult's foot and all the vine's leaves; the vine's hair-thin stems between the leaves and its loop between the two birds went with the wash | background removed |
+| Taiwan Blue-Magpie (471) | the painted hill, shrubs and three small far birds behind the tail were taken away, and the scan paper closed in between the branch and its leaves; the bird and the branch it sits on stay, and the white end of the tail and its last white band, which the cut had taken for paper, are back from the scan | background removed |
+| Twite (438) | the painted wash of yellow and green behind the bird was taken away; the bird and the branch it stands on stay with the leaves and twigs that are joined to the branch (a faint spray of pink leaves at the upper left went with the wash), and the white belly, which the cut had taken for paper, shows again as the scan has it | background removed |
+| White-Throated Dipper (248) | the painted hill, grass, water and stones round the bird were taken away, with the figure 3/4 lettered into them twice; the bird and the rock it stands on stay, and its white throat and breast, which the cut had taken for paper, come back from the scan | background removed |
 
-Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
+Three plates were looked at with the first six and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
 they were; `test/plate-style.test.mjs` holds that.
 
@@ -1089,13 +1105,13 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-439 of the 491 plates have a larger picture: 439 from the scan's own pixels and none
-enlarged by an upscaler. 52 keep the card's picture: 13 because the scan has hardly more of the
+428 of the 491 plates have a larger picture: 428 from the scan's own pixels and none
+enlarged by an upscaler. 63 keep the card's picture: 13 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
-and 33 because the plate was edited after the cut ("An edited plate has none", below).
+and 44 because the plate was edited after the cut ("An edited plate has none", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 36.5 MB (the card's pictures are 14.6 MB); the mean is 83 kB and
+Together the larger pictures are 35.4 MB (the card's pictures are 14.5 MB); the mean is 83 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -1121,8 +1137,8 @@ larger picture of what the card shows, and the page of such a plate draws the ca
 every screen. The import refuses a `large` beside an `edit`, and so does `cut-plate.py --check`.
 The edit is made at the scan's size and only its last step scales it to the card (`to_card()` in
 `style/plate_style.py`), so a larger picture of an edited plate would be that tool's to write, with
-a look of its own at what the larger size shows of a mask's edge; it writes none today. Thirty-three plates
-are of this kind (cards 2, 4, 12, 14, 47, 79, 81, 92, 117, 181, 199, 242, 265, 310, 327, 347, 359, 362, 380, 383, 388, 417, 422, 425, 444, 463, 486, 492, 551, 553, 572, 604 and 703).
+a look of its own at what the larger size shows of a mask's edge; it writes none today. Forty-four plates
+are of this kind (cards 2, 4, 12, 14, 47, 79, 81, 92, 93, 117, 152, 181, 199, 242, 248, 265, 310, 327, 334, 347, 359, 362, 375, 380, 383, 388, 417, 422, 425, 438, 444, 463, 471, 486, 492, 507, 539, 551, 553, 554, 572, 604, 675 and 703).
 
 A plate has a larger picture only where it is worth a second file: where it is at least a quarter
 wider (`WORTH`, 1.25) than the bird is in the card's picture.
@@ -1130,7 +1146,7 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (fifteen
-plates came later and thirty-two were edited, and the pack has 439). Two ways lead under 40, fewer pixels or
+plates came later and forty-three were edited, and the pack has 428). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -1159,13 +1175,13 @@ colour than the card's picture is.
 
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
-the pairs under 40 MB differ by little. With the fifteen plates that came later, and without the thirty-two
-that were edited after the cut, the pack's larger pictures are 36.5 MB. At these qualities no picture of the 456 is
+the pairs under 40 MB differ by little. With the fifteen plates that came later, and without the forty-three
+that were edited after the cut, the pack's larger pictures are 35.4 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 83 kB, so the pack has room for forty-one more.
+**When the 40 MB are full.** A larger picture is about 83 kB, so the pack has room for fifty-five more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
