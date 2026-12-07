@@ -1,8 +1,8 @@
 import Languages from '../../../i18n/languages.json'
 
 /**
- * The site's languages. `i18n/languages.json` is the one list of them: the select, the address, the
- * cookie, the language files and the flag pictures all go by it, in its order.
+ * The site's languages. `i18n/languages.json` is the one list of them: the picker, the address, the
+ * cookie and the language files all go by it.
  *
  * A language's `code` is what names it everywhere: `assets/data/i18n/<code>.json`, `?lang=<code>`, the
  * `language` cookie, `<html lang>`, the sort order of its cards. `formerly` holds codes the site used
@@ -12,7 +12,7 @@ import Languages from '../../../i18n/languages.json'
 export interface Language {
     /** The language's tag, as browsers and `<html lang>` know it: `de`, `da`, `ja`. */
     code: string
-    /** Its name in the language itself, as the select prints it. */
+    /** Its name in the language itself, as the picker prints it. */
     name: string
     /** Its name in English, for whoever reads the list. */
     english: string
@@ -20,6 +20,20 @@ export interface Language {
     dir: 'ltr' | 'rtl'
     /** Codes the site once used for it. */
     formerly?: string[]
+    /**
+     * `shipped`, or `listed` for a language that is only partly there: it is in the picker, tagged
+     * "partly translated", and the site neither shows it by itself nor offers it (language-choice.ts).
+     */
+    state: 'shipped' | 'listed'
+    /** The publisher of the printed edition in the language, where the game's publisher names one. */
+    edition?: string
+    /** Who read a sample of the language's texts and when, where somebody has. */
+    read?: string
+    /**
+     * The one sentence that offers the language to a visitor whose browser asks for it, in the
+     * language itself: the page is English then, and the language's own file is not there to say it.
+     */
+    offer?: string
 }
 
 export const LANGUAGES = Languages as Language[]
@@ -35,7 +49,8 @@ export const LANGUAGE_CODES: readonly string[] = LANGUAGES.map(language => langu
  */
 export const languageCode = (said: string | null | undefined): string | undefined => {
     const word = (said ?? '').trim().toLowerCase()
-    return LANGUAGES.find(language => language.code === word || language.formerly?.includes(word))?.code
+    // Compared in small letters: a code can have capitals (`zh-Hans`), and an address may write it either way.
+    return LANGUAGES.find(language => language.code.toLowerCase() === word || language.formerly?.includes(word))?.code
 }
 
 /** The codes a language once had: what a file of it may still be kept under on a visitor's device. */

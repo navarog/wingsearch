@@ -1,14 +1,14 @@
 [
-  { "code": "de", "name": "Deutsch", "english": "German", "dir": "ltr" },
-  { "code": "da", "name": "dansk", "english": "Danish", "dir": "ltr", "formerly": ["dk"] },
-  { "code": "en", "name": "English", "english": "English", "dir": "ltr" },
-  { "code": "es", "name": "Español", "english": "Spanish", "dir": "ltr" },
-  { "code": "fr", "name": "Français", "english": "French", "dir": "ltr" },
-  { "code": "ja", "name": "日本語", "english": "Japanese", "dir": "ltr", "formerly": ["jp"] },
-  { "code": "lt", "name": "lietuvių", "english": "Lithuanian", "dir": "ltr" },
-  { "code": "nl", "name": "Nederlands", "english": "Dutch", "dir": "ltr" },
-  { "code": "pl", "name": "Polski", "english": "Polish", "dir": "ltr" },
-  { "code": "pt", "name": "Português", "english": "Portuguese", "dir": "ltr" },
-  { "code": "tr", "name": "Türkçe", "english": "Turkish", "dir": "ltr" },
-  { "code": "uk", "name": "українська", "english": "Ukrainian", "dir": "ltr" }
+  { "code": "de", "name": "Deutsch", "english": "German", "dir": "ltr", "state": "listed", "edition": "Feuerland" },
+  { "code": "da", "name": "dansk", "english": "Danish", "dir": "ltr", "formerly": ["dk"], "state": "listed", "edition": "Asmodee Nordics" },
+  { "code": "en", "name": "English", "english": "English", "dir": "ltr", "state": "shipped" },
+  { "code": "es", "name": "Español", "english": "Spanish", "dir": "ltr", "state": "listed", "edition": "Maldito Games" },
+  { "code": "fr", "name": "Français", "english": "French", "dir": "ltr", "state": "listed", "edition": "Matagot" },
+  { "code": "ja", "name": "日本語", "english": "Japanese", "dir": "ltr", "formerly": ["jp"], "state": "listed", "edition": "Arclight" },
+  { "code": "lt", "name": "lietuvių", "english": "Lithuanian", "dir": "ltr", "state": "listed", "edition": "Brain Games" },
+  { "code": "nl", "name": "Nederlands", "english": "Dutch", "dir": "ltr", "state": "listed", "edition": "999 Games" },
+  { "code": "pl", "name": "Polski", "english": "Polish", "dir": "ltr", "state": "listed", "edition": "Rebel" },
+  { "code": "pt", "name": "Português", "english": "Portuguese", "dir": "ltr", "state": "listed" },
+  { "code": "tr", "name": "Türkçe", "english": "Turkish", "dir": "ltr", "state": "listed", "edition": "Troy Games" },
+  { "code": "uk", "name": "українська", "english": "Ukrainian", "dir": "ltr", "state": "listed", "edition": "Igromag/Tower Rex" }
 ]

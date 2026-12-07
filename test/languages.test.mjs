@@ -20,6 +20,9 @@ const languages = JSON.parse(readFileSync(join(root, 'i18n/languages.json'), 'ut
 const codes = languages.map(language => language.code)
 const translated = codes.filter(code => code !== 'en')
 
+/** What the site reads of a language (src/app/store/languages.ts). */
+const FIELDS = ['code', 'name', 'english', 'dir', 'formerly', 'state', 'edition', 'read', 'offer']
+
 /** The names in `folder` that end in `ending`, without it. */
 const named = (folder, ending) => readdirSync(join(root, folder))
   .filter(file => file.endsWith(ending)).map(file => file.slice(0, -ending.length)).sort()
@@ -30,11 +33,36 @@ test('every language has a code, its own name, its English name and a direction'
     assert.match(language.code, /^[a-z]{2,3}(-[A-Za-z0-9]+)*$/, JSON.stringify(language))
     assert.ok(language.name?.trim() && language.english?.trim(), `${language.code} has no name`)
     assert.ok(['ltr', 'rtl'].includes(language.dir), `${language.code}: dir is ${language.dir}`)
-    assert.deepEqual(Object.keys(language).filter(key => !['code', 'name', 'english', 'dir', 'formerly'].includes(key)), [],
+    assert.deepEqual(Object.keys(language).filter(key => !FIELDS.includes(key)), [],
       `${language.code} has a field the site does not read`)
   }
   assert.equal(new Set(codes).size, codes.length, 'a code is in the list twice')
   assert.ok(codes.includes('en'), 'English is a language of the list: it is the one the others fall back to')
+})
+
+// What a first visit goes by (src/app/store/language-choice.ts). A language that has shipped is shown by
+// itself to a visitor whose browser asks for it, where a printed edition or a reader stands behind it
+// (`edition`, `read`), and is offered in one line otherwise. A language that is only listed is in the
+// picker, tagged "partly translated", and the site never picks it.
+test('every language says whether it has shipped, and what stands behind it is text', () => {
+  for (const language of languages) {
+    assert.ok(['shipped', 'listed'].includes(language.state), `${language.code}: state is ${language.state}`)
+    for (const field of ['edition', 'read', 'offer']) {
+      if (field in language) assert.ok(typeof language[field] === 'string' && language[field].trim(), `${language.code}: ${field} is empty`)
+    }
+    // The line that offers a language is drawn on an English page, where the language's own file is not
+    // loaded: the sentence has to come with the list.
+    const offered = language.state === 'shipped' && language.code !== 'en' && !language.edition && !language.read
+    if (offered) assert.ok(language.offer, `${language.code} has shipped without an edition or a reader, so it is offered: it needs its sentence (offer)`)
+  }
+  assert.equal(languages.find(language => language.code === 'en').state, 'shipped', 'English is the language every other falls back to')
+})
+
+// The state of the list today, which a wave of translations changes one language at a time. Until a
+// language ships, a visitor whose browser asks for it gets the English page with no line, as before.
+test('today no language but English has shipped, so no first visit is shown or offered another language', () => {
+  assert.deepEqual(languages.filter(language => language.state === 'shipped').map(language => language.code), ['en'])
+  assert.deepEqual(languages.filter(language => language.read || language.offer).map(language => language.code), [])
 })
 
 test('every code is one a browser knows the language by', () => {
