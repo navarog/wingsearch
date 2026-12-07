@@ -5,7 +5,8 @@
 // data-corrections.test.mjs lists those lines). For some of them the decision was that the line
 // follows the English card until a printed card of the language is read. Such a line is then not
 // what a translator wrote and not what anybody read on a card: a script wrote the English numbers
-// into it, in the words the language's own cards use for such a line.
+// into it, in the words the language's own cards use for such a line. The same holds for a line
+// that repeated the English card's and was corrected with it, with no card of its language read.
 //
 // i18n/aligned-with-english.json is the record of those lines: the language, the card, the field,
 // the line as it was, the line as it is, the English line its numbers were taken from, the cards of
@@ -45,9 +46,14 @@ const load = path => JSON.parse(readFileSync(join(root, path), 'utf8'))
 //           card, where on it, and what stands there.
 // If the printed card says another line than the aligned one, the workbook follows the card (by a
 // script, as align-with-english.py changes a cell), and data-corrections.test.mjs is told.
+//
+// The Portuguese Photographer said the English card's 3 and 7 and was set to 3 and 6 in the commit
+// that corrected the English card, on the day before the record was kept. It is the same kind of
+// line, so it is listed.
 const LINES = {
   'de 1023 VP': null,
   'lt 1023 VP': null,
+  'pt 1023 VP': null,
 }
 
 const RECORD = 'i18n/aligned-with-english.json'
