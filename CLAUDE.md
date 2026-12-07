@@ -119,7 +119,7 @@ in a language whose file arrives after the page was drawn and in a language that
 the `lang="en" dir="ltr"` on what is English in another language and only there,
 a sentence's parts in the order the translation has them,
 and the symbols' names (see "Internationalization").
-A spec that draws a template declares `...WORDS` from that file and provides `TranslatePipe`.
+A spec that draws a template declares `...WORDS` from that file; the lookup is provided in the root, so a spec does not have to name it.
 `src/app/daily/daily-english.spec.ts` holds the daily puzzle to the same mark,
 with a stand-in language that has a few of the puzzle's sentences:
 the board,
@@ -128,6 +128,16 @@ the results,
 a row and its tiles,
 the line a screen reader is told,
 the solved page and the text to share (see "The daily puzzle").
+`src/app/english-in-parts.spec.ts` holds the same mark in the parts that say their texts through a method of their component,
+with a stand-in German that has a few of their rows:
+the line about the beak of a Fan Art Pack card,
+the chips of a search read as a sentence with their notes,
+the "Fan art" part,
+the note beside a ruling,
+the lines about the count without cookies,
+the power in words under a card's fold,
+and the name of a ruling's source in a bonus card's dialog and in the list's panel (see "Internationalization").
+It also holds the part about the bird, which is the other way round: the part says that it is English, and a word of the site's in it that the language has says the site's language.
 `src/app/page-language.spec.ts` holds `<html lang>` and `<html dir>` to the language of the store, and the CDK to being told a change of direction, with a stand-in language that runs right to left.
 `src/app/ruling-note/ruling-note.component.spec.ts` holds the note beside a ruling (see "The note beside a ruling"):
 what it says of a ruling by its record and by its source,
@@ -228,7 +238,10 @@ a card's page or the card data (see "What the service worker keeps for a visit w
 `test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization").
 `test/interface-words.test.mjs` holds every text of the interface to the lookup and every text of the lookup to a row of the `Other` sheet in every language file;
 it reads the templates and the code of `src/app`,
-and its own reading is held to planted templates in its first test (see "Internationalization").
+each template beside its component,
+so that it knows which of the component's members ask the lookup,
+and fails on what such a member answers in an element that does not say whether it is English;
+its own reading is held to planted templates in its first test (see "Internationalization").
 `test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
@@ -789,7 +802,19 @@ of the results and of the solved page says that it is English,
 a bird's German name and a sentence the language has say nothing,
 the text to share has its one line of words in the language where the language has it,
 the tab's title has its words in the language and keeps its two names,
+the way back from a guessed bird's card says that it is English,
+and nothing once the language has its row,
 and nothing says which bird it is before the game is over (no request, the language file's included, not the address, the title or an event).
+`e2e/english-in-parts.spec.ts` opens one view of each part that says its texts through its component,
+in a German that has some of their rows:
+the chips of a search read as a sentence,
+a ruling and its note on the rules question page,
+a bird's page (the line about the pack card's beak, the power in words, the "Fan art" part),
+a German bonus card of the Asia expansion,
+the newer lines of a plate's credit under the plate and in the list,
+and the lines about the count without cookies;
+a text the language has carries no mark and one it lacks says `lang="en" dir="ltr"`.
+Its last test is the part about the bird, which says that it is English as a whole: a word of the site's in it that German has says `lang="de"`.
 Every test also fails on an uncaught error,
 a console error,
 a failed request for the site's own files,
@@ -2134,7 +2159,16 @@ There is no compile-time locale build.
   the English text is the key,
   a row of the `Other` sheet,
   and a missing or blank row comes back in English.
-  No template uses it as a pipe: a pure pipe does not run again when the language file arrives (on a card's own address that is after the page is drawn), and it cannot say that what it shows is English.
+  A template does not use it as a pipe:
+  a pure pipe does not run again when the language file arrives (on a card's own address that is after the page is drawn),
+  and it cannot say that what it shows is English.
+  Three pipes are left,
+  each because a data test holds its template to that form (`PIPES_AS_WRITTEN` in `test/interface-words.test.mjs` names them with their tests):
+  the two parts of the first paragraph of the list of plate credits,
+  and the label of the Fan Art Pack switch.
+  The switch's label is drawn from a list of one that is tracked by what the lookup answers from (`wordsNow()` in `search.component.ts`),
+  so the pipe is made again when the language's words arrive,
+  and its element says `[appEnglish]`.
   A template says a text with one of the directives of [src/app/words.directive.ts](src/app/words.directive.ts):
 
   ```html
@@ -2164,6 +2198,30 @@ There is no compile-time locale build.
   which is true when the language has no row for it.
   The puzzle's components are standalone and import `WordsModule` (in `words.directive.ts`) for that directive.
   The test holds every `w()` of a template to the mark on its own element, over the same texts (see "The daily puzzle", Words).
+  **The parts that came after the directives say their texts through a method of their component and are marked the same.**
+  Their templates write `{{words('Fan art')}}`,
+  or `{{ t('Not used') }}`,
+  or a method that puts a line together (the "Fan art" part, the line about the pack card's beak, the note beside a ruling, the count's lines, the chips of a sentence),
+  and their own specs and data tests read those templates as they are written.
+  So the texts stay where they are and the element says whether its text is English: `[appEnglish]="english('Fan art')"`, with an `english()` on the component that asks the lookup's `inEnglish()`.
+  Two of those templates are drawn by specs that do not know the directive (the pack card's beak, the chips), and say it with `[attr.lang]` and `[attr.dir]` from the component instead.
+  A line the component puts together from several rows says for itself whether it is English,
+  by the rules of the puzzle's lines:
+  English by its own words whatever fills its places,
+  neither where the language has one of its rows and lacks another,
+  and English where a translation has lost a place and is not used.
+  **Where a data test holds an element to its exact form,
+  the component marks it once it is drawn** (`markEnglish()` of `words.directive.ts`, in `afterEveryRender`):
+  the sentence that a bird has no fan art and the sentence of an artist's permission in the "Fan art" part,
+  and the first paragraph of the list of plate credits.
+  `MARKED_BY_THE_COMPONENT` in the test names the first two with the test that holds them, and the test fails if the component stops marking them.
+  A text that one component hands to another through an input brings with it whether it is English:
+  the way back in a card page's bar is the puzzle's sentence,
+  handed over as `wayBack` with `wayBackEnglish` beside it (`CardPageData` in `card-page-dialog.ts`).
+  The test does not follow a text through an input,
+  so this is the one kind of place it cannot see;
+  the bar's is the one that was found,
+  by reading every interpolation of the templates that is no call of the lookup.
 - **English shown inside another language says so.**
   Each of those directives marks its element `lang="en" dir="ltr"` when the language has no text for the row, and takes the mark off when it has; the English site gets neither attribute.
   A card's own text that the language file lacks is marked the same way:
@@ -2212,13 +2270,24 @@ There is no compile-time locale build.
   `placeholder` or `matTooltip`,
   quoted in an expression,
   `| translate`),
+  on a text of a table of the code that a template shows without the lookup (`{{ words.failed }}`),
+  on what a member of the component that asks the lookup answers,
+  whatever the member is called,
+  in an element that does not say whether it is English,
   on a text that has no row in one of the eleven language files,
   and on a translation that lost one of its text's places.
-  What may stay outside is in that file by name:
+  Which members ask the lookup it reads from the component beside the template: a member that uses the field the lookup is injected into, or another such member.
+  It holds such an element to saying something of its language, not to saying the right thing; the specs hold that.
+  What may stay outside is in that file by name,
+  each with its reason:
   people,
   fonts and sites,
   the daily puzzle's name and the site's own (`NAMES`),
-  and the few strings of the code that are not said to a visitor (`NOT_WORDS`: the list's tab title, an analytics event's name, a media query).
+  the few strings of the code that are not said to a visitor (`NOT_WORDS`: the list's tab title, an analytics event's name, a media query),
+  three files that hold no text of the interface (`OUTSIDE_FILES`),
+  a table whose texts reach the lookup through a variable (`TABLES_FROM_DATA`),
+  and the pipes and the elements that another test holds to their form (`PIPES_AS_WRITTEN`, `MARKED_BY_THE_COMPONENT`).
+  An entry that no longer fits anything fails.
   Its rule for code is a heuristic (a string of two words, or one given to a property called `label`, `display`, ...);
   it does not follow a text put together from pieces,
   so **write a text as one string,
@@ -2259,6 +2328,10 @@ There is no compile-time locale build.
   `IconizePipe`,
   or a `translate` pipe that a spec's template makes.
   It is provided in the root injector by its own decorator and reads the store there, so nothing in `app.module.ts` names it.
+  `TranslatePipe` is provided in the root as well,
+  so a component,
+  a directive or a pipe can ask for the lookup wherever it is drawn,
+  and a spec that draws a symbol or a ruling's source does not have to know that their names are looked up.
   **Nothing that says a text may build a table of its own**; `translate.pipe.spec.ts` counts how often the rows of a language file are read, and fails at the second time.
 - The chip labels of the sentence search are `Other` rows too:
   the rows from `Filter understood` down,
@@ -2882,6 +2955,8 @@ The first layout of this part, for three birds and from old books alone, is gone
   and nothing a visitor sees says so:
   the element carries `lang="en"`,
   for a screen reader and a translating browser.
+  A fixed word that the language has is then the one text of the part that is not English, so its element says the site's language (`lang="de"`) for as long as the word is shown in it (`relabel()`).
+  A translated name of a control or of a region (`aria-label`) cannot say it: its element holds texts of the part.
 - **The small "i" opens the browser's own popover; no script of the site opens or closes a box.**
   A box is an element with `popover` and its "i" a button with `popovertarget`, as on the handed-over page.
   Two things about it are the site's.
@@ -3278,6 +3353,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   which `DisplayComponent.openPage()` reads too.
   The puzzle's components are standalone and the card's page is the app module's, so the page is made by its class (`MatDialog.open`) and no template of the puzzle names it.
   The way back in the page's bar reads "Back to Birdle" (`wayBack` of `CardPageData`, a row with the place `{name}`) and closes the page as Close does.
+  `wayBackEnglish` beside it says whether the language lacks that row, and the bar then marks the words as English, as it marks its own.
   The page has no step to the bird before or after, here as on the list.
   - **The address stays `/birdle`, and the card is a history entry of its own.**
     `showCard()` in `daily-page.component.ts` adds an entry with the same address whose state names the bird (`CARD_MARK`).
@@ -3377,13 +3453,15 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   One made of two rows of which the language has only one is marked as neither.
   A bird's name is the card's own, marked with `englishOnly()` where the language file lacks it.
   The flavour text in the reveal is the card's own `Flavor text`, in the site's language where the card data has it, and marked the same way.
-  Five things are said in English without the mark,
+  Six things are said in English without the mark,
   for the reason the rest of the site has:
   the guess box's `placeholder` (`lang` on the box would be the language of what is typed into it, which is a bird's name in the site's language),
   and the `aria-label` of the list of birds,
   of the give-up question,
-  of the hints and of a row,
+  of the hints,
+  of a row and of the card in the reveal,
   each on an element with content of its own.
+  A row's button to the bird's card holds a picture and no word, so it carries the mark for its name.
   **The text to share is plain text and can carry no mark.**
   It is the puzzle's name, the number, the count, the squares and the address, and one line of words when hints were taken (`1 hint`, `{n} hints`).
   That line goes through the lookup: a language that has the row shares it in its own words, any other in English.
