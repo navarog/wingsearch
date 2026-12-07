@@ -12,9 +12,11 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 | `fetched.tsv` | every file that was fetched for the pack: its address, the time of the request, its size and its SHA-256 |
 | `check-fetched.py` | finds every file of that table, and every passage a record quotes, in a folder that holds the fetched files |
 | `import-plates.py` | checks every record and its picture, and writes the credits the site shows |
-| `cut-plate.py` | cuts a scan to the card: the cutter every picture of the pack was cut with. `--check` cuts them all again and compares |
+| `cut-plate.py` | cuts a scan to the card: the cutter every picture of the pack was cut with. `--large` also writes the larger picture a card's page draws on a screen with more device pixels. `--check` cuts them all again and compares |
 | `style/` | the tool that edits a plate after the cut (a frame or a painted background taken away, a cut edge softened), its rules and the masks it reads: [style/README.md](style/README.md). `plate_style.py check` makes every edited picture again and compares |
-| `requirements.txt` | the three packages the cutter and `style/plate_style.py` need, pinned; nothing else in this folder needs a package, but for the one step that makes a mask (`style/requirements-mask.txt`) |
+| `requirements.txt` | the three packages the cutter and `style/plate_style.py` need, pinned; nothing else in this folder needs a package, but for the one step that makes a mask (`style/requirements-mask.txt`) and the upscaler's script |
+| `upscale-plate.py` | enlarges the cut of a plate whose scan is too small for a card's page, with a network that is not in this repository, and holds what it made to its cut ("Where the scan is small: an upscaler" below) |
+| `requirements-upscale.txt` | what that script needs: the cutter's three packages and PyTorch for a CPU, pinned |
 | `plate-boxes.mjs` | measures where the bird is in every picture and writes the two files a card's page frames its plate with. `--check` writes nothing |
 | `webp-alpha.mjs` | reads which pixels of a WebP picture are drawn, from the file's own bytes; `plate-boxes.mjs` measures with it |
 | `decisions.json` | `held`: the plates that have a record and are held back, each with the reason. `scenes`: the plates from books whose bird stands in a painted scene, each with what became of it. And the hand review of the plates the plate survey proposed: which were left out and why, which credits the survey had wrong, who each scan's Artist field names; under `again`, the birds it left out that have a plate from another scan |
@@ -89,6 +91,7 @@ One entry per plate, by card id:
 | `scene` | `"removed"` where the plate's painted scene was left out of the cut, and only there. The credit then says "Edited for Wingsearch: painted scene removed." ("Painted scenes", below) |
 | `picture` | size and SHA-256 of the picture the cutter makes from the scan. Where the plate has no `edit`, that is `src/assets/cards/birds-plates/<id>.webp` |
 | `edit` | only where the plate was edited after the cut ("The edit", below): the outcome, one sentence on why, the operations, the masks with their hashes, the model the masks were made with and its prompts, the words the credit adds, and under `edit.picture` the size and SHA-256 of the edited picture, which is then the pack's file |
+| `large` | where the plate has a larger picture for a card's page: the size, the bytes and the SHA-256 of `src/assets/cards/birds-plates/large/<id>.webp`, the size of the bird in the scan (`scan`) and, where an upscaler enlarged it, the upscaler under `upscaled` ("The larger picture on a card's page", below). A plate with an `edit` has none |
 | `grade`, `speciesCheck`, `plateFaces`, `printedFaces` | notes of the plate survey on the plates it picked; nothing reads them. A plate found later by the bird's name has a `grade` only, the note made when it was found, and a plate from a book has none of the four |
 
 ## Every value the site shows is quoted from a fetched page
@@ -923,6 +926,289 @@ Those pictures are not in the repository. What holds the reader in CI is `test/p
 test puts together) and `e2e/plate-frame.spec.ts`, where a browser reads every picture of a build
 and has to find the same box: a picture the reader reads wrongly fails there.
 
+## The larger picture on a card's page
+
+A picture of the pack is made for the card: the bird is 355 pixels wide or 340 tall in it, never
+more. A card's page draws that bird again, in a frame of its own, up to 322 CSS pixels wide on a
+phone 390 wide (the frame is 358, the bird nine tenths of it). A phone has two or three device
+pixels to a CSS pixel, so the page drew the bird from a half or a third of the pixels the screen
+has, and the plate looked soft beside the text. So a plate can have a second file,
+`src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
+screen with one and a half device pixels to a CSS pixel or more.
+
+465 of the 485 plates have a larger picture: 465 from the scan's own pixels and none
+enlarged by an upscaler. 20 keep the card's picture: 14 because the scan has hardly more of the
+bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
+and 6 because the plate was edited after the cut ("An edited plate has none", below).
+Together the larger pictures are 39.5 MB (the card's pictures are 14.8 MB); the mean is 85 kB and
+the largest 220 kB. A visitor is sent one only on the page of its bird.
+
+**What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
+same scan with the record's same settings, before it is laid into the card's picture box. It has
+no card-shaped canvas around it, because the page cuts the empty part of the card's picture off
+anyway and knows from `plate-boxes.json` where the bird lies in its frame. The cut-out is fitted
+into `PAGE_BOX`, 644 by 1020 pixels: twice what a phone 390 pixels wide draws of a bird, which is
+what such a phone shows at two device pixels to a CSS pixel. **It is never made larger than the
+scan has it**: where the bird is smaller than that box in the scan, the file is the cut-out at the
+scan's own pixels. Where the scan has more, it is made smaller with the resize every picture here
+is made with (Pillow's Lanczos), and nothing else is done to it: no sharpening, no change of
+colour. It is written as WebP at the quality of its kind (`quality()` in `cut-plate.py`):
+`LARGE_QUALITY`, 45, where it was made smaller, and `WHOLE_QUALITY`, 70, where it has the scan's
+pixels as they are (the card's pictures are written at 80). A plate whose painted scene the cutter
+left out ("Painted scenes", above) is cut with the same settings for both files, so the scene is
+left out of its larger picture as it is left out of its card's: the ten such plates of the pack have
+one.
+
+**An edited plate has none.** What the card shows of a plate that was edited after the cut ("The
+edit", above) is the edit's picture, `edit.picture`. The cutter's cut-out alone is that plate as it
+was before the edit, with its painted scene, its frame or the hard edge of its perch, so it is no
+larger picture of what the card shows, and the page of such a plate draws the card's picture on
+every screen. The import refuses a `large` beside an `edit`, and so does `cut-plate.py --check`.
+The edit is made at the scan's size and only its last step scales it to the card (`to_card()` in
+`style/plate_style.py`), so a larger picture of an edited plate would be that tool's to write, with
+a look of its own at what the larger size shows of a mask's edge; it writes none today. Six plates
+are of this kind (cards 2, 4, 12, 14, 359 and 604).
+
+A plate has a larger picture only where it is worth a second file: where it is at least a quarter
+wider (`WORTH`, 1.25) than the bird is in the card's picture.
+
+**Why these qualities.** The larger pictures were to stay under 40 MB together, and
+`test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
+the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (fifteen
+plates came later and six were edited, and the pack has 465). Two ways lead under 40, fewer pixels or
+a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
+screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
+each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
+CSS pixel, and compared with the scan's cut-out drawn the same way. The full size at quality 55
+(79.9 kB a plate) came to 34.95 dB at two device pixels and 30.10 dB at three; seven eighths of the
+size at quality 80 (81.7 kB) to 34.18 and 29.89.
+
+Which quality was then weighed on all 456 pictures, for the two kinds apart: the 340 that were
+made smaller, and the 116 that have the scan's pixels as they are, which have the fewest pixels and
+which a screen enlarges the most. Each picture was drawn as a phone 390 wide draws it at three
+device pixels and compared with the scan's cut-out drawn the same way; "brightness" is the mean
+difference of 255, over all 456, and the card's picture, which the page drew before, is 13.86 from
+the scan by that measure. The last column counts the pictures that are farther from the scan in
+colour than the card's picture is.
+
+| made smaller | as they are | together | brightness | farther in colour |
+|---|---|---|---|---|
+| 80 | 80 | 50.6 MB | 6.36 | 1 |
+| 55 | 80 | 41.7 MB | 7.22 | 1 |
+| 50 | 70 | 39.7 MB | 7.64 | 11 |
+| 45 | 80 | 39.7 MB | 7.52 | 23 |
+| 50 | 60 | 39.3 MB | 7.77 | 25 |
+| **45** | **70** | **38.7 MB** | **7.80** | **27** |
+| 40 | 80 | 38.3 MB | 7.77 | 53 |
+| 45 | 55 | 38.1 MB | 8.00 | 48 |
+
+45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
+upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
+the pairs under 40 MB differ by little. With the fifteen plates that came later, and without the six
+that were edited after the cut, the pack's larger pictures are 39.5 MB. At these qualities no picture of the 456 is
+farther from the scan in brightness than the card's picture is, and the 27 that are farther in
+colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
+is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
+
+**When the 40 MB are full.** A larger picture is about 85 kB, so the pack has room for six more.
+A plate needs no larger picture: without one its page draws the card's picture, as every page did
+before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
+`--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
+every picture, which is a decision for the site's owner and not for an import.
+
+**The record.** A plate's record pins its larger picture under `large`, as it pins the card's
+picture under `picture`:
+
+```json
+"large": {"size": [644, 408], "bytes": 55798, "sha256": "4ed87e846826fc8191886976825b000ecfef829e736a449066a18fdc30ba08d3", "scan": [791, 501]}
+```
+
+`size` is the picture's width and height, `scan` the width and height of the bird's box in the
+scan. The import refuses a picture in `large/` without such an entry, an entry without its picture,
+a picture that is not the file the entry pins, a `size` that is more than `scan` (a scale above 1),
+and a `size` that is not what the rule gives for that `scan`. `cut-plate.py --check` cuts every
+larger picture again from its scan and compares it with the entry, as it does for the card's
+picture. `test/plates-large.test.mjs` holds all of it in `npm run test:data`. A plate that is held
+back has no larger picture in the pack and no `large` in its record; when it is brought back, it
+gets one as a new plate does.
+
+**How a later plate gets one**, shown on the American Oystercatcher (card 9), which was cut with
+no settings. The cutter writes it with the card's picture, from the same scan and with whatever
+settings the record's `cut` has (a `--box`, a `--wash`):
+
+```bash
+scripts/plates/cut-plate.py <the scan> <folder>/9.webp --large <folder>/large/9.webp
+```
+
+It prints the entry for the record:
+
+```
+"large": {"size": [644, 408], "bytes": 55798, "sha256": "4ed87e846826fc8191886976825b000ecfef829e736a449066a18fdc30ba08d3", "scan": [791, 501]}
+```
+
+Put that line into the plate's record, after `"picture"`, and run the import with the folder
+(`import-plates.py --pictures <folder>`): it takes `<folder>/large/9.webp` into the pack with the
+card's picture, and the credit of the plate in `plates.json` then says `"large": "scan"`, which is
+how the page knows that there is one. Then `node scripts/plates/plate-boxes.mjs`, as for every new
+picture. Where the scan has too little, the cutter says so and writes no larger picture (the Great
+Crested Grebe's scan, card 134, has the bird at 318 by 258 pixels, fewer than the card's picture
+shows); where it has less than `UPSCALE_BELOW` of the box, it names the next script.
+
+### Where the scan is small: an upscaler
+
+Some scans are small: the bird has fewer pixels in them than a phone draws, and a larger picture of
+the scan's own pixels is then still drawn enlarged, or is not worth a file at all. Where the scan
+has less than two thirds of `PAGE_BOX` (`UPSCALE_BELOW`, 0.67), or too little for a larger picture
+of its own (`WORTH`), `upscale-plate.py` may enlarge the cut-out with a network that was trained to
+enlarge photographs. 52 plates of the pack are of that kind. **None of them has such a picture
+today**: every one that was made failed one of the checks below, the last sixteen at a closer look
+("What was kept out"). The script, the rule and the credit's line are here for an upscaler that
+passes them. **It would be the one place in the pack where a picture holds pixels that are not the
+scan's**, so such a picture says so wherever it is drawn (the credit under it on the bird's page,
+and its row in the list of credits: "Upscaled for Wingsearch"), it is only ever the larger picture
+of a card's page (the card, the list and the puzzle show the card's picture, which is the scan's
+pixels), and what the script may do is narrow.
+
+**What goes in and what comes out.** In: the cut-out at the scan's own pixels, with the paper
+around the bird as the scan has it. Nothing else: no text, no second picture, no setting that says
+what the picture shows. Out: the same picture with twice as many pixels each way, made smaller with
+the cutter's resize where that is more than `PAGE_BOX`, and written as WebP at quality 80
+(`ENLARGED_QUALITY`), as the card's pictures are: it is looked at before it is taken, and what was
+looked at is the file. Never more than twice the scan.
+
+**Three things hold every such picture**, and a plate that fails one has no enlarged picture:
+
+1. *Made small again it is its cut.* The picture is made as small as the cut-out was (Lanczos)
+   and compared with the cut-out, over the pixels the cut keeps whole, by the mean difference of
+   the colour values (0 to 255). A picture that was resized and written as WebP is never its cut
+   exactly, because the grain of the paper goes, so the number stands beside the same number of
+   the cut-out enlarged plainly and written the same way (`small_again()` in `cut-plate.py`).
+   `mean` is the picture's difference as a share of the plain enlargement's, and has to be
+   0.9 or less; `worst` is the most by which a block of 8 by 8 pixels is farther from
+   the cut than the same block of the plain enlargement, and has to be 4.0 or less
+   (`SMALL_AGAIN`). A network that repaints a picture is farther from the cut than the plain enlargement is, in the mean and
+   most of all in single blocks; the table under these three points has what the bounds were set on.
+   The numbers of each plate are in its record (`large.upscaled.small`). `cut-plate.py --check`
+   holds the file to them without the network, by its SHA-256 and by measuring it again; the
+   import and `test/plates-large.test.mjs` hold the file by its SHA-256 and the record's numbers
+   to the bounds.
+2. *The outline is the cutter's.* The transparency of the picture is the cut's own mask at the
+   larger size, resized as every picture here is (`outline()` in `cut-plate.py`), and where the mask
+   says "nothing" the picture holds nothing. The check compares the file's alpha with it, pixel for
+   pixel.
+3. *A look.* Every enlarged picture is looked at beside its cut-out by two readers who know
+   nothing of each other and are given the two pictures and one question: was anything added,
+   repainted or changed in kind (an eye, a bill, the feet, a feather pattern turned into another
+   texture, lettering made into other letters, a halo along an edge, the seam of a tile)? A finding
+   of any size by any reader keeps a picture out, and so does a place that both readers passed and
+   both named as one they could not vouch for. **It is the check that kept every picture out
+   that the numbers had passed**, all 49. What it finds is the grain of the print (the stipple of a
+   lithograph, the dots of a halftone), which in the cut-out is a checker of pixels without a
+   direction, drawn as hatching, as regular bars, as a net or as worm-like lines; a line one pixel
+   wide drawn as a bundle of fine lines; eyes drawn as rings, and the unreadable remains of a
+   caption as letters. Made small again all of that is the grain once more, which is why the first
+   check cannot see it.
+   **The look has to be close.** The first one showed each picture whole, on white and on a dark
+   ground, and in six parts at twice the size. It kept 33 pictures out and passed 16, which were in
+   the pack for a time. At twice the size a checker of single pixels and fine hatching look alike:
+   a later look at those sixteen at eight times, pixel for pixel, found the same change in every
+   one of them, and they were taken out. So a look has to be made at eight times the size, the
+   cut-out as blocks beside the enlarged picture, at the places where the enlarged picture has the
+   most fine texture that the cut-out lacks and that is not an edge (the closer look had three
+   such places of thirteen pictures and twelve of the other three: nine by the share of fine
+   texture that was added, three by its amount). The whole picture and its parts at twice the size
+   are for what such places miss, and are not enough alone. The script that picked the places and
+   drew them is not in this repository. The readers were not people: each was a fresh run of a
+   language model that was given nothing but the pictures and the question. No person has looked
+   at an enlarged picture.
+
+And it has to help: an enlarged picture is taken only where its edges are at least `HELPS`
+(1.25) times as strong as those of the cut-out enlarged plainly, which is what a browser
+does with the scan's own pixels. The bounds and this number were set on
+eight plates with small scans (cards 54, 123, 134, 246, 310, 328, 369 and 550), whole, written as
+the pack writes an enlarged picture: with the network that was taken, with three that were not, and
+with the cut-out made twice as large plainly before it was fitted to the page.
+
+| | `mean` | `worst` | edges |
+|---|---|---|---|
+| the cut-out made twice as large plainly | 1.00 to 1.08 | 0.82 to 2.30 | 0.94 to 1.01 |
+| Swin2SR, classical, twice (taken) | 0.66 to 0.79 | 0.15 to 1.81 | 1.41 to 1.76 |
+| SwinIR, real-world, twice, PSNR | 1.03 to 1.47 | 2.23 to 7.88 | 0.90 to 1.09 |
+| Real-ESRNet, four times | 1.16 to 1.63 | 3.49 to 11.93 | 0.75 to 0.97 |
+| Real-ESRGAN, twice | 1.98 to 2.31 | 10.11 to 25.66 | 0.68 to 1.12 |
+
+`edges` is the measure of `HELPS`. A bound of 0.9 keeps the three others out on all eight plates, and
+4.0 is above the worst block of the plain enlargement itself. The networks that were trained on worn
+photographs reach 1.12 in `edges` at the most, because they smooth the grain of the print away.
+
+**What was kept out.** Of the 52 plates, none has an enlarged picture.
+2 failed the first check in one block each (cards 487 and 573: 4.94 and 4.08, where the network
+drew the fine parallel lines of a feather harder than the scan has them), 1 was not clearly sharper
+(card 236: 1.2), the first look kept 33 out (cards 40, 54, 63, 67, 72, 97, 115, 130, 134, 146, 157, 161, 175, 200, 201, 221, 225, 234, 246, 310, 328, 358, 369, 454, 473, 480, 506, 521, 550, 574, 580, 591 and 593),
+and the closer look the 16 that the first had passed (cards 7, 28, 44, 69, 73, 105, 123, 153, 183, 189, 254, 257, 279, 476, 496 and 518:
+thirteen by one reader at three places each, and cards 28, 476 and 518 by two more readers at twelve).
+Of the 52, 38 have a larger picture of the scan's own pixels and 14 keep the card's picture.
+`test/plates-large.test.mjs` names the 49 that a look kept out and fails on an enlarged picture of
+one of them: a picture of such a plate comes back only by a change of that list, with a new look.
+No plate whose scan is under a licence that asks for credit is enlarged, and the import refuses one that
+is: such a credit says that the picture was cut from the scan and that nothing in it was redrawn.
+
+**A larger scan is the better way.** The scans of Wikimedia Commons that the pack pins are
+renditions of a set width (for these 52 plates 500 or 960 pixels), and for each of them the
+fetched file page says that the source's own file is larger: for 47 of them it has all the pixels
+`PAGE_BOX` asks for. A plate whose scan is fetched again at a larger width (a new row of
+`fetched.tsv`, the record's hashes and its cut made again) gets a larger picture of real pixels,
+and needs no upscaler.
+
+**The network** is Swin2SR, the model its authors trained for "classical image super-resolution"
+by a factor of two: to give back a photograph that was made half as large, as close to it as it
+can. It was chosen on a sample of twelve plates against six other weight files of three projects:
+each enlarged thirteen windows of 128 pixels from those plates, and what it gave was made as small as
+the window again and compared with it. Swin2SR came closest (a mean difference of 1.59 of 255, and
+6.0 in its worst block of 8 by 8 pixels), just before SwinIR's model of the same kind (1.63 and 6.1) and
+well before the plain enlargement (2.49 and 10.8). The five that were trained on worn photographs, to
+clean them or to look sharp (two of SwinIR, three of Real-ESRGAN), were farther from the window than the
+plain enlargement is (4.2 to 7.1, and 11.7 to 22.6): they take the grain of the print for damage.
+Where two were near, the one that changes less was taken.
+It is not in this repository, and neither are its weights; the script asks no server for them.
+
+| | |
+|---|---|
+| project | https://github.com/mv-lab/swin2sr |
+| release | `v0.0.1` |
+| weights | `Swin2SR_ClassicalSR_X2_64.pth`, SHA-256 `04834dbf863f00168ece32f9fc34ad1e3ad48ff1bf8098812573ed5810b59fa0` |
+| network | `models/network_swin2sr.py` of the project's `main` branch, saved as `network_swin2sr.py`, SHA-256 `7c9cc4de2233870768003963556106bba59c69b42e6d324e5bcb44b3fa6fb6b1` |
+| licence | Apache License 2.0: the project's `LICENSE` is that licence's text, and its README says "This project is released under the Apache 2.0 license." It also says that its code is based on Swin Transformer, KAIR, BasicSR and SwinIR, and that it was trained mainly on the DIV2K and Flickr2K datasets; the terms of those were not read. Neither the README nor the licence says anything else about the weights |
+
+**How it is run.** The weights are read as numbers and nothing else (`torch.load` with
+`weights_only=True`): a weight file can hold a program, and this way it is never run. The network
+file is the project's own code and is run, so the script is run where it can reach no network,
+under an empty network namespace:
+
+```bash
+python3 -m venv <env> && <env>/bin/pip install -r scripts/plates/requirements-upscale.txt
+unshare -rn <env>/bin/python scripts/plates/upscale-plate.py --fetched <folder with the fetched files> \
+    --model <folder with network_swin2sr.py and the weight file> [--only 134,369] [--out <folder>]
+```
+
+`requirements-upscale.txt` pins the cutter's three packages and PyTorch for a CPU (2.15.0); the
+network file also imports three names of the package `timm`, which the script writes out itself
+(a layer that does nothing outside training, a helper and an initialiser), so `timm` is not
+installed. The script refuses a file whose SHA-256 is not the one above. For every plate it
+enlarges it prints the entry for the record, which is the cutter's entry and, under `upscaled`,
+the network, its release, the weight file with its SHA-256, the factor and the two numbers of the
+first check:
+
+```
+"28": {"large": {"size": [644, 795], "bytes": 77560, "sha256": "dc23080794dac9d0f3caeeb344b32956b5e3052f8742bf1296d6a4268dd05189", "scan": [350, 432], "upscaled": {"by": "Swin2SR", "tag": "v0.0.1", "weights": "Swin2SR_ClassicalSR_X2_64.pth", "sha256": "04834dbf863f00168ece32f9fc34ad1e3ad48ff1bf8098812573ed5810b59fa0", "factor": 2, "small": {"mean": 0.78, "worst": 2.14}}}}
+28 Bewick's Wren: 350 by 432 in the scan, 644 by 795 enlarged, edges 1.44 times the plain enlargement's, in 56 s
+```
+
+A plate takes between half a minute and three and a half minutes on eight threads of a busy desktop processor (29 to 209 seconds for the plates that were tried, 66 in the middle), and two runs of the script gave the same bytes for two plates. The import then says `"large": "upscaled"` in the plate's credit, and the site prints
+"Upscaled for Wingsearch" with it. `cut-plate.py --check` cannot make such a picture again without
+the network, so it holds it by what it is: the bytes the record pins, the cutter's outline, and
+the two numbers measured again.
+
 ## Holding a plate back, and bringing it back
 
 A plate that should not be shown for now keeps its record. It gets one line under `held` in
@@ -1154,6 +1440,8 @@ done to some plates and how.
 And so do the three that came with the painted scenes: the sentence that a plate's painted scene
 was removed, the sentence about such plates that follows the first paragraph of the list of
 credits, and the list's last paragraph, which was reworded.
+"Upscaled for Wingsearch", the line an enlarged picture's credit gains, has no translation in any
+language either: it is a row of every workbook, for a translator to fill.
 The names of artists, works, libraries and sources are not strings: they are printed as the record
 has them, in every language.
 

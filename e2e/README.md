@@ -16,7 +16,7 @@ and sends nothing to an analytics host while it waits;
 that accepting requests the GA4 tag exactly once (and once more on the next visit) and declining requests nothing,
 then or after a reload;
 that a search finds Osprey and clearing it restores the list,
-the brown-power filter removes it,
+a click on another power colour removes it and a click on brown brings it back,
 a click opens the detail dialog,
 a `/card/182` deep link opens it too (from the card's own page, status 200),
 an address with no page of its own still opens the app from `404.html`,
@@ -635,6 +635,47 @@ It also checks the banner can still be answered,
 that a first visit still shows a card on the first screen,
 and that reopened from the footer at the end of the full list (with cards still loading) it is on screen.
 
+[filter-buttons.spec.ts](filter-buttons.spec.ts) is about the rows of buttons in the filter panel (power colours, foods, nests, beaks, promo packs).
+It makes the clicks of a player who has not seen the panel before and compares the list with the card data of the build under test:
+one click on yellow lists the birds with a yellow power and no others;
+yellow and the ground nest;
+pink,
+the platform nest and the wetland;
+teal and the wingspan slider.
+It clicks every button of the rows where a bird has one value (the first click keeps what was clicked,
+the next ones add and take away,
+the last one off shows everything,
+and the beaks with neither list the birds whose beak points neither way),
+walks a food through its three states,
+and switches a promo pack off and on with one click each.
+It checks what a row shows (a mark under what is picked, the rest faint, the packs marked from the start, and the mark still there in a forced-colours mode),
+the way back at the end of each filtering row and that it moves nothing,
+the keyboard (Tab to every button, Space and Enter, the focus after the way back),
+what a screen reader is told (a named group, each button's name, and "pressed" of the buttons that carry the mark and of a food that is excluded, so of none in a row that shows everything),
+and the address:
+what the clicks write,
+a reload,
+Back and Forward,
+and addresses as the site wrote them before the click changed,
+which must open the lists they opened then.
+It taps twice at the places two buttons had when the panel opened (on the phone with a touch) and expects both filters:
+the count chips stand above the rows on a phone,
+and the rows must not move when the first tap makes the list short.
+At widths from 320px to 599px it holds the chips to one height and every row button to its place under the full list, a short one and one without a bird.
+At 1280, 1000, 700 and 500px it takes the room under the promo packs' marks away and gives those pixels back to what had them before: the panel and every other control must stand where they stood.
+At 1280x800 it moves a mouse from a button of one row down to a button of another,
+10px at a time,
+and presses both (yellow and the ground nest, pink and the platform nest, fish and the ground nest):
+a row's tooltip takes the clicks where it lies,
+and must not lie over the buttons the mouse is on its way to.
+It also checks that the way back shows its own tooltip and never the row's beside it.
+The last group is a first visit with the cookie banner unanswered:
+at 1280x800,
+1000x800 and 390x844,
+and then at widths from 320px to 1400px,
+the middle of every button and of every way back must belong to it,
+and no way back may lie over the middle of another control.
+
 [fan-art-filter.spec.ts](fan-art-filter.spec.ts) is about the Fan Art Pack filter, which is hidden behind one flag (`FAN_ART_FILTER` in `src/app/store/fan-art-filter.ts`).
 The spec imports the flag and runs the tests of the state the build has; the tests of the other state are skipped.
 Hidden:
@@ -652,7 +693,10 @@ where the foot of the panel is a row that wraps,
 Reset stands at the right end of its line and takes a press at its middle,
 with nothing typed and with the "Bird display" field in the row,
 which keeps its 144px;
-Tab from the Expansions list goes to Reset (with the search text `images`, to the "Bird display" select and then to Reset);
+Tab from the Expansions list goes through the promo packs,
+which are buttons,
+to Reset (with the search text `images`, to the "Bird display" select and then to Reset),
+and stops at nothing else on the way;
 a link that asks for the filter opens as the same list as without it,
 and its address is put right where it stands,
 with no new entry in the history (the filter alone is the plain address for the test's visitor, who has every set);
@@ -672,7 +716,7 @@ every control of the panel's right-hand column and every slider handle takes a p
 at 1280x800,
 1000x800 and 390x844.
 Shown:
-the switch stands in the panel with the count 255 and is the Tab stop between the Expansions list and Reset,
+the switch stands in the panel with the count 255 and is the Tab stop between the promo packs and Reset,
 pressing it narrows the list to those birds and writes `fanart=on`,
 a reload keeps it and Reset clears it,
 and `fan art` typed is the filter under a chip that can be removed.
@@ -1033,7 +1077,11 @@ the three narrowest,
 a wide one,
 a tall one and a hummingbird's,
 the frame must have the height the rule gives for the bird,
-the picture must be whole and in its own shape,
+the picture must be whole and in its own shape (on the phone,
+whose screen has three device pixels to a CSS pixel,
+that is the plate's larger picture where it has one:
+the bird's box alone,
+in the box's shape),
 and the bird must stand in the middle with its margin,
 by where the picture lies in the frame and again by the pixels of a screenshot of the frame that are not white;
 nothing may scroll sideways and the credit must begin right under the frame.
@@ -1060,6 +1108,79 @@ on the page of the widest plate,
 where everything under the frame has moved the most,
 every line of the credit,
 its link and its button take a tap at their middle at the same three sizes.
+
+[plate-large.spec.ts](plate-large.spec.ts) is about the larger picture of the plate on a card's page (`src/assets/cards/birds-plates/large/<id>.webp`:
+the bird's box alone,
+with more pixels,
+for a screen with more device pixels than CSS pixels).
+It opens plates of each kind, picked from the build's own credits: with a larger picture from the scan, with one an upscaler enlarged, and without one.
+The pack has no plate that an upscaler enlarged,
+so the spec makes some up:
+it serves the build's file of credits with the mark `upscaled` on every plate whose scan is small enough for an upscaler and that has a larger picture of its scan's own pixels,
+which is all the page knows of an upscaler,
+and changes nothing else;
+once the pack has such a plate,
+nothing is made up.
+At 1,
+1.25,
+1.5,
+2 and 3 device pixels to a CSS pixel it reads which file the plate's `<img>` drew and how large that file is:
+the card's picture below one and a half,
+the larger picture from there on,
+asked for once,
+and on a phone not before the plate's place comes into view;
+a plate without a larger picture draws the card's on every screen.
+At 1280x800 with two device pixels to a CSS pixel,
+1000x800 with one and a half,
+1440x900 with three and 390x844 with three it reads the box of every element of the page with the larger picture drawn,
+has the page draw what it drew before there were larger pictures (the card's picture laid as the component lays it and nothing said of an upscaler,
+which is what the page draws on that screen once it is told that the larger picture did not arrive) and reads them again:
+every element must have the same box,
+and the bird's own box must be the same within a twentieth of a pixel;
+on the page of an upscaled plate the one difference is the credit's line "Upscaled for Wingsearch" and what stands under it in the credit.
+Both are read on one screen, because two screens with different device pixels also differ by where a browser puts a symbol of the card on its pixels.
+With the larger picture held back, nothing in the page may move when it arrives.
+With the request for the larger picture refused,
+as on a visit without a connection,
+the plate has to be drawn from the card's picture,
+with the bird where it stands with the larger one and no word of an upscaler.
+On paper:
+every page that is printed whole and has a plate is printed three times each from a window with one device pixel and from one with two,
+in a test of its own for each card,
+and [pdf-pictures.mjs](pdf-pictures.mjs) reads from each printed file which pictures it draws and where on its sheets,
+and where its links lie.
+From one device pixel the plate has to be the card's picture,
+in its own shape,
+with no larger picture asked for;
+from two it has to be the larger picture,
+where the plate has one;
+and the bird has to be on the same place of the same sheet in all six prints,
+to a point.
+The plate has to be whole on one sheet with its credit under it:
+its picture drawn once (a picture across the end of a sheet is drawn on both sheets),
+its frame,
+which is worked out from where the picture lies,
+inside its sheet,
+and the credit's link to the scan's page under the frame on the same sheet.
+The plate with its credit has to say that no sheet ends in it, and under `print` no room may be held under the credit.
+The reader reads the PDFs a browser writes and refuses a file it cannot read.
+A screen that changes under an open page:
+a page opened with one device pixel is given two,
+one and two again,
+through the browser's debugging interface,
+and each time the plate has to be one picture,
+the larger one from two device pixels and the card's at one,
+with the bird where it was to a twentieth of a pixel.
+That interface alone tells no media query list of the change, so the test makes the window a pixel narrower and wide again after it; a real zoom and a second monitor were not tried.
+With three device pixels to a CSS pixel the list,
+the card on its page,
+the pack's note,
+the list of credits and the daily puzzle must ask for the card's pictures only,
+and the list of credits must say "Upscaled for Wingsearch" in exactly the rows of the upscaled plates.
+On a first visit, with the cookie question unanswered, that line and every other line of such a credit take a tap at their middle at 1280x800, 1000x800 and 390x844.
+The room the page holds for a credit must be enough for every credit with that line, in English and for the tallest ones in each other language, in both widths of the plate's column.
+And `ngsw.json` must name no larger picture in a list, the data group of the plates must have room for both files of every plate, and `index.html` and a card's page must name none.
+The browsers with other device pixels are contexts the tests open themselves, which refuse every request that leaves the site as the fixture does.
 
 [typo-search.spec.ts](typo-search.spec.ts) checks the note above the cards when a misspelt name is guessed.
 [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:

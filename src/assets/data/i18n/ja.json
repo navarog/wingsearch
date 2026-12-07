@@ -2143,6 +2143,9 @@
     "The original": {
       "Translated": null
     },
+    "Upscaled for Wingsearch": {
+      "Translated": null
+    },
     "Created with \ud83d\udda4 by {name}": {
       "Translated": null
     },
@@ -2401,79 +2404,10 @@
     "Toggle birds with a specific power color": {
       "Translated": null
     },
-    "Toggle brown power": {
-      "Translated": null
-    },
-    "Toggle pink power": {
-      "Translated": null
-    },
-    "Toggle white power": {
-      "Translated": null
-    },
-    "Toggle teal power": {
-      "Translated": null
-    },
-    "Toggle yellow power": {
-      "Translated": null
-    },
     "Toggle birds with a specific food cost": {
       "Translated": null
     },
-    "Toggle invertebrate": {
-      "Translated": null
-    },
-    "Toggle seed": {
-      "Translated": null
-    },
-    "Toggle fruit": {
-      "Translated": null
-    },
-    "Toggle fish": {
-      "Translated": null
-    },
-    "Toggle rodent": {
-      "Translated": null
-    },
-    "Toggle nectar": {
-      "Translated": null
-    },
-    "Toggle wild (food)": {
-      "Translated": null
-    },
-    "wild (food)": {
-      "Translated": null
-    },
-    "Toggle no-food": {
-      "Translated": null
-    },
-    "no-food": {
-      "Translated": null
-    },
     "Toggle birds with a specific nest type": {
-      "Translated": null
-    },
-    "Toggle bowl": {
-      "Translated": null
-    },
-    "Toggle cavity": {
-      "Translated": null
-    },
-    "Toggle ground": {
-      "Translated": null
-    },
-    "Toggle platform": {
-      "Translated": null
-    },
-    "Toggle wild": {
-      "Translated": null
-    },
-    "wild": {
-      "Translated": null
-    },
-    "Toggle none": {
-      "Translated": null
-    },
-    "none": {
       "Translated": null
     },
     "egg": {
@@ -2515,18 +2449,6 @@
     "Toggle birds with a specific beak type": {
       "Translated": null
     },
-    "Toggle left": {
-      "Translated": null
-    },
-    "left": {
-      "Translated": null
-    },
-    "Toggle right": {
-      "Translated": null
-    },
-    "right": {
-      "Translated": null
-    },
     "More about language support": {
       "Translated": null
     },
@@ -2534,15 +2456,6 @@
       "Translated": null
     },
     "Expansions": {
-      "Translated": null
-    },
-    "Toggle {pack}": {
-      "Translated": null
-    },
-    "{pack} promo pack": {
-      "Translated": null
-    },
-    "Birds of Canada": {
       "Translated": null
     },
     "Bird display": {
@@ -2665,10 +2578,16 @@
     "mango": {
       "Translated": null
     },
+    "no-food": {
+      "Translated": null
+    },
     "photographer": {
       "Translated": null
     },
     "topaz": {
+      "Translated": null
+    },
+    "wild": {
       "Translated": null
     }
   },

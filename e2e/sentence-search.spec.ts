@@ -472,19 +472,20 @@ test.describe('a sentence and the address', () => {
     const sentence = await shown(page)
 
     await openFilters(page)
-    await page.getByRole('img', { name: 'Toggle bowl', exact: true }).click()
-    await expect.poll(() => address(page)).toBe(`${FIND}&nest=cavity,ground,platform,wild,none`)
-    await expect(tiles(page)).toHaveCount(16)
+    // The first click in the nests' row keeps the nest that was clicked: the wild nest, which Barn Swallow has.
+    await page.getByRole('button', { name: 'wild nest', exact: true }).click()
+    await expect.poll(() => address(page)).toBe(`${FIND}&nest=wild`)
+    await expect(tiles(page)).toHaveCount(2)
     const narrowed = await shown(page)
     expect(narrowed.chips).toEqual(sentence.chips)
 
     // A card over the list, closed with Back: the list and the chips are as they were.
     await birdTile(page, 'Barn Swallow').locator('mat-card').click()
     await expect(page.getByRole('dialog')).toHaveCount(1)
-    await expect.poll(() => address(page)).toMatch(new RegExp(`^card/\\d+\\${FIND}&nest=cavity,ground,platform,wild,none$`))
+    await expect.poll(() => address(page)).toMatch(new RegExp(`^card/\\d+\\${FIND}&nest=wild$`))
     await page.goBack()
     await expect(page.getByRole('dialog')).toHaveCount(0)
-    await expect.poll(() => address(page)).toBe(`${FIND}&nest=cavity,ground,platform,wild,none`)
+    await expect.poll(() => address(page)).toBe(`${FIND}&nest=wild`)
     expect(await shown(page)).toEqual(narrowed)
 
     await page.goBack()
@@ -502,8 +503,8 @@ test.describe('a sentence and the address', () => {
     await expect(searchBox(page)).toHaveValue(SENTENCE)
     expect(await shown(page)).toEqual(sentence)
     await page.goForward()
-    await expect.poll(() => address(page)).toBe(`${FIND}&nest=cavity,ground,platform,wild,none`)
-    await expect(tiles(page)).toHaveCount(16)
+    await expect.poll(() => address(page)).toBe(`${FIND}&nest=wild`)
+    await expect(tiles(page)).toHaveCount(2)
     expect(await shown(page)).toEqual(narrowed)
   })
 })
@@ -605,7 +606,7 @@ test.describe('a misspelt name and a sentence', () => {
 // search, and the address says the panel's filters and the sentence side by side.
 test.describe('a sentence beside filters of the panel', () => {
   const switchedOff = (page: Page, name: string) =>
-    page.getByRole('img', { name: `Toggle ${name}`, exact: true }).evaluate(image => !!image.closest('.inactive'))
+    page.getByRole('button', { name: `${name} nest`, exact: true }).evaluate(button => !!button.closest('.inactive'))
 
   test('a link with both shows the cards that fit both, and deleting the sentence gives the panel\'s own list back', async ({ page }) => {
     await page.goto('./?find=cheap%20birds%20that%20tuck&habitat=forest&nest=bowl')

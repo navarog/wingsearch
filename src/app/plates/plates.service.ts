@@ -74,6 +74,12 @@ export interface PlateCredit {
    * that did it (`scripts/plates/style/plate_style.py`) and in its order. None for most plates.
    */
   edited?: string[]
+  /**
+   * Where the plate has a larger picture for a card's page: `scan` where it is cut from the scan
+   * with more of the scan's pixels, `upscaled` where the scan had too few and an upscaler enlarged
+   * the cut. The credit says the second.
+   */
+  large?: 'scan' | 'upscaled'
 }
 
 export type PlateCredits = Record<string, PlateCredit>
@@ -83,6 +89,12 @@ export interface PlatePack {
   /** The cards that have a plate, by id. In the bundle, so asking costs no request. */
   cards: Record<string, unknown>
   picture: (id: number) => string
+  /**
+   * The larger picture of a card's plate, for the card's page on a screen with more device pixels
+   * than CSS pixels: the bird's box and nothing around it. Only a plate whose credit says it has
+   * one (`large`) has one. Nothing but the page's plate asks for it.
+   */
+  larger?: (id: number) => string
   /** `{ plates: { "<id>": PlateCredit } }` */
   credits: string
   /**
@@ -106,6 +118,7 @@ export const PLATE_PACK = new InjectionToken<PlatePack>('the plates the site has
   factory: () => ({
     cards: (ExtraAssets as Record<string, Record<string, unknown>>)[PLATES] ?? {},
     picture: id => `assets/cards/birds-${PLATES}/${id}.webp`,
+    larger: id => `assets/cards/birds-${PLATES}/large/${id}.webp`,
     credits: 'assets/data/plates.json',
     frames: PlateFrames.heights,
     boxes: 'assets/data/plate-boxes.json',
@@ -156,6 +169,13 @@ export const sceneWords = (credit: Pick<PlateCredit, 'scene'>, words: (text: str
 export const RIGHTS_NONE = phrase('The source states no rights in its record of the book.')
 export const RIGHTS_NOTICE = phrase('The source notes a copyright of {year} in its record of the book and says nothing else about rights.')
 export const ARTIST_DIED = phrase('{artist} died in {year}.')
+
+/**
+ * What the credit of a plate says where the larger picture of the plate was enlarged by an
+ * upscaler: a key of the `Other` translation sheet. Under the page's plate it is said where that
+ * picture is the one drawn, and in the credits list for every such plate.
+ */
+export const UPSCALED = 'Upscaled for Wingsearch'
 
 /** "John Gould · The Birds of Europe · 1837": names, titles and years, so the same in every language. */
 export const creditLine = (credit: PlateCredit): string =>

@@ -74,8 +74,11 @@ async function openPlate(page: Page, id: number) {
   await expect(page.getByRole('dialog').locator('.rail.links-pending')).toHaveCount(0)
   // On a phone the plate is the last part of the page and is put in when its place comes into view.
   await frameOf(page).evaluate(frame => frame.scrollIntoView({ block: 'center', behavior: 'instant' }))
+  // Which file: the card's picture, or on a screen with more device pixels the plate's larger
+  // picture, where it has one (plate-large.spec.ts holds which screen is given which).
   const picture = pagePlate(page).locator('img')
-  await expect.poll(() => picture.evaluate((img: HTMLImageElement) => img.naturalWidth).catch(() => 0)).toBe(PICTURE.width)
+  const there = (img: HTMLImageElement) => img.complete && img.naturalWidth > 0
+  await expect.poll(() => picture.evaluate(there).catch(() => false)).toBe(true)
   await picture.evaluate((img: HTMLImageElement) => img.decode())
   await page.evaluate(() => document.fonts.ready)
   // A page that has just been opened grows to its size for a moment (the dialog's own opening);
@@ -106,6 +109,8 @@ const lie = (page: Page) => pagePlate(page).evaluate(plate => {
     },
     picture: box(img),
     natural: [img.naturalWidth, img.naturalHeight],
+    // The plate's larger picture, which a screen with more device pixels is given, is the bird's box alone.
+    alone: /\/large\/\d+\.webp$/.test(img.currentSrc),
     cut: getComputedStyle(frame).overflow,
     place: box(plate),
     caption: box(plate.querySelector('figcaption')),
@@ -117,6 +122,15 @@ const lie = (page: Page) => pagePlate(page).evaluate(plate => {
 
 /** The room around the bird's box in the frame: at its two sides, and above and below it. */
 function around(at: Awaited<ReturnType<typeof lie>>, [left, top, width, height]: number[]) {
+  // The larger picture holds the box and nothing around it: where the picture lies is where the bird is.
+  if (at.alone) {
+    return {
+      left: at.picture.left - at.inner.left,
+      right: at.inner.left + at.inner.width - (at.picture.left + at.picture.width),
+      top: at.picture.top - at.inner.top,
+      bottom: at.inner.top + at.inner.height - (at.picture.top + at.picture.height),
+    }
+  }
   const pixel = at.picture.width / PICTURE.width
   return {
     left: at.picture.left + left * pixel - at.inner.left,
@@ -223,9 +237,17 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         expect(at.inner.height / at.inner.width).toBeLessThanOrEqual(PICTURE.height / PICTURE.width + 0.005)
         expect(at.cut, `${said}: the frame cuts the picture`).toBe('hidden')
 
-        // The picture is whole and in its own shape, only larger than the frame.
-        expect(at.natural).toEqual([PICTURE.width, PICTURE.height])
-        expect(at.picture.height / at.picture.width, `${said}: the picture's shape`).toBeCloseTo(PICTURE.height / PICTURE.width, 3)
+        // The picture is whole and in its own shape, only larger than the frame. On a screen with
+        // more device pixels it is the plate's larger picture, which is the bird's box alone, in
+        // the box's shape and with more pixels than the box has in the card's picture.
+        if (at.alone) {
+          expect(at.natural[0] / at.natural[1], `${said}: the larger picture's shape`).toBeCloseTo(plate.box[2] / plate.box[3], 1)
+          expect(at.natural[0], `${said}: the larger picture's pixels`).toBeGreaterThan(plate.box[2])
+          expect(at.picture.height / at.picture.width, `${said}: the picture's shape`).toBeCloseTo(plate.box[3] / plate.box[2], 2)
+        } else {
+          expect(at.natural).toEqual([PICTURE.width, PICTURE.height])
+          expect(at.picture.height / at.picture.width, `${said}: the picture's shape`).toBeCloseTo(PICTURE.height / PICTURE.width, 3)
+        }
 
         // The bird: in the middle, with the margin on the two sides where it is nearest. On the
         // other two it has what the frame's height leaves: the height the bird takes with its
@@ -415,7 +437,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         // The picture, which on a phone and on a narrow window waits until its place is in view.
         await frameOf(page).evaluate(frame => frame.scrollIntoView({ block: 'center', behavior: 'instant' }))
         const picture = pagePlate(page).locator('img')
-        await expect.poll(() => picture.evaluate((img: HTMLImageElement) => img.naturalWidth).catch(() => 0)).toBe(PICTURE.width)
+        const there = (img: HTMLImageElement) => img.complete && img.naturalWidth > 0
+        await expect.poll(() => picture.evaluate(there).catch(() => false)).toBe(true)
         await picture.evaluate((img: HTMLImageElement) => img.decode())
         await twoFrames()
         expect(await parts(), `${said}: the page once the picture is drawn`).toEqual(before)

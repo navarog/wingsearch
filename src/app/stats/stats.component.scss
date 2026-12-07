@@ -15,7 +15,7 @@
     height: auto;
     // The three counts and the habitat column together need 389px on one line, which is more than a
     // 400px phone leaves inside the panel, so the habitats drop to a line of their own instead of
-    // running off the right edge.
+    // running off the right edge. (They are on that line always: see `.habitat-container.mobile`.)
     flex-wrap: wrap;
     row-gap: 8px;
 
@@ -64,6 +64,13 @@
     flex-direction: row;
     // Same reason as `.stats-container.mobile`: the `calc(100% - 16px)` above is the header's height.
     height: auto;
+    // Always a line of their own, under the three counts. Left to the wrap, the habitats joined the
+    // counts' line whenever the numbers were short enough to fit (from "707" to "40", say), so the
+    // block was two lines or one with the list, and every filter button under it stood 33px higher
+    // after the tap that made the list short: the next tap, aimed at where a button was, set the
+    // eggs slider or a food. `center` is where the wrap put them.
+    flex-basis: 100%;
+    justify-content: center;
 }
 
 // Switched off, or left out because the birds are (`ignore`): the picture is drawn at half strength,

@@ -119,7 +119,8 @@ mat-panel-title {
 .fan-art-wrapper {
     display: flex;
     justify-content: flex-end;
-    margin: 10px 0 8px;
+    // 2px and not 10px: the other 8px are under the promo packs, for their marks (`.packs` in filter-rows.scss).
+    margin: 2px 0 8px;
 }
 
 // The rulings toggle's look, for the same reason: no artwork exists for the pack. A label rather than
@@ -330,14 +331,6 @@ mat-select-trigger {
     margin-top: 10px;
 }
 
-.description {
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
-    color: #666666;
-    font-size: larger;
-    white-space: break-spaces;
-    max-width: 60px;
-}
-
 .inactive {
   opacity: 0.5;
 }
@@ -351,25 +344,6 @@ mat-select-trigger {
     mat-icon {
         color: $switched-off-symbol;
     }
-}
-
-.exclude {
-  position: relative;
-}
-
-.exclude::before {
-  content: "";
-  display: block;
-  position: absolute;
-  left: calc(8px + min(50%, 15px));
-  top: min(15px, 40%);
-  width: 141%;
-  max-width: 42px;
-  height: 4px;
-  background-color: red;
-  transform: translate(-50%, -50%) rotate(-45deg);
-  transform-origin: 50% 50%;
-  pointer-events: none;
 }
 
 ::ng-deep {

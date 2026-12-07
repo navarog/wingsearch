@@ -30,7 +30,8 @@
     "recut": "What was done to an edited plate, after `Edited for Wingsearch:`: the plate was cut to the card again, from a wider part of its scan or from another scan of the same plate",
     "frame removed": "What was done to an edited plate, after `Edited for Wingsearch:`: a line that was drawn round the picture was taken away",
     "background removed": "What was done to an edited plate, after `Edited for Wingsearch:`: what was painted or printed behind the bird was taken away; the bird and what it stands on stay",
-    "edges softened": "What was done to an edited plate, after `Edited for Wingsearch:`: where a branch, a rock or a piece of ground ended in a straight cut, it now fades out"
+    "edges softened": "What was done to an edited plate, after `Edited for Wingsearch:`: where a branch, a rock or a piece of ground ended in a straight cut, it now fades out",
+    "Upscaled for Wingsearch": "A line at the end of the credit under a plate on a card's page, and in that plate's row of the list of all credits, where the scan of the plate has too few pixels for the page and the larger picture the page draws on a phone was enlarged by an upscaler. `Wingsearch` is the site's name"
   },
   "retired": {
     "about": "Strings the site showed once and shows no more, each with why. add-strings.py takes the row of each out of the template and out of every language workbook, with whatever a translator wrote in it, and test/plates.test.mjs holds the language files to having none of them. A sentence that is reworded gets a new key, and its old key goes here: the old translations say what the site no longer says.",

@@ -1,0 +1,13 @@
+# What scripts/plates/upscale-plate.py needs: the cutter's three packages, in the versions
+# requirements.txt pins, and PyTorch for a CPU. Nothing else under scripts/plates needs PyTorch,
+# and no test and no build does. Install into an environment of its own with:
+#
+#     python3 -m pip install -r scripts/plates/requirements-upscale.txt
+#
+# The wheel is the CPU one of PyTorch's own index: the default wheel of the package index brings
+# several gigabytes of libraries for graphics cards, which the script does not use.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.5
+pillow==13.0.0
+scipy==1.18.1
+torch==2.15.0+cpu

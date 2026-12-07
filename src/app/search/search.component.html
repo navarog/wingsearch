@@ -69,178 +69,98 @@
       }
     </mat-autocomplete>
   </mat-form-field>
-  <div class="flex-mgt20 justify-content-unset" appTip="Toggle birds with a specific power color">
-    <span appAnalyticsEvent="Toggle power" eventLabel="brown" class="pointer shrink"
-      [ngClass]="{inactive: !query.colors.brown}" (click)="togglePower('brown')">
-      <picture>
-        <img class="power-image" src="assets/icons/png/brown.webp" aria-hidden="false"
-          appLabel="Toggle brown power" appAlt="brown power">
-      </picture>
+  <!-- The three rows of buttons below, and the beaks and the promo packs further down, are the same
+       kind of button: a span that the keyboard reaches and that tells a screen reader whether it is
+       pressed. A button is pressed when it carries the mark (a bar under it), and so is a food that
+       must not be there, which has the strike in place of the bar. What a click does differs by row:
+       - power colour, nest type and beak are rows a bird has exactly one value of. They start with
+         everything in the list, no mark and nothing pressed; the first click keeps only what was
+         clicked (store/filter-choice.ts);
+       - food has three states for each value (does not matter, must have, must not have);
+       - the promo packs are a player's own sets, each its own switch, and so each is pressed and
+         carries its mark from the start.
+       A row that filters shows a button at its end that takes its filter away.
+       A row's tooltip is on the row, which is as wide as its column, and not on its group of
+       buttons: a tooltip stands under the middle of what it is on and takes the clicks where it
+       lies, and under the middle of the buttons it lay over the buttons of the next row. The
+       button at a row's end has a tooltip of its own, and puts the row's away while the mouse is
+       on it, so that the two never show together. -->
+  <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific power color"
+    #powerTip="matTooltip">
+    <div class="choices" role="group" aria-label="Toggle birds with a specific power color">
+      @for (color of offeredPowers(); track color) {
+        <span appAnalyticsEvent="Toggle power" [eventLabel]="color" class="pointer shrink" role="button" tabindex="0"
+          [attr.aria-label]="color + ' power'" [attr.aria-pressed]="!!query.colors[color] && powerFilters()"
+          [ngClass]="{inactive: !query.colors[color], chosen: query.colors[color] && powerFilters()}"
+          (click)="togglePower(color)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
+          <picture>
+            <img class="power-image" src="assets/icons/png/{{color}}.webp" alt="">
+          </picture>
+        </span>
+      }
+    </div>
+    <span class="row-clear">
+      @if (powerFilters()) {
+        <button type="button" aria-label="Show all power colors" matTooltip="Show all power colors"
+          (mouseenter)="powerTip.hide(0)" (click)="clearRow('colors', $event)">
+          <mat-icon>close</mat-icon>
+        </button>
+      }
     </span>
-    <span appAnalyticsEvent="Toggle power" eventLabel="pink" class="pointer shrink"
-      [ngClass]="{inactive: !query.colors.pink}" (click)="togglePower('pink')">
-      <picture>
-        <img class="power-image" src="assets/icons/png/pink.webp" aria-hidden="false"
-          appLabel="Toggle pink power" appAlt="pink power">
-      </picture>
-    </span>
-    <span appAnalyticsEvent="Toggle power" eventLabel="white" class="pointer shrink"
-      [ngClass]="{inactive: !query.colors.white}" (click)="togglePower('white')">
-      <picture>
-        <img class="power-image" src="assets/icons/png/white.webp" aria-hidden="false"
-          appLabel="Toggle white power" appAlt="white power">
-      </picture>
-    </span>
-    @if (tealColorEnabled()) {
-      <span appAnalyticsEvent="Toggle power" eventLabel="teal" class="pointer shrink"
-        [ngClass]="{inactive: !query.colors.teal}" (click)="togglePower('teal')"
-        >
-        <picture>
-          <img class="power-image" src="assets/icons/png/teal.webp" aria-hidden="false"
-            appLabel="Toggle teal power" appAlt="teal power">
-        </picture>
-      </span>
-    }
-    @if (yellowColorEnabled()) {
-      <span appAnalyticsEvent="Toggle power" eventLabel="yellow" class="pointer shrink"
-        [ngClass]="{inactive: !query.colors.yellow}" (click)="togglePower('yellow')"
-        >
-        <picture>
-          <img class="power-image" src="assets/icons/png/yellow.webp" aria-hidden="false"
-            appLabel="Toggle yellow power" appAlt="yellow power">
-        </picture>
-      </span>
-    }
   </div>
-  <div class="flex-mgt20 justify-content-unset" appTip="Toggle birds with a specific food cost">
-    <span appAnalyticsEvent="Toggle food" eventLabel="invertebrate" class="pointer shrink"
-            [ngClass]="{
-              inactive: query.food.invertebrate === 0,
-              exclude: query.food.invertebrate === 2
-            }" (click)="toggleFood('invertebrate')">
-      <picture>
-        <img class="food-image" src="assets/icons/png/invertebrate.webp" aria-hidden="false"
-          appLabel="Toggle invertebrate" appAlt="invertebrate">
-      </picture>
-    </span>
-    <span appAnalyticsEvent="Toggle food" eventLabel="seed" class="pointer shrink"
-            [ngClass]="{
-              inactive: query.food.seed === 0,
-              exclude: query.food.seed === 2
-            }" (click)="toggleFood('seed')">
-      <picture>
-        <img class="food-image" src="assets/icons/png/seed.webp" aria-hidden="false" appLabel="Toggle seed"
-          appAlt="seed">
-      </picture>
-    </span>
-    <span appAnalyticsEvent="Toggle food" eventLabel="fruit" class="pointer shrink"
-            [ngClass]="{
-              inactive: query.food.fruit === 0,
-              exclude: query.food.fruit === 2
-            }" (click)="toggleFood('fruit')">
-      <picture>
-        <img class="food-image" src="assets/icons/png/fruit.webp" aria-hidden="false" appLabel="Toggle fruit"
-          appAlt="fruit">
-      </picture>
-    </span>
-    <span appAnalyticsEvent="Toggle food" eventLabel="fish" class="pointer shrink"
-            [ngClass]="{
-              inactive: query.food.fish === 0,
-              exclude: query.food.fish === 2
-            }" (click)="toggleFood('fish')">
-      <picture>
-        <img class="food-image" src="assets/icons/png/fish.webp" aria-hidden="false" appLabel="Toggle fish"
-          appAlt="fish">
-      </picture>
-    </span>
-    <span appAnalyticsEvent="Toggle food" eventLabel="rodent" class="pointer shrink"
-            [ngClass]="{
-              inactive: query.food.rodent === 0,
-              exclude: query.food.rodent === 2
-            }" (click)="toggleFood('rodent')">
-      <picture>
-        <img class="food-image" src="assets/icons/png/rodent.webp" aria-hidden="false" appLabel="Toggle rodent"
-          appAlt="rodent">
-      </picture>
-    </span>
-    @if (nectarEnabled()) {
-      <span appAnalyticsEvent="Toggle food" eventLabel="nectar" class="pointer shrink"
-            [ngClass]="{
-              inactive: query.food.nectar === 0,
-              exclude: query.food.nectar === 2
-            }" (click)="toggleFood('nectar')"
-        >
-        <picture>
-          <img class="food-image" src="assets/icons/png/nectar.webp" aria-hidden="false" appLabel="Toggle nectar"
-            appAlt="nectar">
-        </picture>
-      </span>
-    }
-    <span appAnalyticsEvent="Toggle food" eventLabel="wild" class="pointer shrink"
-            [ngClass]="{
-              inactive: query.food['wild (food)'] === 0,
-              exclude: query.food['wild (food)'] === 2
-            }" (click)="toggleFood('wild (food)')">
-      <picture>
-        <img class="food-image" src="assets/icons/png/wild.webp" aria-hidden="false"
-          appLabel="Toggle wild (food)" appAlt="wild (food)">
-      </picture>
-    </span>
-    <span appAnalyticsEvent="Toggle food" eventLabel="no-food" class="pointer shrink"
-            [ngClass]="{
-              inactive: query.food['no-food'] === 0,
-              exclude: query.food['no-food'] === 2
-            }" (click)="toggleFood('no-food')">
-      <picture>
-        <img class="food-image" src="assets/icons/png/no-food.webp" aria-hidden="false"
-          appLabel="Toggle no-food" appAlt="no-food">
-      </picture>
+  <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific food cost"
+    #foodTip="matTooltip">
+    <div class="choices" role="group" aria-label="Toggle birds with a specific food cost">
+      @for (button of offeredFoods(); track button.food) {
+        <span appAnalyticsEvent="Toggle food" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0"
+          [attr.aria-label]="query.food[button.food] === 2 ? button.food + ' excluded' : button.food"
+          [attr.aria-pressed]="query.food[button.food] !== 0"
+          [ngClass]="{
+            inactive: query.food[button.food] === 0,
+            chosen: query.food[button.food] === 1,
+            exclude: query.food[button.food] === 2
+          }" (click)="toggleFood(button.food)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
+          <picture>
+            <img class="food-image" src="assets/icons/png/{{button.icon}}.webp" alt="">
+          </picture>
+        </span>
+      }
+    </div>
+    <span class="row-clear">
+      @if (foodFilters()) {
+        <button type="button" aria-label="Show all foods" matTooltip="Show all foods"
+          (mouseenter)="foodTip.hide(0)" (click)="clearRow('food', $event)">
+          <mat-icon>close</mat-icon>
+        </button>
+      }
     </span>
   </div>
   <div class="row">
     <div class="flex-column">
-      <div class="flex-mgt20 justify-content-unset" appTip="Toggle birds with a specific nest type">
-        <span appAnalyticsEvent="Toggle nest" eventLabel="bowl" class="pointer shrink"
-          [ngClass]="{inactive: !query.nest.bowl}" (click)="toggleNest('bowl')">
-          <picture>
-            <img class="food-image" src="assets/icons/png/bowl.webp" aria-hidden="false"
-              appLabel="Toggle bowl" appAlt="bowl">
-          </picture>
-        </span>
-        <span appAnalyticsEvent="Toggle nest" eventLabel="cavity" class="pointer shrink"
-          [ngClass]="{inactive: !query.nest.cavity}" (click)="toggleNest('cavity')">
-          <picture>
-            <img class="food-image" src="assets/icons/png/cavity.webp" aria-hidden="false"
-              appLabel="Toggle cavity" appAlt="cavity">
-          </picture>
-        </span>
-        <span appAnalyticsEvent="Toggle nest" eventLabel="ground" class="pointer shrink"
-          [ngClass]="{inactive: !query.nest.ground}" (click)="toggleNest('ground')">
-          <picture>
-            <img class="food-image" src="assets/icons/png/ground.webp" aria-hidden="false"
-              appLabel="Toggle ground" appAlt="ground">
-          </picture>
-        </span>
-        <span appAnalyticsEvent="Toggle nest" eventLabel="platform" class="pointer shrink"
-          [ngClass]="{inactive: !query.nest.platform}" (click)="toggleNest('platform')">
-          <picture>
-            <img class="food-image" src="assets/icons/png/platform.webp" aria-hidden="false"
-              appLabel="Toggle platform" appAlt="platform">
-          </picture>
-        </span>
-        <span appAnalyticsEvent="Toggle nest" eventLabel="wild" class="pointer shrink"
-          [ngClass]="{inactive: !query.nest.wild}" (click)="toggleNest('wild')">
-          <picture>
-            <img class="food-image" src="assets/icons/png/star.webp" aria-hidden="false"
-              appLabel="Toggle wild" appAlt="wild">
-          </picture>
-        </span>
-        <span appAnalyticsEvent="Toggle nest" eventLabel="none" class="pointer shrink flex-center"
-          [ngClass]="{inactive: !query.nest.none}" (click)="toggleNest('none')">
-          <picture>
-            <img class="food-image" src="assets/icons/png/none.webp" aria-hidden="false"
-              appLabel="Toggle none" appAlt="none">
-          </picture>
+      <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific nest type"
+        #nestTip="matTooltip">
+        <div class="choices" role="group" aria-label="Toggle birds with a specific nest type">
+          @for (button of nestButtons; track button.nest) {
+            <span appAnalyticsEvent="Toggle nest" [eventLabel]="button.nest" class="pointer shrink" role="button" tabindex="0"
+              [attr.aria-label]="button.name" [attr.aria-pressed]="!!query.nest[button.nest] && nestFilters()"
+              [ngClass]="{
+                inactive: !query.nest[button.nest],
+                chosen: query.nest[button.nest] && nestFilters(),
+                'flex-center': button.nest === 'none'
+              }" (click)="toggleNest(button.nest)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
+              <picture>
+                <img class="food-image" src="assets/icons/png/{{button.icon}}.webp" alt="">
+              </picture>
+            </span>
+          }
+        </div>
+        <span class="row-clear">
+          @if (nestFilters()) {
+            <button type="button" aria-label="Show all nest types" matTooltip="Show all nest types"
+              (mouseenter)="nestTip.hide(0)" (click)="clearRow('nest', $event)">
+              <mat-icon>close</mat-icon>
+            </button>
+          }
         </span>
       </div>
       <div class="flex-mgt10">
@@ -306,22 +226,28 @@
           <mat-icon>gavel</mat-icon>
         </span>
       </div>
-      <div class="beak-wrapper">
-        <div class="flex-row" appTip="Toggle birds with a specific beak type">
-          <span appAnalyticsEvent="Toggle beak" eventLabel="left" class="pointer shrink"
-            [ngClass]="{inactive: !query.beak.left}" (click)="toggleBeak('left')">
-            <picture>
-              <img class="beak-image" src="assets/icons/png/beak_pointing_left.webp" aria-hidden="false"
-                appLabel="Toggle left" appAlt="left">
-            </picture>
-          </span>
-          <span appAnalyticsEvent="Toggle beak" eventLabel="right" class="pointer shrink"
-            [ngClass]="{inactive: !query.beak.right}" (click)="toggleBeak('right')">
-            <picture>
-              <img class="beak-image" src="assets/icons/png/beak_pointing_right.webp" aria-hidden="false"
-                appLabel="Toggle right" appAlt="right">
-            </picture>
-          </span>
+      <div class="beak-wrapper filter-row">
+        <!-- Before the beaks and not after them, because they stand at the panel's edge. -->
+        <span class="row-clear">
+          @if (beakFilters()) {
+            <button type="button" aria-label="Show all beak directions" matTooltip="Show all beak directions"
+              (click)="clearRow('beak', $event)">
+              <mat-icon>close</mat-icon>
+            </button>
+          }
+        </span>
+        <div class="flex-row choices" role="group" aria-label="Toggle birds with a specific beak type"
+          appTip="Toggle birds with a specific beak type">
+          @for (button of beakButtons; track button.beak) {
+            <span appAnalyticsEvent="Toggle beak" [eventLabel]="button.beak" class="pointer shrink" role="button" tabindex="0"
+              [attr.aria-label]="button.name" [attr.aria-pressed]="!!query.beak[button.beak] && beakFilters()"
+              [ngClass]="{inactive: !query.beak[button.beak], chosen: query.beak[button.beak] && beakFilters()}"
+              (click)="toggleBeak(button.beak)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
+              <picture>
+                <img class="beak-image" src="assets/icons/png/{{button.icon}}.webp" alt="">
+              </picture>
+            </span>
+          }
         </div>
       </div>
       <div class="language-wrapper">
@@ -378,55 +304,18 @@
           </mat-select>
         </mat-form-field>
       </div>
-      <div class="flex-mgt10 justify-content-unset">
-        <span appAnalyticsEvent="Toggle pack" eventLabel="promoAsia" class="pointer shrink"
-          [ngClass]="{inactive: !query.promoPack.promoAsia}" (click)="togglePack('promoAsia')">
-          <picture>
-            <img class="pack-image" src="assets/icons/png/expansion-indicators/promo_asia.webp" aria-hidden="false"
-              appLabel="Toggle {pack}" appAlt="{pack} promo pack" appTip="{pack} promo pack"
-              [fill]="{ pack: words('Additional Asian Avians') }">
-          </picture>
-        </span>
-        <span appAnalyticsEvent="Toggle pack" eventLabel="" class="pointer shrink"
-          [ngClass]="{inactive: !query.promoPack.promoUK}" (click)="togglePack('promoUK')">
-          <picture>
-            <img class="pack-image" src="assets/icons/png/expansion-indicators/promo_uk.webp" aria-hidden="false"
-              appLabel="Toggle {pack}" appAlt="{pack} promo pack" appTip="{pack} promo pack"
-              [fill]="{ pack: words('British Birds') }">
-          </picture>
-        </span>
-        <span appAnalyticsEvent="Toggle pack" eventLabel="" class="pointer shrink"
-          [ngClass]="{inactive: !query.promoPack.promoCA}" (click)="togglePack('promoCA')">
-          <picture>
-            <img class="pack-image" src="assets/icons/png/expansion-indicators/promo_ca.webp" aria-hidden="false"
-              appLabel="Toggle {pack}" appAlt="{pack} promo pack" appTip="{pack} promo pack"
-              [fill]="{ pack: words('Birds of Canada') }">
-          </picture>
-        </span>
-        <span appAnalyticsEvent="Toggle pack" eventLabel="" class="pointer shrink"
-          [ngClass]="{inactive: !query.promoPack.promoEurope}" (click)="togglePack('promoEurope')">
-          <picture>
-            <img class="pack-image" src="assets/icons/png/expansion-indicators/promo_europe.webp" aria-hidden="false"
-              appLabel="Toggle {pack}" appAlt="{pack} promo pack" appTip="{pack} promo pack"
-              [fill]="{ pack: words('Birds of Continental Europe') }">
-          </picture>
-        </span>
-        <span appAnalyticsEvent="Toggle pack" eventLabel="" class="pointer shrink"
-          [ngClass]="{inactive: !query.promoPack.promoNZ}" (click)="togglePack('promoNZ')">
-          <picture>
-            <img class="pack-image" src="assets/icons/png/expansion-indicators/promo_nz.webp" aria-hidden="false"
-              appLabel="Toggle {pack}" appAlt="{pack} promo pack" appTip="{pack} promo pack"
-              [fill]="{ pack: words('Birds of New Zealand') }">
-          </picture>
-        </span>
-        <span appAnalyticsEvent="Toggle pack" eventLabel="" class="pointer shrink"
-          [ngClass]="{inactive: !query.promoPack.promoUS}" (click)="togglePack('promoUS')">
-          <picture>
-            <img class="pack-image" src="assets/icons/png/expansion-indicators/promo_us.webp" aria-hidden="false"
-              appLabel="Toggle {pack}" appAlt="{pack} promo pack" appTip="{pack} promo pack"
-              [fill]="{ pack: words('Birds of U.S.A.') }">
-          </picture>
-        </span>
+      <div class="flex-mgt10 justify-content-unset packs" role="group" aria-label="Promo packs">
+        @for (button of packButtons; track button.pack) {
+          <span appAnalyticsEvent="Toggle pack" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0"
+            [attr.aria-label]="button.name + ' promo pack'" [attr.aria-pressed]="!!query.promoPack[button.pack]"
+            [ngClass]="{inactive: !query.promoPack[button.pack], chosen: query.promoPack[button.pack]}"
+            [matTooltip]="button.name + ' promo pack'"
+            (click)="togglePack(button.pack)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
+            <picture>
+              <img class="pack-image" src="assets/icons/png/expansion-indicators/{{button.icon}}.webp" alt="">
+            </picture>
+          </span>
+        }
       </div>
       <!-- Beside the sets because that is where a player looks for a product, but a filter rather
            than a set: it narrows the birds to the 255 the Fan Art Pack has a card for, so Reset
