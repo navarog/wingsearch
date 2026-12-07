@@ -427,10 +427,14 @@ test('what the list of all credits says about the edited plates is true of them'
     // The sentence speaks of the outline only where a background was taken away. The guide says the
     // rest: a plate whose edge only fades uses the bird's mask as well, to keep the fade off the bird.
     // It says so of no number of plates, because the number moves with every plate that is edited,
-    // and it is true of each such plate: its record pins the bird's mask.
+    // and it is true of each such plate: its record pins the bird's mask. The guide says that the
+    // folder's README says it too, and the README does.
     const guide = read('CLAUDE.md')
     assert.match(guide, /A plate whose perch or ground only fades uses the bird's mask as well, to keep the fade off the bird/)
     assert.doesNotMatch(guide, /\b(?:two|\d+) plates whose perch only fades\b/, 'CLAUDE.md counts the plates whose edge only fades')
+    assert.match(read('scripts/plates/README.md').replace(/\s+/g, ' '),
+        /A `fade` reads the bird's mask as well, also on a plate where nothing else is taken away/,
+        'scripts/plates/README.md does not say that a fade reads the bird\'s mask')
     for (const id of edited) {
         const edit = now.records[id].edit
         if (edit.ops.some(op => op.op === 'fade') && !edit.ops.some(op => op.op === 'remove-background'))
