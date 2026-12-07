@@ -29,7 +29,7 @@ export interface AppState {
     translatedContent: { [key: string]: { Translated: string } }
     parameters: { [key: string]: {Value: unknown} }
     assetPack: string
-    // The site's own language code ('en', 'de', 'dk', ...), for anything that has to pick a file or
+    // The site's own language code ('en', 'de', 'da', ...), for anything that has to pick a file or
     // a URL by language rather than read a translated string -- the species links in the card dialog.
     language: string
 }
@@ -119,6 +119,8 @@ export interface BirdCard {
     'Small Clutch Specialist': string | null
     'Endangered Species Protector': string | null
     CardType: CardType
+    /** In another language than English: the texts the language file has for this card (see `englishOnly`). */
+    translated?: string[]
 }
 
 export enum CardType {
@@ -255,7 +257,18 @@ export interface BonusCard {
     rulings: Ruling[]
     additionalRulings: Ruling[]
     CardType: CardType
+    /** In another language than English: the texts the language file has for this card (see `englishOnly`). */
+    translated?: string[]
 }
+
+/**
+ * Whether the site has a card's text (`'Common name'`, `'Power text'`, ...) in English only. A language
+ * file holds some of a card's texts and not others, and a text it lacks is shown in English; the
+ * element that shows it says so (`appEnglish`). On the English site this is true of every text, and
+ * nothing is marked there.
+ */
+export const englishOnly = (card: { translated?: string[] }, text: string): boolean =>
+    !card?.translated?.includes(text)
 
 export function isBonusCard(object: any): object is BonusCard {
     return object?.CardType === CardType.Bonus

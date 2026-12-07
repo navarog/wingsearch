@@ -127,6 +127,11 @@ export class RulingNoteComponent implements OnChanges, OnDestroy {
     return this.translate.transform(text)
   }
 
+  /** Whether such a text is shown in English inside another language: the element that shows it says so. */
+  english(text: string): boolean {
+    return this.translate.inEnglish(text)
+  }
+
   press() {
     if (this.open() && this.pinned) {
       this.hide()

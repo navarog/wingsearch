@@ -3,6 +3,7 @@ import { Injectable, inject } from '@angular/core'
 import { Store } from '@ngrx/store'
 import { Observable, of } from 'rxjs'
 import { catchError, distinctUntilChanged, map, shareReplay, switchMap } from 'rxjs/operators'
+import { phrase } from '../phrase'
 import { AppState } from '../store/app.interfaces'
 
 /**
@@ -24,14 +25,14 @@ export interface SpeciesEntry {
 export type SpeciesFile = Record<string, SpeciesEntry>
 
 export interface SpeciesLink {
+  /** The link's text: a site's name, the same in every language, unless `words` says otherwise. */
   label: string
+  /** Whether the text is one of the translators' sheet, which the template then asks the lookup for. */
+  words?: boolean
   href: string
   /** The language of the page, when it is not the site's own */
   hreflang?: string
 }
-
-// The site's language codes are not all Wikipedia's.
-const WIKIPEDIA_EDITION: Record<string, string> = { dk: 'da', jp: 'ja' }
 
 const wikipedia = (edition: string, title: string): string =>
   `https://${edition}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`
@@ -46,10 +47,10 @@ export function speciesLinks(entry: SpeciesEntry | undefined, language: string):
   if (entry.a)
     links.push({ label: 'All About Birds', href: `https://www.allaboutbirds.org/guide/${encodeURIComponent(entry.a)}` })
   if (entry.w)
-    links.push({ label: 'Wikipedia', href: wikipedia(WIKIPEDIA_EDITION[language] || language, entry.w) })
+    links.push({ label: 'Wikipedia', href: wikipedia(language, entry.w) })
   else if (entry.en)
     links.push({
-      label: language === 'en' ? 'Wikipedia' : 'Wikipedia (English)',
+      ...(language === 'en' ? { label: 'Wikipedia' } : { label: phrase('Wikipedia (English)'), words: true }),
       href: wikipedia('en', entry.en),
       hreflang: language === 'en' ? undefined : 'en',
     })

@@ -1,7 +1,8 @@
 import { Component, EventEmitter, Output, inject } from '@angular/core'
 import { AnalyticsService } from '../analytics.service'
 import { COUNT_WORDS, CountService, countLine } from '../count.service'
-import { TranslatePipe } from '../translate.pipe'
+import { DEFAULT_LANGUAGE } from '../store/languages'
+import { TranslatePipe, phrase } from '../translate.pipe'
 
 @Component({
   standalone: false,
@@ -29,7 +30,12 @@ export class ConsentComponent {
 
   /** What is asked. With visits counted without cookies, only Google Analytics is left to ask about. */
   heading(): string {
-    return this.t(this.count.countsVisits ? COUNT_WORDS.heading : 'May we count your visit?')
+    return this.t(this.headingWords)
+  }
+
+  /** The heading's row: the question about Google Analytics alone while visits are counted without cookies. */
+  get headingWords(): string {
+    return this.count.countsVisits ? COUNT_WORDS.heading : phrase('May we count your visit?')
   }
 
   /** Visits are counted without cookies: the question has its line about that, and is wider for it. */
@@ -40,6 +46,21 @@ export class ConsentComponent {
   /** What is counted whatever the answer, or nothing where nothing is. */
   counted(): string {
     return countLine(this.count, text => this.t(text))
+  }
+
+  /** Whether that line is English inside another language: each of its sentences came out as the English one. */
+  countedInEnglish(): boolean {
+    return this.elsewhere() && this.counted() === countLine(this.count, text => text)
+  }
+
+  /** Whether a text of the question is shown in English inside another language. */
+  english(text: string): boolean {
+    return this.elsewhere() && this.translate.inEnglish(text)
+  }
+
+  // A lookup that stands in for the site's in a spec may have `transform()` alone.
+  private elsewhere(): boolean {
+    return (this.translate.language?.() ?? DEFAULT_LANGUAGE) !== DEFAULT_LANGUAGE
   }
 
   // A method rather than the pure `translate` pipe, which would not re-run when the language

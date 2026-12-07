@@ -41,8 +41,7 @@ test('there is one mapping entry per card, keyed by its scientific name', () => 
 })
 
 test('the app ships a file for every language the site offers, and no other', () => {
-  const offered = read('src/app/search/search.component.ts').match(/supportedLanguages = \[([\s\S]*?)\]/)[1]
-  const codes = [...offered.matchAll(/value: '(\w+)'/g)].map(m => m[1]).sort()
+  const codes = json('i18n/languages.json').map(language => language.code).sort()
   assert.deepEqual(Object.keys(files).sort(), codes)
 })
 

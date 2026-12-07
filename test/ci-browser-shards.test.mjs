@@ -260,11 +260,16 @@ test('the check on the shards finds what it is there for', () => {
   const dividedBy = total => [argument, `${SHARD}/${total}`]
   const written = !argument.endsWith(TOTAL)
 
-  // A shard left out, in the middle and at the start of the list; one shard; a number past the end.
+  // A shard left out: near the start of the list, at its start, and the last but one, which in
+  // a list of ten or more is a number of two figures; one shard; a number past the end; a
+  // number twice in the place of its neighbour; two numbers the other way round.
   one(...listed(shards.filter((_, i) => i !== 1)), /with none left out/)
   one(...listed(shards.slice(1)), /with none left out/)
+  one(...listed(shards.filter((_, i) => i !== count - 2)), /with none left out/)
   one(...listed([1]), /with none left out/)
   one(...listed([...shards, count + 2]), /with none left out/)
+  one(...listed(shards.map((shard, i) => (i === count - 2 ? shards[count - 1] : shard))), /with none left out/)
+  one(...listed(shards.map((shard, i) => (i === 0 ? shards[1] : i === 1 ? shards[0] : shard))), /with none left out/)
   // One shard fewer and one more are whole lists again. Where GitHub counts the jobs the command
   // divides by the new length and nothing is wrong; a number written out is now the wrong number.
   for (const list of [shards.slice(0, -1), [...shards, count + 1]]) {

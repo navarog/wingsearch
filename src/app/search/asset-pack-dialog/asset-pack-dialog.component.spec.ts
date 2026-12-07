@@ -8,6 +8,7 @@ import { initialState } from '../../store/app.reducer'
 import { AppState, BirdCard } from '../../store/app.interfaces'
 import { addLocalPack } from '../../store/local-packs'
 import { TranslatePipe } from '../../translate.pipe'
+import { WORDS } from '../../words.directive'
 import ExtraAssets from '../../../assets/data/extra-assets.json'
 import PlatesFile from '../../../assets/data/plates.json'
 
@@ -26,12 +27,12 @@ describe('AssetPackDialogComponent', () => {
   const open = (assetPack: DialogData['assetPack'], app: Partial<AppState> = {}) => {
     dialog = jasmine.createSpyObj('MatDialog', ['open'])
     TestBed.configureTestingModule({
-      declarations: [AssetPackDialogComponent, TranslatePipe],
+      declarations: [AssetPackDialogComponent, ...WORDS],
       providers: [
         provideMockStore({ initialState: { app: { ...initialState, ...app } } }),
         { provide: MatDialog, useValue: dialog },
         { provide: MAT_DIALOG_DATA, useValue: { assetPack } },
-        // The dialog injects the pipe as a service, to put the numbers into a translated sentence.
+        // The lookup the dialog's texts go through.
         TranslatePipe,
       ],
       // The dialog's Material parts are not what is under test here.

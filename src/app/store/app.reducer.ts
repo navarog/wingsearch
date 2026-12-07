@@ -618,7 +618,8 @@ const reducer = createReducer(
                 (translated[key] && String(translated[key]).trim() ? { ...acc, [key]: String(translated[key]).trim() } : acc), {})
 
             const bonuses = bonusKeys.reduce((acc, key) => ({...acc, [key]: translated[key]}), {})
-            return { ...englishBird, ...mergeContent, ...bonuses }
+            // `translated` names the texts the language has: the others are shown in English, and say so.
+            return { ...englishBird, ...mergeContent, ...bonuses, translated: Object.keys(mergeContent) }
         }
 
         const translateBonuses = (card: BonusCard) => {
@@ -634,7 +635,7 @@ const reducer = createReducer(
             const mergeContent = translatedKeys.reduce((acc, key) =>
                 (translated[key] && String(translated[key]).trim() ? { ...acc, [key]: String(translated[key]).trim() } : acc), {})
 
-            return { ...englishBonus, ...mergeContent }
+            return { ...englishBonus, ...mergeContent, translated: Object.keys(mergeContent) }
         }
 
         const sortCardsByKey = (key: string, automaLast = false) => {

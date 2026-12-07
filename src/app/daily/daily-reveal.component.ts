@@ -1,13 +1,15 @@
 import { NgComponentOutlet } from '@angular/common'
 import { ChangeDetectionStrategy, Component, ElementRef, computed, input, output, viewChild } from '@angular/core'
 import { BirdCardComponent } from '../bird-card/bird-card.component'
-import { BirdCard } from '../store/app.interfaces'
+import { BirdCard, englishOnly } from '../store/app.interfaces'
+import { WordsModule } from '../words.directive'
 import { ClueRow, GUESS_LIMIT } from './daily-clues'
 import { Result } from './daily-progress'
+import { hintWords } from './daily-share'
 import { DailyTileComponent } from './daily-tile.component'
 import { Tile } from './daily-tiles'
 import { useWords } from './daily-translate'
-import { WORDS } from './daily-words'
+import { WORDS, endWords } from './daily-words'
 
 /**
  * The day's bird, once the game is over: its card, its name, the card's own flavour text, the
@@ -22,7 +24,7 @@ import { WORDS } from './daily-words'
  */
 @Component({
   selector: 'app-daily-reveal',
-  imports: [NgComponentOutlet, DailyTileComponent],
+  imports: [NgComponentOutlet, DailyTileComponent, WordsModule],
   templateUrl: './daily-reveal.component.html',
   styleUrls: ['./daily-reveal.component.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -43,6 +45,8 @@ export class DailyRevealComponent {
   readonly arriving = input(false)
   /** What the share button did, in a sentence, and the text itself where it could not be copied. */
   readonly shareNote = input('')
+  /** Whether that sentence is English shown in another language. */
+  readonly shareNoteEnglish = input(false)
   readonly shareFallback = input('')
 
   readonly share = output<void>()
@@ -53,17 +57,26 @@ export class DailyRevealComponent {
   readonly w = useWords()
   readonly words = WORDS
   readonly clues = Object.keys(WORDS.clue)
+  readonly englishOnly = englishOnly
 
   readonly cardPart = BirdCardComponent
 
   private readonly heading = viewChild<ElementRef<HTMLElement>>('heading')
   private readonly card = viewChild.required<ElementRef<HTMLElement>>('card')
 
+  /** The title's sentence, by which the heading says whether it is English shown in another language. */
+  readonly titleWords = computed(() => endWords(this.result()))
   readonly title = computed(() => {
     const result = this.result()
     return result === 'won' ? this.w(WORDS.solvedIn, { n: this.rows().length })
       : this.w(result === 'lost' ? WORDS.outOfGuesses : WORDS.gaveUp)
   })
+  /**
+   * Whether the box that shows the text to share holds English in another language: its name, and
+   * the text's one line of words where a hint was shown. The rest of the text is the puzzle's name,
+   * figures, squares and an address.
+   */
+  readonly shareTextEnglish = computed(() => this.w.english(WORDS.shareText, ...hintWords(this.hints())))
   readonly score = computed(() => `${this.result() === 'won' ? this.rows().length : 'X'}/${GUESS_LIMIT}`)
   readonly next = computed(() => ({ h: Math.floor(this.minutesLeft() / 60), m: this.minutesLeft() % 60 }))
   /** The card's own flavour text, in the site's language where the card data has it. */

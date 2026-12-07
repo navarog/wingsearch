@@ -5,34 +5,34 @@
          now (`.rulings-wrapper`), which had room. -->
     <span appAnalyticsEvent="Toggle bonuses" class="stats-entry" [ngClass]="{inactive: !statsControls.bonuses}"
       (click)="toggleCards('bonuses', $event)"
-      matTooltip="{{statsControls.bonuses ? 'Filter out' : 'Count in'}} all bonuses">
+      [appTip]="statsControls.bonuses ? 'Filter out all bonuses' : 'Count in all bonuses'">
       {{stats.bonusCards}}
       <picture>
-        <img src="assets/cards/backgrounds/bonus-background.webp" alt="bonus cards">
+        <img src="assets/cards/backgrounds/bonus-background.webp" appAlt="bonus cards">
       </picture>
     </span>
     <span appAnalyticsEvent="Toggle hummingbirds" class="stats-entry" [ngClass]="{inactive: !statsControls.hummingbirds}"
       (click)="toggleCards('hummingbirds', $event)"
-      matTooltip="{{statsControls.hummingbirds ? 'Filter out' : 'Count in'}} all hummingbirds">
+      [appTip]="statsControls.hummingbirds ? 'Filter out all hummingbirds' : 'Count in all hummingbirds'">
       {{stats.hummingbirdCards}}
       <picture>
         <!-- The card back, matching the bonus entry above. Before the WebP-only change this
              was a `<picture>` whose webp `<source>` was this file and whose `<img>` fallback
              was `icons/png/hummingbird`; flattening it kept the fallback, so it silently
              swapped the artwork every real browser had been showing. -->
-        <img src="assets/cards/backgrounds/hummingbird-background.webp" alt="hummingbirds">
+        <img src="assets/cards/backgrounds/hummingbird-background.webp" appAlt="hummingbirds">
       </picture>
     </span>
     <span appAnalyticsEvent="Toggle birds" class="stats-entry" [ngClass]="{inactive: !statsControls.birds}"
       (click)="toggleCards('birds', $event)"
-      matTooltip="{{statsControls.birds ? 'Filter out' : 'Count in'}} all birds">
+      [appTip]="statsControls.birds ? 'Filter out all birds' : 'Count in all birds'">
       {{stats.birdCards}}
       <picture>
-        <img src="assets/icons/png/bird.webp" alt="birds">
+        <img src="assets/icons/png/bird.webp" appAlt="birds">
       </picture>
     </span>
     <div class="habitat-container" [ngClass]="{mobile: mobile}"
-      matTooltip="Filter birds that can live in a specific habitat">
+      appTip="Filter birds that can live in a specific habitat">
       <span appAnalyticsEvent="Toggle habitat" eventLabel="forest" class="stats-entry"
             [ngClass]="{
               inactive: statsControls.habitat.forest === 0,
@@ -41,7 +41,7 @@
             }" (click)="toggleHabitat('forest', $event)">
         {{stats.habitat.forest}}
         <picture>
-          <img src="assets/icons/png/forest.webp" alt="forest birds">
+          <img src="assets/icons/png/forest.webp" appAlt="forest birds">
         </picture>
       </span>
       <span appAnalyticsEvent="Toggle habitat" eventLabel="grassland" class="stats-entry"
@@ -52,7 +52,7 @@
             }" (click)="toggleHabitat('grassland', $event)">
         {{stats.habitat.grassland}}
         <picture>
-          <img src="assets/icons/png/grassland.webp" alt="grassland birds">
+          <img src="assets/icons/png/grassland.webp" appAlt="grassland birds">
         </picture>
       </span>
       <span appAnalyticsEvent="Toggle habitat" eventLabel="wetland" class="stats-entry"
@@ -63,7 +63,7 @@
             }" (click)="toggleHabitat('wetland', $event)">
         {{stats.habitat.wetland}}
         <picture>
-          <img src="assets/icons/png/wetland.webp" alt="wetland birds">
+          <img src="assets/icons/png/wetland.webp" appAlt="wetland birds">
         </picture>
       </span>
     </div>

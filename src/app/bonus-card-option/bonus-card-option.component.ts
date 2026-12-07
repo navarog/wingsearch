@@ -1,5 +1,5 @@
 import { Component, Input } from '@angular/core'
-import { BonusCard } from '../store/app.interfaces'
+import { BonusCard, englishOnly } from '../store/app.interfaces'
 
 @Component({
   standalone: false,
@@ -11,6 +11,9 @@ export class BonusCardOptionComponent {
 
   @Input()
   card: BonusCard
+
+  /** Whether a text of the card is the English one, because the language's file has none for it. */
+  readonly englishOnly = englishOnly
 
   constructor() { }
 

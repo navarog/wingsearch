@@ -13,6 +13,7 @@ import { IconizePipe } from '../../iconize.pipe'
 import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
 import { TranslatePipe } from '../../translate.pipe'
+import { WORDS } from '../../words.directive'
 import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
 import { PART_SHEET_LOADER } from '../../bird-side/bird-side.service'
 import { fakeCommunityArt } from '../../fan-art/community-art.fake'
@@ -70,6 +71,7 @@ describe('BirdCardDetailComponent', () => {
     TestBed.configureTestingModule({
       declarations: [
         BirdCardDetailComponent, FanArtComponent, PackBeakComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe, ...drawn,
+        ...WORDS,
       ],
       providers: [
         provideMockStore({ initialState: { app: {
@@ -79,7 +81,7 @@ describe('BirdCardDetailComponent', () => {
         provideHttpClientTesting(),
         { provide: MAT_DIALOG_DATA, useValue: data },
         { provide: MatDialogRef, useValue: { close: closed } },
-        // The page reads its words through the pipe's `transform()`.
+        // The lookup the page's words go through.
         TranslatePipe,
         ...(players ? [{ provide: CommunityArtService, useValue: fakeCommunityArt(players) }] : []),
         ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
@@ -457,6 +459,16 @@ describe('BirdCardDetailComponent', () => {
       fixture.componentInstance.showCard(byName('Common Moorhen'))
       fixture.detectChanges()
       expect(el.querySelector('app-bird-card')).toBe(second)
+    })
+
+    it('tells the bar whether the name is English, because the bar sets it in capitals', () => {
+      const bar = (el: HTMLElement) => el.querySelector('app-card-page-bar') as unknown as { english: boolean }
+      const el = open({ ...byName('Acorn Woodpecker'), translated: ['Common name'] })
+      expect(bar(el).english).toBe(false)
+
+      fixture.componentInstance.showCard(byName('Common Moorhen'))
+      fixture.detectChanges()
+      expect(bar(el).english).toBe(true)
     })
 
     it('takes its words from the Other sheet when it arrives after the page was drawn', () => {

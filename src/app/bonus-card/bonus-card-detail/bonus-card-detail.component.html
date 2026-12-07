@@ -1,6 +1,7 @@
 <!-- The dialog's name (DisplayComponent opens it with aria-labelledby on this id). The card art
      already shows the name, so it is only for screen readers. -->
-<h2 id="bonus-dialog-title" class="visually-hidden">{{data.card['Bonus card']}}</h2>
+<h2 id="bonus-dialog-title" class="visually-hidden"
+  [appEnglish]="englishOnly(data.card, 'Bonus card')">{{data.card['Bonus card']}}</h2>
 <div #content matDialogContent class="detail-container" [ngClass]="layout" (window:resize)="onResize($event)">
   <div class="flex-content">
     <mat-card #cardWrapper class="card-wrapper">
@@ -9,30 +10,35 @@
       </div>
       @if (data.card.Note) {
         <div class="note">
-          <h2>Appendix entry</h2>
-          <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher></div>
+          <h2 appWords="Appendix entry"></h2>
+          <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher [appEnglish]="englishOnly(data.card, 'Note')"></div>
         </div>
       }
       @if (data.card.rulings.length) {
         <div class="rulings" [ngClass]="{'negative-margin': !data.card.Note}">
           @if (data.card.rulings.length) {
-            <h2>Official rulings</h2>
+            <!-- In `{{ }}` and not with appWords, like the two names below: this part is also drawn
+                 where the site's directives are not at hand. -->
+            <h2 [appEnglish]="english('Official rulings')">{{ words('Official rulings') }}</h2>
           }
           <div>
             @for (ruling of data.card.rulings; track ruling) {
               <div class="ruling">
-                <span [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
+                <span appEnglish [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
                 <!-- The source's icon and the mark of the note keep to one line: the mark is what the text is,
                      and its source once more. -->
                 <span class="marks">
                   @if (ruling.source.startsWith('http')) {
                     <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
-                      [attr.aria-label]="ruling.source | rulingSource">
+                      [attr.aria-label]="words('Ruling source: {source}', { source: ruling.source | rulingSource })"
+                      [appEnglish]="english('Ruling source: {source}')">
                       <mat-icon svgIcon="externalLink"></mat-icon>
                     </a>
                   }
                   @if (!ruling.source.startsWith('http')) {
-                    <a [matTooltip]="ruling.source" role="img" [attr.aria-label]="ruling.source | rulingSource">
+                    <a [matTooltip]="ruling.source" matTooltipClass="words-in-english" role="img"
+                      [attr.aria-label]="words('Ruling source: {source}', { source: ruling.source | rulingSource })"
+                      [appEnglish]="english('Ruling source: {source}')">
                       <mat-icon svgIcon="externalLink"></mat-icon>
                     </a>
                   }
@@ -65,8 +71,8 @@
       <div matDialogClose class="carousel-info"></div>
     }
     <div class="carousel-wrapper">
-      <div class="carousel-title">Compatible bonus cards
-        <div class="subtitle">(That go well together)</div>
+      <div class="carousel-title"><span appWords="Compatible bonus cards"></span>
+        <div class="subtitle" appWords="(That go well together)"></div>
       </div>
       <div #carousel class="carousel">
         @for (bonus of bonusCards$ | async; track bonus; let i = $index) {
@@ -74,16 +80,18 @@
             <app-bonus-card [card]="bonus"></app-bonus-card>
             <div class="bonus-card-stats">
               @if (layout !== 'mobile') {
-                <div class="bonus-card-title">{{bonus['Bonus card']}}</div>
+                <div class="bonus-card-title" [appEnglish]="englishOnly(bonus, 'Bonus card')">{{bonus['Bonus card']}}</div>
               }
-              <div class="bonus-card-vp-average">
-                {{(bonus.birdIds.length / compatibleBirdIds.length) | percent}} of the same birds with
-                {{bonus['VP Average']}}
-                <picture class="icon-picture">
-                  <img class="icon-image" src="assets/icons/png/point.webp" alt="point"
-                    aria-hidden="true" aria-label="point icon">
-                </picture>
-                on average
+              <!-- One sentence, so that a translation can put the share, the points and the symbol
+                   where its own grammar wants them. -->
+              <div class="bonus-card-vp-average" appSentence="{share} of the same birds with {points} {point} on average"
+                [fill]="{ share: (bonus.birdIds.length / compatibleBirdIds.length) | percent, points: bonus['VP Average'] }">
+                <ng-template appPart="point">
+                  <picture class="icon-picture">
+                    <img class="icon-image" src="assets/icons/png/point.webp" appAlt="point"
+                      aria-hidden="true" appLabel="{name} icon" [fill]="{ name: words('point') }">
+                  </picture>
+                </ng-template>
               </div>
             </div>
           </div>
@@ -93,6 +101,6 @@
   </div>
 </div>
 
-<button mat-icon-button matDialogClose aria-label="Close">
+<button mat-icon-button matDialogClose appLabel="Close">
   <mat-icon>close</mat-icon>
 </button>

@@ -25,45 +25,48 @@
       <span class="credit">{{credit}}</span>
       <!-- A plate whose painted scene was left out says so before anything else about it. -->
       @if (sceneRemoved) {
-        <span class="scene-removed">{{sceneRemoved}}</span>
+        <span class="scene-removed" [appEnglish]="sceneInEnglish">{{sceneRemoved}}</span>
       }
       <!-- One line for where the scan is from. Where its page names who the scan comes from, that
            name comes first and the source's name, which is the link to the page, after it. -->
       @if (plate.credit.scan) {
-        <span class="source">{{words('Scan')}}: {{scan[0]}}<a [href]="plate.credit.page" target="_blank" rel="noopener noreferrer"
-          >{{plate.credit.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{scan[1]}}</span>
+        <span class="source"><span [appEnglish]="scanInEnglish">{{scanLead}}</span><a
+          [href]="plate.credit.page" target="_blank" rel="noopener noreferrer"
+          >{{plate.credit.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>@if (scan[1]) {<span
+          [appEnglish]="scanInEnglish">{{scan[1]}}</span>}</span>
       } @else {
-        <span class="source">{{words('Source')}}: <a [href]="plate.credit.page" target="_blank" rel="noopener noreferrer"
+        <span class="source"><span appWords="Source" after=": "></span><a [href]="plate.credit.page" target="_blank" rel="noopener noreferrer"
           >{{plate.credit.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
       }
       <!-- A licence that asks for credit: its name, which is the link to its text, whom it asks to
            be named, and that the picture was cut to the card. The same line as in the list of credits. -->
       @if (plate.credit.licence; as licence) {
-        <span class="licence">{{licenceWords[0]}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer"
+        <span class="licence" [appEnglish]="licenceInEnglish">{{licenceWords[0]}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer"
           >{{licenceName}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceWords[1]}}</span>
       }
       <!-- A plate that this site edited after the cut says so, and what was done, in the words of
            the tool that did it. The same line as in the list of credits. -->
       @if (edited) {
-        <span class="edited">{{edited}}</span>
+        <span class="edited" [appEnglish]="editedInEnglish">{{edited}}</span>
       }
       @if (ground) {
-        <span class="ground">{{ground}}</span>
+        <span class="ground" [appEnglish]="groundInEnglish">{{ground}}</span>
       }
-      @for (fact of facts; track fact) {
-        <span class="ground fact">{{fact}}</span>
+      @for (fact of facts; track fact.words) {
+        <span class="ground fact" [appEnglish]="fact.english">{{fact.words}}</span>
       }
       @if (plate.credit.also?.length) {
-        <span class="also">{{words('Also on the plate')}}: <i>{{plate.credit.also.join(', ')}}</i></span>
+        <span class="also"><span appWords="Also on the plate" after=": "></span><i>{{plate.credit.also.join(', ')}}</i></span>
       }
       @if (beakNote) {
-        <span class="note">{{words('The plate may face the other way than the printed card. The beak icon shows the printed direction.')}}</span>
+        <span class="note"
+          appWords="The plate may face the other way than the printed card. The beak icon shows the printed direction."></span>
       }
       <!-- After the words the credit always had, and only where the upscaled picture is the one drawn. -->
       @if (upscaled) {
-        <span class="upscaled">{{upscaled}}</span>
+        <span class="upscaled" [appEnglish]="upscaledInEnglish">{{upscaled}}</span>
       }
-      <button type="button" class="all" (click)="openCredits()">{{words('Plate credits')}}</button>
+      <button type="button" class="all" (click)="openCredits()" appWords="Plate credits"></button>
     }
   </figcaption>
 </figure>

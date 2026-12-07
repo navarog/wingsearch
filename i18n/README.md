@@ -2,7 +2,9 @@
 
 If you own the game in another language that is not fully translated (or you have found a typo) and want to contribute, I'd really appreciate that. To make the whole process the easiest, please follow the next steps.
 
-* If the language is already partially translated, simply download the corresponding file from above. If not, copy the file [`template.xlsx`](template.xlsx) and name it according to the respective [ISO 639-1 2-letter language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (e.g. for German it would be `de.xlsx`) and save it in this folder.
+* If the language is already partially translated, simply download the corresponding file from above. If not, copy the file [`template.xlsx`](template.xlsx) and name it according to the respective [ISO 639-1 2-letter language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (e.g. for German it would be `de.xlsx`) and save it in this folder. The code is the language's, not the country's: Danish is `da.xlsx`, not `dk.xlsx`, and Japanese is `ja.xlsx`, not `jp.xlsx`. It is the code a browser knows the language by, so it is also what the site tells a screen reader the text is in and what the cards are sorted by.
+
+* The site's languages are listed in [`languages.json`](languages.json): the code, the language's own name as the site's select shows it, its English name and the direction it is written in. A new language needs a line there as well as its file, and a flag picture named after the same code in `src/assets/icons/i18n`.
 
 * Every file has a row for every card in the game, including the promo packs and the hummingbirds, so there is nothing to copy over from the template — find the bird you want by its English name and fill in the row. Blank rows are simply shown in English, so translating any subset is fine; work through as much or as little as you like. If a new expansion has come out and you cannot find its birds, open an issue and I will refresh the files.
 
@@ -209,7 +211,46 @@ The rows from `Filter understood` down belong to the chips under the search box,
 
 The rows `About this text`, `Summary`, `This text is the site's summary of the ruling.`, `It was drafted with a language model.`, `It was edited with a language model.` and `The original` belong to the small note beside every ruling, which opens from a small "i" after the ruling's source: the name of that button for a screen reader, the note's title, its sentences (the first on every ruling, and after it at most one of the two about a language model), and the word before the link to where the ruling was given (`The original: BoardGameGeek`). Where a ruling's source is a document and not a link, the note says `Source: Oceania Expansion rulebook`, with the `Source` row that the historical plates also use, so one translation serves both. The rulings themselves, and the names of the sites and documents, stay in English.
 
-Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
+Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken. Where the site shows such an English text inside your language, it tells a screen reader that the text is English, so that it is read out as English and not as a word of your language.
+
+#### The rest of the site's words
+
+The rows above are the ones with a note of their own. The sheet goes on: **every text of the site itself is a row**, so that the whole site can be read in your language and not only the cards. They are, in the sheet's order:
+
+| Rows | Where the site shows them |
+| ----------- | ----------- |
+| `Created with 🖤 by {name}` to `Great Tit` | The foot of the page: who made the site, whose data and fonts it uses, and that it is not an official app |
+| `Appendix entry` to `Related rulings` | The headings on a card's page, and what a screen reader says for the link to where a ruling was published |
+| `smallegg` to `Birds of New Zealand / Ngā Manu o Aotearoa` | What a screen reader says for the pictures on a bird card: the eggs, the map of continents, the marks of an expansion or a promo pack |
+| `Back to the question` | Button at the top of a card's page that was opened from a result of the rules question page. It leads back to the question, where `All cards` leads back to the list |
+| `Compatible bonus cards` to `{points} {point} on average` | A bonus card's dialog and the row of bonus cards on a bird's page |
+| `a daily Wingspan puzzle` | The words in the title of Birdle's page in the browser's tab, between the two names: `Birdle – a daily Wingspan puzzle \| Wingsearch`. The names stay as they are |
+| `1 hint` and `{n} hints` | Birdle again: the one line of words in the text a player shares, which says how many hints were taken. The rest of that text is the name, figures, squares and the page's address |
+| `{group} hummingbirds` to `{benefit} benefit` | What a screen reader says for the pictures on a hummingbird card |
+| `Rules question? {action\|Find the closest rulings}` to `Rulings on the page of {card}` | The rules question page: the link to it under the search panel, what the page says it does, and what it says about the rulings it found. The rulings themselves and the three example questions stay English |
+| `You just selected a hidden asset pack! 🥚` to `Many thanks in advance!` | Two small dialogs: the one about the picture packs, and the one that asks for help with the translations |
+| `Search birds and bonus cards` to `Highest food cost` | The search and the filter panel: the labels, the hints under the fields, the tooltips, and what a screen reader says for each button and slider |
+| `Filter out all bonuses` to `Filter birds that can live in a specific habitat` | The counts of cards beside the search field |
+| `anatomist` to `wild` | The names of the symbols in a card's text, for a screen reader. The other symbols are rows further up (`forest`, `seed`, `fish`, `egg`, `point`), and so is `{name} icon`, the words the site puts round each name |
+| `Show all power colors` to `Birds of Canada` | The rows of picture buttons in the filter panel, for a screen reader: the button that puts a row back, `fish excluded` for a food that must not be on a card, the name of the group of promo packs and of each pack's button. The other names of those buttons are rows further up (`brown power`, `fish`, `bowl nest`, `British Birds`) |
+
+Three things to know about them:
+
+* **A text in braces is a place, not a word.** `{pack} promo pack` is shown as `British Birds promo pack`: the site puts a name, a number or a link where the braces are. Keep each place exactly as it is written, braces and all, and put it where your language wants it: `Promo-Set {pack}` is as good as `{pack} promo pack`. A place with a bar in it, `Using {link|data} made by {name}`, is a link, and the words after the bar are the link's text: translate those and keep the name before the bar (`{link|Daten}`). `npm run test:data` names a translation that has lost or renamed a place.
+* **Many rows are never seen, only heard.** `brown power`, `beak pointing left`, `forest`, `no-food` and `{name} icon` are what a screen reader says for a picture or for a button that shows only a picture. Some are written the way the picture's file is named (`smallegg`, `no-food`); translate them as the plain words they stand for ("small egg", "no food").
+* **A name stays a name.** People, fonts and sites (Navarog, Jost, eBird, Wikipedia, Stonemaier Games) are not rows, and neither are the names of the languages in the site's select, which each language writes its own way. The packs' and expansions' names are rows, in case the game has them in your language; leave a row blank where it does not.
+
+The official rulings, the Fan Art cards' flavour text and the titles of the list and of a card's page in the browser's tab stay in English in every language.
+
+#### Adding a text to the site
+
+For whoever changes the site, not for translators. A new text of the interface is said through the site's lookup (`appWords="…"` in a template and its like; `CLAUDE.md` has the ways), and it needs its row here in the same change, or no translator is ever shown it:
+
+1. Add the English text as a row at the end of the `Other` sheet of [`template.xlsx`](template.xlsx), exactly as the template or the code writes it, places included.
+2. Run `scripts/transform/sync-i18n-sheets.py`, which copies the row into every language's workbook and touches no translation.
+3. Run `scripts/transform/run.py language-to-json`, which writes the files the site reads.
+
+`npm run test:data` fails on a text that is written into a template any other way, and on a text that has no row.
 
 ### Parameters
 | Field | Description |

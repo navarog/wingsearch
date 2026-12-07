@@ -1,5 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { ChangeDetectorRef, Component, ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
+import { By } from '@angular/platform-browser'
 import { Router } from '@angular/router'
 import { NEVER } from 'rxjs'
 import { FormsModule, ReactiveFormsModule } from '@angular/forms'
@@ -12,9 +13,10 @@ import { MatFormFieldModule } from '@angular/material/form-field'
 import { MatInputModule } from '@angular/material/input'
 import { MatIconModule } from '@angular/material/icon'
 import { MatSelectModule } from '@angular/material/select'
-import { MatTooltipModule } from '@angular/material/tooltip'
-import { NgxSliderModule } from '@angular-slider/ngx-slider'
+import { MatTooltip, MatTooltipModule } from '@angular/material/tooltip'
+import { LabelType, NgxSliderModule } from '@angular-slider/ngx-slider'
 import { TranslatePipe } from '../translate.pipe'
+import { WORDS } from '../words.directive'
 import { MatDialog } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { SearchComponent } from './search.component'
@@ -25,7 +27,8 @@ import { AnalyticsEventDirective } from '../analytics-event.directive'
 import { bonusCardSearch, changeAssetPack, changeLanguage, resetLanguage, search } from '../store/app.actions'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { tryFanArtFilter } from '../store/fan-art-filter'
-import { LANGUAGES, defaultQuery } from '../store/view-address'
+import { defaultQuery } from '../store/view-address'
+import { LANGUAGE_CODES } from '../store/languages'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
 
@@ -64,7 +67,6 @@ describe('SearchComponent', () => {
     TestBed.configureTestingModule({
       providers: [
         provideMockStore({ initialState: { app: { displayedStats: { rulingCards: 0, fanArtCards: 0 }, translatedContent: {} } } }),
-        TranslatePipe,
         { provide: CookiesService, useValue: cookies },
         { provide: MatDialog, useValue: dialog },
         { provide: AnalyticsService, useValue: analytics },
@@ -74,6 +76,8 @@ describe('SearchComponent', () => {
         // Not rendered, so there is no host element to inject: the component only looks in it for
         // the chip to focus next.
         { provide: ElementRef, useValue: new ElementRef(document.createElement('div')) },
+        // The lookup: the sliders' names go through it.
+        TranslatePipe,
       ],
     })
     store = TestBed.inject(MockStore)
@@ -216,7 +220,7 @@ describe('SearchComponent', () => {
     it('offers the languages the address knows', () => {
       open()
 
-      expect(component.supportedLanguages.map(language => language.value)).toEqual(LANGUAGES)
+      expect(component.supportedLanguages.map(language => language.value)).toEqual(LANGUAGE_CODES)
     })
 
     it('puts every change into the address', () => {
@@ -431,6 +435,43 @@ describe('SearchComponent', () => {
 
   // The historical plates are one more value of the "Bird display" select, beside the silhouettes
   // and the hand-drawn birds.
+  // The two ends of the wingspan slider are words in capitals. A browser makes capitals by the
+  // rules of the language the page says it is in, so a stylesheet that made them set the English
+  // `min` as `MİN` on the Turkish site, whose file has no word for it.
+  describe('the ends of the wingspan slider', () => {
+    const tick = (value: number) => component.wingspanOptions().translate(value, LabelType.TickValue)
+    const show = (language: string, translatedContent: { [key: string]: { Translated: string } }) =>
+      store.setState({ app: { displayedStats: { rulingCards: 0, fanArtCards: 0 }, translatedContent, language } })
+
+    it('are in capitals under the slider, and as they are written where a handle reads them out', () => {
+      open()
+
+      expect([tick(0), tick(500)]).toEqual(['MIN', 'MAX'])
+      expect(component.wingspanOptions().translate(0, LabelType.Low)).toBe('min')
+      expect(component.wingspanOptions().translate(500, LabelType.High)).toBe('max')
+      expect(tick(100)).toBe('100')
+    })
+
+    it('keep English capitals in a language that has no word for them', () => {
+      open()
+      show('tr', {})
+
+      expect([tick(0), tick(500)]).toEqual(['MIN', 'MAX'])
+    })
+
+    it('take the language\'s capitals once the language has a word', () => {
+      open()
+      show('tr', { min: { Translated: 'en az' }, max: { Translated: 'azami' } })
+
+      expect([tick(0), tick(500)]).toEqual(['EN AZ', 'AZAMİ'])
+      expect(component.wingspanOptions().translate(500, LabelType.High)).toBe('azami')
+
+      // One translated and one not: each in the capitals of the language it is in.
+      show('tr', { max: { Translated: 'azami' } })
+      expect([tick(0), tick(500)]).toEqual(['MIN', 'AZAMİ'])
+    })
+  })
+
   describe('the bird display choice', () => {
     const packs = () => (store.dispatch as jasmine.Spy).calls.allArgs().map(args => args[0])
       .filter(action => action.type === changeAssetPack.type).map(action => action.assetPack)
@@ -514,18 +555,6 @@ describe('SearchComponent', () => {
 
       expect(packs()).toEqual(['robbie', 'plates', 'silhouette'])
       expect(cookies.setCookie.calls.allArgs()).toEqual([['assetPack', 'robbie', 180], ['assetPack', 'plates', 180]])
-    })
-
-    it('names a pack in the site\'s language as soon as the language file says how, and in English until then', () => {
-      open()
-      expect(component.assetPackName('Historical plates')).toBe('Historical plates')
-
-      store.setState({ app: {
-        displayedStats: { rulingCards: 0, fanArtCards: 0 },
-        translatedContent: { 'Historical plates': { Translated: 'Historische Bildtafeln' } },
-      } })
-      expect(component.assetPackName('Historical plates')).toBe('Historische Bildtafeln')
-      expect(component.assetPackName('Silhouettes')).toBe('Silhouettes')
     })
 
     it('is not a filter: it changes no search, and Reset leaves it alone', () => {
@@ -666,7 +695,7 @@ describe('SearchComponent template', () => {
         MatChipsModule, MatExpansionModule, MatFormFieldModule, MatInputModule, MatIconModule,
         MatSelectModule, MatTooltipModule, NgxSliderModule,
       ],
-      declarations: [SearchComponent, UnderstoodComponent, TranslatePipe, PageWithQuestionComponent, AnalyticsEventDirective],
+      declarations: [SearchComponent, UnderstoodComponent, TranslatePipe, PageWithQuestionComponent, AnalyticsEventDirective, ...WORDS],
       providers: [
         TranslatePipe,
         provideMockStore({ initialState: { app: {
@@ -747,6 +776,30 @@ describe('SearchComponent template', () => {
       expect(wrapper.nextElementSibling.getAttribute('aria-label')).toBe('Reset all filters')
       expect(toggle.tabIndex).toBe(0)
     })
+
+    // The label is said through the pipe, which is pure and would keep the words it first found:
+    // it is drawn anew when the language's words change, and says when they are English.
+    it('says its label in the language once that has it, and marks it as English until then', () => {
+      const label = () => toggle.querySelector('.fan-art-count').previousElementSibling
+      const state = (more: object) => ({ app: {
+        activeBonusCards: [], bonusCards: [], translatedContent: {}, displayedStats: { rulingCards: 0, fanArtCards: 255 }, ...more,
+      } })
+      expect(label().textContent.trim()).toBe('Fan Art Pack')
+      expect(label().hasAttribute('lang')).toBe(false)
+
+      const state$ = TestBed.inject(MockStore)
+      state$.setState(state({ language: 'de' }))
+      fixture.detectChanges()
+      expect(label().textContent.trim()).toBe('Fan Art Pack')
+      expect([label().getAttribute('lang'), label().getAttribute('dir')]).toEqual(['en', 'ltr'])
+
+      state$.setState(state({ language: 'de', translatedContent: { 'Fan Art Pack': { Translated: 'Fan-Art-Paket' } } }))
+      fixture.detectChanges()
+      expect(label().textContent.trim()).toBe('Fan-Art-Paket')
+      expect(label().hasAttribute('lang')).toBe(false)
+      // Still one switch, with its symbol, its label and its count.
+      expect(toggle.textContent.replace(/\s+/g, ' ').trim()).toBe('palette Fan-Art-Paket 255')
+    })
   })
 
   describe('with the Fan Art Pack filter hidden', () => {
@@ -822,9 +875,9 @@ describe('SearchComponent template', () => {
     /** The name the closed field shows. */
     const fieldName = () => select().querySelector('.mat-mdc-select-value-text').textContent.trim()
     /** What the store holds once a language file has arrived (`{}` in English). */
-    const languageFile = (translatedContent: { [key: string]: { Translated: string } }) => {
+    const languageFile = (translatedContent: { [key: string]: { Translated: string } }, language?: string) => {
       TestBed.inject(MockStore).setState({ app: {
-        activeBonusCards: [], bonusCards: [], displayedStats: { rulingCards: 0, fanArtCards: 255 }, translatedContent,
+        activeBonusCards: [], bonusCards: [], displayedStats: { rulingCards: 0, fanArtCards: 255 }, translatedContent, language,
       } })
       fixture.detectChanges()
     }
@@ -858,6 +911,46 @@ describe('SearchComponent template', () => {
       await settle()
 
       expect(await optionNames()).toEqual(['Silhouettes', 'Robbie\'s birds', 'Historische Bildtafeln'])
+    })
+
+    // A name the language has is the language's; a name it lacks is shown in English and says so.
+    it('marks a name as English where the language has none for it, and only there', async () => {
+      languageFile({ 'Historical plates': { Translated: 'Historische Bildtafeln' } }, 'de')
+      type('images')
+      await settle()
+      await optionNames()
+
+      expect(options().map(option => option.querySelector('[lang]')?.getAttribute('lang') ?? null)).toEqual(['en', 'en', null])
+
+      languageFile({})
+      expect(options().map(option => option.querySelector('[lang]')?.getAttribute('lang') ?? null)).toEqual([null, null, null])
+    })
+
+    // The closed field's name is measured as plain text (where its lines are, whether it is cut),
+    // so it stands in the trigger with no element round it, and the trigger carries the mark.
+    it('writes the closed field\'s name as the trigger\'s own text, and marks it there where it is English', async () => {
+      languageFile({ 'Historical plates': { Translated: 'Historische Bildtafeln' } }, 'de')
+      type('images')
+      await settle()
+      const trigger = () => select().querySelector('mat-select-trigger')
+
+      await optionNames()
+      options()[1].click()
+      fixture.detectChanges()
+      await settle()
+      expect(fieldName()).toBe('Robbie\'s birds')
+      expect(trigger().children.length).toBe(0)
+      expect(trigger().childNodes.length).toBe(1)
+      expect([trigger().getAttribute('lang'), trigger().getAttribute('dir')]).toEqual(['en', 'ltr'])
+
+      await optionNames()
+      options()[2].click()
+      fixture.detectChanges()
+      await settle()
+      expect(fieldName()).toBe('Historische Bildtafeln')
+      expect(trigger().children.length).toBe(0)
+      expect(trigger().childNodes.length).toBe(1)
+      expect([trigger().getAttribute('lang'), trigger().getAttribute('dir')]).toEqual([null, null])
     })
 
     // The select can be on screen before the language file is there (a page opened at
@@ -1363,6 +1456,92 @@ describe('SearchComponent template', () => {
 
   // The chips under the search box. The mock store stands in for the reducer: it says how the box was
   // read, before and after a chip is removed.
+  // What a screen reader calls a button of the filter rows, and what the tooltips there say, are
+  // texts of the translators' sheet: the language's where it has them, and English, which then
+  // says that it is English, where it has not.
+  describe('the names of the filter buttons, in another language', () => {
+    const speak = (translated: { [text: string]: string }) => {
+      const translatedContent = Object.fromEntries(Object.entries(translated).map(([text, Translated]) => [text, { Translated }]))
+      TestBed.inject(MockStore).setState({ app: {
+        activeBonusCards: [], bonusCards: [], displayedStats: { rulingCards: 0, fanArtCards: 255 }, translatedContent, language: 'de',
+      } })
+      fixture.detectChanges()
+    }
+    const named = (name: string) => fixture.nativeElement.querySelector(`[aria-label="${name}"]`) as HTMLElement
+    const says = (element: Element) => [element.getAttribute('lang'), element.getAttribute('dir')]
+    const press = (name: string) => {
+      named(name).click()
+      fixture.detectChanges()
+    }
+    const tip = (name: string) => fixture.debugElement.query(By.css(`[aria-label="${name}"]`)).injector.get(MatTooltip)
+
+    it('are English and say so where the language has no name for them', () => {
+      speak({})
+
+      for (const name of ['brown power', 'fish', 'wild (food)', 'ground nest', 'beak pointing left', 'Birds of Canada promo pack']) {
+        expect(named(name)).withContext(name).not.toBeNull()
+        expect(says(named(name))).withContext(name).toEqual(['en', 'ltr'])
+      }
+      press('fish')
+      press('fish')
+      expect(says(named('fish excluded'))).toEqual(['en', 'ltr'])
+      press('ground nest')
+      expect(says(named('Show all nest types'))).toEqual(['en', 'ltr'])
+      expect(tip('Show all nest types').message).toBe('Show all nest types')
+      expect(tip('Show all nest types').tooltipClass).toBe('words-in-english')
+      expect(tip('Birds of Canada promo pack').message).toBe('Birds of Canada promo pack')
+      expect(tip('Birds of Canada promo pack').tooltipClass).toBe('words-in-english')
+      // A group holds its buttons, so its name cannot say a language: that would be the language of all of them.
+      for (const name of ['Toggle birds with a specific power color', 'Toggle birds with a specific beak type', 'Promo packs'])
+        expect(says(named(name))).withContext(name).toEqual([null, null])
+    })
+
+    it('are the language\'s where it has them, and then say nothing of a language', () => {
+      speak({
+        'brown power': 'braune Fähigkeit', fish: 'Fisch', '{food} excluded': '{food} ausgeschlossen', 'ground nest': 'Bodennest',
+        'beak pointing left': 'Schnabel nach links', '{pack} promo pack': 'Promo-Set {pack}', 'Promo packs': 'Promo-Sets',
+        'Show all nest types': 'Alle Nesttypen zeigen', 'Toggle birds with a specific power color': 'Vögel nach Fähigkeitsfarbe',
+      })
+
+      for (const name of ['braune Fähigkeit', 'Fisch', 'Bodennest', 'Schnabel nach links', 'Promo-Set Birds of Canada']) {
+        expect(named(name)).withContext(name).not.toBeNull()
+        expect(named(name).getAttribute('role')).withContext(name).toBe('button')
+        expect(says(named(name))).withContext(name).toEqual([null, null])
+      }
+      expect(named('Promo-Sets').getAttribute('role')).toBe('group')
+      expect(named('Vögel nach Fähigkeitsfarbe').getAttribute('role')).toBe('group')
+      expect(tip('Promo-Set Birds of Canada').message).toBe('Promo-Set Birds of Canada')
+      expect(tip('Promo-Set Birds of Canada').tooltipClass).toBe('')
+      // The names the language lacks stay English beside them, and say so.
+      expect(says(named('pink power'))).toEqual(['en', 'ltr'])
+      expect(says(named('seed'))).toEqual(['en', 'ltr'])
+
+      // A food that must not be there: the sentence is the language's, with the food's name in it.
+      press('Fisch')
+      press('Fisch')
+      expect(named('Fisch ausgeschlossen').getAttribute('aria-pressed')).toBe('true')
+      expect(says(named('Fisch ausgeschlossen'))).toEqual([null, null])
+      // The way back of a row that filters.
+      press('Bodennest')
+      expect(says(named('Alle Nesttypen zeigen'))).toEqual([null, null])
+      expect(tip('Alle Nesttypen zeigen').message).toBe('Alle Nesttypen zeigen')
+      expect(tip('Alle Nesttypen zeigen').tooltipClass).toBe('')
+    })
+
+    it('say that the sentence about an excluded food is English where the language has the food and not the sentence', () => {
+      speak({ fish: 'Fisch' })
+      press('Fisch')
+      press('Fisch')
+
+      expect(named('Fisch excluded').getAttribute('aria-pressed')).toBe('true')
+      expect(says(named('Fisch excluded'))).toEqual(['en', 'ltr'])
+    })
+
+    it('say nothing of a language on the English site', () => {
+      expect(fixture.nativeElement.querySelectorAll('.filter-row [lang], .filter-row [dir], .packs [lang], .packs [dir]').length).toBe(0)
+    })
+  })
+
   describe('the chips of a sentence', () => {
     const CHEAP = { words: 'cheap', label: [{ key: 'food cost' }, { text: '≤ 1' }] }
     const WETLAND = { words: 'wetland', label: [{ key: 'Wetland' }] }

@@ -1162,7 +1162,7 @@ test('in another language of the site the part stays English, marked so for a sc
   await expect(page.locator('.card-page .sheet .head .name')).toHaveText('Trompeterschwan')
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await expect(side(page)).toHaveAttribute('lang', 'en')
-  expect(await page.evaluate(() => document.documentElement.lang)).toBe('en')
+  expect(await page.evaluate(() => document.documentElement.lang)).toBe('de')
   // The fixed words follow the language's file, also when it arrived after the part was drawn.
   await expect(side(page).locator('#range h2')).toHaveText('Verbreitung')
   await expect(side(page).locator('.sx-jump a[href$="#range"]')).toHaveText('Verbreitung')

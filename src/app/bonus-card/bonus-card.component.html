@@ -1,11 +1,11 @@
 <div class="content-wrapper" [ngClass]="card.Set" [style.background-image]="expansionIndicator">
-  <div class="title" [innerHTML]="card['Bonus card'] | iconize"
+  <div class="title" [innerHTML]="card['Bonus card'] | iconize" [appEnglish]="englishOnly(card, 'Bonus card')"
     [appFitText]="card['Bonus card']" [minFontSize]="7"></div>
-  <div class="description" [innerHTML]="card['Condition'] | iconize"
+  <div class="description" [innerHTML]="card['Condition'] | iconize" [appEnglish]="englishOnly(card, 'Condition')"
     [style.--description-font-size]="descriptionFontSize"></div>
   <div class="points">
     @for (condition of getPointConditions(); track condition; let i = $index; let c = $count) {
-      <div class="condition c{{c}}-{{i}}" [appFitText]="card.VP" [minFontSize]="7">
+      <div class="condition c{{c}}-{{i}}" [appFitText]="card.VP" [minFontSize]="7" [appEnglish]="englishOnly(card, 'VP')">
         @for (part of condition; track part) {
           <div class="part" [ngClass]="{point: part.point}"
           [innerHTML]="part.value | iconize"></div>
@@ -14,12 +14,14 @@
     }
   </div>
   @if (card['Explanatory text']) {
-    <div class="explanation" [innerHTML]="card['Explanatory text'] | iconize"
+    <div class="explanation" [innerHTML]="card['Explanatory text'] | iconize" [appEnglish]="englishOnly(card, 'Explanatory text')"
       [appFitText]="card['Explanatory text']" [minFontSize]="7"></div>
   }
   @if (card['%'] !== '-') {
-    <div class="percentage" [appFitText]="card['%']" [minFontSize]="7">
-      ({{card['%'] + '% ' + ('of cards' | translate)}})
+    <!-- One run of text, as the card's other lines are: the line is fitted to the card by its own
+         box, and an element inside it would reach past that box. -->
+    <div class="percentage" [appFitText]="card['%']" [minFontSize]="7" [appEnglish]="ofCardsInEnglish">
+      ({{card['%']}}% {{ofCards}})
     </div>
   }
 </div>

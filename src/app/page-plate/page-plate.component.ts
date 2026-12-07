@@ -3,9 +3,10 @@ import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
 import { openPlateCredits } from '../plates/plate-credits-dialog.component'
 import {
-  GROUND_TEXT, LICENCE_LINE, SAME_LICENCE, SCAN_VIA, UPSCALED, creditLine, editedLine, groundDetail, groundFacts, licenceName,
-  licenceWords, scanWords, sceneWords,
+  GROUND_TEXT, GroundFact, LICENCE_LINE, SAME_LICENCE, SCAN_VIA, UPSCALED, creditLine, editedInEnglish, editedLine, groundDetail,
+  licenceInEnglish, licenceName, licenceWords, scanWords, sceneInEnglish, sceneWords, shownGroundFacts,
 } from '../plates/plates.service'
+import { DEFAULT_LANGUAGE } from '../store/languages'
 import { Plate } from './page-plates.service'
 import { STEPS, placing, placingBox } from './plate-frame'
 import { PLATE_SCREEN } from './plate-screen'
@@ -159,6 +160,11 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
     return this.larger && this.plate.credit?.large === 'upscaled' ? this.words(UPSCALED) : ''
   }
 
+  /** Whether that line is said in English although the site is shown in another language. */
+  get upscaledInEnglish(): boolean {
+    return this.translate.inEnglish(UPSCALED)
+  }
+
   /**
    * The larger picture did not arrive: it is given up, and the plate is drawn from the card's
    * picture. Only the larger picture's element tells of it, and that element is gone, with its
@@ -171,6 +177,19 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
   /** The words before and after the source's name in the line that names who the scan comes from. */
   get scan(): [string, string] {
     return scanWords(this.plate.credit, this.words(SCAN_VIA))
+  }
+
+  /**
+   * "Scan: Biodiversity Heritage Library, via ": the line up to the source's name, as one run of
+   * text. Two texts side by side are measured each by itself and can come out wider than one.
+   */
+  get scanLead(): string {
+    return this.words('Scan') + ': ' + this.scan[0]
+  }
+
+  /** Whether that line's words are English although the site is shown in another language. */
+  get scanInEnglish(): boolean {
+    return this.translate.inEnglish('Scan') && this.translate.inEnglish(SCAN_VIA)
   }
 
   /** "CC BY 2.0", the words of the link to the text of the licence the scan is under. */
@@ -188,19 +207,46 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
     return editedLine(this.plate.credit, text => this.words(text))
   }
 
+  // Whether each of those three lines is said in English although the site is shown in another language.
+  get sceneInEnglish(): boolean {
+    return sceneInEnglish(this.plate.credit, text => this.words(text), this.elsewhere)
+  }
+
+  get licenceInEnglish(): boolean {
+    return licenceInEnglish(this.plate.credit.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE), this.elsewhere)
+  }
+
+  get editedInEnglish(): boolean {
+    return editedInEnglish(this.plate.credit, text => this.words(text), this.elsewhere)
+  }
+
+  /** Whether the site is shown in another language than English. */
+  private get elsewhere(): boolean {
+    return this.translate.language() !== DEFAULT_LANGUAGE
+  }
+
   /** Why the plate may be shown, in the reader's language; nothing for a plate that rests on its licence alone. */
   get ground(): string {
     const text = GROUND_TEXT[this.plate.credit.ground]
     return text ? this.words(text) + groundDetail(this.plate.credit) : ''
   }
 
-  /** What the ground has beside it: what the record of the book says of rights, the year an artist died. None for most plates. */
-  get facts(): string[] {
-    return groundFacts(this.plate.credit, text => this.words(text))
+  /** Whether the ground is said in English although the site is shown in another language. */
+  get groundInEnglish(): boolean {
+    const text = GROUND_TEXT[this.plate.credit.ground]
+    return !!text && this.translate.inEnglish(text)
   }
 
-  // Through the pipe's `transform()` and not `| translate`: the pipe is pure, and on a card's own
-  // address the page is drawn before the language file has arrived.
+  /**
+   * What the ground has beside it: what the record of the book says of rights, the year an artist
+   * died. None for most plates. Each with whether it is said in English inside another language.
+   */
+  get facts(): GroundFact[] {
+    return shownGroundFacts(this.plate.credit, text => this.words(text), this.elsewhere)
+  }
+
+  // The lookup's answer as a plain string, for the two lines that are put together here. It is read
+  // again when the language file arrives, which on a card's own address is after the page is drawn.
   words(text: string): string {
     return this.translate.transform(text)
   }

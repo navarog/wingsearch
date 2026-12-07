@@ -6,6 +6,7 @@ import { AnalyticsService } from './analytics.service'
 import { onBackOrForward, onShownAgain, ownHistory } from './browser-history'
 import { CookiesService } from './cookies.service'
 import { isDailyUrl } from './daily/daily-route'
+import { DEFAULT_LANGUAGE, languageCode } from './store/languages'
 import { isRulingsUrl } from './store/router'
 import {
   AddressView, Home, QUESTION, changedFields, fromParams, questionIn, searchWithView, searchWithoutView, toParams
@@ -98,7 +99,9 @@ export class ViewAddressService {
       promoUK: this.cookies.getCookie('expansion.promoUK') !== '0',
       promoUS: this.cookies.getCookie('expansion.promoUS') !== '0',
     },
-    language: (this.cookies.hasConsent() && this.cookies.getCookie('language')) || 'en',
+    // By its code, or by a code the site once used for it: a cookie from when Danish was `dk` and
+    // Japanese `jp` is still that language. A value that names no language of the site is English.
+    language: (this.cookies.hasConsent() && languageCode(this.cookies.getCookie('language'))) || DEFAULT_LANGUAGE,
   }
 
   private view = fromParams(this.bar.search(), this.home)

@@ -6,14 +6,14 @@ import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
 import { combineLatest, firstValueFrom, Observable, Subscription } from 'rxjs'
 import { map, take } from 'rxjs/operators'
-import { AppState, BirdCard, BonusCard, isHummingbirdCard } from '../../store/app.interfaces'
+import { AppState, BirdCard, BonusCard, englishOnly, isHummingbirdCard } from '../../store/app.interfaces'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
 import { CommunityArtService } from '../../fan-art/community-art.service'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
 import { BirdSide, BirdSideService } from '../../bird-side/bird-side.service'
 import { CardPageData } from '../card-page-dialog'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
-import { TranslatePipe } from '../../translate.pipe'
+import { TranslatePipe, phrase } from '../../translate.pipe'
 
 /** Up to this width the page is one column, and the rulings a card shares with others are folded under one line. */
 export const PHONE = '(max-width: 760px)'
@@ -254,11 +254,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     dialog.focus({ preventScroll: true })
   }
 
-  // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again
-  // when the language file arrives, and on a card's own address the page is drawn before it has.
-  words(text: string): string {
-    return this.translate.transform(text)
-  }
+  /** Whether a text of the card is the English one, because the language's file has none for it. */
+  readonly englishOnly = englishOnly
 
   // Getters rather than fields set in ngOnInit: `DisplayComponent` reuses an open page for the next
   // bird by replacing `data`, so anything worked out once would describe the previous card.
@@ -268,7 +265,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
 
   // The heading the dialog always gave the general rulings a card shares with others.
   get relatedHeading(): string {
-    return this.data.card.rulings?.length ? 'Additional related rulings' : 'Related rulings'
+    return this.data.card.rulings?.length ? phrase('Additional related rulings') : phrase('Related rulings')
   }
 
   // The rulings stand in columns, never more columns than there are rulings: one ruling alone keeps a

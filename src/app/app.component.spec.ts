@@ -8,9 +8,11 @@ import { AppComponent } from './app.component'
 import { CookiesService } from './cookies.service'
 import { COUNT_WORDS, CountService } from './count.service'
 import { AnalyticsService, ConsentChoice } from './analytics.service'
-import { DAILY_TITLE, isDailyUrl } from './daily/daily-route'
+import { MockStore, provideMockStore } from '@ngrx/store/testing'
+import { DAILY_TITLE, SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { TranslatePipe } from './translate.pipe'
+import { WORDS } from './words.directive'
 
 // AppComponent's template is just the app-search / app-display / app-consent
 // shell, so NO_ERRORS_SCHEMA lets us assert on the component without pulling in
@@ -31,11 +33,12 @@ describe('AppComponent', () => {
 
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
-      declarations: [AppComponent],
+      declarations: [AppComponent, ...WORDS],
       providers: [
         { provide: CookiesService, useValue: cookies },
         { provide: AnalyticsService, useValue: analytics },
-        { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
+        provideMockStore({ initialState: { app: { translatedContent: {} } } }),
+        TranslatePipe,
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })
@@ -383,5 +386,74 @@ describe('AppComponent with the real count service', () => {
 
     expect(fixture.nativeElement.querySelector('footer .counted')).toBeNull()
     expect(asked).not.toHaveBeenCalled()
+  })
+})
+
+// The two texts the shell shows when the puzzle's code cannot be fetched are rows of the
+// translators' sheet, like the puzzle's own: English shown in another language says so. So are the
+// words of the puzzle's tab title between its two names.
+describe('AppComponent, in another language', () => {
+  afterEach(() => TestBed.inject(Title).setTitle(HOME_TITLE))
+
+  /** The shell at the puzzle's address, with the puzzle's code not fetched, in a language with these rows. */
+  async function failedPuzzle(language: string, translatedContent: { [text: string]: { Translated: string } }) {
+    const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
+    Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
+    TestBed.configureTestingModule({
+      imports: [RouterTestingModule],
+      declarations: [AppComponent, ...WORDS],
+      providers: [
+        { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
+        { provide: AnalyticsService, useValue: analytics },
+        provideMockStore({ initialState: { app: { language, translatedContent } } }),
+        TranslatePipe,
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    const router = TestBed.inject(Router)
+    router.resetConfig([{ path: 'birdle', component: AppComponent }, { path: '', component: AppComponent }])
+    const fixture = TestBed.createComponent(AppComponent)
+    spyOn(fixture.componentInstance, 'loadDaily')
+    await router.navigateByUrl('/birdle')
+    fixture.componentInstance.dailyFailed.set(true)
+    fixture.detectChanges()
+    return { fixture, router, wait: fixture.nativeElement.querySelector('.daily-wait') as HTMLElement }
+  }
+
+  // The sentence was text and the button stood after it on a line of its own, which a browser draws
+  // as a space. Now that the sentence is an element, the space is the element's own: without it
+  // the button stood 5px nearer and the page read "…loaded.Try again".
+  it('keeps the space between the sentence about a puzzle that cannot be fetched and its button, as the page always had it', async () => {
+    const { wait } = await failedPuzzle('en', {})
+    expect(wait.textContent).toBe('The puzzle could not be loaded. Try again')
+    expect(wait.querySelector('[lang], [dir]')).toBeNull()
+  })
+
+  it('marks what it says of a puzzle that cannot be fetched as English where the language lacks it, and words the title', async () => {
+    const { fixture, router, wait } = await failedPuzzle('de', { 'Try again': { Translated: 'Noch einmal' } })
+    const [failed, retry] = [wait.querySelector('span'), wait.querySelector('button')]
+    expect(failed.textContent).toBe('The puzzle could not be loaded. ')
+    expect(wait.textContent).toBe('The puzzle could not be loaded. Noch einmal')
+    expect([failed.getAttribute('lang'), failed.getAttribute('dir')]).toEqual(['en', 'ltr'])
+    expect(retry.textContent).toBe('Noch einmal')
+    expect(retry.hasAttribute('lang')).toBe(false)
+    // The language has no row for the title's words: the tab has the English title, which is
+    // the two names with the row's own words between them.
+    expect(TestBed.inject(Title).getTitle()).toBe(DAILY_TITLE)
+    expect(dailyTitle(SHELL_WORDS.title)).toBe(DAILY_TITLE)
+
+    // A language file that has the row arrives: the names stay, the words are the language's.
+    const german = { 'a daily Wingspan puzzle': { Translated: 'ein tägliches Wingspan-Rätsel' } }
+    TestBed.inject(MockStore).setState({ app: { language: 'de', translatedContent: german } })
+    fixture.detectChanges()
+    expect(TestBed.inject(Title).getTitle()).toBe('Birdle – ein tägliches Wingspan-Rätsel | Wingsearch')
+
+    // Away from the puzzle the tab has the list's title, and a later language file leaves it alone.
+    await router.navigateByUrl('/')
+    fixture.detectChanges()
+    expect(TestBed.inject(Title).getTitle()).toBe(HOME_TITLE)
+    TestBed.inject(MockStore).setState({ app: { language: 'de', translatedContent: {} } })
+    fixture.detectChanges()
+    expect(TestBed.inject(Title).getTitle()).toBe(HOME_TITLE)
   })
 })

@@ -16,7 +16,7 @@ import { test, expect, tiles, searchBox, openFilters } from './fixtures'
 
 const UKRAINIAN_FILE = /\/media\/jost-ukrainian-wght-(normal|italic)\.woff2$/
 // The site's languages other than Ukrainian; '' is English, which has no cookie.
-const OTHER_LANGUAGES = ['', 'de', 'dk', 'es', 'fr', 'jp', 'lt', 'nl', 'pl', 'pt', 'tr']
+const OTHER_LANGUAGES = ['', 'de', 'da', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr']
 
 interface Use { char: string, weight: string, style: string }
 

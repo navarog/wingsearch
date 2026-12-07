@@ -12,6 +12,7 @@ import { RouterTestingModule } from '@angular/router/testing'
 import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { TranslatePipe } from '../translate.pipe'
+import { WORDS } from '../words.directive'
 import { initialState } from '../store/app.reducer'
 import { AppState } from '../store/app.interfaces'
 
@@ -29,6 +30,8 @@ describe('DisplayComponent title', () => {
     card$ = new BehaviorSubject<unknown>(undefined)
     TestBed.configureTestingModule({
       providers: [
+        // The lookup, for the words of the note above a guess.
+        TranslatePipe,
         { provide: Store, useValue: { select: (s: unknown) => s === selectCard ? card$ : of([]), dispatch: () => {} } },
         { provide: MatDialog, useValue: {
           open: () => ({ afterClosed: () => NEVER }),
@@ -102,6 +105,8 @@ describe('DisplayComponent, the list behind a card\'s page', () => {
     open = new Map()
     TestBed.configureTestingModule({
       providers: [
+        // The lookup, for the words of the note above a guess.
+        TranslatePipe,
         { provide: Store, useValue: { select: (s: unknown) => s === selectCard ? card$ : of([]), dispatch: () => {} } },
         { provide: MatDialog, useValue: {
           open: (_: unknown, config: { id: string }) => {
@@ -186,6 +191,8 @@ describe('DisplayComponent leaving a card', () => {
         { provide: Router, useValue: { navigateByUrl, events: events$ } },
         { provide: ActivatedRoute, useValue: {} },
         { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
+        // The lookup the component asks for the words of its note.
+        TranslatePipe,
       ]
     })
     TestBed.runInInjectionContext(() => new DisplayComponent()).ngOnInit()
@@ -349,6 +356,8 @@ describe('DisplayComponent, a card of each kind that has closed', () => {
         { provide: Router, useValue: { navigateByUrl, events: NEVER } },
         { provide: ActivatedRoute, useValue: {} },
         { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
+        // The lookup the component asks for the words of its note.
+        TranslatePipe,
       ]
     })
     TestBed.runInInjectionContext(() => new DisplayComponent()).ngOnInit()
@@ -405,8 +414,9 @@ describe('DisplayComponent suggestion note', () => {
   beforeEach(() => {
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
-      declarations: [DisplayComponent, TranslatePipe],
+      declarations: [DisplayComponent, ...WORDS],
       providers: [
+        TranslatePipe,
         provideMockStore({ initialState: { app: initialState } }),
         { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['sendEvent']) },
         { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open', 'closeAll', 'getDialogById']) },

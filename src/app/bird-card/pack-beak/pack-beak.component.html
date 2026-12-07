@@ -1,14 +1,21 @@
 <!-- Where the Fan Art Pack's card of this bird faces another way than the regular card: both
      directions, and the one the beak filter reads. Nothing for any other bird. -->
+<!-- Each line says on itself when its words are English inside another language, with the two
+     attributes the site's `appEnglish` writes: this part is also drawn where that directive is not
+     at hand. The word "Neither" stands inside a line, so it speaks for itself only where its
+     language is not the line's. -->
 @if (differs) {
   <div class="pack-beak">
-    <div class="beak-label">{{words('Beak direction')}}</div>
+    <div class="beak-label" [attr.lang]="lang('Beak direction')" [attr.dir]="dir('Beak direction')">{{words('Beak direction')}}</div>
     <div class="beak-directions">
-      <span class="direction">{{words('Fan Art card')}}
-        <span class="icons" [innerHTML]="fanArtBeakIcons || words('Neither') | iconize"></span></span>
-      <span class="direction">{{words('Regular card')}}
-        <span class="icons" [innerHTML]="regularBeakIcons || words('Neither') | iconize"></span></span>
+      <span class="direction" [attr.lang]="lang('Fan Art card')" [attr.dir]="dir('Fan Art card')">{{words('Fan Art card')}}
+        <span class="icons" [attr.lang]="wordLang(fanArtBeakIcons, 'Fan Art card')" [attr.dir]="wordDir(fanArtBeakIcons, 'Fan Art card')"
+          [innerHTML]="fanArtBeakIcons || words('Neither') | iconize"></span></span>
+      <span class="direction" [attr.lang]="lang('Regular card')" [attr.dir]="dir('Regular card')">{{words('Regular card')}}
+        <span class="icons" [attr.lang]="wordLang(regularBeakIcons, 'Regular card')" [attr.dir]="wordDir(regularBeakIcons, 'Regular card')"
+          [innerHTML]="regularBeakIcons || words('Neither') | iconize"></span></span>
     </div>
-    <div class="beak-note">{{words('The beak filter uses the regular card.')}}</div>
+    <div class="beak-note" [attr.lang]="lang('The beak filter uses the regular card.')"
+      [attr.dir]="dir('The beak filter uses the regular card.')">{{words('The beak filter uses the regular card.')}}</div>
   </div>
 }

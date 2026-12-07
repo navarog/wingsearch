@@ -4,14 +4,14 @@
      other card it is the list, and the page is closed with the word for it. A card that was opened
      from the daily puzzle is handed the words of its way back, and closes as from a question. -->
 @if (wayBack) {
-  <button type="button" class="back" matDialogClose><span aria-hidden="true">‹</span> {{wayBack()}}</button>
+  <button type="button" class="back" matDialogClose><span aria-hidden="true">‹</span><span [appEnglish]="!!wayBackEnglish?.()"> {{wayBack()}}</span></button>
 } @else if (fromQuestion) {
-  <button type="button" class="back" matDialogClose><span aria-hidden="true">‹</span> {{backToTheQuestion}}</button>
+  <button type="button" class="back" matDialogClose><span aria-hidden="true">‹</span><span [appWords]="backToTheQuestion" before=" "></span></button>
 } @else {
-  <button type="button" class="back" [matDialogClose]="toTheList"><span aria-hidden="true">‹</span> {{words('All cards')}}</button>
+  <button type="button" class="back" [matDialogClose]="toTheList"><span aria-hidden="true">‹</span><span appWords="All cards" before=" "></span></button>
 }
 <!-- A screen reader has the name from the page's heading, which is also the dialog's name. -->
-<span class="bar-name" [class.shown]="named" aria-hidden="true">{{name}}</span>
-<button mat-icon-button matDialogClose class="close" aria-label="Close">
+<span class="bar-name" [class.shown]="named" aria-hidden="true" [appEnglish]="english">{{name}}</span>
+<button mat-icon-button matDialogClose class="close" appLabel="Close">
   <mat-icon>close</mat-icon>
 </button>

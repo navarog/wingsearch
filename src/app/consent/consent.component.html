@@ -2,15 +2,16 @@
     <div class="body">
         <!-- While visits are counted without cookies the question is about Google Analytics alone, and
         says first what is counted either way. With no count it is the question it always was. -->
-        <strong id="consent-heading">{{ heading() }}</strong>
+        <strong id="consent-heading" [appEnglish]="english(headingWords)">{{ heading() }}</strong>
         @if (counted(); as line) {
-            <p class="counted">{{ line }}</p>
+            <p class="counted" [appEnglish]="countedInEnglish()">{{ line }}</p>
         }
-        <p class="text">{{ t('If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.') }}</p>
+        <p class="text" [appEnglish]="english('If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.')"
+            >{{ t('If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.') }}</p>
     </div>
     <mat-card-actions>
         <!-- Two identical buttons on purpose: declining has to be exactly as easy as accepting. -->
-        <button type="button" class="choice" (click)="accept()">{{ t('Accept') }}</button>
-        <button type="button" class="choice" (click)="decline()">{{ t('Decline') }}</button>
+        <button type="button" class="choice" (click)="accept()" appWords="Accept"></button>
+        <button type="button" class="choice" (click)="decline()" appWords="Decline"></button>
     </mat-card-actions>
 </mat-card>
