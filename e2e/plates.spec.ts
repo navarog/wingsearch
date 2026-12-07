@@ -63,15 +63,17 @@ const BARBET = 376
 // The plates whose credit takes the most lines under the page's plate (measured over every plate
 // in every language, in a column 270px and 320px wide): the long name of a library, a second
 // species on the plate, a library's citation. And a hummingbird's, which has no sentence about a beak.
-// Of the plates from books: one of the six from the book with the longest title, whose credit also
-// has a sentence after its ground and is the longest of a bird's page, and one with the longest ground.
+// Of the plates from books: two of the six from the book with the longest title, whose credit also
+// has a sentence after its ground, and one with the longest ground. Both of the two were edited
+// after the cut, which a credit says in a line more; the second's line names two things that were
+// done and takes two lines, and its credit is the longest of a bird's page.
 // The next two are a bird and a hummingbird whose scan is under a licence that asks for credit,
 // which is one line more (plates-licence.spec.ts holds what that line says): the hummingbird's is
 // the longest of a hummingbird's page.
 // The last two have a sentence after their ground that came later: the longest ground with the
 // sentence that the source states no rights, and the sentence about a name that was first given to
 // another bird.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 401, 269, 2017, 656, 99]
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99]
 // The languages that have words of their own for the credit.
 const WORDED = ['en', 'de', 'dk', 'es', 'fr', 'jp', 'nl', 'pl', 'pt', 'uk']
 // The four of them whose words take the most room on a phone.

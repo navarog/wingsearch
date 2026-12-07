@@ -2534,7 +2534,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (443 of the 491; see "The larger picture" under "The historical plates"):
+    where the plate has one (431 of the 491; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -2620,25 +2620,29 @@ A bonus card keeps its dialog.
     and the credit arrives after the page is drawn,
     so without the room the bonus cards and the rulings under the first rows moved down when it came.
     The room is the height of the longest credit in any language:
-    303px on a bird's page,
+    322px on a bird's page,
     in the 270px column (1200 to 1423px) and in the 320px one alike,
     and 201 and 182px on a hummingbird's page,
     whose credit has no sentence about a beak.
-    The longest of a bird's page is the credit of the Acorn Woodpecker's plate, 302.7px in both columns (in the wide one in German and Japanese only).
+    The longest of a bird's page is the credit of the Greater Roadrunner's plate, 321.5px in both columns (in the wide one in German and Japanese only).
     It is one of the six plates from Cassin's *Illustrations*: the book's title takes three lines, and after the ground comes the sentence about the copyright notice in the source's record of the book.
-    And it is the one of the six that was edited after the cut, which its credit says in a line more (21px; see "A plate can be edited after the cut" under "The historical plates").
-    The other five come to 281.8px, which was the room (282px) until that line.
+    And it is one of those of the six that were edited after the cut, which a credit says in a line more (21px; see "A plate can be edited after the cut" under "The historical plates").
+    The Roadrunner's line names two things that were done, "background removed, edges softened", and takes two lines in either column (19px more).
+    An edited plate of the six whose line is one line comes to 302.7px,
+    which was the room (303px) while the Acorn Woodpecker's was the one edited plate of the six,
+    and one that was not edited to 281.8px,
+    which was the room (282px) before that.
     Three plates whose scan is under a licence that asks for credit come to those 281.8px in the narrow column: such a credit has a line more than the others, two lines of text (38px) in either column.
     So do two more of the edited plates, in Polish (the Asian Koel's and the Andean Condor's).
     The longest of a hummingbird's page are the credits of the hummingbirds whose scan is under such a licence, 200.4px in the narrow column and 181.6px in the wide one.
     Before the plates from books the room of a bird's page was 244 and 223px,
     and it was 264px while their credit said in a shorter sentence that the source states no rights;
     a hummingbird's was 142 and 123px before the plates under a licence.
-    A usual credit is 100 to 135px shorter (on every eighth plate of the pack,
+    A usual credit is 120 to 155px shorter (on every eighth plate of the pack,
     in English and German,
     the middle one left 78px in the narrow column and 96px in the wide one,
     when the plates from books came and the room was 264px,
-    which is 117 and 135px of today's),
+    which is 136 and 154px of today's),
     and that much paper stays empty under it;
     under a hummingbird's credit without the licence's line it is 59px more than before those plates.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
@@ -4724,9 +4728,9 @@ One more asset pack, `plates`: "Historical plates", the last option of the publi
 14.8 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 491 of the 747 bird and hummingbird cards (65.7%).
-443 of the 491 plates have a larger picture for a card's page as well,
+431 of the 491 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-37.8 MB,
+36.7 MB,
 which no list names and only that page asks for ("The larger picture" below).
 409 are files of Wikimedia Commons and 82 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
@@ -5237,10 +5241,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  443 of the 491 plates have a larger picture: 443 from the scan's own pixels and none enlarged by an upscaler.
-  48 keep the card's picture: 12 whose scans have hardly more of the bird than the card's picture, and of which an enlarged picture did not pass what is below, and the 30 that were edited after the cut.
+  431 of the 491 plates have a larger picture: 431 from the scan's own pixels and none enlarged by an upscaler.
+  60 keep the card's picture: 12 whose scans have hardly more of the bird than the card's picture, and of which an enlarged picture did not pass what is below, and the 42 that were edited after the cut.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 37.8 MB, 85 kB a plate and 220 kB at the most.
+  Together they are 36.7 MB, 85 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -5459,6 +5463,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   each is a row of the table of edited plates in the folder's README whose credit adds "background removed",
   and whether they were among the 22 was not written down.
   More plates of that kind have had their scene taken away after those three, the Common Kingfisher's among them, which the folder's README names as one of the 22.
+  More plates of that kind have had their scene taken away after those three, the Common Snipe's and the Black Swan's among them: the table of the folder's README names every plate that was edited.
   The others are the plain cut and their credits say nothing of an edit, which is why the list of credits speaks of a scene or a background that was taken away only where a credit says so.
   On the site a bird whose plate is held back is a bird without a plate.
 - **A plate can be edited after the cut**,

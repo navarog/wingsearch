@@ -564,9 +564,10 @@ test.describe('with the historical plates chosen, the page of every card that ha
   }
 
   // The longest credits: the long name of a library, a second species, a library's citation, a hummingbird's,
-  // the longest of a bird's page, from a book with a long title whose credit has a sentence after its ground,
+  // two from a book with a long title whose credit has a sentence after its ground, both edited after the cut,
+  // the second of them the longest of a bird's page,
   // and a bird's and a hummingbird's whose scan is under a licence that asks for credit.
-  const LONGEST = [497, 593, 95, 110, 692, 2002, 2, 269, 2017].map(id => WITH_PLATE.find(card => card.id === id))
+  const LONGEST = [497, 593, 95, 110, 692, 2002, 2, 140, 269, 2017].map(id => WITH_PLATE.find(card => card.id === id))
   const WIDTHS = [[320, 640], [360, 740], [761, 800], [1024, 768], [1199, 800], [1200, 800], [1423, 800], [1424, 900], [1920, 1080]]
   for (const [width, height] of WIDTHS) {
     test(`${width}px wide: the plates with the longest credits`, async ({ page, isMobile }) => {
