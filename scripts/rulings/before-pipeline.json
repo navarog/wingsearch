@@ -1,0 +1,276 @@
+{
+ "_README": [
+  "The rulings file as it stood before the pipeline: its copy in the last commit before the first",
+  "commit to the file that names a language model as co-author. `rows` is how many rows that copy",
+  "had. `texts` has, for each ruling id, the texts the copy had under it, each as the first 16",
+  "hex digits of the SHA-256 of its words (the text with every run of spaces made one space and",
+  "none at its ends); a text that stood under one id on several cards is there once.",
+  "drafted.py reads this file to tell a ruling that came with the pipeline from one that stood",
+  "before it: a text that a model worded is said to be drafted with a model only where its id",
+  "is not here, and to be edited with one where its id is here and its words are not.",
+  "Written by `drafted.py --record`, from git. That copy of the file never changes, so neither",
+  "does this record, and test/ruling-notes.test.mjs pins it. Never change it by hand."
+ ],
+ "commit": "b2b7f4de0c",
+ "date": "2026-01-11",
+ "file": "scripts/Wingspan - Rulings.tsv",
+ "rows": 186,
+ "texts": {
+  "01": [
+   "5966dac9251a916a"
+  ],
+  "02a": [
+   "66ca16a82a24ce1f"
+  ],
+  "02b": [
+   "dc355d284e514328"
+  ],
+  "02c": [
+   "982fd367b0bf438e",
+   "b85241286fbcb937"
+  ],
+  "02d": [
+   "2ba8e2f7ce758f58"
+  ],
+  "02e": [
+   "06cefd1136d2617d"
+  ],
+  "02f": [
+   "5b51390c5c8504fa"
+  ],
+  "02g": [
+   "95d2beb12aa3d8f0"
+  ],
+  "03a": [
+   "f409439548433822"
+  ],
+  "03b": [
+   "589309fb69eea0c7",
+   "768b37baac72ff50"
+  ],
+  "03c": [
+   "7eca611ab2822333"
+  ],
+  "20190117": [
+   "bed0ef98aabc348d"
+  ],
+  "20190122": [
+   "692102fa0ee7a8d7"
+  ],
+  "20190127": [
+   "13a4bf4730fa1bbd"
+  ],
+  "20190128": [
+   "a626813a020b1f28"
+  ],
+  "20190203": [
+   "4df695e143b93674"
+  ],
+  "20190205": [
+   "cfd6bf6202677ddc"
+  ],
+  "20190309": [
+   "0efe988ea0f0b7c7"
+  ],
+  "20190311": [
+   "3c805901f58a2200"
+  ],
+  "20190313": [
+   "f17eaaaadf113f4c"
+  ],
+  "20190406": [
+   "150d2d2694f2ad82",
+   "6d6c22a278f3679e",
+   "fe3879cf18f66ad2"
+  ],
+  "20190522": [
+   "2e9a141b77059951"
+  ],
+  "20190601": [
+   "83d60d830b140c2d"
+  ],
+  "20190724": [
+   "c3fbd909ecae776b",
+   "cad7b7300c361112"
+  ],
+  "20190729": [
+   "45d345679db41b5b"
+  ],
+  "20190908": [
+   "724ba04b4f2ec348"
+  ],
+  "20191010": [
+   "dc25507c1548eaa7"
+  ],
+  "20191126a": [
+   "45d345679db41b5b"
+  ],
+  "20191126b": [
+   "0bc9e9723de3366a"
+  ],
+  "20191127": [
+   "c3045af0f69e2e7a"
+  ],
+  "20191202": [
+   "838b38b4a45eb29e"
+  ],
+  "20191203a": [
+   "45d345679db41b5b"
+  ],
+  "20191203b": [
+   "993c81b33dfe7e68"
+  ],
+  "20191203c": [
+   "bec2f88a224e3c59"
+  ],
+  "20191204": [
+   "3b104d300743828c"
+  ],
+  "20191207": [
+   "2e9a141b77059951"
+  ],
+  "20191229": [
+   "fa6506b1296fce0f"
+  ],
+  "20200109a": [
+   "27bd91451d092fe0"
+  ],
+  "20200109b": [
+   "bb79d94fed293ef9"
+  ],
+  "20200116": [
+   "788abe9b0a57a180"
+  ],
+  "20200127": [
+   "0f224a9d5d5aa773",
+   "673ef883c0d6c19b"
+  ],
+  "20200203": [
+   "112dce5cb9ccbc1a"
+  ],
+  "20200204": [
+   "4ccc5434d26e08ce"
+  ],
+  "20200208": [
+   "84088236a532f2bc"
+  ],
+  "20200210": [
+   "19645a80990e3470"
+  ],
+  "20200222a": [
+   "1704b311b8066a64"
+  ],
+  "20200229": [
+   "22f2f899d2955fb9"
+  ],
+  "2020022b": [
+   "34975a39bd3facfb",
+   "c279a3425f131525"
+  ],
+  "20200330": [
+   "6157377c26bc89ec"
+  ],
+  "20200404": [
+   "d3e3ac04bdb3e2a6"
+  ],
+  "20200405": [
+   "49689e4c9dba0ad6",
+   "65f3bd0ac3de2f19",
+   "a3cb36a99b71eb1f",
+   "baddda9a7066a96f"
+  ],
+  "20200511": [
+   "ab4954814ffde160"
+  ],
+  "20200617": [
+   "6f9c212963392620"
+  ],
+  "20200712": [
+   "4d44cbf9bd393c57",
+   "9677693c5227be9f"
+  ],
+  "20200716a": [
+   "4ea1b89352154b41",
+   "51c8904f975acd91",
+   "91c3d6f6ee26fe61",
+   "9406dbe52efc6fe0",
+   "c559ab619f1c016f"
+  ],
+  "20200716b": [
+   "ba700783b37c65f8"
+  ],
+  "20200719": [
+   "8d7e7f9d68b0570d"
+  ],
+  "20201003": [
+   "a53e01d31b7edfeb",
+   "da5d0eba9f0f3314"
+  ],
+  "20201009": [
+   "1043c8fb14d58a9a",
+   "27ee3b979166c49e",
+   "6c84cbbccf2e58ff",
+   "e5d48fb94170a737"
+  ],
+  "20201010": [
+   "091c573eced94280",
+   "45d345679db41b5b",
+   "e49d093931805c59",
+   "fca908424aa5b798"
+  ],
+  "20201011": [
+   "7e7a1ad5aea2f8d4",
+   "ae4639d50384f52a"
+  ],
+  "20201116a": [
+   "b225aa6608026d77"
+  ],
+  "20201116b": [
+   "e13733af7927662c"
+  ],
+  "20201117": [
+   "e4c41a36be13f03e"
+  ],
+  "20201204": [
+   "91e321adbbebd561"
+  ],
+  "20201211": [
+   "2d81504fa6c50738"
+  ],
+  "20210101": [
+   "5fae3eb8d5b6f947",
+   "714613f23251ac4d"
+  ],
+  "20210108a": [
+   "013539a2c27ca442"
+  ],
+  "20210108b": [
+   "a3a73d544956a278"
+  ],
+  "20210119a": [
+   "523b3bcb1252dbe5"
+  ],
+  "20210199a": [
+   "278e688420c210ef",
+   "2e4ccc095c5a5e17",
+   "3e46e541ab40958a",
+   "523b3bcb1252dbe5",
+   "7873a5153c0da7ff",
+   "e04d98329feb14d8"
+  ],
+  "20210199b": [
+   "0e866c3b809bd791",
+   "c2e4e596602991c2",
+   "e31d6de71f54e8ca"
+  ],
+  "20210206": [
+   "ba5563e276d8be45"
+  ],
+  "20210318": [
+   "7d2e6e4ace30e268"
+  ],
+  "20260111": [
+   "7b92ab90da5fd1ce"
+  ]
+ }
+}

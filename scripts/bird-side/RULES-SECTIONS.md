@@ -1,0 +1,449 @@
+# The bird side in sections: how a fact gets onto a page
+
+These are the rules the twenty pages in sections were built by, and that `build/page/sections.py` and
+`build/page/test_sections.py` hold. They are the rules of the first three pages (Peregrine Falcon, Wrybill,
+Sri Lanka Frogmouth) with the nine decisions as ruled on 5 December 2026 (S1 to S9) and the second reader's
+notes 15 to 22 built in; section 13 lists what changed. Where a rule is held by code, the line says by which:
+**G** the generator refuses to build the page, **T** a test of the checker is red, **R** a second reader's
+recorded verdict, without which T is red. A rule with none of the three letters is a rule of writing and is
+held by nothing but the writer; section 12 lists those. The counts on the twenty pages are in
+`BUILD-REPORT.md`.
+
+## 1. What a page is
+
+A page has parts in one order: the lead, Its size, Habitat, Food, Nesting, Behaviour, Range, Conservation, Fun
+facts, Its names; then the links out and the sources. (G, T)
+
+- The **lead** is the page's own: the one thing the bird is known for, under a title of its own ("The
+  dive", "The bill", "The acorn store", "The crossed bill").
+- A part has **two to four tiles**; Fun facts has two or three facts. A tile is one of: a line (with at most
+  one smaller line under it), a figure or two, a ruler, a row of food pictures, the status, a block of
+  Wikipedia's own words. In Range the map counts as one tile. What the game card prints stands as a dashed
+  line beside the tiles and is not counted. (G, T)
+- A part's heading is a heading (`h2`), one per part, and carries no sign (S5). A part may carry its own
+  title ("Size and look", "Where it lives"); the row of names at the top lists the parts as titled and
+  stays (S8). (T)
+- **The top bar of a page is only an "×" on the right.** (T)
+- Nesting shows the eggs in a clutch as a figure, a line on the eggs, a line on the nest, and the card's
+  nest type named as the card's. Conservation shows the status, the year of the source Wikidata names for
+  it, what the status means, and that it was read from Wikidata alone. Range shows the map. (T)
+- A part with nothing sourced is **left out** (section 6). Two thin parts may stand as one under one of the
+  two places in the order.
+
+## 2. Every line has its own source, in pinned bytes
+
+A page rests on four kinds of source and on nothing else. Every statement of a page has at least one line in
+`FACTS.tsv`, with the source in the form that file had for the first layout's pages, and thirteen more columns
+for the new kinds (`part`, `source_kind`, `source_revision`, `licence`, `sentence_sha256`, `sentence_words`,
+the five columns of the measure of section 4, `shown_as`, `second_reader`).
+
+| Source | What a line may take from it | What the record keeps | Held |
+|---|---|---|---|
+| An old book (public domain) | a passage of the proved data: its exact words in quotation marks, a figure turned into metric as on the first layout's pages, or the fact in our words | book, printed page, leaf, the passage, the file of the text layer and its SHA-256 | T: the passage is the passage of the proved data |
+| Wikipedia (CC BY-SA 4.0) | a fact, in our own short words; a figure with its unit, its span and its hedge; never a sentence, never a paragraph; its own words only as section 4 says | the article, the revision number, the place of the sentence (`wp:<section>/p<n>/s<n>`), **the SHA-256 of the sentence and the number of its words, not the sentence** (S9), the pinned file and its SHA-256, the licence | T: the sentence is read anew from the pinned revision at that place and must have the recorded hash; a figure must stand in it with its unit and its hedge |
+| Wikidata (CC0) | the value of a statement that carries a reference of its own, in Wikidata's own label | item, property, value, the reference as Wikidata gives it, the revision | G, T: the value stands in the pinned item with a reference |
+| The game card | what the card prints (the nest type), named as the card's | the site's own data file and its commit | T |
+
+- **Pinned** means: each file was fetched once, is listed in `build/tools/sections-sources.json` with its
+  address, the time of the request, its bytes and its SHA-256, and the test refuses a file that is not the
+  listed one. A line whose sentence is no longer in the file is red; so is a file with one byte changed. (T)
+- **No file of the record holds a sentence of Wikipedia's** (S9). The pinned articles themselves are the
+  only place where the sentences stand; they stay in the build's sources and are never part of a page or of
+  what goes into a repository. `FACTS.tsv` keeps place and hash. The record of the readings keeps the line,
+  the SHA-256 of what was read, where its grounds stand, and the reader's note with every row of five words
+  of the article cut to three. The notes of a spec (`why`, `candidates`, `doubts`, `status_read`) are held
+  the same way (`build/tools/sections_scrub.py` cuts, the test refuses). A failing test names the place of
+  a sentence and its first four words. (T; `build/tools/sections_handover.py` reads a whole folder for it.)
+- A **Wikidata statement without a reference** is never shown. (G)
+- A Wikidata statement **whose own reference is a work this site links and never copies** is not shown
+  either (the Cornell Lab's sites, and the printed forerunner of one of them) (S6). (G)
+- A **count that Wikidata gives with a fraction** (a "litter size" of 4.5) is not shown, neither as a figure
+  nor in a line: it is by its look a mean, the item does not say so, and a page cannot say "on average" with
+  a source. A whole number may stand as a count (the Red Junglefowl's clutch of 6). (G, T)
+- The **conservation status** is Wikidata's value, with the year its reference names, always; the page
+  says in words that it was read from Wikidata and not from the Red List. The year is one of three kinds, and
+  the line says which: the Red List's edition, the year a source was published, or the year Wikidata looked
+  it up. (G, T)
+- **When a pinned sentence of the article states another status, or a newer year, both are shown, each with
+  its source** (S3): the status tile carries a second line, "Wikipedia's article: …", in our own words, with
+  its "i". Nothing is corrected silently. How it is held: the generator finds every sentence of the article
+  that speaks of a status (the IUCN, the Red List, a category's name, "listed as …"); each must either be
+  what the second line rests on, or be named in the spec (`status_read`, with the reason: the same status
+  and no year; a country's list, not the Red List; not about this bird). For every sentence named and not
+  shown a second reader is asked one question: does this sentence state no other Red List status of the bird
+  and no newer year? Only "true" passes. (G, R, T) The words such a sentence is known by were widened after
+  the second reading of the twenty ("at risk", "special concern", "extirpated", "considered endangered", a
+  status word beside an Act, a list or a committee): a country's listing had gone past the first pattern.
+- **A listing that is not the Red List's** goes one of two ways. A listing by a country's own body that
+  stands today is shown beside the status, as the second line (Canada for Sprague's Pipit, the Bobolink and
+  the Peregrine Falcon; Singapore for the Red Junglefowl). A listing of a state, a province or an island
+  group, a listing that has ended, and a listing under an "if" is at most an ordinary line of the part
+  (California for Swainson's Hawk; the list of the United States that the Peregrine left in 1999), and is
+  named in `status_read` either way.
+- **What a status means** is one fixed line per status, in this site's own words, the same on every page
+  (S4). The five lines were read once more by a second reader for truth and plainness; the record
+  (`build/page/sections/status-means.json`) holds each line's SHA-256, and the test is red when a line is
+  changed and not read again. (R, T) They have no pinned source: the Red List was not read.
+- **Nothing of the Cornell Lab's sites** is on a page but links: no text, no figure, no map, no picture. (T:
+  their names stand only inside the links out.)
+
+## 3. A second reader for every line of ours
+
+A script can tell that a sentence stands in a file. It cannot tell that our line says what the sentence says.
+So every line in our own words, every figure with what the page says it is ("How long: 34–58 cm"), every
+"looked for, and not found" note, every note under a ruler, under food pictures or under a map, every title
+and name a page's spec gives (the title of a part, the name of a ruler's row, the words before a book's
+quotation or over a block), **every place of a map that rests on Wikipedia, and every sentence about a status
+that a page does not show** is given to a second reader with the words it rests on and nothing else. A title
+or a name is read against the statements it stands over, and has its row in `PAGE-TEXTS.tsv` (mark "name"):
+on the page it carries the same mark as the build's fixed words, but it is no fixed word and not on the
+approved list. (T) The reader answers true, doubt or false. Only "true"
+passes, and the verdict is held to the very words read, by their SHA-256: when the line changes, or a word of
+its grounds, the line is unread again. (R, T)
+
+The reader is a fresh model call with no tools and no memory of the writing; it is given the line, its
+grounds and the one question. A reader's doubt is not argued with: the line is written again until its
+grounds carry it, or it is dropped.
+
+What the readers caught on the seventeen new pages was of the same few kinds as on the three: a hedge lost
+("often", "usually", "may", "can", "only", "estimated"), a thing added that the source does not name, a
+stronger verb than the source's ("keeps to" for "prefers"), a plural the grounds did not carry, and a line
+about the map that said less land than the map fills. `BUILD-REPORT.md` has the counts, bird by bird.
+
+## 4. Wikipedia's words: the measure, the threshold, what happens over it
+
+A line is ours when it says a fact in our own short words. `build/tools/overlap.py` measures every line of
+ours against each sentence of the article. Words are compared in lower case, without punctuation.
+
+- **Longest shared run**: the longest run of words that stands in both, word for word.
+- **Share in runs**: the share of the line's words that lie inside shared runs of three words or more.
+- **Share in order**: for a line of eight words or more, the share of its words that stand in the sentence in
+  the same order, with other words between them or not. It catches the short line that follows a sentence
+  closely without a long run (a first wording of the Frogmouth's roost measured: run 3, share in runs 0.30,
+  share in order 0.70).
+
+**A line is close when its longest shared run is 5 words or more, or its share in runs is 0.6 or more, or
+(from eight words) its share in order is 0.7 or more.** Each sentence is measured by itself and the nearest
+counts. A close line is refused by the generator. (G, T) The writer then does one of two things:
+
+1. writes it again, until it is not close; or
+2. shows the words as Wikipedia's: in a block of their own, in quotation marks, that carries the mark
+   "Wikipedia · CC BY-SA 4.0" and a link to the very revision (S2); the record says "Wikipedia's own words,
+   in a block marked CC BY-SA 4.0" for it. A block holds a part of one sentence, never the whole of
+   one, and at most 40 words, and stays in English in every language (S7). (G, T) A part, because the record
+   and the sheet for translation hold a block's words too, and no file but the pinned article holds a
+   sentence (S9).
+3. A figure that Wikipedia writes in words ("three or four, rarely five") stands in quotation marks like a
+   book's, with the line **"Wikipedia's words."** right under it: the sources say that words in quotation
+   marks are a book's unless the page marks them as Wikipedia's. (G, T)
+
+**What is measured** (the second and third are new with the twenty):
+
+- every line that rests on Wikipedia, against the sentences it cites (G) and against every sentence of the
+  article (T);
+- **every line that rests on a book, on Wikidata or on the card as well**, against every sentence of the
+  article: a line of the page's own may not run along the article by chance or by habit (G, T). The line
+  under a map's legend is the first layout's; where that line itself is close, the spec words it anew and it
+  is read again;
+- **every title and every name** (the title of a part, the name over a figure, the name of a ruler's row,
+  the words before a quotation, a note), against every sentence of the article, by the same three measures
+  with one difference: the share in runs counts only from five words, since a name of three or four words
+  that a sentence has too is a name and not a copy. (G, T: `sections.label_measure`.)
+
+Three lines on each side of the threshold, as measured on the first three pages
+(`build/page/sections/rewritten.json` keeps the first wordings that were over it, as the test's examples):
+
+| | The line | Longest shared run | Share in runs | |
+|---|---|---|---|---|
+| over | "Older names: the duck hawk in North America, the black-cheeked falcon in Australia." | 6 | 0.86 | written again |
+| over | "The nest is a small pad of moss, lined with down and covered outside with lichen and bark." | 7 | 0.72 | written again |
+| over | "As a rule, only those that breed in Arctic climates travel far for the winter." | 5 | 0.33 | written again |
+| under | "In the past it has also been called the duck hawk (North America) and the black-cheeked falcon (Australia)." | 4 ("the black cheeked falcon") | 0.53 | stands |
+| under | "It usually strikes prey in mid-air, with a clenched foot; the blow stuns or kills." | 4 ("with a clenched foot") | 0.44 | stands |
+| under | "Its feathers have the colours of dried leaves, and it roosts quietly on a branch: hard to see." | 4 ("of dried leaves and") | 0.39 | stands |
+
+**A word or two under a food picture** ("pigeons and doves", "waterfowl") and **a land's name in the map's
+legend** ("New Zealand", "Otago") are Wikipedia's exact words, as a book's are on the first layout's pages:
+they are shown as a statement of the kind "exact words", in quotation marks, and the measure does not apply
+to them. A land's name is at most 6 words; a row of lands that one sentence names one after the other, at
+most 20. (G)
+
+**The box behind an "i" names the place of Wikipedia's sentence and never shows it** (S9). For a line that
+rests on Wikipedia the box says: "Wikipedia, “Peregrine falcon”, section “Speed”, paragraph 1, sentence 4, as
+the article stood on 28 November 2026.", then "The sentence is not copied here. Wikipedia's text is under CC
+BY-SA 4.0." and a link to that very revision at the section. For a figure the box adds how the figure is
+written there ("The figure stands there as “184 km/h”"): the number, its unit and its hedge, at most 8 words.
+(G, T) A book's passage is still shown in its box: the books are public domain.
+
+**A figure keeps its hedge.** The generator knows these words of a sentence as hedges and refuses a figure
+that drops one: about (around, roughly, approximately), nearly (almost, close to), over (more than), up to
+(reaches, as many as, as much as, as long as, as large as, as heavy as, as high as), usually (generally,
+typically), under (less than). A hedge the generator does not know ("at least", "fewer than", "greater
+than") is kept in the name over the figure, which a second reader holds against the sentence.
+
+**No sentence of Wikipedia's stands whole on a page, and no paragraph.** Held on the page as it lies on the
+disk, boxes and all, against every sentence of the pinned revision, cited or not (T):
+
+- outside a marked block, no sentence of five words or more stands whole;
+- no paragraph has all its sentences on a page, a marked block counted (a word or two that head a list,
+  shorter than five words, are no paragraph);
+- no text of a box, a note or the sources shares a run of five words with a sentence;
+- **the words of Wikipedia's a page shows are few**: at most 80 words and at most 5% of the words of the
+  article's text, counted twice: as the generator knows them (the block, the words under food pictures, the
+  names in the map's legend, how figures are written), and in the page's own text (every word that stands in
+  a row of five or more which a sentence of the article has too; a book's passage that meets one by chance
+  is counted as well). On a short article 5% is 20 to 40 words: the writer spends them on the figures that
+  matter and says the rest in a line.
+
+**How a reader is told which words are under which licence.** Three places, and they say the same:
+the block itself carries the mark and the link to the revision; every box behind an "i" that rests on
+Wikipedia says that the sentence is not copied and that Wikipedia's text is under CC BY-SA 4.0, with the link
+to the revision; and the sources end with one line. On a page with a block: "Words in a box marked “Wikipedia
+· CC BY-SA 4.0” are Wikipedia's own and stay under that licence; so do the few words of Wikipedia's quoted
+behind an “i”, in the map's legend or under a food picture. Words in quotation marks are an old book's own,
+unless the page marks them as Wikipedia's; the books are in the public domain. Every other line is this
+site's own wording of a fact. Wikipedia's sentences are not copied here: an “i” names the place in the
+article and links to it." On a page without a block the line says the same without its first clause. The
+sentence on the books' words is new (note 19): a page quotes a book in quotation marks, and "every line is
+this site's own wording" was too round. (T)
+
+## 5. Which source wins
+
+Two sources that disagree are both kept, and both are shown: one on the page's face, the other in the box
+behind its "i" under "Another source" (or, where the difference is itself worth a reader's eye, in a small
+line right under the figure). Both have their lines in `FACTS.tsv`; the second says "another source's figure,
+in the box of …". Which stands on the face:
+
+1. **A figure of the living bird** (a length, a weight, a clutch, days on the eggs, a count of birds): the
+   newest source that states it with a unit. On the twenty pages this is nearly always Wikipedia's sentence;
+   a measured specimen in an old book is one bird, and stands behind. Where only a book has the clutch, the
+   book's words stand as the figure, in quotation marks.
+2. **The status**: Wikidata's, always; what the article states otherwise beside it (section 2).
+3. **What only one source has** stands as that source's, and the line names it when it is old: "An 1873
+   book says …".
+4. **Where the old book knows more** (a measured bill, what the bird was called, who first described it),
+   the book stands on the face.
+5. **A number carries its unit, and a span stays a span.** "34–58 cm", "usually 3–4 eggs", "about 12–26°":
+   the hedge of the source is part of the figure and may not be dropped. (T)
+6. **Sources that disagree about one thing and cannot be ranked are all shown as what they are.** The
+   Peregrine's dive has three speeds in one article: the page sets all three on one ruler, each row named
+   for its kind, and says under it that they do not agree.
+
+Every disagreement met while writing a page is kept in its spec (`doubts`), with how it stands on the page.
+
+## 6. When nothing sourced exists for a part
+
+The part is **left out**. No line stands in its place on the face of the page: not "No sourced note on
+nesting yet", and never a sentence that fills the gap. What was looked for and not found is said **once, in
+the sources**, each on a line of its own: "Looked for, and not found: a wingspan." Each has an "i", and the box
+behind it says what was read for it (the article's revision, the item's revision, the book's pages). (T)
+
+**"Not found" is said of the whole article, not of its sentences.** The reader of the article cuts its
+running text into sentences and cites nothing else; a weight that stands in a list of measurements or in a
+table is in the article all the same, one click from the page. So a note of a weight or a wingspan is held
+against everything the pinned article shows: its sentences, and every item of its lists, every row of its
+tables and of its box, every caption (`tools/wikipedia_read.py`, `rest`). Where the article has the thing,
+the note may not say "not found". It says **"Not shown:"**, what, and where the article has it ("Wikipedia
+gives it only in a list of measurements, which this page does not cite."). The generator refuses the wrong
+form either way, and the test reads the pinned bytes anew. (G, T) Four of the twenty pages have such a note.
+A note of something that has no fixed words (a threat, a trend) is held by its reader alone.
+
+Why left out, and not one honest line: a line "nothing on X yet" in the middle of a page reads as a promise
+and as a hole, on every page that has one, and a child reads it as a fact about the bird. In the sources it
+is what it is: an account of the search. A second reader checks each such note against the article, the
+item and the passages; the article is given whole, with its lists, tables, captions and box, and the reading
+is held to the SHA-256 of that text. (R)
+
+## 7. Fun facts
+
+Two or three on a page. A fun fact is a fact from a source like any other line: it has its "i", its line in
+the record and a second reader's "true". It is picked by this rule, in this order:
+
+1. **True of this species**, and said so by the source. Not of its family, not of one continent's birds.
+2. **Surprising to someone who knows nothing of the bird**: a thing done, counted or dated that a reader
+   would repeat. A record ("the oldest known lived 19 years") is not, by itself.
+3. **Short**: one sentence of ours, at most one smaller line under it.
+4. **Not said elsewhere on the page.** What the bird is known for is the lead, not a fun fact.
+5. **A guess of an old writer is told as a guess**, with the writer's year, or left out.
+
+Candidates that were weighed and not shown stay in the page's spec with the reason (`candidates`).
+
+## 8. Figures are pictures of quantity
+
+A figure is shown large with its unit, and where two or more figures share a unit they stand on one ruler,
+drawn by code from the numbers: a bar as long as its figure, a fainter end where the source gives a span,
+ticks with numbers under them. (T: a bar is as wide as its figure.) A ruler of shares ends at 100. Where a
+ruler is narrower than its six numbers need, it shows the first and the last alone (the lines between
+stay). The ruler's own width decides, in rem, not the page's in px, so that the rule holds in a narrow
+column and when the reader's text is set larger; the generator reckons what the numbers need from the two
+widest that stand side by side (a class `ax-…` on the ruler, a container query in `sections.css`). A large
+figure does not outgrow its tile either: it is capped at 17.5 % of the tile's width, which changes nothing at
+the usual text size from 320 px up. Rows of a
+ruler are named for what they are, and a name is read by the second reader (section 3) and measured (section
+4). Where a part shows a span, one line says what the fainter end means ("Where a source gives two figures,
+the fainter end of a bar or a line shows the larger."): once in a part, under the first ruler that has one.
+"Fainter", not "paler": in the dark theme that end is the darker one, and the word must be true of both
+(note 18; T). The pages add no chart of another kind, no row of cards and no table for a reader.
+
+A page may be its bird's own inside these rules: a ruler of male and female, of then and now, of the bird
+against its bill; a big figure with a plain name. Never a fact without a source for the sake of a nicer
+page.
+
+## 9. Pictures
+
+No picture on a page is drawn for it, and none is made by a model. A page shows only what the build already
+holds: a figure cut from a public-domain book, with its credit; the licensed icons of the food pictures; bars,
+rulers and the map, which code draws from numbers.
+
+An icon stands under a food word only where a reader, shown the picture **before** the word and asked what
+it shows, then said that it fits the word or is a fair stand-in for it. A stand-in is named in words under
+the pictures ("A shrimp stands for “minute crustaceans” …"). (G, R, T: the record is
+`build/page/sections/icon-readings.json`.) A food whose picture does not fit is said in a line.
+
+**No heading carries a sign** (S5).
+
+## 10. The map
+
+One map system, the one of the first layout's pages, on the base that draws no border: the only line on a
+map is the coast. (G: the generator refuses a map rule that strokes more than the coast. T: no stroke but the
+coast's; the base inside the page is the base's bytes.) **The box that the button "About this map" opens
+begins with: "This map draws no borders. A filled area shows where the book places the bird, not whose land
+it is."** The build's page generator writes the sentence there; the generator of the pages in sections
+refuses a page whose box of that id does not begin with it, and the test reads that very box. (G, T)
+
+**The fills come from the books**, as on the first layout's pages: each is a place a book names, in the
+book's words, read by a second reader there. **And a sentence of Wikipedia's that names a land the map has
+may add a fill or take one away** (S1):
+
+- The spec names the land's area, the kind (lives, breeds, winters, all year, or **not here**), the sentence,
+  and the land's name exactly as the sentence writes it. The generator refuses a name that does not stand in
+  the sentence. (G)
+- In the legend the place stands under its kind, after the book's places, in quotation marks, with the mark
+  **"Wikipedia"** and an "i" that names the sentence's place. "Not here" is a kind of its own with a line of
+  its own: the land is left plain, as if no book had filled it. (T) For the Peregrine Falcon that takes New
+  Zealand out of the world a book's one word fills.
+- A sentence adds or takes away; it does not say the book's map once more. The generator refuses a fill on
+  a land the book's map already shows with that kind, a fill that would paint over the whole of a book's
+  fill, and a "not here" on a land no book fills. (G)
+- Every such place is read by a second reader, who is given the sentence and this line: "On the map the area
+  “New Zealand” is left unfilled and listed under “Not here” (the bird is missing there), for these words of
+  Wikipedia's: “New Zealand”." Only "true" passes. (R, T) Two things the readers are for: that the sentence
+  says of this land what the kind says (breeds, winters, is missing), and that the area is the land named.
+- Where a sentence changes the map, the line under the legend (the first layout's, which may say "and no
+  other land") is worded anew and read again; its reader is given the legend and the map in words.
+- The box "About this map" says, after its first sentence, what a place marked "Wikipedia" is.
+- The credit of the map in the sources says whose words it is drawn from: "from the books' words" where
+  the map is the books' alone, "from the books' words and, where the legend says so, from Wikipedia's" where
+  a sentence fills or clears a land. (T)
+- **Which named lands are filled** is not yet ruled (the report's DECISION 3). What the twenty pages do: a
+  land the sentence names as a place of the bird is filled whole, singly or in a row of names. A land named
+  as where a range begins or ends is filled when it joins the map's other fills (Alaska, Mexico and
+  Guatemala for the Red-winged Blackbird) and is not when the lands between stay unnamed and it would stand
+  apart (Nicaragua for the Eastern Bluebird). A land named for a cut-off population is not filled. A part
+  of a land ("parts of Colombia", "northern Queensland", "southern Brazil") is filled whole on two pages and
+  not drawn on a third: until the owner rules, a writer says in the line under the map which was done.
+- Nothing is read from a map of someone else's.
+
+**Under every map one line says what the map is filled from and where it still differs from the lines under
+it.** (G: a range without that line is not built. R, T: the line is a note; its reader is given the fills,
+the lines of the range and the map in words.) Three of the twenty:
+
+- Peregrine Falcon: "The map is filled from a book of 1903 that calls the bird cosmopolitan. New Zealand is
+  left plain for a sentence of Wikipedia's; the other lands the first line below names as missing are not
+  taken out."
+- Trumpeter Swan: "North America and Ontario are filled from a 1903 book. Two lands are marked for words of
+  Wikipedia's: Alaska, where the most pairs breed, and Mexico, “not here”, where the bird is counted as
+  gone."
+- Sri Lanka Frogmouth: "The map is filled from a book of 1895 and shows Sri Lanka alone. The Western Ghats of
+  India, named in the line below, are not drawn." (No sentence names a land the map has as an area of its
+  own: the Western Ghats are a mountain range.)
+
+**The picture test of a map inside a page** (`build/tools/test_page_maps.py`, the first layout's) is run on
+the pages in sections as they stand. It was mended for them in this build's copy (note 15): it reads the
+light theme's colours for a light browser (the pages in sections carry a dark theme, whose rules came last
+in the style and were taken for the map's colours), and it knows a land left plain. `README-SECTIONS.md`
+says exactly what changed.
+
+## 11. Links out, and what a page asks for
+
+The links out are the live site's own, made the same way: eBird by the bird's code, All About Birds by its
+name where the live site links it, Wikipedia by the article. They are links and nothing more; nothing of
+those sites was read. (T: a link goes only to a listed host; the names of the Cornell Lab's sites stand
+nowhere but in the links.)
+
+A page is one file. It asks for nothing: no script, no font or picture from another address. (T; and
+measured in a browser that can reach no host: each page asked for its own file and nothing else.)
+
+**Every character of a page stands in a font file the page carries.** `build/page/sections/fonts/fonts.json`
+lists every font file of the build with its SHA-256 and the characters it holds. **The list is written by
+`build/tools/sections_fonts.py` from the files' own character maps and never by hand** (note 16): the
+checker of the pages is standard library only and cannot open a compressed font file, so it goes by the
+list, and a test of its own (`build/page/test_sections_fonts.py`, which needs fontTools) reads the files
+anew and is red when the list claims a character a file does not hold. The generator refuses a character no
+file holds, and a page that needs more than the Latin files carries the site's own Latin Extended files of
+the same family as well, each with the range it serves. (G, T) The two further files are the site's own
+(`src/assets/fonts/` of its repository, unchanged), under the SIL Open Font License 1.1; the licence's text
+is `build/tools/fonts/Jost-OFL.txt` (note 21).
+
+Light and dark: a page follows the reader's setting. The dark colours of the bars and the map are steps of
+the same four hues, measured against the dark land and the dark sea. A picture from a book keeps its own
+light paper.
+
+**An "i" has 40 px to be touched**, also where one stands right under another: a smaller line under a line
+is set 16 px below it, and a line in brackets under a place of a map's legend has 20 px under it (note 22;
+measured in the browser on every page at every width from 320 to 1920 px, see `BUILD-REPORT.md`).
+
+## 12. What no code holds
+
+- Which of two sources stands on the face (section 5). The spec says it, the record keeps both, and the
+  second reader sees both; no test ranks sources.
+- That a fun fact is surprising, and that a candidate was rightly left out: the writer's judgement, with the
+  reason kept in the spec.
+- That the lead is what the bird is known for. A second reader holds that its title is true of what stands
+  under it, not that it is the right choice.
+- That a line is good English for a child of ten. The second reader judges truth, not style.
+- What a Red List status means: five fixed lines of this site's own, read by a second reader for truth and
+  plainness, with no pinned source (section 2).
+- That Wikipedia's sentence is itself true. A page says what the article says in a revision of a stated day;
+  where an old book says otherwise, both are shown.
+- That every sentence of an article which speaks of a status was found. The generator finds them by words
+  (section 2); a sentence that states a status in other words is found only by the writer.
+- That a land a sentence names should be drawn. The spec chooses which lands of a sentence the map takes (a
+  whole country or a state the sentence names outright); the reader holds each one chosen, not the choice.
+
+## 13. What changed since the three pages
+
+| | Ruling or note | What the build does now |
+|---|---|---|
+| S1 | a sentence may add a fill or take one away | section 10 |
+| S2 | the licence mark on a block and once in the sources | as built for the three (section 4) |
+| S3 | Wikidata's status always; another status or a newer year of the article beside it | section 2 |
+| S4 | the five lines of what a status means are the site's to word | worded anew, read, held by hash (section 2) |
+| S5 | no signs beside the headings | as built (sections 1, 9) |
+| S6 | a Wikidata figure whose source is a link-only work is not shown | as built (section 2) |
+| S7 | a block of Wikipedia's words stays English | as built (section 4) |
+| S8 | the length and the row of part names stay | as built (section 1) |
+| S9 | the box names the place; the record keeps place and hash | sections 2, 4 |
+| top bar | only an "×" on the right | section 1 |
+| 15 | the picture test of a map in a page | mended in this copy (section 10) |
+| 16 | the font list | written by the tool, held by a test (section 11) |
+| 17 | titles and names measured | section 4 |
+| 18 | the word for the end of a bar | "fainter" (section 8) |
+| 19 | the line on whose words are whose | allows for a book's words (section 4) |
+| 20 | the record kept the sentences | no longer (S9) |
+| 21 | the font files' licence | said as the build has it (section 11) |
+| 22 | an "i" right under another | 16 px between the two lines, 20 px under a line in brackets of a legend (section 11) |
+
+After the second reading of the twenty pages (its findings by number):
+
+| | Finding | What the build does now |
+|---|---|---|
+| 1 | "not found" where the article has the thing in a list or a table | a note is held against the whole article; "Not shown:" where the article has it (section 6) |
+| 2 | Wikidata's "litter size" shown as a clutch, a mean among them | only a whole number is shown as a count; one with a fraction is refused (section 2) |
+| 3 | Wikipedia's words as a figure, in quotation marks, unmarked | the line "Wikipedia's words." under such a figure (section 4) |
+| 4 | a country's listing that the pattern let through | the pattern is wider; the rule for listings is in section 2 |
+| 6 | the map's credit said "from the books' words" on every page | two forms (section 10) |
+| 7 | titles and names in no file of the record | each has its row in `PAGE-TEXTS.tsv`, mark "name" (section 3) |
+| 8 | two "i" of one running line, one under the other | each "not found" note on a line of its own, 20 px under it (section 6) |
+| 9 | larger text on a narrow phone | the ruler and the large figures go by their own width (section 8) |
+| 11 | a block that was a whole sentence | a block is a part of a sentence (section 4) |

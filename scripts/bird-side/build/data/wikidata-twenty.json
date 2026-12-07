@@ -1,0 +1,794 @@
+{
+ "about": "What the Wikidata item pages of the twenty birds hold for a weight, a wingspan and a range, as read from the pages by tools/wikidata_read.py. Wikidata is CC0 1.0.",
+ "summary": {
+  "birds": 20,
+  "read": 20,
+  "not read": [],
+  "with a mass": 12,
+  "with a mass that has a reference": 12,
+  "with a mass of a grown bird (not marked “birth weight”)": 6,
+  "with a mass marked “birth weight” only": 6,
+  "with a wingspan": 9,
+  "with a wingspan that has a reference": 9,
+  "with a length": 0,
+  "with “endemic to”": 3,
+  "with “endemic to” that has a reference": 1,
+  "with “taxon range”": 11,
+  "with a range map image": 18,
+  "with a habitat": 1
+ },
+ "birds": [
+  {
+   "bird": "Agelaius phoeniceus",
+   "item": "Q754043",
+   "read": true,
+   "page_file": "wiki_Q754043-45e17db7e1",
+   "label": "Red-winged Blackbird",
+   "mass": [],
+   "wingspan": [],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [
+    {
+     "value": "South America",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "retrieved 7 February 2025 reference URL https://www.museum.lsu.edu/~Remsen/SACCBaseline.htm https://web.archive.org/web/20250207124121/https://www.museum.lsu.edu/~Remsen/SACCList2.xlsx"
+    }
+   ],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "imported from Wikimedia project English Wikipedia"
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "item": "Q901136",
+   "read": true,
+   "page_file": "wiki_Q901136-3bfb0afd13",
+   "label": "Wrybill",
+   "mass": [
+    {
+     "value": "11.4 gram",
+     "references": 1,
+     "qualifiers": "object of statement has role birth weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    }
+   ],
+   "wingspan": [],
+   "length": [],
+   "endemic to": [
+    {
+     "value": "New Zealand",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in New Zealand Threat Classification System Database NZTCS ID 11196 retrieved 17 September 2021"
+    }
+   ],
+   "taxon range": [],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Anthus spragueii",
+   "item": "Q1588724",
+   "read": true,
+   "page_file": "wiki_Q1588724-7e378452c5",
+   "label": "Sprague's Pipit",
+   "mass": [
+    {
+     "value": "2.47 gram",
+     "references": 1,
+     "qualifiers": "object of statement has role birth weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    }
+   ],
+   "wingspan": [],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "imported from Wikimedia project English Wikipedia"
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "item": "Q1267780",
+   "read": true,
+   "page_file": "wiki_Q1267780-e7c5e9f040",
+   "label": "Sri Lanka Frogmouth",
+   "mass": [],
+   "wingspan": [],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Buteo lineatus",
+   "item": "Q1052043",
+   "read": true,
+   "page_file": "wiki_Q1052043-5552d4039c",
+   "label": "Red-shouldered Hawk",
+   "mass": [
+    {
+     "value": "550 gram",
+     "references": 1,
+     "qualifiers": "sex or gender male organism object of statement has role adult weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    },
+    {
+     "value": "701 gram",
+     "references": 1,
+     "qualifiers": "sex or gender female organism object of statement has role adult weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    }
+   ],
+   "wingspan": [
+    {
+     "value": "102±12 centimetre",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Handbook of the Birds of the World"
+    }
+   ],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "item": "Q833963",
+   "read": true,
+   "page_file": "wiki_Q833963-f159c8df09",
+   "label": "Swainson's Hawk",
+   "mass": [
+    {
+     "value": "808 gram",
+     "references": 1,
+     "qualifiers": "sex or gender male organism object of statement has role adult weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    },
+    {
+     "value": "1.109 kilogram",
+     "references": 1,
+     "qualifiers": "sex or gender female organism object of statement has role adult weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    }
+   ],
+   "wingspan": [
+    {
+     "value": "127±10 centimetre",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Handbook of the Birds of the World"
+    }
+   ],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [
+    {
+     "value": "Brazil",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    },
+    {
+     "value": "South America",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "retrieved 7 February 2025 reference URL https://www.museum.lsu.edu/~Remsen/SACCBaseline.htm https://web.archive.org/web/20250207124121/https://www.museum.lsu.edu/~Remsen/SACCList2.xlsx"
+    }
+   ],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "item": "Q927367",
+   "read": true,
+   "page_file": "wiki_Q927367-0100351faa",
+   "label": "Chestnut-collared Longspur",
+   "mass": [
+    {
+     "value": "2.03 gram",
+     "references": 1,
+     "qualifiers": "object of statement has role birth weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    }
+   ],
+   "wingspan": [],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "item": "Q733375",
+   "read": true,
+   "page_file": "wiki_Q733375-3e3ee19798",
+   "label": "Trumpeter Swan",
+   "mass": [
+    {
+     "value": "11.4 kilogram",
+     "references": 1,
+     "qualifiers": "sex or gender male organism object of statement has role adult weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    },
+    {
+     "value": "10.3 kilogram",
+     "references": 1,
+     "qualifiers": "sex or gender female organism object of statement has role adult weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    }
+   ],
+   "wingspan": [
+    {
+     "value": "245±15 centimetre",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Handbook of the Birds of the World"
+    }
+   ],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "item": "Q591831",
+   "read": true,
+   "page_file": "wiki_Q591831-e54654e09b",
+   "label": "Bobolink",
+   "mass": [
+    {
+     "value": "2.75 gram",
+     "references": 1,
+     "qualifiers": "object of statement has role birth weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    }
+   ],
+   "wingspan": [],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [
+    {
+     "value": "Brazil",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    },
+    {
+     "value": "South America",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "retrieved 7 February 2025 reference URL https://www.museum.lsu.edu/~Remsen/SACCBaseline.htm https://web.archive.org/web/20250207124121/https://www.museum.lsu.edu/~Remsen/SACCList2.xlsx"
+    }
+   ],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "imported from Wikimedia project English Wikipedia"
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Falco peregrinus",
+   "item": "Q30535",
+   "read": true,
+   "page_file": "wiki_Q30535-3fc065fc12",
+   "label": "Peregrine Falcon",
+   "mass": [],
+   "wingspan": [
+    {
+     "value": "1.02 metre",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Flight speeds among bird species: allometric and phylogenetic effects"
+    }
+   ],
+   "length": [],
+   "endemic to": [
+    {
+     "value": "Indonesia",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "taxon range": [
+    {
+     "value": "Brazil",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    },
+    {
+     "value": "Nanling Mountains",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Species richness patterns of mammals and birds and their drivers in the Nanling Mountain Range"
+    },
+    {
+     "value": "South America",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "retrieved 7 February 2025 reference URL https://www.museum.lsu.edu/~Remsen/SACCBaseline.htm https://web.archive.org/web/20250207124121/https://www.museum.lsu.edu/~Remsen/SACCList2.xlsx"
+    },
+    {
+     "value": "Africa",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Global Biodiversity Information Facility reference URL https://www.gbif.org/species/2481047"
+    },
+    {
+     "value": "Marabá",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "reference URL https://antigo.museu-goeldi.br/assuntos/colecoes/biologicas/colecoes-de-zoologica retrieved 19 February 2025"
+    },
+    {
+     "value": "Burkina Faso",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "title An annotated checklist of the birds of Burkina Faso (English) author name string Giovanni Boano Urbain Belemsobgo Fabrizio Silvano Emmanuel M. Hema Aristide Belemsobgo Kangbéni Dimobe"
+    }
+   ],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "imported from Wikimedia project English Wikipedia"
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Gallus gallus",
+   "item": "Q184774",
+   "read": true,
+   "page_file": "wiki_Q184774-1211b0fe5e",
+   "label": "Red Junglefowl",
+   "mass": [
+    {
+     "value": "844 gram",
+     "references": 1,
+     "qualifiers": "sex or gender male organism object of statement has role adult weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    },
+    {
+     "value": "500 gram",
+     "references": 1,
+     "qualifiers": "sex or gender female organism object of statement has role adult weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    }
+   ],
+   "wingspan": [
+    {
+     "value": "704±13 millimetre",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Determination of body density for twelve bird species"
+    }
+   ],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [
+    {
+     "value": "Nanling Mountains",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Species richness patterns of mammals and birds and their drivers in the Nanling Mountain Range"
+    },
+    {
+     "value": "Africa",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Global Biodiversity Information Facility reference URL https://www.gbif.org/species/9326020"
+    }
+   ],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "imported from Wikimedia project English Wikipedia"
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Icteria virens",
+   "item": "Q787047",
+   "read": true,
+   "page_file": "wiki_Q787047-07411e5376",
+   "label": "Yellow-breasted Chat",
+   "mass": [
+    {
+     "value": "3.25 gram",
+     "references": 1,
+     "qualifiers": "object of statement has role birth weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    }
+   ],
+   "wingspan": [],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "item": "Q26552",
+   "read": true,
+   "page_file": "wiki_Q26552-fbb4261489",
+   "label": "Red Crossbill",
+   "mass": [
+    {
+     "value": "2.95 gram",
+     "references": 1,
+     "qualifiers": "object of statement has role birth weight",
+     "reference_says": "stated in AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING"
+    }
+   ],
+   "wingspan": [
+    {
+     "value": "29 centimetre",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "reference URL https://app.bto.org/birdfacts/results/bob16660.htm"
+    }
+   ],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [
+    {
+     "value": "Africa",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Global Biodiversity Information Facility reference URL https://www.gbif.org/species/9629160"
+    }
+   ],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "item": "Q368657",
+   "read": true,
+   "page_file": "wiki_Q368657-2700f4a909",
+   "label": "Acorn Woodpecker",
+   "mass": [],
+   "wingspan": [],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [
+    {
+     "value": "South America",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "retrieved 7 February 2025 reference URL https://www.museum.lsu.edu/~Remsen/SACCBaseline.htm https://web.archive.org/web/20250207124121/https://www.museum.lsu.edu/~Remsen/SACCList2.xlsx"
+    }
+   ],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "item": "Q657063",
+   "read": true,
+   "page_file": "wiki_Q657063-5a35dedf77",
+   "label": "Lewin's Honeyeater",
+   "mass": [
+    {
+     "value": "36 gram",
+     "references": 1,
+     "qualifiers": "sex or gender male organism object of statement has role adult weight",
+     "reference_says": "stated in Handbook of Australian, New Zealand and Antarctic Birds"
+    },
+    {
+     "value": "32 gram",
+     "references": 1,
+     "qualifiers": "sex or gender female organism object of statement has role adult weight",
+     "reference_says": "stated in Handbook of Australian, New Zealand and Antarctic Birds"
+    }
+   ],
+   "wingspan": [],
+   "length": [],
+   "endemic to": [
+    {
+     "value": "Australia",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "taxon range": [],
+   "taxon range map image": [],
+   "habitat": []
+  },
+  {
+   "bird": "Passer montanus",
+   "item": "Q25968",
+   "read": true,
+   "page_file": "wiki_Q25968-ca975ebadf",
+   "label": "Eurasian Tree Sparrow",
+   "mass": [
+    {
+     "value": "26±6 gram",
+     "references": 1,
+     "qualifiers": "object of statement has role adult weight",
+     "reference_says": "stated in Q140756296 page(s) 648"
+    }
+   ],
+   "wingspan": [
+    {
+     "value": "21 centimetre",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "reference URL https://app.bto.org/birdfacts/results/bob15980.htm"
+    },
+    {
+     "value": "21±1 centimetre",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Q140756296 page(s) 648"
+    }
+   ],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [
+    {
+     "value": "Hefei",
+     "references": 1,
+     "qualifiers": "located in the administrative territorial entity People's Republic of China",
+     "reference_says": "DOI 10.17520/BIODS.2021445"
+    },
+    {
+     "value": "People's Republic of China",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "DOI 10.17520/BIODS.2021475"
+    },
+    {
+     "value": "Indonesia",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "reference URL https://www.burung.org/informasi-burung/daftar-spesies-burung-di-indonesia/"
+    },
+    {
+     "value": "Nanling Mountains",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Species richness patterns of mammals and birds and their drivers in the Nanling Mountain Range"
+    },
+    {
+     "value": "Africa",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Global Biodiversity Information Facility reference URL https://www.gbif.org/species/5231198"
+    }
+   ],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "imported from Wikimedia project English Wikipedia"
+    }
+   ],
+   "habitat": [
+    {
+     "value": "forest",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in The IUCN Red List of Threatened Species 2023.1 IUCN taxon ID 22718270 retrieved 29 February 2024"
+    },
+    {
+     "value": "shrubland",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in The IUCN Red List of Threatened Species 2023.1 IUCN taxon ID 22718270 retrieved 29 February 2024"
+    }
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "item": "Q26416",
+   "read": true,
+   "page_file": "wiki_Q26416-be7fac5012",
+   "label": "Snow Bunting",
+   "mass": [],
+   "wingspan": [
+    {
+     "value": "35 centimetre",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "reference URL https://app.bto.org/birdfacts/results/bob18500.htm"
+    }
+   ],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [
+    {
+     "value": "Africa",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in Global Biodiversity Information Facility reference URL https://www.gbif.org/species/2491719"
+    }
+   ],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Poecile gambeli",
+   "item": "Q973320",
+   "read": true,
+   "page_file": "wiki_Q973320-c45b47e65a",
+   "label": "Mountain Chickadee",
+   "mass": [],
+   "wingspan": [],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [],
+   "taxon range map image": [],
+   "habitat": []
+  },
+  {
+   "bird": "Sialia sialis",
+   "item": "Q600880",
+   "read": true,
+   "page_file": "wiki_Q600880-4d154e61cf",
+   "label": "Sialia sialis",
+   "mass": [],
+   "wingspan": [],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [
+    {
+     "value": "Kansas",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "reference URL https://antigo.museu-goeldi.br/assuntos/colecoes/biologicas/colecoes-de-zoologica retrieved 19 February 2025"
+    }
+   ],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 0,
+     "qualifiers": "media legend Taronja: cria. Lila: tot l'any. Blau: no cria (Catalan)",
+     "reference_says": ""
+    }
+   ],
+   "habitat": []
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "item": "Q1059968",
+   "read": true,
+   "page_file": "wiki_Q1059968-6e603be701",
+   "label": "Violet-green Swallow",
+   "mass": [],
+   "wingspan": [
+    {
+     "value": "0.271 metre",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "stated in The turning- and linear-maneuvering performance of birds: the cost of efficiency for coursing insectivores"
+    }
+   ],
+   "length": [],
+   "endemic to": [],
+   "taxon range": [
+    {
+     "value": "New Mexico",
+     "references": 1,
+     "qualifiers": "",
+     "reference_says": "reference URL https://antigo.museu-goeldi.br/assuntos/colecoes/biologicas/colecoes-de-zoologica retrieved 19 February 2025"
+    }
+   ],
+   "taxon range map image": [
+    {
+     "value": "",
+     "references": 0,
+     "qualifiers": "",
+     "reference_says": ""
+    }
+   ],
+   "habitat": []
+  }
+ ]
+}

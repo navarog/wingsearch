@@ -1,0 +1,1179 @@
+{
+ "note": "Every outside file the page, its data and the draw stand on: the name it has in the sources folder, its address, its sha256 and size, and the time (UTC) it was fetched. The tools read a file only when its sha256 is the one listed here.",
+ "files": {
+  "TheFaunaOfBritishIndiaBirdsVolIII/TheFaunaOfBritishIndiaBirdsVolIII_djvu.txt": {
+   "url": "https://archive.org/download/TheFaunaOfBritishIndiaBirdsVolIII/TheFaunaOfBritishIndiaBirdsVolIII_djvu.txt",
+   "sha256": "59225c573c346a6f3fd64c899d8ecda21a80a62de709d1c107dc459309fe8744",
+   "bytes": 1210253,
+   "fetched": "2026-12-04T19:06:19Z",
+   "kind": "plain text"
+  },
+  "TheFaunaOfBritishIndiaBirdsVolIII/TheFaunaOfBritishIndiaBirdsVolIII_djvu.xml": {
+   "url": "https://ia800107.us.archive.org/11/items/TheFaunaOfBritishIndiaBirdsVolIII/TheFaunaOfBritishIndiaBirdsVolIII_djvu.xml",
+   "sha256": "35637100a78a9a87727e665129662605b5c6ccc087c32586a5768371a981f953",
+   "bytes": 12294327,
+   "fetched": "2026-12-04T18:56:46Z",
+   "kind": "text layer"
+  },
+  "TheFaunaOfBritishIndiaBirdsVolIII/TheFaunaOfBritishIndiaBirdsVolIII_scandata.xml": {
+   "url": "https://ia800107.us.archive.org/11/items/TheFaunaOfBritishIndiaBirdsVolIII/TheFaunaOfBritishIndiaBirdsVolIII_scandata.xml",
+   "sha256": "33534e684d61cffecee56b8101884209095e5a5be85f945bb126ef72535b9c28",
+   "bytes": 138736,
+   "fetched": "2026-12-04T18:57:25Z",
+   "kind": "scan data"
+  },
+  "TheFaunaOfBritishIndiaBirdsVolIII/n207_w1200.jpg": {
+   "url": "https://ia800107.us.archive.org/BookReader/BookReaderImages.php?id=TheFaunaOfBritishIndiaBirdsVolIII&itemPath=%2F11%2Fitems%2FTheFaunaOfBritishIndiaBirdsVolIII&server=ia800107.us.archive.org&page=n207_w1200.jpg",
+   "sha256": "a8a7376f15cbfa846c3205d18047de8c4aad0830cd4df055e1ef02d2b5e97a99",
+   "bytes": 1746683,
+   "fetched": "2026-12-04T19:02:37Z",
+   "kind": "page picture"
+  },
+  "TheFaunaOfBritishIndiaBirdsVolIII/n208_w1200.jpg": {
+   "url": "https://ia800107.us.archive.org/BookReader/BookReaderImages.php?id=TheFaunaOfBritishIndiaBirdsVolIII&itemPath=%2F11%2Fitems%2FTheFaunaOfBritishIndiaBirdsVolIII&server=ia800107.us.archive.org&page=n208_w1200.jpg",
+   "sha256": "9fa3bc11006993249d2e0b5a131dd6e0dd551fed8b58cc32964bef72f9da4138",
+   "bytes": 918203,
+   "fetched": "2026-12-04T17:18:30Z",
+   "kind": "page picture"
+  },
+  "TheFaunaOfBritishIndiaBirdsVolIII/record.json": {
+   "url": "https://archive.org/metadata/TheFaunaOfBritishIndiaBirdsVolIII",
+   "sha256": "8c3c4005a96c6112e82d916619772f44518dffdfbd7ef95ff029754207fdfeaa",
+   "bytes": 203443,
+   "fetched": "2026-12-04T19:04:56Z",
+   "kind": "record"
+  },
+  "cu31924022528081/cu31924022528081_djvu.xml": {
+   "url": "https://ia801507.us.archive.org/5/items/cu31924022528081/cu31924022528081_djvu.xml",
+   "sha256": "5e06845459808a4382f399b1f43b47602bbf81d5f0b57465301e3f76e2948e59",
+   "bytes": 32181321,
+   "fetched": "2026-12-04T18:56:59Z",
+   "kind": "text layer"
+  },
+  "cu31924022528081/cu31924022528081_scandata.xml": {
+   "url": "https://ia801507.us.archive.org/5/items/cu31924022528081/cu31924022528081_scandata.xml",
+   "sha256": "a6e1878b2554f9d4fc114afd6cde30681b80bf1bc4b82db4fab74907296eca16",
+   "bytes": 347321,
+   "fetched": "2026-12-04T18:57:47Z",
+   "kind": "scan data"
+  },
+  "cu31924022528081/n124_w1200.jpg": {
+   "url": "https://archive.org/download/cu31924022528081/page/n124_w1200.jpg",
+   "sha256": "ca4611a6d6851abccbeb8868e5b27a0f83e7d16024aafe6f4cd7b3ae1a2bdf65",
+   "bytes": 713123,
+   "fetched": "2026-12-04T19:07:14Z",
+   "kind": "page picture"
+  },
+  "cu31924022528081/n125_w1200.jpg": {
+   "url": "https://archive.org/download/cu31924022528081/page/n125_w1200.jpg",
+   "sha256": "d95a5e547abacf3b5bf28a96ba2bc5b30f18353fd52b218e8fbe2ce00c057a20",
+   "bytes": 702001,
+   "fetched": "2026-12-04T19:04:08Z",
+   "kind": "page picture"
+  },
+  "cu31924022528081/n126_w1200.jpg": {
+   "url": "https://archive.org/download/cu31924022528081/page/n126_w1200.jpg",
+   "sha256": "9d03c61e2bd05b0530d52d9ab0d7151b56623d4f037a905a481efc1f17b09091",
+   "bytes": 632650,
+   "fetched": "2026-12-04T19:04:15Z",
+   "kind": "page picture"
+  },
+  "cu31924022528081/n132_w1200.jpg": {
+   "url": "https://archive.org/download/cu31924022528081/page/n132_w1200.jpg",
+   "sha256": "0e7136bcec39df97df32b4565f836b0f66f06b5d28b329cc92bc3fff22413358",
+   "bytes": 588012,
+   "fetched": "2026-12-04T19:04:22Z",
+   "kind": "page picture"
+  },
+  "cu31924022528081/n912_w1200.jpg": {
+   "url": "https://archive.org/download/cu31924022528081/page/n912_w1200.jpg",
+   "sha256": "b7f96cbbfab1ffc1cf8a1c5da6c9071b35c10fbbac8aec7f9b320d3a5abe8aa6",
+   "bytes": 277993,
+   "fetched": "2026-12-04T19:04:31Z",
+   "kind": "page picture"
+  },
+  "cu31924022528081/record.json": {
+   "url": "https://archive.org/metadata/cu31924022528081",
+   "sha256": "b1ee443e7747fa2bb07e782cc4f89e4c138784856f23aab8aebb22c2dca48f6f",
+   "bytes": 193499,
+   "fetched": "2026-12-04T19:05:07Z",
+   "kind": "record"
+  },
+  "foodofwoodpecker37beal/foodofwoodpecker37beal_djvu.xml": {
+   "url": "https://ia801901.us.archive.org/12/items/foodofwoodpecker37beal/foodofwoodpecker37beal_djvu.xml",
+   "sha256": "c42f332d079b6cdc4572fe9228da7427e4cc1026028d085de7ea0b7da655a600",
+   "bytes": 2193556,
+   "fetched": "2026-12-04T18:56:54Z",
+   "kind": "text layer"
+  },
+  "foodofwoodpecker37beal/foodofwoodpecker37beal_scandata.xml": {
+   "url": "https://ia801901.us.archive.org/12/items/foodofwoodpecker37beal/foodofwoodpecker37beal_scandata.xml",
+   "sha256": "c445a41102fdf5e3076b4f9d06a7be3622f770777e6a939b34ecd4c8d9ec728c",
+   "bytes": 125133,
+   "fetched": "2026-12-04T18:57:44Z",
+   "kind": "scan data"
+  },
+  "foodofwoodpecker37beal/n52_w1200.jpg": {
+   "url": "https://archive.org/download/foodofwoodpecker37beal/page/n52_w1200.jpg",
+   "sha256": "4598d5e1104ecd8a425195c177ec9c67508cff05aae51dc0658723d241366706",
+   "bytes": 408182,
+   "fetched": "2026-12-04T19:03:19Z",
+   "kind": "page picture"
+  },
+  "foodofwoodpecker37beal/n58_w1200.jpg": {
+   "url": "https://archive.org/download/foodofwoodpecker37beal/page/n58_w1200.jpg",
+   "sha256": "df25267cb88caaf2d564eba93d44e032e8b64d5985f6c048d8912fbfcc085c11",
+   "bytes": 392755,
+   "fetched": "2026-12-04T19:03:38Z",
+   "kind": "page picture"
+  },
+  "foodofwoodpecker37beal/n59_w1200.jpg": {
+   "url": "https://archive.org/download/foodofwoodpecker37beal/page/n59_w1200.jpg",
+   "sha256": "5e551c70b69ef0e48a046e24f8b049f72df8de9428461e211b74c4788e3efc29",
+   "bytes": 427391,
+   "fetched": "2026-12-04T19:03:54Z",
+   "kind": "page picture"
+  },
+  "foodofwoodpecker37beal/record.json": {
+   "url": "https://archive.org/metadata/foodofwoodpecker37beal",
+   "sha256": "2abf5d4f81fe23ac6ccf72c1300488a6d9b7c11cd3b70f0a9bf392c14863358c",
+   "bytes": 26107,
+   "fetched": "2026-12-04T19:05:03Z",
+   "kind": "record"
+  },
+  "handbooktobirdso01gou/handbooktobirdso01gou_djvu.txt": {
+   "url": "https://archive.org/download/handbooktobirdso01gou/handbooktobirdso01gou_djvu.txt",
+   "sha256": "5e0a2f74d529d16105d2d572fc6debe40f8ccb74a27826ac874f15195169ea1b",
+   "bytes": 1220677,
+   "fetched": "2026-12-04T19:05:46Z",
+   "kind": "plain text"
+  },
+  "handbooktobirdso01gou/handbooktobirdso01gou_djvu.xml": {
+   "url": "https://ia800605.us.archive.org/20/items/handbooktobirdso01gou/handbooktobirdso01gou_djvu.xml",
+   "sha256": "569067739b3808c8d16c5ddc8b9ba3796e07aedb7edbbd0181a16f7d2225c3ea",
+   "bytes": 16131573,
+   "fetched": "2026-12-04T18:56:32Z",
+   "kind": "text layer"
+  },
+  "handbooktobirdso01gou/handbooktobirdso01gou_scandata.xml": {
+   "url": "https://ia800605.us.archive.org/20/items/handbooktobirdso01gou/handbooktobirdso01gou_scandata.xml",
+   "sha256": "f6d534a875b12420c2e70a2a958c3acc55aaf430271bae603470f4436f5228a8",
+   "bytes": 343612,
+   "fetched": "2026-12-04T18:57:14Z",
+   "kind": "scan data"
+  },
+  "handbooktobirdso01gou/n516_w1200.jpg": {
+   "url": "https://ia800605.us.archive.org/BookReader/BookReaderImages.php?id=handbooktobirdso01gou&itemPath=%2F20%2Fitems%2Fhandbooktobirdso01gou&server=ia800605.us.archive.org&page=n516_w1200.jpg",
+   "sha256": "6c6f5aed9d5a81de976935ae2547bae0e9b3db29afd3db23312a3b92ac63b4a8",
+   "bytes": 659063,
+   "fetched": "2026-12-04T19:01:44Z",
+   "kind": "page picture"
+  },
+  "handbooktobirdso01gou/n517_w1200.jpg": {
+   "url": "https://ia800605.us.archive.org/BookReader/BookReaderImages.php?id=handbooktobirdso01gou&itemPath=%2F20%2Fitems%2Fhandbooktobirdso01gou&server=ia800605.us.archive.org&page=n517_w1200.jpg",
+   "sha256": "7a41be7cd4a3f348f4c0ef709eb0d03e92ac19f9be748f1414c19b6b22a162cb",
+   "bytes": 608819,
+   "fetched": "2026-12-04T19:01:49Z",
+   "kind": "page picture"
+  },
+  "handbooktobirdso01gou/record.json": {
+   "url": "https://archive.org/metadata/handbooktobirdso01gou",
+   "sha256": "610ce93f6cea89d1162090d3d7b773c5a82a4a3e14e65b9ad30553758a1bf701",
+   "bytes": 121205,
+   "fetched": "2026-12-04T19:04:45Z",
+   "kind": "record"
+  },
+  "handbooktobirdso02gou/handbooktobirdso02gou_djvu.txt": {
+   "url": "https://archive.org/download/handbooktobirdso02gou/handbooktobirdso02gou_djvu.txt",
+   "sha256": "a6f406c17c8d455b36f3e3b7904e4e15965786b8be62fe0d76e8febc2b304dda",
+   "bytes": 1240777,
+   "fetched": "2026-12-04T19:05:59Z",
+   "kind": "plain text"
+  },
+  "historyofbirdsof00bull/historyofbirdsof00bull_djvu.txt": {
+   "url": "https://archive.org/download/historyofbirdsof00bull/historyofbirdsof00bull_djvu.txt",
+   "sha256": "87831651d51b0d80a83b4a0f936e6e1e1db2b65fd99cb710f469449c99e51d65",
+   "bytes": 1213387,
+   "fetched": "2026-12-04T19:06:11Z",
+   "kind": "plain text"
+  },
+  "historyofbirdsof00bull/historyofbirdsof00bull_djvu.xml": {
+   "url": "https://ia601603.us.archive.org/33/items/historyofbirdsof00bull/historyofbirdsof00bull_djvu.xml",
+   "sha256": "8a823cbafe5566ad3a8966b0581c0a3c28ac8e1cf0eda192cc03c0c5b25fcb19",
+   "bytes": 15289568,
+   "fetched": "2026-12-04T18:56:37Z",
+   "kind": "text layer"
+  },
+  "historyofbirdsof00bull/historyofbirdsof00bull_scandata.xml": {
+   "url": "https://ia601603.us.archive.org/33/items/historyofbirdsof00bull/historyofbirdsof00bull_scandata.xml",
+   "sha256": "abe6cf1b7aa9fc39b8e99405af4e49d1bccced4a8222621b29f35b3b20ed775b",
+   "bytes": 460991,
+   "fetched": "2026-12-04T18:57:18Z",
+   "kind": "scan data"
+  },
+  "historyofbirdsof00bull/n259_w1200.jpg": {
+   "url": "https://ia601603.us.archive.org/BookReader/BookReaderImages.php?id=historyofbirdsof00bull&itemPath=%2F33%2Fitems%2Fhistoryofbirdsof00bull&server=ia601603.us.archive.org&page=n259_w1200.jpg",
+   "sha256": "4c3f956611aec6a05e1c80bdd0f08908c743df5e42d8e02846abf2b988b0860c",
+   "bytes": 208941,
+   "fetched": "2026-12-04T19:01:53Z",
+   "kind": "page picture"
+  },
+  "historyofbirdsof00bull/n260_w1200.jpg": {
+   "url": "https://ia601603.us.archive.org/BookReader/BookReaderImages.php?id=historyofbirdsof00bull&itemPath=%2F33%2Fitems%2Fhistoryofbirdsof00bull&server=ia601603.us.archive.org&page=n260_w1200.jpg",
+   "sha256": "5509da74e4d4e514c73c496ee34e3de18e77def646bde4c7cce55c066646e800",
+   "bytes": 370927,
+   "fetched": "2026-12-04T19:01:57Z",
+   "kind": "page picture"
+  },
+  "historyofbirdsof00bull/n261_w1200.jpg": {
+   "url": "https://ia601603.us.archive.org/BookReader/BookReaderImages.php?id=historyofbirdsof00bull&itemPath=%2F33%2Fitems%2Fhistoryofbirdsof00bull&server=ia601603.us.archive.org&page=n261_w1200.jpg",
+   "sha256": "365d205767d0ce9e07b4270bc40b862d2be56928341ab6e68a98b700e4d9c094",
+   "bytes": 343491,
+   "fetched": "2026-12-04T19:02:05Z",
+   "kind": "page picture"
+  },
+  "historyofbirdsof00bull/n262_w1200.jpg": {
+   "url": "https://ia601603.us.archive.org/BookReader/BookReaderImages.php?id=historyofbirdsof00bull&itemPath=%2F33%2Fitems%2Fhistoryofbirdsof00bull&server=ia601603.us.archive.org&page=n262_w1200.jpg",
+   "sha256": "a0813afd6189163007605da429c37452bdaf6f3a7d5e7d946867024e8f2c49fb",
+   "bytes": 381972,
+   "fetched": "2026-12-04T19:02:12Z",
+   "kind": "page picture"
+  },
+  "historyofbirdsof00bull/n263_w1200.jpg": {
+   "url": "https://ia601603.us.archive.org/BookReader/BookReaderImages.php?id=historyofbirdsof00bull&itemPath=%2F33%2Fitems%2Fhistoryofbirdsof00bull&server=ia601603.us.archive.org&page=n263_w1200.jpg",
+   "sha256": "407afcfaf6ec190368fcf03e4d94eb81b33a2668c7eda54ed488f73feeb735f3",
+   "bytes": 113339,
+   "fetched": "2026-12-04T18:58:19Z",
+   "kind": "page picture"
+  },
+  "historyofbirdsof00bull/record.json": {
+   "url": "https://archive.org/metadata/historyofbirdsof00bull",
+   "sha256": "0671a989942762320abc795700c31b590003a2c18b2ea56a3604a4a7f2aa9bf5",
+   "bytes": 90244,
+   "fetched": "2026-12-04T19:04:49Z",
+   "kind": "record"
+  },
+  "illustratedmanua00saun/illustratedmanua00saun_djvu.txt": {
+   "url": "https://archive.org/download/illustratedmanua00saun/illustratedmanua00saun_djvu.txt",
+   "sha256": "02e3330a6168fdb689e8143ed36b988a73be29b41df3e85ecf62e11e65b707fc",
+   "bytes": 1905110,
+   "fetched": "2026-12-04T19:05:38Z",
+   "kind": "plain text"
+  },
+  "illustratedmanua00saun/illustratedmanua00saun_djvu.xml": {
+   "url": "https://ia800606.us.archive.org/2/items/illustratedmanua00saun/illustratedmanua00saun_djvu.xml",
+   "sha256": "f7b6aab752a4cde5e5b01d8c14f1208ba453a74d8fd7821e0f23cd3bfedb6717",
+   "bytes": 22119921,
+   "fetched": "2026-12-04T18:56:22Z",
+   "kind": "text layer"
+  },
+  "illustratedmanua00saun/illustratedmanua00saun_scandata.xml": {
+   "url": "https://ia800606.us.archive.org/2/items/illustratedmanua00saun/illustratedmanua00saun_scandata.xml",
+   "sha256": "6125224b7d6a24a3224551bd66c8354ac4edc30c82df936ae76e537b5c94c44e",
+   "bytes": 618657,
+   "fetched": "2026-12-04T18:57:10Z",
+   "kind": "scan data"
+  },
+  "illustratedmanua00saun/n346_w1200.jpg": {
+   "url": "https://ia800606.us.archive.org/BookReader/BookReaderImages.php?id=illustratedmanua00saun&itemPath=%2F2%2Fitems%2Fillustratedmanua00saun&server=ia800606.us.archive.org&page=n346_w1200.jpg",
+   "sha256": "e1074416a6897c8121dbda96ec5fa48132dfaa17b9249ccabdb41e92e7b2e0b3",
+   "bytes": 502904,
+   "fetched": "2026-12-04T19:01:21Z",
+   "kind": "page picture"
+  },
+  "illustratedmanua00saun/n347_w1200.jpg": {
+   "url": "https://ia800606.us.archive.org/BookReader/BookReaderImages.php?id=illustratedmanua00saun&itemPath=%2F2%2Fitems%2Fillustratedmanua00saun&server=ia800606.us.archive.org&page=n347_w1200.jpg",
+   "sha256": "5d696208a49e8856457ff4f80fee9db4ae475686d09422c09722024e8364443f",
+   "bytes": 577968,
+   "fetched": "2026-12-04T19:01:25Z",
+   "kind": "page picture"
+  },
+  "illustratedmanua00saun/n410_w1200.jpg": {
+   "url": "https://ia800606.us.archive.org/BookReader/BookReaderImages.php?id=illustratedmanua00saun&itemPath=%2F2%2Fitems%2Fillustratedmanua00saun&server=ia800606.us.archive.org&page=n410_w1200.jpg",
+   "sha256": "384b1efcb5a783377499aa0c7e4202956f280f465efb754142c23a9a304677bc",
+   "bytes": 621776,
+   "fetched": "2026-12-04T19:01:29Z",
+   "kind": "page picture"
+  },
+  "illustratedmanua00saun/n411_w1200.jpg": {
+   "url": "https://ia800606.us.archive.org/BookReader/BookReaderImages.php?id=illustratedmanua00saun&itemPath=%2F2%2Fitems%2Fillustratedmanua00saun&server=ia800606.us.archive.org&page=n411_w1200.jpg",
+   "sha256": "6c32917d7fadaf6ddea4350e1bfef104649628728bf6f88bd559f65bb42788dc",
+   "bytes": 599491,
+   "fetched": "2026-12-04T19:01:34Z",
+   "kind": "page picture"
+  },
+  "illustratedmanua00saun/record.json": {
+   "url": "https://archive.org/metadata/illustratedmanua00saun",
+   "sha256": "f57efbb606d600679304db09df210be519b5e722fd49682b18e7e0a166cbff96",
+   "bytes": 208992,
+   "fetched": "2026-12-04T19:04:42Z",
+   "kind": "record"
+  },
+  "illustrationsofb00cass/illustrationsofb00cass_djvu.xml": {
+   "url": "https://ia902806.us.archive.org/3/items/illustrationsofb00cass/illustrationsofb00cass_djvu.xml",
+   "sha256": "f59ab3682a5e4ff61f7182d55ab0130bfd481d0f48c67f225211bcedec802874",
+   "bytes": 10414705,
+   "fetched": "2026-12-04T18:56:50Z",
+   "kind": "text layer"
+  },
+  "illustrationsofb00cass/illustrationsofb00cass_scandata.xml": {
+   "url": "https://archive.org/download/illustrationsofb00cass/illustrationsofb00cass_scandata.xml",
+   "sha256": "f65cb94a14f1fea55069c2a1f280d50b1264290a51c79674e4a140b0a4119f76",
+   "bytes": 307966,
+   "fetched": "2026-12-04T18:57:40Z",
+   "kind": "scan data"
+  },
+  "illustrationsofb00cass/n23_w1200.jpg": {
+   "url": "https://archive.org/download/illustrationsofb00cass/page/n23_w1200.jpg",
+   "sha256": "7a95d251f1b91bee5f710b458d6f584b0031f6f9ffbc6c939d983772fe9f94aa",
+   "bytes": 609997,
+   "fetched": "2026-12-04T19:02:55Z",
+   "kind": "page picture"
+  },
+  "illustrationsofb00cass/n25_w1200.jpg": {
+   "url": "https://archive.org/download/illustrationsofb00cass/page/n25_w1200.jpg",
+   "sha256": "dda4c163dfffbd01679b22b013c885ad27cd1d9ff9c00686e2ad65eb1afc9f84",
+   "bytes": 592139,
+   "fetched": "2026-12-04T19:07:05Z",
+   "kind": "page picture"
+  },
+  "illustrationsofb00cass/n26_w1200.jpg": {
+   "url": "https://archive.org/download/illustrationsofb00cass/page/n26_w1200.jpg",
+   "sha256": "dc3c64f09933aad2a826452cc46de1b648e954e435ca50b62e393206cbfe3ba7",
+   "bytes": 564935,
+   "fetched": "2026-12-04T19:03:03Z",
+   "kind": "page picture"
+  },
+  "illustrationsofb00cass/record.json": {
+   "url": "https://archive.org/metadata/illustrationsofb00cass",
+   "sha256": "45e4277e75e5d1755f59fb204aca4a2b2c61253ba936f3813569a537c143b3e6",
+   "bytes": 80888,
+   "fetched": "2026-12-04T19:05:00Z",
+   "kind": "record"
+  },
+  "keytonorthameric01coue/keytonorthameric01coue_djvu.xml": {
+   "url": "https://ia902802.us.archive.org/20/items/keytonorthameric01coue/keytonorthameric01coue_djvu.xml",
+   "sha256": "bc1e1328b0912afeaaa4504103b918c559ee5113fa1a8144a2ba9e5e489b3842",
+   "bytes": 28491832,
+   "fetched": "2026-12-04T18:56:04Z",
+   "kind": "text layer"
+  },
+  "keytonorthameric01coue/keytonorthameric01coue_hocr_searchtext.txt.gz": {
+   "url": "https://archive.org/download/keytonorthameric01coue/keytonorthameric01coue_hocr_searchtext.txt.gz",
+   "sha256": "baa19ecef0d11c502a7c4cca4394a0c16b64740ee7713d47727e3277b6b8c434",
+   "bytes": 847146,
+   "fetched": "2026-12-04T19:05:21Z",
+   "kind": "plain text"
+  },
+  "keytonorthameric01coue/keytonorthameric01coue_scandata.xml": {
+   "url": "https://ia902802.us.archive.org/20/items/keytonorthameric01coue/keytonorthameric01coue_scandata.xml",
+   "sha256": "de3bb94661441f2cab3f5be6cf43cec993bb08ed165d9b6bfd172b2ff4fbd89a",
+   "bytes": 310606,
+   "fetched": "2026-12-04T18:57:03Z",
+   "kind": "scan data"
+  },
+  "keytonorthameric01coue/n153_w1200.jpg": {
+   "url": "https://archive.org/download/keytonorthameric01coue/page/n153_w1200.jpg",
+   "sha256": "1d7940f90d56ef09a78b830b58dcb1c46a9a002d22c4c3ca808ec53967895943",
+   "bytes": 722819,
+   "fetched": "2026-12-04T18:58:46Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n155_w1200.jpg": {
+   "url": "https://archive.org/download/keytonorthameric01coue/page/n155_w1200.jpg",
+   "sha256": "187012575f6f994eeb128ee23fdd9aa53de714c675786e03c099161c9a8e6072",
+   "bytes": 873296,
+   "fetched": "2026-12-04T19:06:36Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n227_w1200.jpg": {
+   "url": "https://archive.org/download/keytonorthameric01coue/page/n227_w1200.jpg",
+   "sha256": "9dddc228f9056e7821ba18836917b6b3afb420f1de9f8c6edd1e9a17115ebe15",
+   "bytes": 850293,
+   "fetched": "2026-12-04T19:06:47Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n229_w1200.jpg": {
+   "url": "https://archive.org/download/keytonorthameric01coue/page/n229_w1200.jpg",
+   "sha256": "a9f10f09654a219ef8fc3395e08432fa5f512307b0b8de94c6561aff1d1bd75b",
+   "bytes": 850565,
+   "fetched": "2026-12-04T19:06:58Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n288_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n288_w1200.jpg",
+   "sha256": "33b89ff6a35cc538b2374fa78cdf450a5fbc384c824328d9c1c2bbd8bb30f61d",
+   "bytes": 658027,
+   "fetched": "2026-12-04T18:58:51Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n310_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n310_w1200.jpg",
+   "sha256": "7f6bf734449097c0e5711433ace6788fbc1befccb3b3e474a24a5b346c798695",
+   "bytes": 824840,
+   "fetched": "2026-12-04T18:58:55Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n324_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n324_w1200.jpg",
+   "sha256": "6f0f2f29d850684fc6e2c360ed66b0f022b08f61c8a3e8a72bc02ac1423893d2",
+   "bytes": 755273,
+   "fetched": "2026-12-04T18:59:00Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n325_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n325_w1200.jpg",
+   "sha256": "2c84c2ae168e0282fd94e95d349fc1f649479bace2bd74a603932a20b633359a",
+   "bytes": 868425,
+   "fetched": "2026-12-04T18:59:04Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n356_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n356_w1200.jpg",
+   "sha256": "ea6cc581722d4139acf8ce484e9bde27d1630d4fd8b4e4b53f41a92ee4bb3328",
+   "bytes": 812940,
+   "fetched": "2026-12-04T18:59:08Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n357_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n357_w1200.jpg",
+   "sha256": "0102c4f071a3f1079620a6df35e72ac96ba308f654092709fd36e58217073ba7",
+   "bytes": 766367,
+   "fetched": "2026-12-04T18:59:13Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n391_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n391_w1200.jpg",
+   "sha256": "4c81afb5384965571684bd158453c0b9b1f160cad2489bb383a6324d50096a70",
+   "bytes": 836303,
+   "fetched": "2026-12-04T18:59:17Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n392_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n392_w1200.jpg",
+   "sha256": "45902675a0f1d9df2eafa4300751dc1816d9757d249427c67e413c0aac8f6030",
+   "bytes": 647743,
+   "fetched": "2026-12-04T18:59:21Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n406_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n406_w1200.jpg",
+   "sha256": "dd6c6f4b20a2a882a2b0d11e48abe6cea9fc99b6f8701a69fb79b6cfdc59fbd3",
+   "bytes": 756931,
+   "fetched": "2026-12-04T18:59:25Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n407_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n407_w1200.jpg",
+   "sha256": "bdbb50044e4a11498cfd374b7a864e5f0c9da7f62e35cdde72eb5932a5397ff7",
+   "bytes": 772718,
+   "fetched": "2026-12-04T18:59:30Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n438_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n438_w1200.jpg",
+   "sha256": "97a52cfda5e5bf5d6ef974aa3c67a75fb8a2a630eda8f96cbd13f2de9d462417",
+   "bytes": 869263,
+   "fetched": "2026-12-04T18:59:34Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n439_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n439_w1200.jpg",
+   "sha256": "4d5805d0f182149e099de0df2e1d72c41be43ce12173e0346317587a8e71870b",
+   "bytes": 776056,
+   "fetched": "2026-12-04T18:59:38Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n452_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n452_w1200.jpg",
+   "sha256": "5ff3679b1854c0affd8bf91c50c2802921eb00c56b236e37c94a34f055818555",
+   "bytes": 706633,
+   "fetched": "2026-12-04T18:59:43Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n453_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n453_w1200.jpg",
+   "sha256": "5ed71ac4be1e5c8d88ec2a41b560da141b417a84a237fac5791b8312cb5b8aa6",
+   "bytes": 868872,
+   "fetched": "2026-12-04T18:59:47Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n518_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n518_w1200.jpg",
+   "sha256": "d690ad4ec07c036a7fd2d6b809f35fd91fd846c76db5ac6be15736c6b799c8fa",
+   "bytes": 834925,
+   "fetched": "2026-12-04T18:59:51Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n519_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n519_w1200.jpg",
+   "sha256": "f97821ff1082fc1154d2448fb125f81e3acc65a8213473fa478955921d427806",
+   "bytes": 859515,
+   "fetched": "2026-12-04T18:59:56Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n521_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n521_w1200.jpg",
+   "sha256": "86757b62f1d1c097bcda9838370371d6b5669724239fef8ec4b3b684fa054846",
+   "bytes": 780029,
+   "fetched": "2026-12-04T19:00:01Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n522_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n522_w1200.jpg",
+   "sha256": "038048b79da7a43063cc6e3a6547520e9d6434d2288ecabc90d84de361370392",
+   "bytes": 786317,
+   "fetched": "2026-12-04T19:00:05Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/n523_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n523_w1200.jpg",
+   "sha256": "8f0363ad646c878a21e2ee2477b85d4bfc825ea9995a5dd8f48fd1ce43458a4a",
+   "bytes": 808900,
+   "fetched": "2026-12-04T18:58:08Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric01coue/record.json": {
+   "url": "https://archive.org/metadata/keytonorthameric01coue",
+   "sha256": "2d1eb1dc698eb7d381595235015e2ced252613b4516787c0f73bbe6a099b23ea",
+   "bytes": 111973,
+   "fetched": "2026-12-04T19:04:35Z",
+   "kind": "record"
+  },
+  "keytonorthameric02coue/keytonorthameric02coue_djvu.xml": {
+   "url": "https://ia801503.us.archive.org/19/items/keytonorthameric02coue/keytonorthameric02coue_djvu.xml",
+   "sha256": "0d9061017b0ab828b0ffe775fb47ee2ae05ece3c013968f1de37826d2e88fd42",
+   "bytes": 27833137,
+   "fetched": "2026-12-04T18:56:18Z",
+   "kind": "text layer"
+  },
+  "keytonorthameric02coue/keytonorthameric02coue_hocr_searchtext.txt.gz": {
+   "url": "https://archive.org/download/keytonorthameric02coue/keytonorthameric02coue_hocr_searchtext.txt.gz",
+   "sha256": "b5f8e8524fc5e4068a139b938f09907f3a38a09659f6ca494ff1a1c7d13e4258",
+   "bytes": 870107,
+   "fetched": "2026-12-04T19:05:28Z",
+   "kind": "plain text"
+  },
+  "keytonorthameric02coue/keytonorthameric02coue_scandata.xml": {
+   "url": "https://ia801503.us.archive.org/19/items/keytonorthameric02coue/keytonorthameric02coue_scandata.xml",
+   "sha256": "dfbdecd2649e80cd821d15fb9cb4c4af56fe3754047811fd0598d8e6652f826c",
+   "bytes": 333007,
+   "fetched": "2026-12-04T18:57:06Z",
+   "kind": "scan data"
+  },
+  "keytonorthameric02coue/n148_w1200.jpg": {
+   "url": "https://ia801503.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric02coue&itemPath=%2F19%2Fitems%2Fkeytonorthameric02coue&server=ia801503.us.archive.org&page=n148_w1200.jpg",
+   "sha256": "c7aa041a3f8628e30cbbff7caf1ddd50e7747b332c650d8ffcdadf333dc00dba",
+   "bytes": 953237,
+   "fetched": "2026-12-04T19:00:34Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric02coue/n149_w1200.jpg": {
+   "url": "https://ia801503.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric02coue&itemPath=%2F19%2Fitems%2Fkeytonorthameric02coue&server=ia801503.us.archive.org&page=n149_w1200.jpg",
+   "sha256": "8e27f0acbde903fbc9f359357ed28f9e2c8f10fe4dc7b582d658124a3cd2d8f8",
+   "bytes": 868764,
+   "fetched": "2026-12-04T19:00:45Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric02coue/n164_w1200.jpg": {
+   "url": "https://ia801503.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric02coue&itemPath=%2F19%2Fitems%2Fkeytonorthameric02coue&server=ia801503.us.archive.org&page=n164_w1200.jpg",
+   "sha256": "0492d8134c5f6c57d03750e9829d1c33ca3f10b53f70bbe655be172ff714aa6c",
+   "bytes": 685506,
+   "fetched": "2026-12-04T19:00:51Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric02coue/n165_w1200.jpg": {
+   "url": "https://ia801503.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric02coue&itemPath=%2F19%2Fitems%2Fkeytonorthameric02coue&server=ia801503.us.archive.org&page=n165_w1200.jpg",
+   "sha256": "586d742be3735214e4a46ad1b183c1baf69afa748f4bb14c2311d8c1f0cbb055",
+   "bytes": 884269,
+   "fetched": "2026-12-04T19:00:56Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric02coue/n166_w1200.jpg": {
+   "url": "https://ia801503.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric02coue&itemPath=%2F19%2Fitems%2Fkeytonorthameric02coue&server=ia801503.us.archive.org&page=n166_w1200.jpg",
+   "sha256": "964452691caac512ccb90f16c88c3b1feaa70debbbda2075fdec747a7b6760b9",
+   "bytes": 708211,
+   "fetched": "2026-12-04T19:01:03Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric02coue/n167_w1200.jpg": {
+   "url": "https://ia801503.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric02coue&itemPath=%2F19%2Fitems%2Fkeytonorthameric02coue&server=ia801503.us.archive.org&page=n167_w1200.jpg",
+   "sha256": "6ee2454d1e09b12ee77b7029566ee787a367beb3a1d189c1a436a213f7b6e873",
+   "bytes": 1003002,
+   "fetched": "2026-12-04T19:01:09Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric02coue/n373_w1200.jpg": {
+   "url": "https://ia801503.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric02coue&itemPath=%2F19%2Fitems%2Fkeytonorthameric02coue&server=ia801503.us.archive.org&page=n373_w1200.jpg",
+   "sha256": "4639a562af54fd6d6a6410fdca1282a546548ce996b38866cc4fd9f1e859d550",
+   "bytes": 959445,
+   "fetched": "2026-12-04T18:57:59Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric02coue/n374_w1200.jpg": {
+   "url": "https://ia801503.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric02coue&itemPath=%2F19%2Fitems%2Fkeytonorthameric02coue&server=ia801503.us.archive.org&page=n374_w1200.jpg",
+   "sha256": "44f964960d617460ea2dcf3555e0efc96fd85cde98ae35566687db44206d67a2",
+   "bytes": 703915,
+   "fetched": "2026-12-04T19:01:15Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric02coue/n74_w1200.jpg": {
+   "url": "https://archive.org/download/keytonorthameric02coue/page/n74_w1200.jpg",
+   "sha256": "dccbac54d7bfbbfb5a402396866b86c770f4cd38aa0e838f4e871e34b02dc360",
+   "bytes": 704361,
+   "fetched": "2026-12-04T19:00:17Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric02coue/n75_w1200.jpg": {
+   "url": "https://archive.org/download/keytonorthameric02coue/page/n75_w1200.jpg",
+   "sha256": "683a5ae8e4562ec077f82288ab29c7a67ab1924821751dade8b5f7e2c9227a51",
+   "bytes": 875278,
+   "fetched": "2026-12-04T19:00:26Z",
+   "kind": "page picture"
+  },
+  "keytonorthameric02coue/record.json": {
+   "url": "https://archive.org/metadata/keytonorthameric02coue",
+   "sha256": "de94801474228dd5f5e6f78cca7162993c12ae1655f5c2799ada9e0d1e6b6d5e",
+   "bytes": 119013,
+   "fetched": "2026-12-04T19:04:38Z",
+   "kind": "record"
+  },
+  "manualofphilippi00mcgr/manualofphilippi00mcgr_djvu.txt": {
+   "url": "https://archive.org/download/manualofphilippi00mcgr/manualofphilippi00mcgr_djvu.txt",
+   "sha256": "d0477243669d8f520eb105a9c9810ea63267208abf542b308c1706d562c824c2",
+   "bytes": 2432660,
+   "fetched": "2026-12-04T19:06:28Z",
+   "kind": "plain text"
+  },
+  "manualofphilippi00mcgr/manualofphilippi00mcgr_djvu.xml": {
+   "url": "https://ia801505.us.archive.org/0/items/manualofphilippi00mcgr/manualofphilippi00mcgr_djvu.xml",
+   "sha256": "1cf5f6717559a8f39bc9d7cb91b79da3e7e326d17e3b3259888b6a3889df12dd",
+   "bytes": 26551856,
+   "fetched": "2026-12-04T18:56:42Z",
+   "kind": "text layer"
+  },
+  "manualofphilippi00mcgr/manualofphilippi00mcgr_scandata.xml": {
+   "url": "https://ia801505.us.archive.org/0/items/manualofphilippi00mcgr/manualofphilippi00mcgr_scandata.xml",
+   "sha256": "38eec460d21cd99f4f8f51781dd80ecb1a101340442197bc0647a5f898847681",
+   "bytes": 419908,
+   "fetched": "2026-12-04T18:57:22Z",
+   "kind": "scan data"
+  },
+  "manualofphilippi00mcgr/n24_w1200.jpg": {
+   "url": "https://ia801505.us.archive.org/BookReader/BookReaderImages.php?id=manualofphilippi00mcgr&itemPath=%2F0%2Fitems%2Fmanualofphilippi00mcgr&server=ia801505.us.archive.org&page=n24_w1200.jpg",
+   "sha256": "785545103e901b7206da50e171b5309ba8afaebe02dd39d41231724b5f292f71",
+   "bytes": 647003,
+   "fetched": "2026-12-04T18:58:35Z",
+   "kind": "page picture"
+  },
+  "manualofphilippi00mcgr/n35_w1200.jpg": {
+   "url": "https://ia801505.us.archive.org/BookReader/BookReaderImages.php?id=manualofphilippi00mcgr&itemPath=%2F0%2Fitems%2Fmanualofphilippi00mcgr&server=ia801505.us.archive.org&page=n35_w1200.jpg",
+   "sha256": "70020a7b89a70a0326a112c9706ccb0e82536288f5ae5106c67253a4a1e56f3f",
+   "bytes": 717424,
+   "fetched": "2026-12-04T19:02:21Z",
+   "kind": "page picture"
+  },
+  "manualofphilippi00mcgr/n36_w1200.jpg": {
+   "url": "https://ia801505.us.archive.org/BookReader/BookReaderImages.php?id=manualofphilippi00mcgr&itemPath=%2F0%2Fitems%2Fmanualofphilippi00mcgr&server=ia801505.us.archive.org&page=n36_w1200.jpg",
+   "sha256": "f56f74e98c3ac8289836e115f6a20bb1e0adcad7cfc4eb3c6112a6dc47a864db",
+   "bytes": 687573,
+   "fetched": "2026-12-04T19:02:25Z",
+   "kind": "page picture"
+  },
+  "manualofphilippi00mcgr/n37_w1200.jpg": {
+   "url": "https://ia801505.us.archive.org/BookReader/BookReaderImages.php?id=manualofphilippi00mcgr&itemPath=%2F0%2Fitems%2Fmanualofphilippi00mcgr&server=ia801505.us.archive.org&page=n37_w1200.jpg",
+   "sha256": "976023f8f89ca66c89f5bda734935c040dbc98467fed1107e9aafe793b7be97c",
+   "bytes": 663196,
+   "fetched": "2026-12-04T19:02:30Z",
+   "kind": "page picture"
+  },
+  "manualofphilippi00mcgr/record.json": {
+   "url": "https://archive.org/metadata/manualofphilippi00mcgr",
+   "sha256": "617af6ff385345d5c9819ae1de587ae2411e63705b9d429af69a26f01a4e3a24",
+   "bytes": 147983,
+   "fetched": "2026-12-04T19:04:52Z",
+   "kind": "record"
+  },
+  "natural-earth/ne_10m_admin_1_states_provinces.geojson": {
+   "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_1_states_provinces.geojson",
+   "sha256": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5",
+   "bytes": 40726851,
+   "fetched": "2026-12-04T18:56:02Z",
+   "kind": "map shapes"
+  },
+  "natural-earth/ne_50m_admin_0_countries.geojson": {
+   "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+   "sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+   "bytes": 3083490,
+   "fetched": "2026-12-04T18:55:59Z",
+   "kind": "map shapes"
+  },
+  "viviparousquadr2audu/record.json": {
+   "url": "https://archive.org/metadata/viviparousquadr2audu",
+   "sha256": "f2d9a162374f4b2eaccb0ab05e469b299463b51db6f21a0dbbd804801ae40932",
+   "bytes": 6547,
+   "fetched": "2026-12-04T19:32:28Z",
+   "kind": "record of another book"
+  },
+  "historybirdsnew2bull/historybirdsnew2bull_djvu.xml": {
+   "url": "https://ia801505.us.archive.org/3/items/historybirdsnew2bull/historybirdsnew2bull_djvu.xml",
+   "sha256": "77d9d8c4ef49ed44310c3326042df807b86ab8f17edf7abbb05df812d5cff828",
+   "bytes": 14087565,
+   "fetched": "2026-12-04T17:49:39Z",
+   "kind": "text layer",
+   "log": "fetch-log line 4025, fetched earlier the same day; taken from the fetch tool’s cache",
+   "for": "the three first pages"
+  },
+  "historybirdsnew2bull/historybirdsnew2bull_scandata.xml": {
+   "url": "https://ia801505.us.archive.org/3/items/historybirdsnew2bull/historybirdsnew2bull_scandata.xml",
+   "sha256": "b386b9e3909599d0dcc5f2c6488ceddb4774ee94456f0120c52c16091c9a396a",
+   "bytes": 269030,
+   "fetched": "2026-12-04T17:49:43Z",
+   "kind": "scan data",
+   "log": "fetch-log line 4027, fetched earlier the same day; taken from the fetch tool’s cache",
+   "for": "the three first pages"
+  },
+  "historybirdsnew2bull/record.json": {
+   "url": "https://archive.org/metadata/historybirdsnew2bull",
+   "sha256": "434cbfb0acf4ed0a578c9eb44acae0f6a164f35771ab8d459b60b9b4c9ba0d6d",
+   "bytes": 5818,
+   "fetched": "2026-12-04T17:49:35Z",
+   "kind": "record",
+   "log": "fetch-log line 4023, fetched earlier the same day; taken from the fetch tool’s cache",
+   "for": "the three first pages"
+  },
+  "historybirdsnew2bull/n32_w1200.jpg": {
+   "url": "https://ia601505.us.archive.org/BookReader/BookReaderImages.php?id=historybirdsnew2bull&itemPath=%2F3%2Fitems%2Fhistorybirdsnew2bull&server=ia601505.us.archive.org&page=n32_w1200.jpg",
+   "sha256": "a6aae8c59352f984553645bbc67c8a1333e95cd8767dd970069d3bfc39d59fa7",
+   "bytes": 345894,
+   "fetched": "2026-12-04T20:27:28Z",
+   "kind": "page picture",
+   "log": "fetch-log line 4531",
+   "for": "the three first pages"
+  },
+  "historybirdsnew2bull/n33_w1200.jpg": {
+   "url": "https://ia601505.us.archive.org/BookReader/BookReaderImages.php?id=historybirdsnew2bull&itemPath=%2F3%2Fitems%2Fhistorybirdsnew2bull&server=ia601505.us.archive.org&page=n33_w1200.jpg",
+   "sha256": "1120731604d8e42619513e1007f94ca0edff6631fbedb32406aa5d82f76c2d25",
+   "bytes": 459754,
+   "fetched": "2026-12-04T20:26:10Z",
+   "kind": "page picture",
+   "log": "fetch-log line 4529",
+   "for": "the three first pages"
+  },
+  "historybirdsnew2bull/n34_w1200.jpg": {
+   "url": "https://ia601505.us.archive.org/BookReader/BookReaderImages.php?id=historybirdsnew2bull&itemPath=%2F3%2Fitems%2Fhistorybirdsnew2bull&server=ia601505.us.archive.org&page=n34_w1200.jpg",
+   "sha256": "d98e0d552c10b7a1c6f04e333b959ddf8609809b5d2f2cc72eb6fa471c0742b8",
+   "bytes": 351422,
+   "fetched": "2026-12-04T20:30:46Z",
+   "kind": "page picture",
+   "log": "fetch-log line 4533",
+   "for": "the three first pages"
+  },
+  "illustratedmanua00saun/n752_w1200.jpg": {
+   "url": "https://ia800606.us.archive.org/BookReader/BookReaderImages.php?id=illustratedmanua00saun&itemPath=%2F2%2Fitems%2Fillustratedmanua00saun&server=ia800606.us.archive.org&page=n752_w1200.jpg",
+   "sha256": "329e539fa065fbce49c62eb3558b20fe5acf4bd73dee9f5d54e97c9088d1b12c",
+   "bytes": 636202,
+   "fetched": "2026-12-04T20:28:24Z",
+   "kind": "page picture",
+   "log": "fetch-log line 4532",
+   "for": "the three first pages"
+  },
+  "illustratedmanua00saun/n753_w1200.jpg": {
+   "url": "https://ia800606.us.archive.org/BookReader/BookReaderImages.php?id=illustratedmanua00saun&itemPath=%2F2%2Fitems%2Fillustratedmanua00saun&server=ia800606.us.archive.org&page=n753_w1200.jpg",
+   "sha256": "fb8ca38a6172807245940e62ed7982c2567bc67399314398256b1a84f65ea650",
+   "bytes": 620866,
+   "fetched": "2026-12-04T20:26:19Z",
+   "kind": "page picture",
+   "log": "fetch-log line 4530",
+   "for": "the three first pages"
+  },
+  "TheFaunaOfBritishIndiaBirdsVolIII/n204_w1200.jpg": {
+   "url": "https://ia800107.us.archive.org/BookReader/BookReaderImages.php?id=TheFaunaOfBritishIndiaBirdsVolIII&itemPath=%2F11%2Fitems%2FTheFaunaOfBritishIndiaBirdsVolIII&server=ia800107.us.archive.org&page=n204_w1200.jpg",
+   "sha256": "8a66a9479cb2b2e8a2377c5ae3309a21e6ee4c22d00c9a634ae59642a4bf3924",
+   "bytes": 1636831,
+   "fetched": "2026-12-05T00:57:49Z",
+   "kind": "page picture",
+   "fetched_by": "this work",
+   "log_line": 4841
+  },
+  "TheFaunaOfBritishIndiaBirdsVolIII/n205_w1200.jpg": {
+   "url": "https://ia800107.us.archive.org/BookReader/BookReaderImages.php?id=TheFaunaOfBritishIndiaBirdsVolIII&itemPath=%2F11%2Fitems%2FTheFaunaOfBritishIndiaBirdsVolIII&server=ia800107.us.archive.org&page=n205_w1200.jpg",
+   "sha256": "01762948abc6b5408f49a2ed5d6242ec2ff83d1056a6855e09c19093581715cf",
+   "bytes": 1504267,
+   "fetched": "2026-12-05T00:57:53Z",
+   "kind": "page picture",
+   "fetched_by": "this work",
+   "log_line": 4842
+  },
+  "keytonorthameric01coue/n355_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n355_w1200.jpg",
+   "sha256": "a5c15cd26d50ffe5a5c9fbef77d8876c81785c0a4fa9eced0302b4fb11dcdaee",
+   "bytes": 797272,
+   "fetched": "2026-12-05T00:56:39Z",
+   "kind": "page picture",
+   "fetched_by": "this work",
+   "log_line": 4834
+  },
+  "keytonorthameric01coue/n426_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n426_w1200.jpg",
+   "sha256": "2788e2f7845b2d0b8181a8043f573720a5e178d18bed3dba3c4858475cceb627",
+   "bytes": 815755,
+   "fetched": "2026-12-05T00:56:51Z",
+   "kind": "page picture",
+   "fetched_by": "this work",
+   "log_line": 4836
+  },
+  "keytonorthameric01coue/n427_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n427_w1200.jpg",
+   "sha256": "095c78d182620daa89eadfa3f3652471b2fb82db27df8ff7a69c09b521caa15f",
+   "bytes": 785997,
+   "fetched": "2026-12-05T00:56:56Z",
+   "kind": "page picture",
+   "fetched_by": "this work",
+   "log_line": 4837
+  },
+  "keytonorthameric01coue/n449_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n449_w1200.jpg",
+   "sha256": "5656fe609c583089b60a5025d37f08db29cf3e932fa97cac231786c2b7c22778",
+   "bytes": 857501,
+   "fetched": "2026-12-05T00:56:47Z",
+   "kind": "page picture",
+   "fetched_by": "this work",
+   "log_line": 4835
+  },
+  "keytonorthameric02coue/n161_w1200.jpg": {
+   "url": "https://ia801503.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric02coue&itemPath=%2F19%2Fitems%2Fkeytonorthameric02coue&server=ia801503.us.archive.org&page=n161_w1200.jpg",
+   "sha256": "cf90aefa476e684aa7e8e601b2b53fc781300d65ca3f7613539cbb788dadf24c",
+   "bytes": 892601,
+   "fetched": "2026-12-05T00:57:40Z",
+   "kind": "page picture",
+   "fetched_by": "this work",
+   "log_line": 4839
+  },
+  "www.wikidata.org/Q1052043.extract.html": {
+   "url": "https://www.wikidata.org/wiki/Q1052043",
+   "sha256": "c62361383e0b64dc190dcbadd78cc738cde274e207623b12a4cf279f89726c05",
+   "bytes": 11588,
+   "fetched": "2026-12-04T21:05:43Z",
+   "kind": "extract of a Wikidata item page",
+   "fetched_by": "an earlier part of this work (read here from the fetch tool’s cache)",
+   "log_line": 4558,
+   "extract_of": {
+    "sha256": "835da62512769642ca31e85fdcc320b73fbc4cc46013d34e5d0d9c88347542fb",
+    "bytes": 578392,
+    "groups": [
+     "P2067",
+     "P2050"
+    ],
+    "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+   }
+  },
+  "www.wikidata.org/Q1267780.extract.html": {
+   "url": "https://www.wikidata.org/wiki/Q1267780",
+   "sha256": "ad425e046fbfd9af9851bfd9e8247fd64faa198ce5c0db4f71a1cbeb62b971fb",
+   "bytes": 501,
+   "fetched": "2026-12-04T21:05:38Z",
+   "kind": "extract of a Wikidata item page",
+   "fetched_by": "an earlier part of this work (read here from the fetch tool’s cache)",
+   "log_line": 4557,
+   "extract_of": {
+    "sha256": "e8ca71f81906bd08259d04e43864fb9dee0a549730feb520c33f13dbf3b94490",
+    "bytes": 420799,
+    "groups": [
+     "P2067",
+     "P2050"
+    ],
+    "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+   }
+  },
+  "www.wikidata.org/Q1588724.extract.html": {
+   "url": "https://www.wikidata.org/wiki/Q1588724",
+   "sha256": "70da0f5dafdb32fbf39b808ec251ca574614565859d9bf3cead4039d22429e09",
+   "bytes": 4107,
+   "fetched": "2026-12-04T21:05:33Z",
+   "kind": "extract of a Wikidata item page",
+   "fetched_by": "an earlier part of this work (read here from the fetch tool’s cache)",
+   "log_line": 4556,
+   "extract_of": {
+    "sha256": "deb5785c0723c60849146189a12f66b934f8f6ef7957913ac1fe3f77f03232b6",
+    "bytes": 456220,
+    "groups": [
+     "P2067",
+     "P2050"
+    ],
+    "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+   }
+  },
+  "www.wikidata.org/Q56946309.extract.html": {
+   "url": "https://www.wikidata.org/wiki/Q56946309",
+   "sha256": "f2bdc5ff3e8affffcd288a8c00c00dccbd4cbbacc13108fe7f49b824d4ac7146",
+   "bytes": 22070,
+   "fetched": "2026-12-05T00:58:03Z",
+   "kind": "extract of a Wikidata item page",
+   "fetched_by": "this work",
+   "log_line": 4843,
+   "extract_of": {
+    "sha256": "0f440a4f3604cad1d56b6cbab910c3b61a0439a4fb56c8a0c15507b6cf2aa282",
+    "bytes": 84667,
+    "groups": [
+     "P50",
+     "P2093",
+     "P1476",
+     "P1433",
+     "P478",
+     "P433",
+     "P304",
+     "P577",
+     "P356"
+    ],
+    "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+   }
+  },
+  "www.wikidata.org/Q754043.extract.html": {
+   "url": "https://www.wikidata.org/wiki/Q754043",
+   "sha256": "617adcaaadd9492e76a43104db88d9af2d9741268919ed76eaab385d1e1dde37",
+   "bytes": 501,
+   "fetched": "2026-12-04T21:05:28Z",
+   "kind": "extract of a Wikidata item page",
+   "fetched_by": "an earlier part of this work (read here from the fetch tool’s cache)",
+   "log_line": 4555,
+   "extract_of": {
+    "sha256": "8d1699017c223efad7ddb0ebf0b057002ba2b8170c729f514d2fca56d471eff1",
+    "bytes": 576287,
+    "groups": [
+     "P2067",
+     "P2050"
+    ],
+    "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+   }
+  },
+  "www.wikidata.org/Q833963.extract.html": {
+   "url": "https://www.wikidata.org/wiki/Q833963",
+   "sha256": "593d5f9c137cab6984c7c2a98de7f341e9907f0fb0afbc2bb0a7f2a3c7c4b99b",
+   "bytes": 11583,
+   "fetched": "2026-12-04T21:05:49Z",
+   "kind": "extract of a Wikidata item page",
+   "fetched_by": "an earlier part of this work (read here from the fetch tool’s cache)",
+   "log_line": 4559,
+   "extract_of": {
+    "sha256": "1e85c386b280f2e6d119acf4ada0da0077a406ba59d281b5091bbd779c715818",
+    "bytes": 551907,
+    "groups": [
+     "P2067",
+     "P2050"
+    ],
+    "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+   }
+  },
+  "www.wikidata.org/Q927367.extract.html": {
+   "url": "https://www.wikidata.org/wiki/Q927367",
+   "sha256": "84c29c6f3172aa0114669cfbb8c54b7e6644847486d3c37f0f4544a56536297a",
+   "bytes": 4115,
+   "fetched": "2026-12-04T21:05:54Z",
+   "kind": "extract of a Wikidata item page",
+   "fetched_by": "an earlier part of this work (read here from the fetch tool’s cache)",
+   "log_line": 4560,
+   "extract_of": {
+    "sha256": "b41fbc2f5f61b1327e4f928071352ff92713abd9efb0a70e029db1a7e791d00f",
+    "bytes": 475400,
+    "groups": [
+     "P2067",
+     "P2050"
+    ],
+    "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+   }
+  },
+  "handbooktobirdso01gou/n515_w1200.jpg": {
+   "url": "https://ia800605.us.archive.org/BookReader/BookReaderImages.php?id=handbooktobirdso01gou&itemPath=%2F20%2Fitems%2Fhandbooktobirdso01gou&server=ia800605.us.archive.org&page=n515_w1200.jpg",
+   "sha256": "af451c341691d7a7bd9841de4d5bf08c08b9182c1e1529c77d0764743cb81c7d",
+   "bytes": 674428,
+   "fetched": "2026-12-05T01:07:13Z",
+   "kind": "page picture",
+   "fetched_by": "this work",
+   "log_line": 4847,
+   "page_words": "Gould, 1865, vol. 1, p. 502 (the genus Ptilotis)"
+  },
+  "keytonorthameric01coue/n437_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n437_w1200.jpg",
+   "sha256": "f4415c5481af42ca1713b4cf84c9bac4158176bb90fa410464f513983c21b53f",
+   "bytes": 768522,
+   "fetched": "2026-12-05T01:07:04Z",
+   "kind": "page picture",
+   "fetched_by": "this work",
+   "log_line": 4846,
+   "page_words": "Coues, 1903, vol. 1, p. 384 (the genus of the crossbills)"
+  },
+  "keytonorthameric02coue/n372_w1200.jpg": {
+   "url": "https://ia801503.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric02coue&itemPath=%2F19%2Fitems%2Fkeytonorthameric02coue&server=ia801503.us.archive.org&page=n372_w1200.jpg",
+   "sha256": "9949237cda77d31a5bdcb5a48e12f86adb3c45c8fdee454d23a1a3a01d6d8b30",
+   "bytes": 681284,
+   "fetched": "2026-12-05T01:07:19Z",
+   "kind": "page picture",
+   "fetched_by": "this work",
+   "log_line": 4848,
+   "page_words": "Coues, 1903, vol. 2, p. 893 (the swans as a group)"
+  },
+  "wikidata/Q184774.html": {
+   "url": "https://www.wikidata.org/wiki/Q184774",
+   "sha256": "3c1e37c50ef3d9c3ae35f75411a3726f025b6f348864299b2e5e7800b9e6446e",
+   "bytes": 677117,
+   "fetched": "2026-12-04T21:06:10Z",
+   "kind": "Wikidata item page",
+   "fetched_by": "this work",
+   "log_line": 4563
+  },
+  "wikidata/Q26552.html": {
+   "url": "https://www.wikidata.org/wiki/Q26552",
+   "sha256": "9cda4c375ab9c67bf32b6d248c3b5a213a014a5a164d1590ae66b8d4ee1d8cbd",
+   "bytes": 698531,
+   "fetched": "2026-12-04T21:06:20Z",
+   "kind": "Wikidata item page",
+   "fetched_by": "this work",
+   "log_line": 4565
+  },
+  "wikidata/Q3847315.html": {
+   "url": "https://www.wikidata.org/wiki/Q3847315",
+   "sha256": "9f057d7d05c3895e98160f017c028fe09ac0280ecc37f08e38a680599885aea9",
+   "bytes": 78153,
+   "fetched": "2026-12-05T01:19:02Z",
+   "kind": "Wikidata item page",
+   "fetched_by": "this work",
+   "log_line": 4871
+  },
+  "wikidata/Q56946309.html": {
+   "url": "https://www.wikidata.org/wiki/Q56946309",
+   "sha256": "0f440a4f3604cad1d56b6cbab910c3b61a0439a4fb56c8a0c15507b6cf2aa282",
+   "bytes": 84667,
+   "fetched": "2026-12-05T00:58:03Z",
+   "kind": "Wikidata item page",
+   "fetched_by": "this work",
+   "log_line": 4843
+  },
+  "wikidata/Q591831.html": {
+   "url": "https://www.wikidata.org/wiki/Q591831",
+   "sha256": "816d1527a97368fa4f705a59969e1fbf6fc2e9ccdb7e8fa018a229b9a11be68c",
+   "bytes": 592906,
+   "fetched": "2026-12-04T21:06:04Z",
+   "kind": "Wikidata item page",
+   "fetched_by": "this work",
+   "log_line": 4562
+  },
+  "wikidata/Q657063.html": {
+   "url": "https://www.wikidata.org/wiki/Q657063",
+   "sha256": "0e6519fa5d163d240f1c64edd7c4df43d5e3db02fac718ec7a0f26cf34e1dbbf",
+   "bytes": 417500,
+   "fetched": "2026-12-04T19:24:38Z",
+   "kind": "Wikidata item page",
+   "fetched_by": "the first twenty",
+   "log_line": 4469
+  },
+  "wikidata/Q733375.html": {
+   "url": "https://www.wikidata.org/wiki/Q733375",
+   "sha256": "c16bae856452bd822a4006368e87dbbc7a3a7c2abb251b177b6ac6a98a517636",
+   "bytes": 554265,
+   "fetched": "2026-12-04T21:05:59Z",
+   "kind": "Wikidata item page",
+   "fetched_by": "this work",
+   "log_line": 4561
+  },
+  "wikidata/Q76660662.html": {
+   "url": "https://www.wikidata.org/wiki/Q76660662",
+   "sha256": "93854215ca79da26b2a4381df3eb98144f7dbcf86424bfa80b7e6104fad25d3a",
+   "bytes": 68676,
+   "fetched": "2026-12-05T01:18:57Z",
+   "kind": "Wikidata item page",
+   "fetched_by": "this work",
+   "log_line": 4870
+  },
+  "wikidata/Q787047.html": {
+   "url": "https://www.wikidata.org/wiki/Q787047",
+   "sha256": "bb9859ae4b6320afdfe9018c69be2bd16730ed46e93d5e3f7dc885d7ad77dc01",
+   "bytes": 499617,
+   "fetched": "2026-12-04T21:06:15Z",
+   "kind": "Wikidata item page",
+   "fetched_by": "this work",
+   "log_line": 4564
+  },
+  "keytonorthameric01coue/n320_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n320_w1200.jpg",
+   "sha256": "f7b2a395ed69862cea9eaca31942b8153e054298a7556d88ee0956bac5ed3a68",
+   "bytes": 806462,
+   "fetched": "2026-12-05T01:07:47Z",
+   "kind": "page picture",
+   "log": "fetch-log line 4849",
+   "for": "five more birds"
+  },
+  "keytonorthameric01coue/n403_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n403_w1200.jpg",
+   "sha256": "e563fdbe94332c2de7b2f05a2a5cbc6ee991b8c649f460e9dcea7f79874f04dc",
+   "bytes": 898658,
+   "fetched": "2026-12-05T01:07:52Z",
+   "kind": "page picture",
+   "log": "fetch-log line 4850",
+   "for": "five more birds"
+  },
+  "keytonorthameric01coue/n404_w1200.jpg": {
+   "url": "https://ia902802.us.archive.org/BookReader/BookReaderImages.php?id=keytonorthameric01coue&itemPath=%2F20%2Fitems%2Fkeytonorthameric01coue&server=ia902802.us.archive.org&page=n404_w1200.jpg",
+   "sha256": "253ade909ab8a55257b4fc9488ad56a8f9977e78d5b7864c0236091aab8af015",
+   "bytes": 784818,
+   "fetched": "2026-12-05T01:07:56Z",
+   "kind": "page picture",
+   "log": "fetch-log line 4851",
+   "for": "five more birds"
+  },
+  "wikidata/Q25968.html": {
+   "url": "https://www.wikidata.org/wiki/Q25968",
+   "sha256": "6ca53f655bb8279096664959fbbc77bb0eca3b588b6e8d38fe75282b6560c7a6",
+   "bytes": 781107,
+   "fetched": "2026-12-04T21:06:25Z",
+   "kind": "Wikidata item page (CC0 1.0), as the fetch tool’s cache held it when it was read here",
+   "log": "fetch-log line 4566",
+   "for": "five more birds"
+  },
+  "wikidata/Q26416.html": {
+   "url": "https://www.wikidata.org/wiki/Q26416",
+   "sha256": "2b69fcf96faad11212b57f6d01bf828f5c9b0beec0798627813e05788c3b5d8d",
+   "bytes": 643168,
+   "fetched": "2026-12-04T21:06:30Z",
+   "kind": "Wikidata item page (CC0 1.0), as the fetch tool’s cache held it when it was read here",
+   "log": "fetch-log line 4567",
+   "for": "five more birds"
+  },
+  "wikidata/Q973320.html": {
+   "url": "https://www.wikidata.org/wiki/Q973320",
+   "sha256": "d9e8f45c2d34d6b55afb065f9c681e6bc9a40adad32e77bc9fbc73e61b6b9c51",
+   "bytes": 430819,
+   "fetched": "2026-12-04T21:06:36Z",
+   "kind": "Wikidata item page (CC0 1.0), as the fetch tool’s cache held it when it was read here",
+   "log": "fetch-log line 4568",
+   "for": "five more birds"
+  },
+  "wikidata/Q600880.html": {
+   "url": "https://www.wikidata.org/wiki/Q600880",
+   "sha256": "191572e41ae446576c50f4597937cf06680364cc8c8009413516fe52d40f995e",
+   "bytes": 538946,
+   "fetched": "2026-12-04T21:06:41Z",
+   "kind": "Wikidata item page (CC0 1.0), as the fetch tool’s cache held it when it was read here",
+   "log": "fetch-log line 4569",
+   "for": "five more birds"
+  },
+  "wikidata/Q1059968.html": {
+   "url": "https://www.wikidata.org/wiki/Q1059968",
+   "sha256": "7a93435f75074ed79211e42ba63acbc2b2b025380c78b7381c44a4e706319ae9",
+   "bytes": 446985,
+   "fetched": "2026-12-05T01:05:01Z",
+   "kind": "Wikidata item page (CC0 1.0), as the fetch tool’s cache held it when it was read here",
+   "log": "fetch-log line 4844",
+   "for": "five more birds"
+  },
+  "wikidata/Q140756296.html": {
+   "url": "https://www.wikidata.org/wiki/Q140756296",
+   "sha256": "717566fcd8b3859f49786e0ee100bdeb745522d68a75a308ac345c1a87326a37",
+   "bytes": 72899,
+   "fetched": "2026-12-05T01:05:06Z",
+   "kind": "Wikidata item page (CC0 1.0), as the fetch tool’s cache held it when it was read here",
+   "log": "fetch-log line 4845",
+   "for": "five more birds"
+  }
+ }
+}

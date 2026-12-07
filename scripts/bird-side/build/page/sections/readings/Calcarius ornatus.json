@@ -1,0 +1,703 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on prairie of short grass or of mixed grass, and it prefers places where the grass is less than one foot high.",
+   "key_sha256": "284e1581a4c97e8fa922a09f4463742c5aadc4662f734072d912a456e0ff89e6",
+   "note": "Matches \"breeds in short […]\" and \"prefer areas where […]\". Leaving out the places is not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the past it was bison that kept the prairie like that. Today the bird also depends on pastures for livestock and on mown airstrips.",
+   "key_sha256": "5c981e2938ab323f91b81f8256ac484d550e3885eadb4f704c7832ae497032ab",
+   "note": "Matches \"Historically, this habitat […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often found on land that grazing has shaped, or fires that people light and keep under control.",
+   "key_sha256": "857e39b7c37b6311b5f22aba739ee2db411e3b1d24aaed5b08a9574b7a86f103",
+   "note": "\"Often found\" keeps the hedge of \"frequently inhabit\". \"Fires that people light and keep under control\" is a plain wording of \"controlled burns\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such fires may help it: it feeds on low plants, and those are easier to spot once a fire has passed.",
+   "key_sha256": "e7b1b338318d30b051fbc5f164b498e99324b083720b61e297ba10e60261bbfd",
+   "note": "Keeps the \"may\" of \"Controlled burns may […]\" and the reason \"feed on low […]\".",
+   "rests_on": [
+    "wp:Conservation_management/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When he breeds, the male is black below and on the crown, with a nape of chestnut and a throat of yellow.",
+   "key_sha256": "b3cd377cda0d6cb4ed3f7d3e044b69569949b90c2d0b0acf4841565f8aa14b08",
+   "note": "Matches \"In breeding plumage […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, and grown birds outside the breeding season, are light brown below, with a dark crown and brown wings.",
+   "key_sha256": "162bb9c24f8f3e2fa18ede4f736dca931d1f8ba743f10749925c2a325490b9ca",
+   "note": "Matches \"females and non […]\". Leaving out the face pattern is not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All of them have a streaked back, a short bill shaped like a cone, and a white tail tipped with dark.",
+   "key_sha256": "2ae878a912f1da28c81ca2385dc484225fb5b10535fd2a74b7bcc3d189ab6900",
+   "note": "Matches \"These birds have […]\". The grounds say this of the birds generally, so \"all of them\" fits.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds are most of its food. In summer it eats insects too: ants, beetles and grasshoppers, for example.",
+   "key_sha256": "bae68f647e9b9f1bcbf60d5bfb63d099a29a2151d09a47b68ff36b0a76fe60c9",
+   "note": "Matches \"diet consists primarily […]\". \"For example\" keeps the \"such as\".",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young get mainly insects to eat.",
+   "key_sha256": "ffd73d2e0d738c3d6c629a8b14948470460f5bbb3e5b019821dcdb7fff7d854b",
+   "note": "Matches \"Young birds are […]\", and the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small bird that looks for its food on the ground, as the other longspurs do.",
+   "key_sha256": "6d283b254659d724ab030ff9d4cbec32753fdd4ab85e6238ef53525a156a4a61",
+   "note": "Matches \"Like the other […]\" and \"forage on the ground\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Diet_and_foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–5 eggs",
+   "key_sha256": "d6de11502804b38682c3d55eeede09ae0228a0a0ddd5e1fc337ab02d8ab223d5",
+   "note": "The ground says \"lays 4 or […]\", which the line gives as 4–5 eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding_and_reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a cup of grass, set in a shallow scrape in the ground.",
+   "key_sha256": "7c17ab58083b61a9e76ff627a33cff9f0c2211f2da7b56108bd6ba29b04d60df",
+   "note": "The ground says \"a grass cup […]\". The line's \"in the ground\" is a plainer rewording of a scrape.",
+   "rests_on": [
+    "wp:Breeding_and_reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: it is sunk level with the surface, and made of a few grasses and weed stalks. The book has the bird breeding in June and July.",
+   "key_sha256": "8431c4e6632b883949fca07b7846eb639d2c8d4cc27d4bff1a9e654d11c752d8",
+   "note": "The ground is Coues, Key to North American Birds, 1903: \"Breeds in June and July; nest on ground, sunken flush with surface, of a few grasses and weed-stalks.\" The book's year and kind match the line.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays the eggs. Father and mother both bring food to the young.",
+   "key_sha256": "68027dc7257252441ff76e988a1e51a7a8476feeec46f23efac7fa52d0a5134e",
+   "note": "The grounds say \"The female lays […]\" and \"Both parents feed […].\"",
+   "rests_on": [
+    "wp:Breeding_and_reproduction/p1/s1",
+    "wp:Breeding_and_reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To defend his territory the male flies up and sings. The song of that display flight is a complex, tuneful warble that runs downward.",
+   "key_sha256": "cfd3a0cb005abf868e5460cf00710c8948b66caf4a70455ae4984e7368f81199",
+   "note": "The grounds say \"The male sings […]\" and \"a complex, melodious […].\"",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call has two syllables: “chee dee”.",
+   "key_sha256": "a8579ecac4d840c3958ea2e00054cc1b94d8e5cadb58833f3b9145e96f7abe65",
+   "note": "The ground says \"The call is […].\"",
+   "rests_on": [
+    "wp:Breeding_and_reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A winter flock can number: 50–100 birds",
+   "key_sha256": "805431fc09e47d6c54d0cc502e234f8553511e6fcb6cc440760863c8c76e029f",
+   "note": "The ground says \"wintering flocks ... can number between […]\", and the line keeps the hedge \"can\".",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it is otherwise: each pair keeps other pairs out of its territory.",
+   "key_sha256": "ab583baa937100dee6093d3ff4ad47f1c876fcde7e30b0850a60d2c86ced5739",
+   "note": "The ground says \"breeding pairs actively […]\", set against the gregarious winter flocks.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the birds flock as soon as the young are fairly on the wing.",
+   "key_sha256": "33d0d9a0d37bfc4874b75dfae0a486ce0c46b184fed976e2193c6bd9b937558e",
+   "note": "The ground is Coues, 1903: \"The birds flock as soon as young are fairly on wing.\"",
+   "rests_on": [
+    "song"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on the prairies of central Canada and of the north-central part of the United States. For the winter it flies in flocks to Mexico and the south of the United States.",
+   "key_sha256": "34fa64031e2294562d9e6f56c32ceeddcb3c7f98bffe215b70b480a7b6b8b763",
+   "note": "The grounds say \"breeds in short […]\" and \"In winter, they […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it lives on shortgrass prairie and on desert grassland where shrubs give little cover or none.",
+   "key_sha256": "a3119ebf2f6d201ec799f987590c6c8940bfec15557fbfc0d4d404b56133dbea",
+   "note": "The ground says \"inhabiting shortgrass prairies […]\" in winter. The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it breeds in great numbers on the prairies of the Dakotas and Montana, and leaves the northern prairies in October.",
+   "key_sha256": "735d79189431fedbaffd7a2ee4853f0ae081e70ed8c07fc098ebc0d467542484",
+   "note": "Coues 1903 says \"breeds in profusion on prairies of Dakotas, Montana\" and that the birds \"leave the northern prairies in October\". The line names the right book and year.",
+   "rests_on": [
+    "range",
+    "song"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "decline",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long decline since the 1960s: over 73–87%",
+   "key_sha256": "6405c0ec15226ed5cad2769e982e70ab33f45e9e5ab1a56abce64fb1d43c62bf",
+   "note": "The sentence says \"a steep long […]\". The figure, span, hedge and name all match.",
+   "rests_on": [
+    "wp:Population_decline/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main cause: native prairie of short grass and of mixed grass has been turned into cropland and towns.",
+   "key_sha256": "dbefab716a37185c46377cf40b2aec9170614f0eb83c12f51eea77b2b08c64f2",
+   "note": "The ground says \"The primary driver […].\"",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many nests are lost to predators, which is natural, and long rainstorms or severe weather also cut the number of young that are raised.",
+   "key_sha256": "473caf021c79412d54a8e148cca5166fc1192bfe20156af9e5e56429f76a98fe",
+   "note": "The ground says \"natural high rates […]\". Reading \"impact productivity\" as fewer young raised is a fair plain rendering.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book tells how it sings in the breeding season: it rises to a great height and lets itself down with its wings held like parachutes.",
+   "key_sha256": "ee1cde84ee57bde5b67466a38105ed22267b1e4c7535f9bcc7d5f62a19cbe17b",
+   "note": "Coues 1903 says \"In the breeding season the birds are fond of soaring and singing as they fly, rising to great height and letting themselves down with the wings held like parachutes\".",
+   "rests_on": [
+    "flight"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male wears his full dress only in the breeding season, the same book says. Afterwards grey ends of the feathers veil his collar and the black of his head and belly; raise the feathers and they show again.",
+   "key_sha256": "9d0c851f44669befd319895a9ac44f66298a4871c828538490dbbefec4b13a3a",
+   "note": "Coues 1903 says \"The full dress is confined to the breeding season\" and \"Cervical collar and black of head and belly veiled by gray ends of the feathers, but visible on raising the plumage\", said of the adult male.",
+   "rests_on": [
+    "veiled"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight its white tail is very easy to see, says the book of 1903.",
+   "key_sha256": "5d1101191b932d04bb2ff57e3f2c81fe7b578b6cfbc484b9f2c8df0f61cb4972",
+   "note": "Coues 1903 says \"in flight the 'white tail' is very conspicuous\".",
+   "rests_on": [
+    "flighttail",
+    "whitetail"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Calcarius comes from calcar, a Latin word for “spur”: the long claw on the hind toe.",
+   "key_sha256": "5c0c78623a358fa7dd4612116e87e2b4a228173907ad112254176479fbe4b342",
+   "note": "The grounds say \"Calcarius derives from […]'\" and that it describes the […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Longspur” says the same in English: each of its feet has a long hind claw.",
+   "key_sha256": "165bd44bc4ac24324bd62c04236c3b95cb46ad61fd82f3e301d2d980b4508ced",
+   "note": "The ground says \"'longspur' also highlights […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ornatus is Latin for “adorned” or “decorated”, and is said of the colours the male wears.",
+   "key_sha256": "4bf852d2280ce91731b84dea73c7f9374cd8b9c3179fe31017e9910109ae1377",
+   "note": "The ground says ornatus means “adorned” or “decorated […] and “describes the male’s […]”. The line says no more than that.",
+   "rests_on": [
+    "wp:Etymology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Kirk Townsend, an American naturalist, was the first to describe it formally, in 1837.",
+   "key_sha256": "1d30e8b2630787af25d49f98a923eb3119b5be4926dcbc4d3542a0a52c7299bb",
+   "note": "The ground says it was “first formally […]”, and the line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book also calls it the Black-shouldered Longspur and the White-tailed Longspur.",
+   "key_sha256": "0aa580272623b9d2be8fe6044155223666460c877813e10ef574db0bcda43a76",
+   "note": "Coues, Key to North American Birds, 1903, p. 399 lists “Chestnut-collared Longspur. Black-shouldered Longspur. White-tailed Longspur.” The line names the right kind of source and year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the weight of a grown bird. Read for it: Wikipedia, “Chestnut-collared longspur”, the revision of 1 December 2026: its section Description ends in the heading “Measurements:” with no sentence under it, and no sentence elsewhere gives a weight. Coues, 1903, vol. 1, pp. 399–400: none. Wikidata, item Q927367, as it stood on 4 December 2026: one mass, 2.03 gram, marked “birth weight”; none of a grown bird.",
+   "key_sha256": "2f003f0a34e6050971a57f4cc46fd3a881693370ffa17dc106d05f51e778c77f",
+   "note": "No sentence of the Wikipedia article gives a weight, and “Measurements:” stands empty. No Coues passage gives a weight. Wikidata’s only mass is 2.03 gram, marked “birth weight”."
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s.",
+   "key_sha256": "98c650a56edd95eb6632821eee0d65977654751d6f414adbcffa2c058c4876a3",
+   "note": "“seeds”, “beetles” and “ants” all appear in Wikipedia’s sentence “Their diet consists […].”",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s1",
+    "wp:Diet_and_foraging/p2/s1",
+    "wp:Diet_and_foraging/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1903: three lands as its home, each filled whole, and the Dakotas and Montana as breeding grounds. The first line below is more exact about the three lands: which parts are for breeding and which for the winter.",
+   "key_sha256": "65a3eac02d0d3f0df5363cf8172571b134c57d11ca5af2bad64299cf4d0e7782",
+   "note": "The map rule gives “Lives: Canada, United States (main part), Mexico”, so “each filled whole” claims more than the fill of the United States shows. The rest matches: Coues says “breeds in profusion on prairies of Dakotas, Montana”, and the Wikipedia lines give breeding in central Canada […] US and winter in the southern US and Mexico.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "range",
+    "range",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "05852f07adc9ca714b4f7fc99bd38179373660fbb991fde49f561868ea6e0fe7",
+   "note": "The sentence says only “listed as Vulnerable […]” and gives no year. “Red Alert Tipping Point” is a State of the Birds designation, not a Red List status.",
+   "rests_on": [
+    "wp:Population_decline/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird that wants its grass short",
+   "key_sha256": "be884b24bf42656502cb6f31c2f4620a23d573bdba6dda23ec67a397c9995a15",
+   "note": "Below the title: “They prefer areas […]”. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Conservation_management/p1/s1",
+    "cap265"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length",
+   "key_sha256": "c047105435c2793e458bfbba7ad40d8c3f9b8f9249fc6cbf9e1ac3a3dd72a58d",
+   "note": "The ground is “♂, in full dress: … Length 5.75–6.00”, which is a male’s length; 5.75–6.00 inches is 14.6–15.2 cm.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book.",
+   "key_sha256": "4776a33be0f675bb37963ee7ff9096d83d9cee4e2029c1896bb92420072d72e5",
+   "note": "The figure rests on Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 400, so it is from a 1903 book.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings, spread",
+   "key_sha256": "a86d360b94bac87eaf3c7cbe61d0c70a1897b1beef0f04ccc2c7ac4bab91ba99",
+   "note": "Coues gives '♂, in full dress: … extent 10.25–10.75' (in), which is 26.0–27.3 cm. 'Extent' is the spread of the wings, said of the male. Leaving out 'rarely 11.00' is an omission, not a fault.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the same book.",
+   "key_sha256": "bafeab1edc77bb958feb2fc4516f806d3d9ad80004a42a96909ca97788f4a307",
+   "note": "The figure rests on Coues, Key to North American Birds, 1903, p. 400, the book cited for the male's length too. The grounds show only this citation, so 'same book' is judged against it.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length",
+   "key_sha256": "bee7639fea00c2e2ab77ac8e3450a4fc62b5b9897bbbcffc7f33ab7fa86f0910",
+   "note": "'♂, in full dress: … Length 5.75–6.00' (in) is 14.6–15.2 cm, said of the male. 'Rarely 6.25' is left out, which is allowed.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings, spread",
+   "key_sha256": "bfccfcc7004160f7eedcf07b2ebf2992388a263b974fe1be2d8532cf309ba11f",
+   "note": "'♂, in full dress: … extent 10.25–10.75' (in) is 26.0–27.3 cm, the male's spread wings.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "28530404cd005783ae2ca756bc690cc737e024d15079d232aded7b2c42cfb7b8",
+   "note": "The part holds Coues's length and extent figures and Wikipedia's plumage sentences ('black underparts, a […]…'). 'Size and look' claims nothing beyond them.",
+   "rests_on": [
+    "len",
+    "ext",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "d2c49cb689fa3f65684d07032bda5063b19a86622085bd0e9cb7ac79daa6db2d",
+   "note": "'eggs usually 4' is cited to Elliott Coues, Key to North American Birds, 1903, which is a book of 1903. The hedge 'usually' is kept.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4b6425e064ffcec661b56b78c652a679a98e81ba7401a3251882634ac02b14e4",
+   "note": "What stands under the title is the territorial flight and song, the 'two-syllabled chee dee' call, flocking and territory defence, which are behaviour and voice. The title claims no more.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2",
+    "wp:Breeding_and_reproduction/p2/s1",
+    "wp:Diet_and_foraging/p1/s2",
+    "wp:Diet_and_foraging/p1/s2",
+    "song"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903: Mexico, Canada and the main part of the United States as its home, and the Dakotas and Montana as breeding grounds. The first line below is more exact about the three lands: which parts are for breeding and which for the winter.",
+   "key_sha256": "309c62a09d87cdcb011968284c7996d35585bbed5380638e4aff6de1e18eebbd",
+   "note": "The 1903 Coues book names 'British America and U. S. and Mexico' as the range and says the bird 'breeds in profusion on prairies of Dakotas, Montana'. The first line below matches Wikipedia's 'breeds in prairie […]'. The book's 'interior plains' is narrower than a filled 'main part' of the U.S., but the note only reports how the map is filled.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "range",
+    "range",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A sprouting seed stands for “seeds”, a scarab beetle for “beetles”.",
+   "key_sha256": "e4bbbbf0db0d6b0154a302493d3004cc7deabfd5c06edae3754c3d8584a13495",
+   "note": "The words \"seeds\", \"beetles\" and \"ants\" all appear in Wikipedia's sentence \"Their diet consists […])\". The readers' descriptions back the pictures: \"like a bean or seed that is sprouting\" and \"it looks like an Egyptian scarab\", and both are judged \"stand-in\", which fits the line's \"stands for\".",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s1",
+    "wp:Diet_and_foraging/p2/s1",
+    "wp:Diet_and_foraging/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Not shown: the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Chestnut-collared longspur”, the revision of 1 December 2026: its section Description gives a weight in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 399–400: none. Wikidata, item Q927367, as it stood on 4 December 2026: one mass, 2.03 gram, marked “birth weight”; none of a grown bird.",
+   "key_sha256": "243a8e9dfc8e5e145afc24da73830bc59595c6dbb9081bf3deb9ca9f5a79041e",
+   "note": "The weight stands only in the list under \"Description\" (\"Weight: 0.6–0.8 oz (17–23 g)\"), which follows the line \"Measurements:\"; no sentence gives it. Coues's passages give no weight, and Wikidata's only mass is \"2.03 gram\" marked \"birth weight\", so the claims hold, though \"Measurements:\" is a line of text rather than a true heading."
+  }
+ ]
+}

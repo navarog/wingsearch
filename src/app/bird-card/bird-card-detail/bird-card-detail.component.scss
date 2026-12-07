@@ -103,14 +103,15 @@ $measure: 540px;
 // the first rows grew when the credit came, and everything under them moved down. A hummingbird
 // card's credit has no sentence about the beak and is as much shorter. e2e/plates.spec.ts holds the
 // longest credits to these numbers; a credit that outgrows one fails there. The longest of a bird's
-// page are those of the six plates from Cassin's Illustrations: a title of three lines, and after
-// the ground the sentence about the copyright notice in the source's record of the book. The longest
-// of a hummingbird's page are those of plates whose scan is under a licence that asks for credit,
-// which have a line more than the others, two lines tall.
+// page is that of the Acorn Woodpecker's plate: one of the six from Cassin's Illustrations (a title
+// of three lines, and after the ground the sentence about the copyright notice in the source's
+// record of the book), and the one of them that was edited after the cut, which its credit says in
+// a line more. The longest of a hummingbird's page are those of plates whose scan is under a
+// licence that asks for credit, which have a line more than the others, two lines tall.
 .with-plate .sheet > .hero {
     grid-column: 3;
     grid-row: 1 / span 2;
-    --caption-room: 282px;
+    --caption-room: 303px;
 }
 
 .with-plate .sheet.hummingbird > .hero {
@@ -316,6 +317,11 @@ h2 {
                 height: 12px;
             }
         }
+
+        // The source's icon and the note's mark go to the next line together, or not at all.
+        .marks {
+            white-space: nowrap;
+        }
     }
 }
 
@@ -371,7 +377,7 @@ h2 {
     // The column is 270px wide here, and the same credits take more lines. A bird's longest credit
     // comes to the same height as in the wider column, where it is another language's.
     .with-plate .sheet > .hero {
-        --caption-room: 282px;
+        --caption-room: 303px;
     }
 
     .with-plate .sheet.hummingbird > .hero {
@@ -451,6 +457,6 @@ h2 {
 // own for that page was here and took this file over the size at which the build warns.
 @media (max-width: 1199px) {
     .with-plate .sheet:has(> .bird-side) > .hero {
-        --caption-room: 282px;
+        --caption-room: 303px;
     }
 }

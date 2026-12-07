@@ -1,6 +1,7 @@
 import { Locator, Page, Request } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tiles } from './fixtures'
 import { type Frame, holdBack, watchThePage } from './page-watch'
+import { QUESTION as COOKIE_QUESTION } from './count-lines'
 
 // The page of a bird or a hummingbird card. It is the card's dialog at the size of the window:
 // a bar that stays at the top, and under it a sheet with the card, its name, what the card says
@@ -24,7 +25,7 @@ const BOOBY_POWER = 'Draw 3 bonus cards, then discard 2. You may discard bonus c
 // A bird of a fan-designed pack, and one that has no power.
 const FLYCATCHER = { id: 573, name: 'Acadian Flycatcher' }
 const SWAN = { id: 235, name: 'Trumpeter Swan' }
-// Thirteen rulings and a Fan Art card: every part a page can have, and one of the longest pages.
+// Thirteen rulings and a card in the Fan Art Pack: every part a page can have, and one of the longest pages.
 const VULTURE = { id: 237, name: 'Turkey Vulture' }
 const WOODSTAR = { id: 2000, name: 'Amethyst Woodstar' }
 const ANATOMIST = { id: 1000, name: 'Anatomist' }
@@ -308,10 +309,14 @@ test('what the card says is under one line, which opens and closes from the keyb
 // from a tile. The page lies over it. The fold's line is a control at every width now (from 761px
 // the tiles stood open and there was no line to press), so at each size it has to take a press of
 // its own, at its middle and just inside both ends, and that press has to open it.
+// Under the fold's line the page of this bird has the line about the beak of its Fan Art Pack card,
+// which faces the other way (the line stood in the "Fan art" part until that part lost what has no
+// picture under it). It is words and no control, and it is tried like one because it is new at
+// this place: nothing may lie over it, and it may lie on nothing, with the fold closed and open.
 async function expectFoldTakesItsPress(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeInViewport({ ratio: 1 })
+  await expect(page.getByRole('region', { name: COOKIE_QUESTION })).toBeInViewport({ ratio: 1 })
   await tiles(page).first().locator('mat-card').click()
   await shown(page, BOOBY)
 
@@ -320,14 +325,39 @@ async function expectFoldTakesItsPress(page: Page) {
   const pressed = await misses(page, '.card-page details.fold summary')
   expect(pressed.checked, 'the line of the fold').toBe(1)
   expect(pressed.misses, 'a press the fold\'s line would miss').toEqual([])
-  // The press itself, where a mouse or a finger lands: the middle of the line.
+  // The beak of the Fan Art card: right under the fold's line, in the name's column, with the card's facts.
+  const beak = sheet(page).locator('.head > details.fold + app-pack-beak .pack-beak')
+  const BEAK = ['.pack-beak', '.beak-label', '.direction', '.beak-note'].map(one => `.card-page .head app-pack-beak ${one}`).join(', ')
+  const beakIsClear = async (when: string) => {
+    await beak.scrollIntoViewIfNeeded()
+    await expect(beak, `the beak's line is whole in the window, ${when}`).toBeInViewport({ ratio: 1 })
+    const [above, at] = [await box(fold), await box(beak)]
+    expect(at.y, `the beak's line begins under the fold, ${when}`).toBeGreaterThanOrEqual(above.y + above.height - 0.5)
+    const tried = await misses(page, BEAK)
+    expect(tried.checked, 'the beak\'s line and its four rows: the label, the two cards and the note').toBe(5)
+    expect(tried.misses, `something lies over the beak's line, ${when}`).toEqual([])
+    return at
+  }
+  await expect(beak.locator('.beak-label')).toHaveText('Beak direction')
+  await expect(beak.locator('.direction')).toHaveText([/^Fan Art card/, /^Regular card/])
+  await expect(beak.locator('.direction img')).toHaveCount(2)
+  await expect(beak.locator('.beak-note')).toHaveText('The beak filter uses the regular card.')
+  const closed = await beakIsClear('with the fold closed')
+  await fold.locator('summary').scrollIntoViewIfNeeded()
   const line = await box(fold.locator('summary'))
+
+  // The press itself, where a mouse or a finger lands: the middle of the line.
   await page.mouse.click(line.x + line.width / 2, line.y + line.height / 2)
   expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(true)
   await expect(fold.locator('.tiles > li').last()).toHaveText(`WHEN PLAYED: ${BOOBY_POWER}`)
   // Open, the line is where it was and closes the fold again.
   expect((await misses(page, '.card-page details.fold summary')).misses, 'with the fold open').toEqual([])
-  await page.mouse.click(line.x + line.width / 2, line.y + line.height / 2)
+  // The beak's line went down with what the fold shows, and is as clear there.
+  const lower = await beakIsClear('with the fold open')
+  expect(lower.height).toBeCloseTo(closed.height, 0)
+  await fold.locator('summary').scrollIntoViewIfNeeded()
+  const again = await box(fold.locator('summary'))
+  await page.mouse.click(again.x + again.width / 2, again.y + again.height / 2)
   expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
 
   // The power's box went from under the fold, and on a phone everything after it moved up by the
@@ -1054,7 +1084,7 @@ function misses(page: Page, selector: string): Promise<{ checked: number, misses
 async function expectCrossTakesItsPresses(page: Page, isMobile: boolean) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: 'May we count your visit?' })
+  const question = page.getByRole('region', { name: COOKIE_QUESTION })
   await expect(question).toBeInViewport({ ratio: 1 })
   await tiles(page).first().locator('mat-card').click()
   await expect(dialog(page)).toHaveCount(1)
@@ -1148,9 +1178,10 @@ test('the headings of a card\'s page come in order and none is empty', async ({ 
   const parts = headings.filter(heading => heading.level === 2).map(heading => heading.text.replace(/\s+/g, ' '))
   expect(parts).toEqual(['Appendix entry', 'Compatible bonus cards (Best point value)', 'Official rulings', 'Additional related rulings',
     'Fan art'])
-  // What the Fan Art Pack adds is under the last of them, with a smaller heading of its own.
-  expect(headings.at(-1)).toEqual({ level: 3, text: 'Fan Art Pack' })
-  expect(headings.at(-2)).toEqual({ level: 2, text: 'Fan art' })
+  // The fan art is the last heading: the bird has a card in the Fan Art Pack, of which the site has
+  // no picture, and the part has no heading for it.
+  expect(headings.at(-1)).toEqual({ level: 2, text: 'Fan art' })
+  expect(headings.map(heading => heading.text)).not.toContain('Fan Art Pack')
 })
 
 test('a card reached from a ruling of another is drawn anew: its own eggs, its own numbers', async ({ page }) => {

@@ -3,8 +3,18 @@
        picture is laid in it so that the bird fills it up to the margin (plate-frame.ts); what the
        frame cuts off is the empty part of the picture. Its height is known from the start. -->
   <div #frame class="frame" [style.aspect-ratio]="shape">
-    @if (plate.credit && picture(); as address) {
-      <img [src]="address" [alt]="name + ': ' + credit" width="446" height="684" decoding="async" [style]="placed">
+    <!-- One file, which the component chose, laid where that file belongs: the card's picture, or on
+         a screen with one and a half device pixels to a CSS pixel or more the plate's larger picture,
+         where it has one, which is the bird's box alone. An element of its own for each of the two:
+         when the choice changes (another screen, a larger picture that did not arrive) the picture
+         that was drawn goes with its element, and is never drawn in the other's place. -->
+    @if (plate.credit && picture(); as card) {
+      @if (larger; as alone) {
+        <img class="alone" [src]="alone" [alt]="name + ': ' + credit" [attr.width]="plate.frame.box[2]" [attr.height]="plate.frame.box[3]"
+          decoding="async" [style]="placed" (error)="onLost()">
+      } @else {
+        <img [src]="card" [alt]="name + ': ' + credit" width="446" height="684" decoding="async" [style]="placed">
+      }
     }
   </div>
   <!-- The credit's place is there before the credit is: where something stands under the plate the
@@ -13,6 +23,10 @@
   <figcaption>
     @if (plate.credit) {
       <span class="credit">{{credit}}</span>
+      <!-- A plate whose painted scene was left out says so before anything else about it. -->
+      @if (sceneRemoved) {
+        <span class="scene-removed">{{sceneRemoved}}</span>
+      }
       <!-- One line for where the scan is from. Where its page names who the scan comes from, that
            name comes first and the source's name, which is the link to the page, after it. -->
       @if (plate.credit.scan) {
@@ -28,6 +42,11 @@
         <span class="licence">{{licenceWords[0]}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer"
           >{{licenceName}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceWords[1]}}</span>
       }
+      <!-- A plate that this site edited after the cut says so, and what was done, in the words of
+           the tool that did it. The same line as in the list of credits. -->
+      @if (edited) {
+        <span class="edited">{{edited}}</span>
+      }
       @if (ground) {
         <span class="ground">{{ground}}</span>
       }
@@ -39,6 +58,10 @@
       }
       @if (beakNote) {
         <span class="note">{{words('The plate may face the other way than the printed card. The beak icon shows the printed direction.')}}</span>
+      }
+      <!-- After the words the credit always had, and only where the upscaled picture is the one drawn. -->
+      @if (upscaled) {
+        <span class="upscaled">{{upscaled}}</span>
       }
       <button type="button" class="all" (click)="openCredits()">{{words('Plate credits')}}</button>
     }

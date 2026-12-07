@@ -2,8 +2,9 @@
 <html lang="en">
 
 <head>
-  <!-- No analytics here. Google Analytics is started by AnalyticsService, and only after the
-  visitor accepts it in the cookie banner; until then nothing is requested from Google. -->
+  <!-- No analytics script here. Google Analytics is started by AnalyticsService, and only after the
+  visitor accepts it in the cookie banner; until then nothing is requested from Google. The count
+  of visits without cookies loads no script either: see the two lines further down. -->
   <meta charset="utf-8">
   <title>Wingsearch - Wingspan cards search</title>
   <base href="/">
@@ -15,6 +16,15 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:description" content="Not sure how to play a card? Quickly search for the additional explanation and official rulings." />
+  <!-- Where visits are counted without cookies (CountService; no script of the counter's is loaded).
+  These two lines are the only place the addresses stand. Each is a switch, and changing the line
+  is the whole change: what the pages say follows it, and so does every test.
+  count-visits: empty switches the whole count off, and the pages then say nothing about it.
+  count-views: page views by kind and Birdle's games. Empty until that count is switched on (its
+  address is in CLAUDE.md, "The count without cookies"); the pages speak of kinds of pages and
+  of Birdle's games only while it is set. -->
+  <meta name="count-visits" content="https://navarog-wingsearch.goatcounter.com/count">
+  <meta name="count-views" content="">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <!-- No font stylesheet here, and none from another host anywhere: every font is a file of
   the site's own, declared by @font-face in styles.scss and _fonts.scss. The fonts are

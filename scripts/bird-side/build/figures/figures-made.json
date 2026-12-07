@@ -1,0 +1,1016 @@
+{
+ "cassin-plate2": {
+  "id": "cassin-plate2",
+  "volume": "cassin1856",
+  "leaf": 30,
+  "page": "Plate 2",
+  "page_from": "the lettering of the plate, read on the picture",
+  "source": "illustrationsofb00cass/n23_w1200.jpg",
+  "source_sha256": "7a95d251f1b91bee5f710b458d6f584b0031f6f9ffbc6c939d983772fe9f94aa",
+  "source_size": [
+   1882,
+   3053
+  ],
+  "box_set_by_eye": [
+   235,
+   269,
+   1816,
+   2516
+  ],
+  "cut": [
+   235,
+   269,
+   1816,
+   2516
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "just outside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "cassin-plate2.webp",
+  "size": [
+   640,
+   910
+  ],
+  "bytes": 85484,
+  "scan": "https://archive.org/details/illustrationsofb00cass/page/n23/mode/1up",
+  "lettering": "Geo. G. White, del.; Drawn on stone by W. E. Hitchcock; Lith. Printed & Col'd by J. T. Bowen, Philad. (below the picture)",
+  "ground": {
+   "holds": true,
+   "says": "published in Philadelphia in 1862; George G. White died in 1898, William E. Hitchcock died “approximately 1880” (so a library’s record), John T. Bowen died “1856?” (so a library’s record)",
+   "makers": [
+    "white",
+    "hitchcock",
+    "bowen"
+   ],
+   "published": 1862
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file e98d60444cd6339b6cc58e136b0257fd732c2ee5cc3f84f2e85f64822f2c3428"
+ },
+ "coues-fig409": {
+  "id": "coues-fig409",
+  "volume": "coues1903-2",
+  "leaf": 76,
+  "page": "596",
+  "page_from": "the scan data",
+  "source": "keytonorthameric02coue/n75_w1200.jpg",
+  "source_sha256": "683a5ae8e4562ec077f82288ab29c7a67ab1924821751dade8b5f7e2c9227a51",
+  "source_size": [
+   2230,
+   3657
+  ],
+  "box_set_by_eye": [
+   212,
+   1035,
+   1345,
+   1798
+  ],
+  "cut": [
+   225,
+   1035,
+   1339,
+   1798
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig409.webp",
+  "size": [
+   480,
+   329
+  ],
+  "bytes": 21662,
+  "scan": "https://archive.org/details/keytonorthameric02coue/page/n75/mode/1up",
+  "lettering": "Ad. nat. del. E. C. (in the caption)",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; Elliott Coues died in 1899 (the caption gives only the initials “E. C.”, which are taken for the book’s writer)",
+   "makers": [
+    "coues"
+   ],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file f3827eda103abaf729248790a0bb330bebfde06fce6c97e9b7e1dc0046f7e8f0"
+ },
+ "coues-fig460": {
+  "id": "coues-fig460",
+  "volume": "coues1903-2",
+  "leaf": 149,
+  "page": "669",
+  "page_from": "the scan data",
+  "source": "keytonorthameric02coue/n148_w1200.jpg",
+  "source_sha256": "c7aa041a3f8628e30cbbff7caf1ddd50e7747b332c650d8ffcdadf333dc00dba",
+  "source_size": [
+   2230,
+   3657
+  ],
+  "box_set_by_eye": [
+   78,
+   892,
+   2096,
+   2603
+  ],
+  "cut": [
+   103,
+   892,
+   2078,
+   2603
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig460.webp",
+  "size": [
+   640,
+   554
+  ],
+  "bytes": 88496,
+  "scan": "https://archive.org/details/keytonorthameric02coue/page/n148/mode/1up",
+  "lettering": "From Brehm (in the caption)",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; the maker is not named (the caption says “From Brehm” (his “Thierleben”, from which the publishers took the cut); who drew it is not named, and on the rock at the lower left are pen strokes that may be a signature: looked at enlarged two and four times, by the writer and by a second reader, no name could be read in them)",
+   "makers": [],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file a0b9b599cc865743775aa4deef3a5dc6af9d8a23394ebd576b9594d1d2c510bf"
+ },
+ "beal-plate4": {
+  "id": "beal-plate4",
+  "volume": "beal1911",
+  "leaf": 53,
+  "page": "Plate IV",
+  "page_from": "the lettering of the plate, read on the picture",
+  "source": "foodofwoodpecker37beal/n52_w1200.jpg",
+  "source_sha256": "4598d5e1104ecd8a425195c177ec9c67508cff05aae51dc0658723d241366706",
+  "source_size": [
+   1208,
+   2063
+  ],
+  "box_set_by_eye": [
+   39,
+   116,
+   1136,
+   1836
+  ],
+  "cut": [
+   39,
+   116,
+   1136,
+   1836
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "just outside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "beal-plate4.webp",
+  "size": [
+   640,
+   1003
+  ],
+  "bytes": 124834,
+  "scan": "https://archive.org/details/foodofwoodpecker37beal/page/n52/mode/1up",
+  "lettering": "signed Louis Agassiz Fuertes in the picture; Breuker & Kessler Co. Lith. Phila. below it",
+  "ground": {
+   "holds": true,
+   "says": "published in Washington in 1911; Louis Agassiz Fuertes died in 1927",
+   "makers": [
+    "fuertes"
+   ],
+   "published": 1911
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file e4373e32d047fdfe49f39e7d8d70931dddb69173392535c97242c83e17371f1d"
+ },
+ "buller1888-plate-wrybill": {
+  "id": "buller1888-plate-wrybill",
+  "volume": "buller1888-2",
+  "leaf": 35,
+  "page": "plate after p. 10",
+  "page_from": "the place of the leaf, after the leaf the scan data gives as p. 10; the plate carries no number",
+  "source": "historybirdsnew2bull/n34_w1200.jpg",
+  "source_sha256": "d98e0d552c10b7a1c6f04e333b959ddf8609809b5d2f2cc72eb6fa471c0742b8",
+  "source_size": [
+   1514,
+   1993
+  ],
+  "cut": [
+   200,
+   940,
+   1340,
+   1680
+  ],
+  "cut_note": "a part of the plate: the lower of its two birds, which the plate letters “WRY-BILLED PLOVER. ANARHYNCHUS FRONTALIS.”; the feet at the top edge are those of the upper bird, lettered “SAND PLOVER.”; resized to 760 px wide, nothing else changed",
+  "file": "buller1888-plate-wrybill.webp",
+  "size": [
+   760,
+   493
+  ],
+  "bytes": 93540,
+  "sha256": "3bd18ea2cc366f9f42a4c2ef67e0dbe7da12e417587e4d1c6ee585de1e688a9d",
+  "scan": "https://archive.org/details/historybirdsnew2bull/page/n34/mode/1up",
+  "lettering": "J. G. Keulemans del. & lith. (below the picture, left); Judd & Co. Limited, imp. (right); (SEVEN-EIGHTHS NATURAL SIZE)",
+  "ground": {
+   "holds": true,
+   "says": "published in London in 1888; J. G. Keulemans died in 1912 (so the Archive’s record of the item: “Keulemans, J.G. (Johannes Gerardus), 1842-1912”); the record says “Public domain. The BHL considers that this work is no longer under copyright protection.”; the printer, Judd & Co., is a firm",
+   "makers": [
+    "keulemans"
+   ],
+   "published": 1888
+  }
+ },
+ "coues-fig316": {
+  "id": "coues-fig316",
+  "volume": "coues1903-1",
+  "leaf": 525,
+  "page": "469",
+  "page_from": "the scan data",
+  "source": "keytonorthameric01coue/n522_w1200.jpg",
+  "source_sha256": "038048b79da7a43063cc6e3a6547520e9d6434d2288ecabc90d84de361370392",
+  "source_size": [
+   2195,
+   3532
+  ],
+  "box_set_by_eye": [
+   1043,
+   826,
+   2098,
+   1830
+  ],
+  "cut": [
+   1062,
+   857,
+   2091,
+   1830
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig316.webp",
+  "size": [
+   640,
+   605
+  ],
+  "bytes": 60968,
+  "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+  "lettering": "Sheppard del. Nichols sc. (in the caption)",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; Edwin Sheppard died in 1904, Henry Hobart Nichols Sr. died in 1886",
+   "makers": [
+    "sheppard",
+    "nichols"
+   ],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file 96b38251498a0be0a89eaaaa2356e4948ba617b6ffbe3d5050dbc67a5e8586bb"
+ },
+ "coues-fig265": {
+  "id": "coues-fig265",
+  "volume": "coues1903-1",
+  "leaf": 455,
+  "page": "399",
+  "page_from": "the scan data",
+  "source": "keytonorthameric01coue/n452_w1200.jpg",
+  "source_sha256": "5ff3679b1854c0affd8bf91c50c2802921eb00c56b236e37c94a34f055818555",
+  "source_size": [
+   2195,
+   3532
+  ],
+  "box_set_by_eye": [
+   632,
+   1844,
+   2063,
+   2854
+  ],
+  "cut": [
+   637,
+   1863,
+   1960,
+   2827
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.001,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig265.webp",
+  "size": [
+   640,
+   466
+  ],
+  "bytes": 25896,
+  "scan": "https://archive.org/details/keytonorthameric01coue/page/n452/mode/1up",
+  "lettering": "L. A. Fuertes (in the caption)",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; Louis Agassiz Fuertes died in 1927",
+   "makers": [
+    "fuertes"
+   ],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file 6f26d4e0158c4a21824847231dc194f623373fcfcc83d41c55c591ca3a2b9253"
+ },
+ "coues-fig469": {
+  "id": "coues-fig469",
+  "volume": "coues1903-2",
+  "leaf": 168,
+  "page": "688",
+  "page_from": "the scan data",
+  "source": "keytonorthameric02coue/n167_w1200.jpg",
+  "source_sha256": "6ee2454d1e09b12ee77b7029566ee787a367beb3a1d189c1a436a213f7b6e873",
+  "source_size": [
+   2230,
+   3657
+  ],
+  "box_set_by_eye": [
+   140,
+   1026,
+   923,
+   2604
+  ],
+  "cut": [
+   152,
+   1027,
+   923,
+   2604
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig469.webp",
+  "size": [
+   640,
+   1309
+  ],
+  "bytes": 184934,
+  "scan": "https://archive.org/details/keytonorthameric02coue/page/n167/mode/1up",
+  "lettering": "From Brehm (in the caption)",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; the maker is not named (the caption says “From Brehm”; who drew it is not named, and beside the post at the lower right are pen strokes in a column, zigzags and short ticks, that may be a draughtsman’s mark or may be grass: looked at enlarged two and four times, by the writer and by a second reader, no name could be read in them)",
+   "makers": [],
+   "published": 1903
+  },
+  "from": "cut from the page picture, with tools/figures.py; sha256 of the file 15a8356b4fc8f1451aaf99b232ee48534a0643049038ff7915e039c60c3bdbad"
+ },
+ "coues-fig625": {
+  "id": "coues-fig625",
+  "volume": "coues1903-2",
+  "leaf": 374,
+  "page": "894",
+  "page_from": "the scan data",
+  "source": "keytonorthameric02coue/n373_w1200.jpg",
+  "source_sha256": "4639a562af54fd6d6a6410fdca1282a546548ce996b38866cc4fd9f1e859d550",
+  "source_size": [
+   2230,
+   3657
+  ],
+  "box_set_by_eye": [
+   212,
+   995,
+   2078,
+   2355
+  ],
+  "cut": [
+   212,
+   1004,
+   2074,
+   2355
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig625.webp",
+  "size": [
+   640,
+   464
+  ],
+  "bytes": 70282,
+  "scan": "https://archive.org/details/keytonorthameric02coue/page/n373/mode/1up",
+  "lettering": "signed D. G. Elliot and Edwin Sheppard in the picture; From “Wild Fowl of North America,” by D. G. Elliot (in the caption)",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; Daniel Giraud Elliot died in 1915, Edwin Sheppard died in 1904",
+   "makers": [
+    "elliot",
+    "sheppard"
+   ],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file eeff279a7280f3a331827435d012a4129d9a227f88e8570824199103501f26a4"
+ },
+ "coues-fig314": {
+  "id": "coues-fig314",
+  "volume": "coues1903-1",
+  "leaf": 521,
+  "page": "465",
+  "page_from": "the scan data",
+  "source": "keytonorthameric01coue/n518_w1200.jpg",
+  "source_sha256": "d690ad4ec07c036a7fd2d6b809f35fd91fd846c76db5ac6be15736c6b799c8fa",
+  "source_size": [
+   2195,
+   3532
+  ],
+  "box_set_by_eye": [
+   999,
+   1596,
+   2041,
+   2412
+  ],
+  "cut": [
+   999,
+   1606,
+   2036,
+   2412
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig314.webp",
+  "size": [
+   640,
+   497
+  ],
+  "bytes": 58504,
+  "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+  "lettering": "Sheppard del. Nichols sc. (in the caption); small initials in the picture, which the second reader of the pictures read as “E.S.” and “H.H.N.”",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; Edwin Sheppard died in 1904, Henry Hobart Nichols Sr. died in 1886",
+   "makers": [
+    "sheppard",
+    "nichols"
+   ],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file bed5bf473208d3f718863447626f7b6eec2c24d3716124187746292d6d2b8c38"
+ },
+ "coues-fig195": {
+  "id": "coues-fig195",
+  "volume": "coues1903-1",
+  "leaf": 395,
+  "page": "339",
+  "page_from": "the scan data",
+  "source": "keytonorthameric01coue/n392_w1200.jpg",
+  "source_sha256": "45902675a0f1d9df2eafa4300751dc1816d9757d249427c67e413c0aac8f6030",
+  "source_size": [
+   2195,
+   3532
+  ],
+  "box_set_by_eye": [
+   263,
+   410,
+   1888,
+   1802
+  ],
+  "cut": [
+   289,
+   410,
+   1841,
+   1802
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig195.webp",
+  "size": [
+   640,
+   574
+  ],
+  "bytes": 37948,
+  "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+  "lettering": "signed L. A. Fuertes in the picture",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; Louis Agassiz Fuertes died in 1927",
+   "makers": [
+    "fuertes"
+   ],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file 520d9acb92cd55c4755d361677f1646a7b05dd3fb15709fb5ae9802dc4834e5b"
+ },
+ "coues-fig196": {
+  "id": "coues-fig196",
+  "volume": "coues1903-1",
+  "leaf": 395,
+  "page": "339",
+  "page_from": "the scan data",
+  "source": "keytonorthameric01coue/n392_w1200.jpg",
+  "source_sha256": "45902675a0f1d9df2eafa4300751dc1816d9757d249427c67e413c0aac8f6030",
+  "source_size": [
+   2195,
+   3532
+  ],
+  "box_set_by_eye": [
+   1302,
+   2006,
+   2041,
+   2465
+  ],
+  "cut": [
+   1302,
+   2021,
+   2038,
+   2465
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig196.webp",
+  "size": [
+   480,
+   290
+  ],
+  "bytes": 13804,
+  "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+  "lettering": "Ad. nat. del. E. C. (in the caption)",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; Elliott Coues died in 1899",
+   "makers": [
+    "coues"
+   ],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file 0cc66c46574793ec34f88e677a80c7681d71febc11139d54d730b09194298ee6"
+ },
+ "coues-fig245": {
+  "id": "coues-fig245",
+  "volume": "coues1903-1",
+  "leaf": 441,
+  "page": "385",
+  "page_from": "the scan data",
+  "source": "keytonorthameric01coue/n438_w1200.jpg",
+  "source_sha256": "97a52cfda5e5bf5d6ef974aa3c67a75fb8a2a630eda8f96cbd13f2de9d462417",
+  "source_size": [
+   2195,
+   3532
+  ],
+  "box_set_by_eye": [
+   55,
+   1953,
+   1383,
+   2917
+  ],
+  "cut": [
+   61,
+   1966,
+   1383,
+   2917
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig245.webp",
+  "size": [
+   640,
+   460
+  ],
+  "bytes": 65212,
+  "scan": "https://archive.org/details/keytonorthameric01coue/page/n438/mode/1up",
+  "lettering": "Sheppard del. Nichols sc. (in the caption)",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; Edwin Sheppard died in 1904, Henry Hobart Nichols Sr. died in 1886",
+   "makers": [
+    "sheppard",
+    "nichols"
+   ],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file ab10c845b06abf9a25c92ac39e0df6fcc0e85558096e386072b36423d2810253"
+ },
+ "coues-fig246": {
+  "id": "coues-fig246",
+  "volume": "coues1903-1",
+  "leaf": 442,
+  "page": "386",
+  "page_from": "the scan data",
+  "source": "keytonorthameric01coue/n439_w1200.jpg",
+  "source_sha256": "4d5805d0f182149e099de0df2e1d72c41be43ce12173e0346317587a8e71870b",
+  "source_size": [
+   2195,
+   3532
+  ],
+  "box_set_by_eye": [
+   187,
+   431,
+   1130,
+   1098
+  ],
+  "cut": [
+   187,
+   431,
+   1130,
+   1098
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig246.webp",
+  "size": [
+   480,
+   340
+  ],
+  "bytes": 17654,
+  "scan": "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up",
+  "lettering": "L. A. Fuertes (in the caption)",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; Louis Agassiz Fuertes died in 1927",
+   "makers": [
+    "fuertes"
+   ],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file 9f1f9bc3611d596667cf6fea9015504c080550ad219cc21b6c1861354ee35725"
+ },
+ "saunders-p181": {
+  "id": "saunders-p181",
+  "volume": "saunders1899",
+  "leaf": 347,
+  "page": "181",
+  "page_from": "the scan data",
+  "source": "illustratedmanua00saun/n346_w1200.jpg",
+  "source_sha256": "e1074416a6897c8121dbda96ec5fa48132dfaa17b9249ccabdb41e92e7b2e0b3",
+  "source_size": [
+   1843,
+   3116
+  ],
+  "box_set_by_eye": [
+   313,
+   243,
+   1382,
+   1116
+  ],
+  "cut": [
+   318,
+   265,
+   1374,
+   1095
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "saunders-p181.webp",
+  "size": [
+   640,
+   503
+  ],
+  "bytes": 38974,
+  "scan": "https://archive.org/details/illustratedmanua00saun/page/n346/mode/1up",
+  "lettering": "none read",
+  "ground": {
+   "holds": true,
+   "says": "published in London in 1899; the maker is not named (not named in the book; no name was read on the cut)",
+   "makers": [],
+   "published": 1899
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file de3245e8c41e6572a24c6279f2c9c60e66e5d10b36451f71f7cfc29ec12c80a1"
+ },
+ "saunders-p225": {
+  "id": "saunders-p225",
+  "volume": "saunders1899",
+  "leaf": 411,
+  "page": "225",
+  "page_from": "the scan data",
+  "source": "illustratedmanua00saun/n410_w1200.jpg",
+  "source_sha256": "384b1efcb5a783377499aa0c7e4202956f280f465efb754142c23a9a304677bc",
+  "source_size": [
+   1843,
+   3116
+  ],
+  "box_set_by_eye": [
+   240,
+   218,
+   1382,
+   1387
+  ],
+  "cut": [
+   240,
+   245,
+   1375,
+   1387
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "saunders-p225.webp",
+  "size": [
+   640,
+   644
+  ],
+  "bytes": 98004,
+  "scan": "https://archive.org/details/illustratedmanua00saun/page/n410/mode/1up",
+  "lettering": "none read",
+  "ground": {
+   "holds": true,
+   "says": "published in London in 1899; the maker is not named (not named in the book; no name was read on the cut)",
+   "makers": [],
+   "published": 1899
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file 208ce773cf2158a5212b24773cddbff1f39e8d27d3818431eef78d73cc641579"
+ },
+ "coues-fig132": {
+  "id": "coues-fig132",
+  "volume": "coues1903-1",
+  "leaf": 327,
+  "page": "271",
+  "page_from": "the scan data",
+  "source": "keytonorthameric01coue/n324_w1200.jpg",
+  "source_sha256": "6f0f2f29d850684fc6e2c360ed66b0f022b08f61c8a3e8a72bc02ac1423893d2",
+  "source_size": [
+   2195,
+   3532
+  ],
+  "box_set_by_eye": [
+   66,
+   2102,
+   1010,
+   3055
+  ],
+  "cut": [
+   66,
+   2102,
+   994,
+   3055
+  ],
+  "cut_out": [
+   [
+    720,
+    2102,
+    1010,
+    2469
+   ]
+  ],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig132.webp",
+  "size": [
+   640,
+   657
+  ],
+  "bytes": 18354,
+  "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+  "lettering": "signed Louis A. Fuertes in the picture",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; Louis Agassiz Fuertes died in 1927",
+   "makers": [
+    "fuertes"
+   ],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file 4e0d41c61a9d9043ec7391e30d9610ad072f3f821cb61780a3e9936b0df0db57"
+ },
+ "coues-fig131": {
+  "id": "coues-fig131",
+  "volume": "coues1903-1",
+  "leaf": 327,
+  "page": "271",
+  "page_from": "the scan data",
+  "source": "keytonorthameric01coue/n324_w1200.jpg",
+  "source_sha256": "6f0f2f29d850684fc6e2c360ed66b0f022b08f61c8a3e8a72bc02ac1423893d2",
+  "source_size": [
+   2195,
+   3532
+  ],
+  "box_set_by_eye": [
+   1361,
+   1814,
+   2041,
+   2246
+  ],
+  "cut": [
+   1361,
+   1814,
+   2019,
+   2246
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig131.webp",
+  "size": [
+   480,
+   315
+  ],
+  "bytes": 18676,
+  "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+  "lettering": "Ad. nat. del. E. C. (in the caption)",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; Elliott Coues died in 1899",
+   "makers": [
+    "coues"
+   ],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file 8f3be7af9fffdb4a0a28ec5140be21849d59003737d84bf2b4a51a731777311b"
+ },
+ "coues-fig122": {
+  "id": "coues-fig122",
+  "volume": "coues1903-1",
+  "leaf": 313,
+  "page": "257",
+  "page_from": "the scan data",
+  "source": "keytonorthameric01coue/n310_w1200.jpg",
+  "source_sha256": "7f6bf734449097c0e5711433ace6788fbc1befccb3b3e474a24a5b346c798695",
+  "source_size": [
+   2195,
+   3532
+  ],
+  "box_set_by_eye": [
+   1306,
+   1222,
+   2030,
+   1943
+  ],
+  "cut": [
+   1306,
+   1222,
+   2030,
+   1943
+  ],
+  "cut_out": [],
+  "edge_check": {
+   "where": "inside the cut",
+   "dark_share": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 0.0,
+    "bottom": 0.0
+   },
+   "limit": 0.0015,
+   "result": "paper on all four sides"
+  },
+  "file": "coues-fig122.webp",
+  "size": [
+   480,
+   478
+  ],
+  "bytes": 31010,
+  "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+  "lettering": "Ad nat. del. E. C. (in the caption)",
+  "ground": {
+   "holds": true,
+   "says": "published in Boston in 1903; Elliott Coues died in 1899",
+   "makers": [
+    "coues"
+   ],
+   "published": 1903
+  },
+  "from": "the hand-over of the first twenty (its figures folder), unchanged; sha256 of the file 7b20f7bfaf19f101c37977d03dffe1f142580364ce25068d145955e02ba40f48"
+ }
+}

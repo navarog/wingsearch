@@ -1,5 +1,6 @@
 import { Locator, Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, birdTile } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // The rules question page: a question in plain words, and the closest rulings the site holds, each
 // with its cards and its source. It is a dialog over the list at /rulings, with the question in the
@@ -62,7 +63,7 @@ test('the list links to the rules question page, which opens over it', async ({ 
 async function expectLinkClearOfCookieQuestion(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: 'May we count your visit?' })
+  const question = page.getByRole('region', { name: QUESTION })
   await expect(question).toBeInViewport({ ratio: 1 })
   await expect(entry(page)).toBeInViewport({ ratio: 1 })
 
@@ -127,7 +128,7 @@ const PAGE_CONTROLS = ['mat-form-field', 'button', 'a'].map(s => `app-ruling-fin
 async function expectEveryControlTakesItsPress(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: 'May we count your visit?' })
+  const question = page.getByRole('region', { name: QUESTION })
   await expect(question).toBeInViewport({ ratio: 1 })
   await page.evaluate(() => document.fonts.ready)
 
@@ -269,7 +270,8 @@ test('a card the question names brings the rulings of its page, under a line of 
   await line.getByRole('link', { name: 'Mallard' }).click()
   await expect(page).toHaveURL(/\/wingsearch\/card\/\d+$/)
   await expect(page.getByRole('dialog').locator('.card-content .title')).toHaveText('Mallard')
-  await expect(page.getByRole('dialog').locator('.rulings .ruling > span')).toHaveText(shown)
+  // The ruling's text, and not the span beside it that holds its source's icon and the mark of its note.
+  await expect(page.getByRole('dialog').locator('.rulings .ruling > span:not(.marks)')).toHaveText(shown)
   await page.goBack()
   await expect(box(page)).toHaveValue('Mallard')
   await expect(onPage).toHaveCount(1)

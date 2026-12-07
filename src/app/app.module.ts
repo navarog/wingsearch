@@ -50,6 +50,7 @@ import { AnalyticsEventDirective } from './analytics-event.directive'
 import { ApplinkDirective } from './applink.directive'
 import { PressToOpenDirective } from './press-to-open.directive'
 import { RulingSourcePipe } from './ruling-source.pipe'
+import { RulingNoteComponent } from './ruling-note/ruling-note.component'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
@@ -61,6 +62,7 @@ import { BirdSideComponent } from './bird-side/bird-side.component'
 import { CardPageBarComponent } from './bird-card/card-page-bar/card-page-bar.component'
 import { CardPageSignComponent } from './bird-card/card-page-sign/card-page-sign.component'
 import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
+import { PackBeakComponent } from './bird-card/pack-beak/pack-beak.component'
 import { BonusStripComponent } from './bonus-card/bonus-strip/bonus-strip.component'
 import { RulingFinderComponent } from './ruling-finder/ruling-finder.component'
 import { RulingFinderLinkComponent } from './ruling-finder/ruling-finder-link.component'
@@ -90,6 +92,7 @@ import { SitePlatformLocation } from './browser-history'
     ApplinkDirective,
     PressToOpenDirective,
     RulingSourcePipe,
+    RulingNoteComponent,
     FitTextDirective,
     SafePipe,
     SpeciesLinksComponent,
@@ -101,6 +104,7 @@ import { SitePlatformLocation } from './browser-history'
     CardPageBarComponent,
     CardPageSignComponent,
     CardTilesComponent,
+    PackBeakComponent,
     BonusStripComponent,
     RulingFinderComponent,
     RulingFinderLinkComponent,

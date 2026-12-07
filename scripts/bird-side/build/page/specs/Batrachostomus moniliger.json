@@ -1,0 +1,336 @@
+{
+ "bird": "Batrachostomus moniliger",
+ "slug": "sri-lanka-frogmouth",
+ "name": "Sri Lanka Frogmouth",
+ "works": [
+  "blanford1895"
+ ],
+ "intro": {
+  "id": "form",
+  "say": "The book calls it the Ceylonese Frogmouth. Some facts below it tells of all the frogmouths together; the small “i” beside each fact says which.",
+  "on": [
+   "H:s",
+   "sub_name"
+  ]
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "One was once found asleep in the daytime, perched across a bamboo.",
+    "on": [
+     "sleep"
+    ]
+   },
+   "more": {
+    "id": "ff1b",
+    "say": "Its bill was turned upwards and its eyes were closed.",
+    "on": [
+     "sleep"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "It is a shy bird of the night. It lives in forest and is very seldom seen.",
+    "on": [
+     "shy"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "Both Legge and Bourdillon noticed a loud chuckling cry and put it down to this bird.",
+    "on": [
+     "cry"
+    ]
+   },
+   "more": {
+    "id": "ff3b",
+    "say": "Both think it is less rare than it seems.",
+    "on": [
+     "cry"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "The bill of a frogmouth is large, flattened and extremely broad, with a hooked tip.",
+    "on": [
+     "fam_bill",
+     "H:fam"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "A nest found in Travancore was a pad of dead leaves, bits of bark, dry wood and lichen. It sat in the fork of a sapling, about 15 feet from the ground.",
+    "on": [
+     "nest"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Bits of its egg showed that it was pure white, smooth and without gloss.",
+   "on": [
+    "egg"
+   ],
+   "why": "kept in reserve"
+  },
+  {
+   "say": "The young of the frogmouths hatch helpless and downy.",
+   "on": [
+    "sub_young"
+   ],
+   "why": "kept in reserve"
+  },
+  {
+   "say": "The frogmouths, the book says, are held to be much nearer kin to the Nightjars than the Swifts are.",
+   "on": [
+    "sub_name"
+   ],
+   "why": "on the page under “The name”"
+  },
+  {
+   "say": "Young birds are greatly mottled all over.",
+   "on": [
+    "young"
+   ],
+   "why": "on the page under “How it’s built”"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "delapouite/flying-beetle",
+    "word": {
+     "id": "eat1",
+     "word": "sub_habits",
+     "from": "insectivorous",
+     "to": "insectivorous"
+    },
+    "whose": true
+   }
+  ],
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "The book says of all the frogmouths that they are birds of the night and insect-eaters.",
+     "on": [
+      "sub_habits",
+      "sub_name"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb2",
+     "none": "The book does not say what this one bird eats.",
+     "looked": "Blanford, 1895, pp. 196–197, the bird’s own account: no food named."
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "say": "The book gives its length as “about 9”. It names no unit there.",
+   "on": [
+    "size"
+   ]
+  },
+  "bars": [],
+  "wingspan": {
+   "id": "span",
+   "none": "No book we have read gives its wingspan.",
+   "looked": "Blanford, 1895, pp. 196–197: gives the folded wing (“wing 4·75”), not the spread of both wings. Wikidata, item Q1267780, the copy fetched on 4 December 2026 at 21:05 UTC: no wingspan."
+  },
+  "weight": {
+   "id": "weight",
+   "none": "The book we read for this bird gives no weight in its account of it.",
+   "looked": "Blanford, 1895, pp. 196–197: none. Wikidata, item Q1267780, the copy fetched on 4 December 2026 at 21:05 UTC: no mass."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "The male is mottled grey, more or less tinged with reddish, with a white collar on the back of the neck.",
+     "on": [
+      "male"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "The female is dull reddish, with an indistinct white collar on the back of the neck.",
+     "on": [
+      "female"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "Its bill is olive-brown, its eyes are yellow, and its legs and feet are fleshy grey.",
+     "on": [
+      "soft"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look4",
+     "say": "Young birds are greatly mottled all over.",
+     "on": [
+      "young"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look5",
+     "say": "Birds of its genus have bristly feathers at the base of the bill, tufts of them in front of the eyes, and ear-tufts.",
+     "on": [
+      "g_tufts",
+      "H:g"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": "LKA",
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "dist",
+      "from": "Throughout Ceylon",
+      "to": "Throughout Ceylon"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "dist",
+      "from": "in Travancore",
+      "to": "in Travancore"
+     },
+     "why": "no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "dist",
+      "from": "doubtless in the Wynaad",
+      "to": "doubtless in the Wynaad"
+     },
+     "why": "the book supposes it (“doubtless”) and does not say the bird was found there; and no area of the map’s set has that name"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "“Ceylon” is drawn as Sri Lanka: the site’s own match of an old name.",
+   "on": [
+    "dist"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives throughout Ceylon and in Travancore, and doubtless, the book says, in the Wynaad.",
+     "on": [
+      "dist"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "A young one and its nest were got in Travancore on February 24th.",
+     "on": [
+      "nest"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "The frogmouths, the book says, lay one or two eggs, white and without gloss.",
+     "on": [
+      "sub_nest",
+      "sub_name"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "Jerdon called it the Wynaad Frogmouth.",
+     "on": [
+      "wynaad"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "nam2",
+     "say": "The frogmouths, the book says, are held to be much nearer kin to the Nightjars than the Swifts are.",
+     "on": [
+      "sub_name"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its English names in the book",
+  "list": [
+   {
+    "year_of": "blanford1895",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "The Ceylonese Frogmouth.",
+      "to": "The Ceylonese Frogmouth."
+     },
+     {
+      "id": "name2",
+      "word": "wynaad",
+      "from": "The Wynaad Frogmouth",
+      "to": "The Wynaad Frogmouth"
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "The book’s line of measures (“Length about 9; tail 4·5; wing 4·75; tarsus ·6; width of bill at gape 1·3.”) names no unit, and no statement of the unit of this volume is held. So the page shows no length in centimetres, no bar and no ruler; it says what the book says. In the text layer of the same volume other birds’ lines name inches (“Length about 6 inches; tail 2·5 …”), and this bird’s own account gives its nest as “2½ inches broad”; these were seen in the text layer and not proved as passages. Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.",
+  "What it eats is from the book’s account of the suborder (“Habits nocturnal and insectivorous.”); the bird’s own account names no food. The tile shows the suborder’s word, the line under it says whose it is, and a note says that the book is silent on this one bird.",
+  "The bill (fun fact 4) is from the account of the family, the bristly feathers and tufts from the account of the genus, the eggs “one or two” from the account of the suborder; each ⓘ says so.",
+  "In the passage on the genus’s bristly feathers the mark after “bristles” looks like a point on the picture of the page; enlarged twice it was kept as a comma with a worn tail. Not certain. The sentence on the page does not rest on that mark.",
+  "“Ceylon” is drawn as Sri Lanka: the site’s own match of an old name, from general knowledge, not from a source.",
+  "“Travancore” is not drawn: it was a state of the book’s day and is no area of the map’s set; the site did not match it to a state of today. “The Wynaad” is not drawn: the book only supposes the bird there. So the map shows Sri Lanka alone, and the bird’s range in India is not on it. Listed for the later work that reads a second book.",
+  "“Rufous” is given as “reddish”, “depressed” (of the bill) as “flattened”, “irides” as “eyes”, “attributed to” as “put down to”: the site’s own plain words. The book gives the lower half of the bill as paler; the page says only “olive-brown”.",
+  "No picture: the book has none of this bird on the pages read.",
+  "The book’s name, “the Ceylonese Frogmouth”, and the card’s, “Sri Lanka Frogmouth”, are both on the page; the page does not say that Ceylon is Sri Lanka except beside the map, as the site’s own match.",
+  "Words the second readers marked as ones a child of ten may not know, kept because they are the book’s own words or the name of a thing: Ceylonese, perched, bill, seldom, Travancore, lichen, sapling, unit, mottled, tinged, indistinct, genus, bristly, tufts, Ceylon, doubtless, Wynaad, gloss, kin, Nightjars, chuckling, put it down to, fleshy grey, olive-brown."
+ ]
+}

@@ -150,18 +150,24 @@ test('the list keeps its scroll position through Back and Forward', async ({ pag
 
 // The browser's own scroll restoration is switched off for card entries only. Switched off for the
 // list as well, a reload or a Back from another site put the list back at the top.
+//
+// The place is 700px down, inside the cards. Where the top of the window cuts through the row of
+// the two links under the panel, a reload comes back one pixel further down: the browser holds on
+// to a line of text there, and the line is set anew when its font arrives. That is so with the
+// links at 532px (a visitor who has answered) and at 566px (a first visit, under the question),
+// and 600px, where this test used to scroll, is on the row of a first visit.
 test('the list keeps its scroll position through a reload and a Back from another page', async ({ page }) => {
   await page.goto('./')
   await expect(tiles(page).first()).toBeVisible()
-  await page.evaluate(() => window.scrollTo(0, 600))
-  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(600)
+  await page.evaluate(() => window.scrollTo(0, 700))
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(700)
 
   await page.reload()
   await expect(tiles(page).first()).toBeVisible()
-  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(600)
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(700)
 
   await page.goto('about:blank')
   await page.goBack()
   await expect(tiles(page).first()).toBeVisible()
-  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(600)
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(700)
 })

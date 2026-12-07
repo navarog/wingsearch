@@ -16,10 +16,10 @@ import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES, pageShowsPlate } from '../stor
 import { TranslatePipe } from '../translate.pipe'
 import { PagePlateComponent } from '../page-plate/page-plate.component'
 import { PagePlates, Plate } from '../page-plate/page-plates.service'
-import { PlateCreditsDialogComponent } from './plate-credits-dialog.component'
+import { ABOUT_A_SCENE, ABOUT_THE_PICTURES, PlateCreditsDialogComponent } from './plate-credits-dialog.component'
 import {
-  ARTIST_DIED, GROUND_TEXT, LICENCE_LINE, PlateCredit, PlateCredits, PlateLicence, RIGHTS_NONE, RIGHTS_NOTICE, SAME_LICENCE, SCAN_VIA,
-  creditLine, groundDetail, groundFacts, licenceName, licenceWords, scanWords,
+  ARTIST_DIED, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINE, PlateCredit, PlateCredits, PlateLicence, RIGHTS_NONE, RIGHTS_NOTICE,
+  SAME_LICENCE, SCAN_VIA, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, licenceName, licenceWords, scanWords, sceneWords,
 } from './plates.service'
 import PlatesFile from '../../assets/data/plates.json'
 import BoxesFile from '../../assets/data/plate-boxes.json'
@@ -169,6 +169,61 @@ describe('historical plates', () => {
       })
     })
 
+    // A plate that this site edited after it was cut to the card says so in its credit, and what
+    // was done, in the fixed words of the tool that did it (scripts/plates/style/plate_style.py).
+    describe('editedLine()', () => {
+      const english = (words: string) => words
+
+      it('says nothing of a plate that was not edited', () => {
+        expect(editedLine({}, english)).toBe('')
+        expect(editedLine({ edited: [] }, english)).toBe('')
+        expect(editedLine(credits[card('American Robin').id], english)).toBe('')
+      })
+
+      it('says what was done, in the order the credit has it', () => {
+        expect(editedLine({ edited: ['edges softened'] }, english)).toBe('Edited for Wingsearch: edges softened')
+        expect(editedLine({ edited: ['recut', 'background removed', 'edges softened'] }, english))
+          .toBe('Edited for Wingsearch: recut, background removed, edges softened')
+        expect(editedLine(credits[card('Asian Koel').id], english)).toBe('Edited for Wingsearch: frame removed, edges softened')
+      })
+
+      it('puts what was done where a language wants it, in that language\'s words', () => {
+        const german: Record<string, string> = {
+          [EDITED_LINE]: 'Für Wingsearch bearbeitet ({what})', 'frame removed': 'Rahmen entfernt', 'edges softened': 'Kanten weich gemacht',
+        }
+        expect(editedLine({ edited: ['frame removed', 'edges softened'] }, text => german[text] ?? text))
+          .toBe('Für Wingsearch bearbeitet (Rahmen entfernt, Kanten weich gemacht)')
+        // A word without a translation stays English beside the ones that have one.
+        expect(editedLine({ edited: ['background removed', 'edges softened'] }, text => german[text] ?? text))
+          .toBe('Für Wingsearch bearbeitet (background removed, Kanten weich gemacht)')
+      })
+
+      // The credit is not left saying that a plate was edited without saying how.
+      it('does not use a translation of the line that has lost the place of what was done', () => {
+        for (const broken of ['Für Wingsearch bearbeitet', '{what} und {what}', '{was}', '']) {
+          const words = (text: string) => text === EDITED_LINE ? broken : text
+          expect(editedLine({ edited: ['recut'] }, words)).withContext(broken).toBe('Edited for Wingsearch: recut')
+        }
+        // A translation is a text and not a pattern.
+        expect(editedLine({ edited: ['recut'] }, text => text === 'recut' ? 'A $& B $1' : text)).toBe('Edited for Wingsearch: A $& B $1')
+      })
+
+      it('has a word for everything the manifest says was done to a plate, in the tool\'s order', () => {
+        // Which plates were edited is the records' matter, and test/plate-style.test.mjs holds the
+        // manifest to them. No plate is named or counted here, so that a later edit changes nothing here.
+        const edited = Object.keys(credits).filter(id => credits[id].edited)
+        expect(edited.length).toBeGreaterThan(0)
+        expect(edited.flatMap(id => credits[id].edited).filter(words => !EDITED_WORDS.includes(words))).toEqual([])
+        // In the tool's order, whatever was done, and something was.
+        for (const id of edited) {
+          expect(credits[id].edited.length).withContext(id).toBeGreaterThan(0)
+          expect(credits[id].edited).withContext(id).toEqual(EDITED_WORDS.filter(words => credits[id].edited.includes(words)))
+        }
+        // A plate whose scan is under a licence that asks for credit says that it was cut to the card, and nothing else was done to it.
+        expect(edited.filter(id => credits[id].licence)).toEqual([])
+      })
+    })
+
     // A ground says what is true of the plate. Where that was read is the record's business, and
     // the credit names the source beside the ground, whichever source it is.
     it('names no source in the words of a ground', () => {
@@ -269,6 +324,51 @@ describe('historical plates', () => {
       expect(noted.length).toBeGreaterThan(0)
       expect(noted.filter(credit => credit.rights !== 'notice' || credit.ground !== 'us-before-1929' || !(credit.noticeYear < 1929)))
         .toEqual([])
+    })
+  })
+
+  // A plate whose painted scene was left out is not the plate as it was drawn, and its credit says
+  // so. Every other plate says nothing of the kind. (A plate that was edited after the cut says what
+  // was done in a line of its own, editedLine() above: the two are different fields of a credit.)
+  describe('sceneWords()', () => {
+    const english = (words: string) => words
+    const EDITED = 'Edited for Wingsearch: painted scene removed.'
+    const drawn: PlateCredit = {
+      artist: 'Ben Example', work: 'A Made-Up Book of Marsh Birds', year: '1848', source: 'Internet Archive',
+      scan: 'Example Town Library', page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+      ground: 'artist', last: 'Ben Example', died: 1890,
+    }
+
+    it('says that a plate was edited for the site, and what was left out, where the credit says so', () => {
+      expect(sceneWords({ ...drawn, scene: 'removed' }, english)).toBe(EDITED)
+      expect(SCENE_TEXT.removed).toBe(EDITED)
+    })
+
+    it('says nothing for a plate whose scene was not left out, or for something the site has no words for', () => {
+      expect(sceneWords(drawn, english)).toBe('')
+      expect(sceneWords({ ...drawn, scene: 'recoloured' as PlateCredit['scene'] }, english)).toBe('')
+      // What was done to a plate after the cut is another field, and this sentence does not follow it.
+      const editedAfterTheCut: PlateCredit = { ...drawn, edited: ['background removed'] }
+      expect(sceneWords(editedAfterTheCut, english)).toBe('')
+    })
+
+    it('says it in the reader\'s language', () => {
+      const german = (words: string) => words === EDITED ? 'Für Wingsearch bearbeitet: gemalte Szene entfernt.' : words
+      expect(sceneWords({ ...drawn, scene: 'removed' }, german)).toBe('Für Wingsearch bearbeitet: gemalte Szene entfernt.')
+    })
+
+    // The credits the site ships: the plates whose painted scene was left out are from books at the
+    // Internet Archive, and they are the only ones that have this sentence. None of them was edited
+    // after the cut as well, so no credit says "Edited for Wingsearch" twice.
+    it('has the sentence for the shipped plates whose scene was left out, which are plates from books, and for no other', () => {
+      const without = Object.keys(credits).filter(id => credits[id].scene)
+
+      expect(without.length).toBeGreaterThan(0)
+      expect(without.length).toBeLessThan(Object.keys(credits).length)
+      expect(without.filter(id => sceneWords(credits[id], english) !== EDITED)).toEqual([])
+      expect(without.filter(id => credits[id].source !== 'Internet Archive')).toEqual([])
+      expect(Object.keys(credits).filter(id => !credits[id].scene && sceneWords(credits[id], english))).toEqual([])
+      expect(without.filter(id => credits[id].edited)).toEqual([])
     })
   })
 
@@ -496,6 +596,58 @@ describe('historical plates', () => {
       expect(line()).toBe(LICENSED_LINE)
     })
 
+    // A plate that was edited after the cut: one line more, after where the scan is from and before
+    // the ground, in the tool's words.
+    it('says under an edited plate that this site edited it and what was done', () => {
+      const el = show(card('Asian Koel'))
+
+      expect(caption(el)).toEqual([
+        'François-Nicolas Martinet · Iconographia Zoologica · before 1804',
+        'Scan: Special Collections of the University of Amsterdam, via Wikimedia Commons',
+        'Edited for Wingsearch: frame removed, edges softened',
+        'Public domain: the artist died more than 100 years ago (François-Nicolas Martinet, 1804)',
+        'The plate may face the other way than the printed card. The beak icon shows the printed direction.',
+      ])
+      expect(el.querySelector('figcaption .edited').className).toBe('edited')
+
+      TestBed.resetTestingModule()
+      expect(text(show(card('American Bittern')).querySelector('figcaption .edited')))
+        .toBe('Edited for Wingsearch: recut, background removed, edges softened')
+    })
+
+    it('has no such line under a plate that was not edited', () => {
+      for (const name of ['American Robin', 'American Crow', 'Alpine Swift']) {
+        const el = show(card(name))
+        expect(credits[card(name).id].edited).withContext(name).toBeUndefined()
+        expect(el.querySelector('figcaption .edited')).withContext(name).toBeNull()
+        expect(text(el.querySelector('figcaption'))).withContext(name).not.toContain('Edited')
+        TestBed.resetTestingModule()
+      }
+    })
+
+    it('follows a late language file in the line about the edit, and keeps what was done', () => {
+      const el = show(card('Anhinga'))
+      const line = () => text(el.querySelector('figcaption .edited'))
+      const again = () => {
+        fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+        fixture.detectChanges()
+      }
+      expect(line()).toBe('Edited for Wingsearch: background removed, edges softened')
+
+      store.setState(state(PLATES, { translatedContent: {
+        [EDITED_LINE]: { Translated: 'Für Wingsearch bearbeitet: {what}' },
+        'background removed': { Translated: 'Hintergrund entfernt' },
+        'edges softened': { Translated: 'Kanten weich gemacht' },
+      } }))
+      again()
+      expect(line()).toBe('Für Wingsearch bearbeitet: Hintergrund entfernt, Kanten weich gemacht')
+
+      // A translation that has lost the place of what was done: the English line.
+      store.setState(state(PLATES, { translatedContent: { [EDITED_LINE]: { Translated: 'Für Wingsearch bearbeitet' } } }))
+      again()
+      expect(line()).toBe('Edited for Wingsearch: background removed, edges softened')
+    })
+
     it('names a library with the citation it asks for', () => {
       const el = show(card('Toco Toucan'))
 
@@ -592,6 +744,8 @@ describe('historical plates', () => {
         'George G. White and William E. Hitchcock · '
           + 'Illustrations of the Birds of California, Texas, Oregon, British and Russian America · 1862',
         'Scan: University of Pittsburgh Library System, via Internet Archive',
+        // The plate is one that was edited after the cut: its trunk fades where it was cut.
+        'Edited for Wingsearch: edges softened',
         'Public domain: published in the United States before 1929',
         'The source notes a copyright of 1855 in its record of the book and says nothing else about rights.',
       ])
@@ -631,7 +785,7 @@ describe('historical plates', () => {
       ])
     })
 
-    // No plate of the pack has this today (the one record that has it is held back), so a made-up one.
+    // A made-up plate, so that the spec does not rest on which plates the pack has.
     it('says when the artist died, where the ground is the year of publication and that was less than 100 years ago', () => {
       const robin = card('American Robin')
       const el = show(robin, { plates: { [robin.id]: {
@@ -648,6 +802,56 @@ describe('historical plates', () => {
         'Ben Example died in 1927.',
         'The source states no rights in its record of the book.',
       ])
+    })
+
+    // A made-up plate, so that the sentence is held whatever the pack has.
+    it('says under the artist\'s line that the plate was edited for Wingsearch, where the credit says that its scene was left out', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: {
+        artist: 'Ben Example', work: 'A Made-Up Book of Marsh Birds', year: '1848',
+        source: 'Internet Archive', scan: 'Example Town Library',
+        page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+        ground: 'artist', last: 'Ben Example', died: 1890, scene: 'removed',
+      } } }, false)
+
+      expect(caption(el)).toEqual([
+        'Ben Example · A Made-Up Book of Marsh Birds · 1848',
+        'Edited for Wingsearch: painted scene removed.',
+        'Scan: Example Town Library, via Internet Archive',
+        'Public domain: the artist died more than 100 years ago (Ben Example, 1890)',
+      ])
+      expect(text(el.querySelector('figcaption .scene-removed'))).toBe('Edited for Wingsearch: painted scene removed.')
+      // The line of a plate that was edited after the cut is another one, and this plate has none.
+      expect(el.querySelector('figcaption .edited')).toBeNull()
+    })
+
+    it('says nothing of an edit under a plate that is shown as it was drawn', () => {
+      const robin = card('American Robin')
+      expect(credits[robin.id].scene).toBeUndefined()
+      expect(credits[robin.id].edited).toBeUndefined()
+      const el = show(robin)
+
+      expect(el.querySelector('figcaption .scene-removed')).toBeNull()
+      expect(el.querySelector('figcaption .edited')).toBeNull()
+      expect(text(el.querySelector('figcaption'))).not.toContain('Edited')
+    })
+
+    it('follows a late language file in the sentence about the edit', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: {
+        artist: 'Ben Example', year: '1848', source: 'Internet Archive', scan: 'Example Town Library',
+        page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+        ground: 'artist', last: 'Ben Example', died: 1890, scene: 'removed',
+      } } }, false)
+      expect(text(el.querySelector('figcaption .scene-removed'))).toBe('Edited for Wingsearch: painted scene removed.')
+
+      store.setState(state(PLATES, { translatedContent: {
+        [SCENE_TEXT.removed]: { Translated: 'Für Wingsearch bearbeitet: gemalte Szene entfernt.' },
+      } }))
+      fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+      fixture.detectChanges()
+
+      expect(text(el.querySelector('figcaption .scene-removed'))).toBe('Für Wingsearch bearbeitet: gemalte Szene entfernt.')
     })
 
     it('follows a late language file in the sentences beside the ground, and keeps the name and the year', () => {
@@ -905,6 +1109,58 @@ describe('historical plates', () => {
       expect(all.filter(found => found.querySelector('.licence') && found.querySelectorAll('a').length !== 2)).toEqual([])
     })
 
+    // The second place an edit is told, in the words of the first.
+    it('says what was done in the rows of the plates that were edited, in the words of the credit under the plate, and in no other', () => {
+      const all = rows(open())
+      const row = (name: string) => all.find(found => text(found.querySelector('.bird')) === name)
+
+      expect(Array.from(row('Asian Koel').querySelectorAll(':scope > span')).map(text)).toEqual([
+        'Asian Koel',
+        'François-Nicolas Martinet · Iconographia Zoologica · before 1804',
+        'Scan: Special Collections of the University of Amsterdam, via Wikimedia Commons',
+        'Edited for Wingsearch: frame removed, edges softened',
+        'Public domain: the artist died more than 100 years ago (François-Nicolas Martinet, 1804)',
+      ])
+      expect(text(row('Andean Condor').querySelector('.edited'))).toBe('Edited for Wingsearch: background removed, edges softened')
+      expect(row('American Robin').querySelector('.edited')).toBeNull()
+      const edited = Object.values(credits).filter(credit => credit.edited)
+      expect(edited.length).toBe(6)
+      expect(all.filter(found => found.querySelector('.edited')).length).toBe(edited.length)
+    })
+
+    it('says above the rows what the pictures are, what was done to some of them and how', () => {
+      const paragraphs = Array.from(open().querySelectorAll('.plate-credits > p')).map(text)
+
+      // The paragraph about the plates that were edited after the cut, and after it, in the same
+      // paragraph, the sentence about the plates whose painted scene the cutter left out: no outline
+      // was marked for those, which the paragraph's fourth sentence would otherwise be read to say.
+      expect(paragraphs[0]).toBe(`${ABOUT_THE_PICTURES} ${ABOUT_A_SCENE}`)
+      expect(ABOUT_THE_PICTURES).toBe('The bird pictures are plates from old bird books, all in the public domain. '
+        + 'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; '
+        + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
+        + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.')
+      expect(ABOUT_A_SCENE).toBe('Where a credit says "painted scene removed", the bird stood in a painted scene and the scene '
+        + 'around it was left out as the plate was cut to the card; no outline was marked for it.')
+    })
+
+    it('follows a language file that arrives after the list is drawn, in the line about an edit', () => {
+      configure(SILHOUETTES, [PlateCreditsDialogComponent])
+      const fixture = TestBed.createComponent(PlateCreditsDialogComponent)
+      fixture.detectChanges()
+      http.expectOne(MANIFEST).flush(PlatesFile)
+      fixture.detectChanges()
+      const koel = rows(fixture.nativeElement).find(row => text(row.querySelector('.bird')) === 'Asian Koel')
+      expect(text(koel.querySelector('.edited'))).toBe('Edited for Wingsearch: frame removed, edges softened')
+
+      store.setState(state(SILHOUETTES, { translatedContent: {
+        [EDITED_LINE]: { Translated: 'Zmieniono dla Wingsearch: {what}' },
+        'frame removed': { Translated: 'usunięto ramkę' },
+      } }))
+      fixture.detectChanges()
+
+      expect(text(koel.querySelector('.edited'))).toBe('Zmieniono dla Wingsearch: usunięto ramkę, edges softened')
+    })
+
     it('says above the rows what a licence\'s credit names and what was done to the picture', () => {
       const paragraphs = Array.from(open().querySelectorAll('.plate-credits > p')).map(text)
 
@@ -987,6 +1243,37 @@ describe('historical plates', () => {
         '1927年にBen Exampleが死去。',
         'The source states no rights in its record of the book.',
       ])
+    })
+
+    // The same sentence as under a card's plate, in the rows whose plate had its painted scene left out.
+    it('says in a row that its plate was edited for Wingsearch, where its scene was left out, and in no other row', () => {
+      const all = rows(open())
+      const without = Object.values(credits).filter(credit => credit.scene).length
+
+      expect(without).toBeGreaterThan(0)
+      expect(all.filter(li => li.querySelector('.scene-removed')).length).toBe(without)
+      const said = all.filter(li => li.querySelector('.scene-removed')).map(li => text(li.querySelector('.scene-removed')))
+      expect(said.filter(words => words !== 'Edited for Wingsearch: painted scene removed.')).toEqual([])
+      const robin = all.find(li => text(li.querySelector('.bird')) === 'American Robin')
+      expect(robin.querySelector('.scene-removed')).toBeNull()
+      // No row says "Edited for Wingsearch" twice: a plate has one of the two lines or neither.
+      expect(all.filter(li => li.querySelector('.scene-removed') && li.querySelector('.edited'))).toEqual([])
+    })
+
+    it('says in a row that its plate was edited in the site\'s language, between the artist\'s line and the source', () => {
+      const robin = card('American Robin')
+      const translatedContent = { [SCENE_TEXT.removed]: { Translated: 'Für Wingsearch bearbeitet: gemalte Szene entfernt.' } }
+      const el = open({ translatedContent }, { plates: { [robin.id]: {
+        artist: 'Ben Example', work: 'A Made-Up Book of Marsh Birds', year: '1848',
+        source: 'Internet Archive', scan: 'Example Town Library',
+        page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+        ground: 'artist', last: 'Ben Example', died: 1890, scene: 'removed',
+      } } })
+
+      expect(rows(el).length).toBe(1)
+      expect(Array.from(rows(el)[0].querySelectorAll('span')).map(span => span.className.split(' ')[0]))
+        .toEqual(['bird', 'credit', 'scene-removed', 'source', 'ground'])
+      expect(text(rows(el)[0].querySelector('.scene-removed'))).toBe('Für Wingsearch bearbeitet: gemalte Szene entfernt.')
     })
 
     it('follows the cards\' order and names, which are the site language\'s', () => {

@@ -1,4 +1,4 @@
-// The page of a card (src/app/bird-card/bird-card-detail) has two things that no spec in the
+// The page of a card (src/app/bird-card/bird-card-detail) has three things that no spec in the
 // browser can hold, because they are about files beside the app:
 //
 // - Its words. Every string the page hands to the translation is a row of the `Other` sheet in
@@ -11,6 +11,8 @@
 //   a picture for each card, like the birds' own, and are kept once a visit has shown them. This
 //   is held on the addresses the page asks for, for a bird and a hummingbird card. The words of a
 //   plate's credit are rows that come with the plates: they are asked for while the site has one.
+// - Its inks. A component's stylesheet cannot read another's, so each part of the page writes the
+//   page's colours and its measure again. Each is held to the page's value here.
 // Run with `npm run test:data`.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -35,7 +37,9 @@ const TEMPLATES = [
   BAR,
   SIGN,
   'src/app/bird-card/card-tiles/card-tiles.component.html',
-  // The "Fan art" part, which holds what the page says of the Fan Art Pack.
+  // The line about the beak of a bird's Fan Art Pack card, under the fold over what the card says.
+  'src/app/bird-card/pack-beak/pack-beak.component.html',
+  // The "Fan art" part.
   'src/app/fan-art/fan-art.component.html',
 ];
 const PLATE_TEMPLATE = 'src/app/page-plate/page-plate.component.html';
@@ -57,7 +61,8 @@ const hasPlates = 'plates' in JSON.parse(read('src/assets/data/extra-assets.json
 
 test('the page takes its words from the translation, and the test finds them', () => {
   assert.ok(LANGUAGES.length === 11, `eleven languages beside English, found ${LANGUAGES.length}`);
-  for (const word of ['The card in words', 'Close', 'Loading…', 'Beak direction', 'Neither', 'Fan Art Pack', 'WHEN ACTIVATED', 'GAME END'])
+  for (const word of ['The card in words', 'Close', 'Loading…', 'Beak direction', 'Neither', 'Fan Art card', 'Regular card',
+    'The beak filter uses the regular card.', 'Fan art', 'No fan art for this bird yet.', 'WHEN ACTIVATED', 'GAME END'])
     assert.ok(WORDS.includes(word), `"${word}" is no longer among the page's words: ${WORDS.join(' | ')}`);
   for (const word of ['Source', 'Also on the plate', 'Public domain: the artist died more than 100 years ago',
     'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago'])
@@ -214,4 +219,31 @@ test('the service worker fetches no plate and no credit ahead of time, and keeps
   assert.ok(onRequest.some(group => matcher(group.resources.files)(credits)), 'the file of credits is no longer kept as a file');
   // The control: the same reading does find what the worker fetches by itself.
   assert.ok(ahead.some(group => matcher(group.resources.files)('/assets/icons/png/point.webp')), 'the matcher finds nothing at all');
+});
+
+// ---- the inks ----
+
+// The parts of the page are components with stylesheets of their own, and each names the colours it
+// sets its text in, and how wide a block of text gets, as the page's stylesheet does: `$ink`, `$soft`
+// and the others. The values are written again in each, so a colour of the page that is changed is
+// changed in one place and stays in the others, as the bird side's soft brown did (test/bird-side.test.mjs
+// holds that part). The line about the beak of a Fan Art Pack card and the "Fan art" part are two
+// more copies.
+test('what a part of the page names as the page\'s stylesheet does has the page\'s value', () => {
+  const named = file => Object.fromEntries([...read(file).matchAll(/^\$([a-z-]+):\s*([^;]+);/gm)].map(([, name, value]) => [name, value.trim()]));
+  const page = named('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss');
+  assert.deepEqual([page.ink, page.soft, page.measure], ['#4a4139', '#73675d', '540px'], 'the test reads the page\'s names');
+  const PARTS = {
+    'src/app/bird-card/pack-beak/pack-beak.component.scss': ['ink', 'soft', 'measure'],
+    'src/app/fan-art/fan-art.component.scss': ['ink', 'soft', 'line', 'link', 'measure'],
+    'src/app/bird-card/card-tiles/card-tiles.component.scss': ['paper', 'line'],
+    'src/app/bird-card/card-page-bar/card-page-bar.component.scss': ['ink', 'line'],
+    'src/app/bonus-card/bonus-strip/bonus-strip.component.scss': ['paper', 'soft'],
+  };
+  for (const [file, names] of Object.entries(PARTS)) {
+    const part = named(file);
+    const shared = Object.keys(part).filter(name => name in page);
+    assert.deepEqual(shared, names, `${file}: what it names as the page does`);
+    assert.deepEqual(Object.fromEntries(shared.map(name => [name, part[name]])), Object.fromEntries(shared.map(name => [name, page[name]])), file);
+  }
 });

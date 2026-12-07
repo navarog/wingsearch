@@ -1,0 +1,700 @@
+{
+ "bird": "Calcarius ornatus",
+ "slug": "chestnut-collared-longspur",
+ "name": "Chestnut-collared Longspur",
+ "sources": {
+  "wikipedia": "Chestnut-collared_longspur",
+  "wikidata": "Q927367"
+ },
+ "why": [
+  "The lead is the short grass: the article’s own thread (prairie under a foot high, once kept by bison, now by pastures, mowing and fire), and the reason for the bird’s decline further down.",
+  "The article is short (530 words), so the page shows few of Wikipedia’s own words, all of them figures and food words; the size, the song flight and the male’s changing dress are a 1903 book’s. Habitat stands in the lead and under the map, so there is no part of its own."
+ ],
+ "hero": {
+  "figure": "coues-fig265",
+  "alt": "An old black-and-white drawing: a small bird with a dark breast and a striped head, standing on the ground among low plants.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap265"
+  },
+  "credit": "From Coues, 1903, p. 399. The caption names L. A. Fuertes."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A bird that wants its grass short",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It breeds on prairie of short grass or of mixed grass, and it prefers places where the grass is less than one foot high.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In the past it was bison that kept the prairie like that. Today the bird also depends on pastures for livestock and on mown airstrips.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is often found on land that grazing has shaped, or fires that people light and keep under control.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Such fires may help it: it feeds on low plants, and those are easier to spot once a fire has passed.",
+      "on": [
+       "wp:Conservation_management/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A male’s length",
+       "stat": {
+        "id": "len",
+        "number": "len"
+       },
+       "whose": "From a 1903 book."
+      },
+      {
+       "kicker": "A male’s wings, spread",
+       "stat": {
+        "id": "span",
+        "number": "ext"
+       },
+       "whose": "From the same book."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "A male’s length"
+       },
+       {
+        "of": "span",
+        "label": "A male’s wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "When he breeds, the male is black below and on the crown, with a nape of chestnut and a throat of yellow.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Females, and grown birds outside the breeding season, are light brown below, with a dark crown and brown wings.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "All of them have a streaked back, a short bill shaped like a cone, and a white tail tipped with dark.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/plant-seed",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_foraging/p2/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_foraging/p2/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet_and_foraging/p2/s1",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A sprouting seed stands for “seeds”, a scarab beetle for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds are most of its food. In summer it eats insects too: ants, beetles and grasshoppers, for example.",
+      "on": [
+       "wp:Diet_and_foraging/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "The young get mainly insects to eat.",
+      "on": [
+       "wp:Diet_and_foraging/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is a small bird that looks for its food on the ground, as the other longspurs do.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Diet_and_foraging/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "4 or 5 eggs",
+        "on": [
+         "wp:Breeding_and_reproduction/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "usually 4",
+         "to": "usually 4"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a cup of grass, set in a shallow scrape in the ground.",
+      "on": [
+       "wp:Breeding_and_reproduction/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: it is sunk level with the surface, and made of a few grasses and weed stalks. The book has the bird breeding in June and July.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays the eggs. Father and mother both bring food to the young.",
+      "on": [
+       "wp:Breeding_and_reproduction/p1/s1",
+       "wp:Breeding_and_reproduction/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "To defend his territory the male flies up and sings. The song of that display flight is a complex, tuneful warble that runs downward.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The call has two syllables: “chee dee”.",
+      "on": [
+       "wp:Breeding_and_reproduction/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A winter flock can number",
+       "stat": {
+        "id": "flock",
+        "fig": "50–100",
+        "unit": "birds",
+        "as": "between 50 and 100 individuals",
+        "on": [
+         "wp:Diet_and_foraging/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In the breeding season it is otherwise: each pair keeps other pairs out of its territory.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "A 1903 book says the birds flock as soon as the young are fairly on the wing.",
+      "on": [
+       "song"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "CAN",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "British America",
+       "to": "British America"
+      }
+     },
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "U. S.",
+       "to": "U. S."
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range",
+       "from": "Mexico",
+       "to": "Mexico"
+      }
+     },
+     {
+      "area": [
+       "US-ND",
+       "US-SD"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "range",
+       "from": "breeds in profusion on prairies of Dakotas",
+       "to": "breeds in profusion on prairies of Dakotas"
+      }
+     },
+     {
+      "area": "US-MT",
+      "kind": "breeds",
+      "word": {
+       "id": "map5",
+       "word": "range",
+       "from": "Montana",
+       "to": "Montana"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "interior plains",
+       "to": "interior plains"
+      },
+      "why": "plains, not an area of the map’s set; the three lands the book names with them are filled as whole areas, not only their plains (Canada, the main part of the United States, Mexico)"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "whole Upper Missouri and Saskatchewan regions",
+       "to": "whole Upper Missouri and Saskatchewan regions"
+      },
+      "why": "regions, which the book names without saying where they end; such a region is no area of the map’s set, whose Missouri is a state and whose Saskatchewan is a province"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "S. to Kansas or farther",
+       "to": "S. to Kansas or farther"
+      },
+      "why": "a limit (“S. to”): the book says how far south it breeds, not that it breeds all through that state"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range",
+       "from": "has occurred in Massachusetts",
+       "to": "has occurred in Massachusetts"
+      },
+      "why": "the book says it has occurred there, not that it lives there"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range",
+       "from": "rarely W. of the Rocky Mts.",
+       "to": "rarely W. of the Rocky Mts."
+      },
+      "why": "a side of a mountain range, not an area of the map’s set"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “interior plains” of three lands; the map fills each land whole. “British America” is drawn as Canada, “U. S.” as the United States without Alaska and Hawaii, “Dakotas” as North Dakota and South Dakota: the site’s own matches.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1903: Mexico, Canada and the main part of the United States as its home, and the Dakotas and Montana as breeding grounds. The first line below is more exact about the three lands: which parts are for breeding and which for the winter.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds on the prairies of central Canada and of the north-central part of the United States. For the winter it flies in flocks to Mexico and the south of the United States.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter it lives on shortgrass prairie and on desert grassland where shrubs give little cover or none.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book says it breeds in great numbers on the prairies of the Dakotas and Montana, and leaves the northern prairies in October.",
+      "on": [
+       "range",
+       "song"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its long decline since the 1960s",
+       "stat": {
+        "id": "decline",
+        "fig": "73–87",
+        "unit": "%",
+        "as": "over 73% to 87%",
+        "on": [
+         "wp:Population_decline/p1/s2"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The main cause: native prairie of short grass and of mixed grass has been turned into cropland and towns.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Many nests are lost to predators, which is natural, and long rainstorms or severe weather also cut the number of young that are raised.",
+      "on": [
+       "wp:Threats/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A 1903 book tells how it sings in the breeding season: it rises to a great height and lets itself down with its wings held like parachutes.",
+      "on": [
+       "flight"
+      ]
+     },
+     "more": {
+      "id": "ff1q",
+      "word": "flight",
+      "from": "they curiously resemble butterflies",
+      "to": "when so engaged."
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The male wears his full dress only in the breeding season, the same book says. Afterwards grey ends of the feathers veil his collar and the black of his head and belly; raise the feathers and they show again.",
+      "on": [
+       "veiled"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In flight its white tail is very easy to see, says the book of 1903.",
+      "on": [
+       "flighttail",
+       "whitetail"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Calcarius comes from calcar, a Latin word for “spur”: the long claw on the hind toe.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Etymology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "“Longspur” says the same in English: each of its feet has a long hind claw.",
+      "on": [
+       "wp:Etymology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Ornatus is Latin for “adorned” or “decorated”, and is said of the colours the male wears.",
+      "on": [
+       "wp:Etymology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "John Kirk Townsend, an American naturalist, was the first to describe it formally, in 1837.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book also calls it the Black-shouldered Longspur and the White-tailed Longspur.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A report, State of the Birds, has put it among the species it calls “Red Alert Tipping Point”.",
+   "on": [
+    "wp:Population_decline/p1/s1"
+   ],
+   "why": "a label of a report that the page could not explain; the figure of the decline says it plainly"
+  },
+  {
+   "say": "Wikidata gives a “litter size” of 4.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "an average from a paper on clutch sizes; Wikipedia’s “4 or 5 eggs” says the same in whole eggs"
+  },
+  {
+   "say": "Wikidata has one mass, 2.03 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "not a grown bird’s weight"
+  },
+  {
+   "say": "The book says of the whole family of the finches that they are all seed-eaters.",
+   "on": [
+    "fam_food",
+    "H:fam"
+   ],
+   "why": "the first layout’s food line, of the family; Wikipedia now gives this bird’s own food"
+  },
+  {
+   "say": "The female is rather smaller; the book calls her “an obscure bird”, but with much white in the tail.",
+   "on": [
+    "female"
+   ],
+   "why": "Wikipedia’s line on the female stands"
+  },
+  {
+   "say": "In full dress the male’s breast and belly are glossy black, often mixed with deep rusty or mahogany feathers.",
+   "on": [
+    "look"
+   ],
+   "why": "Wikipedia’s line on the male stands; the page ran long"
+  },
+  {
+   "say": "Its song is weak and twittering, but pleasing, a 1903 book says.",
+   "on": [
+    "song"
+   ],
+   "why": "Wikipedia calls the song complex and melodious; the two are told in the doubts"
+  },
+  {
+   "say": "It has occurred in Massachusetts, and is rarely found west of the Rocky Mountains.",
+   "on": [
+    "range"
+   ],
+   "why": "in the legend of the map already"
+  },
+  {
+   "say": "The young are covered with whitish down.",
+   "on": [
+    "young"
+   ],
+   "why": "a small fact"
+  },
+  {
+   "say": "It is a migratory songbird that must have grassland.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "the lead says it with the sentences on the grass"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Chestnut-collared longspur”, the revision of 1 December 2026: its section Description gives a weight in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 399–400: none. Wikidata, item Q927367, as it stood on 4 December 2026: one mass, 2.03 gram, marked “birth weight”; none of a grown bird.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "Size: Wikipedia’s article has a heading “Measurements:” and no sentence with a figure, so the length and the wingspan are the 1903 book’s, of the male in full dress (14.6–15.2 cm and 26.0–27.3 cm from its inches). The book gives the female no figures.",
+  "The clutch: Wikipedia has “4 or 5 eggs”, the 1903 book “eggs usually 4”, Wikidata a “litter size” of 4.9. Wikipedia’s stands on the face with the book’s words under it; Wikidata’s is among the candidates.",
+  "The song: Wikipedia calls it complex and melodious, the 1903 book “weak and twittering, but pleasing”. Wikipedia’s stands; the book’s is among the candidates.",
+  "S1: no fill of Wikipedia’s. The article’s opening sentence names Canada as a land where it breeds and Mexico as one where it winters, and the book’s map has both as “Lives”; the build refuses a fill of Wikipedia’s that would paint over the whole of a fill of the book’s, so the book’s fills stand and the difference is told in the note under the map and in the first line below it. No sentence names a province or a state.",
+  "The line under the legend (which) is the first layout’s, unchanged: it speaks of the book’s words and of which areas stand for them, and that still holds.",
+  "Status: one sentence of the article says the bird is listed as […] Red List, the same as Wikidata’s, with no year; it is under status_read and is not shown beside the status. The same sentence names a report’s label (“Red Alert Tipping Point”), kept among the candidates.",
+  "The decline “of over […]%” is drawn as the span 73–87 with the hedge “over”, as the sentence writes it.",
+  "“Under 1 foot” is the article’s measure; it is said in a line as “less than one foot”, not turned into centimetres.",
+  "Habitat has no part of its own: the lead is about the habitat, and the winter habitat stands under the map.",
+  "“Chee dee” is the article’s way of writing the call, quoted as a word.",
+  "A beetle stands under Wikipedia’s word “beetles” (that picture has so far been read only against “insects”)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Population_decline/p1/s1",
+   "why": "the same status as Wikidata’s (Vulnerable); the sentence names no year"
+  }
+ ]
+}

@@ -68,6 +68,8 @@
         "files": [
           "/assets/**",
           "!/assets/cards/birds-plates/**",
+          "!/assets/bird-side/**",
+          "!/assets/data/bird-side/**",
           "/media/**",
           "/*.(eot|svg|cur|jpg|png|webp|gif|otf|ttf|woff|woff2|ani)"
         ]
@@ -82,7 +84,20 @@
       ],
       "cacheConfig": {
         "strategy": "freshness",
-        "maxSize": 800,
+        "maxSize": 1000,
+        "maxAge": "180d",
+        "timeout": "4s"
+      }
+    },
+    {
+      "name": "bird-side",
+      "urls": [
+        "/assets/bird-side/**",
+        "/assets/data/bird-side/**"
+      ],
+      "cacheConfig": {
+        "strategy": "freshness",
+        "maxSize": 600,
         "maxAge": "180d",
         "timeout": "4s"
       }

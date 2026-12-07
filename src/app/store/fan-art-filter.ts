@@ -17,9 +17,9 @@
  * Set it to `true` and the filter is back as it was. Nothing else has to change: the specs of the
  * filter set the state they are about themselves, and the browser tests read this line.
  *
- * It does not hide the "Fan Art Pack" part of a bird's page (the Fan Art card's flavour text and beak
- * direction, fan-art.ts): that says something about the card and filters nothing. The card data and
- * the strings are untouched as well.
+ * It does not hide the line of a bird's page that tells the beak of the bird's Fan Art card where it
+ * faces another way than the card's (bird-card/pack-beak, fan-art.ts): that says something about the
+ * card and filters nothing. The card data and the strings are untouched as well.
  *
  * It is not a setting. No address, cookie, stored value or typed word changes it: this file reads
  * nothing, and test/fan-art-filter.test.mjs holds it to that.

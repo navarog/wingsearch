@@ -1,0 +1,115 @@
+{
+ "bird": "Melanerpes formicivorus",
+ "fills": [
+  {
+   "area": "US-TX",
+   "kind": "all-year",
+   "words": "W. Texas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-NM",
+   "kind": "all-year",
+   "words": "New Mexico",
+   "fact": "map2"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "all-year",
+   "words": "Arizona",
+   "fact": "map3"
+  },
+  {
+   "area": "MEX",
+   "kind": "all-year",
+   "words": "S. into Mexico",
+   "fact": "map4"
+  },
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "abundant in California",
+   "fact": "map5"
+  },
+  {
+   "area": "US-OR",
+   "kind": "lives",
+   "words": "N. to 44° in Oregon",
+   "fact": "map6"
+  },
+  {
+   "area": "MX-BCN",
+   "kind": "lives",
+   "words": "N. Lower Cal.",
+   "fact": "map7"
+  },
+  {
+   "area": "BLZ",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "parts of Colombia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "contiguous parts of California E. of the Sierras Nevadas",
+   "why": "a part of a state; California is filled from the passage on the California form",
+   "fact": "nd1"
+  },
+  {
+   "words": "to Colombia",
+   "why": "a limit (“to”), said of the whole genus; not a land the book says this bird lives in",
+   "fact": "nd2"
+  }
+ ]
+}

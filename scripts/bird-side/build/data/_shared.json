@@ -1,0 +1,280 @@
+{
+ "schema": "bird-side/1",
+ "shared": true,
+ "scientific": "_shared",
+ "headings": [
+  {
+   "id": "g",
+   "volume": "coues1903-1",
+   "leaf": 156,
+   "page": "100",
+   "lines": [
+    [
+     156,
+     1
+    ],
+    [
+     156,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "100",
+     "text_layer": "GENERAL ORNITHOLOGY.",
+     "text": "GENERAL ORNITHOLOGY.",
+     "differences": []
+    }
+   ],
+   "level": "running head",
+   "speaks_of": "“General Ornithology”, the running head of the page: Coues's chapter on the parts of a bird, not an account of one species",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n153/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "d",
+   "volume": "coues1903-1",
+   "leaf": 291,
+   "page": "235",
+   "lines": [
+    [
+     291,
+     0
+    ],
+    [
+     291,
+     0
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 291,
+     "page": "235",
+     "text_layer": "DIRECTIONS FOR USING THE KEYS.",
+     "text": "DIRECTIONS FOR USING THE KEYS.",
+     "differences": []
+    }
+   ],
+   "level": "running head",
+   "speaks_of": "“Directions for using the Keys”, the running head of the page: how the book is to be read",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n288/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "key25",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 156,
+   "page": "100",
+   "lines": [
+    [
+     156,
+     14
+    ],
+    [
+     156,
+     26
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "100",
+     "text_layer": "Fio. 25. — Topography of a Bird. 1, forehead {/rons). 2, lore (loruni). 3, circumocular region. 4, crown {vertex). 5, eye. 6, hind liead {occiput). 7, nape {nucha). 8, hind neck {cervix). 9, side of neck. 10, interscapular region. 11, back proper {dorsum), including 10. 12, notccum, or upper part of body proper, including 10, 11, and 13. 13, rump {uropygium). 14, upper tail-coverts {iectrices superiores). 15, tail {c(iuda). HI, under tail-coverts {cris.'!uni or tectrices inferiores). 17, tarsus. 18, abdomen. 19, hind toe (ArtZ/uj-). 20, ^osiraPHW, including 18 and 24. 21, outer or fourth toe. 22, middle or third toe. 23, side of body. 24, breast {pectus). 25, primaries. 26, secondaries. 27, so-called tertiaries; nos. 25, 26, 27 are flight-feathers or remiges. 28, primary coverts. 29, ahda, or bastard wing. 30, greater coverts {tectrices majores). 31, median coverts (tectrices mediance). 32, lesser coverts {tectrifes minores). 33, \" throat,\" including 34, 37, 38. 34, jngulum, or lower throat. 35, malar region. 36, auriculars. 37, guln, or middle throat. 38. mentum, or chin. 39, angle of commissure, or comer of mouth. 40, ramus of under mandible. 41, side of under mandible. 42, gonys. 43, apex, or tip of bill. 44, tumia, or cutting edges of bill. 45, cuUnen, or ridge of upper mandible, corresponding to gonys. 46, side of upper mandible. 47, nostril {naris). 48 passes across bill a little in front of its base.",
+     "text": "Fig. 25. — Topography of a Bird. 1, forehead (frons). 2, lore (lorum). 3, circumocular region. 4, crown (vertex). 5, eye. 6, hind head (occiput). 7, nape (nucha). 8, hind neck (cervix). 9, side of neck. 10, interscapular region. 11, back proper (dorsum), including 10. 12, notæum, or upper part of body proper, including 10, 11, and 13. 13, rump (uropygium). 14, upper tail-coverts (tectrices superiores). 15, tail (cauda). 16, under tail-coverts (crissum or tectrices inferiores). 17, tarsus. 18, abdomen. 19, hind toe (hallux). 20, gastræum, including 18 and 24. 21, outer or fourth toe. 22, middle or third toe. 23, side of body. 24, breast (pectus). 25, primaries. 26, secondaries. 27, so-called tertiaries; nos. 25, 26, 27 are flight-feathers or remiges. 28, primary coverts. 29, alula, or bastard wing. 30, greater coverts (tectrices majores). 31, median coverts (tectrices medianæ). 32, lesser coverts (tectrices minores). 33, “throat,” including 34, 37, 38. 34, jugulum, or lower throat. 35, malar region. 36, auriculars. 37, gula, or middle throat. 38. mentum, or chin. 39, angle of commissure, or corner of mouth. 40, ramus of under mandible. 41, side of under mandible. 42, gonys. 43, apex, or tip of bill. 44, tomia, or cutting edges of bill. 45, culmen, or ridge of upper mandible, corresponding to gonys. 46, side of upper mandible. 47, nostril (naris). 48 passes across bill a little in front of its base.",
+     "differences": [
+      {
+       "text_layer": "Fio.",
+       "scan": "Fig."
+      },
+      {
+       "text_layer": "{/rons).",
+       "scan": "(frons)."
+      },
+      {
+       "text_layer": "(loruni).",
+       "scan": "(lorum)."
+      },
+      {
+       "text_layer": "{vertex).",
+       "scan": "(vertex)."
+      },
+      {
+       "text_layer": "liead {occiput).",
+       "scan": "head (occiput)."
+      },
+      {
+       "text_layer": "{nucha).",
+       "scan": "(nucha)."
+      },
+      {
+       "text_layer": "{cervix).",
+       "scan": "(cervix)."
+      },
+      {
+       "text_layer": "{dorsum),",
+       "scan": "(dorsum),"
+      },
+      {
+       "text_layer": "notccum,",
+       "scan": "notæum,"
+      },
+      {
+       "text_layer": "{uropygium).",
+       "scan": "(uropygium)."
+      },
+      {
+       "text_layer": "{iectrices",
+       "scan": "(tectrices"
+      },
+      {
+       "text_layer": "{c(iuda). HI,",
+       "scan": "(cauda). 16,"
+      },
+      {
+       "text_layer": "{cris.'!uni",
+       "scan": "(crissum"
+      },
+      {
+       "text_layer": "(ArtZ/uj-).",
+       "scan": "(hallux)."
+      },
+      {
+       "text_layer": "^osiraPHW,",
+       "scan": "gastræum,"
+      },
+      {
+       "text_layer": "{pectus).",
+       "scan": "(pectus)."
+      },
+      {
+       "text_layer": "ahda,",
+       "scan": "alula,"
+      },
+      {
+       "text_layer": "{tectrices",
+       "scan": "(tectrices"
+      },
+      {
+       "text_layer": "mediance).",
+       "scan": "medianæ)."
+      },
+      {
+       "text_layer": "{tectrifes",
+       "scan": "(tectrices"
+      },
+      {
+       "text_layer": "\" throat,\"",
+       "scan": "“throat,”"
+      },
+      {
+       "text_layer": "jngulum,",
+       "scan": "jugulum,"
+      },
+      {
+       "text_layer": "guln,",
+       "scan": "gula,"
+      },
+      {
+       "text_layer": "comer",
+       "scan": "corner"
+      },
+      {
+       "text_layer": "tumia,",
+       "scan": "tomia,"
+      },
+      {
+       "text_layer": "cuUnen,",
+       "scan": "culmen,"
+      },
+      {
+       "text_layer": "{naris).",
+       "scan": "(naris)."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n153/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n153/mode/1up"
+   ],
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 27 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "inches",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 291,
+   "page": "235",
+   "lines": [
+    [
+     291,
+     25
+    ],
+    [
+     291,
+     25
+    ]
+   ],
+   "heading": "d",
+   "parts": [
+    {
+     "leaf": 291,
+     "page": "235",
+     "text_layer": "The measurements used in this work are all in English inches and decimals.",
+     "text": "The measurements used in this work are all in English inches and decimals.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n288/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n288/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "parts_figure": {
+   "fig": "coues-fig25",
+   "items": [
+    "key25"
+   ]
+  },
+  "unit": {
+   "items": [
+    "inches"
+   ]
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "key25",
+  "inches"
+ ]
+}

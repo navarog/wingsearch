@@ -14,11 +14,29 @@ page on Wikimedia Commons, or a book in a library with the leaf the plate is on.
 at the Internet Archive names the book's record there as its page, and its picture is the leaf's own
 picture cut by scripts/plates/cut-plate.py with the settings under "cut".
 
+A plate whose bird stands in a painted scene can be shown with the scene left out by the cutter.
+The plate is then not the plate as it was printed, and it is said: scripts/plates/decisions.json
+lists every such plate under "scenes", the record of one that was brought in says what was left out
+("scene": "removed"), and the credit then says "Edited for Wingsearch: painted scene removed." The
+two go together: a plate that list brings in is refused without the record's word, and a record
+that says "scene" is refused unless the list brings its plate in. A cut that leaves a painted wash
+out by its colour ("cut.wash"), or what is drawn in a rectangle of the page ("cut.leaveOut"), is
+such a cut too. It is the cutter's own doing and its picture is the cut: "scene" is another thing
+than the "edit" of a plate that was edited after the cut, further down.
+
 A plate can also be under a licence that asks for credit ("licence" in the record): in the place of
 a ground, or beside one where the page of a scan states both, a public-domain mark for the plate
 and a licence for the scan. The record then names the licence, its version, the address of its text
 and whom it asks to be named, and quotes the page for the licence and for that name. Only the
 licences of ALLOWED_LICENCES pass, and a page whose statement is not clear keeps its plate out.
+
+A plate can be edited after the cutter has cut it ("edit" in the record): a frame or a painted
+background taken away, a cut edge softened, by scripts/plates/style/plate_style.py. "picture" is
+then still what the cutter makes, and "edit" holds what was done (the operations, the masks they
+use with their hashes), the words the credit adds and the size and SHA-256 of the edited picture,
+which is the pack's file. This script holds the form of an "edit", takes none that changes a
+colour, and writes the credit's added words ("edited" in plates.json) from the operations; the
+tool is what makes an edited picture again from its scan.
 
 A plate can be held back: it keeps its record, and scripts/plates/decisions.json names it under
 "held" with the reason. A plate that is held back has no picture in the pack, no credit and no
@@ -26,8 +44,19 @@ place in the index, and this script takes its picture out of the pack if it find
 bring it back, take its line out of "held" and run this script with the folder that holds its
 picture (--pictures); the record still pins the picture's size and SHA-256.
 
-This script reads the records, the list of plates that are held back, the pictures and the card
-data (to see that a card id still belongs to the bird the plate was picked for), and nothing else.
+A plate can have a larger picture, for a card's page on a screen with more device pixels than CSS
+pixels (src/assets/cards/birds-plates/large/<id>.webp): the bird's box alone, cut by
+scripts/plates/cut-plate.py from the same scan with more of the scan's pixels, or, where the scan
+has too few, enlarged by the upscaler's script beside it. Its record pins it under "large": the picture's size, bytes and SHA-256, the
+size of the bird in the scan and, for an enlarged one, the upscaler under "upscaled". A larger
+picture without that entry is refused, and so is an entry without its picture, a picture that has
+more pixels than the scan (or, enlarged, more than the upscaler's factor times the scan's), and
+one that is larger than the page draws. A plate that is held back has no larger picture in the
+pack either, and a plate that was edited after the cut ("edit") has none: its card shows the edit's
+picture, and a larger picture is the cut-out alone.
+
+This script reads the records, the list of plates that are held back and the list of painted
+scenes, the pictures and the card data (to see that a card id still belongs to the bird the plate was picked for), and nothing else.
 It asks no server for anything and needs no page of any source at hand: what a page said is in the
 record. A record that lacks what its ground or its licence needs is refused, and the message names
 the field.
@@ -38,8 +67,8 @@ and it then runs scripts/images/index-extra-assets.sh, so extra-assets.json list
 test/plates.test.mjs holds the record, the pictures and both files to each other.
 
 To add plates, put their records into records.json and pass the folder that holds their pictures,
-named <id>.webp and already cut to the card (446 by 684, with transparency). A picture that is not
-in that folder is looked for in the pack:
+named <id>.webp and already cut to the card (446 by 684, with transparency), with the larger
+pictures in its folder large/. A picture that is not in that folder is looked for in the pack:
 
     scripts/plates/import-plates.py --pictures <folder>
 
@@ -66,6 +95,13 @@ MANIFEST = 'data/plates.json'
 RECORDS = REPO / 'scripts/plates/records.json'
 DECISIONS = REPO / 'scripts/plates/decisions.json'
 CARD_SIZE = (446, 684)
+# The larger pictures, for a card's page: a folder of the pack. The three numbers below are
+# the cutter's (scripts/plates/cut-plate.py), which says what they are; the data test of the larger
+# pictures holds the copies to it.
+LARGE = 'large'
+PAGE_BOX = (644, 1020)           # the bird's box is fitted into this, and never enlarged
+SMALL_AGAIN = {'mean': 0.9, 'worst': 4.0}     # how close an enlarged picture stays to its cut, made small again (the cutter's small_again())
+FACTORS = (2,)                   # what an upscaler may enlarge a cut by
 
 # The grounds, as dates. Fixed years and not "years ago": a rule that loosens by itself
 # every January is one nobody decided.
@@ -167,14 +203,44 @@ READ = ('artist', 'work', 'date', 'died', 'also', 'scanBy', 'licence', 'licenceA
 # What a record may quote besides, as part of what its ground rests on: where the book was published,
 # and the name printed on the plate, which ties the plate to the bird.
 READ_BESIDES = ('publishedIn', 'name', 'rights')
+# What the cutter can leave out of a plate for this site besides the paper around the picture, as a
+# record says it under "scene": "removed" for the painted scene the bird stands in. The site has
+# words for each (SCENE_TEXT in src/app/plates/plates.service.ts).
+SCENES = ('removed',)
+# An edited plate. The outcomes that make a picture, the operations a plate of the pack may have
+# ("levels", the tool's one operation that changes a colour, is not among them: the site says of
+# its plates that nothing was recoloured), and what the credit says of each, in the order it says them.
+EDIT_OUTCOMES = {'fade': ('fade', 'remove-frame'), 'remove-background': ('remove-background', 'fade', 'remove-frame'),
+                 'recut': ('recut', 'remove-frame', 'remove-background', 'fade')}
+EDIT_OPS = ('recut', 'remove-frame', 'remove-background', 'fade')
+EDITED = 'Edited for Wingsearch: '
+EDITED_WORDS = (('recut', 'recut'), ('frame removed', 'remove-frame'), ('background removed', 'remove-background'),
+                ('edges softened', 'fade'))
+
+
+def places(value):
+    """Places on a page, as a record's cut names them: [[x, y], ...] in whole pixels."""
+    return (isinstance(value, list) and len(value) > 0
+            and all(isinstance(place, list) and len(place) == 2 and all(isinstance(n, int) and not isinstance(n, bool) and n >= 0 for n in place)
+                    for place in value))
+
+
 # The settings of a cut (scripts/plates/cut-plate.py): a quarter turn for a plate bound sideways, a
-# box of the page, and the cutter's own three numbers.
+# box of the page, the cutter's own three numbers, and for a bird in a painted scene the places in
+# a wash that is left out with the paper (with how near to its colours still counts), the
+# places in a pale part of the bird that is kept, and rectangles of the page whose drawing is left
+# out like the paper (a mark of the print, such as a figure number of the caption or the painter's initials,
+# or a piece of the scene that the wash step left).
 CUT = {'turn': lambda value: value in (90, 180, 270),
        'box': lambda value: isinstance(value, list) and len(value) == 4 and all(isinstance(n, int) and n >= 0 for n in value)
        and value[0] < value[2] and value[1] < value[3],
        'threshold': lambda value: isinstance(value, (int, float)) and 0 < value < 255,
        'minArea': lambda value: isinstance(value, float) and 0 < value < 1,
-       'holeArea': lambda value: isinstance(value, float) and 0 < value <= 1}
+       'holeArea': lambda value: isinstance(value, float) and 0 < value <= 1,
+       'wash': places,
+       'washTolerance': lambda value: isinstance(value, (int, float)) and not isinstance(value, bool) and 0 < value < 255,
+       'white': places,
+       'leaveOut': lambda value: isinstance(value, list) and bool(value) and all(CUT['box'](box) for box in value)}
 
 
 def latest_year(date):
@@ -196,6 +262,15 @@ def webp_size(data):
     if data[:4] != b'RIFF' or data[8:16] != b'WEBPVP8X':
         return None
     return (1 + int.from_bytes(data[24:27], 'little'), 1 + int.from_bytes(data[27:30], 'little'))
+
+
+def picture_size(data):
+    """Size of a WebP as the cutter writes one: with the extended header where the picture has transparency, and as
+    plain lossy data where every pixel of it is drawn (a larger picture is the bird's box alone, and a plate with a
+    ground behind its bird fills that box)."""
+    if data[:4] == b'RIFF' and data[8:16] == b'WEBPVP8 ' and data[23:26] == b'\x9d\x01\x2a':
+        return (int.from_bytes(data[26:28], 'little') & 0x3fff, int.from_bytes(data[28:30], 'little') & 0x3fff)
+    return webp_size(data)
 
 
 def card_names():
@@ -574,7 +649,91 @@ def notice_problems(record):
     return []
 
 
-def record_problems(key, record, cards, picture, held=False):
+def scene_problems(record, row):
+    """A scene that was left out is said, and only that: the record's word and the list of painted scenes go together.
+
+    `row` is the plate's row under "scenes" in decisions.json where that list brings the plate in, else None."""
+    scene, cut = record.get('scene'), record.get('cut')
+    leaves_a_wash_out = isinstance(cut, dict) and 'wash' in cut
+    leaves_a_mark_out = isinstance(cut, dict) and 'leaveOut' in cut
+    if scene is None:
+        if row is not None:
+            return ['"scene": the plate is a painted scene that was brought in with its scene left out ("scenes" in decisions.json), '
+                    'and the record does not say so; its credit would not say that the plate was edited']
+        if leaves_a_wash_out:
+            return ['"scene": the cut leaves a painted wash out ("cut.wash"), so the record says what was left out ("scene": "removed") '
+                    'and the credit says that the plate was edited']
+        if leaves_a_mark_out:
+            return ['"scene": the cut leaves out what is drawn in a part of the page ("cut.leaveOut"), which is an edit of the plate: '
+                    'the record says so ("scene": "removed") and the credit says that the plate was edited']
+        return []
+    if scene not in SCENES:
+        return [f'"scene": {scene!r} is not something the site has words for ({", ".join(SCENES)})']
+    if row is None:
+        return ['"scene": the record says that the plate\'s painted scene was left out, and "scenes" in decisions.json does not bring it in as a painted '
+                'scene whose scene was left out; a plate that was not edited does not say so']
+    if row.get('leaf') != (record.get('scan') or {}).get('page'):
+        return ['"scene": "scenes" in decisions.json brings in another leaf for this card than the record\'s "scan.page"']
+    return []
+
+
+def edited_words(ops):
+    """What an edited plate's credit adds, from its operations: a ground patch's soft rim is a softened edge too."""
+    did = {op.get('op') for op in ops}
+    if any(op.get('op') == 'remove-background' and op.get('ground') for op in ops):
+        did.add('fade')
+    return [words for words, op in EDITED_WORDS if op in did]
+
+
+def edit_problems(key, record):
+    """What is wrong with the record of an edited plate ("edit"), as sentences that name the field."""
+    edit = record.get('edit')
+    if edit is None:
+        return []
+    if not isinstance(edit, dict):
+        return ['"edit": what was done to the cutter\'s picture; leave the field out for a plate that is not edited']
+    found = []
+    pinned = record.get('picture') or {}
+    if not (isinstance(pinned.get('bytes'), int) and SHA256.fullmatch(text(pinned.get('sha256')))):
+        found.append('"picture": the size and SHA-256 of the picture as the cutter cuts it, also for a plate that is edited')
+    ops = edit.get('ops')
+    if not (isinstance(ops, list) and ops and all(isinstance(op, dict) for op in ops)):
+        return found + ['"edit.ops": the operations, in order']
+    names = [op.get('op') for op in ops]
+    if 'levels' in names:
+        found.append('"edit.ops": a levels operation changes the picture\'s colours, and the site says that nothing was recoloured')
+    elif any(name not in EDIT_OPS for name in names):
+        found.append(f'"edit.ops": the operations of scripts/plates/style/plate_style.py ({", ".join(EDIT_OPS)})')
+    outcome = edit.get('outcome')
+    if outcome not in EDIT_OUTCOMES:
+        found.append(f'"edit.outcome": {", ".join(EDIT_OUTCOMES)}; a plate that is left as it is has no "edit"')
+    elif outcome not in names and not (outcome == 'fade' and 'remove-frame' in names):
+        found.append(f'"edit.outcome": {outcome}, and no such operation')
+    elif any(name in EDIT_OPS and name not in EDIT_OUTCOMES[outcome] for name in names):
+        found.append(f'"edit.outcome": {outcome}, with an operation that is more than that')
+    if not text(edit.get('why')):
+        found.append('"edit.why": why the plate was edited, in a sentence')
+    masks = edit.get('masks') or {}
+    if not (isinstance(masks, dict) and all(isinstance(mask, dict) and mask.get('file') == f'{key}.{name}.png'
+                                             and SHA256.fullmatch(text(mask.get('sha256'))) for name, mask in masks.items())):
+        found.append(f'"edit.masks": each mask\'s file ({key}.<name>.png, in scripts/plates/style/masks) and SHA-256')
+    elif 'bird' not in masks and any(name in ('fade', 'remove-background') for name in names):
+        found.append('"edit.masks": a fade or a removed background needs the bird\'s mask: the bird is what they leave alone')
+    kept = {name for op in ops if op.get('op') == 'remove-background' for name in op.get('keep') or []}
+    if isinstance(masks, dict) and kept - set(masks):
+        found.append(f'"edit.ops": keeps {", ".join(sorted(kept - set(masks)))}, of which "edit.masks" has no mask')
+    if edit.get('credit') != EDITED + ', '.join(edited_words(ops)):
+        found.append(f'"edit.credit": "{EDITED}{", ".join(edited_words(ops))}", which is what the operations did')
+    made = edit.get('picture') or {}
+    if not (isinstance(made.get('bytes'), int) and SHA256.fullmatch(text(made.get('sha256')))):
+        found.append('"edit.picture": the size and SHA-256 of the edited picture')
+    if record.get('licence') is not None:
+        found.append('"edit": a plate whose scan is under a licence that asks for credit is not edited: its credit says '
+                     'that the picture was cut to the card, and nothing else')
+    return found
+
+
+def record_problems(key, record, cards, picture, held=False, scene=None):
     """Everything that keeps this plate out, as sentences that name the field. `picture` is the file's bytes or None.
 
     A plate that is held back is checked like any other, but for its picture, which must not be there, and
@@ -639,8 +798,12 @@ def record_problems(key, record, cards, picture, held=False):
     cut = record.get('cut')
     if cut is not None and not (isinstance(cut, dict) and cut and all(name in CUT and CUT[name](value) for name, value in cut.items())):
         found.append(f'"cut": the settings the picture was cut with ({", ".join(CUT)}); leave the field out for a cut without any')
+    found += scene_problems(record, scene)
 
-    pinned = record.get('picture') or {}
+    found += edit_problems(key, record)
+    # The pack's file of an edited plate is the edited picture; "picture" stays what the cutter makes.
+    edit = record.get('edit')
+    pinned = (edit.get('picture') if isinstance(edit, dict) else None) or record.get('picture') or {}
     if held:
         if not (isinstance(pinned.get('bytes'), int) and SHA256.fullmatch(text(pinned.get('sha256')))):
             found.append('"picture": the size and SHA-256 of the picture as it was cut')
@@ -649,7 +812,65 @@ def record_problems(key, record, cards, picture, held=False):
     elif webp_size(picture) != CARD_SIZE:
         found.append(f'the picture is {webp_size(picture)}, not a WebP with transparency of {CARD_SIZE}: it is not cut to the card')
     elif [len(picture), hashlib.sha256(picture).hexdigest()] != [pinned.get('bytes'), pinned.get('sha256')]:
-        found.append('"picture": the size and SHA-256 are not those of the picture file')
+        found.append('"edit.picture": the size and SHA-256 are not those of the picture file: the pack\'s file of an edited plate is its edited picture'
+                     if edit is not None else
+                     '"picture": the size and SHA-256 are not those of the picture file (a picture that was edited after the cut needs its "edit")')
+    return found
+
+
+def page_size(cw, ch, most=1):
+    """The cutter's rule: the size of the larger picture for a bird of cw by ch pixels in the scan."""
+    s = min(PAGE_BOX[0] / cw, PAGE_BOX[1] / ch, most)
+    return [max(1, round(cw * s)), max(1, round(ch * s))]
+
+
+def large_problems(key, record, larger, held=False):
+    """What is wrong with the plate's larger picture, as sentences that name the field. `larger` is the file's bytes or None."""
+    entry = record.get('large')
+    if entry is None:
+        return [f'{LARGE}/{key}.webp: a larger picture, and the record has no "large" that pins it'] if larger is not None else []
+    pair = lambda value: isinstance(value, list) and len(value) == 2 and all(isinstance(n, int) and n > 0 for n in value)
+    if not (isinstance(entry, dict) and pair(entry.get('size')) and pair(entry.get('scan'))
+            and isinstance(entry.get('bytes'), int) and SHA256.fullmatch(text(entry.get('sha256')))):
+        return ['"large": the size of the larger picture, its bytes and its SHA-256, and the size of the bird in the scan ("scan")']
+    found = []
+    size, scan, most = entry['size'], entry['scan'], 1
+    upscaled = entry.get('upscaled')
+    if upscaled is not None:
+        small = upscaled.get('small') if isinstance(upscaled, dict) else None
+        if not (isinstance(upscaled, dict) and all(text(upscaled.get(name)) for name in ('by', 'tag', 'weights'))
+                and SHA256.fullmatch(text(upscaled.get('sha256'))) and upscaled.get('factor') in FACTORS
+                and isinstance(small, dict) and all(isinstance(small.get(name), (int, float)) for name in SMALL_AGAIN)):
+            return ['"large.upscaled": the upscaler ("by"), its release ("tag"), the weight file ("weights") and its SHA-256, the '
+                    f'factor ({" or ".join(map(str, FACTORS))}) and what the picture is from its cut when made small again ("small": mean and worst)']
+        most = upscaled['factor']
+        # The credit of a scan under a licence says that the picture was cut and that nothing in it was
+        # redrawn. An enlarged picture holds pixels that are not the scan's, so such a plate has none.
+        if record.get('licence') is not None:
+            found.append('"large.upscaled": the scan is under a licence that asks for credit, and its credit says that the picture was cut '
+                         'from the scan and nothing in it redrawn: such a plate is not enlarged by an upscaler')
+        past = [f'{name} {small[name]} (at most {SMALL_AGAIN[name]})' for name in SMALL_AGAIN if small[name] > SMALL_AGAIN[name]]
+        if past:
+            found.append(f'"large.upscaled.small": made small again the enlarged picture is too far from its cut: {", ".join(past)}')
+    if size[0] > most * scan[0] or size[1] > most * scan[1]:
+        found.append(f'"large.size": {size[0]} by {size[1]} is more than ' + ('the scan has' if most == 1 else f'{most} times what the scan has')
+                     + f' for the bird ({scan[0]} by {scan[1]}): a larger picture is ' + ('never enlarged' if most == 1 else f'enlarged {most} times at most'))
+    elif size != page_size(*scan, most):
+        found.append(f'"large.size": {size[0]} by {size[1]} is not what the rule gives for a bird of {scan[0]} by {scan[1]} in the scan, '
+                     f'which is {" by ".join(map(str, page_size(*scan, most)))} (fitted into {PAGE_BOX[0]} by {PAGE_BOX[1]})')
+    # What the card shows of a plate that was edited after the cut is the edit's picture. A larger picture
+    # is the cut-out alone: the plate with the scene, the frame or the hard edge that the edit took away.
+    if record.get('edit') is not None:
+        found.append('"large": the plate was edited after the cut ("edit"), and a larger picture is the cut-out alone, which is not '
+                     'the picture its card shows: such a plate has no larger picture')
+    if held:
+        return found
+    if larger is None:
+        found.append(f'the larger picture {LARGE}/{key}.webp is not there')
+    elif picture_size(larger) != tuple(size):
+        found.append(f'the larger picture is {picture_size(larger)}, not a WebP of {tuple(size)}')
+    elif [len(larger), hashlib.sha256(larger).hexdigest()] != [entry['bytes'], entry['sha256']]:
+        found.append('"large": the bytes and the SHA-256 are not those of the larger picture file')
     return found
 
 
@@ -674,6 +895,13 @@ def credit(record):
         'noticeYear': ((record.get('pageSays') or {}).get('copyrightNotice') or {}).get('year'),
         'licence': licence_credit(record),
         'also': record.get('also'),
+        # What the cutter left out of the plate for this site: the credit says that it was edited.
+        'scene': record.get('scene'),
+        # What this site did to the picture after it was cut, in the words the credit shows.
+        'edited': edited_words(record['edit']['ops']) if record.get('edit') else None,
+        # Whether the plate has a larger picture for a card's page, and whether an upscaler enlarged
+        # it, which the credit then says.
+        'large': ('upscaled' if 'upscaled' in record['large'] else 'scan') if record.get('large') else None,
     }
     return {name: value for name, value in entry.items() if value is not None}
 
@@ -698,9 +926,11 @@ def one_per_line(mapping):
 
 def manifest_text(records):
     return ('{\n "about": "Credits of the historical plates in assets/cards/birds-plates, by card id. \\"scan\\" is the '
-            'institution that made the scan, where the scan\'s page names one. \\"licence\\" is the licence that '
+            'institution that made the scan, where the scan\'s page names one. \\"scene\\" is what the cutter left out of a plate '
+            'for this site besides the paper around it. \\"licence\\" is the licence that '
             'the scan\'s page states and that asks for credit, with whom it asks to be named; the picture was cut to the '
-            'card, so it is an adapted one. '
+            'card, so it is an adapted one. \\"edited\\" is what this site did to a picture after it was cut, in the '
+            'words the credit shows after \\"Edited for Wingsearch\\"; nothing in such a picture was drawn or recoloured. '
             'Written by scripts/plates/import-plates.py from scripts/plates/records.json; do not edit by hand.",\n'
             f' "plates": {one_per_line({key: credit(record) for key, record in records.items()})}\n}}\n')
 
@@ -719,7 +949,15 @@ def summary(record):
         rights = {'none': '; the source states no rights',
                   'notice': f"; the source's record notes a copyright of {(says.get('copyrightNotice') or {}).get('year')} and nothing else about rights"}.get(says.get('rights'), '')
         rests = f"{ground}: latest year {evidence['latest']}{place}{painter}{rights}"
+    if record.get('edit'):
+        rests += ' | edited: ' + ', '.join(edited_words(record['edit']['ops']))
     return f'{rests} | {under}' if under else rests
+
+
+def scenes_brought_in(decisions):
+    """The rows of "scenes" in decisions.json that bring a plate in, by card id."""
+    rows = (decisions.get('scenes') or {}).get('plates') or []
+    return {str(row.get('card')): row for row in rows if isinstance(row, dict) and row.get('state') == 'in'}
 
 
 def main():
@@ -729,19 +967,21 @@ def main():
     parser.add_argument('--records', type=Path, default=RECORDS, help='the record file (default: records.json here)')
     parser.add_argument('--decisions', type=Path, default=DECISIONS,
                         help='the file whose "held" lists the plates that are held back (default: decisions.json here)')
-    parser.add_argument('--pictures', type=Path, help='a folder that holds <id>.webp; what is not there is looked for in the pack')
+    parser.add_argument('--pictures', type=Path,
+                        help='a folder that holds <id>.webp, and large/<id>.webp for a larger picture; what is not there is looked for in the pack')
     parser.add_argument('--out', type=Path, help='write plates.json and the pictures under this folder, not into src/assets')
     args = parser.parse_args()
 
     everything = json.loads(args.records.read_text())['plates']
-    held = {key: entry for key, entry in (json.loads(args.decisions.read_text()).get('held') or {}).items()
-            if isinstance(entry, dict)}
+    decisions = json.loads(args.decisions.read_text())
+    held = {key: entry for key, entry in (decisions.get('held') or {}).items() if isinstance(entry, dict)}
+    scenes = scenes_brought_in(decisions)
     records = {key: record for key, record in everything.items() if key not in held}
     target = args.out or ASSETS
     pack = target / PACK
     cards = card_names()
 
-    problems, data = [], {}
+    problems, data, larger = [], {}, {}
     for key, entry in held.items():
         if key not in everything:
             problems.append(f'{key}: held back in {args.decisions.name}, and there is no such record')
@@ -752,8 +992,15 @@ def main():
         path = next((path for path in paths if path.exists()), None)
         if key not in held:
             data[key] = path.read_bytes() if path else None
+        paths = [folder / LARGE / f'{key}.webp' for folder in (args.pictures, pack) if folder]
+        path = next((path for path in paths if path.exists()), None)
+        if key not in held:
+            larger[key] = path.read_bytes() if path else None
         problems += [f"{key} {record.get('bird', '')}: {problem}"
-                     for problem in record_problems(key, record, cards, data.get(key), held=key in held)]
+                     for problem in record_problems(key, record, cards, data.get(key), held=key in held, scene=scenes.get(key))
+                     + large_problems(key, record, larger.get(key), held=key in held)]
+    problems += [f'{key} {row.get("bird", "")}: "scenes" in {args.decisions.name} brings the plate in, and there is no such record'
+                 for key, row in scenes.items() if key not in everything]
     by_scan = {}
     for key, record in everything.items():
         by_scan.setdefault((record.get('scan') or {}).get('page'), []).append(key)
@@ -761,14 +1008,18 @@ def main():
                  for page, keys in by_scan.items() if page and len(keys) > 1]
     writing = not (args.list or args.check)
     if pack.is_dir():
-        for path in sorted(pack.glob('*')):
+        for path in sorted(pack.glob('*')) + sorted((pack / LARGE).glob('*')):
+            name = str(path.relative_to(pack))
+            if path == pack / LARGE and path.is_dir():
+                continue
             if path.stem in held and path.suffix == '.webp':
                 # In a run that writes, the picture of a plate that is held back is taken out below.
                 if not writing:
-                    problems.append(f'{path.name}: the picture of a plate that is held back is in the pack. '
+                    problems.append(f'{name}: the picture of a plate that is held back is in the pack. '
                                     f'Run scripts/plates/import-plates.py, which takes it out.')
             elif path.stem not in records or path.suffix != '.webp':
-                problems.append(f'{path.name}: a picture in the pack that has no record')
+                problems.append(f'{name}: a picture in the pack that has no record')
+            # A larger picture whose plate has a record that does not pin it is found with the record, above.
     if problems:
         sys.exit('\n'.join(problems) + f'\n{len(problems)} problem(s); nothing written.')
 
@@ -778,7 +1029,8 @@ def main():
             line = ' · '.join(filter(None, (record['artist'], record.get('work'), record['date'])))
             scan = record['scan'].get('cite') or record['scan'].get('by')
             source = f"{scan}, via {record['source']['name']}" if scan else record['source']['name']
-            print(f"{key} {record['bird']} | {line} | {source} | {summary(record)}")
+            left_out = f" | painted scene {record['scene']}" if record.get('scene') else ''
+            print(f"{key} {record['bird']} | {line} | {source} | {summary(record)}{left_out}")
         for key, entry in held.items():
             print(f"{key} {everything[key]['bird']} | held back: {entry['why']}")
     elif args.check:
@@ -789,10 +1041,14 @@ def main():
         pack.mkdir(parents=True, exist_ok=True)
         for key in records:
             (pack / f'{key}.webp').write_bytes(data[key])
+            if larger[key] is not None:
+                (pack / LARGE).mkdir(exist_ok=True)
+                (pack / LARGE / f'{key}.webp').write_bytes(larger[key])
         for key in held:
-            if (pack / f'{key}.webp').exists():
-                (pack / f'{key}.webp').unlink()
-                print(f"{key} {everything[key]['bird']}: held back, its picture is taken out of the pack", file=sys.stderr)
+            for path, what in ((pack / f'{key}.webp', 'its picture'), (pack / LARGE / f'{key}.webp', 'its larger picture')):
+                if path.exists():
+                    path.unlink()
+                    print(f"{key} {everything[key]['bird']}: held back, {what} is taken out of the pack", file=sys.stderr)
         (target / MANIFEST).parent.mkdir(parents=True, exist_ok=True)
         (target / MANIFEST).write_text(manifest)
         if not args.out:
@@ -804,7 +1060,12 @@ def main():
     print(f"{len(records)} plates pass: " + ', '.join(f'{grounds.count(ground)} {ground}' for ground in GROUNDS)
           + f"; {len(licences)} under a licence that asks for credit"
           + ''.join(f', {licences.count(name)} {name}' for name in dict.fromkeys(licences))
+          + f"; {sum(1 for record in records.values() if record.get('scene'))} with a painted scene left out"
+          + f"; {sum(1 for record in records.values() if record.get('edit'))} edited"
           + f"; {sum(len(picture) for picture in data.values())} bytes of pictures; {len(held)} held back", file=sys.stderr)
+    print(f"{sum(picture is not None for picture in larger.values())} larger pictures for a card's page, "
+          + f"{sum(len(picture) for picture in larger.values() if picture is not None)} bytes, "
+          + f"{sum('upscaled' in (record.get('large') or {}) for record in records.values())} of them enlarged by an upscaler", file=sys.stderr)
 
 
 if __name__ == '__main__':

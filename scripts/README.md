@@ -9,7 +9,7 @@ free. The one exception is `images/index-extra-assets.sh`, which CI runs into a 
 check that it still reproduces the committed `extra-assets.json`. [bird-art/](bird-art/) is
 not run by a build either, but it is covered by the tests, which run it on pictures they draw
 themselves. And [bird-side/](bird-side/)
-has a generator and a check that CI runs, to hold a part of a few birds' pages to its record.
+has a check that CI runs, in plain Python, to hold a part of some birds' pages to its record.
 
 [docs/](docs/) is run by a data test as well, on the two guide files.
 
@@ -32,6 +32,7 @@ app imports. This is the only path by which card data changes.
 | `json-transformer.ipynb` | → `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `goals.json`, `parameters.json` |
 | `language-to-json.ipynb` | `i18n/*.xlsx` → `src/assets/data/i18n/<lang>.json` |
 | `sync-i18n-sheets.py` | brings `i18n/*.xlsx` back in line with the card data |
+| `de-asia-bonus-cards.py` | one correction of `i18n/de.xlsx`, kept as a script because a workbook cannot be merged: the eleven German bonus cards of the Asia expansion get their appendix entry in `Note` and a points line in `VP` only where one was read on a German card. Safe to run again; `--check` writes nothing |
 | `run.py` | runs a notebook's code cells without Jupyter |
 
 Open them in Jupyter to edit, or run them headless:
@@ -73,6 +74,10 @@ curate.py             a card's list   -> curation.json        (merge, reorder, r
 general_map.py        regex candidates for each general ruling; imported by the notebook
 corpus.py             shared reading of rulings.tsv and the comment threads
 refresh.sh            all of the above, in order, incrementally
+drafted.py            which rows a record shows to be drafted with a language model, and
+                      which to be edited with one; imported by the notebook, which writes
+                      them as `modelDrafted` and `modelEdited`
+add-strings.py        the words of the note beside a ruling -> the translation workbooks
 ```
 
 `rulings.tsv` is the corpus: no header, tab-separated, `id / general / specific / text /
@@ -89,6 +94,18 @@ scripts/rulings/refresh.sh               # do it; leaves the diff for you to rev
 Putting that command on a monthly cron is the one part of this repo where automation earns
 its keep — Stonemaier answers new FAQ comments continuously and nobody notices for months.
 [.github/AUTOMATION.md](../.github/AUTOMATION.md) §5 has the workflow, not installed.
+
+The site says beside every ruling that its text is a summary, and, where `drafted.py` finds a
+record that a language model worded the text, one sentence more: that it was drafted with a
+model, for a ruling that came with this pipeline, or that it was edited with one, for a
+ruling that stood in the file before it and whose words have changed since
+(`before-pipeline.json` is the record of that file, by ruling id). A row that `propose.py` or
+`curate.py` wrote is found from `proposals.json` and `curation.json`. A text edited
+afterwards in a commit that names a model as co-author is found only from
+`model-edits.json`, which `drafted.py --record` writes from git's history (the whole
+history, not a shallow clone); `drafted.py --check` fails, and `npm run test:data` with it,
+on a record whose text has changed since. The script's docstring has the three grounds and
+the rule for the two sentences.
 
 `proposals.json` and `curation.json` are review queues, not caches: anything the model was
 unsure of stays in them marked pending, so hedging can never silently publish or delete a
@@ -221,17 +238,20 @@ the spec's floors to move with it.
 control query returned before suggestions existed, and is the reference the spec compares
 against. Regenerating it to make a failing spec pass defeats the point of it.
 
-## [bird-side/](bird-side/) — what old books say about a bird
+## [bird-side/](bird-side/) — the bird itself, at the end of a card's page
 
-The part "The bird" at the end of a few birds' pages. `specs/` is what each page says and `data/` the
-passages it rests on, copied out of the scans of old books; `make.mjs` writes from the two the files
-the app reads (`src/assets/data/bird-side/`) and the record of every statement (`record/FACTS.tsv`),
-and `check.mjs` holds the pages to that record. Both run in CI, inside `npm run test:data`
-(`test/bird-side.test.mjs`), with no package and no request. `proof/proof.py` proves the passages
-letter for letter against the scans; that one needs the books, which are not in the repository, and
-is run by hand. So is `add-labels.py`, which adds the rows of `labels.txt` to the translation workbooks
-and needs the spreadsheet packages. **Every statement needs its record**: [bird-side/README.md](bird-side/README.md) has
-the rule and how a bird is added.
+The part "The bird" at the end of some birds' pages: the bird itself in ten sections, each statement
+with what it rests on. The pages are made and checked where their pinned sources are (the articles of
+Wikipedia, the items of Wikidata, the scans of old books), which are never in a repository, and come in
+whole by one command: `take-in.py <hand-over>` copies the build, cuts every page into the pieces the
+site serves (`src/assets/data/bird-side/`, `src/assets/bird-side/`) and the record of every statement
+(`record/`), and no file it writes is changed by hand. `check.py` holds the pages to that record and
+`test_check.py` plants faults to see it fail; both run in CI, inside `npm run test:data`
+(`test/bird-side.test.mjs`), with plain Python, no package and no request. `site-maps.py` is run by the
+browser tests on pictures of each map. `with-sources.py` needs the pinned sources and is run by hand,
+and so is `add-labels.py`, which adds the fixed words of the pages to the translation workbooks and
+needs the spreadsheet packages. **Every statement needs its record**:
+[bird-side/README.md](bird-side/README.md) has the rule, the checks and where each runs.
 
 ## [bird-art/](bird-art/) — pictures players sent
 

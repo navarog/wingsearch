@@ -1,6 +1,5 @@
 import { Component, Input, OnChanges, inject, signal } from '@angular/core'
 import { BirdCard } from '../store/app.interfaces'
-import { beakDirectionIcons, fanArtBeakDiffers, hasFanArtCard } from '../store/fan-art'
 import { TranslatePipe } from '../translate.pipe'
 import { CommunityArtService } from './community-art.service'
 import {
@@ -12,16 +11,27 @@ import {
  * The "Fan art" part of a bird's or a hummingbird's page. Every such page has it, with the same
  * content whatever "Bird display" is set to: that choice is about the cards.
  *
- * It holds, in this order, what the bird has: Robbie's drawing with the site's credit for it, the
- * pictures players sent, each with its sender's name and its licence (or, where the artist gave the
- * site a permission and no licence, the sentence that says so), and what the publisher's Fan
- * Art Pack adds to the card (its flavour text, and its beak where that faces another way). A bird
- * with none of these gets a sentence that says so. Last comes the way to send a picture, always.
+ * It holds the pictures the site has of the bird, in this order: Robbie's drawing with the site's
+ * credit for it, and the pictures players sent, each with its sender's name and its licence (or,
+ * where the artist gave the site a permission and no licence, the sentence that says so). A bird
+ * the part has no picture of gets a sentence that says so. Last comes the way to send a picture,
+ * always.
+ *
+ * Every credit stands under the place of its picture, and the part holds nothing else about a
+ * picture. So it says nothing of the publisher's Fan Art Pack: the site has no picture of the
+ * pack's cards, and a credit, a heading or a note of a picture that is not there read as a part
+ * with nothing in it (reported by the site's owner, 6 Dec 2026). Where the pack's card faces
+ * another way than the regular one, the page says so beside what the card says (`PackBeakComponent`).
  *
  * The players' pictures are known from a file that is fetched when the first page of a visit opens.
  * The page shows itself once that file has answered (`BirdCardDetailComponent.holdUntilWhole()`), so
  * the part is drawn once, as it stays. A picture's place has the picture's shape from the start, and
  * the pictures are asked for when they come near the screen.
+ *
+ * The sentence that a bird has no fan art is said of what the part has to show now. While the
+ * players' file is on its way, and when it could not be fetched, that is Robbie's drawings alone: a
+ * bird he has not drawn then has the sentence, and a player's picture of it takes the sentence's
+ * place when the file brings one.
  *
  * The part is made once for a page and handed every card the page moves to. So it reads what is
  * known of the file now, not what was known when it was made: a file that could not be fetched for
@@ -56,14 +66,6 @@ export class FanArtComponent implements OnChanges {
 
   get pictures(): FanArtPicture[] {
     return fanArtPictures(this.card.id, this.community())
-  }
-
-  /**
-   * Whether to say that the bird has no fan art: only once the players' file has answered. Before
-   * that, and when it cannot be fetched, the page does not know.
-   */
-  get none(): boolean {
-    return !!this.community() && !this.pictures.length && !this.hasFanArtCard
   }
 
   // Through the pipe's `transform()` and not `| translate`: the pipe is pure, and on a card's own
@@ -108,22 +110,5 @@ export class FanArtComponent implements OnChanges {
    */
   get submitUrl(): string {
     return submitArtUrl(englishName(this.card.id) ?? this.card['Common name'], this.card.id)
-  }
-
-  // Getters rather than fields: the page hands the part the next card through its input.
-  get hasFanArtCard(): boolean {
-    return hasFanArtCard(this.card)
-  }
-
-  get fanArtBeakDiffers(): boolean {
-    return fanArtBeakDiffers(this.card)
-  }
-
-  get fanArtBeakIcons(): string {
-    return beakDirectionIcons(this.card['Fan art beak direction'])
-  }
-
-  get regularBeakIcons(): string {
-    return beakDirectionIcons(this.card['Beak direction'])
   }
 }

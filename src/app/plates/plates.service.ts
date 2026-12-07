@@ -10,6 +10,14 @@ import { PLATES } from '../store/asset-packs'
 export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication' | 'printed-by-1849'
 
 /**
+ * What the cutter left out of a plate for this site besides the paper around the picture.
+ * `removed`: the bird stood in a painted scene, and the scene behind it is not shown. The import
+ * gives it to the plates whose record says so, and to no other. It is another thing than `edited`,
+ * which is what was done to a picture after it was cut.
+ */
+export type PlateScene = 'removed'
+
+/**
  * A licence that asks for credit, where the page of a plate's scan states one. The site owner
  * allows Creative Commons Attribution, with or without ShareAlike, and nothing with NC or ND;
  * `scripts/plates/import-plates.py` holds the records to that.
@@ -58,6 +66,19 @@ export interface PlateCredit {
   licence?: PlateLicence
   /** Scientific names of other species drawn on the same plate */
   also?: string[]
+  /** The plate's painted scene was left out when it was cut to the card. The credit says so. */
+  scene?: PlateScene
+  /**
+   * What this site did to the picture after it was cut to the card, in the fixed words of the tool
+   * that did it (`scripts/plates/style/plate_style.py`) and in its order. None for most plates.
+   */
+  edited?: string[]
+  /**
+   * Where the plate has a larger picture for a card's page: `scan` where it is cut from the scan
+   * with more of the scan's pixels, `upscaled` where the scan had too few and an upscaler enlarged
+   * the cut. The credit says the second.
+   */
+  large?: 'scan' | 'upscaled'
 }
 
 export type PlateCredits = Record<string, PlateCredit>
@@ -67,6 +88,12 @@ export interface PlatePack {
   /** The cards that have a plate, by id. In the bundle, so asking costs no request. */
   cards: Record<string, unknown>
   picture: (id: number) => string
+  /**
+   * The larger picture of a card's plate, for the card's page on a screen with more device pixels
+   * than CSS pixels: the bird's box and nothing around it. Only a plate whose credit says it has
+   * one (`large`) has one. Nothing but the page's plate asks for it.
+   */
+  larger?: (id: number) => string
   /** `{ plates: { "<id>": PlateCredit } }` */
   credits: string
   /**
@@ -90,6 +117,7 @@ export const PLATE_PACK = new InjectionToken<PlatePack>('the plates the site has
   factory: () => ({
     cards: (ExtraAssets as Record<string, Record<string, unknown>>)[PLATES] ?? {},
     picture: id => `assets/cards/birds-${PLATES}/${id}.webp`,
+    larger: id => `assets/cards/birds-${PLATES}/large/${id}.webp`,
     credits: 'assets/data/plates.json',
     frames: PlateFrames.heights,
     boxes: 'assets/data/plate-boxes.json',
@@ -114,6 +142,20 @@ export const GROUND_TEXT: Record<PlateGround, string> = {
 }
 
 /**
+ * What the credit of a plate whose painted scene was left out says, under the artist's name and in
+ * the list of all credits: keys of the `Other` translation sheet. Wingsearch is the site's name and
+ * stays as it is. No other plate's credit has this line; a plate that was edited after the cut has
+ * a line of its own (`EDITED_LINE`, below), after the line where its scan is from.
+ */
+export const SCENE_TEXT: Record<PlateScene, string> = {
+  removed: 'Edited for Wingsearch: painted scene removed.',
+}
+
+/** That sentence in the reader's language, or nothing for a plate whose scene was not left out. */
+export const sceneWords = (credit: Pick<PlateCredit, 'scene'>, words: (text: string) => string): string =>
+  credit.scene && SCENE_TEXT[credit.scene] ? words(SCENE_TEXT[credit.scene]) : ''
+
+/**
  * The facts a ground can have beside it, each a sentence of its own after the ground and a key of
  * the `Other` translation sheet. The first: the plate is from a book whose record at the source
  * says nothing about rights, so the plate stands on the years that were read and on nothing the
@@ -126,6 +168,13 @@ export const GROUND_TEXT: Record<PlateGround, string> = {
 export const RIGHTS_NONE = 'The source states no rights in its record of the book.'
 export const RIGHTS_NOTICE = 'The source notes a copyright of {year} in its record of the book and says nothing else about rights.'
 export const ARTIST_DIED = '{artist} died in {year}.'
+
+/**
+ * What the credit of a plate says where the larger picture of the plate was enlarged by an
+ * upscaler: a key of the `Other` translation sheet. Under the page's plate it is said where that
+ * picture is the one drawn, and in the credits list for every such plate.
+ */
+export const UPSCALED = 'Upscaled for Wingsearch'
 
 /** "John Gould · The Birds of Europe · 1837": names, titles and years, so the same in every language. */
 export const creditLine = (credit: PlateCredit): string =>
@@ -173,6 +222,34 @@ export const licenceWords = (licence: PlateLicence, translated: string, sameLice
   // A function, because a name is not a pattern: "$&" in one would otherwise be read as one.
   const named = (text: string) => text.replace('{author}', () => licence.author)
   return [named(before), named(after) + (licence.sameLicence ? ` ${sameLicence}` : '')]
+}
+
+/**
+ * The line of a plate that this site edited after it was cut to the card, in English: a key of the
+ * `Other` translation sheet. What was done goes where the braces are.
+ */
+export const EDITED_LINE = 'Edited for Wingsearch: {what}'
+
+/**
+ * What can have been done, in the tool's fixed words and its order: each a key of the `Other`
+ * translation sheet. The import writes them into a plate's credit from the operations of its
+ * record, and `test/plate-style.test.mjs` holds this list to the tool's and the import's.
+ */
+export const EDITED_WORDS = ['recut', 'frame removed', 'background removed', 'edges softened']
+
+/**
+ * "Edited for Wingsearch: background removed, edges softened", in the reader's language, under a
+ * card's plate and in the list of all credits; nothing for a plate that was not edited. `words` is
+ * the translation; a line that has lost the place of what was done is not used, because the credit
+ * would then say that a plate was edited and not how.
+ */
+export const editedLine = (credit: Pick<PlateCredit, 'edited'>, words: (text: string) => string): string => {
+  if (!credit.edited?.length)
+    return ''
+  const translated = words(EDITED_LINE)
+  const what = credit.edited.map(word => words(word)).join(', ')
+  // A function, because a translation is not a pattern: "$&" in one would otherwise be read as one.
+  return (translated.split('{what}').length === 2 ? translated : EDITED_LINE).replace('{what}', () => what)
 }
 
 /** "(Edward Lear, 1888)" after the `artist` ground, nothing after the others. */

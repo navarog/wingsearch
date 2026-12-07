@@ -1,6 +1,7 @@
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, tiles, searchBox, openFilters } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // The Fan Art Pack filter narrows the birds to the 255 that have a card in the publisher's Fan Art
 // Pack. It is hidden behind one flag (src/app/store/fan-art-filter.ts), because the site has no
@@ -33,7 +34,20 @@ const panel = (page: Page) => page.locator('mat-expansion-panel')
 const fanArtSwitch = (page: Page) => page.locator('.fan-art-toggle')
 const reset = (page: Page) => page.getByRole('button', { name: 'Reset all filters' })
 const expansions = (page: Page) => page.getByRole('combobox', { name: 'Expansions' })
-const lastPack = (page: Page) => page.getByRole('img', { name: 'Toggle Birds of U.S.A.', exact: true })
+const lastPack = (page: Page) => page.getByRole('button', { name: 'Birds of U.S.A. promo pack', exact: true })
+// The six promo packs are buttons of the panel, in this order, between the Expansions list and what follows them.
+const PACKS = [
+  'Additional Asian Avians promo pack', 'British Birds promo pack', 'Birds of Canada promo pack',
+  'Birds of Continental Europe promo pack', 'Birds of New Zealand promo pack', 'Birds of U.S.A. promo pack',
+]
+/** Tab from the Expansions list goes through the six promo packs, one after the other, and stops at nothing else on the way. */
+async function tabThroughPacks(page: Page) {
+  await expansions(page).focus()
+  for (const pack of PACKS) {
+    await page.keyboard.press('Tab')
+    await expect(page.getByRole('button', { name: pack, exact: true })).toBeFocused()
+  }
+}
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
 const chip = (page: Page, label: string) => page.getByRole('button', { name: `Filter understood: ${label}. Remove.`, exact: true })
 const notes = (page: Page) => page.locator('app-understood .understood-note')
@@ -142,23 +156,28 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     }
   })
 
-  test('leaves Tab from the Expansions list to go to Reset', async ({ page }) => {
+  test('leaves Tab from the Expansions list to go through the promo packs to Reset', async ({ page }) => {
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(18)
     await openFilters(page)
     await expect(expansions(page)).toHaveCount(1)
 
-    await expansions(page).focus()
+    // The promo packs are buttons, so they are the stops between the two. There is no other.
+    await tabThroughPacks(page)
     await page.keyboard.press('Tab')
     await expect(reset(page)).toBeFocused()
+    for (const pack of [...PACKS].reverse()) {
+      await page.keyboard.press('Shift+Tab')
+      await expect(page.getByRole('button', { name: pack, exact: true })).toBeFocused()
+    }
     await page.keyboard.press('Shift+Tab')
     await expect(expansions(page)).toBeFocused()
 
-    // With the "Bird display" select in the panel, that select is the one stop between the two.
+    // With the "Bird display" select in the panel, that select is the one stop between the packs and Reset.
     await searchBox(page).fill('images')
     const display = page.getByRole('combobox', { name: 'Bird display' })
     await expect(display).toHaveCount(1)
-    await expansions(page).focus()
+    await tabThroughPacks(page)
     await page.keyboard.press('Tab')
     await expect(display).toBeFocused()
     await page.keyboard.press('Tab')
@@ -205,9 +224,9 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await expect(searchBox(page)).toHaveValue('reiher')
     await expect(page.locator('.language-select img').first()).toHaveAttribute('alt', 'Deutsch')
     await openFilters(page)
-    await expect(page.getByRole('img', { name: 'Toggle cavity', exact: true })).toHaveCount(1)
-    expect(await page.getByRole('img', { name: 'Toggle cavity', exact: true }).evaluate(image => !!image.closest('.inactive'))).toBe(true)
-    expect(await page.getByRole('img', { name: 'Toggle bowl', exact: true }).evaluate(image => !!image.closest('.inactive'))).toBe(false)
+    await expect(page.getByRole('button', { name: 'cavity nest', exact: true })).toHaveCount(1)
+    expect(await page.getByRole('button', { name: 'cavity nest', exact: true }).evaluate(button => !!button.closest('.inactive'))).toBe(true)
+    expect(await page.getByRole('button', { name: 'bowl nest', exact: true }).evaluate(button => !!button.closest('.inactive'))).toBe(false)
     // The link's language and sets are the link's: nothing of them is stored.
     expect((await page.context().cookies()).map(cookie => cookie.name).filter(name => /^(language|expansion\.)/.test(name))).toEqual([])
   })
@@ -218,8 +237,10 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await page.goto(`./card/${OSPREY.id}?nest=platform&fanart=on`)
     await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText(OSPREY.name)
     await expect.poll(() => address(page)).toBe(`card/${OSPREY.id}?nest=platform`)
-    // A bird's page still says what the Fan Art card is like: that is not the filter.
-    await expect(page.getByRole('dialog').locator('.fan-art')).toHaveCount(1)
+    // The bird's page is whole, with its "Fan art" part: that is not the filter. (The part says
+    // nothing of the bird's card in the Fan Art Pack, of which the site has no picture.)
+    await expect(page.getByRole('dialog').locator('app-fan-art')).toHaveCount(1)
+    await expect(page.getByRole('dialog').locator('app-fan-art')).not.toContainText('Fan Art Pack')
 
     const close = page.getByRole('dialog').getByRole('button', { name: 'Close' })
     await expect(close).toHaveCount(1)
@@ -240,7 +261,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await page.evaluate(() => history.pushState(null, '', './?find=heron&fanart=on'))
     await page.evaluate(() => history.pushState(null, '', './?fanart=on'))
     await openFilters(page)
-    const bowl = page.getByRole('img', { name: 'Toggle bowl', exact: true })
+    const bowl = page.getByRole('button', { name: 'bowl nest', exact: true })
     await expect(bowl).toHaveCount(1)
     await bowl.click()
     await expect.poll(() => address(page)).toMatch(/^\?nest=/)
@@ -337,7 +358,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeVisible()
+      await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
       await openFilters(page)
       await page.evaluate(() => document.fonts.ready)
 
@@ -360,7 +381,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       // The rulings switch, two beaks, the language, the expansions, six promo packs, eight slider handles and Reset.
       expect(pressed.tried, 'controls pressed').toBeGreaterThanOrEqual(19)
       expect(pressed.missed).toEqual([])
-      await expect(page.getByRole('region', { name: 'May we count your visit?' })).toHaveCount(1)
+      await expect(page.getByRole('region', { name: QUESTION })).toHaveCount(1)
     })
   }
 })
@@ -379,8 +400,8 @@ test.describe('shown, the Fan Art Pack filter', () => {
       await expect(page.locator('.fan-art-count')).toHaveText('255')
       await expect(fanArtSwitch(page)).toHaveAttribute('aria-pressed', 'false')
 
-      // Tab from the Expansions list goes to the switch, and from there to Reset.
-      await expansions(page).focus()
+      // Tab from the Expansions list goes through the promo packs to the switch, and from there to Reset.
+      await tabThroughPacks(page)
       await page.keyboard.press('Tab')
       await expect(fanArtSwitch(page)).toBeFocused()
       await page.keyboard.press('Tab')

@@ -1,0 +1,425 @@
+{
+ "about": "The files the pages in sections rest on besides the books: one article page of the English Wikipedia per bird, and the bird’s Wikidata item twice (its entity data and its item page, of one revision). Each is the copy of one answer; “fetched” is the time (UTC) of the request.",
+ "files": {
+  "sections/wikipedia/Peregrine_falcon.html": {
+   "url": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+   "fetched": "2026-12-05T15:10:08Z",
+   "bytes": 756049,
+   "sha256": "a36ff18879ebe18204893b8e90f8cfb0fc2a7be1af477c88437ec0813b2f3a01",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Wrybill.html": {
+   "url": "https://en.wikipedia.org/wiki/Wrybill",
+   "fetched": "2026-12-05T15:10:13Z",
+   "bytes": 200254,
+   "sha256": "73687d4bc45c23ebea4388d058882185223bad6bdd8c63202c5f0738d2298557",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Sri_Lanka_frogmouth.html": {
+   "url": "https://en.wikipedia.org/wiki/Sri_Lanka_frogmouth",
+   "fetched": "2026-12-05T15:10:18Z",
+   "bytes": 146609,
+   "sha256": "20df8a9571e40d74846464d90a72e0b12ca8d853f9e145a28ef79cd6d576473e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q30535.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q30535.json",
+   "fetched": "2026-12-05T02:44:39Z",
+   "bytes": 252677,
+   "sha256": "fe76445c937d4e552cca9d458383699ff23b0a743163f446e53151ddb840746a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q30535.html": {
+   "url": "https://www.wikidata.org/wiki/Q30535",
+   "fetched": "2026-12-04T20:23:22Z",
+   "bytes": 937453,
+   "sha256": "ece2a2ef9a099c86d79e6d3a2e6e70a5d21f7ceee40eb7badd902607cbac4674",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q901136.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q901136.json",
+   "fetched": "2026-12-05T03:07:36Z",
+   "bytes": 134353,
+   "sha256": "ce39528c2f25c1f4e93008918725028a99b816d575775a92b364509f7e2f7c47",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q901136.html": {
+   "url": "https://www.wikidata.org/wiki/Q901136",
+   "fetched": "2026-12-04T20:23:32Z",
+   "bytes": 480455,
+   "sha256": "c0fe467f4de270300e3db01e88b94d05ca99ad2007a0d9a8cf206e8a40fda36a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1267780.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1267780.json",
+   "fetched": "2026-12-05T05:28:20Z",
+   "bytes": 118066,
+   "sha256": "6a589243555c5885bbe0cb541317e6bf991003092313cbcb251ec9cfdf90808e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1267780.html": {
+   "url": "https://www.wikidata.org/wiki/Q1267780",
+   "fetched": "2026-12-04T21:05:38Z",
+   "bytes": 420799,
+   "sha256": "e8ca71f81906bd08259d04e43864fb9dee0a549730feb520c33f13dbf3b94490",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikipedia/Red-winged_blackbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-winged_blackbird",
+   "fetched": "2026-12-05T20:43:13Z",
+   "bytes": 770426,
+   "sha256": "d324c55f4ddff9e3284143f6c68038864a1d3ba5a229379af83649bfbed0f347",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Sprague%27s_pipit.html": {
+   "url": "https://en.wikipedia.org/wiki/Sprague%27s_pipit",
+   "fetched": "2026-12-05T20:43:18Z",
+   "bytes": 140720,
+   "sha256": "1e40eba4a4f4eb5c4d098f2e7b62859c66d6794fa416db7e4c5d7801c71352c2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Red-shouldered_hawk.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-shouldered_hawk",
+   "fetched": "2026-12-05T20:43:23Z",
+   "bytes": 276071,
+   "sha256": "9b652a0c0d8b73735ccb666989b89c9a1966eb51051741650b29c53afb68659c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Swainson%27s_hawk.html": {
+   "url": "https://en.wikipedia.org/wiki/Swainson%27s_hawk",
+   "fetched": "2026-12-05T20:43:34Z",
+   "bytes": 265930,
+   "sha256": "522aad6e4b944b023f05ee3525bea153f2648694dbf457070d9563ada802267b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Chestnut-collared_longspur.html": {
+   "url": "https://en.wikipedia.org/wiki/Chestnut-collared_longspur",
+   "fetched": "2026-12-05T20:43:39Z",
+   "bytes": 163543,
+   "sha256": "174b221e12b71c63da6d43ba7b85d650755be5d4a4fb6bae3b282670935fc52a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Trumpeter_swan.html": {
+   "url": "https://en.wikipedia.org/wiki/Trumpeter_swan",
+   "fetched": "2026-12-05T20:43:44Z",
+   "bytes": 440272,
+   "sha256": "81b468db44476d47013f4646cca6a1782073ddc8dea79ac81b319e6241d7d9d0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Bobolink.html": {
+   "url": "https://en.wikipedia.org/wiki/Bobolink",
+   "fetched": "2026-12-05T20:43:54Z",
+   "bytes": 359551,
+   "sha256": "9d28c3e9b354e55be63c3174747ac2374dd3859b1ceeb37ac36de94cac937715",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Red_junglefowl.html": {
+   "url": "https://en.wikipedia.org/wiki/Red_junglefowl",
+   "fetched": "2026-12-05T20:43:59Z",
+   "bytes": 385469,
+   "sha256": "fcc0098afaeb330774e383bde008915546d86afc34daddc0d2e6debcfdff522f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Yellow-breasted_chat.html": {
+   "url": "https://en.wikipedia.org/wiki/Yellow-breasted_chat",
+   "fetched": "2026-12-05T20:44:04Z",
+   "bytes": 273042,
+   "sha256": "b6afde8a415cb620f2048f577a72c5c0a3f616d3a7f92919ddb46e9f28e06843",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Red_crossbill.html": {
+   "url": "https://en.wikipedia.org/wiki/Red_crossbill",
+   "fetched": "2026-12-05T20:44:09Z",
+   "bytes": 226229,
+   "sha256": "165c12ed741c3f1b5fa6adc2e1d06dd8cbcd05f8b7665d65231d0c34e5688361",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Acorn_woodpecker.html": {
+   "url": "https://en.wikipedia.org/wiki/Acorn_woodpecker",
+   "fetched": "2026-12-05T20:44:14Z",
+   "bytes": 247666,
+   "sha256": "5fd5eb1408b4ca7aa1d2cf2e93744380282f82721841fdbea97800c382b654b3",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Lewin%27s_honeyeater.html": {
+   "url": "https://en.wikipedia.org/wiki/Lewin%27s_honeyeater",
+   "fetched": "2026-12-05T20:44:20Z",
+   "bytes": 128241,
+   "sha256": "cc22f81dafa8398f1a531ef50680e94718c33c2f973357b94450a06e2e541448",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Eurasian_tree_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_tree_sparrow",
+   "fetched": "2026-12-05T20:44:25Z",
+   "bytes": 569338,
+   "sha256": "0eee3e848b292e8a67f5bc0bb2415627c49d40d6d615c15d659e0a6158b365a0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Snow_bunting.html": {
+   "url": "https://en.wikipedia.org/wiki/Snow_bunting",
+   "fetched": "2026-12-05T20:44:30Z",
+   "bytes": 274649,
+   "sha256": "79b9a7eb6828f5edd07f98d89a22b7a8d6785a7b0bb0f6d52335dd125ec3b22b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Mountain_chickadee.html": {
+   "url": "https://en.wikipedia.org/wiki/Mountain_chickadee",
+   "fetched": "2026-12-05T20:44:35Z",
+   "bytes": 190120,
+   "sha256": "41f6e8fda5bb73ceb9fa789574a5104322640f0d3376b51865b4a71161be640b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Eastern_bluebird.html": {
+   "url": "https://en.wikipedia.org/wiki/Eastern_bluebird",
+   "fetched": "2026-12-05T20:44:40Z",
+   "bytes": 312710,
+   "sha256": "841b995d0f31762abb45ecb877147abdaf871ec020f3f73c265146361495d7ea",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikipedia/Violet-green_swallow.html": {
+   "url": "https://en.wikipedia.org/wiki/Violet-green_swallow",
+   "fetched": "2026-12-05T20:44:45Z",
+   "bytes": 279058,
+   "sha256": "fed2458a3a56635250b1589c92485e80220becc6c4edd2dd6389ed10db072f8e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q754043.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q754043.json",
+   "fetched": "2026-12-05T02:46:02Z",
+   "bytes": 156276,
+   "sha256": "35d683a701a8e0db1d98adbb76f80b40a6dcf41927cd7c05b54cf2777b357b99",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q754043.html": {
+   "url": "https://www.wikidata.org/wiki/Q754043",
+   "fetched": "2026-12-04T21:05:28Z",
+   "bytes": 576287,
+   "sha256": "8d1699017c223efad7ddb0ebf0b057002ba2b8170c729f514d2fca56d471eff1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1588724.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1588724.json",
+   "fetched": "2026-12-05T02:47:24Z",
+   "bytes": 122354,
+   "sha256": "99a242833c036c064fe34d7703551ad1ae0852730cc3ebb52c3f929da7428e12",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1588724.html": {
+   "url": "https://www.wikidata.org/wiki/Q1588724",
+   "fetched": "2026-12-04T21:05:33Z",
+   "bytes": 456220,
+   "sha256": "deb5785c0723c60849146189a12f66b934f8f6ef7957913ac1fe3f77f03232b6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1052043.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1052043.json",
+   "fetched": "2026-12-05T02:45:51Z",
+   "bytes": 155714,
+   "sha256": "9fe1cd2317b93e3ab6cb1550fddfd3d292b10021591c49199e2641ea1185ec7c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1052043.html": {
+   "url": "https://www.wikidata.org/wiki/Q1052043",
+   "fetched": "2026-12-04T21:05:43Z",
+   "bytes": 578392,
+   "sha256": "835da62512769642ca31e85fdcc320b73fbc4cc46013d34e5d0d9c88347542fb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q833963.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q833963.json",
+   "fetched": "2026-12-05T02:47:34Z",
+   "bytes": 150266,
+   "sha256": "1baf7607a4069b841bbd7889e62d069af73d6e65f0c26dcf5f4365ad34f60170",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q833963.html": {
+   "url": "https://www.wikidata.org/wiki/Q833963",
+   "fetched": "2026-12-04T21:05:49Z",
+   "bytes": 551907,
+   "sha256": "1e85c386b280f2e6d119acf4ada0da0077a406ba59d281b5091bbd779c715818",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q927367.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q927367.json",
+   "fetched": "2026-12-05T00:40:32Z",
+   "bytes": 130620,
+   "sha256": "e5da2ec783042be233646cc61fd73d976aabdc3fabc67b4de931c1f42593af24",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q927367.html": {
+   "url": "https://www.wikidata.org/wiki/Q927367",
+   "fetched": "2026-12-04T21:05:54Z",
+   "bytes": 475400,
+   "sha256": "b41fbc2f5f61b1327e4f928071352ff92713abd9efb0a70e029db1a7e791d00f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q733375.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q733375.json",
+   "fetched": "2026-12-05T02:47:45Z",
+   "bytes": 146221,
+   "sha256": "4f16731d8cdb2ee60722ca7fa9623c0faca154799e1ddc6023538dc7b7a346c4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q733375.html": {
+   "url": "https://www.wikidata.org/wiki/Q733375",
+   "fetched": "2026-12-04T21:05:59Z",
+   "bytes": 554265,
+   "sha256": "c16bae856452bd822a4006368e87dbbc7a3a7c2abb251b177b6ac6a98a517636",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q591831.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q591831.json",
+   "fetched": "2026-12-05T02:38:12Z",
+   "bytes": 156925,
+   "sha256": "f533e654fa374beb4ea7dd0f4247f8290435830bbcde2cd04ac5e3ad037d128f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q591831.html": {
+   "url": "https://www.wikidata.org/wiki/Q591831",
+   "fetched": "2026-12-04T21:06:04Z",
+   "bytes": 592906,
+   "sha256": "816d1527a97368fa4f705a59969e1fbf6fc2e9ccdb7e8fa018a229b9a11be68c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q184774.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q184774.json",
+   "fetched": "2026-12-05T05:26:48Z",
+   "bytes": 192800,
+   "sha256": "5a6af17f89b0e6917e0cdaf0a20d85fe356e3bdbf414be68ea78be8897cc331a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q184774.html": {
+   "url": "https://www.wikidata.org/wiki/Q184774",
+   "fetched": "2026-12-04T21:06:10Z",
+   "bytes": 677117,
+   "sha256": "3c1e37c50ef3d9c3ae35f75411a3726f025b6f348864299b2e5e7800b9e6446e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q787047.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q787047.json",
+   "fetched": "2026-12-05T02:49:18Z",
+   "bytes": 134038,
+   "sha256": "fb2b7b34e21a43bf0674410c106482ce2d8b437714856c7cf6aca68e7ceabf0e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q787047.html": {
+   "url": "https://www.wikidata.org/wiki/Q787047",
+   "fetched": "2026-12-04T21:06:15Z",
+   "bytes": 499617,
+   "sha256": "bb9859ae4b6320afdfe9018c69be2bd16730ed46e93d5e3f7dc885d7ad77dc01",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26552.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26552.json",
+   "fetched": "2026-12-05T02:45:15Z",
+   "bytes": 194247,
+   "sha256": "5e74d8e0cdcd64e11e769d11df7407052fd912fa1e7bfd7764bea331f6a4804d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26552.html": {
+   "url": "https://www.wikidata.org/wiki/Q26552",
+   "fetched": "2026-12-04T21:06:20Z",
+   "bytes": 698531,
+   "sha256": "9cda4c375ab9c67bf32b6d248c3b5a213a014a5a164d1590ae66b8d4ee1d8cbd",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q368657.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q368657.json",
+   "fetched": "2026-12-05T02:34:52Z",
+   "bytes": 134497,
+   "sha256": "38ee0ebe1ab69701016d8ef4910394f5f4e796420d581c1183005976bcc0033a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q368657.html": {
+   "url": "https://www.wikidata.org/wiki/Q368657",
+   "fetched": "2026-12-04T20:23:27Z",
+   "bytes": 489877,
+   "sha256": "c20eed4a0b9f2a11f091d3bbd37576c35813515aa44fd95ccb33fe6fd8f15590",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q657063.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q657063.json",
+   "fetched": "2026-12-05T03:03:24Z",
+   "bytes": 114071,
+   "sha256": "83834796883a9bb624acfdf23b8686faf546c6522adb3033d40b2e6487ce43b9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q657063.html": {
+   "url": "https://www.wikidata.org/wiki/Q657063",
+   "fetched": "2026-12-04T19:24:38Z",
+   "bytes": 417500,
+   "sha256": "0e6519fa5d163d240f1c64edd7c4df43d5e3db02fac718ec7a0f26cf34e1dbbf",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25968.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25968.json",
+   "fetched": "2026-12-05T02:52:40Z",
+   "bytes": 218881,
+   "sha256": "2b86f8f9ea7c19f1e2b956ecf647e31edb8caf9832c957249c0edc9f82210652",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25968.html": {
+   "url": "https://www.wikidata.org/wiki/Q25968",
+   "fetched": "2026-12-04T21:06:25Z",
+   "bytes": 781107,
+   "sha256": "6ca53f655bb8279096664959fbbc77bb0eca3b588b6e8d38fe75282b6560c7a6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26416.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26416.json",
+   "fetched": "2026-12-05T00:42:47Z",
+   "bytes": 178847,
+   "sha256": "6e260cf936a1bf8757f095e9112c2285fc166ab56145793640a993e1d23ef47c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26416.html": {
+   "url": "https://www.wikidata.org/wiki/Q26416",
+   "fetched": "2026-12-04T21:06:30Z",
+   "bytes": 643168,
+   "sha256": "2b69fcf96faad11212b57f6d01bf828f5c9b0beec0798627813e05788c3b5d8d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q973320.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q973320.json",
+   "fetched": "2026-12-05T02:43:42Z",
+   "bytes": 117349,
+   "sha256": "77c8076c9c1dc315415ad5d7dfd05b6c07fc77b4391676b7fa9fd5434c17b4d5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q973320.html": {
+   "url": "https://www.wikidata.org/wiki/Q973320",
+   "fetched": "2026-12-04T21:06:36Z",
+   "bytes": 430819,
+   "sha256": "d9e8f45c2d34d6b55afb065f9c681e6bc9a40adad32e77bc9fbc73e61b6b9c51",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q600880.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q600880.json",
+   "fetched": "2026-12-05T02:41:02Z",
+   "bytes": 144120,
+   "sha256": "06c681d7963e75736f990ccaa18ce4870c673897e608d5241d0c6fc263eb1765",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q600880.html": {
+   "url": "https://www.wikidata.org/wiki/Q600880",
+   "fetched": "2026-12-04T21:06:41Z",
+   "bytes": 538946,
+   "sha256": "191572e41ae446576c50f4597937cf06680364cc8c8009413516fe52d40f995e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1059968.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1059968.json",
+   "fetched": "2026-12-05T02:48:05Z",
+   "bytes": 121683,
+   "sha256": "6dc3f5fb7ed13b29dd08775aea920670e5f10e72eb9e015471b19e987f755a8a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1059968.html": {
+   "url": "https://www.wikidata.org/wiki/Q1059968",
+   "fetched": "2026-12-05T01:05:01Z",
+   "bytes": 446985,
+   "sha256": "7a93435f75074ed79211e42ba63acbc2b2b025380c78b7381c44a4e706319ae9",
+   "licence": "CC0 1.0"
+  }
+ }
+}
