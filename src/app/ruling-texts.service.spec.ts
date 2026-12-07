@@ -342,7 +342,8 @@ describe('RulingTexts', () => {
     it('draws a ruling whose translation opens a tag and does not close it in English, with no picture but its symbols\'', () => {
       const { fixture, text } = panel(site('zz', true), pictured)
       fixture.detectChanges()
-      const notClosed = `Zzz <img src=x-not-closed onerror=alert(1) ${symbol}`
+      // What the tag would run opens no box: a box stops the specs' browser until Karma gives up on it.
+      const notClosed = `Zzz <img src=x-not-closed onerror=void(0) ${symbol}`
       http.expectOne(FILE('zz')).flush({ rulings: translated({ [pictured.text]: notClosed }), headings: {} })
       fixture.detectChanges()
 
