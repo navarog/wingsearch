@@ -735,6 +735,7 @@ masks:
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
 | Common Chaffinch (79) | the residue of the painted yellow wash round the tail and under the perch is taken away; the bird, the stub and the leaves are kept | background removed |
 | Desert Wheatear (380) | the painted hills, rocks and plants behind the three birds are taken away; the left bird's white wing lining and belly stand as its mask outlines them; a soft patch of rock or earth is kept under each bird | background removed, edges softened |
+| Northern Shoveler (181) | the painted water, reeds and bank behind the bird are taken away; the white breast and scapulars, which the cut had taken for paper, are kept by the bird's mask; a soft patch of ground is kept under the feet | background removed, edges softened |
 | Western Rockhopper Penguin (703) | the painted rocks, sea and water behind and in front of the two penguins are taken away, with the scale mark and the initials in them; the birds' white fronts come back from the scan in its own tone; a soft patch of the rock is kept under the feet | background removed, edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
