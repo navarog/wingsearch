@@ -1893,6 +1893,14 @@ and in every language on a screen 320px wide,
 where a credit is narrowest.
 Both open every bird that has the part and a plate, read from the part's index and the file of credits, so a plate that is added or held back needs no line there.
 The widths are a test a bird, so a bird more is a test more and no test gets longer; the languages are a test a language, and a language's time follows that list.
+A language's test loads the page of one bird with the file of credits held back, another bird from language to language, and looks at it before the credit and after it.
+The file is fetched once a visit,
+so the page then goes on to every other bird with the credit there ([open-page.ts](open-page.ts)),
+and holds each to what decides whether anything would have moved:
+the room is the one the loaded page held before its credit came,
+the credit's lines end inside it,
+and the credit's box is exactly as tall as it.
+So in another language the arrival itself is watched for one bird, where it was watched for every bird until the test was a load a language.
 A bird's page is loaded once for its widths, with the file of credits held back, and its window is made each width in turn before the credit and again after it.
 The credit arrives at one of the widths,
 which is another from bird to bird,

@@ -1292,6 +1292,7 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
       parts: Array.from(paper.children).map(el => `${el.tagName.toLowerCase()} at ${tenth(el.getBoundingClientRect().top - top)}`),
       room: parseFloat(getComputedStyle(caption).minHeight) || 0,
       lines: tenth(Math.max(box.top, ...Array.from(caption.children).map(line => line.getBoundingClientRect().bottom)) - box.top),
+      tall: tenth(box.height),
       wide: tenth(box.width),
       // The plate's place, the credit's place and the part, one under the other.
       apart: frame.bottom <= box.top + 0.5 && (box.bottom <= part.top + 0.5 || part.left >= box.right || part.bottom <= frame.top),
@@ -1399,23 +1400,50 @@ for (const [n, { id, name }] of WITH_PLATE.entries()) {
 // 320px wide. From 761px a credit under a plate is 330px wide, wider than there and wider than in
 // the plate's own column, where e2e/plates.spec.ts holds the longest credits in every language.
 // A test a language, so a language more is a test more.
-for (const language of OTHER_LANGUAGES) {
+//
+// The file of credits is fetched once a visit, so a visit has one credit that arrives late: that of
+// the bird whose page it loads. A language's test loads one bird, another from language to language,
+// and looks at its page before the credit and after it. The page then goes on to every other bird
+// (e2e/open-page.ts), where the credit is there with the page. Of those the test holds what decides
+// whether anything would have moved: the room is the room the loaded page held while its credit was
+// still to come, the credit's lines end inside it, and the credit's box is exactly as tall as it,
+// so that what stands under the credit stands where it stood under the empty room.
+for (const [n, language] of OTHER_LANGUAGES.entries()) {
   const inside = 'the credit of a plate that the part follows is inside the room held for it, and nothing moves'
   test(`in another language, ${inside} (${language})`, async ({ page, context, baseURL, isMobile }) => {
     test.skip(!isMobile, 'a phone: the narrowest credit is on its narrowest screen')
-    // 20 s, and 5 s a bird, whose page is loaded. On 7 Dec 2026 a language took 24 to 25 s on a busy machine; in
-    // the workflow the one test of all the languages took 0.9 to 1.5 times what it took on that machine.
-    test.setTimeout(20_000 + WITH_PLATE.length * 5_000)
+    // 10 s for the one load, and 2 s a bird. On 7 Dec 2026 a language took 9 to 10 s on a busy machine; a load
+    // took 1.5 s there and a page that goes on to the next bird half a second with what is waited for.
+    test.setTimeout(10_000 + WITH_PLATE.length * 2_000)
     // The tests of the widths are a test a bird, and would be none without a bird.
     expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
-    const { withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)
+    const { sheet, withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)
     await inLanguage(language)
-    for (const { id, name } of WITH_PLATE) {
-      const { before, after } = await withAndWithout(id, 320, 640, language)
-      const at = `${name} at 320px in ${language}`
-      expect(after.parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
-      expect(after.lines, `${at}: the credit is no taller than the room held for it`).toBeLessThanOrEqual(after.room + 0.5)
+    const loaded = WITH_PLATE[n % WITH_PLATE.length]
+    const { before, after } = await withAndWithout(loaded.id, 320, 640, language)
+    const late = `${loaded.name} at 320px in ${language}, where the credit arrived`
+    expect(before.room, `${late}: the room held while the credit is still to come`).toBeGreaterThan(100)
+    expect(before.tall, `${late}: the empty place of the credit is as tall as the room held for it`).toBe(before.room)
+    // Every bird of the language is looked at before the test says what it found, so that it names them all.
+    expect.soft(after.parts, `${late}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
+    const found: string[] = []
+    const inRoom = (at: string, credit: typeof after) => {
+      if (credit.room !== before.room)
+        found.push(`${at}: a room of ${credit.room}px, where a page holds ${before.room}px before its credit comes`)
+      else if (credit.lines > credit.room + 0.5 || credit.tall !== credit.room)
+        found.push(`${at}: a credit ${credit.lines}px tall, in a box ${credit.tall}px tall, in a room of ${credit.room}px`)
+      if (!credit.apart) found.push(`${at}: the plate, its credit and the part do not stand clear of each other`)
     }
+    inRoom(late, after)
+    for (const { id, name, slug } of WITH_PLATE.filter(bird => bird !== loaded)) {
+      await goOnTo(page, id, { plate: true })
+      await expect(side(page).locator(`[id^="p-${slug}-"]`).first(), `${name}: the part is this bird’s`).toBeAttached()
+      await expect(side(page).locator('#sources')).toBeAttached()
+      await page.evaluate(() => document.fonts.ready)
+      await twoFrames(page)
+      inRoom(`${name} at 320px in ${language}`, await sheet())
+    }
+    expect(found, 'credits that are not inside the room held for them, so that what is under them stands lower').toEqual([])
   })
 }
 
