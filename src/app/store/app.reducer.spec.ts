@@ -782,7 +782,9 @@ describe('appReducer', () => {
           1000: { Name: 'Anatom', Condition: 'Bedingung', 'Explanatory text': '', VP: '', Note: '', m: ['Name'], c: { Condition: 'Ada' } },
         },
       }
-      const withMarks = () => appReducer(initialState, appActions.setLanguage({ payload: marked, language: 'de', expansion: allExpansions() } as any))
+      const inGerman = (file: object) =>
+        appReducer(initialState, appActions.setLanguage({ payload: file, language: 'de', expansion: allExpansions() } as any))
+      const withMarks = () => inGerman(marked)
 
       it('carries the marks onto the bird, for the texts the card takes from the file', () => {
         const osprey = withMarks().birdCards.find(card => card.id === 182)
@@ -821,8 +823,7 @@ describe('appReducer', () => {
 
       it('takes a text that the file marks both ways as the people\'s', () => {
         const both = { ...marked, birds: { 182: { 'Common name': 'Fischadler', m: ['Common name'], c: { 'Common name': 'Wikidata' } } } }
-        const osprey = appReducer(initialState, appActions.setLanguage({ payload: both, language: 'de', expansion: allExpansions() } as any))
-          .birdCards.find(card => card.id === 182)
+        const osprey = inGerman(both).birdCards.find(card => card.id === 182)
 
         expect(osprey.m).toBeUndefined()
         expect(writerOf(osprey, 'Common name')).toEqual({ by: 'people', credit: 'Wikidata' })

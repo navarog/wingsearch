@@ -651,8 +651,9 @@ const reducer = createReducer(
                 (translated[key] && String(translated[key]).trim() ? { ...acc, [key]: String(translated[key]).trim() } : acc), {})
 
             const texts = Object.keys(mergeContent)
-            // The entry's own marks, which the renaming above copied with its fields.
-            return { ...englishBonus, ...mergeContent, translated: texts, ...marksOf(action.payload.bonuses[card.id] || {}, texts, renameKeys) }
+            // The file's marks name the fields as the file has them (`Name`); the card has its own names.
+            const marks = marksOf(action.payload.bonuses[card.id] || {}, texts, renameKeys)
+            return { ...englishBonus, ...mergeContent, translated: texts, ...marks }
         }
 
         const sortCardsByKey = (key: string, automaLast = false) => {
