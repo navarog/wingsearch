@@ -173,6 +173,7 @@ test('a memory is written the one way the format has', () => {
     const text = read(name)
     const memory = Memory.parse(text, name)
     assert.equal(memory.text(), text, `${name} is not written as the tools write it (the order of its lines or of a line's fields, or a space)`)
+    assert.ok(!text.includes('\r'), `${name} has line ends of two characters`)
     assert.equal(memory.header.site, 'wingsearch', name)
     assert.equal(memory.header.language, code, `${name}: the header names the language of the file's name`)
     assert.equal(memory.header.file, `src/assets/data/i18n/${code}.json`, name)
@@ -185,6 +186,15 @@ test('a memory is written the one way the format has', () => {
       if (line.en === '' || line.kind === 'flag') assert.ok(line.ctx, `${said} names its card`)
     }
   }
+})
+
+test('no checkout gives a memory other line ends than the tools write', () => {
+  // A memory is held to its bytes, and a checkout that writes line ends of two characters (git's
+  // core.autocrlf, on Windows) would hand every test above a file that is not the one committed.
+  const pinned = read('.gitattributes').split('\n').filter(line => line.trim() && !line.startsWith('#')).map(line => line.trim().split(/\s+/))
+  assert.deepEqual(pinned.find(([pattern]) => pattern === 'i18n/tm/*.jsonl'), ['i18n/tm/*.jsonl', 'text', 'eol=lf'])
+  // The files built from the memories are pinned with the rest of the data.
+  assert.deepEqual(pinned.find(([pattern]) => pattern === 'src/assets/data/**/*.json'), ['src/assets/data/**/*.json', 'text', 'eol=lf'])
 })
 
 test('a memory that a merge left its marks in says so', () => {
