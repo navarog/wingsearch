@@ -24,7 +24,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 489 plates: 453 birds and 36 hummingbirds; 411 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 23 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 6 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 263 credits name who the scan comes from.
+The pack holds 490 plates: 454 birds and 36 hummingbirds; 412 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 23 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 6 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 263 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -233,7 +233,7 @@ The ground says what must be true. The record says where that was read.
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
 | `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 418 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
-| `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 18 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 19 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 28 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 19 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 6 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page), and the same year in `evidence.latest` |
@@ -569,7 +569,9 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
 - A white bird on white paper is cut away with the paper. Where what is left no longer reads as
   the bird (a white egret, gull or swan; a duck or a hawk whose white breast is gone, so that its
   legs stand apart from it), the plate is held back, for the reason the hand review left such
-  plates out of the first import. Where only part of the bird is white and the rest still reads,
+  plates out of the first import.
+  The hawk's plate, the Swainson's Hawk's (card 232), has come into the pack since, with an edit ("The edit", below).
+  Where only part of the bird is white and the rest still reads,
   the plate is in the pack: on the site's white ground the missing part reads as white. Thirteen
   plates that were cut plainly are of that kind: the head of the Bald Eagle, the flanks of the two eiders (the King
   Eider's plate, card 485, and the Common Eider's, 501), the shoulders
@@ -738,6 +740,7 @@ masks:
 | Least Seedsnipe (642) | the cut took the white belly, flanks and undertail and the pale tail feathers for paper, so that the legs stood apart from the body: the bird's own mask stands above the mound and along the tail, so those parts show as the scan has them; the feet and the mound they stand on are the cutter's own cut | background removed |
 | Mute Swan (173) | the cut took the whole white swan for paper and kept its feet, the painted bank, the water and the ruled frame: the swan's own mask stands, so the bird shows as the scan has it, on a soft patch of the bank under its feet; the frame, the water and the lettering are taken away | background removed, edges softened |
 | Philippine Eagle (413) | the cut kept the painted bush, both hillsides and the foliage behind the eagle in torn pieces and took the white of its breast and thighs for paper: the scene is taken away between scan rows 324 and 1295, where the eagle's own mask and the branch's stand, so the white parts show as the scan has them; above those rows, at the head, the cutter's own cut stands; the branch the eagle grips stays and fades at the two ends where the plate cut it | background removed, edges softened |
+| Sandwich Tern (564) | cut again with the whole scan as the page, because the cut's window ended inside the top tern's wing tip; the cut took the three terns' white bodies for paper and kept the painted rock, hills and water as a block with the frame line: the birds' own masks stand, so the white parts show as the scan has them, on the rock the upper two stand on and a soft patch of the shoal under the third's feet; the hills, the water, the frame line and the lettering are taken away | recut, background removed, edges softened |
 | Swainson's Hawk (232) | the cut took the hawk's white throat, belly, thighs and tail for paper and kept the vignette of leaves round the branch as a block: the bird's own mask stands, so those parts show as the scan has them; the leaves are taken away, the branch the hawk grips stays and fades where it was cut | background removed, edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
@@ -1078,8 +1081,9 @@ numbers, which is the record's `picture`, and gone through for an edit ("The edi
 examiner, then a verifier who had not made the masks. The plates that came into the pack this
 way, each a row of the table of the plates that were edited:
 the Least Seedsnipe's (card 642),
-the Mute Swan's (card 173)
-and the Philippine Eagle's (card 413).
+the Mute Swan's (card 173),
+the Philippine Eagle's (card 413)
+and the Sandwich Tern's (card 564).
 What this section says of the nineteen holds for each of these records too: it quotes, under
 `read.name`, the words of its own file page that give the card's scientific name, its file
 history lists one version, and it has a `grade` and none of the survey's readings. The script
