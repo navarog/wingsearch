@@ -21,6 +21,9 @@
         <app-stats [mobile]="false" [statsControls]="query.stats"
         (statsChange)="onStatsChange($event)"></app-stats>
       }
+      <!-- The language, at the end of the row, before the arrow that opens the filters. It stops
+           its own clicks, like everything in the title. -->
+      <app-language-picker [language]="language" (pick)="languageChange($event)"></app-language-picker>
     </mat-panel-title>
   </mat-expansion-panel-header>
   <!-- Below 600px the header has no room for the stats bar, so it renders here instead: its own
@@ -249,33 +252,6 @@
             </span>
           }
         </div>
-      </div>
-      <div class="language-wrapper">
-        <div appAnalyticsEvent="Show language support" appTip="More about language support"
-          (click)="openLanguageDialog()">
-          <mat-icon>help_outline</mat-icon>
-        </div>
-        <mat-form-field class="language-select">
-          <mat-label appWords="Language"></mat-label>
-          <mat-select [(ngModel)]="language" (ngModelChange)="languageChange($event)" [panelWidth]="null">
-            <mat-select-trigger>
-              <img src="assets/icons/i18n/{{language}}.webp" [alt]="currentLanguageDisplay()">
-            </mat-select-trigger>
-            @for (language of supportedLanguages; track language) {
-              <mat-option class="language-option"
-                [value]="language.value">
-                <span class="option-content">
-                  <span class="option-icon">
-                    <picture>
-                      <img src="assets/icons/i18n/{{language.value}}.webp" alt="">
-                    </picture>
-                  </span>
-                  {{language.display}}
-                </span>
-              </mat-option>
-            }
-          </mat-select>
-        </mat-form-field>
       </div>
       <div class="expansion-wrapper">
         <mat-form-field>

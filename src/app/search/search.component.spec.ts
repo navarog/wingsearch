@@ -28,7 +28,6 @@ import { bonusCardSearch, changeAssetPack, changeLanguage, resetLanguage, search
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { tryFanArtFilter } from '../store/fan-art-filter'
 import { defaultQuery } from '../store/view-address'
-import { LANGUAGE_CODES } from '../store/languages'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
 
@@ -215,12 +214,6 @@ describe('SearchComponent', () => {
       expect(component.selectedExpansions).toEqual(['core', 'european', 'oceania', 'americas'])
       expect(component.language).toBe('de')
       expect(bar.writes).toEqual([])
-    })
-
-    it('offers the languages the address knows', () => {
-      open()
-
-      expect(component.supportedLanguages.map(language => language.value)).toEqual(LANGUAGE_CODES)
     })
 
     it('puts every change into the address', () => {
