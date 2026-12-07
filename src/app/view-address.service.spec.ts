@@ -4,9 +4,10 @@ import { Subject } from 'rxjs'
 import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
 import { tryFanArtFilter } from './store/fan-art-filter'
+import { LANGUAGES, Language } from './store/languages'
 import { AddressView, defaultQuery } from './store/view-address'
 import { FakeAddressBar } from './view-address.fake'
-import { ADDRESS_BAR, ViewAddressService } from './view-address.service'
+import { ADDRESS_BAR, BROWSER_LANGUAGES, SITE_LANGUAGES, ViewAddressService } from './view-address.service'
 import { LenientUrlSerializer, ViewUrlStrategy } from './view-url-strategy'
 
 // When the view goes into the address, and how: the rules a visitor meets as Back and Forward. What
@@ -17,6 +18,9 @@ describe('ViewAddressService', () => {
   let cookieJar: { [name: string]: string }
   let routerEvents: Subject<unknown>
   let analytics: jasmine.SpyObj<AnalyticsService>
+  /** The languages the visitor's browser asks for, and the site's languages, where a spec sets them. */
+  let browser: string[] | undefined
+  let languages: Language[] | undefined
 
   /** The service, as a page opened at `search` builds it. */
   function open(search = ''): ViewAddressService {
@@ -27,12 +31,22 @@ describe('ViewAddressService', () => {
         { provide: CookiesService, useValue: {
           getCookie: (name: string) => cookieJar[name] || '',
           hasConsent: () => !!cookieJar.consent,
+          // As the site's own: nothing is kept before the question has an answer.
+          setCookie: (name: string, value: string) => { if (cookieJar.consent) cookieJar[name] = value },
         } },
+        ...(browser ? [{ provide: BROWSER_LANGUAGES, useValue: browser }] : []),
+        ...(languages ? [{ provide: SITE_LANGUAGES, useValue: languages }] : []),
         { provide: AnalyticsService, useValue: analytics },
         { provide: Router, useValue: { events: routerEvents } },
       ],
     })
     return TestBed.inject(ViewAddressService)
+  }
+
+  /** The page loaded again, or opened later: another service, with the cookies as they are by then. */
+  const reopen = (search = ''): ViewAddressService => {
+    TestBed.resetTestingModule()
+    return open(search)
   }
 
   /** The view the visitor is looking at after `change`: what SearchComponent hands over. */
@@ -51,6 +65,8 @@ describe('ViewAddressService', () => {
   beforeEach(() => {
     tryFanArtFilter(true)
     cookieJar = {}
+    browser = undefined
+    languages = undefined
     routerEvents = new Subject()
     analytics = jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'cameFromView'])
     analytics.cameFromView.and.returnValue(false)
@@ -288,9 +304,10 @@ describe('ViewAddressService', () => {
     })
 
     it('a change of language is written in place, not as a step', () => {
+      cookieJar = { consent: 'denied' }
       const address = open()
       address.show(changed(address, view => view.query.main = 'Fischadler'))
-      address.home.language = 'de'
+      address.choose('de')
       address.show(changed(address, view => view.language = 'de'), false)
 
       expect(bar.entries).toEqual(['', '?find=Fischadler&lang=de'])
@@ -301,12 +318,178 @@ describe('ViewAddressService', () => {
       expect(bar.entries).toEqual(['', '?find=Fischadler&lang=de', '?find=Fischadle&lang=de'])
     })
 
-    it('a language needs no parameter while nothing is searched for', () => {
+    it('a language the visitor keeps needs no parameter while nothing is searched for', () => {
+      cookieJar = { consent: 'denied' }
       const address = open()
-      address.home.language = 'de'
+      address.choose('de')
       address.show(changed(address, view => view.language = 'de'), false)
 
       expect(bar.writes).toEqual([])
+      expect(cookieJar.language).toBe('de')
+    })
+  })
+
+  // What is remembered of a language, and where. A choice is a pick: in the picker, "English", or
+  // "Keep <language>". It is kept in the cookie once the cookie question has an answer. Until then
+  // nothing is kept and nothing kept is read, and the address is what holds a pick.
+  describe('the language a visitor picks', () => {
+    /** What SearchComponent does with a pick. */
+    const pick = (address: ViewAddressService, language: string) => {
+      address.choose(language)
+      address.show(changed(address, view => view.language = language), false)
+    }
+    /** German as a language that has shipped with a printed edition behind it: shown by itself to a German browser. */
+    const germanShips = () => {
+      languages = LANGUAGES.map(one => one.code === 'de' ? { ...one, state: 'shipped' as const, edition: 'Feuerland' } : one)
+      browser = ['de-DE', 'en']
+    }
+
+    it('before the answer: English is written into the address, and nothing is kept', () => {
+      germanShips()
+      const address = open()
+      expect(address.current.language).toBe('de')
+
+      pick(address, 'en')
+
+      expect(bar.search()).toBe('?lang=en')
+      expect(bar.entries.length).toBe(1)
+      expect(cookieJar).toEqual({})
+      // A reload: the address carries it.
+      expect(reopen('?lang=en').current.language).toBe('en')
+    })
+
+    it('then the answer, in the same page view: the pick is kept and the address goes plain', () => {
+      germanShips()
+      const address = open()
+      pick(address, 'en')
+      cookieJar.consent = 'denied'
+
+      address.answered()
+
+      expect(cookieJar.language).toBe('en')
+      expect(bar.search()).toBe('')
+      expect(bar.entries.length).toBe(1)
+      // A reload: from the cookie.
+      expect(reopen().current.language).toBe('en')
+    })
+
+    it('after the answer: English is kept at once, as `en`, and the address stays plain', () => {
+      germanShips()
+      cookieJar = { consent: 'granted' }
+      const address = open()
+      expect(address.current.language).toBe('de')
+
+      pick(address, 'en')
+
+      expect(cookieJar.language).toBe('en')
+      expect(bar.writes).toEqual([])
+      expect(reopen().current.language).toBe('en')
+    })
+
+    it('never answered, back by the plain address: the browser\'s language again', () => {
+      germanShips()
+      pick(open(), 'en')
+
+      const later = reopen()
+
+      expect(later.current.language).toBe('de')
+      expect(later.saidLanguage()).toBe(false)
+    })
+
+    it('before the answer: "Keep German" is written into the address too, though German is what the plain address shows', () => {
+      germanShips()
+      const address = open()
+
+      pick(address, 'de')
+
+      expect(bar.search()).toBe('?lang=de')
+      expect(cookieJar).toEqual({})
+
+      // A reload: German, the address says it, and it goes on saying it.
+      const again = reopen('?lang=de')
+      navigationEnds()
+      expect(again.current.language).toBe('de')
+      expect(again.saidLanguage()).toBe(true)
+      expect(bar.search()).toBe('?lang=de')
+    })
+
+    it('a language the address only named is not kept by the answer: it was no pick of this page view', () => {
+      germanShips()
+      const address = open('?lang=en')
+      navigationEnds()
+      expect(bar.search()).toBe('?lang=en')
+      cookieJar.consent = 'granted'
+
+      address.answered()
+
+      expect(cookieJar.language).toBeUndefined()
+      // English is not what the plain address shows this visitor, so the address still says it.
+      expect(bar.search()).toBe('?lang=en')
+    })
+
+    it('an answer without a pick keeps nothing', () => {
+      const address = open()
+      cookieJar.consent = 'granted'
+
+      address.answered()
+
+      expect(cookieJar.language).toBeUndefined()
+      expect(bar.writes).toEqual([])
+    })
+
+    it('nothing is kept by an answer that never came', () => {
+      const address = open()
+      pick(address, 'de')
+
+      address.answered()
+
+      expect(cookieJar).toEqual({})
+      expect(bar.search()).toBe('?lang=de')
+    })
+
+    it('a pick beside filters is written after them, and the sets with it', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.fanArt = true))
+      pick(address, 'fr')
+
+      expect(bar.search()).toBe('?fanart=on&lang=fr')
+    })
+
+    it('says whether the visitor has said what they want: by a cookie, by the address, by a pick', () => {
+      expect(open().saidLanguage()).toBe(false)
+      expect(reopen('?lang=fr').saidLanguage()).toBe(true)
+      cookieJar = { consent: 'denied', language: 'en' }
+      expect(reopen().saidLanguage()).toBe(true)
+      cookieJar = {}
+      const address = reopen()
+      address.choose('en')
+      expect(address.saidLanguage()).toBe(true)
+    })
+
+    it('a cookie that holds English is a choice: the browser\'s language is not shown by itself', () => {
+      germanShips()
+      cookieJar = { consent: 'denied', language: 'en' }
+
+      const address = open()
+
+      expect(address.visitor.chosen).toBe('en')
+      expect(address.current.language).toBe('en')
+    })
+
+    it('a link with a search text and no language is English, whatever the browser asks for', () => {
+      germanShips()
+
+      expect(open('?find=heron').current.language).toBe('en')
+    })
+
+    it('the daily puzzle\'s address does not carry a pick', () => {
+      const address = open()
+      pick(address, 'de')
+      expect(bar.search()).toBe('?lang=de')
+
+      routerEvents.next(new NavigationEnd(2, '/birdle', '/birdle'))
+
+      expect(bar.search()).toBe('')
     })
   })
 

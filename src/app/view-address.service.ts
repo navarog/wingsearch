@@ -1,4 +1,4 @@
-import { Injectable, InjectionToken, inject } from '@angular/core'
+import { Injectable, InjectionToken, inject, signal } from '@angular/core'
 import { NavigationCancel, NavigationEnd, NavigationError, NavigationSkipped, Router } from '@angular/router'
 import { Subject } from 'rxjs'
 import { filter } from 'rxjs/operators'
@@ -6,11 +6,34 @@ import { AnalyticsService } from './analytics.service'
 import { onBackOrForward, onShownAgain, ownHistory } from './browser-history'
 import { CookiesService } from './cookies.service'
 import { isDailyUrl } from './daily/daily-route'
-import { DEFAULT_LANGUAGE, languageCode } from './store/languages'
+import { Visitor, visitorOf } from './store/language-choice'
+import { LANGUAGES, Language, languageCode } from './store/languages'
 import { isRulingsUrl } from './store/router'
 import {
-  AddressView, Home, QUESTION, changedFields, fromParams, questionIn, searchWithView, searchWithoutView, toParams
+  AddressView, Home, QUESTION, changedFields, fromParams, languageIn, questionIn, searchWithView, searchWithoutView, toParams
 } from './store/view-address'
+
+/**
+ * The languages the visitor's browser asks for, most wanted first (`navigator.languages`). A token so
+ * that a spec can be a browser of another language.
+ */
+export const BROWSER_LANGUAGES = new InjectionToken<readonly string[]>('BROWSER_LANGUAGES', {
+  providedIn: 'root',
+  factory: () => navigator.languages ?? (navigator.language ? [navigator.language] : []),
+})
+
+/**
+ * The site's languages, as `i18n/languages.json` lists them: what the picker lists and what a first
+ * visit goes by. A token so that a spec can try a language in a state that no language of the list
+ * is in.
+ */
+export const SITE_LANGUAGES = new InjectionToken<readonly Language[]>('SITE_LANGUAGES', {
+  providedIn: 'root',
+  factory: () => LANGUAGES,
+})
+
+/** How long a chosen language is kept, in days. */
+const KEPT_FOR = 180
 
 /** The address bar, as far as the view needs it. A token so that specs can put a fake in its place. */
 export interface AddressBar {
@@ -64,6 +87,12 @@ const copy = (view: AddressView): AddressView => structuredClone(view)
  *   `/` without it; after every navigation the view is put back on the entry the router made.
  * - **A visitor's own sets and language** (`home`) are what the plain address shows. They change only
  *   when the visitor changes them; a link's sets and language last for the views that say them.
+ * - **The language** a visitor chose is kept in the `language` cookie, English like any other, once
+ *   the cookie question has an answer (`choose`). Until then nothing is kept and nothing kept is
+ *   read: a pick is written into the address (`?lang=`), which is what holds it over a reload, and
+ *   it is kept when the question is answered in the same page view (`answered`). Without a choice
+ *   the plain address is shown in the language the site follows the browser to, or in English
+ *   (store/language-choice.ts).
  * - **The rules question** (`/rulings?ask=…`) is written here too, though it is not part of the view:
  *   in place, on that page's entry only. The router does not know it any more than it knows the view.
  *   It goes the view's way so that everything in the next point holds for it without a line of its own.
@@ -81,6 +110,21 @@ export class ViewAddressService {
   private cookies = inject(CookiesService)
   private analytics = inject(AnalyticsService)
   private router = inject(Router)
+  /** The languages the browser asks for. */
+  readonly browser = inject(BROWSER_LANGUAGES)
+
+  /**
+   * What the site knows of the visitor's language when the page opens: the choice they keep, which
+   * is read only once the cookie question has an answer, and what their browser asks for. By its
+   * code, or by a code the site once used for it: a cookie from when Danish was `dk` and Japanese
+   * `jp` is still that language. A value that names no language of the site is no choice.
+   */
+  readonly visitor: Visitor = visitorOf({
+    list: inject(SITE_LANGUAGES),
+    browser: this.browser,
+    answered: this.cookies.hasConsent(),
+    stored: languageCode(this.cookies.getCookie('language')),
+  })
 
   /** What the visitor keeps: read from the cookies, and updated by SearchComponent when they change one. */
   readonly home: Home = {
@@ -99,10 +143,23 @@ export class ViewAddressService {
       promoUK: this.cookies.getCookie('expansion.promoUK') !== '0',
       promoUS: this.cookies.getCookie('expansion.promoUS') !== '0',
     },
-    // By its code, or by a code the site once used for it: a cookie from when Danish was `dk` and
-    // Japanese `jp` is still that language. A value that names no language of the site is English.
-    language: (this.cookies.hasConsent() && languageCode(this.cookies.getCookie('language'))) || DEFAULT_LANGUAGE,
+    // The language they chose; without a choice the one the site follows their browser to, or English.
+    language: this.visitor.own,
+    // Nothing can be kept for a visitor who has not answered the cookie question, so a language the
+    // address names stays in the address, whatever the plain address would show.
+    carried: this.cookies.hasConsent() ? undefined : languageIn(this.bar.search()),
   }
+
+  /** A language picked in this page view that could not be kept: kept when the question is answered. */
+  private picked: string | null = null
+  private readonly languageSaid = signal(!!this.visitor.chosen || !!languageIn(this.bar.search()))
+
+  /**
+   * Whether the visitor has said which language they want: a choice they keep, a pick in this page
+   * view, or an address that named the language when the page opened. The first visit's line is
+   * for a visitor who has not.
+   */
+  readonly saidLanguage = this.languageSaid.asReadonly()
 
   private view = fromParams(this.bar.search(), this.home)
   private lastControl: string | null = null
@@ -176,6 +233,40 @@ export class ViewAddressService {
     this.asked = question
     if (this.onRulesPage())
       this.write('replace')
+  }
+
+  /**
+   * The visitor picked a language: in the picker, or with a button of the first visit's line. It is
+   * their own from here on. Kept in the cookie where the cookie question has an answer, English like
+   * any other language; until then the address carries it, and `answered()` keeps it. The caller
+   * shows the view in that language (`show`).
+   */
+  choose(language: string) {
+    this.home.language = language
+    this.languageSaid.set(true)
+    if (this.cookies.hasConsent()) {
+      this.cookies.setCookie('language', language, KEPT_FOR)
+      this.picked = null
+      this.home.carried = undefined
+    } else {
+      this.picked = language
+      this.home.carried = language
+    }
+  }
+
+  /**
+   * The cookie question was answered, either way. A language picked in this page view is kept now,
+   * and the address no longer has to carry it. A language the address only named is not kept: it was
+   * no pick of this page view.
+   */
+  answered() {
+    if (!this.cookies.hasConsent())
+      return
+    if (this.picked)
+      this.cookies.setCookie('language', this.picked, KEPT_FOR)
+    this.picked = null
+    this.home.carried = undefined
+    this.write('replace')
   }
 
   /** The view the address asks for. The first one is the address the page was opened with. */
@@ -256,7 +347,9 @@ export class ViewAddressService {
   }
 
   private write(how: 'push' | 'replace') {
-    const search = searchWithView(this.bar.search(), [...this.questionParams(), ...toParams(this.view, this.home)])
+    // The daily puzzle's address carries nothing of the list, a language that could not be kept included.
+    const home = isDailyUrl(this.routerUrl) ? { ...this.home, carried: undefined } : this.home
+    const search = searchWithView(this.bar.search(), [...this.questionParams(), ...toParams(this.view, home)])
     if (search === this.bar.search())
       return
     this.analytics.pageAddress(search)

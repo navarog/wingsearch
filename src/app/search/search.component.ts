@@ -533,17 +533,19 @@ export class SearchComponent implements OnInit {
     this.onQueryChange()
   }
 
+  /**
+   * The visitor picked a language: in the picker, or with a button of the first visit's line.
+   * English is a choice like any other. It is kept where the cookie question has an answer, and
+   * carried by the address until then (ViewAddressService.choose).
+   */
   languageChange(language: string) {
-    if (language === 'en')
-      this.cookies.deleteCookie('language')
-    else
-      this.cookies.setCookie('language', language, 180)
+    // The visitor's own choice from here on, and not a step that Back should undo.
+    this.address.choose(language)
+    this.language = language
     this.showLanguage(language)
 
     this.analytics.setLanguage(language)
 
-    // The visitor's own choice from here on, and not a step that Back should undo.
-    this.address.home.language = language
     this.address.show({ query: this.query, language }, false)
   }
 
