@@ -12,7 +12,7 @@ import { Fill, TranslatePipe } from './translate.pipe'
  * lookup (TranslatePipe) for it in the site's language, and writes it where its name says:
  *
  *     <mat-hint appWords="Use card name or description"></mat-hint>      the element's text
- *     <img src="…" appAlt="brown power" appLabel="Toggle brown power">   `alt` and `aria-label`
+ *     <img src="…" appAlt="Swift Start" appLabel="swift start indicator">   `alt` and `aria-label`
  *     <div appTip="Toggle birds with a specific nest type">              the tooltip
  *     <span appSentence="Created with 🖤 by {name}">…</span>             a sentence with parts in it
  *

@@ -106,6 +106,7 @@ a larger picture that does not arrive,
 and the line "Upscaled for Wingsearch" under the plate and in the list of credits.
 `search.component.spec.ts` also renders the real search template,
 to cover the toggle's keyboard handling and the rows of filter buttons,
+with the names of their buttons in a stand-in German (the language's where it has them, English that says so where not),
 and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does (see "The rows of filter buttons").
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
 `src/app/count.service.spec.ts` holds the count without cookies to a stand-in browser that writes down everything the service reads and touches:
@@ -146,7 +147,8 @@ the "Fan art" part,
 the note beside a ruling,
 the lines about the count without cookies,
 the power in words under a card's fold,
-and the name of a ruling's source in a bonus card's dialog and in the list's panel (see "Internationalization").
+the name of a ruling's source in a bonus card's dialog and in the list's panel,
+and the line about a plate's upscaled picture under the plate and in the list of credits (see "Internationalization").
 It also holds the part about the bird, which is the other way round: the part says that it is English, and a word of the site's in it that the language has says the site's language.
 `src/app/page-language.spec.ts` holds `<html lang>` and `<html dir>` to the language of the store, and the CDK to being told a change of direction, with a stand-in language that runs right to left.
 `src/app/ruling-note/ruling-note.component.spec.ts` holds the note beside a ruling (see "The note beside a ruling"):
@@ -251,7 +253,8 @@ it reads the templates and the code of `src/app`,
 each template beside its component,
 so that it knows which of the component's members ask the lookup,
 and fails on what such a member answers in an element that does not say whether it is English;
-its own reading is held to planted templates in its first test (see "Internationalization").
+its own reading is held to planted templates in its first test,
+and it holds the table of `i18n/README.md` that tells translators where the rows without a note of their own are shown to the order the sheet has them in (see "Internationalization").
 `test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
@@ -882,9 +885,11 @@ a ruling and its note on the rules question page,
 a bird's page (the line about the pack card's beak, the power in words, the "Fan art" part),
 a German bonus card of the Asia expansion,
 the newer lines of a plate's credit under the plate and in the list,
-and the lines about the count without cookies;
+the lines about the count without cookies,
+the buttons of the filter rows in the open panel (a food that must not be there and the way back of a row among them),
+and the line about an upscaled picture on a screen with two device pixels to a CSS pixel;
 a text the language has carries no mark and one it lacks says `lang="en" dir="ltr"`.
-Its last test is the part about the bird, which says that it is English as a whole: a word of the site's in it that German has says `lang="de"`.
+One test is the part about the bird, which says that it is English as a whole: a word of the site's in it that German has says `lang="de"`.
 Every test also fails on an uncaught error,
 a console error,
 a failed request for the site's own files,
@@ -2244,7 +2249,7 @@ There is no compile-time locale build.
   ```html
   <h2 appWords="Official rulings"></h2>                               <!-- the element's text -->
   <span class="label" appWords="Applies to" after=":"></span>         <!-- with what is no word, in the same run of text -->
-  <img src="…" appAlt="brown power" appLabel="Toggle brown power">    <!-- `alt` and `aria-label` -->
+  <img src="…" appAlt="Swift Start" appLabel="swift start indicator"> <!-- `alt` and `aria-label` -->
   <div appTip="Toggle birds with a specific nest type">               <!-- the tooltip (it is Material's) -->
   <span appSentence="Using {link|data} made by {name}" [fill]="{ name: 'TawnyFrogmouth' }">
     <ng-template appPart="link" let-words><a href="…">{{words}}</a></ng-template>
@@ -2340,6 +2345,7 @@ There is no compile-time locale build.
   `placeholder` or `matTooltip`,
   quoted in an expression,
   `| translate`),
+  on a word that a template joins to a value where a visitor is told it (`color + ' power'` in a name or a tooltip, or between the braces),
   on a text of a table of the code that a template shows without the lookup (`{{ words.failed }}`),
   on what a member of the component that asks the lookup answers,
   whatever the member is called,
@@ -3840,16 +3846,20 @@ The three kinds:
   the row's comes back when the mouse has left the row and entered it again.
   Where it always stood, a row's tooltip still lies over some buttons of the row below (at 1280px the colours' over nectar, wild food and no food, the foods' over the button for no nest).
   Letting clicks through a tooltip is a setting for the whole site (`disableTooltipInteractivity` in `MAT_TOOLTIP_DEFAULT_OPTIONS`), and is not set.
-- **The names are English text in the template**,
-  like every other name in this panel (the tooltips, the sliders' handles):
-  nothing here goes through `| translate`,
-  so a reader in another language hears them in English.
-  Putting them through the pipe means rows in the `Other` sheet of every workbook.
+- **The names are texts of the translators' sheet**, like every other name in this panel (the tooltips, the sliders' handles; see "Internationalization").
+  A button's `name` in the component's lists is marked `phrase()` and the template hands it to `appLabel`,
+  so the button says the name in the visitor's language,
+  and says that it is English (`lang="en" dir="ltr"`) where the language has no row for it.
+  The two names that hold a value are one row each, with a place for the value: `{food} excluded` and `{pack} promo pack`, which is the pack's tooltip too.
+  A group of buttons, and the group of the packs, has content of its own, so its name is the language's without a mark (`[attr.aria-label]="words('…')"`).
+  The way back of a row is an icon and no word, so its name and its tooltip are `appLabel` and `appTip`.
+  In English every name is what it was, which the tests of the rows ask for letter by letter.
+  No language has translated the rows that came with the rows of buttons (`Show all power colors` to `Birds of Canada` in the sheet).
 - **Analytics hears what it heard**:
   the same event and label for each click (five of the six packs have always sent an empty label),
   a key press goes through `click()` (`press`),
   and the way back sends nothing.
-- **A control added to a row** goes into its `.choices` group as one more entry of the row's list.
+- **A control added to a row** goes into its `.choices` group as one more entry of the row's list, with its `name` marked `phrase()` and a row in the `Other` sheet.
   A new row of one-value buttons needs a `choose` call, a `...Filters()` getter for its mark and its way back, and an entry in `clearRow`.
 
 **On a phone the count chips stand above these rows, inside the panel, and must take the same room under every list.**
@@ -5486,6 +5496,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     on every screen.
     The words of the credit that were there are unchanged.
     The card, the list's tiles and the daily puzzle show the card's picture, which is the scan's pixels, and say nothing new.
+    In another language the line is English until a translator has its row, and says so (`[appEnglish]`), in both places.
     No credit has the line today,
     and the tests show it on stand-ins:
     a record the data test makes up,

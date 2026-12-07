@@ -1725,7 +1725,21 @@ whose first paragraph no language has yet;
 and the lines about the count without cookies on a first visit,
 first as the German file has them and then in a German that lacks them.
 The test of the count is skipped on a build that counts nothing, which says nothing of a count.
-The last test is the part about the bird, which is the other way round.
+Two views came with the rows of filter buttons and the larger pictures of the plates.
+The open filter panel:
+a button whose name the German of the test has says nothing of a language,
+one whose name is English says so,
+a pack's name stands in a sentence the language has,
+a food that must not be there is the language's word in an English sentence,
+which is marked,
+the way back of a row that filters is marked by its name,
+and a group of buttons,
+which holds its buttons,
+says nothing.
+And a plate that the test says is upscaled (the build's file of credits is answered with one plate's `large` changed, as [plate-large.spec.ts](plate-large.spec.ts) does it),
+on a screen with two device pixels to a CSS pixel:
+"Upscaled for Wingsearch" is marked under the plate and in the plate's row of the list of credits.
+One test is the part about the bird, which is the other way round.
 The part says `lang="en"` on its element in every language,
 so a word of the site's in it that German has (the test fills "Range" in) says `lang="de"`,
 in the section's heading and in the row of names,
