@@ -75,7 +75,7 @@
     <span appWords="This is not an official Stonemaier Games app and has no official connection to Wingspan"></span>
     <br><br>
     @if (counted(); as line) {
-      <span class="counted">{{ line }}</span><br>
+      <span class="counted" [appEnglish]="countedInEnglish()">{{ line }}</span><br>
     }
     <button type="button" class="cookie-settings" (click)="openConsent()" appWords="Cookie settings"></button>
   </div>

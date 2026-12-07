@@ -4,7 +4,7 @@
      A credit stands under a picture's place and nowhere else. Nothing else here says anything about
      a picture: no heading, no credit and no note of a picture the site does not have. -->
 <section class="art">
-  <h2>{{words('Fan art')}}</h2>
+  <h2 [appEnglish]="english('Fan art')">{{words('Fan art')}}</h2>
 
   @if (pictures.length) {
     <ul class="pictures">
@@ -15,7 +15,8 @@
           <figure class="piece">
             <div class="frame" [style.aspect-ratio]="picture.width + ' / ' + picture.height">
               @if (shown(picture)) {
-                <img [src]="picture.src" [alt]="pictureText(picture)" [attr.width]="picture.width" [attr.height]="picture.height"
+                <img [src]="picture.src" [alt]="pictureText(picture)" [appEnglish]="english(pictureWords)"
+                  [attr.width]="picture.width" [attr.height]="picture.height"
                   loading="lazy" decoding="async" (error)="pictureLost(picture)">
               }
             </div>
@@ -23,18 +24,18 @@
               @if (picture.record) {
                 <!-- A player's picture. The name is its sender's text and is shown as text; the link
                      is in an `href` and nowhere else. -->
-                <span class="by">{{player[0]}}@if (picture.link) {<a [href]="picture.link" target="_blank"
+                <span class="by" [appEnglish]="english(playerWords)">{{player[0]}}@if (picture.link) {<a [href]="picture.link" target="_blank"
                   rel="noopener noreferrer nofollow ugc">{{picture.record.name}}<mat-icon svgIcon="externalLink"
                     aria-hidden="true"></mat-icon></a>} @else {<span class="name">{{picture.record.name}}</span>}{{player[1]}}</span>
                 <!-- Under a licence the credit names it, with a link to its text. A picture that is
                      shown by its artist's permission has no licence: no name of one is printed, and
                      the credit says whose the picture is. -->
-                <span class="terms">@if (picture.licence) {<a [href]="picture.licence.href" target="_blank"
+                <span class="terms" [appEnglish]="termsEnglish(picture)">@if (picture.licence) {<a [href]="picture.licence.href" target="_blank"
                   rel="noopener noreferrer license">{{picture.licence.name}}<mat-icon svgIcon="externalLink"
-                    aria-hidden="true"></mat-icon></a>} @else {<span class="permission">{{permission}}</span>}
+                    aria-hidden="true"></mat-icon></a>} @else {<span class="permission" [appEnglish]="english(permissionWords)">{{permission}}</span>}
                   · {{words('adapted to fit the card')}}</span>
               } @else {
-                <span class="by">{{robbie[0]}}<a [href]="helper.href" target="_blank" rel="noopener noreferrer"
+                <span class="by" [appEnglish]="english(robbieWords)">{{robbie[0]}}<a [href]="helper.href" target="_blank" rel="noopener noreferrer"
                   >{{helper.name}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{robbie[1]}}</span>
               }
             </figcaption>
@@ -45,15 +46,16 @@
   } @else {
     <!-- No picture to show: the part says so. It is one or the other, so the heading never stands
          over nothing, whatever is known of the players' pictures at the moment. -->
-    <p class="none">{{words('No fan art for this bird yet.')}}</p>
+    <p class="none" [appEnglish]="english('No fan art for this bird yet.')">{{words('No fan art for this bird yet.')}}</p>
   }
 
   <!-- The way to send a picture: the site's issue form, with this bird filled in. It leaves the
        site, so it opens in a tab of its own and is told nothing of the page it came from. -->
   <p class="submit">
-    <a [href]="submitUrl" target="_blank" rel="noopener noreferrer"
+    <a [href]="submitUrl" target="_blank" rel="noopener noreferrer" [appEnglish]="english('Submit your art')"
       [attr.aria-label]="words('Submit your art') + ' (' + words('opens GitHub in a new tab') + ')'"
       >{{words('Submit your art')}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
   </p>
-  <p class="submit-note">{{words('You need a GitHub account. The picture must be your own work and not made with AI.')}}</p>
+  <p class="submit-note" [appEnglish]="english('You need a GitHub account. The picture must be your own work and not made with AI.')"
+    >{{words('You need a GitHub account. The picture must be your own work and not made with AI.')}}</p>
 </section>

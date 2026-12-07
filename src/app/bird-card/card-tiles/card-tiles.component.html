@@ -46,7 +46,8 @@
       @if (powerIcons) {
         <span class="power-icons" [innerHTML]="powerIcons | iconize"></span>
       }
-      <span class="power-text"><strong class="kind">{{powerTitle}}: </strong><span [innerHTML]="power | iconize"></span></span>
+      <span class="power-text"><strong class="kind" [appEnglish]="powerTitleEnglish">{{powerTitle}}: </strong><span
+        [innerHTML]="power | iconize" [appEnglish]="englishOnly(card, 'Power text')"></span></span>
     </li>
   }
 </ul>

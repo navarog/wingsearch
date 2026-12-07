@@ -30,13 +30,15 @@
                 <span class="marks">
                   @if (ruling.source.startsWith('http')) {
                     <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
-                      [attr.aria-label]="words('Ruling source: {source}', { source: ruling.source | rulingSource })">
+                      [attr.aria-label]="words('Ruling source: {source}', { source: ruling.source | rulingSource })"
+                      [appEnglish]="english('Ruling source: {source}')">
                       <mat-icon svgIcon="externalLink"></mat-icon>
                     </a>
                   }
                   @if (!ruling.source.startsWith('http')) {
                     <a [matTooltip]="ruling.source" matTooltipClass="words-in-english" role="img"
-                      [attr.aria-label]="words('Ruling source: {source}', { source: ruling.source | rulingSource })">
+                      [attr.aria-label]="words('Ruling source: {source}', { source: ruling.source | rulingSource })"
+                      [appEnglish]="english('Ruling source: {source}')">
                       <mat-icon svgIcon="externalLink"></mat-icon>
                     </a>
                   }

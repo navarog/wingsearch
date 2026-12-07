@@ -1,5 +1,5 @@
 import { Component, Input, inject } from '@angular/core'
-import { BirdCard } from '../../store/app.interfaces'
+import { BirdCard, englishOnly } from '../../store/app.interfaces'
 import {
   continentsOf, foodCostIcons, habitatIcons, nestIcon, POWER_TITLES, powerIcons, wingspanText
 } from '../../store/card-words'
@@ -61,6 +61,14 @@ export class CardTilesComponent {
   get powerTitle(): string {
     return this.words(POWER_TITLES[this.card.Color])
   }
+
+  /** Whether those words are English inside another language: the language has no row for them. */
+  get powerTitleEnglish(): boolean {
+    return this.translate.inEnglish(POWER_TITLES[this.card.Color])
+  }
+
+  /** Whether a text of the card is the English one, because the language's file has none for this card. */
+  readonly englishOnly = englishOnly
 
   get powerIcons(): string {
     return powerIcons(this.card)

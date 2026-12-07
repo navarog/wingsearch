@@ -48,6 +48,11 @@ export class RulingCardComponent {
     return this.translate.transform(text, fill)
   }
 
+  /** Whether such a text is shown in English inside another language. */
+  english(text: string): boolean {
+    return this.translate.inEnglish(text)
+  }
+
   toggle(event: MouseEvent) {
     event.stopPropagation()
     this.expanded = !this.expanded

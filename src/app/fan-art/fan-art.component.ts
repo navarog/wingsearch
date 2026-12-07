@@ -1,10 +1,11 @@
 import { Component, Input, OnChanges, inject, signal } from '@angular/core'
 import { BirdCard } from '../store/app.interfaces'
+import { DEFAULT_LANGUAGE } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
 import { CommunityArtService } from './community-art.service'
 import {
   FanArtPicture, PERMISSION_CREDIT, PICTURE_TEXT, PLAYER_CREDIT, ROBBIE_CREDIT, ROBBIE_HELPER, around, englishName, fanArtPictures, filled,
-  submitArtUrl,
+  submitArtUrl, withPlaces,
 } from './fan-art'
 
 /**
@@ -73,6 +74,27 @@ export class FanArtComponent implements OnChanges {
   words(text: string): string {
     return this.translate.transform(text)
   }
+
+  /**
+   * Whether a text of the part is shown in English inside another language: the language has no row
+   * for it, or its translation has lost a place and is not used. The element that shows the text
+   * says so (`appEnglish`); a line is English by its own words, whatever name fills its place.
+   */
+  english(text: string): boolean {
+    const elsewhere = this.translate.language() !== DEFAULT_LANGUAGE
+    return elsewhere && (this.translate.inEnglish(text) || withPlaces(text, this.words(text)) === text)
+  }
+
+  /** The last line of a player's credit: English where each of its parts that is a row is. */
+  termsEnglish(picture: FanArtPicture): boolean {
+    return this.english('adapted to fit the card') && (!!picture.licence || this.english(PERMISSION_CREDIT))
+  }
+
+  // The sentences with a place, for the template to ask about.
+  readonly pictureWords = PICTURE_TEXT
+  readonly playerWords = PLAYER_CREDIT
+  readonly robbieWords = ROBBIE_CREDIT
+  readonly permissionWords = PERMISSION_CREDIT
 
   /** What a picture is and by whom, for a reader who does not see it. */
   pictureText(picture: FanArtPicture): string {

@@ -135,6 +135,13 @@ export class AppComponent implements OnInit {
     return countLine(this.count, text => this.t(text))
   }
 
+  /** Whether that line is English inside another language: each of its sentences came out as the English one. */
+  countedInEnglish(): boolean {
+    // A lookup that stands in for the site's in a spec may have `transform()` alone.
+    const elsewhere = (this.translate.language?.() ?? DEFAULT_LANGUAGE) !== DEFAULT_LANGUAGE
+    return elsewhere && this.counted() === countLine(this.count, text => text)
+  }
+
   t(text: string): string {
     return this.translate.transform(text)
   }
