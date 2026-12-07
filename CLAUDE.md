@@ -258,6 +258,7 @@ a plate from a book that prints neither name of its card has a line that says wh
 and quotes the name where the line says so,
 a file of Wikimedia Commons that was found later by the bird's name quotes the words of its own page that give the card's scientific name,
 and is held back where its file was uploaded again,
+the folder's README names every such file that came into the pack later with an edit,
 a credit says what the record of a book holds about rights exactly where that record gives no statement of them,
 a plate that is held back has a reason and no picture,
 a plate whose painted scene was left out says so in its record and in its credit,

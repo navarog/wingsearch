@@ -363,6 +363,36 @@ test('a plate found by the bird\'s name quotes its own page for the name of the 
     assert.match(changed(plate => { plate.plateFaces = 'L' }), /plateFaces is a note of the survey/)
 })
 
+// Some of the files found by the bird's name were not taken when they were found, because their plain cut
+// lost the bird or kept a painted scene, and came into the pack later with an edit. The folder's README has
+// a section on them that names each by its bird and its card. The American Bittern's file is not one of
+// them: it is a wider scan of a plate of the first import, and the README has a section of its own on it.
+const cutLater = records => foundByName.filter(id => id !== LEFT_THE_FIRST_IMPORT.id && !(id in held) && records[id].edit !== undefined)
+const cutLaterProblems = (readme, records) => {
+    const section = readme.replace(/\s+/g, ' ').match(/\*\*The files that were cut later, for an edit\.\*\*(.*?)What this section says of the nineteen/)?.[1]
+    if (section === undefined) return ['the section "The files that were cut later, for an edit" is not in the folder\'s README']
+    const named = [...section.matchAll(/the ([A-Z][^,():]*?)'s \(card (\d+)\)/g)].map(([, bird, id]) => `${id} ${bird}`)
+    const are = cutLater(records).map(id => `${id} ${records[id].bird}`)
+    return [...are.filter(plate => !named.includes(plate)).map(plate => `${plate}: cut later, for an edit, and the section does not name it`),
+        ...named.filter(plate => !are.includes(plate)).map(plate => `${plate}: named in the section, and no file found by the bird's name that is in the pack with an edit`)]
+}
+
+test('the folder\'s README names every file found by the bird\'s name that was cut later, for an edit', () => {
+    const readme = readFileSync(join(root, 'scripts/plates/README.md'), 'utf8')
+    assert.deepEqual(cutLaterProblems(readme, everything), [])
+    const [id] = cutLater(everything)
+    assert.ok(id, 'no file found by the bird\'s name was cut later, for an edit')
+
+    // And it can fail: a plate's line taken out of the section, a plate named there that has no edit, and the section gone.
+    const line = new RegExp(`the ${everything[id].bird}'s \\(card ${id}\\)[, ]*`)
+    assert.match(readme.replace(/\s+/g, ' '), line)
+    assert.match(cutLaterProblems(readme.replace(/\s+/g, ' ').replace(line, ''), everything).join('\n'), new RegExp(`^${id} ${everything[id].bird}: cut later, for an edit, and the section does not name it$`))
+    const records = structuredClone(everything)
+    delete records[id].edit
+    assert.match(cutLaterProblems(readme, records).join('\n'), new RegExp(`^${id} ${everything[id].bird}: named in the section, and no file`))
+    assert.match(cutLaterProblems(readme.replace('The files that were cut later, for an edit', 'The files that were cut later'), everything).join('\n'), /is not in the folder's README/)
+})
+
 // A file of Wikimedia Commons can be uploaded again under its name, and its page then lists more than one
 // version, each with the uploader's words for it. The hand review read those entries for the first import
 // and held back the plates whose current version is not the scan as it was made. Nobody reviewed the plates
