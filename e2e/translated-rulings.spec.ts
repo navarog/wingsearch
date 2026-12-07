@@ -317,6 +317,9 @@ test('the build: a language asks for a rulings file exactly when its language fi
   // German and English in each of the four places, every other language on a bird's page.
   const walks = [...['en', 'de'].flatMap(code => Object.keys(PLACES).map(place => [code, place])),
     ...languages.filter(code => code !== 'de').map(code => [code, 'a bird\'s page'])]
+  // One page a walk, and a walk more with every language: about a second each here, which left the
+  // usual half minute too little room on a busy machine.
+  test.setTimeout(30_000 + walks.length * 5_000)
   for (const [code, place] of walks) {
     await reads(context, baseURL, code)
     const before = guard.requests.length
