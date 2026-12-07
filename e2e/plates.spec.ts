@@ -1130,20 +1130,20 @@ test('on a phone the page\'s plate is put in when its place comes into view: the
   test.skip(!isMobile, 'a phone: on a wide screen the plate is on the first screen')
   await withPlates(context, baseURL)
   const seen = watch(context)
-  const dialog = await openCard(page, GRACKLE.id)
+  const dialog = await openCard(page, BARBET)
   await page.waitForLoadState('networkidle')
   await expect(pagePlate(dialog).locator('.frame')).not.toBeInViewport()
   await expect(pagePlate(dialog).locator('img')).toHaveCount(0)
   // One request so far, the card's, and none for the larger picture.
-  const larger = (url: string) => LARGER.exec(url)[1] === String(GRACKLE.id)
-  expect(seen.plates.filter(url => PLATE.exec(url)[1] === String(GRACKLE.id)).length).toBe(1)
+  const larger = (url: string) => LARGER.exec(url)[1] === String(BARBET)
+  expect(seen.plates.filter(url => PLATE.exec(url)[1] === String(BARBET)).length).toBe(1)
   expect(seen.larger.filter(larger)).toEqual([])
 
   await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
   await expect(pagePlate(dialog).getByRole('img')).toBeVisible()
   await expect.poll(() => pagePlate(dialog).getByRole('img').evaluate(drawnFile)).toMatch(/\/large\//)
   // Still the one request for the card's picture, and one for the larger picture, which is what the plate is drawn from.
-  expect(seen.plates.filter(url => PLATE.exec(url)[1] === String(GRACKLE.id)).length).toBe(1)
+  expect(seen.plates.filter(url => PLATE.exec(url)[1] === String(BARBET)).length).toBe(1)
   expect(seen.larger.filter(larger).length).toBe(1)
 })
 
