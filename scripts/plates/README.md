@@ -735,6 +735,7 @@ masks:
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
 | Bobolink (47) | the plate was kept as a block of painted meadow wash behind the bird on its grass stalk, with a bite of the cream back taken for paper: the wash is taken away, the bird stays whole on the stalk it holds and the cream of its back comes back from the scan | background removed |
 | Common Starling (92) | the plate was kept as a block of painted scene with a sky, a far town, a bridge and plants round the starling: the scene is taken away, the bird stays whole on its branch with the trunk, the dead twigs and the spray of leaves that grow from it | background removed |
+| White Stork (242) | the plate was kept as a block of painted reeds, sky, water and bank with the white stork a hole in it and a printed 1/5 beside its foot: the scene is taken away, the stork stands whole in the scan's own cream on a soft patch of the bank under its standing foot | background removed, edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
