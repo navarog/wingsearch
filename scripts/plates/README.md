@@ -735,7 +735,6 @@ masks:
 | Andean Condor (604) | the cut took the pale ruff and the pale wing feathers for paper, drawing and all, and left scan paper between the legs: the bird's own mask stands, so those parts show as the scan has them, and the rock fades where the plate's bottom line cut it | background removed, edges softened |
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
 | American Cliff Swallow (574) | the cliff's rock behind the nests was a block that the plate's own edge cut straight at the top, at the right and at the bottom, with a piece of the plate number and the engraver's line beside it: the rock and the lettering are taken away outside the birds' and the nests' outlines, the egg is kept, and the nests fade at the right | background removed, edges softened |
-| Australian Magpie (267) | a scale fraction of the print stood in the wash beside the feet, closed in by the feet, the leaves and the branch, so that no box leaves it out: it is taken away inside a small region round it, by an outline of the wash with a hole over the ink, which leaves a soft see-through oval in the wash where it stood | background removed |
 | Black-Bellied Whistling-Duck (34) | a ruled frame was drawn round the picture, with rests of the plate's lettering over its top corners: the scan is cut from a box just inside it, and the hill the duck stands on fades where it ran into the frame | frame removed, edges softened |
 | Carrion Crow (64) | a ruled frame was drawn round the picture, with the plate number and a handwritten note over its top edge: the scan is cut from a box just inside it, and the ground the crow stands on fades where it ran into the frame | frame removed, edges softened |
 | Common Iora (371) | the cut kept the engraver's line of lettering in the pale lower rim of the ground and the tips of the title's letters under it: the scan is cut again from a page that ends above the lettering, and the ground, which that page cuts straight, fades at the bottom | recut, edges softened |
@@ -781,10 +780,12 @@ Looked at in a batch and left as they are:
 - Western Meadowlark (240): not examined: its scan is under a licence that asks for credit, and no such plate is edited after the cut
 <!-- /left -->
 
-Faulted and not mended, because the tool cannot make the edit cleanly or because a verifier sent
-the edit back twice; each is in the pack as it was:
+Faulted and not mended, because the tool cannot make the edit cleanly, because the edit would leave
+something that shows more than the fault, or because a verifier sent the edit back twice; each is in
+the pack as it was:
 
 <!-- not mended -->
+- Australian Magpie (267): a scale fraction of the print, "2/3", stands in the painted wash beside the feet, closed in by the feet, the leaves and the branch; taking it away leaves a see-through oval of about 8 by 16 pixels of the card in the wash, which shows more than the fraction does, and the credit would say "background removed" under a wash that still stands
 - Dovekie (477): the lowest patch of the rock ends in a straight cut of 27 pixels of the card, which a fade would mend; the tool takes no picture with a red check, and the lettering check counts seven ink dabs that are the rock's own drawing
 - Northern Cardinal (175): the lower branch's right end is a straight cut of the plate's own vignette, 15 pixels of the card tall, which a fade would mend; the tool takes no picture with a red check, and the check of a fade's width reads the upper twig's own pointed tip, which lies at the same edge
 - South Island Robin (341): a block of the scan's paper with another bird's caption stands under the picture, and the birds stand in a painted scene that fills the block; a cut that leaves the caption out ends in a hard straight edge at the foot, and what would mend that needs the bird's outline, which the scan's own edge cuts at the tail's tip
