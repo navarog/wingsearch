@@ -30,7 +30,7 @@ import { fileURLToPath } from 'node:url'
 import { createHash } from 'node:crypto'
 import { crc32 } from 'node:zlib'
 import { asTitle, build, dump, run as runBuild, staysEnglish } from '../scripts/i18n/build.mjs'
-import { imported, importWorkbook, run as runImport } from '../scripts/i18n/import.mjs'
+import { WRITTEN_OTHERWISE, imported, importWorkbook, run as runImport } from '../scripts/i18n/import.mjs'
 import { FIELD_ORDER, Memory, byCodePoints, fromWorkbook, ordered } from '../scripts/i18n/memory.mjs'
 import { HAS_RULINGS, buildRulings, unfit } from '../scripts/i18n/rulings.mjs'
 import { FLAGS, memoryCodes, places, readSite, workbookCodes } from '../scripts/i18n/site.mjs'
@@ -274,6 +274,19 @@ test('a cell changed in a workbook, and a line changed in a memory, are each fou
     const found = check(copyOf(t, code, { memory: memory.replace(line, line.replace('"official"', '"community","by":"somebody"')) }))
     assert.equal(found.differs.length, 1, found.differs.join('\n'))
     assert.match(found.differs[0], /they differ in from, by/)
+  })
+
+  await t.test('the workbook\'s lines in another order, and with other line ends: the check says so, and the command writes the file again', () => {
+    const [header, one, two, ...rest] = memory.split('\n')
+    for (const [what, text] of [['two lines in each other\'s place', [header, two, one, ...rest].join('\n')], ['line ends of two characters', memory.replace(/\n/g, '\r\n')]]) {
+      const where = copyOf(t, code, { memory: text })
+      const found = check(where)
+      assert.equal(found.same, false, what)
+      assert.deepEqual(found.differs, [WRITTEN_OTHERWISE], what)
+      assert.match(found.differs[0], /`npm run i18n` writes it again/)
+      runImport({ at: where, codes: [code] })
+      assert.equal(fs.readFileSync(path.join(where.memories, `${code}.jsonl`), 'utf8'), memory, what)
+    }
   })
 
   await t.test('a line that is not from a workbook is left alone, and the importer writes the memory right', () => {

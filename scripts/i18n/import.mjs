@@ -153,6 +153,10 @@ export const imported = (site, code, book, before) => {
   return { memory, stats }
 }
 
+/** What the check says of a memory whose lines are the workbook's and whose file is not the one the format writes. */
+export const WRITTEN_OTHERWISE = 'the lines are the ones the workbook says, and the file is not written as a memory is: '
+  + 'its lines or a line\'s fields are in another order, a line stands twice, or its line ends are not the plain ones. `npm run i18n` writes it again.'
+
 /** What differs between two memories, one line of words for each of the first few. */
 export const differences = (is, shouldBe, most = 8) => {
   const told = []
@@ -187,6 +191,8 @@ export const run = ({ at = places(), codes = [], check = false } = {}) => {
     const text = memory.text()
     const same = text === before
     const differs = same ? [] : before === undefined ? ['there is no memory yet'] : differences(Memory.parse(before, `${code}.jsonl`), memory)
+    // A file can hold the lines the workbook says and still not be the file: a memory is written one way.
+    if (!same && !differs.length) differs.push(WRITTEN_OTHERWISE)
     if (!same && !check) {
       fs.mkdirSync(at.memories, { recursive: true })
       fs.writeFileSync(file, text)
