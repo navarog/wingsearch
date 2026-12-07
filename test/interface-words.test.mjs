@@ -875,6 +875,29 @@ test('every symbol\'s name is a row of the Other sheet in every language, and so
 // A text with places in it (`{pack} promo pack`, `Using {link|data} made by {name}`) is filled when
 // it is shown. A translation that loses a place loses what stood there, and one that renames a
 // place shows the place as it is written.
+// i18n/README.md tells translators where the site shows the rows that have no note of their own,
+// in a table of runs of rows, "in the sheet's order". The rows come into a workbook in the order
+// this test's reader finds them, so the order can change when the workbooks are made again, and
+// the table then names a run that is none. A language file keeps the sheet's order.
+test('the translators\' table of the rest of the site\'s words names runs of rows, one after the other as the sheet has them', () => {
+  const notes = read('i18n/README.md');
+  const table = notes.slice(notes.indexOf('#### The rest of the site\'s words')).split('\n').filter(line => line.startsWith('| `'));
+  assert.ok(table.length > 10, `${table.length} lines of the table were read`);
+  const sheet = Object.keys(other('de'));
+  let last = null;
+  for (const line of table) {
+    const cell = line.slice(1, line.replace(/\\\|/g, '\u0000\u0000').indexOf('|', 1));
+    const names = [...cell.matchAll(/`([^`]+)`/g)].map(([, name]) => name.replace(/\\\|/g, '|'));
+    const places = names.map(name => sheet.indexOf(name));
+    assert.ok(names.length >= 1 && names.length <= 2 && !places.includes(-1), `${cell.trim()}: no row of the Other sheet`);
+    const [from, to] = [places[0], places[places.length - 1]];
+    assert.ok(from <= to, `${cell.trim()}: the sheet has the second row before the first`);
+    if (last !== null)
+      assert.equal(from, last + 1, `${cell.trim()}: the run before it ends at "${sheet[last]}", and the next row of the sheet is "${sheet[last + 1]}"`);
+    last = to;
+  }
+});
+
 test('a translation keeps the places of its text', () => {
   const lost = [];
   for (const code of LANGUAGES) {
