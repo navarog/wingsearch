@@ -568,17 +568,19 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   the bird (a white egret, gull or swan; a duck or a hawk whose white breast is gone, so that its
   legs stand apart from it), the plate is held back, for the reason the hand review left such
   plates out of the first import. Where only part of the bird is white and the rest still reads,
-  the plate is in the pack: on the site's white ground the missing part reads as white. Thirteen
+  the plate is in the pack: on the site's white ground the missing part reads as white. Twelve
   plates that were cut plainly are of that kind: the head of the Bald Eagle, the flanks of the two eiders (the King
-  Eider's plate, card 485, and the Common Eider's, 501), the shoulders
-  and thighs of the Pacific Sea-Eagle (card 466), the bellies of the Dovekies (477), the flank
+  Eider's plate, card 485, and the Common Eider's, 501), the bellies of the Dovekies (477), the flank
   and collar of the Red-Breasted Merganser (199), the neck of the Grey Heron (142), the neck
   stripes of the Lineated Woodpeckers (644),
   the head and neck of the Orinoco Goose (657), the thigh patch of the Great Cormorant (393),
   and three of the five plates that came in last, whose missing parts are listed below: the
   tail feathers and the throat of the Chestnut-Collared Longspur (70), the chin and throat of
   the Dickcissels (98) and the tail tips of a New Holland Honeyeater (316). On a ground that
-  is not white each of these would show a hole. The thirteen are plates from books.
+  is not white each of these would show a hole. The twelve are plates from books.
+  A thirteenth was of that kind until it was edited: the Pacific Sea-Eagle (466), whose white
+  shoulder, thigh and forehead the cut took with the feathers drawn on them, and which now shows
+  them in the scan's own cream ("The edit", below).
   A fourteenth was of that kind until it was edited: the Andean Condor (604), whose ruff and wing
   patch the cut took with their drawing, and which now shows them in the scan's own cream ("The
   edit", below).
@@ -742,6 +744,7 @@ masks:
 | Crested Pigeon (282) | the cut ended the two branches, a twig and the leaves on one straight upright line at the right of the picture, at the book's gutter: they fade there | edges softened |
 | Grey Shrikethrush (292) | the cutter's page window ended the stump's right end in a straight vertical line, where the scan has more of the stump: that end fades, and nothing else is changed | edges softened |
 | Griffon Vulture (144) | the cut took the white crown and nape, the middle of the neck and the whole ruff for paper, drawing and all, so that the head ended at the brow: in a box round the head, the neck and the ruff the bird's own mask stands, so those parts show as the scan has them, and the rest is the cut as it was | background removed |
+| Pacific Sea-Eagle (466) | the cut took the white shoulder, the white thigh and the white forehead for paper, with the scalloped feathers drawn on them, and kept scan paper between the legs: in boxes round those three parts the bird's own mask stands, so they show as the scan has them, the paper between the legs is taken out, and the rest is the cut as it was | background removed |
 | Red-Cockaded Woodpecker (201) | the trunk ended in the straight cuts of the plate's own vignette at the top and at the foot, and under the foot the cut had kept a speck of the caption: the plate is cut again without the speck, and the trunk fades at both ends | recut, edges softened |
 | Ruddy Shelduck (426) | a painted scene of sky, water, grass, a tree and a bank stood as a block behind the bird, with a scale fraction printed on the rock, and the cut had taken the white wing patch for paper: the scene is taken away, the bird's own mask stands, so the wing patch shows as the scan has it, and the rock the bird stands on fades before the fraction and at its base | background removed, edges softened |
 | Sri Lanka Blue-Magpie (434) | the cut ended a large leaf's side and the branch's end on one straight upright line at the right of the picture: both fade there | edges softened |

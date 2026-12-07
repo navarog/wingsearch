@@ -4415,14 +4415,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   pillow and scipy in the versions of `scripts/plates/requirements.txt`,
   which is why the data test runs it only with `PLATES_FETCHED` set and skips it where they are missing.
   **Every cut has to be looked at**: a white bird on white paper is cut away with the paper, and a bird in a painted scene has no paper behind it, so that the plain cut keeps the scene as a block.
-  At least twenty-three plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head,
-  the Pacific Sea-Eagle's shoulders,
-  the Maned Duck's flanks,
-  the Manx Shearwater's throat and breast),
-  thirteen of the plates from books that were cut plainly,
+  At least twenty-two plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Maned Duck's flanks, the Manx Shearwater's throat and breast),
+  twelve of the plates from books that were cut plainly,
   seven of the ten whose painted scene was left out and three of those under a licence:
   on the site's white ground the part reads as white,
   and on any other ground it would be a hole.
+  The Pacific Sea-Eagle's was a twenty-third until it was edited:
+  the cut had taken the feathers drawn on its white shoulder,
+  thigh and forehead with the white,
+  and in boxes round those parts the bird is now what its mask outlines.
   The Andean Condor's was a twenty-fourth until it was edited: the cut had taken the drawing of its ruff and of its pale wing feathers with the white, and the bird is now what its mask outlines.
   The folder's README says how each book's plates were cut and what was seen.
 - **A painted scene is left out, and the credit says so.**
