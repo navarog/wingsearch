@@ -1247,6 +1247,38 @@ test('Enter that is held on the cross of a card over the puzzle does not open th
     await shownOverPuzzle(page, bird)
   })
 
+// With Shift held as well, and let go while Enter is still down. On the list the repeats land on the
+// cross of the card before, which takes them for itself; here they land on the row's button, which
+// has no such rule, so only the rule of the cross that was pressed keeps the card closed.
+test('Enter that is held with Shift on the cross of a card over the puzzle does not open the card again once Shift is let go',
+  async ({ page }) => {
+    await openDaily(page)
+    const [bird] = wrongGuesses(1)
+    await guess(page, bird)
+    await atRest(page)
+    await rowButton(page, bird).click()
+    await shownOverPuzzle(page, bird)
+    const at = await entryAt(page)
+
+    await close(page).focus()
+    await page.keyboard.down('Shift')
+    await page.keyboard.down('Enter')
+    await expect(overPuzzle(page)).toHaveCount(0)
+    await expect(rowButton(page, bird)).toBeFocused()
+    // Both keys are still down, and Enter repeats on the row's button: with Shift, and without it.
+    await page.keyboard.down('Enter')
+    await page.keyboard.up('Shift')
+    await page.keyboard.down('Enter')
+    await page.keyboard.down('Enter')
+    await page.keyboard.up('Enter')
+    await page.waitForTimeout(400)
+    await expect(overPuzzle(page)).toHaveCount(0)
+    expect(await entryAt(page), 'the entry the browser is on').toBe(at - 1)
+    // Let go and pressed again, the key opens the card as it always did.
+    await page.keyboard.press('Enter')
+    await shownOverPuzzle(page, bird)
+  })
+
 // Space clicks a button once, when the key is let go, however long it was down.
 test('Space that is held on the cross is one step', async ({ page }) => {
   await twoCardsDeep(page)

@@ -457,6 +457,9 @@ an Enter that is held on the cross must leave the card and not open it again fro
 which has the keyboard back while the key still repeats;
 let go and pressed again,
 the key must open it.
+The same is required of Enter held with Shift, with Shift let go while Enter is still down.
+From the second of two cards the repeats land on the cross of the first, which takes them for itself, so that test passes whatever ends the rule of the cross that was pressed.
+Over the puzzle they land on the row's button, which has no rule of its own: there the card is opened again if any key but Enter ends the rule.
 
 [card-page-sign.spec.ts](card-page-sign.spec.ts) holds a page whose files are late.
 It holds the card's symbols back,

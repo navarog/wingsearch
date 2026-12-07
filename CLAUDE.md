@@ -723,6 +723,7 @@ and none for the list;
 and one step for the second press of a double press of the cross and for Escape,
 Enter or Space that is held,
 for Enter held with Shift,
+from the second of two cards and over the puzzle,
 and for Enter held on the cross of a bonus card's dialog.
 `e2e/card-page-sign.spec.ts` holds a page whose files are late:
 the cross in the bar in every frame,
