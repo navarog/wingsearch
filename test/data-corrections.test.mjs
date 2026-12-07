@@ -78,8 +78,9 @@ for (const [name, vp] of Object.entries(UPDATE_PACK)) {
 // repository keeps, and the test below reads it there, by the number of its comment: the
 // rulings are curated, and the points do not hang on which ruling cites the answer.
 // Danish, Spanish, French and Dutch say 3 and 6 with the English counts of birds, and Portuguese
-// was corrected with the English row. Polish counts other birds (5 to 6, 7+) and pays 3 and 6.
-// German and Lithuanian have a test of their own below.
+// was corrected with the English row (no Portuguese card was read for it, so the line is on the
+// record of aligned lines, i18n/aligned-with-english.json). Polish counts other birds (5 to 6, 7+)
+// and pays 3 and 6. German and Lithuanian have a test of their own below.
 test('Photographer pays 6 points for 6+ birds, as its printed cards and the publisher say', () => {
   const card = byId[1023]
   assert.equal(card?.['Bonus card'], 'Photographer')
@@ -96,19 +97,20 @@ test('Photographer pays 6 points for 6+ birds, as its printed cards and the publ
 // "4 - 5 Vögel: 4[point]; 6+ Vögel: 7[point]" and "4–5 paukščiai: 4[point]; 6+ paukščiai: 7[point]".
 // Each line has stood in the repository since the commit that brought the language's points lines
 // (German in July 2023, Lithuanian in January 2025), when the English row said 3 and 7. The 4 was
-// never the English number, and nothing in the repository says where either line was read. No
-// printed German or Lithuanian card was read for the lines below either: they are the English
-// card's numbers, written by a script in the words the language's own cards use for such a line
-// (Large Bird Specialist and Passerine Specialist, which score in the same bands).
-// i18n/aligned-with-english.json is the record of that, and aligned-with-english.test.mjs holds
-// the record. A printed card that says something else is a reason to change a line here, with
-// where it was read.
-const PHOTOGRAPHER_ALIGNED = {
+// never the English number, and nothing in the repository says where either line was read. The
+// lines below were not read on a card when they were written either: they are the English card's
+// numbers, written by a script in the words the language's own cards use for such a line (Large
+// Bird Specialist and Passerine Specialist, which score in the same bands).
+// Whether a printed card of the language has been read since is not said here, so that this
+// comment does not have to follow: i18n/aligned-with-english.json lists a line for as long as none
+// was, and LINES of aligned-with-english.test.mjs says where a line that has left that record was
+// read. A printed card that says something else is a reason to change a line here.
+const PHOTOGRAPHER_TRANSLATED = {
   de: '4 - 5 Vögel: 3[point]; 6+ Vögel: 6[point]',
   lt: '4–5 paukščiai: 3[point]; 6+ paukščiai: 6[point]',
 }
 
-for (const [language, line] of Object.entries(PHOTOGRAPHER_ALIGNED)) {
+for (const [language, line] of Object.entries(PHOTOGRAPHER_TRANSLATED)) {
   test(`${language}: Photographer pays 3 points for 4 to 5 birds and 6 for 6+ birds, as the English card does`, () => {
     const card = load(`i18n/${language}.json`).bonuses[1023]
     assert.equal(card?.['English name'], 'Photographer')
