@@ -24,7 +24,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 486 plates: 450 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 23 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 6 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 262 credits name who the scan comes from.
+The pack holds 487 plates: 451 birds and 36 hummingbirds; 409 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 23 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 6 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 263 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -43,7 +43,9 @@ when it was fetched on 4 December, not that this was the only time anyone asked 
 That is the 402 records that are still of the first import's 403. Nineteen more are of files that
 were found later, by the bird's name ("The plates found by the bird's name", below): their file
 pages and renditions were fetched in the same way on 4 December 2026, one rendition on 5 December,
-each once, and their pictures were cut here on 5 December from those very files. One record, the
+each once, and their pictures were cut here on 5 December from those very files. One more file
+was found in the same way and its picture cut on 7 December ("More files found by the bird's name",
+below). One record, the
 American Bittern's (card 4), was of the first import and is now of another file, a wider scan of
 the same plate, fetched on 5 December ("The American Bittern's wider scan", below).
 
@@ -230,7 +232,7 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 417 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
+| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 418 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 18 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 27 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 18 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
@@ -734,6 +736,7 @@ masks:
 | Andean Condor (604) | the cut took the pale ruff and the pale wing feathers for paper, drawing and all, and left scan paper between the legs: the bird's own mask stands, so those parts show as the scan has them, and the rock fades where the plate's bottom line cut it | background removed, edges softened |
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
 | Great Egret (135) | a white egret on white paper: the cut kept its legs and the ground and lost the bird with the paper. The bird's own mask stands, so the egret shows as the scan has it, and of the painted ground a soft patch stays under its feet | background removed, edges softened |
+| Red-Crowned Crane (418) | a white crane on pale paper: the cut kept the head, the neck and the dark wing feathers and lost the white body, the cheek, the nape and both legs. It is cut again with a smaller `minArea`, which brings the legs and the claws back, and the bird's own mask stands inside thirteen boxes over the white that was lost, so that those parts show as the scan has them | recut, background removed |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
@@ -1005,11 +1008,13 @@ not rely on it: a card that shows a plate always shows the printed direction bes
 
 ## The plates found by the bird's name
 
-Nineteen records are of files of Wikimedia Commons that the survey did not pick: 16 plates of
+The first nineteen records of files of Wikimedia Commons that the survey did not pick are 16 plates of
 the pack and three that are held back from the start (the Many-Colored Fruit-Dove's, card 312,
 whose page states CC BY 2.0 beside its public-domain mark, the Common Crane's, card 500, whose
 file carries a copyright notice, and Pesquet's Parrot's, card 322, whose file was uploaded a
-second time: "The file histories were read", below). They are for birds that had no plate.
+second time: "The file histories were read", below). They are for birds that had no plate. This
+section is about those nineteen; the files that came after them are at its end ("More files found
+by the bird's name").
 
 **How they were found.** By the bird's name, on 4 and 5 December 2026: the page of the category that
 Wikimedia Commons keeps under the card's scientific name (`Category:<Genus species>`) and under
@@ -1064,6 +1069,22 @@ white or pale parts, or a pale perch.
 **What these records do not have.** `speciesCheck`, `plateFaces` and `printedFaces` are notes of
 the survey, and nobody made those readings for these plates. `grade` is the note made when the
 plate was found, in the survey's two words.
+
+### More files found by the bird's name
+
+<!-- more-by-name -->
+One more record is of a file of Wikimedia Commons that was found in the same way, on 4 December
+2026, on the pages of the categories under the card's scientific name, for a bird that had no plate.
+Its file page and rendition are in `fetched.tsv` as they were fetched on 4 December, each once, and
+the record quotes under `read.name` the words of the page that give the card's scientific name, as
+the nineteen do. The picture its record pins was cut on 7 December by `cut-plate.py`. None of these
+plain cuts could enter the pack as it was: one of the plates is in the pack edited after the cut
+("The edit", above), and none is held back.
+<!-- /more-by-name -->
+
+| plate | what became of it |
+|---|---|
+| Red-Crowned Crane (418) | in the pack, edited after the cut. The page names the Naturalis Biodiversity Center as where the sheet is from and asks that it is named as the source; the credit names it |
 
 ## The American Bittern's wider scan
 

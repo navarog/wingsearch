@@ -335,6 +335,9 @@ test('the plates of the first import are the files and the pictures the first im
 // named after an older name of the bird (Conurus monachus for the Monk Parakeet); the quote is of the
 // page's words for today's name.
 const foundByName = Object.keys(everything).filter(id => everything[id].source.name === COMMONS && !FIRST_IMPORT.includes(id))
+// The files found by the bird's name whose pictures were cut on 7 Dec 2026 (the others were cut on 5 Dec, and the
+// American Bittern's wider scan on 6 Dec): the test of the typed numbers holds the project notes to it.
+const CUT_ON_7_DECEMBER = ['418']
 const nameProblems = records => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
@@ -2389,6 +2392,12 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // held to the same rules and was cut a day later.
     const forBirdsWithoutAPlate = foundByName.filter(id => id !== LEFT_THE_FIRST_IMPORT.id)
     assert.equal(forBirdsWithoutAPlate.length, foundByName.length - 1, 'the plate that left the first import has no record of a file of Wikimedia Commons')
+    // The pictures of the first nineteen of them were cut on 5 Dec 2026. The files that came after them, for plates
+    // that enter the pack edited after the cut or are held back from the start, were cut on 7 Dec: no field of a
+    // record holds the day of its cut, so those are named above, and a file that is added later is added to that list
+    // or gets a day of its own in the sentence.
+    assert.deepEqual(difference(CUT_ON_7_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 7 December that is no file found by the bird\'s name')
+    const cutOn5December = difference(forBirdsWithoutAPlate, CUT_ON_7_DECEMBER)
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
     const fetchedLater = commonsFiles.filter(row => !row.log_time_utc.startsWith('2026-12-04T'))
@@ -2418,8 +2427,9 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + '\\((\\w+) files on 5 December: the Red Avadavat\'s rendition, and the file page and the rendition of the American Bittern\'s wider scan\\),'),
             [fetchedLater.length]],
         ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
-            + 'those of the (\\d+) files found later were cut on 5 December [^,]*, and the American Bittern\'s, from its wider scan, on 6 December\\)'),
-            [FIRST_IMPORT.length, forBirdsWithoutAPlate.length]],
+            + 'those of the first (\\d+) files found later were cut on 5 December [^,]*, the American Bittern\'s, from its wider scan, on 6 December, '
+            + 'and those of the files found after these (\\d+), (\\d+) in all, on 7 December\\)'),
+            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         ['why plates are held back', new RegExp('(\\d+) are held back: (\\d+) whose file was changed after the scan was made '
             + '\\(the page says so, in its file history or, for card (\\d+), in its "Other versions" field\\), '
