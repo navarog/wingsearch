@@ -843,7 +843,7 @@ for (let first = 0; first < BIRDS.length; first += MAPS_A_TEST) {
   const title = `the map on the site draws the coast and no other line, and leaves no seam between two areas (${which})`
   test(title, async ({ page, context, baseURL }) => {
     // 40 s for the first page and for the measure to begin, and 20 s a map. On 7 Dec 2026 a test of five took
-    // 22 to 39 s at the desktop's size and 27 to 42 s at the phone's, on a busy machine; in the workflow the one
+    // 21 to 39 s at the desktop's size and 24 to 42 s at the phone's, on a busy machine; in the workflow the one
     // test of all the maps took 0.8 to 1.3 times what it took on that machine.
     test.setTimeout(40_000 + birds.length * 20_000)
     await visitor(context, baseURL)
@@ -1357,9 +1357,10 @@ for (const [n, { id, name }] of WITH_PLATE.entries()) {
     const widths = isMobile ? WIDTHS.phone : WIDTHS.desktop
     // The plate's narrowest column is at 1200px, which a phone's widths do not have.
     const looks = isMobile ? [[1200, 800], ...widths] : widths
-    // 10 s for the one load, and a second a look, of which each width has two. On 7 Dec 2026 a bird took
-    // about 4 s on a busy machine; a load took 1.5 s there and a window made another size 0.1 s.
-    test.setTimeout(10_000 + looks.length * 2 * 1_000)
+    // 20 s for the one load and the credit's arrival, and a second a look, of which each width has two. On
+    // 7 Dec 2026 a bird took 3 to 5 s on a busy machine; a load took 1.5 s there and a window made another size
+    // 0.1 s. In the workflow the test of all the birds took 0.9 to 1.6 times what it took on that machine.
+    test.setTimeout(20_000 + looks.length * 2 * 1_000)
     expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
     const { sheet, without, arrives } = await plateWithLateCredit(page, context, baseURL)
     type Sheet = Awaited<ReturnType<typeof sheet>>
@@ -1416,9 +1417,10 @@ for (const [n, language] of OTHER_LANGUAGES.entries()) {
   const inside = 'the credit of a plate that the part follows is inside the room held for it, and nothing moves'
   test(`in another language, ${inside} (${language})`, async ({ page, context, baseURL, isMobile }) => {
     test.skip(!isMobile, 'a phone: the narrowest credit is on its narrowest screen')
-    // 10 s for the one load, and 2 s a bird. On 7 Dec 2026 a language took 9 to 10 s on a busy machine; a load
-    // took 1.5 s there and a page that goes on to the next bird half a second with what is waited for.
-    test.setTimeout(10_000 + WITH_PLATE.length * 2_000)
+    // 20 s for the one load and the credit's arrival, and 2 s a bird. On 7 Dec 2026 a language took 6 to 10 s on
+    // a busy machine; a load took 1.5 s there and a page that goes on to the next bird half a second with what is
+    // waited for. In the workflow the test of every language took 0.9 to 1.4 times what it took on that machine.
+    test.setTimeout(20_000 + WITH_PLATE.length * 2_000)
     // The tests of the widths are a test a bird, and would be none without a bird.
     expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
     const { sheet, withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)

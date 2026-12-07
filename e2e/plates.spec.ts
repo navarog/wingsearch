@@ -1220,8 +1220,8 @@ for (const language of WORDED) {
     async ({ page, context, baseURL, request, isMobile }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
       // 10 s for the language's one load and a second a look, which is a card in a column. On 7 Dec 2026
-      // a test took 5.5 to 6.8 s on a busy machine. The two tests it came from, which loaded a page for
-      // every look, took 220 s and 225 s there and 366 to 402 s in the workflow: about 12 s there, then.
+      // a test took 5.5 to 7.7 s on a busy machine. The two tests it came from, which loaded a page for
+      // every look, took 220 s and 225 s there and 366 to 402 s in the workflow: 9 to 14 s there, then.
       test.setTimeout(10_000 + LONGEST.length * COLUMNS.length * 1_000)
       const words = await wordsOf(request, language)
       await withPlates(context, baseURL, language)

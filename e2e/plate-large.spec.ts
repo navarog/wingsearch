@@ -823,7 +823,7 @@ test.describe('a window with two device pixels to a CSS pixel', () => {
     }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
       // 5 s for each language's one load and a second a look, which is a card in a column. On 7 Dec 2026 a test
-      // took 18 to 21 s on a busy machine, about 13 s of them the English pass (with six languages a test, 23 to
+      // took 18 to 22 s on a busy machine, about 13 s of them the English pass (with six languages a test, 23 to
       // 26 s). The two tests these came from loaded a page for every look and took 85 s each on that machine and
       // 156 to 168 s in the workflow, 1.8 to 2 times as long.
       test.setTimeout((1 + languages.length) * 5_000 + (ENLARGED.length + languages.length * 3) * COLUMNS.length * 1_000)
