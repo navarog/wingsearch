@@ -1,22 +1,10 @@
-import { Component, Input } from '@angular/core'
-import { phrase } from '../../phrase'
+import { DOCUMENT } from '@angular/common'
+import { Component, EventEmitter, Input, Output, inject } from '@angular/core'
+import { enterPressesOnce } from '../../held-enter'
 
 /**
- * What the page is closed with by "All cards". `DisplayComponent` then goes to the list; closed in
- * any other way, a card goes back to where it was opened from.
- */
-export const TO_THE_LIST = 'list'
-
-/**
- * What the way back reads on a card that was opened from a rules question. A row of the translation
- * sheets, like every text of the page it leads to (see "The rules question page" in CLAUDE.md):
- * English, and marked so, until a language has it.
- */
-export const BACK_TO_THE_QUESTION = phrase('Back to the question')
-
-/**
- * The bar that stays at the top of a card's page: the way back, the card's name once the page's own
- * heading has left the screen, and Close.
+ * The bar that stays at the top of a card's page: the card's name once the page's own heading has
+ * left the screen, and at its right end the cross that leaves the card.
  */
 @Component({
   standalone: false,
@@ -25,8 +13,7 @@ export const BACK_TO_THE_QUESTION = phrase('Back to the question')
   styleUrls: ['./card-page-bar.component.scss']
 })
 export class CardPageBarComponent {
-  readonly toTheList = TO_THE_LIST
-  readonly backToTheQuestion = BACK_TO_THE_QUESTION
+  private document = inject(DOCUMENT)
 
   @Input()
   name: string
@@ -44,20 +31,18 @@ export class CardPageBarComponent {
   named = false
 
   /**
-   * Whether the card was opened from a rules question. The way back then leads to the question, as
-   * Close does, and says so; from any other card it leads to the list.
+   * The cross was pressed, with the press itself. The bar closes nothing: the page it is the bar of
+   * leaves the card, for where the visitor came from (the list, a rules question, the daily puzzle,
+   * another card), where Escape, a click beside the sheet and the browser's Back lead as well.
    */
-  @Input()
-  fromQuestion = false
+  @Output()
+  readonly left = new EventEmitter<MouseEvent>()
 
   /**
-   * For a card that was opened from a place with a name of its own, the daily puzzle: what the way
-   * back reads, in the language in use. It then leads back there, as Close does.
+   * A key on the cross. An Enter that pressed the cross presses nothing else while it is held, or a
+   * held Enter would go a step at every repeat: see `enterPressesOnce()`.
    */
-  @Input()
-  wayBack?: () => string
-
-  /** Whether the words of that way back are English inside another language, which they then say. */
-  @Input()
-  wayBackEnglish?: () => boolean
+  onKey(key: KeyboardEvent) {
+    enterPressesOnce(key, this.document.defaultView)
+  }
 }

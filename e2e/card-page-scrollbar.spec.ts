@@ -101,6 +101,15 @@ test('a page reached from a bonus card\'s dialog has one scrollbar too, and the 
   expect(open.list, 'the window is whole').toBe(open.window)
   expect(open.held).toBe(`${before.list}px`)
 
+  // Escape is a step back to the bonus card's dialog, which the page was reached from; the list is
+  // let go of with the page, and held by that dialog as by any dialog. One more Escape is the list.
+  await page.keyboard.press('Escape')
+  await expectPath(page, 'card/1000')
+  // The page closes and the dialog opens: for a moment both are there.
+  await expect(page.locator('.card-page')).toHaveCount(0)
+  await expect(page.getByRole('dialog')).toHaveCount(1)
+  await expect(page.getByRole('dialog')).toHaveAccessibleName('Anatomist')
+  await expect.poll(async () => (await measure(page)).held, 'the width the list is held at, with the bonus card\'s dialog back').toBe('')
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
   const after = await measure(page)

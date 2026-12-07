@@ -1,0 +1,10 @@
+<!-- For the eye: the card's name and one line of words, faded in once the sheet has been empty for
+     half a second (the delay of the stylesheet's animation, set here so that it has one home; the
+     animation begins when the component says the half second counts). Each of the two says that it
+     is English where it is English inside another language. -->
+<p class="sign" aria-hidden="true" [style.animation-delay.ms]="after" (animationstart)="say()">
+  <span class="sign-name" [appEnglish]="english">{{name}}</span>
+  <span class="sign-line" [appEnglish]="loadingInEnglish">{{loading}}</span>
+</p>
+<!-- For a screen reader: there from the start, and given its words when the sign begins to show. -->
+<p class="visually-hidden" role="status" [appEnglish]="toldInEnglish()">{{told()}}</p>

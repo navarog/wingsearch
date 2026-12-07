@@ -5097,7 +5097,7 @@
       "Name": "Fotograf",
       "Condition": "V\u00f6gel mit Farben / Mustern im Namen",
       "Explanatory text": "Farben: Amethyst, Azur, Blau, Braun, Gelb, Gold, Grau, Gr\u00fcn, Indigo, Koralle, Kupfer, Lazuli, Mandarin, Purpur, Rosa, Rose, Rost, Rot, Rubin, Scharlach, Schiefer, Schwarz, Silber, Smaragd, T\u00fcrkis, Veilchen, Wei\u00df, Zimt, Zitrone<br>Muster: Brille, Bunt, Flecken, Maske, Regenbogen, Streifen",
-      "VP": "4 - 5 V\u00f6gel: 4[point]; 6+ V\u00f6gel: 7[point]",
+      "VP": "4 - 5 V\u00f6gel: 3[point]; 6+ V\u00f6gel: 6[point]",
       "Note": "Durch sprachliche Unterschiede bei den Trivialnamen \u00e4ndert sich die Prozentzahl und damit auch die Punktewertung einzelner Bonuskarten deutlich, sodass wir empfehlen, bei bestimmten Vogelkarten-Kombinationen aus Grundspiel und/oder Erweiterungen, einzelne Bonuskarten zu entfernen. Ansonsten bleibt die Punktewertung der Bonuskarten gleich. Eine \u00dcbersicht findet ihr in der Tabelle.<br><table><th>Vogelkarten-Kombination</th><th>Zu entfernende Bonuskarten</th><tr><td>Grundspiel, Ozeanien</td><td>Biologe, Morphologe</td></tr><tr><td>Grundspiel, Europa, Ozeanien</td><td>Geograf</td></tr><tr><td>Europa, Ozeanien</td><td>Biologe, Geograf</td></tr><tr><td>Grundspiel, Asien, Europa</td><td>Geograf, Morphologe</td></tr><tr><td>Grundspiel, Asien, Ozeanien</td><td>Biologe, Geograf</td></tr><tr><td>Grundspiel, Asien, Europa, Ozeanien</td><td>Biologe, Geograf</td></tr><tr><td>Asien, Europa</td><td>Biologe, Geograf, Morphologe</td></tr><tr><td>Asien, Ozeanien</td><td>Biologe, Fotograf, Geograf, Morphologe</td></tr><tr><td>Asien, Europa, Ozeanien</td><td>Biologe, Geograf</td></tr></table>"
     },
     "1024": {
@@ -6092,9 +6092,6 @@
     "Open the card of {bird}": {
       "Translated": null
     },
-    "Back to {name}": {
-      "Translated": null
-    },
     "The bird": {
       "Translated": null
     },
@@ -6462,9 +6459,6 @@
       "Translated": "Gez\u00e4hlt werden auch die Art der Seite, die du \u00f6ffnest, und jede begonnene und beendete {name}-Partie."
     },
     "Every game is counted without cookies at its start and its end, with the puzzle's number alone.": {
-      "Translated": null
-    },
-    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
       "Translated": null
     },
     "Edited for Wingsearch: {what}": {
@@ -6996,6 +6990,12 @@
       "Translated": null
     },
     "Birds of Canada": {
+      "Translated": null
+    },
+    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
+      "Translated": null
+    },
+    "Loading\u2026": {
       "Translated": null
     }
   },

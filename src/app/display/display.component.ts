@@ -7,13 +7,13 @@ import {
 import { isRulingsUrl, selectCard, State } from '../store/router'
 import { Observable } from 'rxjs'
 import { filter } from 'rxjs/operators'
-import { MatDialog } from '@angular/material/dialog'
+import { MatDialog, MatDialogRef } from '@angular/material/dialog'
 import { scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
-import { cardPageDialog, holdWidthBehind, releaseWidthBehind } from '../bird-card/card-page-dialog'
-import { TO_THE_LIST } from '../bird-card/card-page-bar/card-page-bar.component'
+import { cardPageDialog, holdWidthBehind, releaseWidthBehind, wishesToLeave } from '../bird-card/card-page-dialog'
 import { BonusCardDetailComponent } from '../bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { AnalyticsService } from '../analytics.service'
+import { WayBackService } from '../way-back.service'
 import { ActivatedRoute, NavigationEnd, Router } from '@angular/router'
 import { Title } from '@angular/platform-browser'
 import { TranslatePipe } from '../translate.pipe'
@@ -37,6 +37,7 @@ export class DisplayComponent implements OnInit {
   private title = inject(Title)
   private translate = inject(TranslatePipe)
   private destroyRef = inject(DestroyRef)
+  private wayBack = inject(WayBackService)
 
   cards$: Observable<(BirdCard | BonusCard | RulingCard)[]>
   selectedCard$: Observable<BirdCard | BonusCard>
@@ -64,11 +65,6 @@ export class DisplayComponent implements OnInit {
   // The first card the app showed: on a card page, the one whose title the HTML was served with.
   private landingCardId: number | undefined
 
-  // The page a card was opened from, which is where closing its dialog goes back to: the list, or
-  // the rules question page whose results linked to the card. It is the router's address, which
-  // holds no question; RulingFinderLinkComponent puts the question the reader left back.
-  private returnUrl = '/'
-
   constructor() {
     this.cards$ = this.store.select(({ app }) => app.displayedCards)
     this.scrollDisabled$ = this.store.select(({ app }) => app.scrollDisabled)
@@ -91,7 +87,6 @@ export class DisplayComponent implements OnInit {
       const onCard = url.startsWith('/card/')
       if ('scrollRestoration' in history)
         history.scrollRestoration = onCard || isRulingsUrl(url) ? 'manual' : 'auto'
-      if (!onCard) this.returnUrl = url
     })
   }
 
@@ -140,12 +135,15 @@ export class DisplayComponent implements OnInit {
     if (leftLandingCard && this.title.getTitle() !== HOME_TITLE) this.title.setTitle(HOME_TITLE)
   }
 
-  // A card's dialog was closed. By the person, the address still names the card, and closing is
-  // leaving it. By `closeAll()` above, the address has already moved off the card (Back), and going
-  // anywhere from here would undo that: Back to a rules question used to end on the list, and Back
-  // to the daily puzzle that linked to the card would.
-  private leaveCard() {
-    if (this.selectedCardType !== null) this.router.navigateByUrl(this.returnUrl)
+  // A card is open exactly while the address names it, and only the address closes it: `closeAll()`
+  // above, when the address has left the card, as on Back. So a card's dialog does not close itself
+  // (`disableClose`). What the visitor closes a card with asks to leave it instead: Escape and a
+  // click on the backdrop here, the card's own cross and a click beside a page's sheet in the
+  // card's component. Leaving is a step back to where the card was opened from (WayBackService),
+  // and the address that step ends at closes the card, or shows the card before it in the dialog
+  // that is open.
+  private leftByTheVisitor(card: MatDialogRef<unknown>) {
+    wishesToLeave(card).subscribe(event => this.wayBack.leave(event))
   }
 
   isBirdCard(card: BirdCard | BonusCard | RulingCard): card is BirdCard {
@@ -184,19 +182,12 @@ export class DisplayComponent implements OnInit {
   private openPage(card: BirdCard, id: string) {
     const pages = [this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID]
     this.holdListWidth()
-    // The page is told whether it was opened from a rules question: the way back in its bar then
-    // reads "Back to the question" and closes the page as Close does.
-    const page = this.dialog.open(BirdCardDetailComponent, cardPageDialog(id, { card, fromQuestion: isRulingsUrl(this.returnUrl) }))
-    page.afterClosed().subscribe(how => {
+    // The list's page does not close itself (`leftByTheVisitor`): the address closes it.
+    const page = this.dialog.open(BirdCardDetailComponent, { ...cardPageDialog(id, { card }), disableClose: true })
+    this.leftByTheVisitor(page)
+    page.afterClosed().subscribe(() => {
       if (pages.every(other => other === id || !this.dialog.getDialogById(other)))
         this.releaseListWidth()
-      if (![...pages, this.BONUS_DIALOG_ID].every(other => other === id || !this.dialog.getDialogById(other)))
-        return
-      // "All cards" in the page's bar leads to the list, as it says. Closed in any other way, the card
-      // goes back to where it was opened from. On a card that was opened from a rules question the
-      // bar has no "All cards": its way back names the question and closes the page the other way.
-      if (how === TO_THE_LIST) this.router.navigateByUrl('/')
-      else this.leaveCard()
     })
   }
 
@@ -218,21 +209,18 @@ export class DisplayComponent implements OnInit {
   }
 
   openBonusDialog(card: BonusCard) {
-    this.dialog.open(BonusCardDetailComponent, {
+    this.leftByTheVisitor(this.dialog.open(BonusCardDetailComponent, {
       data: { card },
       panelClass: 'card-detail-panel',
       closeOnNavigation: false,
+      disableClose: true,
       height: '100vh',
       width: '80vw',
       maxWidth: '80vw',
       id: this.BONUS_DIALOG_ID,
       autoFocus: 'dialog',
       ariaLabelledBy: 'bonus-dialog-title',
-    }).afterClosed().subscribe(() => {
-      if (!this.dialog.getDialogById(this.BIRD_DIALOG_ID)
-          && !this.dialog.getDialogById(this.HUMMINGBIRD_DIALOG_ID))
-        this.leaveCard()
-    })
+    }))
   }
 
   onScroll() {

@@ -199,20 +199,25 @@ describe('RulingFinderLinkComponent', () => {
     expect(opened[2].config.data.place).toEqual({ question: 'pink power', top: 0, link: -1, expanded: [] })
   })
 
-  // A card closed by its button goes to the page it was opened from by an address the router writes:
-  // `/rulings`, without the question. The question the reader left goes back into that entry.
-  it('puts the question back, in the address too, when a card is closed by its button', () => {
+  // A card is left by a step back, by its cross and by Escape as by the browser's Back, and a card
+  // that was reached from another card by one more. The entry they end at is the one the reader
+  // left, with its question in it: no entry is added for the way back, and the one write is the
+  // question put back over what the router wrote on that entry when it arrived.
+  it('finds the question and the reader\'s place after two cards, each left by a step back, and adds no entry', () => {
     start('/rulings', PINK)
     const place: RulingFinderPlace = { question: 'pink power', top: 240, link: 3, expanded: [461] }
     opened[0].componentInstance.place.and.returnValue(place)
     go('/card/182')
     go('/card/1000')
-    go('/rulings')
+    back()
+    expect(opened.length).withContext('the card before is no question').toBe(1)
+    back()
 
     expect(opened.length).toBe(2)
     expect(opened[1].config.data).toEqual({ question: 'pink power', place })
-    expect(bar.entries).toEqual([PINK, '', '', PINK])
-    expect(bar.writes).withContext('written once, in place of the entry the router made').toEqual([['replace', PINK]])
+    expect(bar.entries).toEqual([PINK, '', ''])
+    expect(bar.index).toBe(0)
+    expect(bar.writes).toEqual([['replace', PINK]])
   })
 
   it('opens with an empty box from the list, whatever was asked before a card', () => {
@@ -228,12 +233,14 @@ describe('RulingFinderLinkComponent', () => {
   it('starts at the top for another question', () => {
     start('/rulings', BROWN)
     go('/card/182')
-    // The card is closed by its button, and the question is changed there.
+    // From the card to the list, to the page anew, and another question is asked there.
+    go('/')
     go('/rulings')
     address.ask('pink power')
     opened[1].componentInstance.place.and.returnValue({ question: 'pink power', top: 240, link: 3, expanded: [] })
     go('/card/1000')
-    expect(bar.entries).toEqual([BROWN, '', PINK, ''])
+    expect(bar.entries).toEqual([BROWN, '', '', PINK, ''])
+    back()
     back()
     back()
     back()
