@@ -270,6 +270,34 @@ for (const [how, answer] of [
   })
 }
 
+test('a rulings file with a tag that is opened and not closed: its ruling is shown in English, and the page holds no such tag', async ({
+  page, context, baseURL, guard,
+}) => {
+  // A rulings file is data, and the builder, which refuses such a line, is not the only thing that
+  // can write one. The tag holds no `>`; the picture the page draws in the place of the symbol
+  // after it would bring one, and the page would then hold the tag and run what it says.
+  const pictured = OWN.find(ruling => /\[[a-z-]+\]/.test(ruling.text) && ruling.text !== OWN[0].text)
+  expect(pictured, 'a ruling of the bird that names a symbol').toBeDefined()
+  const [symbol] = pictured.text.match(/\[[a-z-]+\]/)
+  const file = JSON.parse(MADE_UP.rulings)
+  file.rulings[pictured.text] = { t: `Zzz <img src=not-closed onerror=window.ranFromARuling=1 ${symbol}`, m: true }
+  await madeUpVisitor(context, baseURL, route => route.fulfill({ contentType: 'application/json', body: JSON.stringify(file) }))
+
+  const { texts } = await PLACES['a bird\'s page'](page, 'de')
+  // The file was read: the ruling it has a translation of that fits is shown in the language.
+  await expect(texts.filter({ hasText: TRANSLATED.own })).toHaveCount(1)
+  const shown = await read(texts)
+  expect(shown.filter(one => one.text.includes('Zzz')).map(one => one.text).sort()).toEqual([TRANSLATED.own, TRANSLATED.shared].sort())
+  // Every other ruling, the one with the tag among them, is its English text and says so.
+  expect(shown.filter(one => !KNOWN.has(one.text) && one.says !== 'en ltr').map(one => one.text)).toEqual([])
+  expect(shown.filter(one => !KNOWN.has(one.text)).length).toBe(OWN.length + SHARED.length - 2)
+  // Nothing of the tag is on the page, nothing was asked for in its name and nothing ran.
+  await expect(texts.locator('img:not(.icon-image), [onerror]')).toHaveCount(0)
+  expect(await dialog(page).evaluate(element => element.innerHTML.includes('not-closed'))).toBe(false)
+  expect(guard.requests.filter(url => url.includes('not-closed'))).toEqual([])
+  expect(await page.evaluate(() => 'ranFromARuling' in window)).toBe(false)
+})
+
 test('the build: a language asks for a rulings file exactly when its language file says it has one', async ({
   page, context, baseURL, guard,
 }) => {

@@ -18,8 +18,8 @@
 // the site asks for a rulings file only in a language that has it (src/app/ruling-texts.service.ts).
 //
 // What is not built: an `orphan`, a machine's line of a text that stays English, and a translation
-// with markup or a symbol that its English text does not have. The last is a problem, and the
-// builder's command fails on it.
+// that holds markup or a symbol that its English text does not have (`unfit`, below). The last is a
+// problem, and the builder's command fails on it.
 
 /** The parameter of a built language file that says the language has a rulings file. */
 export const HAS_RULINGS = 'Translated rulings'
@@ -29,6 +29,33 @@ const PARTS = { ruling: 'rulings', 'ruling.general': 'rulings', 'ruling.heading'
 
 const TAG = /<[^>]*>/g
 const SYMBOL = /\[[^\]\s]+\]/g
+
+/**
+ * Why a translation may not stand in the place of its English text, or nothing.
+ *
+ * A ruling is drawn as the markup it holds, and a link in it is followed. A translation may have the
+ * tags of its English text and no other, or a line of the memory could put markup of its own on the
+ * page. A `<` that is no part of such a tag is refused as well: a tag that is opened and not closed
+ * is closed by what the page writes after it, which is the picture of the next symbol, and is then
+ * markup like any other. A `>` alone opens nothing and is a translation's to use (">65 cm"); a
+ * less-than sign is written `&lt;`. The same holds for a symbol (`[forest]`): the page draws whatever
+ * name stands in the brackets, and a name that is no symbol is a broken picture.
+ *
+ * The site looks again by the same rule when the file arrives (`fits` in
+ * src/app/ruling-texts.service.ts), because the file is data. The two are held to one list of
+ * examples, src/app/ruling-texts.fixture.json.
+ */
+export const unfit = (english, translation) => {
+  const foreign = pattern => {
+    const allowed = new Set(english.match(pattern) ?? [])
+    return (translation.match(pattern) ?? []).filter(found => !allowed.has(found))
+  }
+  if (foreign(TAG).length) return `the translation has markup its English text does not have: ${foreign(TAG).join(' ')}`
+  if (translation.replace(TAG, '').includes('<'))
+    return 'the translation has a `<` that is no part of a tag of its English text (a tag that is not closed, or a less-than sign, which is written `&lt;`)'
+  if (foreign(SYMBOL).length) return `the translation has a symbol its English text does not have: ${foreign(SYMBOL).join(' ')}`
+  return ''
+}
 
 /**
  * A rulings memory as the file. `stays` are the texts that stay English (staysEnglish in build.mjs).
@@ -46,24 +73,13 @@ export const buildRulings = (memory, stays = new Set()) => {
       problems.push(`${say}: not a kind of line a rulings memory has`)
       continue
     }
-    // A ruling is drawn as the markup it holds, and a link in it is followed. A translation may have
-    // the tags of its English text and no other, or a line of the memory could put markup of its own
-    // on the page. The same holds for a symbol (`[forest]`): the page draws whatever name stands in
-    // the brackets, and a name that is no symbol is a broken picture.
-    const foreign = pattern => {
-      const allowed = new Set(line.en.match(pattern) ?? [])
-      return (line.t.match(pattern) ?? []).filter(found => !allowed.has(found))
-    }
     if (typeof line.t !== 'string' || !line.t.trim()) {
       problems.push(`${say}: the line has no translation`)
       continue
     }
-    if (foreign(TAG).length) {
-      problems.push(`${say}: the translation has markup its English text does not have: ${foreign(TAG).join(' ')}`)
-      continue
-    }
-    if (foreign(SYMBOL).length) {
-      problems.push(`${say}: the translation has a symbol its English text does not have: ${foreign(SYMBOL).join(' ')}`)
+    const why = unfit(line.en, line.t)
+    if (why) {
+      problems.push(`${say}: ${why}`)
       continue
     }
     const built = { t: line.t, ...(line.from === 'machine' ? { m: true } : line.from === 'community' ? { c: line.by ?? '' } : {}) }

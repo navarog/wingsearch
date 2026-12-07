@@ -25,19 +25,35 @@ type Part = keyof RulingsFile
 type Texts = { [part in Part]: ReadonlyMap<string, TranslatedRuling> }
 
 const TAG = /<[^>]*>/g
+const SYMBOL = /\[[^\]\s]+\]/g
 
 /**
- * The rows of a part that the page can show. A ruling is drawn as the markup it holds, so a
- * translation may have the tags of its English text and no other. The builder refuses such a line;
- * the page looks again, because the file is data.
+ * Whether a translation may be shown in the place of its English text.
+ *
+ * A ruling is drawn as the markup it holds, so a translation may have the tags of its English text
+ * and no other. Nor may it hold a `<` that is no part of such a tag: a tag that is opened and not
+ * closed is closed by what is written after it, which is the picture of the next symbol, and is then
+ * markup like any other. A `>` alone opens nothing (">65 cm"). And it may name the symbols of its
+ * English text and no other: a name that is no symbol is a broken picture.
+ *
+ * It is the builder's rule (`unfit` in scripts/i18n/rulings.mjs), and the two are held to one list of
+ * examples, ruling-texts.fixture.json.
+ */
+export const fits = (english: string, translation: string): boolean => {
+  const itsOwn = (pattern: RegExp) => {
+    const allowed = new Set(english.match(pattern) ?? [])
+    return (translation.match(pattern) ?? []).every(found => allowed.has(found))
+  }
+  return itsOwn(TAG) && !translation.replace(TAG, '').includes('<') && itsOwn(SYMBOL)
+}
+
+/**
+ * The rows of a part that the page can show. The builder refuses a line that does not fit its
+ * English text; the page looks again, because the file is data.
  */
 const rows = (part: unknown): ReadonlyMap<string, TranslatedRuling> =>
-  new Map(Object.entries(part && typeof part === 'object' ? part as RulingsFile[Part] : {}).filter(([english, row]) => {
-    if (typeof row?.t !== 'string' || !row.t)
-      return false
-    const allowed = new Set(english.match(TAG) ?? [])
-    return (row.t.match(TAG) ?? []).every(tag => allowed.has(tag))
-  }))
+  new Map(Object.entries(part && typeof part === 'object' ? part as RulingsFile[Part] : {})
+    .filter(([english, row]) => typeof row?.t === 'string' && !!row.t && fits(english, row.t)))
 
 /**
  * The rulings in the language the site is shown in.

@@ -159,7 +159,9 @@ that the file is asked for when a ruling is first asked for and once,
 a ruling without a translation,
 a heading the list joined from two,
 a file that cannot be fetched and is asked for again later,
-a translation with markup its English text does not have,
+a translation with markup or a symbol its English text does not have,
+one with a tag that is opened and not closed,
+every example of the list that the builder is held to as well (`ruling-texts.fixture.json`),
 and the list's panel drawn before the file is there and drawn again when it is.
 `src/app/ruling-note/ruling-note.component.spec.ts` holds the note beside a ruling (see "The note beside a ruling"):
 what it says of a ruling by its record and by its source,
@@ -279,7 +281,12 @@ an orphan,
 a text that stays English,
 a machine's line never where a printed text or a text by people stands,
 and a printed text given to the cards it was typed in for.
-And it holds a rulings memory to the file it is built into (by the English text, with who made each translation, no markup and no symbol but its English text's),
+And it holds a rulings memory to the file it is built into (by the English text,
+with who made each translation,
+no markup and no symbol but its English text's,
+and no `<` that opens a tag and does not close it),
+the builder to the list of examples the site's own look at a translation is held to (`src/app/ruling-texts.fixture.json`),
+every English ruling to fitting that rule as its own translation,
 the rulings files to the rulings memories,
 the four templates that draw a ruling to asking for its text in the visitor's language,
 and the English rulings to a hash,
@@ -934,6 +941,8 @@ where the server has no such file and where the file is no rulings file;
 and,
 on the build as it is,
 that a language asks for a rulings file exactly when its language file says that it has one,
+a rulings file with a tag that is opened and not closed,
+whose ruling stays English with nothing of the tag on the page;
 which today is no language.
 `e2e/daily-languages.spec.ts` plays the daily puzzle in German:
 every sentence of the board,
@@ -2676,11 +2685,21 @@ No language has one yet, so the folder is not there, and every ruling is shown i
   and takes out again when it does not.
   The site asks for the rulings file of no other language, so in today's eleven no visit makes a request it did not make before.
 - **A ruling is drawn as the markup it holds, and a link in it is followed** (`applink`, which `ApplinkDirective` also follows to another site).
-  So the builder refuses a translation with a tag or a symbol (`[forest]`) that its English text does not have,
-  and fails;
-  `RulingTexts` looks at the tags again when the file arrives,
-  because the file is data,
-  and shows such a ruling in English.
+  The element is drawn with `| safe`,
+  and the site has no Content-Security-Policy,
+  so what a translation may hold is a rule:
+  the tags and the symbols (`[forest]`) of its English text and no other,
+  and no `<` that is no part of such a tag.
+  A tag that is opened and not closed holds nothing that a search for tags finds,
+  and the picture the page writes in the place of the next symbol closes it:
+  a rule that looks for whole tags only builds and shows such a translation,
+  and the page then runs what its tag says.
+  A `>` alone opens nothing and is a translation's to use (`>65 cm`); a less-than sign is written `&lt;`.
+  The builder refuses a line that breaks the rule, and fails; `RulingTexts` looks again by the same rule when the file arrives, because the file is data, and shows such a ruling in English.
+  The rule is written twice (`unfit` in `scripts/i18n/rulings.mjs`, `fits` in `ruling-texts.service.ts`),
+  and `src/app/ruling-texts.fixture.json` is one list of examples for both:
+  the data test holds the builder to every line of it and the Karma spec the site.
+  **A new way for a translation to bring markup goes into that list first.**
 - **What is not there yet**:
   nothing on the page says that a ruling's translation is a machine's (the note beside a ruling has a place for one more sentence, see "The note beside a ruling"),
   the rules question page searches the English texts whatever language a result is shown in,

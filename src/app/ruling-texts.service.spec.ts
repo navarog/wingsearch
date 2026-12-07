@@ -6,7 +6,8 @@ import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { IconizePipe } from './iconize.pipe'
 import { RulingCardComponent } from './ruling-card/ruling-card.component'
 import { RulingSourcePipe } from './ruling-source.pipe'
-import { RETRY_AFTER, RulingTexts, RulingsFile } from './ruling-texts.service'
+import Fixture from './ruling-texts.fixture.json'
+import { RETRY_AFTER, RulingTexts, RulingsFile, fits } from './ruling-texts.service'
 import { SafePipe } from './safe.pipe'
 import { BirdCard, RulingCard } from './store/app.interfaces'
 import { initialState } from './store/app.reducer'
@@ -26,6 +27,9 @@ const FILE = (language: string) => `assets/data/rulings/${language}.json`
 const corpus: RulingCard[] = rulingCorpus(initialState.birdCards, initialState.bonusCards).rulingCards
 // Two general rulings with a heading each, and a third that the made-up language has no line for.
 const [first, second, third] = corpus.filter(ruling => ruling.name && !ruling.name.includes(' / '))
+// A ruling whose text names a symbol, which the page draws as a picture, and the symbol.
+const pictured = corpus.find(ruling => /\[[a-z-]+\]/.test(ruling.text) && ![first, second, third].includes(ruling))
+const [symbol] = pictured?.text.match(/\[[a-z-]+\]/) ?? []
 const translated = (texts: { [english: string]: string }) =>
   Object.fromEntries(Object.entries(texts).map(([english, t]) => [english, { t, m: true as const }]))
 // Made when a spec asks for it: a card data without such rulings is then said by the first spec,
@@ -203,6 +207,65 @@ describe('RulingTexts', () => {
     expect(texts.inEnglish(third.text)).toBe(true)
   })
 
+  it('takes a translation by the builder\'s rule: every example of the list the two share', () => {
+    const { english, translations } = Fixture
+    expect(translations.filter(one => one.fits).length).toBeGreaterThan(2)
+    expect(translations.filter(one => !one.fits).length).toBeGreaterThan(2)
+    for (const one of translations)
+      expect(fits(english, one.text)).withContext(one.what).toBe(one.fits)
+    // And through the file, as the page is given it: what does not fit is shown in English.
+    start(site('zz', true))
+    translations.forEach((one, at) => {
+      store.setState(site(`z${at}`, true))
+      texts.text(english)
+      const row = translated({ [english]: one.text })
+      http.expectOne(FILE(`z${at}`)).flush({ rulings: row, headings: row })
+      expect(texts.text(english)).withContext(one.what).toBe(one.fits ? one.text : english)
+      expect(texts.inEnglish(english)).withContext(one.what).toBe(!one.fits)
+      expect(texts.heading(english)).withContext(`${one.what}, as a heading`).toBe(one.fits ? one.text : english)
+    })
+  })
+
+  it('shows no translation with a tag that is not closed, or with a `<` that opens none', () => {
+    expect(symbol).toBeDefined()
+    start(site('zz', true))
+    texts.text(first.text)
+    http.expectOne(FILE('zz')).flush({
+      rulings: translated({
+        // The picture of the symbol would close the tag, and the page would then hold it.
+        [pictured.text]: `Zzz <img src=x onerror=alert(1) ${symbol}`,
+        [first.text]: 'Zzz 3 < 5',
+        [second.text]: 'Zzz >65 cm',
+      }),
+      headings: translated({ [first.name]: 'Zzz <b', [second.name]: 'Zzz > Kopf' }),
+    })
+
+    expect(texts.text(pictured.text)).toBe(pictured.text)
+    expect(texts.inEnglish(pictured.text)).toBe(true)
+    expect(texts.text(first.text)).toBe(first.text)
+    expect(texts.heading(first.name)).toBe(first.name)
+    expect(texts.headingInEnglish(first.name)).toBe(true)
+    // A `>` alone opens nothing, and is a translation's to use.
+    expect(texts.text(second.text)).toBe('Zzz >65 cm')
+    expect(texts.heading(second.name)).toBe('Zzz > Kopf')
+  })
+
+  it('shows no translation with a symbol its English text does not have', () => {
+    expect(symbol).toBeDefined()
+    start(site('zz', true))
+    texts.text(first.text)
+    http.expectOne(FILE('zz')).flush({
+      rulings: translated({ [first.text]: 'Zzz [kein-symbol]', [pictured.text]: `Zzz ${symbol} und ${symbol}` }),
+      headings: translated({ [first.name]: 'Zzz [kein-symbol]' }),
+    })
+
+    expect(texts.text(first.text)).toBe(first.text)
+    expect(texts.inEnglish(first.text)).toBe(true)
+    expect(texts.heading(first.name)).toBe(first.name)
+    // The symbols of the English text are a translation's to use.
+    expect(texts.text(pictured.text)).toBe(`Zzz ${symbol} und ${symbol}`)
+  })
+
   it('takes a file that is not a rulings file as one without translations', () => {
     // What a reader of the file throws is handed on in a later task, which the clock makes this spec's own.
     jasmine.clock().install()
@@ -271,6 +334,21 @@ describe('RulingTexts', () => {
       expect(text().innerHTML).not.toContain('Zzz')
       expect(marked(text())).toBe(true)
       expect(marked(heading())).toBe(true)
+    })
+
+    it('draws a ruling whose translation opens a tag and does not close it in English, with no picture but its symbols\'', () => {
+      const { fixture, text } = panel(site('zz', true), pictured)
+      fixture.detectChanges()
+      const notClosed = `Zzz <img src=x-not-closed onerror=alert(1) ${symbol}`
+      http.expectOne(FILE('zz')).flush({ rulings: translated({ [pictured.text]: notClosed }), headings: {} })
+      fixture.detectChanges()
+
+      expect(text().textContent).not.toContain('Zzz')
+      expect(marked(text())).toBe(true)
+      // The symbols are drawn, as pictures of the site's own, and no other picture is.
+      const pictures = [...text().querySelectorAll('img')]
+      expect(pictures.length).toBe(pictured.text.match(/\[[a-z-]+\]/g).length)
+      expect(pictures.filter(img => !img.getAttribute('src').startsWith('assets/icons/png/') || img.hasAttribute('onerror'))).toEqual([])
     })
 
     it('goes on in English, marked, when the file cannot be fetched', () => {

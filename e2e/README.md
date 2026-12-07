@@ -1725,6 +1725,12 @@ without a connection,
 where the server has no such file and where the file is no rulings file,
 the rulings are English and marked,
 with their notes beside them and no error.
+One is a rulings file that the builder would have refused, written by the test: a translation that opens a tag before a symbol and does not close it.
+The picture the page draws for the symbol would close the tag,
+so the test requires that ruling in English and marked,
+no picture in a ruling but a symbol's,
+nothing of the tag in the page,
+no request in its name and nothing run.
 The last is about the build as it is: a language asks for a rulings file exactly when its language file says that it has one.
 It reads that from the build's language files, opens German and English in the four places and every other language on a bird's page, and lists the rulings files asked for, which today are none.
 

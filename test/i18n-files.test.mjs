@@ -32,7 +32,7 @@ import { crc32 } from 'node:zlib'
 import { asTitle, build, dump, run as runBuild, staysEnglish } from '../scripts/i18n/build.mjs'
 import { imported, importWorkbook, run as runImport } from '../scripts/i18n/import.mjs'
 import { FIELD_ORDER, Memory, byCodePoints, fromWorkbook, ordered } from '../scripts/i18n/memory.mjs'
-import { HAS_RULINGS, buildRulings } from '../scripts/i18n/rulings.mjs'
+import { HAS_RULINGS, buildRulings, unfit } from '../scripts/i18n/rulings.mjs'
 import { FLAGS, memoryCodes, places, readSite, workbookCodes } from '../scripts/i18n/site.mjs'
 import { readWorkbook, sheetParts, table, unzip } from '../scripts/i18n/workbook.mjs'
 
@@ -718,6 +718,23 @@ test('the builder writes a language\'s rulings file, and the language file says 
     assert.deepEqual(builds({ check: true }).differs.map(name => name.replace(/ \(.*/, '')).sort(),
       ['zz.json', 'rulings/zz.json'].map(name => path.relative(root, path.join(out, name))).sort())
     assert.equal(builds().rulings, 0)
+  // A tag that is opened and not closed holds no tag to find. The page writes a picture in the place
+  // of the symbol after it, and that picture's own markup closes the tag: the page then holds it.
+  const notClosed = /the translation has a `<` that is no part of a tag of its English text/
+  await t.test('a tag that is not closed, before a symbol', () => refused({ t: `Zzz <img src=x onerror=alert(1) ${symbol}` }, notClosed))
+  await t.test('a tag that is not closed, at the text\'s end', () => refused({ t: `Zzz ${symbol} <img src=x onerror=alert(1)` }, notClosed))
+  await t.test('a tag of its English text that is not closed', () => refused({ t: `Zzz ${link.slice(0, -1)} onclick=alert(1) ${symbol}` }, notClosed))
+  await t.test('a less-than sign', () => refused({ t: 'Zzz 3 < 5' }, notClosed))
+  await t.test('a greater-than sign, and a less-than sign as a page writes it, are built', () => {
+    assert.deepEqual(built({ t: 'Zzz >65 cm, und 3 > 2' }).problems, [])
+    assert.deepEqual(built({ t: 'Zzz &lt;65 cm' }).problems, [])
+  })
+  await t.test('a heading is held to the same', () => {
+    const heading = translation => buildRulings(rulingsOf([{ kind: 'ruling.heading', en: one.name, t: translation, ...machine }]))
+    assert.match(heading('Zzz <b').problems[0], notClosed)
+    assert.match(heading('Zzz <b>Kopf</b>').problems[0], /markup its English text does not have: <b> <\/b>$/)
+    assert.equal(heading('Zzz > Kopf').count, 1)
+  })
     assert.equal(fs.existsSync(rulings), false)
     assert.deepEqual(parameters(), { 'Show bonus cards match symbols': { Value: false } })
     write([{ kind: 'ruling.general', en: one.text, id: one.id, t: 'Zzz', ...machine }])
@@ -735,6 +752,37 @@ const rulingsFiles = () => fs.existsSync(at.rulingsFiles) ? fs.readdirSync(at.ru
 
 test('the rulings files are the ones the rulings memories build, and each language file says whether it has one', () => {
   // What a rulings file holds is held with the language files, above: the builder's check reads both.
+test('the builder and the site take a translated ruling by one rule: the examples the two share', () => {
+  // The site looks at a translation again when the rulings file arrives, because the file is data.
+  // Two copies of a rule can come apart, so both are held to one list: this test holds the builder's,
+  // and src/app/ruling-texts.service.spec.ts the site's.
+  const { english, translations } = json('src/app/ruling-texts.fixture.json')
+  assert.ok(translations.filter(one => one.fits).length > 2 && translations.filter(one => !one.fits).length > 2)
+  assert.equal(new Set(translations.map(one => one.text)).size, translations.length, 'an example that stands twice')
+  for (const { what, text, fits } of translations) {
+    assert.equal(unfit(english, text) === '', fits, `${what}: ${JSON.stringify(text)}`)
+    // And as a line of a memory: built, or named as a problem.
+    const { count, problems } = buildRulings(rulingsOf([{ kind: 'ruling', en: english, id: 'an-id', t: text, ...machine }]))
+    assert.deepEqual([count, problems.length], fits ? [1, 0] : [0, 1], what)
+  }
+  // The example the rule was once blind to is on the list.
+  assert.ok(translations.some(one => !one.fits && /<img[^>]*\[[a-z-]+\]$/.test(one.text)), 'a tag that is not closed, before a symbol')
+  const spec = read('src/app/ruling-texts.service.spec.ts')
+  assert.match(spec, /import Fixture from '\.\/ruling-texts\.fixture\.json'/)
+  assert.match(spec, /expect\(fits\(english, one\.text\)\)\.withContext\(one\.what\)\.toBe\(one\.fits\)/, 'the site\'s spec tries every example')
+  assert.match(read('src/app/ruling-texts.service.ts'), /fits\(english, row\.t\)/, 'and the site asks the rule of every row of a rulings file')
+})
+
+test('every English ruling and heading fits the rule as its own translation', () => {
+  // A translation may not hold a `<` that is no part of a tag of its English text. An English text
+  // with a bare `<` could then have no translation that says the same; it is written `&lt;` there too.
+  const texts = new Set([...Object.values(general), ...['master.json', 'hummingbirds.json', 'bonus.json'].flatMap(file => json(`src/assets/data/${file}`))
+    .flatMap(card => card.rulings ?? [])].flatMap(ruling => [ruling.text, ruling.name]).filter(Boolean))
+  assert.ok(texts.size > 400)
+  assert.deepEqual([...texts].filter(text => unfit(text, text)), [])
+  assert.deepEqual([...texts].filter(text => text.replace(/<[^>]*>/g, '').includes('<')), [], 'an English ruling with a `<` that opens no tag')
+})
+
   const built = rulingsMemories().filter(code => buildRulings(Memory.load(path.join(at.memories, `${code}.rulings.jsonl`))).count)
   assert.deepEqual(rulingsMemories().filter(code => !memoryCodes(at).includes(code)), [], 'a rulings memory of a language that has no memory')
   assert.deepEqual(rulingsFiles(), built.map(code => `${code}.json`), 'src/assets/data/rulings holds a file for every rulings memory that builds anything, and nothing else')
