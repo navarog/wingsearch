@@ -882,6 +882,12 @@ From 1200px the plate has a column of its own and the page holds the room of the
 so the longest credits are opened in every language that has words for them,
 in a column 270px and 320px wide,
 and none may be taller than that room.
+That is a test a language.
+Its first card is loaded from the card's address,
+the page then goes on to each next card the way Back and Forward do,
+and every card is looked at in both columns,
+the second in the same page with the window made the other size.
+[open-page.ts](open-page.ts) is that road, and says what was measured before these tests took it: the credit's room, its height and its width are the same on it as on a page loaded for every look.
 On a phone the page's plate is put in only when its place comes into view, and its file is asked for once, for the card.
 A credit whose record names no work leaves it out, a hummingbird's has no sentence about a beak, and a library that asks to be cited with a shelf mark is named that way.
 On a 390px and a 320px screen, in Polish, Dutch, Japanese and Spanish, the longest credits must lie under their plate and inside the page, with every line inside the credit and nothing over the link.
