@@ -1503,15 +1503,15 @@ not rely on it: a card that shows a plate always shows the printed direction bes
 
 ## The plates found by the bird's name
 
-Twenty-nine records are of files of Wikimedia Commons that the survey did not pick. Twenty came
+Thirty-five records are of files of Wikimedia Commons that the survey did not pick. Twenty came
 first: 17 plates of
 the pack and three that are held back from the start (the Many-Colored Fruit-Dove's, card 312,
 whose page states CC BY 2.0 beside its public-domain mark, the Common Crane's, card 500, whose
 file carries a copyright notice, and Pesquet's Parrot's, card 322, whose file was uploaded a
 second time: "The file histories were read", below). They are for birds that had no plate.
-Three of the other nine came on 7 December 2026, each through an edit after the cut ("Three more files",
-below); until there, this section is about the twenty. The six that came after them are at its
-end ("More files found by the bird's name").
+Three of the other fifteen came on 7 December 2026, each through an edit after the cut ("Three more files",
+below); until there, this section is about the twenty. The other twelve are at its
+end ("More files found by the bird's name" and "The files that were cut later, for an edit").
 
 **How they were found.** By the bird's name, on 4 and 5 December 2026: the page of the category that
 Wikimedia Commons keeps under the card's scientific name (`Category:<Genus species>`) and under
