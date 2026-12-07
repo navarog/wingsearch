@@ -1896,18 +1896,18 @@ and in every language on a screen 320px wide,
 where a credit is narrowest.
 Both open every bird that has the part and a plate, read from the part's index and the file of credits, so a plate that is added or held back needs no line there.
 The widths are a test a bird, so a bird more is a test more and no test gets longer; the languages are a test a language, and a language's time follows that list.
+A bird's page is loaded once for its widths, with the file of credits held back, and its window is made each width in turn before the credit and again after it.
+The credit arrives at one of the widths,
+which is another from bird to bird,
+so that every width has birds whose credit arrives there ([open-page.ts](open-page.ts) says what was measured before the test took that road).
 A language's test loads the page of one bird with the file of credits held back, another bird from language to language, and looks at it before the credit and after it.
 The file is fetched once a visit,
-so the page then goes on to every other bird with the credit there ([open-page.ts](open-page.ts)),
+so the page then goes on to every other bird with the credit there,
 and holds each to what decides whether anything would have moved:
 the room is the one the loaded page held before its credit came,
 the credit's lines end inside it,
 and the credit's box is exactly as tall as it.
 So in another language the arrival itself is watched for one bird, where it was watched for every bird until the test was a load a language.
-A bird's page is loaded once for its widths, with the file of credits held back, and its window is made each width in turn before the credit and again after it.
-The credit arrives at one of the widths,
-which is another from bird to bird,
-so that every width has birds whose credit arrives there ([open-page.ts](open-page.ts) says what was measured before the test took that road).
 The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
 A card's page holds back what its sheet holds until its symbols and its fonts are here, and the part's file arrives before that moment or after it.
 With the symbols and the fonts held back, the page writes down every frame, and none may draw anything of the part while the page is held back.
@@ -1958,6 +1958,58 @@ A last test, at both window sizes, measures what a card prints over its bird pic
 
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 
+### How long a test may take
+
+**No test should take a minute or more in the workflow.**
+In the workflow the tests run in shards, each a stretch of the list of tests (next section), and one long test, or a few in a row, make their shard the slowest whatever the number of shards.
+In the two runs of 7 Dec 2026 that were read for this, nine tests took from a minute and a half to over 7 minutes each.
+Each was a loop inside one test, over cards, languages, widths or birds, with a page loaded for every look.
+A look that loads a card's page took 1.6 to 2.8 seconds in those runs, so such a test is at a minute with twenty to forty looks.
+There are two ways to keep such a test short, and those nine now go one of them or both:
+
+- **The loop goes around `test()`, not inside it.**
+  A test a language, a test a bird, a test for every five birds: a language or a bird more is then a test more, and no test gets longer.
+  A list the site ships (the index of the birds that have the part about the bird, the file of the plates' credits) is read from the build when the tests are listed, so the tests follow it.
+  Where every test of such a loop has to make the same pass first (the cards with the tallest credits are found in English),
+  fewer and longer tests cost less in all;
+  cut so that the longest is still well under the minute.
+- **The next look is reached inside the open page.**
+  [open-page.ts](open-page.ts) goes on to the next card the way Back and Forward do, and makes the window another size.
+  On one machine a load took 1 to 1.5 seconds, going on to the next card 0.1 to 0.25 and another size of the window about 0.1 or less.
+  That road is only for what was measured to be the same on it as on a loaded page,
+  and the helper's head says what was:
+  the room held for a plate's credit,
+  the credit's height and width and where the parts of the page begin,
+  before the credit has come and after it.
+  The pictures of the maps were the same too, byte for byte.
+  What happens only while a page loads needs a load: the file of credits is fetched once a visit, so a credit arrives late only on a loaded page, and a test of that arrival loads its page.
+  Before another test takes the road, measure it for what that test reads: once with a load for every look, once on the road, and compare.
+
+A test that needs more than the 30 s every test has says its own limit with `test.setTimeout`,
+by a rule in a comment beside it (so many seconds a load, so many a look),
+with what was measured and when,
+and stays under half of that limit.
+The workflow's machines took 0.75 to 2 times as long over the tests these came from as the busy machine they were measured on,
+another figure from test to test and from one run to the other,
+so a time measured on a machine of your own is counted twice before it is held to the minute.
+
+**A file's tests on one screen stand in a row in the list, and the files stand in the order of their names.**
+So a file of slow tests falls into one shard or into two neighbours,
+and so do files whose names sort together:
+`plate-large.spec.ts`,
+`plates-edited.spec.ts`,
+`plates-licence.spec.ts` and `plates.spec.ts`.
+A shard runs two tests at a time, so its step takes about half the minutes of its tests when they are alike, and more when a few long ones stand in a row.
+A slow test that is new therefore does not go into one of those four files or into `bird-side.spec.ts`, whose tests make the slowest shards already: it gets a file whose name sorts elsewhere.
+And a file whose tests on one screen have come to much more than those files' in the workflow is cut in two, under names that do not sort together, or its tests are made to look at less.
+Cut in two under names that stand together, the same tests fall into the same shards.
+
+`node scripts/ci/slow-browser-tests.mjs <log>` says where a run stands.
+It reads the log of a run of the workflow (`gh run view <run id> --log > run.log`, or a job's log saved from the run's page) and lists each job's tests and their minutes,
+every test of a minute or more,
+and each file's tests on one screen that came to two minutes or more together.
+Run it when a shard has become slow, after a pull request that adds a test with a loop in it, and before the number of shards is changed.
+
 ### In CI: shards, side by side
 
 In CI the tests run in a job of their own, `browser-tests`, once the build job has passed.
@@ -1980,21 +2032,33 @@ for i in $(seq 19); do npx playwright test --list --shard=$i/19; done | grep ' â
 cmp /tmp/all.txt /tmp/shards.txt && echo "$(wc -l < /tmp/all.txt) tests, each in one shard"
 ```
 
-The parts are equal in tests, not in time: the tests of one file stand together in the list, so a file of slow tests makes its shard the slowest.
-**More shards make the other shards shorter and the slowest one hardly.**
+The parts are about equal in the number of their tests, not in time: the tests of one file on one screen stand together in the list, so a file of slow tests makes its shard the slowest.
 On 7 Dec 2026 the slowest of six shards took 18.4 minutes of tests on master and its job 19 min 38 s of the 20 minutes it then had;
 with the tests of the next pull request that job was cancelled at the limit.
-With each test's time from those runs laid on the cuts of other numbers of shards,
-the slowest of nineteen takes about 10 minutes,
-the next three or four 5 to 10 and the rest under 5,
-and no number up to forty brings the slowest under 8.
-The shards that take over 5 minutes hold the slow tests of three files:
-the desktop tests of `plates.spec.ts` (two of them open the longest credits in every language, over 6 minutes each, and run side by side),
-those of `plate-large.spec.ts` just before them in the list,
+With each test's time from those two runs laid on the cuts of nineteen shards the slowest took about 10 minutes, and up to 15 where a test added before the slow ones moved the cuts.
+Nine tests took a minute or more each in those runs, up to three of them over 6 minutes.
+They are tests a language, a bird or a handful of birds now ("How long a test may take" above), and by the same reckoning none takes a minute.
+The reckoning is this:
+each test's time from one of the two runs,
+laid on the list as it is and played two at a time in the list's order;
+a test that is newer than the runs takes its time on another machine,
+brought to the run's speed by the test it took the place of.
+By it the slowest of nineteen shards takes a little over 7 minutes, one or two more 5 and a half to 7, and the rest under 5.
+The slowest shards hold the tests of the same three files as before:
+the desktop tests of `plate-large.spec.ts`,
+about 9 minutes of tests in a row,
+those of `plates.spec.ts`,
+which stand after them in the list with two short files between,
 and those of `bird-side.spec.ts`,
 on the desktop and on the phone.
 Such a shard gets shorter only when those tests do.
-A test added anywhere before them in the list moves the cuts, and the slow tests can then fall together another way: up to about 15 minutes with the tests of that day.
+**More shards make the slowest shard shorter quickly up to about twelve, and slowly after that.**
+By that reckoning it takes about 13 minutes as six shards, 11 as eight or ten, 8 to 8 and a half as twelve, a little over 7 as nineteen, and 6 and a half to 7 as twenty-four.
+So the slowest of twelve shards now takes less than the slowest of nineteen took before those nine tests were cut.
+A test added anywhere before the slow ones in the list moves the cuts,
+and the slow tests can then fall together another way:
+the slowest of nineteen can come to a little over 8 minutes,
+and that of twelve to 10.
 GitHub's machines differ as well: the same tests took between two thirds and four thirds of the time from one of the two runs to the other.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
