@@ -96,7 +96,17 @@ the rule for its height,
 where the picture lies in it,
 the heights and the boxes that are written for the pack the site ships,
 and what the page is told and draws with a stand-in pack that says where its birds are.
-`search.component.spec.ts` also renders the real search template, to cover the toggle's keyboard handling.
+`src/app/page-plate/plate-large.spec.ts` holds the larger picture of that plate:
+that it lies exactly where the bird's box of the card's picture lies,
+who is told of it,
+the one picture the page draws on a screen with more device pixels and on a screen with one (a screen of the spec's own says which it is),
+a screen that changes,
+the page on its way to paper,
+a larger picture that does not arrive,
+and the line "Upscaled for Wingsearch" under the plate and in the list of credits.
+`search.component.spec.ts` also renders the real search template,
+to cover the toggle's keyboard handling and the rows of filter buttons,
+and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does (see "The rows of filter buttons").
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
 `src/app/count.service.spec.ts` holds the count without cookies to a stand-in browser that writes down everything the service reads and touches:
 the request,
@@ -301,6 +311,35 @@ on a frame's height that is not what the rule gives for its box,
 and on a rule that the script and the page no longer share;
 and it runs `scripts/plates/plate-boxes.mjs` on a folder of three plates,
 on changed files and on files that are no plate.
+`test/plates-large.test.mjs` holds the larger pictures a card's page draws on a screen with more device pixels (see "The larger picture" under "The historical plates"):
+every larger picture has a record that pins it and every such record its picture,
+by its bytes,
+its SHA-256 and its size;
+one that comes from the scan has no more pixels than the scan has of the bird (a scale of 1 at most),
+is the size the rule gives and is worth its file;
+one that an upscaler enlarged names the upscaler,
+its release and its weight file,
+is at most twice its cut and is within the bounds when made small again;
+the upscaler's script reads its weights as numbers only and reaches nothing but the cutter and its two files;
+nothing but the plate of a card's page names a larger picture;
+no preload and no list of the service worker names one;
+and the numbers this file and the folder's README give for them are the records'.
+It runs the import on changed copies:
+a picture without a record,
+a record without its picture,
+a picture that is not the one pinned,
+a scale above 1,
+an upscaler that is not named whole or is past its bounds,
+a plate that is held back,
+and a plate that was edited after the cut under another plate's larger picture.
+No plate that was edited after the cut has a larger picture, in the records, in the pack or in the credits.
+It names the 49 plates of which an enlarged picture was made and kept out by a look, and fails on an enlarged picture of one of them.
+With `PLATES_FETCHED=<folder>` it runs the cutter's check on a larger picture that is not the cut of its scan,
+on an edited plate's record that names one,
+and on a stand-in for an enlarged one that it makes itself (a cut-out enlarged plainly under an upscaler's name):
+past its bound,
+under numbers that are not its own,
+and with an outline that is not the cutter's.
 `test/plates.test.mjs` holds the historical plates together (see "The historical plates"):
 pictures,
 records,
@@ -509,6 +548,7 @@ the banner's buttons and the two links under the search panel never lie over one
 at twelve widths,
 before the banner is answered and after),
 that the list goes to its place in one step when the banner is answered or sent to the corner by the footer's link,
+the rows of filter buttons (`e2e/filter-buttons.spec.ts`: a newcomer's clicks against the card data, every row, the way back, the keyboard, what a screen reader is told, old addresses),
 and the view in the address (a reload,
 a copied address in a second browser,
 Back and Forward through filters,
@@ -709,6 +749,36 @@ a page whose boxes cannot be had;
 and,
 with the cookie question unanswered,
 that everything under the frame of a plate in the lowest frame takes a tap at its middle at those three sizes.
+`e2e/plate-large.spec.ts` holds the larger picture of the page's plate on the build:
+which file a screen draws at 1,
+1.25,
+1.5,
+2 and 3 device pixels to a CSS pixel,
+with one request for it and none before the plate is in view;
+that the frame,
+the bird,
+the credit and everything around them stand where they stand with the card's picture,
+at four sizes of the window;
+that nothing moves when the larger picture arrives;
+that a plate whose larger picture does not arrive is drawn from the card's picture,
+with the bird in the same place;
+that on paper the plate is the picture the screen has,
+where that picture lies,
+printed from one device pixel and from two,
+the first time and again,
+and is whole on one sheet with its credit under it,
+on every page that goes to paper whole and has a plate;
+that the plate follows a screen whose device pixels change under an open page,
+with each file in its own place;
+that the list,
+the card on its page,
+the pack's note,
+the list of credits and the daily puzzle ask for the card's pictures only,
+at three device pixels;
+that the line "Upscaled for Wingsearch" and everything else of such a credit take a tap at their middle on a first visit;
+that the room held for a credit is enough with that line;
+and that the service worker's lists and the first page name no larger picture.
+The pack has no plate that an upscaler enlarged, so for that line the spec serves the build's credits with the plates of small scans marked as upscaled.
 `e2e/bird-side.spec.ts` holds "The bird" as a browser draws it (see "The bird side of a bird's page"):
 on every bird that has the part,
 every statement and every other marked text against the record,
@@ -2392,8 +2462,89 @@ A bonus card keeps its dialog.
     in the 320px column a third more,
     and on a phone 358px wide half as many again.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
-    A second, larger file for the page is not built.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
+  - **A screen with more device pixels than CSS pixels is given a larger picture**,
+    where the plate has one (465 of the 485; see "The larger picture" under "The historical plates"):
+    `assets/cards/birds-plates/large/<id>.webp`,
+    the bird's box alone,
+    with up to twice the pixels a phone 390px wide draws of the bird.
+    With the card's file such a phone drew the bird from a half or a third of the pixels its screen has.
+    The card's picture is drawn larger than the frame,
+    and the larger picture fills the place of the bird's box in it (`placingBox()`),
+    so the two files lie in different places of the frame and the bird in the same one.
+    **Which file is drawn and where it lies are therefore one answer, and the component gives it.**
+    It asks the screen itself (`PLATE_SCREEN` in `plate-screen.ts`,
+    a media query list for `(min-resolution: 1.5dppx)`,
+    which is `DENSE_SCREEN` in `plate-frame.ts`,
+    and listens for its changes) and draws one `<img>`:
+    the file it chose,
+    laid where that file belongs.
+    Each of the two files has an element of its own,
+    because an `<img>` that is handed another address goes on drawing the picture it has until the next one is here,
+    and would draw it in the other's place meanwhile.
+    **It is not a `<source>` with a media condition, a `srcset` or `image-set()`, and the stylesheet has no rule about the screen.**
+    A browser follows such a condition with its stylesheet at once and with a picture's file when it has that file.
+    The page was built that way first,
+    with the `<source>`'s condition written a second time in the stylesheet,
+    and paper counts as a dense screen:
+    a page printed from a screen with one device pixel had the card's picture,
+    whole,
+    squeezed into the place of the bird's box,
+    on the first print and on every second one after it.
+    A window moved to another screen, or zoomed past one and a half, was open to the same.
+    `test/plates-large.test.mjs` fails on a `<source>`, a `srcset` or a condition in the component's stylesheet, and on a second place that reads the plate's larger picture.
+    **On its way to paper the page keeps the picture it has on the screen**:
+    between `beforeprint` and `afterprint` the screen is not asked,
+    because the answer is then the paper's and the other file would have to be fetched while the sheet is made.
+    So a page printed from one device pixel has the card's picture where it lies on the screen, as before there were larger pictures, and one printed from a dense screen has the larger picture.
+    `e2e/plate-large.spec.ts` prints every page that goes to paper whole and has a plate,
+    three times each from one device pixel and from two,
+    and reads from the printed file which picture lies where (`e2e/pdf-pictures.mjs`):
+    the bird is on the same place of the same sheet in all six.
+    Tried in headless Chromium only: not with a print dialog, and not in Firefox or Safari.
+    **On paper the plate stays whole on one sheet, with its credit under it** (`break-inside: avoid` on the plate's `figure`).
+    A page that is printed whole, which is one with the bird side, was cut where a sheet ended: through the plate, which was then drawn on two sheets, or between the plate and its credit.
+    The rule has no condition about paper, because the component's stylesheet has none: on a screen there is no sheet to end.
+    Where the plate with its credit does not fit into what is left of a sheet, the two begin the next sheet and the foot of the sheet before stays empty.
+    **On paper no room is held under the credit**: the page's print rules, in `bird-side.component.scss`, set `--caption-room` to nothing.
+    The room is for a credit that arrives after the page is drawn, and nothing arrives on paper.
+    Held, it was empty paper under the credit, and it made the plate with its credit too tall for what was left of a sheet on most pages.
+    Of the fourteen pages that had the bird side and a plate on 6 December 2026,
+    printed on Letter sheets without margins,
+    six had the plate across the end of a sheet and five more the credit on the next sheet or over two sheets.
+    With the two rules three plates stand where they stood, eleven begin the next sheet, and one page takes a sheet more.
+    The same test holds it for each of those pages:
+    the plate's picture once in every print,
+    its frame (worked out from where the picture lies, by `plate-frame.ts`) inside its sheet,
+    the credit's link to the scan's page under it on the same sheet,
+    and no room under the credit under `print`.
+    **A screen that changes under an open page** (a window zoomed past one and a half, or moved to another monitor) is followed by the same answer:
+    the component draws the other file,
+    as an element of its own,
+    where that file belongs.
+    `e2e/plate-large.spec.ts` changes the device pixels of an open page through the browser's debugging interface and holds the plate to it, to the larger picture and back.
+    That interface alone tells no media query list of the change, so the test makes the window a pixel narrower and wide again after it; a real zoom and a second monitor were not tried.
+    A screen with one device pixel to a CSS pixel asks for the card's file and nothing else, as before.
+    The frame,
+    the bird's place,
+    the credit and everything around them are the same whichever file is drawn (`e2e/plate-large.spec.ts` compares every element's box),
+    and nothing moves when the larger file arrives:
+    the frame has its height before any picture.
+    **A larger picture that does not arrive is given up** (`onLost()`):
+    a visitor without a connection has the card's file,
+    which the card above the plate is painted with,
+    and may never have asked for the larger one,
+    and the frame would stay empty on exactly the screens the larger picture is for.
+    The plate is then drawn from the card's picture, where that picture lies, and the credit says nothing of an upscaler.
+    Until the larger picture is here or given up the frame is empty on such a screen,
+    with its height held:
+    the card's picture is not drawn in its place meanwhile,
+    which would be a second picture to lay and to take away.
+    The one thing a screen that is given an upscaled picture has more is the credit's line "Upscaled for Wingsearch",
+    after the words the credit always had;
+    where the plate has a column of its own the room held for the credit is enough for it,
+    and below 1200px the plate is the last part of the page.
+    **Nothing but this component names a larger picture**: the tiles of the list, the card on its page and the daily puzzle draw the card's pictures on every screen, and a test holds each.
   - **Where the plate has a column of its own, the room of its credit is held too** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
     That column is often the tallest of the three (in English on 245 of the 357 cards the pack first had, at 1200px),
     and the credit arrives after the page is drawn,
@@ -2792,6 +2943,7 @@ The first layout of this part, for three birds and from old books alone, is gone
   without the small "i" and the row of names.
   They are global rules written from the component's stylesheet (`::ng-deep`), and not in `styles.scss`, on purpose: there they would be in the critical CSS of every card's page.
   The pictures and the lands are asked for at `beforeprint`.
+  A historical plate stays on one sheet with its credit, and the room a screen holds under that credit is let go (see "A bird's page").
   Not checked with a print dialog, and not in Firefox or Safari.
 - **Eight signs come from fonts of the part's own.**
   The books' signs for female and male, an arrow, a square, a fraction and three Greek letters with their breathings are in none of the site's text fonts.
@@ -3308,6 +3460,130 @@ So:
   Two places are known to be under 3 to 1 and are left as they are: the site's name over the background, and the white cross that closes a bonus card.
 - **The reader follows a text's ancestors only.**
   A ground that something else darkens (the layer Material lays over a chip with the keyboard on it, the shadow of an open list) is not seen; for such a place look at the pixels.
+
+### The rows of filter buttons
+
+The panel has five rows of picture buttons, of three kinds, and a click means something different in each.
+`search.component.html` draws them all the same way (a `span` with `role="button"`,
+`tabindex="0"`,
+`aria-pressed` and a name,
+from the lists `powerButtons`,
+`foodButtons`,
+`nestButtons`,
+`beakButtons` and `packButtons` in the component),
+and a mark under a button,
+a short bar (`.chosen::after`),
+is what tells the kinds apart.
+**A button says "pressed" to a screen reader when it carries that bar, and so does a food that must not be there**, which has the strike it always had in place of the bar and is named "fish excluded".
+The bar is a border and not a background, because a forced-colours mode (Windows' high-contrast themes) paints no background of the page's own.
+The three kinds:
+
+- **Power colour, nest type and beak are rows a bird has exactly one value of.**
+  They start with every value in the list,
+  every button lit,
+  none marked and none pressed:
+  five colours that all said "pressed" ask to be switched off one by one,
+  which is the old click,
+  and a reader who goes by that state then clicks the four colours they do not want.
+  **The first click keeps what was clicked and takes the others away**;
+  it used to take away the one that was clicked,
+  so a player who clicked yellow to see the yellow powers got every bird except those,
+  and reached "yellow only" by clicking the four others.
+  After the first click a click adds a value or takes one away, the picked ones carry the mark and the others are faint.
+  Switching the last one off shows everything again, and so does adding the last one that was missing.
+  The rule is [src/app/store/filter-choice.ts](src/app/store/filter-choice.ts) (`choose`),
+  pure functions over the objects the query always had,
+  so **the reducer and the address know nothing of it**:
+  `?power=yellow` means what it always meant,
+  and an address written by the old clicks (`?power=brown,pink,white,teal`) opens the list it opened then,
+  with those four marked.
+- **The beaks are the one row that can be left with nothing switched on**, because neither left nor right is a list of its own in the reducer: the birds whose beak points neither way.
+  So the same beak clicked twice gives that list (`choose(..., 'nothing')`),
+  as two clicks always did;
+  both beaks are then faint and not pressed,
+  and the way back at the row's end is what says the row filters.
+  No colour at all, or no nest at all, lists no bird; clicks no longer reach that, and an address that says it (`?power=`) still opens it.
+- **"Everything" is judged by the buttons on screen.**
+  Teal and yellow have no button while no set with such a power is switched on, and a click that leaves every visible button on writes every value on, the hidden ones included.
+  A hidden colour can be off all the same: picked away while it had a button, or left out by a link (`?power=brown,pink,white&expansion=base&promo=`).
+  No bird on the list has it,
+  so such a row has no mark and no way back,
+  the list is what it is without the parameter,
+  and the pick is kept in the query and in the address:
+  it is marked again when the sets that bring the buttons back are switched on.
+- **A food has three states** (does not matter, must have, must not have),
+  as before;
+  "must have" carries the mark,
+  "must not have" the strike it always had,
+  and its name for a screen reader becomes "fish excluded".
+- **The promo packs are a player's own sets, like the expansions: one click per box, on or off, as before.**
+  Each carries its mark from the start, which is how a look tells them from a row where the first click picks.
+  Do not put a pack's row through `choose`.
+  The marks have 8px of room under the pictures, inside the packs' own row (`.packs`), where Reset or the line under the packs would otherwise lie over them.
+  From 461px nothing else in the panel stands lower for it,
+  because the row takes those pixels from what had them:
+  from the margin of the Fan Art Pack's switch while that switch follows the row,
+  and from the row's own margin above it while the switch is not drawn (see "The Fan Art Pack"),
+  which puts the packs 8px nearer to the Expansions list.
+  Up to 460px the foot of the panel is a row that wraps and has no such margin, so the packs' row is 8px taller there.
+- **A row that filters has a way back at its end**:
+  a button with the `close` icon (`.row-clear`, "Show all power colors" and so on) that puts the row back to everything in one click and one Back step,
+  and then moves the focus to the row's first button,
+  because the way back itself is gone.
+  It is drawn only while its row filters (`@if`, not `visibility`: `e2e/consent-placement.spec.ts` asks every `button` of the panel to take a tap).
+  Its place is a slot of no width with the button positioned out of it,
+  so nothing in the panel moves when it comes or goes;
+  up to 620px the slot is 14px wide,
+  which is what the power pictures give up on a phone.
+  The beaks' one stands before them, since the row is centred and has no room after.
+- **A row's tooltip is on the row, not on its group of buttons.**
+  A Material tooltip stands under the middle of what it is on, stays while the mouse is on the tooltip itself, and takes the clicks where it lies.
+  The row is as wide as its column, so its tooltip stands where it always stood.
+  On the group it stood under the middle of the buttons, over the buttons of the row below, and a mouse moved from yellow down to the ground nest pressed the tooltip and not the nest.
+  The way back is inside the row and has a tooltip of its own,
+  so it puts the row's away while the mouse is on it (`(mouseenter)="powerTip.hide(0)"`),
+  or the two would show together;
+  the row's comes back when the mouse has left the row and entered it again.
+  Where it always stood, a row's tooltip still lies over some buttons of the row below (at 1280px the colours' over nectar, wild food and no food, the foods' over the button for no nest).
+  Letting clicks through a tooltip is a setting for the whole site (`disableTooltipInteractivity` in `MAT_TOOLTIP_DEFAULT_OPTIONS`), and is not set.
+- **The names are English text in the template**,
+  like every other name in this panel (the tooltips, the sliders' handles):
+  nothing here goes through `| translate`,
+  so a reader in another language hears them in English.
+  Putting them through the pipe means rows in the `Other` sheet of every workbook.
+- **Analytics hears what it heard**:
+  the same event and label for each click (five of the six packs have always sent an empty label),
+  a key press goes through `click()` (`press`),
+  and the way back sends nothing.
+- **A control added to a row** goes into its `.choices` group as one more entry of the row's list.
+  A new row of one-value buttons needs a `choose` call, a `...Filters()` getter for its mark and its way back, and an entry in `clearRow`.
+
+**On a phone the count chips stand above these rows, inside the panel, and must take the same room under every list.**
+They are two lines below 600px, the three kinds and under them the habitats (`.habitat-container.mobile` in `stats.component.scss`, `flex-basis: 100%`).
+Left to wrap by themselves,
+the habitats joined the kinds' line whenever the numbers were short enough to fit (at 325 to 436px wide),
+and the first click in a row now makes the list short:
+every row then stood 33px higher,
+and a second tap,
+aimed at where a button had been,
+set the eggs slider or a food.
+From 437px the full list's chips used to fit on one line and are two lines now, so they take 33px more of the panel there.
+`e2e/filter-buttons.spec.ts` taps twice at the places the buttons had when the panel opened, and holds the rows in place at widths from 320 to 599px.
+
+**The rows' rules are in a stylesheet of their own**,
+`src/app/search/filter-rows.scss`,
+which the component lists after `search.component.scss`:
+the strike of an excluded food,
+the mark,
+the way back and the packs' room.
+With them `search.component.scss` is over the 6 kB at which the build warns about a component's stylesheet, and the build measures each file of a component by itself.
+A rule for a row goes there; the two files' rules apply in the order the component lists the files.
+
+`src/app/store/filter-choice.spec.ts` holds the rule and,
+through the real reducer and cards,
+the lists a newcomer's clicks give;
+`search.component.spec.ts` renders the rows;
+`e2e/filter-buttons.spec.ts` makes the clicks in a browser (see [e2e/README.md](e2e/README.md)).
 
 ### Cookies, consent, and preferences
 
@@ -4034,8 +4310,9 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     From 461px the open panel is 42px shorter and Reset stands 42px further up;
     the nest symbols and the four sliders share the left-hand column's height,
     so each slider stands 10.5px closer to what is above it.
+    The promo packs stand 8px nearer to the Expansions list there: the room under their marks is then taken from their row's own margin (see "The rows of filter buttons").
     Up to 460px the right-hand column is a row that wraps, and Reset goes up beside the promo packs wherever it fits there.
-    It fits from 379 to 435px, so at 390px, and from 452 to 460px: the panel is 35px shorter, and the packs stand 2.5px lower, in the middle of a line that is now as tall as Reset.
+    It fits from 379 to 435px, so at 390px, and from 452 to 460px: the panel is 40px shorter, and the packs stay where they stood, in a line that is as tall as their row with the room under their marks.
     It does not fit up to 378px, or from 436 to 451px, where the Expansions list and the packs share one line.
     There Reset keeps the line it shared with the switch, at its right end, so nothing moves and the switch's place is empty.
     `margin-left: auto` keeps it at the right end of whichever line it is on, because a lone item of that row stands at the left.
@@ -4285,7 +4562,7 @@ That rule is the field's only beside the Fan Art toggle (`.fan-art-wrapper + .as
 while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px on every screen,
 with the name on one line.
 Up to 451px it starts the line that Reset ends.
-From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 5px taller than with the toggle drawn.
+From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 3px shorter than with the toggle drawn.
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,
@@ -4372,6 +4649,10 @@ One more asset pack, `plates`: "Historical plates", the last option of the publi
 14.8 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 485 of the 747 bird and hummingbird cards (64.9%).
+465 of the 485 plates have a larger picture for a card's page as well,
+in `assets/cards/birds-plates/large/<id>.webp`,
+39.5 MB,
+which no list names and only that page asks for ("The larger picture" below).
 408 are files of Wikimedia Commons and 77 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 24 plates have a record and are held back ("A plate can be held back" below).
@@ -4419,7 +4700,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts and the dialog's title are as they were.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (157 kB, 14 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (164 kB, 14 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
   artist · work · year (40 of the 485 show no work,
@@ -4807,6 +5088,107 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plate-boxes.test.mjs` reads every picture with it, and `e2e/plate-frame.spec.ts` asks a browser for the same boxes on every build, so a picture the reader reads wrongly fails there.
   The import itself is unchanged and knows nothing of the boxes.
   No picture is written, redrawn or changed: the box is measured, nothing else.
+- **The larger picture.**
+  A picture of the pack is made for the card,
+  and a card's page draws the bird larger than the card does:
+  up to 322 CSS pixels wide on a phone 390px wide,
+  from a file that has at most 355 pixels for it,
+  on a screen with two or three device pixels to a CSS pixel.
+  So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
+  465 of the 485 plates have a larger picture: 465 from the scan's own pixels and none enlarged by an upscaler.
+  20 keep the card's picture: 14 whose scans have hardly more of the bird than the card's picture, and of which an enlarged picture did not pass what is below, and the 6 that were edited after the cut.
+  Together they are 39.5 MB, 85 kB a plate and 220 kB at the most.
+  - **It is the bird's box alone**,
+    without the card-shaped canvas:
+    the cutter's cut-out,
+    from the same pinned scan with the record's same settings,
+    fitted into 644 by 1020 pixels (`PAGE_BOX` in `cut-plate.py`: twice what a phone 390px wide draws of a bird).
+    **It is never larger than the bird is in the scan** (a scale of 1 at most, which the import and `test/plates-large.test.mjs` hold on every record),
+    it is made smaller with the cutter's own resize (Pillow's Lanczos) and nothing else is done to it:
+    no sharpening.
+    A plate has one only where it is at least a quarter wider than the bird is in the card's picture (`WORTH`).
+    A plate whose painted scene the cutter left out is cut with the same settings for both files, so its larger picture leaves the scene out too: the ten such plates of the pack have one.
+  - **A plate that was edited after the cut has none.**
+    What its card shows is the edit's picture (`edit.picture`), and the cutter's cut-out alone is the plate as it was before the edit: with its painted scene, its frame or the hard edge of its perch.
+    So the page of such a plate draws the card's picture on every screen, and the import and `cut-plate.py --check` refuse a `large` beside an `edit`.
+    The edit is made at the scan's size and only its last step scales it to the card (`to_card()` in `style/plate_style.py`),
+    so a larger picture of an edited plate would be that tool's to write,
+    with a look of its own at what the larger size shows of a mask's edge;
+    it writes none today.
+  - **It is written at the WebP quality of its kind** (`quality()` in `cut-plate.py`),
+    where the card's pictures are written at 80:
+    45 where it was made smaller than the bird is in the scan (`LARGE_QUALITY`),
+    70 where it has the scan's pixels as they are (`WHOLE_QUALITY`),
+    and 80 where an upscaler enlarges it (`ENLARGED_QUALITY`).
+    At 80 the pictures of the scan's own pixels came to 50.6 MB, and they were to stay under 40.
+    At about the same bytes a lower quality was closer to the scan,
+    drawn as a phone draws it,
+    than fewer pixels (measured on 23 plates),
+    and the two numbers were weighed on all 456 pictures the pack then had (the folder's README has both tables).
+    At these qualities every one of them is closer to the scan in brightness than the card's picture is; the fifteen plates that came later were not weighed.
+    **The data test fails at 40 MB,
+    and the pack is close to it**:
+    a new plate whose larger picture would not fit gets none,
+    and its page draws the card's picture,
+    until the site's owner raises the bound or lowers the qualities for every picture.
+  - **The record pins it** under `large`: the picture's size, its bytes and its SHA-256, and the size of the bird in the scan.
+    `cut-plate.py <scan> <out.webp> --large <out-large.webp>` writes it with the card's picture and prints that entry; `cut-plate.py --check` cuts every one again and compares the bytes.
+    The import refuses a larger picture without an entry, an entry without its picture, a picture that is not the one pinned, a scale above 1 and a size that is not what the rule gives.
+    A plate's credit in `plates.json` says `large` (`scan` or `upscaled`), which is how the page knows that there is one.
+  - **Where the scan is small an upscaler may enlarge the cut-out**: where the scan has less than two thirds of `PAGE_BOX` (`UPSCALE_BELOW`), or too little for a larger picture of its own pixels.
+    52 plates are of that kind, and **none of them has an enlarged picture today**: every one that was made failed one of the checks below.
+    The script, the rule and the credit's line are there for an upscaler that passes them.
+    `scripts/plates/upscale-plate.py` enlarges the cut-out twice with Swin2SR's network for "classical image super-resolution" (github.com/mv-lab/swin2sr,
+    release `v0.0.1`,
+    Apache License 2.0;
+    the folder's README has the file,
+    its SHA-256 and the licence's lines),
+    which was trained to give back a photograph that was made half as large and not to look sharp.
+    It was chosen among seven weight files on a sample of twelve plates because it changes the picture least.
+    **Such a picture is the only kind in the pack that holds pixels that are not the scan's**, so three things hold each of them.
+    Made small again to the scan's size it has to be the scan's cut-out:
+    closer to it than the cut-out's own plain enlargement,
+    written the same way,
+    over the whole bird and in every block of 8 by 8 pixels (`SMALL_AGAIN`; the two numbers are in the record).
+    Its outline is the cutter's: the transparency is the cut's own mask at the larger size, and nothing is drawn outside it.
+    And every one is looked at beside its cut-out for anything added,
+    repainted or changed in kind,
+    by two readers who know nothing of each other (each a fresh run of a language model that is given the two pictures and the question and nothing else),
+    and a finding of any size by either keeps it out.
+    It also has to be clearly sharper than the plain enlargement (`HELPS`).
+    A plate that fails any of these has no enlarged picture.
+    Of the 52 plates 2 failed the numbers and 1 was not clearly sharper,
+    and a look kept the other 49 out,
+    for the grain of a print,
+    a checker of pixels without a direction,
+    drawn as hatching,
+    as bars or as a net,
+    which the numbers cannot see.
+    **The look has to be close.**
+    The first one showed the parts of a picture at twice the size, kept 33 out and passed 16, which were in the pack for a time.
+    At that size a checker of single pixels and fine hatching look alike.
+    A look at eight times the size, at the places where the enlarged picture has the most fine texture that the cut-out lacks, found the same change in all sixteen, and they were taken out.
+    `test/plates-large.test.mjs` names the 49 and fails on an enlarged picture of one of them, so that one comes back only with a new look.
+    A plate whose scan is under a licence that asks for credit is never enlarged, and the import refuses a record that says it was: its credit says that the picture was cut and nothing else.
+    `cut-plate.py --check` holds an enlarged picture without the network:
+    by its SHA-256,
+    by its outline and by the two numbers measured again;
+    the import and the data test hold it by its SHA-256 and by the numbers its record gives.
+    **The weights and the network's code are not in the repository**,
+    and nothing downloads them;
+    the script reads the weights as numbers only (`weights_only=True`) and is run where it can reach no network (the README has the command).
+  - **An enlarged picture says so**:
+    "Upscaled for Wingsearch" is the last line of the credit under the plate,
+    on the screens that are given that picture,
+    and of the plate's row in the list of credits,
+    on every screen.
+    The words of the credit that were there are unchanged.
+    The card, the list's tiles and the daily puzzle show the card's picture, which is the scan's pixels, and say nothing new.
+    No credit has the line today,
+    and the tests show it on stand-ins:
+    a record the data test makes up,
+    and in the browser the plates with a small scan,
+    whose credits the test marks as upscaled in the answer to the page's request for them.
 - **A licence that asks for credit.**
   The site owner allowed plates under CC BY and CC BY-SA on 4 December 2026,
   on three conditions:
@@ -5051,7 +5433,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The plates are excluded from the service worker's asset group:
   listed there they add a hash line each to `ngsw.json`,
   which every visitor's worker downloads (272 kB against 208 kB, measured when the pack had 414 plates).
-  They are a `freshness` data group instead, cached as they are seen (up to 800 entries, 180 days) and served from that cache when the network has not answered within 4 s.
+  They are a `freshness` data group instead, cached as they are seen (up to 1000 entries, 180 days) and served from that cache when the network has not answered within 4 s.
+  The larger pictures are in the same folder and so in the same group: no list of the worker names one, no page preloads one, and the group has room for both files of every plate.
   The file of boxes is a file of the lazy group, like the file of credits: one line of `ngsw.json`, fetched for nobody ahead of time and kept once a visit has asked for it (`test/plate-boxes.test.mjs`).
 - **The strings** are in `scripts/plates/strings.json`.
   `scripts/plates/add-strings.py` adds the missing ones to the template's `Other` sheet,
@@ -5086,6 +5469,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the sentence about such plates that follows the list's first paragraph,
   and the list's last paragraph,
   which was reworded then.
+  "Upscaled for Wingsearch" is a row of the sheets like the others and is translated in no language yet.
   Names of artists, works, libraries, sources and licences are not translated.
   **A sentence that is reworded gets a new key, never a new meaning under the old one**, and the old key has to leave the workbooks.
   One that `master`'s workbooks never had leaves by taking them as `master` has them and running the script again,
@@ -5110,7 +5494,7 @@ and write nothing in the tree:
 `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index,
 `species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request,
 `docs-lines.test.mjs` runs `docs/sentence-lines.mjs` on this file and `e2e/README.md`,
-`plates.test.mjs` runs `plates/import-plates.py`,
+`plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
 plain Python with no package to install,
 on the committed record and on changed copies in a temp folder,
 `plate-style.test.mjs` runs the same import on one edited plate and,

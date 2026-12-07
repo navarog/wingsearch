@@ -1,13 +1,14 @@
-import { AfterViewInit, Component, ElementRef, Input, OnChanges, OnDestroy, ViewChild, inject, signal } from '@angular/core'
+import { AfterViewInit, Component, ElementRef, HostListener, Input, OnChanges, OnDestroy, ViewChild, inject, signal } from '@angular/core'
 import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
 import { openPlateCredits } from '../plates/plate-credits-dialog.component'
 import {
-  GROUND_TEXT, LICENCE_LINE, SAME_LICENCE, SCAN_VIA, creditLine, editedLine, groundDetail, groundFacts, licenceName, licenceWords,
-  scanWords, sceneWords,
+  GROUND_TEXT, LICENCE_LINE, SAME_LICENCE, SCAN_VIA, UPSCALED, creditLine, editedLine, groundDetail, groundFacts, licenceName,
+  licenceWords, scanWords, sceneWords,
 } from '../plates/plates.service'
 import { Plate } from './page-plates.service'
-import { STEPS, placing } from './plate-frame'
+import { STEPS, placing, placingBox } from './plate-frame'
+import { PLATE_SCREEN } from './plate-screen'
 
 /**
  * A card's plate on the card's page: the picture with its credit under it. The credit is the
@@ -28,6 +29,28 @@ import { STEPS, placing } from './plate-frame'
  * card's picture box with the bird in a part of it, and drawn whole the bird stood small in a tall
  * white frame. The frame's height comes with the plate from the first moment; where the bird is
  * in the picture comes with the credit, and the picture is then laid so that the bird fills the frame.
+ *
+ * The file is the card's, which has at most 355 by 340 pixels for the bird, and the page draws the
+ * bird larger than that: soft on a screen that has two or three device pixels to a CSS pixel. So a
+ * plate can have a larger picture (`plate.larger`), which holds the bird's box alone with more of
+ * the scan's pixels, and such a screen (`DENSE_SCREEN`) is given that one and not the card's. A
+ * screen with one device pixel to a CSS pixel asks for the card's file and nothing else, as before.
+ *
+ * The two files lie in different places of the frame, the bird in the same place. So the component
+ * asks the screen itself (`PLATE_SCREEN`) and draws one `<img>`: the file it chose, laid where that
+ * file belongs, both from the same answer. Each of the two has an element of its own, so that no
+ * picture is ever drawn in the other's place while its own is on the way. It is not a `<source>` with a media
+ * condition beside a rule of the stylesheet under the same condition: a browser follows a condition
+ * with its stylesheet at once and with a picture's file when it has it, and on paper, which counts
+ * as a dense screen, the card's picture was drawn in the place of the larger one.
+ *
+ * The page on its way to paper keeps the picture it has on the screen: the screen is not asked
+ * between `beforeprint` and `afterprint`, when the answer is the paper's. On paper the plate with
+ * its credit stays on one sheet, which the stylesheet says.
+ *
+ * A larger picture that does not arrive (a visit without a connection has the card's picture, which
+ * the card above is painted with, and may never have asked for the larger one) is given up: the
+ * plate is then drawn from the card's picture, as on every other screen.
  */
 @Component({
   standalone: false,
@@ -38,6 +61,7 @@ import { STEPS, placing } from './plate-frame'
 export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
   private translate = inject(TranslatePipe)
   private dialog = inject(MatDialog)
+  private screen = inject(PLATE_SCREEN)
 
   @Input()
   plate: Plate
@@ -56,10 +80,48 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
   /** The picture's address once its place has been seen; until then the page has no `<img>` for it. */
   readonly picture = signal<string | null>(null)
 
+  /** Whether the screen is one that is given the larger picture, as it last said. */
+  private readonly dense = signal(this.screen.matches)
+
+  /** Whether this plate's larger picture was asked for and did not arrive. */
+  private readonly lost = signal(false)
+
+  /** Between `beforeprint` and `afterprint` the screen's answer is the paper's, and is not taken. */
+  private printing = false
+
   private watcher: IntersectionObserver | null = null
+
+  // The screen as it is when this runs, and not as the event says it was: a browser can tell of a
+  // change to paper once the page is back on the screen.
+  private readonly askScreen = () => {
+    if (!this.printing)
+      this.dense.set(this.screen.matches)
+  }
+
+  constructor() {
+    this.screen.addEventListener('change', this.askScreen)
+  }
+
+  @HostListener('window:beforeprint')
+  toPaper(): void {
+    this.printing = true
+  }
+
+  @HostListener('window:afterprint')
+  fromPaper(): void {
+    this.printing = false
+  }
 
   get credit(): string {
     return creditLine(this.plate.credit)
+  }
+
+  /**
+   * The larger picture's address where it is the one to draw: on a screen that is given it, for a
+   * plate that has one and says where its bird is. Nothing for one whose larger picture did not arrive.
+   */
+  get larger(): string | null {
+    return this.plate.larger && this.plate.frame?.box && this.dense() && !this.lost() ? this.plate.larger : null
   }
 
   /**
@@ -76,13 +138,34 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
     return this.plate.frame ? `${STEPS} / ${this.plate.frame.height}` : null
   }
 
-  /** Where the picture lies in the frame, in percent of the frame. Nothing for a picture that is drawn whole. */
+  /**
+   * Where the drawn file lies in the frame, in percent of the frame: the card's picture so that its
+   * bird fills the frame, the larger picture in the place of the bird's box, which is all it holds.
+   * Nothing for a picture that is drawn whole.
+   */
   get placed(): Record<string, string> | null {
     const frame = this.plate.frame
     if (!frame?.box)
       return null
-    const { left, top, width, height } = placing(frame.box, frame.height)
+    const { left, top, width, height } = this.larger ? placingBox(frame.box, frame.height) : placing(frame.box, frame.height)
     return { position: 'absolute', left: `${left}%`, top: `${top}%`, width: `${width}%`, height: `${height}%` }
+  }
+
+  /**
+   * What the credit says of a larger picture that an upscaler enlarged, in the reader's language:
+   * said where that picture is the one drawn, and nothing for every other plate and every other screen.
+   */
+  get upscaled(): string {
+    return this.larger && this.plate.credit?.large === 'upscaled' ? this.words(UPSCALED) : ''
+  }
+
+  /**
+   * The larger picture did not arrive: it is given up, and the plate is drawn from the card's
+   * picture. Only the larger picture's element tells of it, and that element is gone, with its
+   * listener, once the card's picture is the one drawn.
+   */
+  onLost(): void {
+    this.lost.set(true)
   }
 
   /** The words before and after the source's name in the line that names who the scan comes from. */
@@ -130,6 +213,7 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
   ngOnChanges(): void {
     // Another card's plate, or this one's credit: the picture waits to be seen like the first one did.
     this.picture.set(null)
+    this.lost.set(false)
     this.watch()
   }
 
@@ -139,6 +223,7 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
 
   ngOnDestroy(): void {
     this.watcher?.disconnect()
+    this.screen.removeEventListener('change', this.askScreen)
   }
 
   private watch() {

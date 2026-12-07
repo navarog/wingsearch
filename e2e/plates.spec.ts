@@ -1,4 +1,7 @@
+import { existsSync } from 'node:fs'
+import { join } from 'node:path'
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
+import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, searchBox, tiles, birdCount, openFilters } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
@@ -195,6 +198,8 @@ const LIST_ABOUT = [
 const NOT_OFFICIAL = 'Note that this asset pack is not an official art that comes with Wingspan.'
 
 const PLATE = /\/assets\/cards\/birds-plates\/(\d+)\.webp$/
+// A plate's larger picture, which only a card's page asks for, and only on a screen with more device pixels than CSS pixels.
+const LARGER = /\/assets\/cards\/birds-plates\/large\/(\d+)\.webp$/
 const CREDITS = /\/assets\/data\/plates\.json$/
 // The scans live on Wikimedia Commons and at the Internet Archive, and the site must never fetch
 // from either: the pictures are its own files and the credit is a plain link.
@@ -202,10 +207,11 @@ const SOURCES = /(^|\.)(wikimedia\.org|wikipedia\.org|wikidata\.org|archive\.org
 
 /** What the page asks for, as it asks: plate pictures (with the status they came back with), the credits file, the sources. */
 function watch(context: BrowserContext) {
-  const seen = { plates: [] as string[], loaded: [] as number[], credits: [] as string[], sources: [] as string[] }
+  const seen = { plates: [] as string[], larger: [] as string[], loaded: [] as number[], credits: [] as string[], sources: [] as string[] }
   context.on('request', request => {
     const url = request.url()
     if (PLATE.test(url)) seen.plates.push(url)
+    if (LARGER.test(url)) seen.larger.push(url)
     if (CREDITS.test(url)) seen.credits.push(url)
     if (SOURCES.test(new URL(url).hostname)) seen.sources.push(url)
   })
@@ -236,6 +242,22 @@ const credit = (dialog: Locator) => pagePlate(dialog).locator('figcaption')
 const facts = (dialog: Locator) => credit(dialog).locator('.credit, .source, .ground')
 /** The page of a card: what scrolls. */
 const scroller = (page: Page) => page.locator('.card-page')
+/**
+ * The file the page's plate is drawn from, once it is drawn: the card's picture, or on a screen
+ * with more device pixels the plate's larger picture
+ * (plate-large.spec.ts holds which screen is given which, and that every plate here has one).
+ */
+const drawnFile = (img: HTMLImageElement) => img.complete && img.naturalWidth > 0 ? img.currentSrc : ''
+const pageFile = (id: number | string) => new RegExp(`/assets/cards/birds-plates/(large/)?${id}\\.webp$`)
+/**
+ * The address the page's plate is given as its `src`, which is the one picture it draws: the card's
+ * picture, and on a screen with more device pixels the plate's larger picture where the plate has one.
+ */
+const LARGER_FILES = join(__dirname, '..', 'src', 'assets', 'cards', 'birds-plates', 'large')
+async function pageSrc(page: Page, id: number | string) {
+  const dense = await page.evaluate(screen => matchMedia(screen).matches, DENSE_SCREEN)
+  return new RegExp(`assets/cards/birds-plates/${dense && existsSync(join(LARGER_FILES, `${id}.webp`)) ? 'large/' : ''}${id}\\.webp$`)
+}
 /** Tiles of the grid that are painted with a plate. */
 const platesInGrid = (page: Page) => page.locator('.card-grid .content-wrapper[style*="birds-plates/"]')
 /** The picture a tile or the dialog's card paints, as the address in its style. */
@@ -340,6 +362,7 @@ test('with nothing chosen, nothing of the pack is requested, and the panel has n
 
   await page.waitForLoadState('networkidle')
   expect(seen.plates, 'plate pictures requested with nothing chosen').toEqual([])
+  expect(seen.larger, 'larger plate pictures requested with nothing chosen').toEqual([])
   expect(seen.credits, 'credits file requested with nothing chosen').toEqual([])
   expect(seen.sources).toEqual([])
 })
@@ -386,6 +409,7 @@ test('with another pack chosen, no plate picture and no credits file is requeste
 
   await page.waitForLoadState('networkidle')
   expect(seen.plates, 'plate pictures requested with another pack chosen').toEqual([])
+  expect(seen.larger, 'larger plate pictures requested with another pack chosen').toEqual([])
   expect(seen.credits, 'credits file requested with another pack chosen').toEqual([])
   expect(seen.sources).toEqual([])
 })
@@ -419,9 +443,9 @@ for (const language of ['en', 'de'] as const) {
       await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${GRACKLE.id}\\.webp`))
       await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
       const whole = pagePlate(dialog).getByRole('img')
-      await expect(whole).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${GRACKLE.id}\\.webp$`))
+      await expect(whole).toHaveAttribute('src', await pageSrc(page, GRACKLE.id))
       await expect(whole).toHaveAccessibleName(`${GRACKLE.names[language]}: ${GRACKLE.credit}`)
-      await expect.poll(() => whole.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(446)
+      await expect.poll(() => whole.evaluate(drawnFile)).toMatch(pageFile(GRACKLE.id))
       await expect(facts(dialog)).toHaveText(
         [GRACKLE.credit, scanLine(words, GRACKLE.scanBy), words(GRACKLE.ground) + GRACKLE.detail])
       await expect(credit(dialog)).not.toContainText(`${words('Source')}:`)
@@ -845,8 +869,8 @@ for (const language of ['en', 'de'] as const) {
         await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${bird.id}\\.webp`))
         await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
         const whole = pagePlate(dialog).getByRole('img')
-        await expect(whole).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${bird.id}\\.webp$`))
-        await expect.poll(() => whole.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(446)
+        await expect(whole).toHaveAttribute('src', await pageSrc(page, bird.id))
+        await expect.poll(() => whole.evaluate(drawnFile)).toMatch(pageFile(bird.id))
 
         const ground = [words(bird.ground) + bird.detail, ...bird.facts.map(fact => fact(words))]
         await expect(facts(dialog)).toHaveText([bird.credit, scanLine(words, bird.scanBy, ARCHIVE), ...ground])
@@ -1038,9 +1062,11 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 }
 
 // On a phone the plate is the last part of the page. Its `<img>` is put in when its place comes
-// into view. The file is the one the card above is painted with, so the page asks for it once,
-// for the card, whether or not the visitor scrolls that far.
-test('on a phone the page\'s plate is put in when its place comes into view, and is the picture the card is painted with', async ({
+// into view. The card above is painted with the card's picture, which is asked for once, whether or
+// not the visitor scrolls that far. A phone has more device pixels than CSS pixels, so the plate
+// itself is the plate's larger picture: one more file, asked for once, and only when the plate's
+// place is in view.
+test('on a phone the page\'s plate is put in when its place comes into view: the larger picture, asked for once and only then', async ({
   page, context, baseURL, isMobile,
 }) => {
   test.skip(!isMobile, 'a phone: on a wide screen the plate is on the first screen')
@@ -1050,14 +1076,17 @@ test('on a phone the page\'s plate is put in when its place comes into view, and
   await page.waitForLoadState('networkidle')
   await expect(pagePlate(dialog).locator('.frame')).not.toBeInViewport()
   await expect(pagePlate(dialog).locator('img')).toHaveCount(0)
-  // One request so far, the card's.
+  // One request so far, the card's, and none for the larger picture.
+  const larger = (url: string) => LARGER.exec(url)[1] === String(GRACKLE.id)
   expect(seen.plates.filter(url => PLATE.exec(url)[1] === String(GRACKLE.id)).length).toBe(1)
+  expect(seen.larger.filter(larger)).toEqual([])
 
   await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
   await expect(pagePlate(dialog).getByRole('img')).toBeVisible()
-  await expect.poll(() => pagePlate(dialog).getByRole('img').evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(446)
-  // Still the one request: the page's plate is the file the card is painted with.
+  await expect.poll(() => pagePlate(dialog).getByRole('img').evaluate(drawnFile)).toMatch(/\/large\//)
+  // Still the one request for the card's picture, and one for the larger picture, which is what the plate is drawn from.
   expect(seen.plates.filter(url => PLATE.exec(url)[1] === String(GRACKLE.id)).length).toBe(1)
+  expect(seen.larger.filter(larger).length).toBe(1)
 })
 
 // The file of credits is fetched when the first plate is shown, so on a card's own address it

@@ -48,6 +48,10 @@
           @if (row.also) {
             <span class="ground">{{'Also on the plate' | translate}}: <i>{{row.also.join(', ')}}</i></span>
           }
+          <!-- The larger picture a card's page draws on a screen with more device pixels was enlarged by an upscaler. -->
+          @if (row.credit.large === 'upscaled') {
+            <span class="ground upscaled">{{'Upscaled for Wingsearch' | translate}}</span>
+          }
         </li>
       }
     </ul>
