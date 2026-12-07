@@ -111,6 +111,36 @@ describe('RulingTexts', () => {
     http.expectNone(() => true)
   })
 
+  it('says who wrote a translation: a machine, people with their credit, or nobody the file names', () => {
+    start(site('zz', true))
+    texts.text(first.text)
+    http.expectOne(FILE('zz')).flush({
+      rulings: {
+        [first.text]: { t: 'Zzz: das erste', m: true },
+        [second.text]: { t: 'Zzz: das zweite', c: 'Ada and Grace' },
+        [third.text]: { t: 'Zzz: das dritte' },
+      },
+      headings: {},
+    })
+
+    expect(texts.writer(first.text)).toEqual({ by: 'machine' })
+    expect(texts.writer(second.text)).toEqual({ by: 'people', credit: 'Ada and Grace' })
+    expect(texts.inEnglish(third.text)).toBe(false)
+    expect(texts.writer(third.text)).toBeNull()
+    // A ruling that is shown in English has no translation to have a writer.
+    expect(texts.writer(pictured.text)).toBeNull()
+  })
+
+  it('names no writer in English, and none before the file is there', () => {
+    start(site('en'))
+    expect(texts.writer(first.text)).toBeNull()
+    TestBed.resetTestingModule()
+    start(site('zz', true))
+    expect(texts.writer(first.text)).toBeNull()
+    http.expectOne(FILE('zz')).flush(rulingsFile())
+    expect(texts.writer(first.text)).toEqual({ by: 'machine' })
+  })
+
   it('finds a ruling by its English text as it is: a changed text has no translation', () => {
     start(site('zz', true))
     texts.text(first.text)

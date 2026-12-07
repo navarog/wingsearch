@@ -605,6 +605,20 @@ const reducer = createReducer(
     }),
 
     on(appActions.setLanguage, (state, action) => {
+        // Who wrote the texts that are not a printed edition's: the marks the builder of the language
+        // files writes on an entry (`m`: its fields a machine translated, `c`: the people who wrote a
+        // field), for the texts the card takes from the entry and under the names the card has for
+        // them. A field that people wrote is theirs whatever else is said of it.
+        const marksOf = (entry: object, texts: string[], renamed: { [field: string]: string } = {}) => {
+            const { m: machine, c: people } = entry as { m?: unknown, c?: unknown }
+            const name = (field: string) => renamed[field] || field
+            const c = Object.fromEntries(Object.entries(people && typeof people === 'object' ? people : {})
+                .map(([field, credit]) => [name(field), String(credit ?? '')])
+                .filter(([text]) => texts.includes(text)))
+            const m = (Array.isArray(machine) ? machine : []).map(name).filter(text => texts.includes(text) && !(text in c))
+            return { ...(m.length ? { m } : {}), ...(Object.keys(c).length ? { c } : {}) }
+        }
+
         const translateBirds = (card: BirdCard) => {
             const translatedKeys = ['Common name', 'Power text', 'Flavor text', 'Note']
             const bonusKeys = ['Anatomist', 'Cartographer', 'Historian', 'Photographer']
@@ -619,7 +633,8 @@ const reducer = createReducer(
 
             const bonuses = bonusKeys.reduce((acc, key) => ({...acc, [key]: translated[key]}), {})
             // `translated` names the texts the language has: the others are shown in English, and say so.
-            return { ...englishBird, ...mergeContent, ...bonuses, translated: Object.keys(mergeContent) }
+            const texts = Object.keys(mergeContent)
+            return { ...englishBird, ...mergeContent, ...bonuses, translated: texts, ...marksOf(translated, texts) }
         }
 
         const translateBonuses = (card: BonusCard) => {
@@ -635,7 +650,9 @@ const reducer = createReducer(
             const mergeContent = translatedKeys.reduce((acc, key) =>
                 (translated[key] && String(translated[key]).trim() ? { ...acc, [key]: String(translated[key]).trim() } : acc), {})
 
-            return { ...englishBonus, ...mergeContent, translated: Object.keys(mergeContent) }
+            const texts = Object.keys(mergeContent)
+            // The entry's own marks, which the renaming above copied with its fields.
+            return { ...englishBonus, ...mergeContent, translated: texts, ...marksOf(action.payload.bonuses[card.id] || {}, texts, renameKeys) }
         }
 
         const sortCardsByKey = (key: string, automaLast = false) => {
