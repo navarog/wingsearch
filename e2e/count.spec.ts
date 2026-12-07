@@ -839,7 +839,7 @@ test.describe('the words', () => {
   test('in a translated language the heading and the line are that language\'s, in the question and in the footer', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { views: VIEWS })
     const { page } = told
-    for (const language of ['de', 'jp', 'uk']) {
+    for (const language of ['de', 'ja', 'uk']) {
       const { other }: { other: Record<string, { Translated: string | null }> } =
         JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'i18n', `${language}.json`), 'utf8'))
       const words = (english: string) => other[english].Translated

@@ -146,7 +146,7 @@ test('the list of all credits says what was done in the rows of the edited plate
 // The line and its words are rows of the translation sheets. A language that has no words for them
 // yet shows them in English beside its own words for the rest of the credit; the day a translator
 // fills a row in, the line reads as the language file says, under the plate and in the list.
-for (const language of ['de', 'pl', 'jp']) {
+for (const language of ['de', 'pl', 'ja']) {
   test(`the line about the edit follows the language file, and is English where the file has no words for it (${language})`, async ({
     page, context, baseURL, request,
   }) => {
