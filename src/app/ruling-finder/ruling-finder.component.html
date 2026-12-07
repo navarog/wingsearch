@@ -89,6 +89,8 @@ as leaving it too. -->
                     <mat-icon svgIcon="externalLink"></mat-icon>
                   </span>
                 }
+                <!-- What the text is. Its link is the same source, and is counted as the icon's is. -->
+                <app-ruling-note class="in-row" [ruling]="entry" [counted]="true"></app-ruling-note>
               </div>
               <div class="ruling-text" [innerHTML]="entry.text | iconize | safe" appLinkWatcher></div>
               @if (entry.general && entry.cards.length) {
@@ -112,9 +114,11 @@ as leaving it too. -->
     }
   } @else {
     <div class="finder-intro">
+      <!-- "In this site's summary": a ruling's text is the site's summary of an answer, as the note
+      beside each ruling says, and this sentence used to read as if the answers themselves were shown. -->
       <p>Type a question about the rules of Wingspan. This page looks through the {{ total }} rulings
-        collected on this site and shows the closest ones, each with its cards and its source. It does
-        not write an answer of its own.</p>
+        collected on this site and shows the closest ones, each in this site's summary, with its cards
+        and its source. It does not write an answer of its own.</p>
       <p class="examples-label">For example:</p>
       <ul class="examples">
         @for (example of examples; track example) {

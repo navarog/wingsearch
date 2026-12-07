@@ -50,6 +50,7 @@ import { AnalyticsEventDirective } from './analytics-event.directive'
 import { ApplinkDirective } from './applink.directive'
 import { PressToOpenDirective } from './press-to-open.directive'
 import { RulingSourcePipe } from './ruling-source.pipe'
+import { RulingNoteComponent } from './ruling-note/ruling-note.component'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
@@ -90,6 +91,7 @@ import { SitePlatformLocation } from './browser-history'
     ApplinkDirective,
     PressToOpenDirective,
     RulingSourcePipe,
+    RulingNoteComponent,
     FitTextDirective,
     SafePipe,
     SpeciesLinksComponent,

@@ -8,34 +8,39 @@
     "Explanatory text":"Body parts include beak, belly, bill, breast, cap, chin, collar, crest, crown, eye, face, head, neck, rump, shoulder, tail, throat, wing",
     "VP":"2 to 3 birds: 3[point]; 4+ birds: 7[point]",
     "%":22,
-    "Note":"Include these terms, if you play with:<br>European expansion: back, leg, toe<br>Oceania expansion: back, ear, foot, head, mouth, wattle<br>Asia: brow, nape, vent, wattle<br><ul><li>The Azure Tit, Willow Tit, and White-Browed Tit-Warbler do not qualify for the Anatomist card: in this case, \"tit\" comes from an Old English word meaning \"small thing.\"<\/li><\/ul><br>Americas expansion: brow, ear, foot, head, leg, nape, tuft, wattle",
+    "Note":"Include these terms, if you play with:<br>European expansion: back, leg, toe<br>Oceania expansion: back, ear, foot, head, mouth, wattle<br>Asia: brow, nape, vent, wattle<br><ul><li>The Azure Tit, Willow Tit, and White-Browed Tit-Warbler do not qualify for the Anatomist card: in this case, \"tit\" comes from an Old English word meaning \"small thing.\"<\/li><\/ul><br>Americas expansion: brow, ear, foot, head, leg, nape, tuft, wattle<br><br>The Asia expansion's printing of this card gives 6 points for 4+ birds.",
     "VP Average":1.25,
     "CardType":"Bonus",
     "rulings":[
       {
         "id":"20230110",
         "text":"The <strong applink=\"\/card\/1000\">Anatomist<\/strong> bonus card was reprinted in the Asia expansion with 6 points instead of 7 for 4+ birds. The change was unintentional, but the most recent version of the card is the official one.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-asia\/comment-page-16\/#comment-58045"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-asia\/comment-page-16\/#comment-58045",
+        "modelDrafted":true
       },
       {
         "id":"20190724",
         "text":"Only the keywords listed on the card and in the relevant sections of the expansion rulebooks qualify a bird. Substrings that coincide with body-part names do not count when they do not refer to a body part (e.g., the <i>wing<\/i> in <strong applink=\"\/card\/56\">Burrowing Owl<\/strong>).",
-        "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/373729773330631\/?comment_id=373775476659394&reply_comment_id=373779623325646"
+        "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/373729773330631\/?comment_id=373775476659394&reply_comment_id=373779623325646",
+        "modelEdited":true
       },
       {
         "id":"20200528",
         "text":"Both <i>\"beak\"<\/i> and <i>\"head\"<\/i> are on the <strong applink=\"\/card\/1000\">Anatomist<\/strong> list, so birds such as <strong applink=\"\/card\/42\">Blue Grosbeak<\/strong> and <strong applink=\"\/card\/164\">Loggerhead Shrike<\/strong> count. <i>\"Horn\"<\/i> is not on the list, so <strong applink=\"\/card\/150\">Horned Lark<\/strong> does not count; follow the printed list strictly, including the additions in the expansion rulebooks.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-19\/#comment-38985"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-19\/#comment-38985",
+        "modelDrafted":true
       },
       {
         "id":"20201116",
         "text":"<i>Back<\/i> is a body part for this bonus card, as listed in the <i>European Expansion<\/i> rulebook (<i>\"Anatomist (birds with body parts in their names): back, leg, toe\"<\/i>), so <strong applink=\"\/card\/61\">Canvasback<\/strong> counts toward it.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-27\/#comment-42572"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-27\/#comment-42572",
+        "modelDrafted":true
       },
       {
         "id":"20240909",
         "text":"<strong applink=\"\/card\/380\">Desert Wheatear<\/strong> counts toward the <strong applink=\"\/card\/1000\">Anatomist<\/strong> bonus card (<i>\"ear\"<\/i>).",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-70\/#comment-86747"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-70\/#comment-86747",
+        "modelDrafted":true
       },
       {
         "id":"20200229",
@@ -45,12 +50,14 @@
       {
         "id":"20210701",
         "text":"A single bird may count toward more than one bonus card. These bonus cards never look at scientific (Latin) names, and other language editions handle them differently, so check the rulebook of the edition you are playing.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-33\/#comment-46914"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-33\/#comment-46914",
+        "modelDrafted":true
       },
       {
         "id":"20251210",
         "text":"Words that refer to a body part only figuratively do not count: the <i>\"poll\"<\/i> in <strong applink=\"\/card\/474\">Blackpoll Warbler<\/strong> and the <i>\"start\"<\/i> in redstart names are interpretations of a word rather than anatomical words. A group may agree to count them, as long as it is consistent.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-77\/#comment-139622"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-77\/#comment-139622",
+        "modelDrafted":true
       }
     ]
   },
@@ -118,7 +125,8 @@
       {
         "id":"20220814",
         "text":"For <strong applink=\"\/card\/1002\">Behaviorist<\/strong>, a column is a straight stack of card slots within a single row position across the three habitats. The birds with 3 different power colors must all be in the same column; colors matched diagonally or in other arrangements do not count.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-48\/#comment-54303"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-48\/#comment-54303",
+        "modelDrafted":true
       }
     ]
   },
@@ -138,7 +146,8 @@
       {
         "id":"20260116",
         "text":"Hummingbird cards are birds and count toward bonus cards in the ordinary way, including <strong applink=\"\/card\/1003\">Bird Bander<\/strong>, <strong applink=\"\/card\/1010\">Ecologist<\/strong>, <strong applink=\"\/card\/1012\">Ethologist<\/strong>, <strong applink=\"\/card\/1022\">Passerine Specialist<\/strong>, <strong applink=\"\/card\/1046\">Small Clutch Specialist<\/strong>, and the Data Analyst and Ranger bonus cards.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-americas-expansion\/comment-page-7\/#comment-143888"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-americas-expansion\/comment-page-7\/#comment-143888",
+        "modelDrafted":true
       }
     ]
   },
@@ -178,12 +187,14 @@
       {
         "id":"20250704",
         "text":"Birds that eat [wild] do not count toward <strong applink=\"\/card\/1005\">Bird Feeder<\/strong>; bonus cards that name a specific food icon only count birds showing that icon.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-75\/#comment-127995"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-75\/#comment-127995",
+        "modelDrafted":true
       },
       {
         "id":"20221106",
         "text":"The food [die] symbol always means, <i>\"Remove a die from the birdfeeder and gain the food noted on it from the supply.\"<\/i>",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-asia\/comment-page-13\/#comment-56608"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-asia\/comment-page-13\/#comment-56608",
+        "modelDrafted":true
       }
     ]
   },
@@ -203,12 +214,14 @@
       {
         "id":"20210330",
         "text":"Count only [egg] tokens sitting on a bird card at game end; eggs printed on the card art do not count.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-33\/#comment-45468"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-33\/#comment-45468",
+        "modelDrafted":true
       },
       {
         "id":"20201104a",
         "text":"Any bird with 4 or more [egg] on it at game end counts; the number does not have to be exactly 4.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-26\/#comment-42392"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-26\/#comment-42392",
+        "modelDrafted":true
       }
     ]
   },
@@ -244,17 +257,20 @@
       {
         "id":"20200331",
         "text":"<i>\"Turkey\"<\/i> does not count as a geography term for the <strong applink=\"\/card\/1007\">Cartographer<\/strong> bonus card, and neither does <i>\"turkey vulture\"<\/i> (turkey vultures are named after the bird, not the country).",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-14\/#comment-37518"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-14\/#comment-37518",
+        "modelDrafted":true
       },
       {
         "id":"20240526",
         "text":"<i>\"Wood\"<\/i> (singular) in a bird's name is not a geography term for the <strong applink=\"\/card\/1007\">Cartographer<\/strong> bonus card, so birds such as <strong applink=\"\/card\/256\">Wood Stork<\/strong> and woodswallows do not count.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-69\/#comment-69544"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-69\/#comment-69544",
+        "modelDrafted":true
       },
       {
         "id":"20241104",
         "text":"<strong applink=\"\/card\/417\">Red Junglefowl<\/strong> counts toward the <strong applink=\"\/card\/1007\">Cartographer<\/strong> bonus card, since <i>\"jungle\"<\/i> appears in its name.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-asia\/comment-page-20\/#comment-98217"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-asia\/comment-page-20\/#comment-98217",
+        "modelDrafted":true
       },
       {
         "id":"02c",
@@ -264,7 +280,8 @@
       {
         "id":"20201230a",
         "text":"<strong applink=\"\/card\/1007\">Cartographer<\/strong> awards a flat bonus for the tier reached, not points per qualifying bird: at least 2 qualifying birds scores 3 points, at least 4 scores 7 points.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-29\/#comment-43330"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-29\/#comment-43330",
+        "modelDrafted":true
       },
       {
         "id":"20200229",
@@ -274,7 +291,8 @@
       {
         "id":"20210701",
         "text":"A single bird may count toward more than one bonus card. These bonus cards never look at scientific (Latin) names, and other language editions handle them differently, so check the rulebook of the edition you are playing.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-33\/#comment-46914"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-33\/#comment-46914",
+        "modelDrafted":true
       }
     ]
   },
@@ -346,22 +364,26 @@
       {
         "id":"20240207",
         "text":"Score only one habitat for the <strong applink=\"\/card\/1010\">Ecologist<\/strong> bonus card, even if two or three habitats are tied for the fewest birds; the maximum score is therefore 10 points.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-67\/#comment-66936"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-67\/#comment-66936",
+        "modelDrafted":true
       },
       {
         "id":"20241129",
         "text":"A habitat with no birds counts as your habitat with the fewest birds (0 birds), so an empty habitat scores 0 points.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-71\/#comment-103099"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-71\/#comment-103099",
+        "modelDrafted":true
       },
       {
         "id":"20260116",
         "text":"Hummingbird cards are birds and count toward bonus cards in the ordinary way, including <strong applink=\"\/card\/1003\">Bird Bander<\/strong>, <strong applink=\"\/card\/1010\">Ecologist<\/strong>, <strong applink=\"\/card\/1012\">Ethologist<\/strong>, <strong applink=\"\/card\/1022\">Passerine Specialist<\/strong>, <strong applink=\"\/card\/1046\">Small Clutch Specialist<\/strong>, and the Data Analyst and Ranger bonus cards.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-americas-expansion\/comment-page-7\/#comment-143888"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-americas-expansion\/comment-page-7\/#comment-143888",
+        "modelDrafted":true
       },
       {
         "id":"20260716",
         "text":"Bird powers only take effect once the bird has been played, so <strong applink=\"\/card\/570\">Western Yellow Wagtail<\/strong> does not count double for <strong applink=\"\/card\/1027\">Visionary Leader<\/strong> if you leave it in your hand. For <strong applink=\"\/card\/1010\">Ecologist<\/strong>, counting it twice does raise the number of birds in its habitat, so if the habitats otherwise hold equal numbers of birds, its habitat is no longer the one with the fewest.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-82\/#comment-162950"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-82\/#comment-162950",
+        "modelDrafted":true
       }
     ]
   },
@@ -413,7 +435,8 @@
       {
         "id":"20260206",
         "text":"<strong applink=\"\/card\/424\">Rose-Ringed Parakeet<\/strong> does not count toward the <strong applink=\"\/card\/1040\">Endangered Species Protector<\/strong> bonus card even if it was used to copy a <i>\"When Played\"<\/i> power that scored or drew bonus cards. Only the abilities printed on the card matter during bonus scoring.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-european-expansion\/comment-page-13\/#comment-146650"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-european-expansion\/comment-page-13\/#comment-146650",
+        "modelDrafted":true
       }
     ]
   },
@@ -433,12 +456,14 @@
       {
         "id":"20230309",
         "text":"At the end of the game, choose one habitat (row), ignore the other two, and score 2 points for each <i>distinct<\/i> power color present in that row (including white\/no power), not 2 points per bird. Multiple birds of the same color score that color only once, so 4 brown and 1 white bird score 4 points; the maximum is 8 points, from at least 4 birds of 4 different colors in one row.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-european-expansion\/comment-page-10\/#comment-59531"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-european-expansion\/comment-page-10\/#comment-59531",
+        "modelDrafted":true
       },
       {
         "id":"20260116",
         "text":"Hummingbird cards are birds and count toward bonus cards in the ordinary way, including <strong applink=\"\/card\/1012\">Ethologist<\/strong>.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-americas-expansion\/comment-page-7\/#comment-143888"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-americas-expansion\/comment-page-7\/#comment-143888",
+        "modelDrafted":true
       }
     ]
   },
@@ -458,12 +483,14 @@
       {
         "id":"20210321",
         "text":"<strong applink=\"\/card\/35\">Black-Billed Magpie<\/strong> is not a predator bird and does not count for the <strong applink=\"\/card\/1013\">Falconer<\/strong> bonus card; a bird is a predator only if it has the [predator] icon before its power text.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-32\/#comment-45312"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-32\/#comment-45312",
+        "modelDrafted":true
       },
       {
         "id":"20200405",
         "text":"A bird with a [predator] power qualifies for <strong applink=\"\/card\/1013\">Falconer<\/strong> regardless of the color of that power, despite the specification of brown powers in this bonus card's Appendix entry.",
-        "source":"https:\/\/www.boardgamegeek.com\/thread\/2153031\/article\/34459426#34459426"
+        "source":"https:\/\/www.boardgamegeek.com\/thread\/2153031\/article\/34459426#34459426",
+        "modelEdited":true
       }
     ]
   },
@@ -483,7 +510,8 @@
       {
         "id":"20211129",
         "text":"Only birds printed with the [fish] icon count for <strong applink=\"\/card\/1014\">Fishery Manager<\/strong>; a bird whose food cost shows only a [wild] (any food type) symbol does not count.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-39\/#comment-49006"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-39\/#comment-49006",
+        "modelDrafted":true
       }
     ]
   },
@@ -503,7 +531,8 @@
       {
         "id":"20250401",
         "text":"<strong applink=\"\/card\/1015\">Food Web Expert<\/strong> counts only birds whose food cost is [invertebrate] and nothing else. A bird with any other food symbol in its cost, even as an alternative, counts for 0. The appendix reads: <i>\"Count the number of birds that have [invertebrate] in their food cost and no other symbols.\"<\/i>",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-74\/#comment-119182"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-74\/#comment-119182",
+        "modelDrafted":true
       }
     ]
   },
@@ -559,12 +588,14 @@
       {
         "id":"20230615",
         "text":"The Ranger bonus cards use strict ascending\/descending, so repeated point values break the series (unlike <strong>Data Analyst<\/strong>, which explicitly allows equal wingspans). With scores of 6, 5, 5, 4, 3 in [forest], <strong applink=\"\/card\/1042\">Forest Ranger<\/strong> scores only the longest strictly ascending or descending series: 5, 4, 3.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-59\/#comment-61075"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-59\/#comment-61075",
+        "modelDrafted":true
       },
       {
         "id":"20221228a",
         "text":"Tied scores do not count as ascending or descending - 5 is not higher than 5 - so scores of 1-2-2-3-5 in [forest] count as a sequence of three, not five, and a run of 5, 5, 3, 3, 3 forms no sequence at all.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-53\/#comment-57716"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-53\/#comment-57716",
+        "modelDrafted":true
       }
     ]
   },
@@ -636,7 +667,8 @@
       {
         "id":"20221106a",
         "text":"Tied scores do not count as ascending or descending\u20145 is not higher than 5\u2014so a run of birds worth 5, 5, 3, 3, 3 points does not form an ascending or descending sequence.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-asia\/comment-page-13\/#comment-56613"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-asia\/comment-page-13\/#comment-56613",
+        "modelDrafted":true
       }
     ]
   },
@@ -672,7 +704,8 @@
       {
         "id":"20260812",
         "text":"Score 1 point for each [hummingbird] space on your hummingbird track that you have reached or exceeded.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-americas-expansion\/comment-page-14\/#comment-167903"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-americas-expansion\/comment-page-14\/#comment-167903",
+        "modelDrafted":true
       }
     ]
   },
@@ -740,12 +773,14 @@
       {
         "id":"20201230a",
         "text":"A bonus card with tiered scoring awards only the amount for the tier reached, not points per qualifying bird. On <strong applink=\"\/card\/1007\">Cartographer<\/strong> you must have at least 2 qualifying birds to score 3 points and at least 4 to score 7 points.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-29\/#comment-43330"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-29\/#comment-43330",
+        "modelDrafted":true
       },
       {
         "id":"20201227",
         "text":"Only one scoring category on a bonus card is scored: score either for 1 set of the 4 nest types or for 2 or more sets, not both.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-oceania-expansion\/comment-page-29\/#comment-43227"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-oceania-expansion\/comment-page-29\/#comment-43227",
+        "modelDrafted":true
       }
     ]
   },
@@ -765,12 +800,14 @@
       {
         "id":"20200125",
         "text":"A [star] nest counts toward end-of-round goals in every round of the game: a bird whose [star] counted toward a nest goal in one round still counts toward a nest goal in a later round.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-14\/#comment-36448"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-14\/#comment-36448",
+        "modelDrafted":true
       },
       {
         "id":"20190629",
         "text":"A bird with a [star] nest counts as any nest type, so it counts toward every bonus card whose nest requirement it can satisfy, and toward more than one of them at the same time.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-5\/#comment-33382"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-5\/#comment-33382",
+        "modelDrafted":true
       }
     ]
   },
@@ -826,7 +863,8 @@
       {
         "id":"20260116",
         "text":"Hummingbird cards are birds and count toward bonus cards in the ordinary way, including <strong applink=\"\/card\/1003\">Bird Bander<\/strong>, <strong applink=\"\/card\/1010\">Ecologist<\/strong>, <strong applink=\"\/card\/1012\">Ethologist<\/strong>, <strong applink=\"\/card\/1022\">Passerine Specialist<\/strong>, <strong applink=\"\/card\/1046\">Small Clutch Specialist<\/strong>, and the Data Analyst and Ranger bonus cards.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-americas-expansion\/comment-page-7\/#comment-143888"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-americas-expansion\/comment-page-7\/#comment-143888",
+        "modelDrafted":true
       }
     ]
   },
@@ -853,7 +891,7 @@
     "Automa":"X",
     "Condition":"Birds with colors in their names",
     "Explanatory text":"Colors include ash, black, blue, bronze, brown, cerulean, chestnut, ferruginous, gold, gray, green, indigo, lazuli, purple, red, rose, roseate, ruby, ruddy, rufous, snowy, violet, white, yellow",
-    "VP":"4 to 5 birds: 3[point]; 6+ birds: 7[point]",
+    "VP":"4 to 5 birds: 3[point]; 6+ birds: 6[point]",
     "%":34,
     "Note":"Include these terms, if you play with:<br>European expansion: coal, grey<br>Oceania expansion: crimson, orange, pink, rufous, silver, sulphur, tawny<br>Asia: azure, emerald, fire, olive, plumbeous, teal, verditer, violet<br><br>The European Expansion rulebook erroneously includes honey as a term for the Photographer bonus card. Honey does not count as a color word.<br><br><ul><li>Coppersmith Barbet does not qualify for the Photographer card.<\/li><\/ul><br>Americas expansion: amethyst, banana, cinnamon, clay-colored, crimson, fire, gilded, hyacinth, orange, rufescent, scarlet, teal, topaz, turquoise, ultramarine, vermilion",
     "VP Average":0.75,
@@ -867,27 +905,32 @@
       {
         "id":"20230529",
         "text":"<strong applink=\"\/card\/361\">Baya Weaver<\/strong> does not count toward the <strong applink=\"\/card\/1023\">Photographer<\/strong> bonus card. That card looks for colors as words or as part of compound words, and <i>\"Baya\"<\/i> is its own word, not a compound of <i>\"bay\"<\/i> and <i>\"a\"<\/i>.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-59\/#comment-60794"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-59\/#comment-60794",
+        "modelDrafted":true
       },
       {
         "id":"20210401",
         "text":"<i>Rainbow<\/i> is not a color and does not count toward this bonus card.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-oceania-expansion\/comment-page-32\/#comment-45517"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-oceania-expansion\/comment-page-32\/#comment-45517",
+        "modelDrafted":true
       },
       {
         "id":"20220521",
         "text":"<i>Redstart<\/i> and <i>yellowthroat<\/i> both count toward this bonus card; a full list of qualifying colors appears on page 4 of the Appendix.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-47\/#comment-52687"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-47\/#comment-52687",
+        "modelDrafted":true
       },
       {
         "id":"20191203b",
         "text":"The only keywords that qualify a bird to count toward this bonus card are those listed thereon, those in the relevant sections of the expansion rulebooks (excluding <i>honey<\/i>, which the <i>European Expansion<\/i> rulebook listed but which stopped being a keyword when the Oceania Expansion was released), and <i>violet<\/i>, which appears on <strong applink=\"\/card\/440\">Violet Cuckoo<\/strong> and <strong applink=\"\/card\/239\">Violet-Green Swallow<\/strong>. Substrings of bird names that coincide with color names do not count toward this bonus when not referring to colors (e.g., the <i>red<\/i> in <strong applink=\"\/card\/24\">Barred Owl<\/strong>), but see <strong applink=\"\/card\/174\">Northern Bobwhite<\/strong>.",
-        "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/373729773330631\/?comment_id=373775476659394&reply_comment_id=373779623325646"
+        "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/373729773330631\/?comment_id=373775476659394&reply_comment_id=373779623325646",
+        "modelEdited":true
       },
       {
         "id":"20220610",
         "text":"The point values on this bonus card are totals, not per-bird: if you have the number of qualifying birds shown, you gain that number of points in total.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-47\/#comment-53061"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-47\/#comment-53061",
+        "modelDrafted":true
       },
       {
         "id":"20200229",
@@ -897,7 +940,8 @@
       {
         "id":"20210701",
         "text":"A single bird may count toward more than one bonus card. These bonus cards never look at scientific (Latin) names, and other language editions handle them differently, so check the rulebook of the edition you are playing.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-33\/#comment-46914"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-33\/#comment-46914",
+        "modelDrafted":true
       }
     ]
   },
@@ -917,12 +961,14 @@
       {
         "id":"20200125",
         "text":"A [star] nest counts toward end-of-round goals in every round of the game: a bird whose [star] counted toward a nest goal in one round still counts toward a nest goal in a later round.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-14\/#comment-36448"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-14\/#comment-36448",
+        "modelDrafted":true
       },
       {
         "id":"20190629",
         "text":"A bird with a [star] nest counts as any nest type, so it counts toward every bonus card whose nest requirement it can satisfy, and toward more than one of them at the same time.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-5\/#comment-33382"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-5\/#comment-33382",
+        "modelDrafted":true
       }
     ]
   },
@@ -958,12 +1004,14 @@
       {
         "id":"01",
         "text":"The condition is <i>\"Birds that eat [rodent]\"<\/i>, not <i>\"Birds that only eat [rodent]\"<\/i>, and the clarification text is <i>\"Any bird with a [rodent] symbol. The bird may also eat other kinds of food.\"<\/i> (These misprints were corrected in the third printing, and a corrected card is available in the update pack.)",
-        "source":"Card update pack."
+        "source":"Card update pack.",
+        "modelEdited":true
       },
       {
         "id":"20220213",
         "text":"Only birds showing the [rodent] symbol in their printed food cost count; a [wild] (any food) symbol, e.g. <strong applink=\"\/card\/6\">American Crow<\/strong>, does not count.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-42\/#comment-50542"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-42\/#comment-50542",
+        "modelDrafted":true
       }
     ]
   },
@@ -988,7 +1036,8 @@
       {
         "id":"20210107",
         "text":"<strong applink=\"\/card\/54\">Brown-Headed Cowbird<\/strong> has no nest type, so it does not count toward the <strong applink=\"\/card\/1037\">Site Selection Expert<\/strong> bonus card; it is not treated as a [star] nest.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-30\/#comment-43473"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-30\/#comment-43473",
+        "modelDrafted":true
       }
     ]
   },
@@ -1008,7 +1057,8 @@
       {
         "id":"20260116",
         "text":"Hummingbird cards are birds and count toward bonus cards in the ordinary way, including <strong applink=\"\/card\/1003\">Bird Bander<\/strong>, <strong applink=\"\/card\/1010\">Ecologist<\/strong>, <strong applink=\"\/card\/1012\">Ethologist<\/strong>, <strong applink=\"\/card\/1022\">Passerine Specialist<\/strong>, <strong applink=\"\/card\/1046\">Small Clutch Specialist<\/strong>, and the Data Analyst and Ranger bonus cards.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-americas-expansion\/comment-page-7\/#comment-143888"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-americas-expansion\/comment-page-7\/#comment-143888",
+        "modelDrafted":true
       }
     ]
   },
@@ -1044,22 +1094,26 @@
       {
         "id":"20250201",
         "text":"<strong applink=\"\/card\/395\">Great Indian Bustard<\/strong> can score bonus cards that specify <i>\"at end of game\"<\/i> or <i>\"at game end,\"<\/i> such as <strong applink=\"\/card\/1027\">Visionary Leader<\/strong> and <strong applink=\"\/card\/1049\">Winter Feeder<\/strong>, when its power is used mid-game.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-72\/#comment-112572"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-72\/#comment-112572",
+        "modelDrafted":true
       },
       {
         "id":"20230219",
         "text":"Birds in hand that score for <strong applink=\"\/card\/1027\">Visionary Leader<\/strong> do not count for <strong>Endangered Species<\/strong>, which counts only birds played on your player mat; cards referring to bird cards look only at played birds unless stated otherwise.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-56\/#comment-59162"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-56\/#comment-59162",
+        "modelDrafted":true
       },
       {
         "id":"20230125",
         "text":"<strong applink=\"\/card\/395\">Great Indian Bustard<\/strong> caches [seed] equal to <strong applink=\"\/card\/1027\">Visionary Leader<\/strong>'s value when the Bustard is played (each [seed] is worth 1 point), and <strong applink=\"\/card\/1027\">Visionary Leader<\/strong> is also scored normally at game end. Example: 6 [card] in hand when the Bustard is played caches 4 [seed]; at game end score for the [card] then in hand.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-55\/#comment-58254"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-55\/#comment-58254",
+        "modelDrafted":true
       },
       {
         "id":"20260716",
         "text":"Bird powers only take effect once the bird has been played, so <strong applink=\"\/card\/570\">Western Yellow Wagtail<\/strong> does not count double for <strong applink=\"\/card\/1027\">Visionary Leader<\/strong> if you leave it in your hand. For <strong applink=\"\/card\/1010\">Ecologist<\/strong>, counting it twice does raise the number of birds in its habitat, so if the habitats otherwise hold equal numbers of birds, its habitat is no longer the one with the fewest.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-82\/#comment-162950"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-82\/#comment-162950",
+        "modelDrafted":true
       }
     ]
   },
@@ -1079,12 +1133,14 @@
       {
         "id":"20230610",
         "text":"<strong applink=\"\/card\/1028\">Viticulturalist<\/strong> counts only birds showing the [fruit] icon; [wild] and [nectar] icons do not count for it.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-59\/#comment-61023"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-59\/#comment-61023",
+        "modelDrafted":true
       },
       {
         "id":"20200327",
         "text":"Birds that eat [wild] do not count toward <strong applink=\"\/card\/1028\">Viticulturalist<\/strong>; only birds showing the [fruit] icon qualify. This applies to every food-based bonus card.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-14\/#comment-37397"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-14\/#comment-37397",
+        "modelDrafted":true
       }
     ]
   },
@@ -1104,7 +1160,8 @@
       {
         "id":"20201229",
         "text":"Adjacent birds with the exact same wingspan count as part of an ascending or descending sequence for this bonus card.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-oceania-expansion\/comment-page-29\/#comment-43292"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-oceania-expansion\/comment-page-29\/#comment-43292",
+        "modelDrafted":true
       },
       {
         "id":"20201204",
@@ -1145,7 +1202,8 @@
       {
         "id":"20221106a",
         "text":"Tied scores do not count as ascending or descending\u20145 is not higher than 5\u2014so a run of birds worth 5, 5, 3, 3, 3 points does not form an ascending or descending sequence.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-asia\/comment-page-13\/#comment-56613"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-asia\/comment-page-13\/#comment-56613",
+        "modelDrafted":true
       }
     ]
   },
@@ -1197,17 +1255,20 @@
       {
         "id":"20250524",
         "text":"[seed] cached on <strong applink=\"\/card\/76\">Coal Tit<\/strong> or <strong applink=\"\/card\/115\">Eurasian Nuthatch<\/strong> is not in your supply, so it does not count toward <strong applink=\"\/card\/1049\">Winter Feeder<\/strong> even though you may spend it at any time.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-68\/#comment-124932"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-68\/#comment-124932",
+        "modelDrafted":true
       },
       {
         "id":"20221226",
         "text":"When scoring this bonus card immediately with <strong applink=\"\/card\/418\">Red-Crowned Crane<\/strong>, ignore the <i>\"at game end\"<\/i> wording and score based on the food currently in your personal supply.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-53\/#comment-57681"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-53\/#comment-57681",
+        "modelDrafted":true
       },
       {
         "id":"20250201",
         "text":"<strong applink=\"\/card\/395\">Great Indian Bustard<\/strong> can score bonus cards that specify <i>\"at end of game\"<\/i> or <i>\"at game end,\"<\/i> such as <strong applink=\"\/card\/1027\">Visionary Leader<\/strong> and <strong applink=\"\/card\/1049\">Winter Feeder<\/strong>, when its power is used mid-game.",
-        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-72\/#comment-112572"
+        "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-72\/#comment-112572",
+        "modelDrafted":true
       }
     ]
   },

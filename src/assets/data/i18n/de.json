@@ -5217,88 +5217,88 @@
       "Name": "Vogelz\u00fcchter",
       "Condition": "V\u00f6gel mit vollen Nestern",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle die Anzahl deiner V\u00f6gel, auf denen die maximal m\u00f6gliche Anzahl an Eiern liegt (deren Ei-Limit voll ausgereizt ist).<br>V\u00f6gel, auf deren Karte keine Eier abgebildet sind (deren Ei-Limit 0 ist), z\u00e4hlen nicht f\u00fcr diese Bonuskarte. Sie haben kein volles Nest.",
-      "Note": null
+      "VP": null,
+      "Note": "Z\u00e4hle die Anzahl deiner V\u00f6gel, auf denen die maximal m\u00f6gliche Anzahl an Eiern liegt (deren Ei-Limit voll ausgereizt ist).<br>V\u00f6gel, auf deren Karte keine Eier abgebildet sind (deren Ei-Limit 0 ist), z\u00e4hlen nicht f\u00fcr diese Bonuskarte. Sie haben kein volles Nest."
     },
     "1040": {
       "English name": "Endangered Species Protector",
       "Name": "Bewahrer gef\u00e4hrdeter Arten",
-      "Condition": "V\u00f6gel, mit denen du Bonuskarten ziehen oder werten kannst.",
+      "Condition": "V\u00f6gel, mit denen du Bonuskarten ziehen oder werten kannst",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle, wie viele deiner gespielten V\u00f6gel das links gezeigte Symbol haben. Dies sind immer V\u00f6gel, die dir erlauben neue Bonuskarten zu ziehen oder Bonuskarten zu werten. In der Asienerweiterung sind dies:<br>Affenadler<br>Gro\u00dfer Adjutant<br>Indiengeier<br>Indische Trappe<br>L\u00f6ffelstrandl\u00e4ufer<br>Mandschurenkranich<br>Nipponibis<br>Wei\u00dfkopf-Ruderente",
-      "Note": null
+      "VP": "3[point] pro Vogel",
+      "Note": "Z\u00e4hle, wie viele deiner gespielten V\u00f6gel das links gezeigte Symbol haben. Dies sind immer V\u00f6gel, die dir erlauben neue Bonuskarten zu ziehen oder Bonuskarten zu werten. In der Asienerweiterung sind dies:<br>Affenadler<br>Gro\u00dfer Adjutant<br>Indiengeier<br>Indische Trappe<br>L\u00f6ffelstrandl\u00e4ufer<br>Mandschurenkranich<br>Nipponibis<br>Wei\u00dfkopf-Ruderente"
     },
     "1041": {
       "English name": "Forest Population Monitor",
       "Name": "Waldbestandsw\u00e4chter",
       "Condition": "Unterschiedliche Nestarten im [forest]",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle, wie viele V\u00f6gel mit unterschiedlichen Nestarten du in den entsprechenden Lebensraum gespielt hast.<br>Du darfst jedes Sternnest als einen der anderen Nesttypen z\u00e4hlen oder als eigenen 5. Nesttyp. Beispiel: Ein Schalennest, ein Plattformnest und 4 Sternnester z\u00e4hlen als 5 unterschiedliche Nesttypen.<br>V\u00f6gel ohne Nest z\u00e4hlen nicht als eigener Nesttyp.",
-      "Note": null
+      "VP": null,
+      "Note": "Z\u00e4hle, wie viele V\u00f6gel mit unterschiedlichen Nestarten du in den entsprechenden Lebensraum gespielt hast.<br>Du darfst jedes Sternnest als einen der anderen Nesttypen z\u00e4hlen oder als eigenen 5. Nesttyp. Beispiel: Ein Schalennest, ein Plattformnest und 4 Sternnester z\u00e4hlen als 5 unterschiedliche Nesttypen.<br>V\u00f6gel ohne Nest z\u00e4hlen nicht als eigener Nesttyp."
     },
     "1042": {
       "English name": "Forest Ranger",
       "Name": "Waldh\u00fcter",
       "Condition": "Benachbarte V\u00f6gel im [forest] mit auf- oder absteigenden Punkten",
       "Explanatory text": null,
-      "VP": "Innerhalb des entsprechenden Lebensraums geben dir diese Bonuskarten Punkte, wenn du eine Folge von V\u00f6geln hast, deren Punktewerte aufsteigend oder absteigend geordnet sind.<br><ul><li>Die V\u00f6gel der Folge m\u00fcssen alle direkt nebeneinander liegen. Es m\u00fcssen nicht alle V\u00f6gel des Lebensraums Teil der Folge sein und die Folge muss nicht beim ersten oder letzten Vogel des Lebensraums beginnen.</li><li>Die Punktewerte der V\u00f6gel m\u00fcssen nicht aufeinanderfolgend sein, solange sie auf- oder absteigend sind. (So hast du z. B. bei den Punktewerten 1 - 3 - 4 - 2 drei aufeinanderfolgende V\u00f6gel.)</li></ul>",
-      "Note": null
+      "VP": null,
+      "Note": "Innerhalb des entsprechenden Lebensraums geben dir diese Bonuskarten Punkte, wenn du eine Folge von V\u00f6geln hast, deren Punktewerte aufsteigend oder absteigend geordnet sind.<br><ul><li>Die V\u00f6gel der Folge m\u00fcssen alle direkt nebeneinander liegen. Es m\u00fcssen nicht alle V\u00f6gel des Lebensraums Teil der Folge sein und die Folge muss nicht beim ersten oder letzten Vogel des Lebensraums beginnen.</li><li>Die Punktewerte der V\u00f6gel m\u00fcssen nicht aufeinanderfolgend sein, solange sie auf- oder absteigend sind. (So hast du z. B. bei den Punktewerten 1 - 3 - 4 - 2 drei aufeinanderfolgende V\u00f6gel.)</li></ul>"
     },
     "1043": {
       "English name": "Grassland Population Monitor",
       "Name": "Graslandbestandsw\u00e4chter",
       "Condition": "Unterschiedliche Nestarten im [grassland]",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle, wie viele V\u00f6gel mit unterschiedlichen Nestarten du in den entsprechenden Lebensraum gespielt hast.<br>Du darfst jedes Sternnest als einen der anderen Nesttypen z\u00e4hlen oder als eigenen 5. Nesttyp. Beispiel: Ein Schalennest, ein Plattformnest und 4 Sternnester z\u00e4hlen als 5 unterschiedliche Nesttypen.<br>V\u00f6gel ohne Nest z\u00e4hlen nicht als eigener Nesttyp.",
-      "Note": null
+      "VP": null,
+      "Note": "Z\u00e4hle, wie viele V\u00f6gel mit unterschiedlichen Nestarten du in den entsprechenden Lebensraum gespielt hast.<br>Du darfst jedes Sternnest als einen der anderen Nesttypen z\u00e4hlen oder als eigenen 5. Nesttyp. Beispiel: Ein Schalennest, ein Plattformnest und 4 Sternnester z\u00e4hlen als 5 unterschiedliche Nesttypen.<br>V\u00f6gel ohne Nest z\u00e4hlen nicht als eigener Nesttyp."
     },
     "1044": {
       "English name": "Grassland Ranger",
       "Name": "Graslandh\u00fcter",
       "Condition": "Benachbarte V\u00f6gel im [grassland] mit auf- oder absteigenden Punkten",
       "Explanatory text": null,
-      "VP": "Innerhalb des entsprechenden Lebensraums geben dir diese Bonuskarten Punkte, wenn du eine Folge von V\u00f6geln hast, deren Punktewerte aufsteigend oder absteigend geordnet sind.<br><ul><li>Die V\u00f6gel der Folge m\u00fcssen alle direkt nebeneinander liegen. Es m\u00fcssen nicht alle V\u00f6gel des Lebensraums Teil der Folge sein und die Folge muss nicht beim ersten oder letzten Vogel des Lebensraums beginnen.</li><li>Die Punktewerte der V\u00f6gel m\u00fcssen nicht aufeinanderfolgend sein, solange sie auf- oder absteigend sind. (So hast du z. B. bei den Punktewerten 1 - 3 - 4 - 2 drei aufeinanderfolgende V\u00f6gel.)</li></ul>",
-      "Note": null
+      "VP": null,
+      "Note": "Innerhalb des entsprechenden Lebensraums geben dir diese Bonuskarten Punkte, wenn du eine Folge von V\u00f6geln hast, deren Punktewerte aufsteigend oder absteigend geordnet sind.<br><ul><li>Die V\u00f6gel der Folge m\u00fcssen alle direkt nebeneinander liegen. Es m\u00fcssen nicht alle V\u00f6gel des Lebensraums Teil der Folge sein und die Folge muss nicht beim ersten oder letzten Vogel des Lebensraums beginnen.</li><li>Die Punktewerte der V\u00f6gel m\u00fcssen nicht aufeinanderfolgend sein, solange sie auf- oder absteigend sind. (So hast du z. B. bei den Punktewerten 1 - 3 - 4 - 2 drei aufeinanderfolgende V\u00f6gel.)</li></ul>"
     },
     "1045": {
       "English name": "Pellet Dissector",
       "Name": "Gew\u00f6lleanalytiker",
-      "Condition": "Auf V\u00f6geln gelagerte Fisch- und Nager-Futtermarker",
+      "Condition": "Auf V\u00f6geln gelagerte [fish] und [rodent]",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle, wie viele Fisch- und Nager-Futtermarker du am Ende des Spiels auf V\u00f6geln gelagert hast.",
-      "Note": null
+      "VP": "2 - 3 gelagerte: 3[point]; 4+ gelagerte: 6[point]",
+      "Note": "Z\u00e4hle, wie viele Fisch- und Nager-Futtermarker du am Ende des Spiels auf V\u00f6geln gelagert hast."
     },
     "1046": {
       "English name": "Small Clutch Specialist",
       "Name": "Spezialist f\u00fcr kleine Gelege",
       "Condition": "V\u00f6gel mit einem Ei-Limit von 2 oder weniger",
       "Explanatory text": null,
-      "VP": "Pr\u00fcfe das Ei-Limit jeder deiner gespielten Vogelkarten und z\u00e4hle die V\u00f6gel, deren Ei-Limit 0 (keine Eier abgebildet), 1 oder 2 betr\u00e4gt.<br>F\u00fcr diese Karte spielt es keine Rolle, ob Eier auf den V\u00f6geln liegen.",
-      "Note": null
+      "VP": null,
+      "Note": "Pr\u00fcfe das Ei-Limit jeder deiner gespielten Vogelkarten und z\u00e4hle die V\u00f6gel, deren Ei-Limit 0 (keine Eier abgebildet), 1 oder 2 betr\u00e4gt.<br>F\u00fcr diese Karte spielt es keine Rolle, ob Eier auf den V\u00f6geln liegen."
     },
     "1047": {
       "English name": "Wetland Population Monitor",
       "Name": "Wasserbestandsw\u00e4chter",
       "Condition": "Unterschiedliche Nestarten im [wetland]",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle, wie viele V\u00f6gel mit unterschiedlichen Nestarten du in den entsprechenden Lebensraum gespielt hast.<br>Du darfst jedes Sternnest als einen der anderen Nesttypen z\u00e4hlen oder als eigenen 5. Nesttyp. Beispiel: Ein Schalennest, ein Plattformnest und 4 Sternnester z\u00e4hlen als 5 unterschiedliche Nesttypen.<br>V\u00f6gel ohne Nest z\u00e4hlen nicht als eigener Nesttyp.",
-      "Note": null
+      "VP": null,
+      "Note": "Z\u00e4hle, wie viele V\u00f6gel mit unterschiedlichen Nestarten du in den entsprechenden Lebensraum gespielt hast.<br>Du darfst jedes Sternnest als einen der anderen Nesttypen z\u00e4hlen oder als eigenen 5. Nesttyp. Beispiel: Ein Schalennest, ein Plattformnest und 4 Sternnester z\u00e4hlen als 5 unterschiedliche Nesttypen.<br>V\u00f6gel ohne Nest z\u00e4hlen nicht als eigener Nesttyp."
     },
     "1048": {
       "English name": "Wetland Ranger",
       "Name": "Gew\u00e4sserh\u00fcter",
       "Condition": "Benachbarte V\u00f6gel im [wetland] mit auf- oder absteigenden Punkten",
       "Explanatory text": null,
-      "VP": "Innerhalb des entsprechenden Lebensraums geben dir diese Bonuskarten Punkte, wenn du eine Folge von V\u00f6geln hast, deren Punktewerte aufsteigend oder absteigend geordnet sind.<br><ul><li>Die V\u00f6gel der Folge m\u00fcssen alle direkt nebeneinander liegen. Es m\u00fcssen nicht alle V\u00f6gel des Lebensraums Teil der Folge sein und die Folge muss nicht beim ersten oder letzten Vogel des Lebensraums beginnen.</li><li>Die Punktewerte der V\u00f6gel m\u00fcssen nicht aufeinanderfolgend sein, solange sie auf- oder absteigend sind. (So hast du z. B. bei den Punktewerten 1 - 3 - 4 - 2 drei aufeinanderfolgende V\u00f6gel.)</li></ul>",
-      "Note": null
+      "VP": null,
+      "Note": "Innerhalb des entsprechenden Lebensraums geben dir diese Bonuskarten Punkte, wenn du eine Folge von V\u00f6geln hast, deren Punktewerte aufsteigend oder absteigend geordnet sind.<br><ul><li>Die V\u00f6gel der Folge m\u00fcssen alle direkt nebeneinander liegen. Es m\u00fcssen nicht alle V\u00f6gel des Lebensraums Teil der Folge sein und die Folge muss nicht beim ersten oder letzten Vogel des Lebensraums beginnen.</li><li>Die Punktewerte der V\u00f6gel m\u00fcssen nicht aufeinanderfolgend sein, solange sie auf- oder absteigend sind. (So hast du z. B. bei den Punktewerten 1 - 3 - 4 - 2 drei aufeinanderfolgende V\u00f6gel.)</li></ul>"
     },
     "1049": {
       "English name": "Winter Feeder",
       "Name": "Winterf\u00fctterer",
       "Condition": "Futtermarker in deinem Vorrat am Spielende",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle, wie viele Futtermarker du am Ende des Spiels noch in deinem Vorrat hast. Auf V\u00f6geln gelagertes Futter gilt nicht als in deinem Vorrat.",
-      "Note": null
+      "VP": null,
+      "Note": "Z\u00e4hle, wie viele Futtermarker du am Ende des Spiels noch in deinem Vorrat hast. Auf V\u00f6geln gelagertes Futter gilt nicht als in deinem Vorrat."
     },
     "1050": {
       "English name": "[automa] Avid Asian Avian Admirer",
@@ -6492,6 +6492,24 @@
       "Translated": null
     },
     "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
+      "Translated": null
+    },
+    "About this text": {
+      "Translated": null
+    },
+    "Summary": {
+      "Translated": null
+    },
+    "This text is the site's summary of the ruling.": {
+      "Translated": null
+    },
+    "It was drafted with a language model.": {
+      "Translated": null
+    },
+    "It was edited with a language model.": {
+      "Translated": null
+    },
+    "The original": {
       "Translated": null
     }
   },

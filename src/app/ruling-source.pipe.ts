@@ -9,18 +9,28 @@ const SITES: [RegExp, string][] = [
   [/(^|\.)discord\.com$/, 'Discord'],
 ]
 
+/** Whether a ruling's source is an address a visitor can follow, and not a document's name. */
+export function isAddress(source: string): boolean {
+  return /^https?:\/\//.test(source)
+}
+
+/**
+ * Where a ruling was published, as the site names it: "BoardGameGeek" for an address on that
+ * site, the source itself ("Oceania Expansion rulebook") for a source that is not a web page.
+ */
+export function rulingSite(source: string): string {
+  if (!isAddress(source)) return source
+  const host = new URL(source).hostname
+  return SITES.find(([pattern]) => pattern.test(host))?.[1] ?? host.replace(/^www\./, '')
+}
+
 /**
  * The accessible name of a ruling's source link, which shows only an icon: "Ruling source:
  * BoardGameGeek" for a link, the source itself ("Ruling source: Oceania Expansion rulebook") for
  * a source that is not a web page.
  */
 export function rulingSourceName(source: string): string {
-  let where = source
-  if (/^https?:\/\//.test(source)) {
-    const host = new URL(source).hostname
-    where = SITES.find(([pattern]) => pattern.test(host))?.[1] ?? host.replace(/^www\./, '')
-  }
-  return `Ruling source: ${where}`
+  return `Ruling source: ${rulingSite(source)}`
 }
 
 @Pipe({
