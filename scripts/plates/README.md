@@ -737,6 +737,7 @@ masks:
 | Pileated Woodpecker (188) | the trunk the four birds cling to ended at the bottom of the plate in a straight cut: it fades there, along the trunk only | edges softened |
 | Red-Shouldered Hawk (205) | the trunk ended in a straight vertical cut at the lower left of the picture, where the print's own image ends: it fades | edges softened |
 | Australian Shelduck (271) | the water under the bank ended in a hard, nearly straight line along the whole bottom of the picture, where the scan's wash goes softly into the paper: it fades | edges softened |
+| Black Swan (274) | a painted scene stood behind the swan (a far bank, water, reeds, scraps of sky, and the scale fraction 1/6 lettered into the ground): it is taken away, and the bird keeps a soft patch of the bank under its feet | background removed, edges softened |
 | Rufous Owl (337) | the branch the owl sits on and the leafy twig beside it ended in one straight vertical cut at the right, where the scanned page ends at the book's gutter: that side fades | edges softened |
 | Common Snipe (504) | a painted scene stood behind the bird (far trees, a far bank, water and a wash of sky): it is taken away, and the bird keeps a soft patch of the grass under its feet | background removed, edges softened |
 | Brown Creeper (580) | the trunk ended in a straight cut at the bottom of the picture: it fades | edges softened |
