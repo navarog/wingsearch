@@ -4080,11 +4080,11 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
-490 public-domain plates from old bird books (454 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+491 public-domain plates from old bird books (455 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 14.9 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 490 of the 747 bird and hummingbird cards (65.6%).
-412 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+a plate for 491 of the 747 bird and hummingbird cards (65.7%).
+413 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 25 plates have a record and are held back ("A plate can be held back" below).
 Chosen,
@@ -4134,7 +4134,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `assets/data/plates.json` (159 kB, 14 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (41 of the 490 show no work,
+  artist · work · year (42 of the 491 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -4164,7 +4164,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 265 of the 490),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 265 of the 491),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -4300,7 +4300,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   is refused ("A licence that asks for credit" below).
   402 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 25 were found later by the bird's name,
+  The other 26 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
@@ -4588,10 +4588,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 - **Every value a credit shows is quoted from a fetched file.**
   The files of Wikimedia Commons,
   renditions and file pages,
-  were fetched on 4 December 2026 (four files on 5 December:
+  were fetched on 4 December 2026 (five files on 5 December:
   the Red Avadavat's rendition,
   the file page and the rendition of the American Bittern's wider scan,
-  and of the files found after the first nineteen the Willow Tit's rendition),
+  and of the files found after the first nineteen the Amazon Kingfisher's and the Willow Tit's renditions),
   each once (the pictures of the first 402 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 19 files found later were cut on 5 December from the files of the table,
@@ -4599,7 +4599,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from its wider scan,
   on 6 December,
   and those of the files found after these 19,
-  6 in all,
+  7 in all,
   on 7 December),
   the leaves and records of the books at the Internet Archive on 4 and 5 December,
   and `scripts/plates/fetched.tsv` lists every file with its address,
