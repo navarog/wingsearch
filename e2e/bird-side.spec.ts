@@ -1251,8 +1251,8 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
       partWide: tenth(part.width),
     }
   })
-  /** The page of a bird as it is while the credit is still to come, then with the credit. */
-  const withAndWithout = async (id: number, width: number, height: number, language = 'en') => {
+  /** Loads the page of a bird and waits until it is complete but for the credit, which is still to come. */
+  const without = async (id: number, width: number, height: number, language = 'en') => {
     await page.setViewportSize({ width, height })
     // The species links are asked for in the language the page is in, so their file having come
     // says that the page has its language: a language's own file arrives after the page is drawn.
@@ -1268,30 +1268,47 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
     await expect.poll(() => file.held, 'the page has asked for the file of credits').toBe(true)
     await page.evaluate(() => document.fonts.ready)
     await twoFrames(page)
-    const before = await sheet()
+  }
+  /** Lets the file of credits go and waits for the credit under the plate. */
+  const arrives = async () => {
     file.arrive()
     await expect(plate.locator('figcaption .credit')).not.toBeEmpty()
     await page.evaluate(() => document.fonts.ready)
     await twoFrames(page)
+  }
+  /** The page of a bird as it is while the credit is still to come, then with the credit. */
+  const withAndWithout = async (id: number, width: number, height: number, language = 'en') => {
+    await without(id, width, height, language)
+    const before = await sheet()
+    await arrives()
     return { before, after: await sheet() }
   }
-  return { withAndWithout, inLanguage: (language: string) => cookie('language', language) }
+  return { sheet, without, arrives, withAndWithout, inLanguage: (language: string) => cookie('language', language) }
 }
 
-test('with the historical plates chosen, nothing under the plate of a bird’s page moves when the plate’s credit arrives', async ({
-  page, context, baseURL, isMobile,
-}) => {
-  const widths = isMobile ? [[320, 640], [390, 844], [760, 900]] : [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800], [1440, 800]]
-  // A page is opened for every bird at every width, and once more: the time follows the list.
-  test.setTimeout(60_000 + WITH_PLATE.length * (widths.length + 1) * 4_000)
-  expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
-  const { withAndWithout } = await plateWithLateCredit(page, context, baseURL)
-  for (const { id, name } of WITH_PLATE) {
+// A test a bird: the birds are read from the files the site ships, so a bird that gets the part and has
+// a plate adds a test, and no test gets longer.
+const WIDTHS = {
+  desktop: [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800], [1440, 800]],
+  phone: [[320, 640], [390, 844], [760, 900]],
+}
+for (const { id, name } of WITH_PLATE) {
+  const moves = `nothing under the plate of a bird’s page moves when the plate’s credit arrives (${name})`
+  test(`with the historical plates chosen, ${moves}`, async ({ page, context, baseURL, isMobile }) => {
+    const widths = isMobile ? WIDTHS.phone : WIDTHS.desktop
+    // The page is loaded at every width, and on a phone once more for the plate's narrowest column: 10 s, and 5 s
+    // a load. On 7 Dec 2026 a bird took 10 to 11 s at the desktop's six widths and 6 to 8 s at the phone's three,
+    // on a busy machine; in the workflow the one test of all the birds took 1.6 to 2.7 s a load.
+    test.setTimeout(10_000 + (widths.length + 1) * 5_000)
+    expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
+    const { withAndWithout } = await plateWithLateCredit(page, context, baseURL)
     // The plate's narrowest column, at 1200px: the room the page holds there, and how wide the credit is.
-    const column = (await withAndWithout(id, 1200, 800)).after
+    const narrowest = await withAndWithout(id, 1200, 800)
+    const column = narrowest.after
     expect(column.room, `${name}: the room held for the credit in the plate's narrowest column`).toBeGreaterThan(100)
     for (const [width, height] of widths) {
-      const { before, after } = await withAndWithout(id, width, height)
+      // On the desktop 1200px is one of the widths too: the page that was loaded for the column is the look at it.
+      const { before, after } = width === 1200 ? narrowest : await withAndWithout(id, width, height)
       const at = `${name} at ${width}px`
       expect(after.parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
       expect(before.apart && after.apart, `${at}: the plate, its credit and the part stand clear of each other`).toBe(true)
@@ -1303,8 +1320,8 @@ test('with the historical plates chosen, nothing under the plate of a bird’s p
         expect(after.wide, `${at}: the credit is at least as wide as in that column`).toBeGreaterThanOrEqual(column.wide)
       }
     }
-  }
-})
+  })
+}
 
 // The same in every other language of the site, where the credit is narrowest of all: on a screen
 // 320px wide. From 761px a credit under a plate is 330px wide, wider than there and wider than in
@@ -1314,6 +1331,8 @@ test('in every language, the credit of a plate that the part follows is inside t
 }) => {
   test.skip(!isMobile, 'a phone: the narrowest credit is on its narrowest screen')
   test.setTimeout(60_000 + WITH_PLATE.length * OTHER_LANGUAGES.length * 4_000)
+  // The tests above are a test a bird, and would be none without a bird.
+  expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
   const { withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)
   for (const language of OTHER_LANGUAGES) {
     await inLanguage(language)

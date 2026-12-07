@@ -1881,7 +1881,8 @@ every part of the sheet must begin where it began once the credit is there:
 at the widths of each layout in English,
 and in every language on a screen 320px wide,
 where a credit is narrowest.
-Both tests open every bird that has the part and a plate, read from the part's index and the file of credits, so a plate that is added or held back needs no line there; their time follows that list.
+Both open every bird that has the part and a plate, read from the part's index and the file of credits, so a plate that is added or held back needs no line there.
+The widths are a test a bird, so a bird more is a test more and no test gets longer; the languages are one test, whose time follows that list.
 The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
 A card's page holds back what its sheet holds until its symbols and its fonts are here, and the part's file arrives before that moment or after it.
 With the symbols and the fonts held back, the page writes down every frame, and none may draw anything of the part while the page is held back.
