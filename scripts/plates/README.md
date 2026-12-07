@@ -782,6 +782,7 @@ the edit back twice; each is in the pack as it was:
 
 <!-- not mended -->
 - Dovekie (477): the lowest patch of the rock ends in a straight cut of 27 pixels of the card, which a fade would mend; the tool takes no picture with a red check, and the lettering check counts seven ink dabs that are the rock's own drawing
+- South Island Robin (341): a block of the scan's paper with another bird's caption stands under the picture, and the birds stand in a painted scene that fills the block; a cut that leaves the caption out ends in a hard straight edge at the foot, and what would mend that needs the bird's outline, which the scan's own edge cuts at the tail's tip
 <!-- /not mended -->
 
 Neither kind has an `edit`, and the file of each is the picture the cutter makes;
