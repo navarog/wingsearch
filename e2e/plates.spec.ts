@@ -62,12 +62,10 @@ const BARBET = 376
 // species on the plate, a library's citation. And a hummingbird's, which has no sentence about a beak.
 // Of the plates from books: one of the six from the book with the longest title, whose credit also
 // has a sentence after its ground and is the longest of a bird's page, and one with the longest ground.
-// Then a plate that was edited after the cut whose first line names six artists: the second longest
-// of a bird's page, in a column 270px wide.
 // The last two are a bird and a hummingbird whose scan is under a licence that asks for credit,
 // which is one line more (plates-licence.spec.ts holds what that line says): the hummingbird's is
 // the longest of a hummingbird's page.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 401, 615, 269, 2017]
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 401, 269, 2017]
 // The languages that have words of their own for the credit.
 const WORDED = ['en', 'de', 'dk', 'es', 'fr', 'jp', 'nl', 'pl', 'pt', 'uk']
 // The four of them whose words take the most room on a phone.

@@ -248,6 +248,7 @@ every plate is a file of Wikimedia Commons or a leaf of a book at the Internet A
 every record names its two rows of the fetch table and the table has no row it cannot account for (a book's record is one row that its plates share,
 and only the picture of a leaf may have a query in its address),
 what a credit shows is in the words its record quotes,
+a credit that the hand review worded is the credit its record shows,
 a credit under a licence names one the site owner allowed,
 the address of its text and whom the page says to name,
 a person whom a record's own quotes name as the maker of the picture,
@@ -2128,7 +2129,6 @@ A bonus card keeps its dialog.
     The other five come to 281.8px, which was the room (282px) until that line.
     Three plates whose scan is under a licence that asks for credit come to those 281.8px in the narrow column: such a credit has a line more than the others, two lines of text (38px) in either column.
     So do three more of the edited plates, in Polish (the Asian Koel's, the Andean Condor's and the Mute Swan's, the last in Portuguese too).
-    The Boat-Billed Heron's, whose first line names six artists, comes to 300.7px in the narrow column (281.8px in Danish and Japanese) and to at most 281.8px in the wide one.
     The longest of a hummingbird's page are the credits of the hummingbirds whose scan is under such a licence, 200.4px in the narrow column and 181.6px in the wide one.
     Before the plates from books the room of a bird's page was 244 and 223px,
     and it was 264px while their credit said in a shorter sentence that the source states no rights;
@@ -4330,6 +4330,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the list of plates that are held back;
   the import reads that list and nothing else of the file,
   the test holds the records to the rest.
+  One corrected credit is of a file that was found by the bird's name:
+  the Boat-Billed Heron's page (card 615) lists six people of its book in its Author field and the plate itself prints who drew it,
+  so the credit names that one.
   23 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive;

@@ -724,6 +724,34 @@ test('on the artist ground, a record that rests on the hand review agrees with i
     }
 })
 
+// The page of a scan can name more people than made the plate: a library's list of everyone who worked on
+// the book, the book's author beside its illustrator. Where the hand review words the first line of a credit
+// or its work, with the reason, the record shows that line and that work, and not the page's whole list.
+const wordedProblems = records => Object.entries(decisions.credit).flatMap(([id, entry]) => {
+    const plate = records[id]
+    if (!plate) return [`${id}: the hand review words the credit of a plate that has no record`]
+    return [plate.bird === entry.bird ? [] : [`${id}: the hand review's entry is for ${entry.bird}`],
+        entry.why?.trim() ? [] : [`${id}: the hand review's entry gives no reason`],
+        ...['artist', 'work'].map(name => entry[name] === undefined || plate[name] === entry[name] ? []
+            : [`${id} ${plate.bird}: the record shows ${JSON.stringify(plate[name])} as its ${name}, and the hand review words it ${JSON.stringify(entry[name])}`])].flat()
+})
+
+test('where the hand review words a credit, the record shows those words', () => {
+    assert.deepEqual(wordedProblems(everything), [])
+    const worded = Object.values(decisions.credit).filter(entry => entry.artist !== undefined)
+    assert.ok(worded.length > 10, 'the hand review words no credit')
+
+    // The Boat-Billed Heron's page lists six people of the book in its Author field, and the plate prints who
+    // drew it: the credit names that one. With the field's six names back in the record, this fails.
+    const HERON = '615'
+    assert.equal(decisions.credit[HERON].artist, 'Charles Reuben Ryley')
+    assert.match(everything[HERON].pageSays.artist, /^Edwards, Sydenham; .*Ryley, Charles Reuben; .*Stone, Sarah$/)
+    const changed = change => { const records = structuredClone(everything); change(records); return wordedProblems(records).join('\n') }
+    assert.match(changed(records => { records[HERON].artist = 'Sydenham Edwards, Philip Reinagle, Charles Reuben Ryley, George Shaw, William Skelton and Sarah Stone' }),
+        /^615 Boat-Billed Heron: the record shows "Sydenham Edwards, .* and Sarah Stone" as its artist, and the hand review words it "Charles Reuben Ryley"$/)
+    assert.match(changed(records => { delete records[HERON] }), /^615: the hand review words the credit of a plate that has no record$/)
+})
+
 // Card ids are positional: a regenerated master.json that shifts them would put every later
 // plate on the wrong bird, silently. The record keeps the bird each plate was picked for.
 test('every plate sits on the bird it was picked for', () => {

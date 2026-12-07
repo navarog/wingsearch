@@ -1094,6 +1094,15 @@ history lists one version, and it has a `grade` and none of the survey's reading
 that searched the nineteen for paper kept as picture was not run on them: the verifier looked
 along each bird's outline for a rim of paper instead.
 
+Two of these pages name people of the book and no artist of the plate, and the plates themselves
+print who made them. The Boat-Billed Heron's page lists six people in its Author field, for the
+book as a whole; under the picture the plate prints "C. R. Ryley delt." and "J. Fittler sculp.".
+Its credit names Charles Reuben Ryley, the one of the six who drew this plate, and `credit` in
+`decisions.json` says why; the engraver is named by no fetched page, so the credit does not
+name him. The Least Seedsnipe's page names the book's author, René-Primevère Lesson;
+the plate prints "Prêtre pinx." and "Guyard sculp.", surnames that no fetched page states, so its
+credit is the page's: the author, the book and the year.
+
 ## The American Bittern's wider scan
 
 The plate survey picked a scan of Audubon's plate of the American Bittern (card 4, the file
