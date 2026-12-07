@@ -671,9 +671,13 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. Three plates of that kind have had their scene taken away since (the
+  any plate was edited. Twelve plates of that kind have had their scene taken away since (the
   American White Pelican, card 12, which was kept whole as a rectangle with its border, the
-  Anhinga, 14, and the American Bittern, 4: "The edit", below); whether they were among the 22
+  Anhinga, 14, and the American Bittern, 4: "The edit", below; and nine more, which the table of
+  "The plates that were edited" names: the Australasian Shoveler, 265, the Common Chaffinch, 79,
+  the Desert Wheatear, 380, the Northern Pintail, 486, the Northern Shoveler, 181, the Red
+  Junglefowl, 417, the Sulphur-Crested Cockatoo, 347, the Western Rockhopper Penguin, 703 and the
+  White-Throated Kingfisher, 444); whether they were among the 22
   was not written down. Nobody has gone through all 391 for this. Those that were not edited are
   the plain cut, as they were, and their credits say nothing of an edit.
 
@@ -850,6 +854,15 @@ masks:
 | Anhinga (14) | the painted scene behind the two birds is taken away; the birds and the trunk they sit on stay, and the trunk fades where it was cut | background removed, edges softened |
 | Andean Condor (604) | the cut took the pale ruff and the pale wing feathers for paper, drawing and all, and left scan paper between the legs: the bird's own mask stands, so those parts show as the scan has them, and the rock fades where the plate's bottom line cut it | background removed, edges softened |
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
+| Australasian Shoveler (265) | the painted bushes, rocks and water behind the two birds are taken away, with the scale mark and the monogram in them; a soft patch of the stone is kept under the male's feet and a soft patch of the water round the female's leg | background removed, edges softened |
+| Common Chaffinch (79) | the residue of the painted yellow wash round the tail and under the perch is taken away; the bird, the stub and the leaves are kept; a grey-green mass behind the left leaves and a few pale yellow specks stay, where no region reaches | background removed |
+| Desert Wheatear (380) | the painted hills, rocks and plants behind the three birds are taken away; the left bird's white wing lining and belly stand as its mask outlines them; a soft patch of rock or earth is kept under each bird; the left patch has gaps where the first cut took pale rock for paper | background removed, edges softened |
+| Northern Pintail (486) | the painted reeds, bank and water behind the bird are taken away; the white breast, belly and neck stripe that the cut had taken for paper come back through the bird's mask; a soft patch of the bank is kept under the feet | background removed, edges softened |
+| Northern Shoveler (181) | the painted water, reeds and bank behind the bird are taken away; the white breast and scapulars, which the cut had taken for paper, are kept by the bird's mask; a soft patch of ground is kept under the feet | background removed, edges softened |
+| Red Junglefowl (417) | the painted land behind and beside the bird is taken away; a soft patch of ground is kept under the feet | background removed, edges softened |
+| Sulphur-Crested Cockatoo (347) | the painted trees, bushes, plants and bank behind the bird are taken away and the white bird, which the cut had lost with the paper, comes back from the scan; the branch it sits on is kept and its trunk fades where it left the ground | background removed, edges softened |
+| Western Rockhopper Penguin (703) | the painted rocks, sea and water behind and in front of the two penguins are taken away, with the scale mark and the initials in them; the birds' white fronts come back from the scan in its own tone; a soft patch of the rock is kept under the feet, with two pale flecks of painted foam in its lower rim | background removed, edges softened |
+| White-Throated Kingfisher (444) | the painted sky, wash, ferns, rocks and pool behind the two birds are taken away; the branch and twig they sit on and the leaves that grow from them are kept; beside the larger bird's head, in a band that is left to the first cut, a faint haze of the sky stays between the leaves and a pale patch at the branch's end | background removed |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
@@ -1050,13 +1063,13 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-465 of the 491 plates have a larger picture: 465 from the scan's own pixels and none
-enlarged by an upscaler. 26 keep the card's picture: 14 because the scan has hardly more of the
+456 of the 491 plates have a larger picture: 456 from the scan's own pixels and none
+enlarged by an upscaler. 35 keep the card's picture: 14 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
-and 6 because the plate was edited after the cut ("An edited plate has none", below).
+and 15 because the plate was edited after the cut ("An edited plate has none", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 39.5 MB (the card's pictures are 14.9 MB); the mean is 85 kB and
+Together the larger pictures are 38.6 MB (the card's pictures are 14.8 MB); the mean is 85 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -1082,8 +1095,8 @@ larger picture of what the card shows, and the page of such a plate draws the ca
 every screen. The import refuses a `large` beside an `edit`, and so does `cut-plate.py --check`.
 The edit is made at the scan's size and only its last step scales it to the card (`to_card()` in
 `style/plate_style.py`), so a larger picture of an edited plate would be that tool's to write, with
-a look of its own at what the larger size shows of a mask's edge; it writes none today. Six plates
-are of this kind (cards 2, 4, 12, 14, 359 and 604).
+a look of its own at what the larger size shows of a mask's edge; it writes none today. Fifteen plates
+are of this kind (cards 2, 4, 12, 14, 79, 181, 265, 347, 359, 380, 417, 444, 486, 604 and 703).
 
 A plate has a larger picture only where it is worth a second file: where it is at least a quarter
 wider (`WORTH`, 1.25) than the bird is in the card's picture.
@@ -1091,7 +1104,7 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (fifteen
-plates came later and six were edited, and the pack has 465). Two ways lead under 40, fewer pixels or
+plates came later and fifteen were edited, and the pack has 456). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -1120,13 +1133,13 @@ colour than the card's picture is.
 
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
-the pairs under 40 MB differ by little. With the fifteen plates that came later, and without the six
-that were edited after the cut, the pack's larger pictures are 39.5 MB. At these qualities no picture of the 456 is
+the pairs under 40 MB differ by little. With the fifteen plates that came later, and without the fifteen
+that were edited after the cut, the pack's larger pictures are 38.6 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 85 kB, so the pack has room for six more.
+**When the 40 MB are full.** A larger picture is about 85 kB, so the pack has room for seventeen more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for

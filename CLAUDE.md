@@ -463,6 +463,8 @@ what the list of credits says about the edited plates is true of them,
 and the folder's README names the plates that were edited,
 while the front README says that some were and gives no number.
 It plants each of those faults in a copy of the pack's state and fails on one that is not found, and runs the import on one edited plate, as it is and broken.
+It holds the number that the folder's README and this file give of plates whose painted scene was taken away to the records:
+the edited plates from Wikimedia Commons from which a background was taken away.
 With `PLATES_FETCHED=<folder>` and the cutter's three packages it runs `scripts/plates/style/plate_style.py check`,
 which makes every edited picture again from its scan,
 its record and its masks and compares the bytes,
@@ -2746,7 +2748,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (465 of the 491; see "The larger picture" under "The historical plates"):
+    where the plate has one (456 of the 491; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -4983,12 +4985,12 @@ What keeps them out of the site, and in a local build:
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
 491 public-domain plates from old bird books (455 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-14.9 MB,
+14.8 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 491 of the 747 bird and hummingbird cards (65.7%).
-465 of the 491 plates have a larger picture for a card's page as well,
+456 of the 491 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-39.5 MB,
+38.6 MB,
 which no list names and only that page asks for ("The larger picture" below).
 409 are files of Wikimedia Commons and 82 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
@@ -5037,7 +5039,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts and the dialog's title are as they were.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (166 kB, 15 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (167 kB, 15 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
   artist · work · year (40 of the 491 show no work,
@@ -5501,10 +5503,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  465 of the 491 plates have a larger picture: 465 from the scan's own pixels and none enlarged by an upscaler.
-  26 keep the card's picture: 14 whose scans have hardly more of the bird than the card's picture, and of which an enlarged picture did not pass what is below, and the 6 that were edited after the cut.
+  456 of the 491 plates have a larger picture: 456 from the scan's own pixels and none enlarged by an upscaler.
+  35 keep the card's picture: 14 whose scans have hardly more of the bird than the card's picture, and of which an enlarged picture did not pass what is below, and the 15 that were edited after the cut.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 39.5 MB, 85 kB a plate and 220 kB at the most.
+  Together they are 38.6 MB, 85 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -5720,7 +5722,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  Three plates of that kind have had their scene taken away since (the American White Pelican's, the Anhinga's and the American Bittern's; next point);
+  Twelve plates of that kind have had their scene taken away since (the American White Pelican's,
+  the Anhinga's and the American Bittern's,
+  and nine more that the table of the folder's README names;
+  next point);
   whether they were among the 22 was not written down.
   The others are the plain cut and their credits say nothing of an edit, which is why the list of credits speaks of a scene or a background that was taken away only where a credit says so.
   On the site a bird whose plate is held back is a bird without a plate.
