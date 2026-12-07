@@ -4084,7 +4084,7 @@ What keeps them out of the site, and in a local build:
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
 485 public-domain plates from old bird books (449 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-14.8 MB,
+14.7 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 485 of the 747 bird and hummingbird cards (64.9%).
 408 are files of Wikimedia Commons and 77 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
