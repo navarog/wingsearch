@@ -772,7 +772,7 @@ Faulted and not mended, because the tool cannot make the edit cleanly or because
 the edit back twice; each is in the pack as it was:
 
 <!-- not mended -->
-
+- Dovekie (477): the lowest patch of the rock ends in a straight cut of 27 pixels of the card, which a fade would mend; the tool takes no picture with a red check, and the lettering check counts seven ink dabs that are the rock's own drawing
 <!-- /not mended -->
 
 Neither kind has an `edit`, and the file of each is the picture the cutter makes;
