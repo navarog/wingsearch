@@ -842,6 +842,23 @@ describe('BirdCardDetailComponent', () => {
         expect(sign(el)).toBeNull()
       })
 
+      // The sign is placed in the page's own box, so that box is a positioned one while the sign is
+      // there. Left positioned on a page that is shown, a phone's browser drew the edges of the
+      // card's pictures a shade off, with nothing in another place.
+      it('is placed in the page\'s box, which is a positioned box only while the sheet is held back', async () => {
+        const el = open(byName('Acorn Woodpecker'))
+        expect(held(el)).toBe(true)
+        expect(getComputedStyle(el).position).toBe('relative')
+
+        pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+        expect(await whole(el)).toBe(true)
+        expect(getComputedStyle(el).position).toBe('static')
+
+        fixture.componentInstance.showCard(byName('Turkey Vulture'))
+        expect(held(el)).toBe(true)
+        expect(getComputedStyle(el).position).toBe('relative')
+      })
+
       it('is there again, with the next card\'s name, while the next card is held back', async () => {
         const el = open(byName('Acorn Woodpecker'))
         pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))

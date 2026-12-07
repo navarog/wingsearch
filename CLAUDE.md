@@ -2766,6 +2766,8 @@ A bonus card keeps its dialog.
   in a font the device has,
   over the empty sheet.
   It takes no room and no press (`position: absolute`, `pointer-events: none`), and goes with the class `arriving`, in the frame the page is shown in.
+  It is placed in the page's own box, which is a positioned box only while the sheet is held back (`:host:has(> .arriving)`).
+  Left positioned on a page that is shown, a phone's browser drew some hundred pixels at the edges of the card's pictures a shade off, with nothing in another place.
   It is not seen at first.
   The half second is the delay of an animation of its stylesheet (`SAYS_SO_AFTER`), which the browser counts by itself, and not a timer of the page's, which a busy page comes to late.
   **It is counted from the first frame in which the page can be seen**: the sign gives itself the animation in its second frame (the class `counting`), not in its first.
