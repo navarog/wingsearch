@@ -21,7 +21,9 @@ each a no-op when already done:
 It only ever adds, and it writes no translation: a string nobody has translated is shown in
 English, so the page works in every language at once. A sentence with a place in it, such as
 `Guess {n} of {limit}`, keeps the place as it is in a translation.
-Needs the transform group of scripts/requirements.txt (openpyxl, pandas, simplejson).
+Needs openpyxl (the transform group of scripts/requirements.txt) and Node: the last step runs
+the two tools of scripts/i18n, which read the workbooks into the translation memory and build
+the language files from it.
 """
 
 import argparse

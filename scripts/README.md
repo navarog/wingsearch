@@ -11,7 +11,9 @@ not run by a build either, but it is covered by the tests, which run it on pictu
 themselves. And [bird-side/](bird-side/)
 has a check that CI runs, in plain Python, to hold a part of some birds' pages to its record.
 
-[docs/](docs/) is run by a data test as well, on the two guide files.
+[docs/](docs/) is run by a data test as well, on the two guide files. So is [i18n/](i18n/),
+which needs Node and nothing else: a data test runs its two tools with `--check`, to hold the
+translation memory to the workbooks and the language files to the memory.
 
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
@@ -30,7 +32,7 @@ app imports. This is the only path by which card data changes.
 | `wingspan-note-list.xlsx` | sheets `Bonus`, `Birds` (native names, notes), `Parameters` |
 | `wingspan-bonuscard-list.xlsx` | **read by nothing.** Superseded by the `Bonus` sheet above; kept because it is the older source of record |
 | `json-transformer.ipynb` | → `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `goals.json`, `parameters.json` |
-| `language-to-json.ipynb` | `i18n/*.xlsx` → `src/assets/data/i18n/<lang>.json` |
+| `language-to-json.ipynb` | `i18n/*.xlsx` → `src/assets/data/i18n/<lang>.json`, by running the two tools of [i18n/](i18n/) (below); it reads no workbook itself any more and needs `node` |
 | `sync-i18n-sheets.py` | brings `i18n/*.xlsx` back in line with the card data |
 | `de-asia-bonus-cards.py` | one correction of `i18n/de.xlsx`, kept as a script because a workbook cannot be merged: the eleven German bonus cards of the Asia expansion get their appendix entry in `Note` and a points line in `VP` only where one was read on a German card. Safe to run again; `--check` writes nothing |
 | `run.py` | runs a notebook's code cells without Jupyter |
@@ -57,6 +59,44 @@ Two things to know before touching card data: card **ids are positional** and lo
 and `json-transformer.ipynb` is verified to reproduce all six JSON files byte-identically
 from the committed spreadsheets under the pinned pandas. Both are spelled out in
 [CLAUDE.md](../CLAUDE.md#data-pipeline), which is the document to read first.
+
+## [i18n/](i18n/) — the translation memory and the language files
+
+A language's texts go through three files, and two tools make the second and the third:
+
+```
+i18n/<code>.xlsx  ──import.mjs──▶  i18n/tm/<code>.jsonl  ──build.mjs──▶  src/assets/data/i18n/<code>.json
+```
+
+```bash
+npm run i18n                          # both, for every language
+node scripts/i18n/import.mjs --check  # write nothing; fail where a memory is not what its workbook says
+node scripts/i18n/build.mjs --check   # write nothing; fail where a file is not what its memory builds
+```
+
+| | |
+|---|---|
+| `import.mjs` | reads the workbooks into the memory: a line for every cell that holds a text, and nothing of a line that did not come from a workbook is touched |
+| `build.mjs` | builds the language files from the memory, and beside each text that is not printed says who wrote it (`m`, `c`); `--tm <folder> --out <folder>` builds another folder of memories somewhere else |
+| `rulings.mjs` | a language's translated rulings (`i18n/tm/<code>.rulings.jsonl`) as the file the site asks for when a ruling is first shown (`src/assets/data/rulings/<code>.json`); `build.mjs` writes it |
+| `memory.mjs` | the memory's format: the header, a line's fields and their order, the order of the lines |
+| `site.mjs` | what a language file holds, and which line of the memory each of its texts is |
+| `workbook.mjs` | reads a workbook's cells with Node alone (a workbook is a zip of XML) |
+
+They are plain Node with no package to install and make no request. The workbook is where a
+printed text is changed; the memory and the language file follow by `npm run i18n`, and all
+three are committed. `test/i18n-files.test.mjs` holds the three to each other in both
+directions, so a workbook changed without the tools being run, and a memory or a language file
+changed by hand, each fail `npm run test:data`.
+
+Every script of this directory that adds rows to the workbooks ends with
+`transform/run.py language-to-json`, which runs these two tools. **After a merge that leaves a
+conflict in a workbook, a memory or a language file**, take one side's workbooks whole (a
+workbook cannot be merged) with that side's memories and language files, bring the other side's
+rows in with the script that adds them, and run `npm run i18n`.
+
+No language has a line by a machine, a rulings memory or a list of texts that stay English
+(`i18n/tm/<code>.english.jsonl`) yet; [i18n/README.md](../i18n/README.md) says what each is.
 
 ## [rulings/](rulings/) — official rulings
 

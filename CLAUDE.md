@@ -23,6 +23,7 @@ python3 -I scripts/bird-side/take-in.py <hand-over>   # brings a hand-over of th
 npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
+npm run i18n           # read the translators' workbooks into the translation memory and build the language files from it (see "The translation memory, and the files built from it")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -151,6 +152,15 @@ the name of a ruling's source in a bonus card's dialog and in the list's panel,
 and the line about a plate's upscaled picture under the plate and in the list of credits (see "Internationalization").
 It also holds the part about the bird, which is the other way round: the part says that it is English, and a word of the site's in it that the language has says the site's language.
 `src/app/page-language.spec.ts` holds `<html lang>` and `<html dir>` to the language of the store, and the CDK to being told a change of direction, with a stand-in language that runs right to left.
+`src/app/ruling-texts.service.spec.ts` holds the rulings in the visitor's language (see "The translation memory, and the files built from it"),
+with a language of its own that the site does not have:
+that nothing is asked for in English or in a language without a rulings file,
+that the file is asked for when a ruling is first asked for and once,
+a ruling without a translation,
+a heading the list joined from two,
+a file that cannot be fetched and is asked for again later,
+a translation with markup its English text does not have,
+and the list's panel drawn before the file is there and drawn again when it is.
 `src/app/ruling-note/ruling-note.component.spec.ts` holds the note beside a ruling (see "The note beside a ruling"):
 what it says of a ruling by its record and by its source,
 its name for a screen reader,
@@ -247,6 +257,32 @@ nothing in it is drawn by nothing,
 and no group the worker fetches by itself reaches a bird picture,
 a link-preview picture,
 a card's page or the card data (see "What the service worker keeps for a visit without a connection").
+`test/i18n-files.test.mjs` holds the three copies of a language's texts to each other (see "The translation memory, and the files built from it"):
+the cells of every workbook to the lines of its memory,
+by reading each workbook again with the importer,
+and every language file to being,
+byte for byte,
+what the builder makes of its memory.
+It tries that on copies with one fault each (a changed cell,
+an emptied cell,
+a cell of the interface,
+a changed line of printed text,
+a line taken out,
+a line that no cell has,
+a changed writer,
+a language file changed by hand) and fails on a fault that is not found.
+With a language that is made up and stands in no file of the repository it holds what the builder does with a line by who wrote it:
+the short form (`m`, `c`),
+a card's own line before the plain one,
+an orphan,
+a text that stays English,
+a machine's line never where a printed text or a text by people stands,
+and a printed text given to the cards it was typed in for.
+And it holds a rulings memory to the file it is built into (by the English text, with who made each translation, no markup and no symbol but its English text's),
+the rulings files to the rulings memories,
+the four templates that draw a ruling to asking for its text in the visitor's language,
+and the English rulings to a hash,
+whose message says what a changed ruling does to its translations.
 `test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization").
 `test/interface-words.test.mjs` holds every text of the interface to the lookup and every text of the lookup to a row of the `Other` sheet in every language file;
 it reads the templates and the code of `src/app`,
@@ -878,6 +914,26 @@ Shown: the switch with its count, the address and the typed phrase.
 the mark on what is English inside another language and none on the English site,
 a link with `lang=jp` and a cookie `language=dk` showing Japanese and Danish from the files under their codes of today,
 and a Turkish name in Turkish capitals beside an English one in English capitals.
+`e2e/translated-rulings.spec.ts` holds a language's translated rulings (see "The translation memory, and the files built from it"),
+with a language that is made up,
+built by the repository's builder when the test runs and answered in the place of German's files:
+the rulings file asked for when a ruling is first shown,
+once,
+and not on the list,
+in a search or on a page without a ruling;
+a ruling drawn in English,
+marked,
+until the file is there,
+and in the language after;
+a translated ruling and a ruling without a translation in each of the four places that show one;
+the rulings in English,
+marked,
+without a connection,
+where the server has no such file and where the file is no rulings file;
+and,
+on the build as it is,
+that a language asks for a rulings file exactly when its language file says that it has one,
+which today is no language.
 `e2e/daily-languages.spec.ts` plays the daily puzzle in German:
 every sentence of the board,
 of "How to play",
@@ -1920,7 +1976,7 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   The words change with the place because a control that read "All cards" and opened the question would be a false label.
   "Back to the question" is a row of the translation sheets, like every text of the page it leads to.
   A page that is loaded anew (a reload, a link) knows nothing of a question: it reads "All cards" and leads to the list, and the question is still behind it for Back.
-- **Its words are rows of the translation sheets; the rulings are English.**
+- **Its words are rows of the translation sheets; the rulings are searched in English.**
   The page's own texts go through the lookup like every text of the site (see "Internationalization"),
   each a whole sentence with its places:
   `The {count} closest rulings, best match first.`,
@@ -1929,7 +1985,12 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   not a finished string,
   and the template hands both to `appWords` or `appSentence`.
   Until a language has a row the text is English and says so.
-  The rulings exist in English only and carry `appEnglish`.
+  The rulings are English in the card data, and the search ranks those English texts in every language.
+  A result is drawn through `RulingTexts` like every ruling:
+  in a language that has a translation of it,
+  which none has yet,
+  it is shown in that language,
+  and otherwise it says that it is English (see "The translation memory, and the files built from it").
   The three example questions are questions to those rulings and are asked as written,
   so they stay English in every language (they are in `NOT_WORDS` of `test/interface-words.test.mjs`, by name),
   and the hint under the field says to ask in English.
@@ -2186,6 +2247,7 @@ There is no compile-time locale build.
   [src/app/store/languages.ts](src/app/store/languages.ts) reads it, and the select, the address and the cookie go through that file; nothing else in `src/app` may hold a list of codes.
   A language's code names everything of it:
   `i18n/<code>.xlsx`,
+  `i18n/tm/<code>.jsonl`,
   `assets/data/i18n/<code>.json`,
   `assets/data/species/<code>.json`,
   the flag `assets/icons/i18n/<code>.webp`,
@@ -2202,7 +2264,7 @@ There is no compile-time locale build.
   which is a link (`?lang=jp`) and a cookie (`language=dk`, which lasts 180 days from the visitor's last choice),
   and takes a word that names no language as none.
   `test/languages.test.mjs` holds the files to the list in both directions, every code to being one `Intl` has a language for, and the two old codes to staying readable.
-  Adding a language is a line in the list, the four files and nothing in the app.
+  Adding a language is a line in the list, the four files, the memory that `npm run i18n` makes of the workbook, and nothing in the app.
 - **A renamed file starts again in the service worker.**
   The worker carries a file from one version of the site to the next under its own address only,
   so the version that renamed `dk.json` and `jp.json` had neither language kept,
@@ -2313,7 +2375,9 @@ There is no compile-time locale build.
   A card's own text that the language file lacks is marked the same way:
   `setLanguage` notes on each card which texts the file had (`translated`),
   and the templates ask `[appEnglish]="englishOnly(card, 'Power text')"`.
-  The rulings, which are English in every language, carry a plain `appEnglish`.
+  A ruling is English unless the language has a translation of it,
+  which none has yet,
+  and its element asks `[appEnglish]="rulingTexts.inEnglish(ruling.text)"` (see "The translation memory, and the files built from it").
   Three things cannot carry the mark and are said in English without it:
   a tooltip (Material draws it in a layer of its own that takes a class and nothing else, so it gets the class `words-in-english`, which holds it left to right),
   an `aria-label` on an element with content of its own (`lang` there would be the language of everything inside it),
@@ -2348,7 +2412,7 @@ There is no compile-time locale build.
   add its English as a row at the end of the `Other` sheet of `i18n/template.xlsx`,
   run `scripts/transform/sync-i18n-sheets.py` (which copies the row into every language's workbook;
   before that existed,
-  ten of the eleven were nine rows behind the template and no translator had ever been shown them) and then `scripts/transform/run.py language-to-json`.
+  ten of the eleven were nine rows behind the template and no translator had ever been shown them) and then `npm run i18n` (`scripts/transform/run.py language-to-json` runs the same two tools).
   `test/interface-words.test.mjs` reads every template and every file of code under `src/app` and fails on a text written any other way (between tags,
   in `alt`,
   `aria-label`,
@@ -2456,6 +2520,9 @@ There is no compile-time locale build.
   which appends `[anatomist]`-style icons to bird names.
   Read as a plain truthy value, so any non-empty cell turns it on; Spanish is the only language that does.
   The `Parameters` sheet went undocumented for translators until the field tables in `i18n/README.md` grew a section for it.
+  One parameter is in no workbook:
+  `Translated rulings`,
+  which the builder of the language files writes for a language that has a rulings file (see "The translation memory, and the files built from it").
 
   That flag was also a live trap.
   In every workbook but two it was written as the *formula* `=FALSE()` (Spanish: `=TRUE()`),
@@ -2483,11 +2550,128 @@ Two things guard it now:
 - `src/app/store/i18n.spec.ts` asserts, for all eleven committed language files, that the `English name` stored against each id is the name that id actually has in the card data.
   This is the one thing about these files that no other spec can catch, and it runs in CI, which the script does not.
 
-`English name` is kept in the generated JSON (the notebook drops `Expansion` and `Scientific name`) precisely so that check is possible, and so a diff of a generated language file is readable.
+`English name` is kept in the generated JSON (the builder writes no `Expansion` and no `Scientific name`) precisely so that check is possible, and so a diff of a generated language file is readable.
+The importer of the workbooks (next section) is a third guard: it refuses a row that is named otherwise than the card with its id, and names the sync script.
 
-The notebook also drops rows with nothing translated in them.
+The builder also leaves out rows with nothing translated in them.
 Post-sync every sheet has all 747 cards,
 and a row holding only the English name that identifies it is indistinguishable from no row at all — the merge skips nulls field by field — so shipping them cost ~850KB across the eleven files and changed nothing on screen.
+
+### The translation memory, and the files built from it
+
+A language's texts are in three files, and each of the last two is made from the one before:
+
+```
+i18n/<code>.xlsx  --import.mjs-->  i18n/tm/<code>.jsonl  --build.mjs-->  src/assets/data/i18n/<code>.json
+```
+
+`npm run i18n` runs both tools ([scripts/i18n/](scripts/i18n/)); they are plain Node with no package, make no request and call no model.
+The memory has one line for every text, and a line says who wrote it: a printed edition (`official`), people (`community`) or a machine (`machine`).
+That is what the memory is for: the workbooks can only hold printed text and the site's own labels, and a text from anywhere else has no place in them.
+Today every line of the eleven memories is made from a workbook, 12,350 lines in all, and no language has a line by a machine.
+
+- **The workbook stays the way in for printed text, and the memory follows it.**
+  The importer makes a line of every cell that holds a text and puts those lines in the place of every line the memory had from a workbook (a line's `source` names the workbook it is from).
+  So a text is changed in the workbook, and `npm run i18n` is run; a line of the memory that says it is from a workbook is never changed by hand.
+  `test/i18n-files.test.mjs` reads every workbook again and fails, with the text, on a cell the memory does not have as it is typed and on such a line that is not what the workbook says.
+  **A pull request that changes a workbook is therefore red until the tool was run and its two files are committed with the workbook**;
+  before the memory,
+  such a change was green and showed nothing on the site until somebody ran the notebook.
+  A line that is not from a workbook is never touched by the importer, except that a text typed into the workbook takes its place.
+- **A line is found by its kind, its English text and, where it has one, its card** (`ctx`, the card's English name; never an id, because ids are positions).
+  A line without `ctx` is the text of every card that prints that English, and a card's own line is taken before it.
+  The workbooks have 85 English texts with more than one translation, on 269 card fields: two cards with the same power, typed in differently.
+  The translation that stands on the most cards is the plain line (on a tie the one whose first card's English name sorts first), and every other card has a line of its own, 96 lines.
+  Where a text was typed in for some of the cards that print it and not for the others, the plain line names the cards it was typed for (`on`).
+  **The builder gives a card the texts that were typed in for it and no other**, so a card whose cell is empty stays English, as it was.
+  `build.mjs --shared` gives a printed text to every card that prints its English and marks such a field `o`; that would change what today's languages show, and nothing runs it.
+- **A built file says who wrote what is not printed, in a short form.**
+  On an entry of `birds` or `bonuses`,
+  `m` lists the fields a machine translated and `c` names the people for each field that is theirs (`"c": {"Common name": "Wikidata"}`);
+  a row of `other` that a machine translated says `"m": true`.
+  A field in none of them is the printed text of that card, and the labels of the site's own pages that the workbook's translators wrote carry no mark either.
+  Nothing in the app reads the marks yet.
+  **A machine's line never stands where a printed text or a text by people does**:
+  the importer puts a workbook's text in its place,
+  and the builder takes a person's line before a machine's whichever of the two is the card's own.
+  An `orphan` (a line whose English no card has any more) is never built, and neither is a machine's line of a text that `i18n/tm/<code>.english.jsonl` says stays English.
+- **The language files are, byte for byte, what the notebook wrote.**
+  The builder writes them as `simplejson` did (ASCII only, two spaces a level, no line end after the last brace),
+  with the rows in the order of the language's own workbook,
+  which is not the order of the ids:
+  rows added later stand at a sheet's end.
+  With no line by a machine or by other people in any memory, no file has a mark, and none changed when the builder took the notebook's place.
+  `scripts/transform/language-to-json.ipynb` is kept as a door:
+  it runs the two tools,
+  so `scripts/transform/run.py language-to-json`,
+  which every script that adds rows to the workbooks ends with,
+  still makes the files again.
+  It needs `node` now, and no Python package.
+- **The files are committed, all three kinds.**
+  A language file that is built and not committed would have to be built before anything that reads `src/assets/data/i18n`:
+  the dev server,
+  the Docker container (which mounts `src/` read-only),
+  the Karma specs that import a language file as a module,
+  the data tests that read them and the browser tests that read them from the source.
+  Committed, they are a third copy, and the data test holds each to being what the builder makes; that is how the repository keeps every other generated file.
+  What it costs is a larger diff when a language's texts change.
+- **The reader of the workbooks is the repository's own** (`scripts/i18n/workbook.mjs`): a workbook is a zip of XML, and the tools read the cells with Node alone.
+  A formula is read as the value the workbook kept for it, an empty text as an empty cell, and a Japanese sheet's reading aids are left out, as pandas did.
+  One thing differs from pandas and matters to no cell today (the twelve workbooks were searched):
+  a cell whose text is `NA`,
+  `None`,
+  `null` or another of pandas' words for nothing is that text,
+  where pandas read it as empty.
+- **After a merge**, a memory can hold the marks of a conflict, and the tools say so.
+  Take one side's workbooks whole (a workbook cannot be merged) with that side's memories and language files, bring the other side's rows in with the script that adds them, and run `npm run i18n`.
+
+**A language's rulings are a memory and a file of their own.**
+The rulings are English in the card data.
+`i18n/tm/<code>.rulings.jsonl` holds a language's translations of them (kinds `ruling`, `ruling.general` and `ruling.heading`), and the builder makes `src/assets/data/rulings/<code>.json` of it.
+No language has one yet, so the folder is not there, and every ruling is shown in English as before.
+
+- **The file holds translations by their English text**: `{"rulings": {"<English text>": {"t": "…", "m": true}}, "headings": {"<English heading>": {…}}}`, with `m` and `c` as in a language file.
+  Not by a ruling's id:
+  70 of the 360 ids stand on more than one text (a ruling that is filed under several cards, in each card's words),
+  and a ruling whose English was edited must not be shown in a translation of what it used to say.
+  So an edited ruling is shown in English until its line has followed,
+  and so is every ruling whose text holds a link to a card after regenerated card data has shifted that card's id,
+  because the link is part of the text.
+  `test/i18n-files.test.mjs` holds the English rulings to a hash for that reason: whoever changes a ruling is told there what it does to the translations.
+- **It is in a folder of its own**,
+  because every `.json` beside the language files is read as a language file:
+  by more than a dozen data tests,
+  by `e2e/bird-side.spec.ts` and by `scripts/bird-art/form.mjs`.
+- **It is asked for when a ruling is first drawn, and not before.**
+  `RulingTexts` ([src/app/ruling-texts.service.ts](src/app/ruling-texts.service.ts)) is asked by the four places that draw a ruling,
+  as they draw it:
+  `rulingTexts.text(ruling.text)` for the text,
+  `rulingTexts.heading(ruling.name)` for a general ruling's heading,
+  and `inEnglish()` and `headingInEnglish()` for the mark (`[appEnglish]`).
+  In a language that has a rulings file the first of those calls asks for `assets/data/rulings/<language>.json`,
+  once for a language in a visit;
+  the list,
+  a search and a card's page without a ruling ask for nothing.
+  Until the file is there every ruling is English and says so, and a place that was drawn before it arrived is drawn again, because what the service reads are signals.
+  **A page is not held back for the file** (see "A bird's page"): a ruling that has a translation changes where it stands when the file arrives after the page is shown.
+  A file that cannot be fetched leaves the rulings in English, marked, and a ruling drawn ten seconds or more later asks again.
+  A heading that the list joined from two (`A / B`) is translated when both parts are.
+- **A language says in its language file that it has a rulings file**:
+  the parameter `Translated rulings`,
+  which the builder writes when the rulings memory builds anything,
+  and takes out again when it does not.
+  The site asks for the rulings file of no other language, so in today's eleven no visit makes a request it did not make before.
+- **A ruling is drawn as the markup it holds, and a link in it is followed** (`applink`, which `ApplinkDirective` also follows to another site).
+  So the builder refuses a translation with a tag or a symbol (`[forest]`) that its English text does not have,
+  and fails;
+  `RulingTexts` looks at the tags again when the file arrives,
+  because the file is data,
+  and shows such a ruling in English.
+- **What is not there yet**:
+  nothing on the page says that a ruling's translation is a machine's (the note beside a ruling has a place for one more sentence, see "The note beside a ruling"),
+  the rules question page searches the English texts whatever language a result is shown in,
+  and the page written at build time for a card is English.
+  A rulings file is a file of the service worker's lazy group, like a language file: one line of `ngsw.json`, fetched for nobody ahead of time, and kept once a visit has asked for it.
 
 ### Routing and card detail
 
@@ -5889,6 +6073,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 ## Data pipeline
 
 `scripts/` is maintainer tooling in groups — `transform/` (spreadsheets → JSON),
+`i18n/` (the translation memory and the language files built from it),
 `rulings/` (the official-rulings pipeline),
 `species/` (the species links),
 `images/` (card art),
@@ -5898,6 +6083,9 @@ and write nothing in the tree:
 `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index,
 `species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request,
 `docs-lines.test.mjs` runs `docs/sentence-lines.mjs` on this file and `e2e/README.md`,
+`i18n-files.test.mjs` runs `i18n/import.mjs` and `i18n/build.mjs`,
+which need Node and nothing else,
+with `--check` and on copies in a temp folder,
 `plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
 plain Python with no package to install,
 on the committed record and on changed copies in a temp folder,
@@ -5939,7 +6127,11 @@ transformed by Jupyter notebooks that **write straight into `src/assets/data/`**
   `general.json`,
   `goals.json`,
   `parameters.json`.
-- [scripts/transform/language-to-json.ipynb](scripts/transform/language-to-json.ipynb) converts every `i18n/*.xlsx` (except `template.xlsx`) into `src/assets/data/i18n/<lang>.json`.
+- [scripts/transform/language-to-json.ipynb](scripts/transform/language-to-json.ipynb) makes `src/assets/data/i18n/<lang>.json` of every `i18n/*.xlsx` (except `template.xlsx`),
+  by running the two tools of `scripts/i18n/`:
+  the workbooks are read into the translation memory (`i18n/tm/`),
+  and the language files are built from it (see "The translation memory, and the files built from it").
+  It reads no workbook itself any more; `npm run i18n` is the same without Python.
 
 Run either without Jupyter via `scripts/transform/run.py <notebook-name>`, which execs its code cells in order — that is how `rulings/refresh.sh` regenerates the data.
 Both notebooks resolve every path from the repo root, so they behave identically from Jupyter, from `run.py`, and from any cwd inside the checkout; don't reintroduce cwd-relative paths.

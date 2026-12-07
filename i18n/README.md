@@ -177,7 +177,7 @@ Write a code exactly as the table, or the English text of the same card, has it,
 | points, eggs, food cost| Goes before a number on a chip: `points ≥ 5`, `eggs = 6`, `food cost ≤ 1` |
 | Upscaled for Wingsearch| A line at the end of the credit under a plate on a card's page, and in that plate's row of the list of all credits, where the scan of the plate has too few pixels for the page and the larger picture the page draws on a phone was enlarged by an upscaler. `Wingsearch` is the site's name |
 
-`Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
+`Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves are not in this file: the workbook has no sheet for them, so there is nothing to fill in. They are shown in English today in every language. The site can show a ruling in another language, from a list of translated rulings that is kept beside the workbooks (see "The translation memory" below); no language has one yet, and where a language gets one, a ruling without a translation in it stays English.
 
 The seven Fan Art rows are not printed on a card either: they label the site's own Fan Art Pack filter and the lines on a bird's page about the beak of its Fan Art card. The filter is hidden for now, so `Fan Art Pack` and `Birds with a Fan Art Pack card` are shown nowhere; the rows stay, and the filter reads them again when it comes back. Please translate them like any other label.
 
@@ -209,7 +209,7 @@ The rows from `Filter understood` down belong to the chips under the search box,
 * **What you write for a chip is also what the search box understands in your language.** If the `Wetland` row says `Feuchtgebiet`, a player who types `Feuchtgebiet` gets the wetland filter. So use the word a player would type, in lower case unless your language capitalises it. The English words keep working in every language. The five power titles at the top of this sheet are read the same way: `WHEN ACTIVATED` in your language is understood as the brown power.
 * The thirteen shared rows are read the same way. What you write for Birdle's `fish` is read out on the puzzle's page, as in `Food: fish, seed.`, stands on a chip after `eats` or `no`, and is the word the search box understands for that food. So write the plain word a player would type.
 
-The rows `About this text`, `Summary`, `This text is the site's summary of the ruling.`, `It was drafted with a language model.`, `It was edited with a language model.` and `The original` belong to the small note beside every ruling, which opens from a small "i" after the ruling's source: the name of that button for a screen reader, the note's title, its sentences (the first on every ruling, and after it at most one of the two about a language model), and the word before the link to where the ruling was given (`The original: BoardGameGeek`). Where a ruling's source is a document and not a link, the note says `Source: Oceania Expansion rulebook`, with the `Source` row that the historical plates also use, so one translation serves both. The rulings themselves, and the names of the sites and documents, stay in English.
+The rows `About this text`, `Summary`, `This text is the site's summary of the ruling.`, `It was drafted with a language model.`, `It was edited with a language model.` and `The original` belong to the small note beside every ruling, which opens from a small "i" after the ruling's source: the name of that button for a screen reader, the note's title, its sentences (the first on every ruling, and after it at most one of the two about a language model), and the word before the link to where the ruling was given (`The original: BoardGameGeek`). Where a ruling's source is a document and not a link, the note says `Source: Oceania Expansion rulebook`, with the `Source` row that the historical plates also use, so one translation serves both. The rulings themselves are not rows of this sheet (see above), and the names of the sites and documents stay in English.
 
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken. Where the site shows such an English text inside your language, it tells a screen reader that the text is English, so that it is read out as English and not as a word of your language.
 
@@ -227,7 +227,7 @@ The rows above are the ones with a note of their own. The sheet goes on: **every
 | `a daily Wingspan puzzle` | The words in the title of Birdle's page in the browser's tab, between the two names: `Birdle – a daily Wingspan puzzle \| Wingsearch`. The names stay as they are |
 | `1 hint` and `{n} hints` | Birdle again: the one line of words in the text a player shares, which says how many hints were taken. The rest of that text is the name, figures, squares and the page's address |
 | `{group} hummingbirds` to `{benefit} benefit` | What a screen reader says for the pictures on a hummingbird card |
-| `Rules question? {action\|Find the closest rulings}` to `Rulings on the page of {card}` | The rules question page: the link to it under the search panel, what the page says it does, and what it says about the rulings it found. The rulings themselves and the three example questions stay English |
+| `Rules question? {action\|Find the closest rulings}` to `Rulings on the page of {card}` | The rules question page: the link to it under the search panel, what the page says it does, and what it says about the rulings it found. The rulings themselves are not rows of this sheet, and the three example questions stay English |
 | `You just selected a hidden asset pack! 🥚` to `Many thanks in advance!` | Two small dialogs: the one about the picture packs, and the one that asks for help with the translations |
 | `Search birds and bonus cards` to `Highest food cost` | The search and the filter panel: the labels, the hints under the fields, the tooltips, and what a screen reader says for each button and slider |
 | `Filter out all bonuses` to `Filter birds that can live in a specific habitat` | The counts of cards beside the search field |
@@ -240,7 +240,7 @@ Three things to know about them:
 * **Many rows are never seen, only heard.** `brown power`, `beak pointing left`, `forest`, `no-food` and `{name} icon` are what a screen reader says for a picture or for a button that shows only a picture. Some are written the way the picture's file is named (`smallegg`, `no-food`); translate them as the plain words they stand for ("small egg", "no food").
 * **A name stays a name.** People, fonts and sites (Navarog, Jost, eBird, Wikipedia, Stonemaier Games) are not rows, and neither are the names of the languages in the site's select, which each language writes its own way. The packs' and expansions' names are rows, in case the game has them in your language; leave a row blank where it does not.
 
-The official rulings, the Fan Art cards' flavour text and the titles of the list and of a card's page in the browser's tab stay in English in every language.
+The Fan Art cards' flavour text and the titles of the list and of a card's page in the browser's tab stay in English in every language. So do the official rulings today: no language has translations of them yet (see "The translation memory" below).
 
 #### Adding a text to the site
 
@@ -248,7 +248,7 @@ For whoever changes the site, not for translators. A new text of the interface i
 
 1. Add the English text as a row at the end of the `Other` sheet of [`template.xlsx`](template.xlsx), exactly as the template or the code writes it, places included.
 2. Run `scripts/transform/sync-i18n-sheets.py`, which copies the row into every language's workbook and touches no translation.
-3. Run `scripts/transform/run.py language-to-json`, which writes the files the site reads.
+3. Run `npm run i18n`, which reads the workbooks into the translation memory and builds the files the site reads (`scripts/transform/run.py language-to-json` runs the same two steps).
 
 `npm run test:data` fails on a text that is written into a template any other way, and on a text that has no row.
 
@@ -258,6 +258,27 @@ For whoever changes the site, not for translators. A new text of the interface i
 | Show bonus cards match symbols| Type **X** here if the bird names in your language make the Anatomist, Cartographer, Historian and Photographer bonus cards hard to judge by eye, and the site will tag each bird name with the icons of the bonus cards it qualifies for. Leave empty otherwise. Spanish is the one language that uses this |
 
 In the case of any further uncertainties, take a look at the format used in [this spreadsheet](../scripts/transform/wingspan-card-list.xlsx) or open a GitHub issue.
+
+## The translation memory
+
+For whoever changes the site, not for translators: a translator fills in the workbook and nothing else.
+
+Beside the workbooks, the folder [`tm`](tm) holds a translation memory for every language: `tm/<code>.jsonl`, one line for every text, which also says who wrote the text. The files the site reads (`src/assets/data/i18n/<code>.json`) are built from the memory, not from the workbook:
+
+```
+i18n/<code>.xlsx   --scripts/i18n/import.mjs-->   i18n/tm/<code>.jsonl   --scripts/i18n/build.mjs-->   src/assets/data/i18n/<code>.json
+```
+
+`npm run i18n` runs both steps. It needs Node and nothing else, and all three kinds of file are committed.
+
+* **The workbook is where printed text is typed in, and it stays that.** Every cell that holds a text is a line of the memory, `"from":"official"` for what a card or a box prints and `"from":"community"` for the labels of the site's own pages, which the translators of the workbook wrote. Change a text in the workbook and run `npm run i18n`; never change such a line in the memory by hand. `npm run test:data` reads every workbook again and fails on a cell that the memory does not have as it is typed, and on a line of the memory that says it is from a workbook and is not what the workbook says.
+* **A pull request that changes a workbook needs the other two files too**: run `npm run i18n` and commit what it changes, or leave that to the maintainer, who will; until then that check is red.
+* **Where two cards print the same English text and a workbook has two translations for it**, the translation that stands on more cards is the plain line and the other card has a line of its own (`"ctx":"<the card's English name>"`). A card's own line is taken before the plain one. Where a text was typed in for some of the cards that print it and not for the others, the line says for which (`"on"`), and the others stay English as they were.
+* **A line can also come from somewhere else**: a data set that people keep (`"from":"community"`, with `"by"` and its licence), a visitor's correction, or a machine translation (`"from":"machine"`). No memory of the repository has such a line yet. The importer never touches one, except that a text typed into the workbook takes its place: a machine's text never stands where a printed text or a text by people does. The built file then says, entry by entry, which of its texts are not printed: `"m"` lists the fields a machine translated and `"c"` names the people for each field that is theirs. A file without those marks, which is every file today, holds printed text and the workbook's own labels only.
+* **`tm/<code>.english.jsonl`** lists texts that stay English in that language whatever a machine made of them (`{"kind": …, "en": …}` a line). No language has one yet.
+* **`tm/<code>.rulings.jsonl`** is a language's translated rulings, a memory of its own with the same kind of line. The builder makes `src/assets/data/rulings/<code>.json` from it, and the site asks for that file when a ruling is first shown, never before. A ruling is found by its English text, so a ruling whose English is edited is shown in English until its line has followed. A translation may use the links and the symbols (`[forest]`) of its English text and no others; the builder refuses the line otherwise. No language has one yet.
+
+The format of a line is described at the top of [`scripts/i18n/memory.mjs`](../scripts/i18n/memory.mjs), and what each text of a language file is in the memory at the top of [`scripts/i18n/site.mjs`](../scripts/i18n/site.mjs).
 
 ## Submitting your file
 If you know how to work with git, just open the pull request. If not, you can email me the file at matej.cief@gmail.com
