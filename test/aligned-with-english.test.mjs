@@ -26,8 +26,9 @@
 // On the day a printed card is read, the line leaves the record: take its entry out of the file
 // and write where the line was read beside its key in LINES. i18n/README.md says the same to
 // translators. Those two steps are all it takes, whichever line it is and when the record is empty
-// after it: what this file plants and what it asks of the script is tried on records made up here,
-// and never on the lines the record happens to hold. Only the first tests below read the record.
+// after it: the faults this file plants, and the lines it has the script write and stop at, are in
+// records made up here. The tests that read the record itself name none of its lines but through
+// LINES: they hold it to LINES, to the language files and to the workbooks, for whatever it lists.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { execFile, spawnSync } from 'node:child_process'

@@ -237,7 +237,7 @@ on copies put back to what they were,
 and on a made-up record about copies of two workbooks:
 lines it has to write,
 and workbooks and records it has to stop at.
-Only its first tests read which lines the record holds, so a line that leaves the record or joins it changes one line of the test, its line of `LINES`.
+No test in it names a line of the record but through `LINES`, so a line that leaves the record or joins it changes one line of the test, its line of `LINES`.
 `test/ruling-notes.test.mjs` holds three things about the note beside a ruling that are about files beside the app (see "The note beside a ruling"):
 every ruling the site shows,
 and every row of `rulings.tsv`,
