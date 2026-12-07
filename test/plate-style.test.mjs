@@ -395,15 +395,18 @@ test('what the list of all credits says about the edited plates is true of them'
     const done = Object.fromEntries(edited.map(id => [id, wordsOf(now.records[id].edit.ops)]))
     assert.ok(edited.length > 0, 'the list speaks of edited plates, and the pack has none')
 
-    // "Each was cut to the card from a scan. On some, this site took away a frame or a painted
-    // background or softened a cut edge; the credit of such a plate says so." A recut is a cut;
-    // the three other words are the three things the sentence names, and each is true of a plate.
-    says('Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; '
-        + 'the credit of such a plate says so.')
-    const named = ['frame removed', 'background removed', 'edges softened']
+    // "Each was cut to the card from a scan. On some, this site cut the plate again, took away a
+    // frame or a painted background, or softened a cut edge; the credit of such a plate says so."
+    // The four words a credit can add are the four things the sentence names, and each is true of
+    // a plate. A plate that was only cut again is one of them: until the sentence named a new cut,
+    // every edited plate had to have one of the other three.
+    says('Each was cut to the card from a scan. On some, this site cut the plate again, took away a frame or a painted background, '
+        + 'or softened a cut edge; the credit of such a plate says so.')
+    const named = ['recut', 'frame removed', 'background removed', 'edges softened']
+    assert.deepEqual(named, WORDS.map(([words]) => words), 'the list names other things than a credit can say')
     for (const id of edited) {
-        assert.deepEqual(done[id].filter(words => words !== 'recut' && !named.includes(words)), [], `${id}: edited in a way the list does not name`)
-        assert.ok(done[id].some(words => named.includes(words)), `${id}: an edited plate from which nothing was taken away and no edge softened`)
+        assert.deepEqual(done[id].filter(words => !named.includes(words)), [], `${id}: edited in a way the list does not name`)
+        assert.ok(done[id].length > 0, `${id}: an edited plate to which nothing was done`)
         assert.deepEqual(now.credits[id]?.edited ?? (now.held.includes(id) ? done[id] : undefined), done[id], `${id}: its credit does not say so`)
     }
     for (const words of named)
@@ -422,6 +425,23 @@ test('what the list of all credits says about the edited plates is true of them'
             assert.ok(edit.masks?.bird && edit.maskModel?.name === MASK_MODEL.name && edit.prompts?.bird?.length > 0,
                 `${id}: the bird's mask is not one the record says a program made`)
         }
+    }
+
+    // The sentence speaks of the outline only where a background was taken away. The guide says the
+    // rest: a plate whose edge only fades uses the bird's mask as well, to keep the fade off the bird.
+    // It says so of no number of plates, because the number moves with every plate that is edited,
+    // and it is true of each such plate: its record pins the bird's mask. The guide says that the
+    // folder's README says it too, and the README does.
+    const guide = read('CLAUDE.md')
+    assert.match(guide, /A plate whose perch or ground only fades uses the bird's mask as well, to keep the fade off the bird/)
+    assert.doesNotMatch(guide, /\b(?:two|\d+) plates whose perch only fades\b/, 'CLAUDE.md counts the plates whose edge only fades')
+    assert.match(read('scripts/plates/README.md').replace(/\s+/g, ' '),
+        /A `fade` reads the bird's mask as well, also on a plate where nothing else is taken away/,
+        'scripts/plates/README.md does not say that a fade reads the bird\'s mask')
+    for (const id of edited) {
+        const edit = now.records[id].edit
+        if (edit.ops.some(op => op.op === 'fade') && !edit.ops.some(op => op.op === 'remove-background'))
+            assert.ok(edit.masks?.bird, `${id}: an edge fades and the edit names no mask of the bird`)
     }
 
     // "Nothing was drawn, filled, repainted, recoloured or mirrored." An edit is made of the tool's

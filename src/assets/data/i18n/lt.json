@@ -4269,9 +4269,6 @@
     "Every game is counted without cookies at its start and its end, with the puzzle's number alone.": {
       "Translated": null
     },
-    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
-      "Translated": null
-    },
     "Edited for Wingsearch: {what}": {
       "Translated": null
     },
@@ -4321,6 +4318,9 @@
       "Translated": null
     },
     "The book names this bird {name}, a name that was first given to another bird.": {
+      "Translated": null
+    },
+    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
       "Translated": null
     }
   },
