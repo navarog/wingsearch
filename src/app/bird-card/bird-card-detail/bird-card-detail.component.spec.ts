@@ -1035,6 +1035,25 @@ describe('BirdCardDetailComponent', () => {
       click(el.querySelector('.card-page'))
       expect(left).toHaveBeenCalledTimes(1)
     })
+
+    // A box behind a small "i" of the part about the bird lies over the page, and a press beside it
+    // closes it, which the browser sees to. Where the press lands beside the sheet it is not also a
+    // press that closes the page.
+    it('does nothing on a click beside the sheet that closes an open box of the part about the bird', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      const box = document.createElement('div')
+      box.setAttribute('popover', '')
+      el.querySelector('.sheet').appendChild(box)
+      if (typeof box.showPopover !== 'function')
+        return pending('this browser does not know such boxes')
+      box.showPopover()
+      click(el.querySelector('.card-page'))
+      expect(left).not.toHaveBeenCalled()
+
+      box.hidePopover()
+      click(el.querySelector('.card-page'))
+      expect(left).toHaveBeenCalledTimes(1)
+    })
   })
 
   // The page closes nothing itself. Its bar tells it that the cross was pressed, and it asks to leave
@@ -1093,25 +1112,6 @@ describe('BirdCardDetailComponent', () => {
       crossPressed(el)
       expect(handed).toHaveBeenCalledTimes(3)
       expect(left).not.toHaveBeenCalled()
-    })
-
-    // A box behind a small "i" of the part about the bird lies over the page, and a press beside it
-    // closes it, which the browser sees to. Where the press lands beside the sheet it is not also a
-    // press that closes the page.
-    it('does nothing on a click beside the sheet that closes an open box of the part about the bird', () => {
-      const el = open(byName('Acorn Woodpecker'))
-      const box = document.createElement('div')
-      box.setAttribute('popover', '')
-      el.querySelector('.sheet').appendChild(box)
-      if (typeof box.showPopover !== 'function')
-        return pending('this browser does not know such boxes')
-      box.showPopover()
-      click(el.querySelector('.card-page'))
-      expect(closed).not.toHaveBeenCalled()
-
-      box.hidePopover()
-      click(el.querySelector('.card-page'))
-      expect(closed).toHaveBeenCalledTimes(1)
     })
   })
 
