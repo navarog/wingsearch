@@ -2610,7 +2610,7 @@ i18n/<code>.xlsx  --import.mjs-->  i18n/tm/<code>.jsonl  --build.mjs-->  src/ass
 `npm run i18n` runs both tools ([scripts/i18n/](scripts/i18n/)); they are plain Node with no package, make no request and call no model.
 The memory has one line for every text, and a line says who wrote it: a printed edition (`official`), people (`community`) or a machine (`machine`).
 That is what the memory is for: the workbooks can only hold printed text and the site's own labels, and a text from anywhere else has no place in them.
-Today every line of the eleven memories is made from a workbook, 12,350 lines in all, and no language has a line by a machine.
+Today every line of the eleven memories is made from a workbook, and no language has a line by a machine.
 
 - **The workbook stays the way in for printed text, and the memory follows it.**
   The importer makes a line of every cell that holds a text and puts those lines in the place of every line the memory had from a workbook (a line's `source` names the workbook it is from).
@@ -2627,8 +2627,9 @@ Today every line of the eleven memories is made from a workbook, 12,350 lines in
   So a memory that a translation run made elsewhere is brought in as it is: its first line can name the commit of the English the run was made against, and the importer gives it the rest.
 - **A line is found by its kind, its English text and, where it has one, its card** (`ctx`, the card's English name; never an id, because ids are positions).
   A line without `ctx` is the text of every card that prints that English, and a card's own line is taken before it.
-  The workbooks have 85 English texts with more than one translation, on 269 card fields: two cards with the same power, typed in differently.
-  The translation that stands on the most cards is the plain line (on a tie the one whose first card's English name sorts first), and every other card has a line of its own, 96 lines.
+  The workbooks have English texts with more than one translation: two cards with the same power, typed in differently.
+  The translation that stands on the most cards is the plain line (on a tie the one whose first card's English name sorts first), and every other card has a line of its own.
+  `import.mjs --check` prints for each language how many lines its memory has, how many such texts on how many card fields, and how many lines of a card's own.
   Where a text was typed in for some of the cards that print it and not for the others, the plain line names the cards it was typed for (`on`).
   **The builder gives a card the texts that were typed in for it and no other**, so a card whose cell is empty stays English, as it was.
   `build.mjs --shared` gives a printed text to every card that prints its English and marks such a field `o`; that would change what today's languages show, and nothing runs it.
