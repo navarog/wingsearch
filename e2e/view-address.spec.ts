@@ -28,9 +28,14 @@ const names = (page: Page) => tiles(page).locator('.title').allTextContents().th
 /** What a visitor would compare between two windows: the figures and the cards in order. */
 const list = async (page: Page) => ({ figures: await figures(page), names: await names(page) })
 
-const toggle = (page: Page, name: string) => page.getByRole('img', { name: `Toggle ${name}`, exact: true }).click()
+// A button of the filter panel, by the name a screen reader gives it: "platform nest", "fish",
+// "brown power", "British Birds promo pack". In the rows of power colours and nests the first click
+// keeps the clicked value and takes the others away (filter-buttons.spec.ts); a food and a promo
+// pack are each a switch of their own.
+const toggle = (page: Page, name: string) => page.getByRole('button', { name, exact: true }).click()
+/** Drawn faint: a value that is out of the list, or a food that is not asked for. */
 const switchedOff = (page: Page, name: string) =>
-  page.getByRole('img', { name: `Toggle ${name}`, exact: true }).evaluate(image => !!image.closest('.inactive'))
+  page.getByRole('button', { name, exact: true }).evaluate(button => button.classList.contains('inactive'))
 
 /** The list has been drawn for the view the address names. */
 async function settled(page: Page, expected: string | RegExp) {
@@ -65,38 +70,39 @@ test('a filtered view survives a reload', async ({ page }) => {
 
   await searchBox(page).fill('heron')
   await openFilters(page)
-  await toggle(page, 'bowl')
+  await toggle(page, 'platform nest')
   await toggle(page, 'fish')
   await page.getByRole('slider', { name: 'Fewest eggs' }).focus()
   await page.keyboard.press('ArrowRight')
   await page.keyboard.press('ArrowRight')
-  await settled(page, '?find=heron&food=fish&nest=cavity,ground,platform,wild,none&eggs=2-6')
+  await settled(page, '?find=heron&food=fish&nest=platform&eggs=2-6')
   await expect(birdTile(page, 'Great Blue Heron')).toBeVisible()
   const filtered = await list(page)
   expect(filtered.figures).not.toEqual(everything)
 
   await page.reload()
 
-  await settled(page, '?find=heron&food=fish&nest=cavity,ground,platform,wild,none&eggs=2-6')
+  await settled(page, '?find=heron&food=fish&nest=platform&eggs=2-6')
   await expect(birdTile(page, 'Great Blue Heron')).toBeVisible()
   expect(await list(page)).toEqual(filtered)
   // The form says what the list shows.
   await expect(searchBox(page)).toHaveValue('heron')
   await openFilters(page)
-  expect(await switchedOff(page, 'bowl')).toBe(true)
-  expect(await switchedOff(page, 'cavity')).toBe(false)
+  expect(await switchedOff(page, 'platform nest')).toBe(false)
+  expect(await switchedOff(page, 'bowl nest')).toBe(true)
+  expect(await switchedOff(page, 'fish')).toBe(false)
   await expect(page.getByRole('slider', { name: 'Fewest eggs' })).toHaveAttribute('aria-valuenow', '2')
 })
 
 test('the address copied from one browser opens the same list in the same order in another', async ({ page, browser, baseURL }) => {
   await page.goto('./')
   await openFilters(page)
-  await toggle(page, 'wild')
+  await toggle(page, 'wild nest')
   await toggle(page, 'brown power')
-  await toggle(page, 'British Birds')
+  await toggle(page, 'British Birds promo pack')
   await page.getByRole('slider', { name: 'Most points' }).focus()
   for (let i = 0; i < 4; i++) await page.keyboard.press('ArrowLeft')
-  await settled(page, '?power=pink,white,teal,yellow&nest=bowl,cavity,ground,platform,none&points=0-5&promo=asia,ca,europe,nz,us')
+  await settled(page, '?power=brown&nest=wild&points=0-5&promo=asia,ca,europe,nz,us')
   const copied = page.url()
   const mine = await list(page)
   expect(mine.names.length).toBe(18)
@@ -117,30 +123,33 @@ test('Back undoes the last filter and Forward puts it back', async ({ page }) =>
   const everything = await figures(page)
   await openFilters(page)
 
-  await toggle(page, 'platform')
-  await settled(page, '?nest=bowl,cavity,ground,wild,none')
+  await toggle(page, 'platform nest')
+  await settled(page, '?nest=platform')
   const first = await figures(page)
   await toggle(page, 'pink power')
-  await settled(page, '?power=brown,white,teal,yellow&nest=bowl,cavity,ground,wild,none')
+  await settled(page, '?power=pink&nest=platform')
   const second = await figures(page)
   expect(new Set([everything.join(), first.join(), second.join()]).size).toBe(3)
 
   await page.goBack()
-  await settled(page, '?nest=bowl,cavity,ground,wild,none')
+  await settled(page, '?nest=platform')
   await expect.poll(() => figures(page)).toEqual(first)
   expect(await switchedOff(page, 'pink power')).toBe(false)
-  expect(await switchedOff(page, 'platform')).toBe(true)
+  expect(await switchedOff(page, 'brown power')).toBe(false)
+  expect(await switchedOff(page, 'platform nest')).toBe(false)
+  expect(await switchedOff(page, 'bowl nest')).toBe(true)
 
   await page.goBack()
   await settled(page, '')
   await expect.poll(() => figures(page)).toEqual(everything)
-  expect(await switchedOff(page, 'platform')).toBe(false)
+  expect(await switchedOff(page, 'bowl nest')).toBe(false)
 
   await page.goForward()
   await page.goForward()
-  await settled(page, '?power=brown,white,teal,yellow&nest=bowl,cavity,ground,wild,none')
+  await settled(page, '?power=pink&nest=platform')
   await expect.poll(() => figures(page)).toEqual(second)
-  expect(await switchedOff(page, 'pink power')).toBe(true)
+  expect(await switchedOff(page, 'pink power')).toBe(false)
+  expect(await switchedOff(page, 'brown power')).toBe(true)
 })
 
 test('a search is one step back however many letters it has, and so is a slider however far it moves', async ({ page }) => {
@@ -178,13 +187,13 @@ test('Back from the first view leaves the site', async ({ page }) => {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
   await openFilters(page)
-  await toggle(page, 'ground')
-  await settled(page, '?nest=bowl,cavity,platform,wild,none')
+  await toggle(page, 'ground nest')
+  await settled(page, '?nest=ground')
 
   // One step back for the one change made...
   await page.goBack()
   await settled(page, '')
-  expect(await switchedOff(page, 'ground')).toBe(false)
+  expect(await switchedOff(page, 'bowl nest')).toBe(false)
 
   // ...and the next one is out of the site, where the visitor came from.
   await page.goBack()
@@ -241,8 +250,8 @@ test('a link to a card with a view opens the card over the filtered list', async
   await settled(page, '?habitat=wetland&nest=platform')
   expect(await figures(page)).toEqual(behind)
   await openFilters(page)
-  expect(await switchedOff(page, 'platform')).toBe(false)
-  expect(await switchedOff(page, 'bowl')).toBe(true)
+  expect(await switchedOff(page, 'platform nest')).toBe(false)
+  expect(await switchedOff(page, 'bowl nest')).toBe(true)
 })
 
 // GitHub Pages answers /card/<id> with the file card/<id>.html and status 200, and so does the
@@ -330,7 +339,7 @@ test.describe('what the visitor has stored', () => {
     // Preferences are only stored once the banner is answered.
     await banner(page).getByRole('button', { name: 'Decline' }).click()
     await openFilters(page)
-    await toggle(page, 'British Birds')
+    await toggle(page, 'British Birds promo pack')
     await page.getByRole('combobox', { name: 'Language' }).click()
     await page.getByRole('option', { name: 'Deutsch' }).click()
     await expect(tiles(page).first().locator('.title')).toHaveText('Abbott-Tölpel')
@@ -350,7 +359,7 @@ test.describe('what the visitor has stored', () => {
 
     // Switching one pack on in that view stores that one switch, not the link's other sets.
     await openFilters(page)
-    await toggle(page, 'Birds of Canada')
+    await toggle(page, 'Birds of Canada promo pack')
     await settled(page, `?${FAN_ART}expansion=base&promo=ca&lang=fr`)
     expect(await stored(page)).toEqual(mine)
 
@@ -408,8 +417,8 @@ test.describe('the language', () => {
     await openFilters(page)
     await page.getByRole('combobox', { name: 'Language' }).click()
     await page.getByRole('option', { name: 'Deutsch' }).click()
-    await toggle(page, 'bowl')
-    await settled(page, '?nest=cavity,ground,platform,wild,none')
+    await toggle(page, 'platform nest')
+    await settled(page, '?nest=platform')
     await expect(tiles(page).first().locator('.title')).toHaveText('Abbott-Tölpel')
 
     const other = await freshVisitor(browser, baseURL)
@@ -531,18 +540,18 @@ test.describe('what Analytics is told', () => {
     await told.page.goto('./?find=osprey&food=fish')
     await expect(birdTile(told.page, OSPREY.name)).toBeVisible()
     await openFilters(told.page)
-    await toggle(told.page, 'bowl')
-    await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
+    await toggle(told.page, 'platform nest')
+    await settled(told.page, '?find=osprey&food=fish&nest=platform')
     await told.page.goBack()
     await settled(told.page, '?find=osprey&food=fish')
     await told.page.waitForLoadState('networkidle')
     expect(told.attempts).toEqual([])
 
     await banner(told.page).getByRole('button', { name: 'Decline' }).click()
-    await toggle(told.page, 'bowl')
-    await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
+    await toggle(told.page, 'platform nest')
+    await settled(told.page, '?find=osprey&food=fish&nest=platform')
     await told.page.reload()
-    await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
+    await settled(told.page, '?find=osprey&food=fish&nest=platform')
     await told.page.waitForLoadState('networkidle')
     expect(told.attempts).toEqual([])
     await speaks(told, baseURL)
@@ -565,29 +574,29 @@ test.describe('what Analytics is told', () => {
       expect(told.hits.find(hit => hit.get('en') === 'page_view').get('dl')).toBe(site)
 
       // Events of the site's own, with the view in the address all the while.
-      await toggle(told.page, 'bowl')
-      await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
+      await toggle(told.page, 'platform nest')
+      await settled(told.page, '?find=osprey&food=fish&nest=platform')
       await expect.poll(() => events(told)).toContain('Toggle nest')
       await birdTile(told.page, OSPREY.name).locator('mat-card').click()
-      await settled(told.page, `card/${OSPREY.id}?find=osprey&food=fish&nest=cavity,ground,platform,wild,none`)
+      await settled(told.page, `card/${OSPREY.id}?find=osprey&food=fish&nest=platform`)
       await dialog(told.page).getByRole('button', { name: 'Close' }).click()
-      await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
+      await settled(told.page, '?find=osprey&food=fish&nest=platform')
       await told.page.goBack()
-      await settled(told.page, `card/${OSPREY.id}?find=osprey&food=fish&nest=cavity,ground,platform,wild,none`)
+      await settled(told.page, `card/${OSPREY.id}?find=osprey&food=fish&nest=platform`)
       await told.page.goBack()
-      await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
+      await settled(told.page, '?find=osprey&food=fish&nest=platform')
       await told.page.goBack()
       await settled(told.page, '?find=osprey&food=fish')
       await told.page.goForward()
-      await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
+      await settled(told.page, '?find=osprey&food=fish&nest=platform')
       // The page is shown again from the back/forward cache: the address has no view while the
       // scripts of the page hear of it, and has it back right after.
       expect(await shownAgain(told.page), 'the query string while the event was passed round').toBe('')
-      await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
+      await settled(told.page, '?find=osprey&food=fish&nest=platform')
       // A change of the fragment, which a visitor can make by hand.
       await told.page.evaluate(() => { location.hash = 'top' })
-      await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none#top')
-      await toggle(told.page, 'ground')
+      await settled(told.page, '?find=osprey&food=fish&nest=platform#top')
+      await toggle(told.page, 'ground nest')
       await expect.poll(() => events(told).filter(name => name === 'Toggle nest').length).toBe(2)
 
       expectNoView(told)
@@ -626,8 +635,8 @@ test.describe('what Analytics is told', () => {
     await toggle(told.page, 'brown power')
     await expect.poll(() => events(told)).toContain('Toggle power')
     expect(told.hits.find(hit => hit.get('en') === 'Toggle power').get('dl')).toBe(site)
-    // A reload: the stand-in starts again, on the filtered list this time (which is empty now: the
-    // Osprey's power is brown).
+    // A reload: the stand-in starts again, on the filtered list this time (the Osprey is still in
+    // it: its power is brown).
     await told.page.reload()
     await expect.poll(() => address(told.page)).toMatch(/^\?find=osprey&habitat=wetland&power=[a-z,]+$/)
     await expect.poll(() => events(told).filter(name => name === 'page_view').length).toBe(2)
@@ -669,7 +678,7 @@ test.describe('what Analytics is told', () => {
       await shownAgain(tab)
       await dialog(tab).getByRole('button', { name: 'Close' }).click()
       await openFilters(tab)
-      await toggle(tab, 'bowl')
+      await toggle(tab, 'bowl nest')
       await expect.poll(() => events(told)).toContain('Toggle nest')
 
       expectNoView(told)
@@ -712,8 +721,9 @@ test.describe('what Analytics is told', () => {
     await expect(wetland).toHaveCount(0)
     await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
     await openFilters(told.page)
-    await toggle(told.page, 'bowl')
-    await settled(told.page, `${SENTENCE_FIND}&plain=wetland&nest=cavity,ground,platform,wild,none`)
+    // The first click in the nests' row keeps the nest that was clicked: the ground nest, which Common Teal has.
+    await toggle(told.page, 'ground nest')
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland&nest=ground`)
     await expect.poll(() => events(told)).toContain('Toggle nest')
 
     // A card, Back and Forward across the removed chip, a page shown again, a reload.

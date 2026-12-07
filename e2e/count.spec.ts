@@ -559,7 +559,7 @@ test.describe('what is never sent', () => {
     await searchBox(page).fill('heron')
     await expect(page).toHaveURL(/find=heron/)
     await openFilters(page)
-    await page.getByRole('img', { name: 'Toggle brown power' }).click()
+    await page.getByRole('button', { name: 'brown power', exact: true }).click()
     await expect(page).toHaveURL(/power=/)
     await searchBox(page).fill('cheap wetland birds that tuck cards')
     await expect(page.locator('app-understood button').first()).toBeVisible()

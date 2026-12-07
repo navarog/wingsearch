@@ -104,7 +104,9 @@ a screen that changes,
 the page on its way to paper,
 a larger picture that does not arrive,
 and the line "Upscaled for Wingsearch" under the plate and in the list of credits.
-`search.component.spec.ts` also renders the real search template, to cover the toggle's keyboard handling.
+`search.component.spec.ts` also renders the real search template,
+to cover the toggle's keyboard handling and the rows of filter buttons,
+and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does (see "The rows of filter buttons").
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
 `src/app/count.service.spec.ts` holds the count without cookies to a stand-in browser that writes down everything the service reads and touches:
 the request,
@@ -546,6 +548,7 @@ the banner's buttons and the two links under the search panel never lie over one
 at twelve widths,
 before the banner is answered and after),
 that the list goes to its place in one step when the banner is answered or sent to the corner by the footer's link,
+the rows of filter buttons (`e2e/filter-buttons.spec.ts`: a newcomer's clicks against the card data, every row, the way back, the keyboard, what a screen reader is told, old addresses),
 and the view in the address (a reload,
 a copied address in a second browser,
 Back and Forward through filters,
@@ -3458,6 +3461,130 @@ So:
 - **The reader follows a text's ancestors only.**
   A ground that something else darkens (the layer Material lays over a chip with the keyboard on it, the shadow of an open list) is not seen; for such a place look at the pixels.
 
+### The rows of filter buttons
+
+The panel has five rows of picture buttons, of three kinds, and a click means something different in each.
+`search.component.html` draws them all the same way (a `span` with `role="button"`,
+`tabindex="0"`,
+`aria-pressed` and a name,
+from the lists `powerButtons`,
+`foodButtons`,
+`nestButtons`,
+`beakButtons` and `packButtons` in the component),
+and a mark under a button,
+a short bar (`.chosen::after`),
+is what tells the kinds apart.
+**A button says "pressed" to a screen reader when it carries that bar, and so does a food that must not be there**, which has the strike it always had in place of the bar and is named "fish excluded".
+The bar is a border and not a background, because a forced-colours mode (Windows' high-contrast themes) paints no background of the page's own.
+The three kinds:
+
+- **Power colour, nest type and beak are rows a bird has exactly one value of.**
+  They start with every value in the list,
+  every button lit,
+  none marked and none pressed:
+  five colours that all said "pressed" ask to be switched off one by one,
+  which is the old click,
+  and a reader who goes by that state then clicks the four colours they do not want.
+  **The first click keeps what was clicked and takes the others away**;
+  it used to take away the one that was clicked,
+  so a player who clicked yellow to see the yellow powers got every bird except those,
+  and reached "yellow only" by clicking the four others.
+  After the first click a click adds a value or takes one away, the picked ones carry the mark and the others are faint.
+  Switching the last one off shows everything again, and so does adding the last one that was missing.
+  The rule is [src/app/store/filter-choice.ts](src/app/store/filter-choice.ts) (`choose`),
+  pure functions over the objects the query always had,
+  so **the reducer and the address know nothing of it**:
+  `?power=yellow` means what it always meant,
+  and an address written by the old clicks (`?power=brown,pink,white,teal`) opens the list it opened then,
+  with those four marked.
+- **The beaks are the one row that can be left with nothing switched on**, because neither left nor right is a list of its own in the reducer: the birds whose beak points neither way.
+  So the same beak clicked twice gives that list (`choose(..., 'nothing')`),
+  as two clicks always did;
+  both beaks are then faint and not pressed,
+  and the way back at the row's end is what says the row filters.
+  No colour at all, or no nest at all, lists no bird; clicks no longer reach that, and an address that says it (`?power=`) still opens it.
+- **"Everything" is judged by the buttons on screen.**
+  Teal and yellow have no button while no set with such a power is switched on, and a click that leaves every visible button on writes every value on, the hidden ones included.
+  A hidden colour can be off all the same: picked away while it had a button, or left out by a link (`?power=brown,pink,white&expansion=base&promo=`).
+  No bird on the list has it,
+  so such a row has no mark and no way back,
+  the list is what it is without the parameter,
+  and the pick is kept in the query and in the address:
+  it is marked again when the sets that bring the buttons back are switched on.
+- **A food has three states** (does not matter, must have, must not have),
+  as before;
+  "must have" carries the mark,
+  "must not have" the strike it always had,
+  and its name for a screen reader becomes "fish excluded".
+- **The promo packs are a player's own sets, like the expansions: one click per box, on or off, as before.**
+  Each carries its mark from the start, which is how a look tells them from a row where the first click picks.
+  Do not put a pack's row through `choose`.
+  The marks have 8px of room under the pictures, inside the packs' own row (`.packs`), where Reset or the line under the packs would otherwise lie over them.
+  From 461px nothing else in the panel stands lower for it,
+  because the row takes those pixels from what had them:
+  from the margin of the Fan Art Pack's switch while that switch follows the row,
+  and from the row's own margin above it while the switch is not drawn (see "The Fan Art Pack"),
+  which puts the packs 8px nearer to the Expansions list.
+  Up to 460px the foot of the panel is a row that wraps and has no such margin, so the packs' row is 8px taller there.
+- **A row that filters has a way back at its end**:
+  a button with the `close` icon (`.row-clear`, "Show all power colors" and so on) that puts the row back to everything in one click and one Back step,
+  and then moves the focus to the row's first button,
+  because the way back itself is gone.
+  It is drawn only while its row filters (`@if`, not `visibility`: `e2e/consent-placement.spec.ts` asks every `button` of the panel to take a tap).
+  Its place is a slot of no width with the button positioned out of it,
+  so nothing in the panel moves when it comes or goes;
+  up to 620px the slot is 14px wide,
+  which is what the power pictures give up on a phone.
+  The beaks' one stands before them, since the row is centred and has no room after.
+- **A row's tooltip is on the row, not on its group of buttons.**
+  A Material tooltip stands under the middle of what it is on, stays while the mouse is on the tooltip itself, and takes the clicks where it lies.
+  The row is as wide as its column, so its tooltip stands where it always stood.
+  On the group it stood under the middle of the buttons, over the buttons of the row below, and a mouse moved from yellow down to the ground nest pressed the tooltip and not the nest.
+  The way back is inside the row and has a tooltip of its own,
+  so it puts the row's away while the mouse is on it (`(mouseenter)="powerTip.hide(0)"`),
+  or the two would show together;
+  the row's comes back when the mouse has left the row and entered it again.
+  Where it always stood, a row's tooltip still lies over some buttons of the row below (at 1280px the colours' over nectar, wild food and no food, the foods' over the button for no nest).
+  Letting clicks through a tooltip is a setting for the whole site (`disableTooltipInteractivity` in `MAT_TOOLTIP_DEFAULT_OPTIONS`), and is not set.
+- **The names are English text in the template**,
+  like every other name in this panel (the tooltips, the sliders' handles):
+  nothing here goes through `| translate`,
+  so a reader in another language hears them in English.
+  Putting them through the pipe means rows in the `Other` sheet of every workbook.
+- **Analytics hears what it heard**:
+  the same event and label for each click (five of the six packs have always sent an empty label),
+  a key press goes through `click()` (`press`),
+  and the way back sends nothing.
+- **A control added to a row** goes into its `.choices` group as one more entry of the row's list.
+  A new row of one-value buttons needs a `choose` call, a `...Filters()` getter for its mark and its way back, and an entry in `clearRow`.
+
+**On a phone the count chips stand above these rows, inside the panel, and must take the same room under every list.**
+They are two lines below 600px, the three kinds and under them the habitats (`.habitat-container.mobile` in `stats.component.scss`, `flex-basis: 100%`).
+Left to wrap by themselves,
+the habitats joined the kinds' line whenever the numbers were short enough to fit (at 325 to 436px wide),
+and the first click in a row now makes the list short:
+every row then stood 33px higher,
+and a second tap,
+aimed at where a button had been,
+set the eggs slider or a food.
+From 437px the full list's chips used to fit on one line and are two lines now, so they take 33px more of the panel there.
+`e2e/filter-buttons.spec.ts` taps twice at the places the buttons had when the panel opened, and holds the rows in place at widths from 320 to 599px.
+
+**The rows' rules are in a stylesheet of their own**,
+`src/app/search/filter-rows.scss`,
+which the component lists after `search.component.scss`:
+the strike of an excluded food,
+the mark,
+the way back and the packs' room.
+With them `search.component.scss` is over the 6 kB at which the build warns about a component's stylesheet, and the build measures each file of a component by itself.
+A rule for a row goes there; the two files' rules apply in the order the component lists the files.
+
+`src/app/store/filter-choice.spec.ts` holds the rule and,
+through the real reducer and cards,
+the lists a newcomer's clicks give;
+`search.component.spec.ts` renders the rows;
+`e2e/filter-buttons.spec.ts` makes the clicks in a browser (see [e2e/README.md](e2e/README.md)).
+
 ### Cookies, consent, and preferences
 
 `CookiesService.setCookie` is a no-op until the cookie banner has been answered, either way: `hasConsent()` is true for a `consent` cookie of `granted`, `denied`, or the old banner's `1`.
@@ -4183,8 +4310,9 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     From 461px the open panel is 42px shorter and Reset stands 42px further up;
     the nest symbols and the four sliders share the left-hand column's height,
     so each slider stands 10.5px closer to what is above it.
+    The promo packs stand 8px nearer to the Expansions list there: the room under their marks is then taken from their row's own margin (see "The rows of filter buttons").
     Up to 460px the right-hand column is a row that wraps, and Reset goes up beside the promo packs wherever it fits there.
-    It fits from 379 to 435px, so at 390px, and from 452 to 460px: the panel is 35px shorter, and the packs stand 2.5px lower, in the middle of a line that is now as tall as Reset.
+    It fits from 379 to 435px, so at 390px, and from 452 to 460px: the panel is 40px shorter, and the packs stay where they stood, in a line that is as tall as their row with the room under their marks.
     It does not fit up to 378px, or from 436 to 451px, where the Expansions list and the packs share one line.
     There Reset keeps the line it shared with the switch, at its right end, so nothing moves and the switch's place is empty.
     `margin-left: auto` keeps it at the right end of whichever line it is on, because a lone item of that row stands at the left.
@@ -4434,7 +4562,7 @@ That rule is the field's only beside the Fan Art toggle (`.fan-art-wrapper + .as
 while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px on every screen,
 with the name on one line.
 Up to 451px it starts the line that Reset ends.
-From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 5px taller than with the toggle drawn.
+From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 3px shorter than with the toggle drawn.
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,

@@ -16,7 +16,7 @@ and sends nothing to an analytics host while it waits;
 that accepting requests the GA4 tag exactly once (and once more on the next visit) and declining requests nothing,
 then or after a reload;
 that a search finds Osprey and clearing it restores the list,
-the brown-power filter removes it,
+a click on another power colour removes it and a click on brown brings it back,
 a click opens the detail dialog,
 a `/card/182` deep link opens it too (from the card's own page, status 200),
 an address with no page of its own still opens the app from `404.html`,
@@ -635,6 +635,47 @@ It also checks the banner can still be answered,
 that a first visit still shows a card on the first screen,
 and that reopened from the footer at the end of the full list (with cards still loading) it is on screen.
 
+[filter-buttons.spec.ts](filter-buttons.spec.ts) is about the rows of buttons in the filter panel (power colours, foods, nests, beaks, promo packs).
+It makes the clicks of a player who has not seen the panel before and compares the list with the card data of the build under test:
+one click on yellow lists the birds with a yellow power and no others;
+yellow and the ground nest;
+pink,
+the platform nest and the wetland;
+teal and the wingspan slider.
+It clicks every button of the rows where a bird has one value (the first click keeps what was clicked,
+the next ones add and take away,
+the last one off shows everything,
+and the beaks with neither list the birds whose beak points neither way),
+walks a food through its three states,
+and switches a promo pack off and on with one click each.
+It checks what a row shows (a mark under what is picked, the rest faint, the packs marked from the start, and the mark still there in a forced-colours mode),
+the way back at the end of each filtering row and that it moves nothing,
+the keyboard (Tab to every button, Space and Enter, the focus after the way back),
+what a screen reader is told (a named group, each button's name, and "pressed" of the buttons that carry the mark and of a food that is excluded, so of none in a row that shows everything),
+and the address:
+what the clicks write,
+a reload,
+Back and Forward,
+and addresses as the site wrote them before the click changed,
+which must open the lists they opened then.
+It taps twice at the places two buttons had when the panel opened (on the phone with a touch) and expects both filters:
+the count chips stand above the rows on a phone,
+and the rows must not move when the first tap makes the list short.
+At widths from 320px to 599px it holds the chips to one height and every row button to its place under the full list, a short one and one without a bird.
+At 1280, 1000, 700 and 500px it takes the room under the promo packs' marks away and gives those pixels back to what had them before: the panel and every other control must stand where they stood.
+At 1280x800 it moves a mouse from a button of one row down to a button of another,
+10px at a time,
+and presses both (yellow and the ground nest, pink and the platform nest, fish and the ground nest):
+a row's tooltip takes the clicks where it lies,
+and must not lie over the buttons the mouse is on its way to.
+It also checks that the way back shows its own tooltip and never the row's beside it.
+The last group is a first visit with the cookie banner unanswered:
+at 1280x800,
+1000x800 and 390x844,
+and then at widths from 320px to 1400px,
+the middle of every button and of every way back must belong to it,
+and no way back may lie over the middle of another control.
+
 [fan-art-filter.spec.ts](fan-art-filter.spec.ts) is about the Fan Art Pack filter, which is hidden behind one flag (`FAN_ART_FILTER` in `src/app/store/fan-art-filter.ts`).
 The spec imports the flag and runs the tests of the state the build has; the tests of the other state are skipped.
 Hidden:
@@ -652,7 +693,10 @@ where the foot of the panel is a row that wraps,
 Reset stands at the right end of its line and takes a press at its middle,
 with nothing typed and with the "Bird display" field in the row,
 which keeps its 144px;
-Tab from the Expansions list goes to Reset (with the search text `images`, to the "Bird display" select and then to Reset);
+Tab from the Expansions list goes through the promo packs,
+which are buttons,
+to Reset (with the search text `images`, to the "Bird display" select and then to Reset),
+and stops at nothing else on the way;
 a link that asks for the filter opens as the same list as without it,
 and its address is put right where it stands,
 with no new entry in the history (the filter alone is the plain address for the test's visitor, who has every set);
@@ -672,7 +716,7 @@ every control of the panel's right-hand column and every slider handle takes a p
 at 1280x800,
 1000x800 and 390x844.
 Shown:
-the switch stands in the panel with the count 255 and is the Tab stop between the Expansions list and Reset,
+the switch stands in the panel with the count 255 and is the Tab stop between the promo packs and Reset,
 pressing it narrows the list to those birds and writes `fanart=on`,
 a reload keeps it and Reset clears it,
 and `fan art` typed is the filter under a chip that can be removed.
