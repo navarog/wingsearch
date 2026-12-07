@@ -24,7 +24,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 485 plates: 449 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 77 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 24 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 261 credits name who the scan comes from.
+The pack holds 487 plates: 451 birds and 36 hummingbirds; 409 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 23 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 6 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 263 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -43,7 +43,9 @@ when it was fetched on 4 December, not that this was the only time anyone asked 
 That is the 402 records that are still of the first import's 403. Nineteen more are of files that
 were found later, by the bird's name ("The plates found by the bird's name", below): their file
 pages and renditions were fetched in the same way on 4 December 2026, one rendition on 5 December,
-each once, and their pictures were cut here on 5 December from those very files. One record, the
+each once, and their pictures were cut here on 5 December from those very files. More files of
+that search and of that day's fetch were cut later, on 7 December, for an edit ("The files that
+were cut later, for an edit", below). One record, the
 American Bittern's (card 4), was of the first import and is now of another file, a wider scan of
 the same plate, fetched on 5 December ("The American Bittern's wider scan", below).
 
@@ -230,9 +232,9 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 416 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
+| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 417 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 18 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
-| `us-before-1929` | the plate was published in the United States before 1929 | 27 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
+| `us-before-1929` | the plate was published in the United States before 1929 | 28 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 18 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 6 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page), and the same year in `evidence.latest` |
 
@@ -538,7 +540,7 @@ its own, "Painted scenes" below, and is not counted in this table):
 | Gould, *The Birds of Australia*, *The Birds of Great Britain*, *Birds of Asia*, *A Century of Birds from the Himalaya Mountains* | as they are |
 | Cassin, *Illustrations of the Birds of California, Texas, Oregon, British and Russian America* (1862) | the plates are printed on a tint block, whose edge the cutter takes for a drawn line. Five were cut from a box set just inside the block (`box`, in pixels of the page); the sixth is bound sideways, was turned, and needed no box |
 | Temminck, *Nouveau recueil de planches coloriées d'oiseaux*; Des Murs, *Iconographie ornithologique*; Spix, *Avium species novae* | as they are |
-| Fisher, *The Hawks and Owls of the United States*; Sharpe, *Monograph of the Paradiseidae*; Buller, *A History of the Birds of New Zealand* (one plate each, all three held back) | as they are |
+| Fisher, *The Hawks and Owls of the United States*; Sharpe, *Monograph of the Paradiseidae*; Buller, *A History of the Birds of New Zealand* (one plate each; the first, the Swainson's Hawk's, is in the pack with an edit, "The edit" below, and the other two are held back) | as they are |
 | *The Book of Birds* (one plate, held back) | the page has four pictures: a box around the one of the card's bird |
 
 `threshold`, `minArea` and `holeArea` are the cutter's own three numbers. No plate of the first
@@ -733,6 +735,8 @@ masks:
 | Anhinga (14) | the painted scene behind the two birds is taken away; the birds and the trunk they sit on stay, and the trunk fades where it was cut | background removed, edges softened |
 | Andean Condor (604) | the cut took the pale ruff and the pale wing feathers for paper, drawing and all, and left scan paper between the legs: the bird's own mask stands, so those parts show as the scan has them, and the rock fades where the plate's bottom line cut it | background removed, edges softened |
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
+| Mute Swan (173) | the cut took the whole white swan for paper and kept its feet, the painted bank, the water and the ruled frame: the swan's own mask stands, so the bird shows as the scan has it, on a soft patch of the bank under its feet; the frame, the water and the lettering are taken away | background removed, edges softened |
+| Swainson's Hawk (232) | the cut took the hawk's white throat, belly, thighs and tail for paper and kept the vignette of leaves round the branch as a block: the bird's own mask stands, so those parts show as the scan has them; the leaves are taken away, the branch the hawk grips stays and fades where it was cut | background removed, edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
@@ -1063,6 +1067,20 @@ white or pale parts, or a pale perch.
 **What these records do not have.** `speciesCheck`, `plateFaces` and `printedFaces` are notes of
 the survey, and nobody made those readings for these plates. `grade` is the note made when the
 plate was found, in the survey's two words.
+
+**The files that were cut later, for an edit.** The same search found files whose plain cut was
+not taken then, because it lost a pale bird with the paper or kept a painted scene as a block.
+Their file pages and renditions were fetched on 4 December 2026 with the others, each once, and
+are in `fetched.tsv`. On 7 December 2026 each was cut from its rendition with the cutter's own
+numbers, which is the record's `picture`, and gone through for an edit ("The edit", above): an
+examiner, then a verifier who had not made the masks. The plates that came into the pack this
+way, each a row of the table of the plates that were edited:
+the Mute Swan's (card 173).
+What this section says of the nineteen holds for each of these records too: it quotes, under
+`read.name`, the words of its own file page that give the card's scientific name, its file
+history lists one version, and it has a `grade` and none of the survey's readings. The script
+that searched the nineteen for paper kept as picture was not run on them: the verifier looked
+along each bird's outline for a rim of paper instead.
 
 ## The American Bittern's wider scan
 
