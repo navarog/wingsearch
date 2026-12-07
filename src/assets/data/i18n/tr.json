@@ -3364,9 +3364,6 @@
     "The plate may face the other way than the printed card. The beak icon shows the printed direction.": {
       "Translated": null
     },
-    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
-      "Translated": null
-    },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": null
     },
@@ -4259,6 +4256,12 @@
       "Translated": null
     },
     "Upscaled for Wingsearch": {
+      "Translated": null
+    },
+    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file as it was fetched by a program that names itself to the server, with its address, the time of the request and its checksum.": {
+      "Translated": null
+    },
+    "The book names this bird {name}, a name that was first given to another bird.": {
       "Translated": null
     },
     "Critically Endangered: the Red List\u2019s name for a species at extremely high risk of dying out in the wild.": {

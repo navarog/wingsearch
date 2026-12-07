@@ -5722,9 +5722,6 @@
     "The plate may face the other way than the printed card. The beak icon shows the printed direction.": {
       "Translated": "Ptak na rycinie mo\u017ce by\u0107 zwr\u00f3cony w inn\u0105 stron\u0119 ni\u017c na wydrukowanej karcie. Ikona dzioba pokazuje kierunek z karty."
     },
-    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
-      "Translated": "Skany to pliki z Wikimedia Commons albo strony ksi\u0105\u017cek z Internet Archive. Je\u015bli strona pliku wymienia bibliotek\u0119, muzeum lub inn\u0105 instytucj\u0119, od kt\u00f3rej pochodzi skan, informacja o \u017ar\u00f3dle te\u017c j\u0105 wymienia; w przypadku ksi\u0105\u017cki z Internet Archive jest to biblioteka, kt\u00f3r\u0105 opis ksi\u0105\u017cki podaje tam jako dostawc\u0119 skanu. Repozytorium strony zawiera wykaz wszystkich plik\u00f3w z adresem i sum\u0105 kontroln\u0105, w postaci pobranej 4 lub 5 grudnia 2026 r. programem, kt\u00f3ry przedstawia si\u0119 serwerowi."
-    },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Domena publiczna: od \u015bmierci autora ryciny min\u0119\u0142o ponad 100 lat"
     },
@@ -6618,6 +6615,12 @@
     },
     "Upscaled for Wingsearch": {
       "Translated": null
+    },
+    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file as it was fetched by a program that names itself to the server, with its address, the time of the request and its checksum.": {
+      "Translated": "Skany to pliki z Wikimedia Commons albo strony ksi\u0105\u017cek z Internet Archive. Je\u015bli strona pliku wymienia bibliotek\u0119, muzeum lub inn\u0105 instytucj\u0119, od kt\u00f3rej pochodzi skan, informacja o \u017ar\u00f3dle te\u017c j\u0105 wymienia; w przypadku ksi\u0105\u017cki z Internet Archive jest to biblioteka, kt\u00f3r\u0105 opis ksi\u0105\u017cki podaje tam jako dostawc\u0119 skanu. Repozytorium strony zawiera wykaz wszystkich plik\u00f3w w postaci pobranej programem, kt\u00f3ry przedstawia si\u0119 serwerowi, z adresem, czasem pobrania i sum\u0105 kontroln\u0105."
+    },
+    "The book names this bird {name}, a name that was first given to another bird.": {
+      "Translated": "Ksi\u0105\u017cka nazywa tego ptaka {name}; t\u0119 nazw\u0119 nadano najpierw innemu ptakowi."
     },
     "Critically Endangered: the Red List\u2019s name for a species at extremely high risk of dying out in the wild.": {
       "Translated": null

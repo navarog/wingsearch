@@ -5618,9 +5618,6 @@
     "The plate may face the other way than the printed card. The beak icon shows the printed direction.": {
       "Translated": "Die Tafel kann in die andere Richtung zeigen als die gedruckte Karte. Das Schnabelsymbol zeigt die gedruckte Richtung."
     },
-    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
-      "Translated": "Die Scans sind Dateien von Wikimedia Commons oder Seiten von B\u00fcchern im Internet Archive. Wo die Seite einer Datei die Bibliothek, das Museum oder eine andere Stelle nennt, von der der Scan stammt, nennt sie auch der Nachweis; bei einem Buch im Internet Archive ist es die Bibliothek, die der Datensatz des Buches dort als beitragende Einrichtung nennt. Das Repository der Website f\u00fchrt jede Datei mit Adresse und Pr\u00fcfsumme auf, so wie sie am 4. oder 5. Dezember 2026 von einem Programm abgerufen wurde, das sich dem Server zu erkennen gibt."
-    },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Gemeinfrei: Wer die Tafel schuf, starb vor mehr als 100 Jahren"
     },
@@ -6514,6 +6511,12 @@
     },
     "Upscaled for Wingsearch": {
       "Translated": null
+    },
+    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file as it was fetched by a program that names itself to the server, with its address, the time of the request and its checksum.": {
+      "Translated": "Die Scans sind Dateien von Wikimedia Commons oder Seiten von B\u00fcchern im Internet Archive. Wo die Seite einer Datei die Bibliothek, das Museum oder eine andere Stelle nennt, von der der Scan stammt, nennt sie auch der Nachweis; bei einem Buch im Internet Archive ist es die Bibliothek, die der Datensatz des Buches dort als beitragende Einrichtung nennt. Das Repository der Website f\u00fchrt jede Datei so auf, wie sie von einem Programm abgerufen wurde, das sich dem Server zu erkennen gibt: mit Adresse, Zeitpunkt des Abrufs und Pr\u00fcfsumme."
+    },
+    "The book names this bird {name}, a name that was first given to another bird.": {
+      "Translated": "Das Buch nennt diesen Vogel {name}; dieser Name wurde zuerst einem anderen Vogel gegeben."
     },
     "Critically Endangered: the Red List\u2019s name for a species at extremely high risk of dying out in the wild.": {
       "Translated": null

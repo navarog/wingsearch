@@ -5445,9 +5445,6 @@
     "The plate may face the other way than the printed card. The beak icon shows the printed direction.": {
       "Translated": "La planche peut \u00eatre orient\u00e9e dans l'autre sens que la carte imprim\u00e9e. L'ic\u00f4ne du bec indique le sens imprim\u00e9."
     },
-    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
-      "Translated": "Les num\u00e9risations sont des fichiers de Wikimedia Commons ou des pages de livres d'Internet Archive. Lorsque la page d'un fichier nomme la biblioth\u00e8que, le mus\u00e9e ou un autre d\u00e9tenteur dont provient la num\u00e9risation, le cr\u00e9dit le nomme aussi ; pour un livre d'Internet Archive, c'est la biblioth\u00e8que que la notice du livre y nomme comme contributrice. Le d\u00e9p\u00f4t du site recense chaque fichier avec son adresse et sa somme de contr\u00f4le, tel qu'il a \u00e9t\u00e9 t\u00e9l\u00e9charg\u00e9 le 4 ou le 5 d\u00e9cembre 2026 par un programme qui s'identifie aupr\u00e8s du serveur."
-    },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Domaine public : d\u00e9c\u00e8s de l'artiste il y a plus de 100 ans"
     },
@@ -6341,6 +6338,12 @@
     },
     "Upscaled for Wingsearch": {
       "Translated": null
+    },
+    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file as it was fetched by a program that names itself to the server, with its address, the time of the request and its checksum.": {
+      "Translated": "Les num\u00e9risations sont des fichiers de Wikimedia Commons ou des pages de livres d'Internet Archive. Lorsque la page d'un fichier nomme la biblioth\u00e8que, le mus\u00e9e ou un autre d\u00e9tenteur dont provient la num\u00e9risation, le cr\u00e9dit le nomme aussi ; pour un livre d'Internet Archive, c'est la biblioth\u00e8que que la notice du livre y nomme comme contributrice. Le d\u00e9p\u00f4t du site recense chaque fichier tel qu'il a \u00e9t\u00e9 t\u00e9l\u00e9charg\u00e9 par un programme qui s'identifie aupr\u00e8s du serveur, avec son adresse, l'heure du t\u00e9l\u00e9chargement et sa somme de contr\u00f4le."
+    },
+    "The book names this bird {name}, a name that was first given to another bird.": {
+      "Translated": "Le livre nomme cet oiseau {name}, un nom qui fut d'abord donn\u00e9 \u00e0 un autre oiseau."
     },
     "Critically Endangered: the Red List\u2019s name for a species at extremely high risk of dying out in the wild.": {
       "Translated": null

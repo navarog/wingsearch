@@ -644,10 +644,13 @@ test('with the plates chosen the list of plate credits opens over the card: Esca
   expect(await place(page)).toMatchObject({ at: 1, of: 2, mark: birdNamed(bird).id })
 
   // The links to other sites: each opens a tab of its own and hands that site nothing of this one.
+  // A link may say more of itself after that: under a player's picture the licence's link says
+  // `license` and the artist's `nofollow ugc`. The bird is found by its plate, and it may have such
+  // a picture, so that a player's picture of any bird can be taken in by one green commit.
   const outside = await cardPage(page).locator('a[href^="http"]').evaluateAll((links: HTMLAnchorElement[]) =>
     links.map(link => `${new URL(link.href).host} ${link.target} ${link.rel}`))
   expect(outside.length).toBeGreaterThan(0)
-  for (const link of outside) expect(link).toMatch(/ _blank noopener noreferrer$/)
+  for (const link of outside) expect(link).toMatch(/ _blank noopener noreferrer( |$)/)
 
   // Back with the list open closes the list and the card, and the keyboard is on the row's button.
   await credits.click()
