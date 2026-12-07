@@ -485,13 +485,17 @@ With less motion asked for the sign must not fade: it is there, whole, when the 
 And at 320px wide the sign of the longest name must be inside the window, under the bar.
 
 [fan-art-section.spec.ts](fan-art-section.spec.ts) is about the "Fan art" part of that page.
-The players' pictures in it are made up:
-the pack has none,
-so the test answers the request for the players' file with records of its own and the requests for their pictures with a flat colour it makes when it runs.
-Four birds are opened,
+Where a test is about what a player's credit says,
+the player's picture is made up:
+the test answers the request for the players' file with records of its own and the requests for their pictures with a flat colour it makes when it runs.
+A test that goes by the players' file of the build names no bird:
+it takes the first bird of its kind by what the build has of it,
+and where the build has no bird of the kind it is not run and its line says which kind (today a bird with a picture from a player).
+A bird of each kind is opened,
 one with Robbie's drawing,
 one with a card in the Fan Art Pack and no picture,
-one with a made-up picture from a player and one with nothing,
+one with a made-up picture from a player,
+one with a picture from a player that the build has and one with nothing,
 each with the silhouettes,
 with Robbie's birds and with the historical plates chosen as "Bird display":
 the part must hold the same pictures,
@@ -1070,6 +1074,11 @@ and every line of the bird's row in the list are hit at their middle,
 line by line,
 and each must be what is there;
 the question must still be on the page afterwards.
+The same is tried on the Double-Crested Cormorant's credit and on the Orange-Breasted Bunting's,
+each with the sentence after its ground among its lines:
+that the book's name for the bird was first given to another bird,
+and that the source states no rights.
+The test waits until the page is shown before it hits anything: a page holds back what it holds until its symbols and its fonts are there, and a tap lands on nothing that is held back.
 
 On the Coal Tit, which has six eggs, the beak marker touches neither the eggs, the wingspan nor the power text.
 On the Barn Owl, which faces neither way, it is both beak icons, faded, under a stroke at least 2px thick.
