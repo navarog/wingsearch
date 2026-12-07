@@ -32,6 +32,7 @@ app imports. This is the only path by which card data changes.
 | `json-transformer.ipynb` | → `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `goals.json`, `parameters.json` |
 | `language-to-json.ipynb` | `i18n/*.xlsx` → `src/assets/data/i18n/<lang>.json` |
 | `sync-i18n-sheets.py` | brings `i18n/*.xlsx` back in line with the card data |
+| `de-asia-bonus-cards.py` | one correction of `i18n/de.xlsx`, kept as a script because a workbook cannot be merged: the eleven German bonus cards of the Asia expansion get their appendix entry in `Note` and a points line in `VP` only where one was read on a German card. Safe to run again; `--check` writes nothing |
 | `run.py` | runs a notebook's code cells without Jupyter |
 
 Open them in Jupyter to edit, or run them headless:
@@ -73,6 +74,10 @@ curate.py             a card's list   -> curation.json        (merge, reorder, r
 general_map.py        regex candidates for each general ruling; imported by the notebook
 corpus.py             shared reading of rulings.tsv and the comment threads
 refresh.sh            all of the above, in order, incrementally
+drafted.py            which rows a record shows to be drafted with a language model, and
+                      which to be edited with one; imported by the notebook, which writes
+                      them as `modelDrafted` and `modelEdited`
+add-strings.py        the words of the note beside a ruling -> the translation workbooks
 ```
 
 `rulings.tsv` is the corpus: no header, tab-separated, `id / general / specific / text /
@@ -89,6 +94,18 @@ scripts/rulings/refresh.sh               # do it; leaves the diff for you to rev
 Putting that command on a monthly cron is the one part of this repo where automation earns
 its keep — Stonemaier answers new FAQ comments continuously and nobody notices for months.
 [.github/AUTOMATION.md](../.github/AUTOMATION.md) §5 has the workflow, not installed.
+
+The site says beside every ruling that its text is a summary, and, where `drafted.py` finds a
+record that a language model worded the text, one sentence more: that it was drafted with a
+model, for a ruling that came with this pipeline, or that it was edited with one, for a
+ruling that stood in the file before it and whose words have changed since
+(`before-pipeline.json` is the record of that file, by ruling id). A row that `propose.py` or
+`curate.py` wrote is found from `proposals.json` and `curation.json`. A text edited
+afterwards in a commit that names a model as co-author is found only from
+`model-edits.json`, which `drafted.py --record` writes from git's history (the whole
+history, not a shallow clone); `drafted.py --check` fails, and `npm run test:data` with it,
+on a record whose text has changed since. The script's docstring has the three grounds and
+the rule for the two sentences.
 
 `proposals.json` and `curation.json` are review queues, not caches: anything the model was
 unsure of stays in them marked pending, so hedging can never silently publish or delete a
