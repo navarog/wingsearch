@@ -368,7 +368,7 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 }
 // The files found by the bird's name whose pictures were cut on 7 Dec 2026 (the others were cut on 5 Dec, and the
 // American Bittern's wider scan on 6 Dec): the test of the typed numbers holds the project notes to it.
-const CUT_ON_7_DECEMBER = ['326', '418', '443', '445', '546', '634', '639', '681', '690']
+const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '615', '634', '639', '642', '681', '690']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
@@ -426,6 +426,36 @@ test('a plate found by the bird\'s name quotes its own page for the name of the 
     const item = lines[older].why.match(/\bQ\d+\b/)[0]
     assert.match(broken(() => {}, lines, { ...speciesEntries, [item]: { ...speciesEntries[item], wiki: { en: speciesEntries[item].wiki.en } } }),
         /no name lettered on the plate is a title that the entry of the card's species has/)
+})
+
+// Some of the files found by the bird's name were not taken when they were found, because their plain cut
+// lost the bird or kept a painted scene, and came into the pack later with an edit. The folder's README has
+// a section on them that names each by its bird and its card. The American Bittern's file is not one of
+// them: it is a wider scan of a plate of the first import, and the README has a section of its own on it.
+const cutLater = records => foundByName.filter(id => id !== LEFT_THE_FIRST_IMPORT.id && !(id in held) && records[id].edit !== undefined)
+const cutLaterProblems = (readme, records) => {
+    const section = readme.replace(/\s+/g, ' ').match(/\*\*The files that were cut later, for an edit\.\*\*(.*?)What this section says of the nineteen/)?.[1]
+    if (section === undefined) return ['the section "The files that were cut later, for an edit" is not in the folder\'s README']
+    const named = [...section.matchAll(/the ([A-Z][^,():]*?)'s \(card (\d+)\)/g)].map(([, bird, id]) => `${id} ${bird}`)
+    const are = cutLater(records).map(id => `${id} ${records[id].bird}`)
+    return [...are.filter(plate => !named.includes(plate)).map(plate => `${plate}: cut later, for an edit, and the section does not name it`),
+        ...named.filter(plate => !are.includes(plate)).map(plate => `${plate}: named in the section, and no file found by the bird's name that is in the pack with an edit`)]
+}
+
+test('the folder\'s README names every file found by the bird\'s name that was cut later, for an edit', () => {
+    const readme = readFileSync(join(root, 'scripts/plates/README.md'), 'utf8')
+    assert.deepEqual(cutLaterProblems(readme, everything), [])
+    const [id] = cutLater(everything)
+    assert.ok(id, 'no file found by the bird\'s name was cut later, for an edit')
+
+    // And it can fail: a plate's line taken out of the section, a plate named there that has no edit, and the section gone.
+    const line = new RegExp(`the ${everything[id].bird}'s \\(card ${id}\\)[, ]*`)
+    assert.match(readme.replace(/\s+/g, ' '), line)
+    assert.match(cutLaterProblems(readme.replace(/\s+/g, ' ').replace(line, ''), everything).join('\n'), new RegExp(`^${id} ${everything[id].bird}: cut later, for an edit, and the section does not name it$`))
+    const records = structuredClone(everything)
+    delete records[id].edit
+    assert.match(cutLaterProblems(readme, records).join('\n'), new RegExp(`^${id} ${everything[id].bird}: named in the section, and no file`))
+    assert.match(cutLaterProblems(readme.replace('The files that were cut later, for an edit', 'The files that were cut later'), everything).join('\n'), /is not in the folder's README/)
 })
 
 // A file of Wikimedia Commons can be uploaded again under its name, and its page then lists more than one
@@ -832,6 +862,34 @@ test('on the artist ground, a record that rests on the hand review agrees with i
         const last = entry.read.reduce((a, b) => b.died > a.died ? b : a)
         assert.deepEqual([last.who, last.died], [entry.last, entry.died], field)
     }
+})
+
+// The page of a scan can name more people than made the plate: a library's list of everyone who worked on
+// the book, the book's author beside its illustrator. Where the hand review words the first line of a credit
+// or its work, with the reason, the record shows that line and that work, and not the page's whole list.
+const wordedProblems = records => Object.entries(decisions.credit).flatMap(([id, entry]) => {
+    const plate = records[id]
+    if (!plate) return [`${id}: the hand review words the credit of a plate that has no record`]
+    return [plate.bird === entry.bird ? [] : [`${id}: the hand review's entry is for ${entry.bird}`],
+        entry.why?.trim() ? [] : [`${id}: the hand review's entry gives no reason`],
+        ...['artist', 'work'].map(name => entry[name] === undefined || plate[name] === entry[name] ? []
+            : [`${id} ${plate.bird}: the record shows ${JSON.stringify(plate[name])} as its ${name}, and the hand review words it ${JSON.stringify(entry[name])}`])].flat()
+})
+
+test('where the hand review words a credit, the record shows those words', () => {
+    assert.deepEqual(wordedProblems(everything), [])
+    const worded = Object.values(decisions.credit).filter(entry => entry.artist !== undefined)
+    assert.ok(worded.length > 10, 'the hand review words no credit')
+
+    // The Boat-Billed Heron's page lists six people of the book in its Author field, and the plate prints who
+    // drew it: the credit names that one. With the field's six names back in the record, this fails.
+    const HERON = '615'
+    assert.equal(decisions.credit[HERON].artist, 'Charles Reuben Ryley')
+    assert.match(everything[HERON].pageSays.artist, /^Edwards, Sydenham; .*Ryley, Charles Reuben; .*Stone, Sarah$/)
+    const changed = change => { const records = structuredClone(everything); change(records); return wordedProblems(records).join('\n') }
+    assert.match(changed(records => { records[HERON].artist = 'Sydenham Edwards, Philip Reinagle, Charles Reuben Ryley, George Shaw, William Skelton and Sarah Stone' }),
+        /^615 Boat-Billed Heron: the record shows "Sydenham Edwards, .* and Sarah Stone" as its artist, and the hand review words it "Charles Reuben Ryley"$/)
+    assert.match(changed(records => { delete records[HERON] }), /^615: the hand review words the credit of a plate that has no record$/)
 })
 
 // Card ids are positional: a regenerated master.json that shifts them would put every later
