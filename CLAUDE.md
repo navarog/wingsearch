@@ -4648,6 +4648,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
   Three plates of that kind have had their scene taken away since (the American White Pelican's, the Anhinga's and the American Bittern's; next point);
   whether they were among the 22 was not written down.
+  More plates of that kind have had their scene taken away after those three, the Common Snipe's and the Black Swan's among them: the table of the folder's README names every plate that was edited.
   The others are the plain cut and their credits say nothing of an edit, which is why the list of credits speaks of a scene or a background that was taken away only where a credit says so.
   On the site a bird whose plate is held back is a bird without a plate.
 - **A plate can be edited after the cut**,

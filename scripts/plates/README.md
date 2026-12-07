@@ -607,6 +607,9 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   Anhinga, 14, and the American Bittern, 4: "The edit", below); whether they were among the 22
   was not written down. Nobody has gone through all 391 for this. Those that were not edited are
   the plain cut, as they were, and their credits say nothing of an edit.
+  More plates of that kind have had their scene taken away after those three, the Common Snipe's
+  (504) and the Black Swan's (274) among them: the table under "The edit", below, names every plate
+  that was edited and what was done.
 
 The five plates from books that came in last (the Bullfinch's, card 55, the Chestnut-Collared
 Longspur's, 70, the Dickcissel's, 98, the European Goldfinch's, 119, and the New Holland
