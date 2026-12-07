@@ -4,7 +4,7 @@
      other card it is the list, and the page is closed with the word for it. A card that was opened
      from the daily puzzle is handed the words of its way back, and closes as from a question. -->
 @if (wayBack) {
-  <button type="button" class="back" matDialogClose><span aria-hidden="true">‹</span> {{wayBack()}}</button>
+  <button type="button" class="back" matDialogClose><span aria-hidden="true">‹</span><span [appEnglish]="!!wayBackEnglish?.()"> {{wayBack()}}</span></button>
 } @else if (fromQuestion) {
   <button type="button" class="back" matDialogClose><span aria-hidden="true">‹</span><span [appWords]="backToTheQuestion" before=" "></span></button>
 } @else {

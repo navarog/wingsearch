@@ -365,7 +365,11 @@ export class DailyPageComponent {
     const pin = createBlockScrollStrategy(this.injector)
     holdWidthBehind(this.document)
     const page = this.dialog.open(BirdCardDetailComponent, {
-      ...cardPageDialog(CARD_DIALOG, { card: bird, wayBack: () => this.w(WORDS.backTo, { name: DAILY_NAME }) }),
+      ...cardPageDialog(CARD_DIALOG, {
+        card: bird,
+        wayBack: () => this.w(WORDS.backTo, { name: DAILY_NAME }),
+        wayBackEnglish: () => this.w.english(WORDS.backTo),
+      }),
       // The dialog's usual way of holding the page behind it, made here so that `leave` can end it at once.
       scrollStrategy: pin,
     })

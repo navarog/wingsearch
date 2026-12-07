@@ -11,6 +11,8 @@ export interface CardPageData {
    * bar's way back reads, in the language in use. The way back then closes the page as Close does.
    */
   wayBack?: () => string
+  /** Whether those words are English inside another language: the language has no row for them. */
+  wayBackEnglish?: () => boolean
 }
 
 /**

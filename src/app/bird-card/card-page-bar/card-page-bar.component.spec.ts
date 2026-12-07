@@ -139,4 +139,38 @@ describe('CardPageBarComponent', () => {
     expect([marked.getAttribute('lang'), marked.getAttribute('dir')]).toEqual(['en', 'ltr'])
     expect(marked.textContent.trim()).toBe('Back to the question')
   })
+
+  // The words a place hands over are that place's: it also says whether they are English, and the
+  // bar marks them then. The daily puzzle's "Back to Birdle" is a row no language has yet.
+  it('marks the words it is handed as English where the place that handed them says so, and not otherwise', () => {
+    const english = signal(true)
+    fixture = TestBed.createComponent(CardPageBarComponent)
+    fixture.componentRef.setInput('name', 'Bronzed Cowbird')
+    fixture.componentRef.setInput('wayBack', () => english() ? 'Back to Birdle' : 'Zurück zu Birdle')
+    fixture.componentRef.setInput('wayBackEnglish', () => english())
+    store.setState(app({}, 'de'))
+    fixture.detectChanges()
+    const button = wayBack(fixture.nativeElement)
+
+    expect(said(button)).toBe('Back to Birdle')
+    const marked = button.querySelector('[lang]')
+    expect([marked.getAttribute('lang'), marked.getAttribute('dir')]).toEqual(['en', 'ltr'])
+    expect(marked.textContent.trim()).toBe('Back to Birdle')
+    // The arrow is no word, and is outside the mark.
+    expect(marked.contains(button.firstElementChild)).toBe(false)
+
+    // The language has the row now.
+    english.set(false)
+    fixture.detectChanges()
+    expect(said(button)).toBe('Zurück zu Birdle')
+    expect(button.querySelector('[lang]')).toBeNull()
+
+    // On the English site nothing is marked, whatever the place says; and words handed over with
+    // nothing said of their language carry no mark.
+    english.set(true)
+    store.setState(app())
+    fixture.detectChanges()
+    expect(button.querySelector('[lang]')).toBeNull()
+    expect(wayBack(bar(false, () => 'Back to Birdle')).querySelector('[lang]')).toBeNull()
+  })
 })

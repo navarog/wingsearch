@@ -56,4 +56,8 @@ export class CardPageBarComponent {
    */
   @Input()
   wayBack?: () => string
+
+  /** Whether the words of that way back are English inside another language, which they then say. */
+  @Input()
+  wayBackEnglish?: () => boolean
 }
