@@ -738,6 +738,7 @@ masks:
 | Desert Wheatear (380) | the painted hills, rocks and plants behind the three birds are taken away; the left bird's white wing lining and belly stand as its mask outlines them; a soft patch of rock or earth is kept under each bird | background removed, edges softened |
 | Northern Shoveler (181) | the painted water, reeds and bank behind the bird are taken away; the white breast and scapulars, which the cut had taken for paper, are kept by the bird's mask; a soft patch of ground is kept under the feet | background removed, edges softened |
 | Red Junglefowl (417) | the painted land behind and beside the bird is taken away; a soft patch of ground is kept under the feet | background removed, edges softened |
+| Sulphur-Crested Cockatoo (347) | the painted trees, bushes, plants and bank behind the bird are taken away and the white bird, which the cut had lost with the paper, comes back from the scan; the branch it sits on is kept and its trunk fades where it left the ground | background removed, edges softened |
 | Western Rockhopper Penguin (703) | the painted rocks, sea and water behind and in front of the two penguins are taken away, with the scale mark and the initials in them; the birds' white fronts come back from the scan in its own tone; a soft patch of the rock is kept under the feet | background removed, edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
