@@ -320,6 +320,8 @@ what the list of credits says about the edited plates is true of them,
 and the folder's README names the plates that were edited,
 while the front README says that some were and gives no number.
 It plants each of those faults in a copy of the pack's state and fails on one that is not found, and runs the import on one edited plate, as it is and broken.
+It holds the number that the folder's README and this file give of plates whose painted scene was taken away to the records:
+the edited plates from Wikimedia Commons from which a background was taken away.
 With `PLATES_FETCHED=<folder>` and the cutter's three packages it runs `scripts/plates/style/plate_style.py check`,
 which makes every edited picture again from its scan,
 its record and its masks and compares the bytes,
