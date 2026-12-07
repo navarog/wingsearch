@@ -30,6 +30,17 @@ const named = name => cards.find(card => card['Common name'] === name)
 // A text as a page writes it: the four characters the generator writes in another way, in a text
 // and in an address alike. A player's name is kept as it was typed, so it can hold any of them.
 const escaped = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+// How the piece of a picture from a player begins in a page: the picture, whose text names the bird
+// and the sender, and right under it the sender's name, as a link where the record has one. The
+// name is the record's letter for letter. It is looked for under the picture and not anywhere in
+// the piece, because the picture's own text holds the name too.
+const sentBy = (card, record) => {
+  const sender = record.link
+    ? `<a href="${escaped(record.link)}" target="_blank" rel="noopener noreferrer nofollow ugc">${escaped(record.name)}</a>`
+    : escaped(record.name)
+  return `<img src="assets/cards/birds-community/${card.id}.webp" alt="${escaped(`${card['Common name']}, fan art by ${record.name}`)}" `
+    + `width="220" height="330">By ${sender} · `
+}
 
 // ---- the birds the tests are tried on ----
 
@@ -182,8 +193,7 @@ test('a bird with a picture from a player in the repository has it in its part, 
     assert.deepEqual(pieces(html).map(piece => piece.match(/^<li><img src="([^"]+)"/)?.[1]),
       [...(drawn(card) ? [`assets/cards/birds-robbie/${card.id}.webp`] : []), `assets/cards/birds-community/${card.id}.webp`], name)
     const credit = pieces(html).at(-1)
-    assert.match(credit, /^<li><img [^>]*width="220" height="330">By /, name)
-    assert.ok(credit.includes(escaped(art.pictures[card.id].name)), `${name}: the name of the record`)
+    assert.ok(credit.startsWith(`<li>${sentBy(card, art.pictures[card.id])}`), `${name}: the picture, and under it the name of its record`)
     assert.match(credit, / · adapted to fit the card<\/li>$/, name)
     assert.match(html, WITH_PICTURES, name)
     assert.deepEqual(partFaults(html, has), [], name)
@@ -383,7 +393,7 @@ test('in the build each picture with its credit and each "nothing yet" is where 
     assert.equal(text.includes(`<img src="assets/cards/birds-robbie/${card.id}.webp"`), !!shipped.robbie[card.id], `${name}: Robbie's drawing`)
     assert.equal(/<img [^>]*>By /.test(text), !!record, `${name}: a player's credit`)
     assert.equal(text.includes(`<img src="assets/cards/birds-community/${card.id}.webp"`), !!record, `${name}: a player's picture`)
-    if (record) assert.ok(text.includes(escaped(record.name)), `${name}: the name of the record`)
+    if (record) assert.ok(text.includes(`<li>${sentBy(card, record)}`), `${name}: the picture, and under it the name of its record`)
     assert.equal(text.includes('No fan art for this bird yet.'), !shipped.robbie[card.id] && !record, `${name}: nothing yet`)
   }
 })
