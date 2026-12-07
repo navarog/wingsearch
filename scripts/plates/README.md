@@ -767,6 +767,7 @@ lies on the picture's own drawing, the plate stays byte for byte.
 Looked at in a batch and left as they are:
 
 <!-- left -->
+- Eurasian Curlew (508): what the check counts are the hair-thin tips of the picture's own pale grass blades
 - Gould's Finch (289): what the check counts are the grass's own stem pieces and the fragments the cut left of its pale seed heads
 - Lesser Whitethroat (160): what the check counts are the stamens, sepals and bud stalks of the cherry branch's white blossoms
 - Loggerhead Shrike (164): what the check counts are pieces of the vine's own thin stem and tendrils
