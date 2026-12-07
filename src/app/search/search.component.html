@@ -440,7 +440,12 @@
             (click)="toggleFanArt()" (keydown.enter)="toggleFanArt()"
             (keydown.space)="$event.preventDefault(); toggleFanArt()"
             appTip="Birds with a Fan Art Pack card">
-            <mat-icon>palette</mat-icon><span appWords="Fan Art Pack" before=" " after=" "></span><span class="fan-art-count">{{fanArtCards | async}}</span>
+            <!-- The label is said through the pipe, which test/fan-art-filter.test.mjs holds the switch to.
+                 The pipe is pure and would keep the words it first found, so the label is drawn from a list
+                 of one that is made anew when the language's words change; its element says when the
+                 words are English. -->
+            <mat-icon>palette</mat-icon>@for (now of [wordsNow()]; track now) {<span
+              [appEnglish]="english('Fan Art Pack')"> {{'Fan Art Pack' | translate}} </span>}<span class="fan-art-count">{{fanArtCards | async}}</span>
           </span>
         </div>
       }

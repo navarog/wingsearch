@@ -773,6 +773,30 @@ describe('SearchComponent template', () => {
       expect(wrapper.nextElementSibling.getAttribute('aria-label')).toBe('Reset all filters')
       expect(toggle.tabIndex).toBe(0)
     })
+
+    // The label is said through the pipe, which is pure and would keep the words it first found:
+    // it is drawn anew when the language's words change, and says when they are English.
+    it('says its label in the language once that has it, and marks it as English until then', () => {
+      const label = () => toggle.querySelector('.fan-art-count').previousElementSibling
+      const state = (more: object) => ({ app: {
+        activeBonusCards: [], bonusCards: [], translatedContent: {}, displayedStats: { rulingCards: 0, fanArtCards: 255 }, ...more,
+      } })
+      expect(label().textContent.trim()).toBe('Fan Art Pack')
+      expect(label().hasAttribute('lang')).toBe(false)
+
+      const state$ = TestBed.inject(MockStore)
+      state$.setState(state({ language: 'de' }))
+      fixture.detectChanges()
+      expect(label().textContent.trim()).toBe('Fan Art Pack')
+      expect([label().getAttribute('lang'), label().getAttribute('dir')]).toEqual(['en', 'ltr'])
+
+      state$.setState(state({ language: 'de', translatedContent: { 'Fan Art Pack': { Translated: 'Fan-Art-Paket' } } }))
+      fixture.detectChanges()
+      expect(label().textContent.trim()).toBe('Fan-Art-Paket')
+      expect(label().hasAttribute('lang')).toBe(false)
+      // Still one switch, with its symbol, its label and its count.
+      expect(toggle.textContent.replace(/\s+/g, ' ').trim()).toBe('palette Fan-Art-Paket 255')
+    })
   })
 
   describe('with the Fan Art Pack filter hidden', () => {

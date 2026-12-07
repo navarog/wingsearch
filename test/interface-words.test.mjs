@@ -104,6 +104,16 @@ const PIPES_AS_WRITTEN = {
   'src/app/plates/plate-credits-dialog.component.html': [2, 'the first paragraph of the list of credits: test/plates.test.mjs holds '
     + 'it to being its two parts, each through the pipe, in one bare paragraph. The component says on the paragraph whether it is '
     + 'English once it is drawn, and src/app/plates/plates.spec.ts holds that'],
+  'src/app/search/search.component.html': [1, 'the label of the Fan Art Pack switch, which test/fan-art-filter.test.mjs holds to being '
+    + 'said through the pipe. Its element says [appEnglish], and it is drawn anew when the language\'s words change'],
+};
+
+// Elements that another test holds to their exact form, so that the template cannot say on them
+// whether their text is English: the component says it once they are drawn. By template, the class
+// of each such element; the component beside the template has to mark that class (`markEnglish`).
+const MARKED_BY_THE_COMPONENT = {
+  'src/app/fan-art/fan-art.component.html': [['none', 'permission'], 'test/fan-art-section.test.mjs holds the sentence that a bird has '
+    + 'no fan art and the sentence of an artist\'s permission to their exact form; src/app/english-in-parts.spec.ts holds the marks'],
 };
 
 // The names of the fields of the card data (`'Common name'`, `'Power text'`): the code names a
@@ -309,9 +319,14 @@ function readTemplate(source, file = null) {
   };
 
   let s = source.replace(/<!--[\s\S]*?-->/g, blank);
-  const pipes = [...s.matchAll(/([\w$.[\]']*)\s*\|\s*translate\b/g)];
+  const pipes = [...s.matchAll(/('(?:[^'\\\n]|\\.)*'|[\w$.[\]]*)\s*\|\s*translate\b/g)];
   const kept = PIPES_AS_WRITTEN[file]?.[0];
-  if (kept === pipes.length) pipes.forEach(pipe => handed(pipe[1]));
+  if (kept === pipes.length) for (const pipe of pipes) {
+    // A pipe that stays as written hands the lookup a name of the component's, or a text in quotes, which is then a key.
+    if (!pipe[1].startsWith('\'')) { handed(pipe[1]); continue; }
+    key(pipe.index, pipe[1].slice(1, -1).replace(/\\(.)/g, '$1'));
+    s = s.slice(0, pipe.index) + blank(pipe[1]) + s.slice(pipe.index + pipe[1].length);
+  }
   else for (const pipe of pipes)
     bare.push({ line: lineAt(pipe.index), text: '| translate', why: 'the pipe does not run again when the language file arrives, and cannot mark English' });
   // The names a block gives to what a member answers: `@if (line(); as said)`, `@for (fact of facts(row); …)`, `@let`.
@@ -338,6 +353,9 @@ function readTemplate(source, file = null) {
   };
   // What a member that asks the lookup answers is shown: the element has to say whether it is English.
   const asks = written => namedIn(written, reaching).length > 0;
+  // An element that the component marks once it is drawn, named above by its class.
+  const later = MARKED_BY_THE_COMPONENT[file]?.[0] ?? [];
+  const markedLater = attributes => later.includes(attributes.get('class') ?? '');
   // A text of a table of the code, shown as it stands.
   const shownBare = (written, index) => {
     for (const { index: at, written: name } of namedIn(written, tables)) {
@@ -386,7 +404,7 @@ function readTemplate(source, file = null) {
     if (said.length && clean(elementAt(inner.index).get('[appEnglish]') ?? '') !== `w.english(${said.join(', ')})`)
       for (const text of said) fault(inner.index, text, 'w() inside {{ }} in an element that does not say whether the text is English: '
         + `[appEnglish]="w.english(${said.join(', ')})"`);
-    else if (!said.length && asks(inner[1]) && !marked(elementAt(inner.index)))
+    else if (!said.length && asks(inner[1]) && !marked(elementAt(inner.index)) && !markedLater(elementAt(inner.index)))
       fault(inner.index, inner[1], 'what the lookup answers, inside {{ }} in an element that does not say whether it is English: '
         + 'appWords does both, and where the text has to stay in {{ }} the element says [appEnglish]="…"');
     shownBare(inner[1], inner.index);
@@ -776,6 +794,14 @@ test('what is left outside the lookup is still there, and still outside the app 
   for (const id of Object.keys(TABLES_FROM_DATA)) {
     const [file, name] = id.split('#');
     assert.ok(constOf(file, name), `TABLES_FROM_DATA names ${id}, which is no constant of that file`);
+  }
+  for (const [file, [classes]] of Object.entries(MARKED_BY_THE_COMPONENT)) {
+    const component = read(file.replace(/\.html$/, '.ts'));
+    for (const name of classes) {
+      assert.match(read(file), new RegExp(`class="${name}"`), `MARKED_BY_THE_COMPONENT names .${name}, which ${file} does not draw`);
+      assert.match(component, new RegExp(`querySelectorAll\\('\\.${name}'\\)\\)\\s*markEnglish\\(`),
+        `the component beside ${file} no longer marks .${name}, which the template cannot`);
+    }
   }
   for (const [file, [count]] of Object.entries(PIPES_AS_WRITTEN))
     assert.equal([...read(file).replace(/<!--[\s\S]*?-->/g, '').matchAll(/\|\s*translate\b/g)].length, count,

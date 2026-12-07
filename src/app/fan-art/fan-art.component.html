@@ -2,7 +2,11 @@
      under it, or the sentence that it has none, and the way to send a picture. The same for every
      choice of "Bird display".
      A credit stands under a picture's place and nowhere else. Nothing else here says anything about
-     a picture: no heading, no credit and no note of a picture the site does not have. -->
+     a picture: no heading, no credit and no note of a picture the site does not have.
+     Each text says on its element when it is English inside another language. Two elements are
+     held to their exact form by test/fan-art-section.test.mjs, the sentence that there is no fan
+     art and the sentence of an artist's permission: the component says it on those once they are
+     drawn (`markAsWritten()`). -->
 <section class="art">
   <h2 [appEnglish]="english('Fan art')">{{words('Fan art')}}</h2>
 
@@ -32,7 +36,7 @@
                      the credit says whose the picture is. -->
                 <span class="terms" [appEnglish]="termsEnglish(picture)">@if (picture.licence) {<a [href]="picture.licence.href" target="_blank"
                   rel="noopener noreferrer license">{{picture.licence.name}}<mat-icon svgIcon="externalLink"
-                    aria-hidden="true"></mat-icon></a>} @else {<span class="permission" [appEnglish]="english(permissionWords)">{{permission}}</span>}
+                    aria-hidden="true"></mat-icon></a>} @else {<span class="permission">{{permission}}</span>}
                   · {{words('adapted to fit the card')}}</span>
               } @else {
                 <span class="by" [appEnglish]="english(robbieWords)">{{robbie[0]}}<a [href]="helper.href" target="_blank" rel="noopener noreferrer"
@@ -46,7 +50,7 @@
   } @else {
     <!-- No picture to show: the part says so. It is one or the other, so the heading never stands
          over nothing, whatever is known of the players' pictures at the moment. -->
-    <p class="none" [appEnglish]="english('No fan art for this bird yet.')">{{words('No fan art for this bird yet.')}}</p>
+    <p class="none">{{words('No fan art for this bird yet.')}}</p>
   }
 
   <!-- The way to send a picture: the site's issue form, with this bird filled in. It leaves the

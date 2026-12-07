@@ -465,6 +465,20 @@ export class SearchComponent implements OnInit {
     return this.translate.transform(text)
   }
 
+  /** Whether a text of the interface is shown in English inside another language. */
+  english(text: string): boolean {
+    return this.translate.inEnglish(text)
+  }
+
+  /**
+   * What the lookup answers from at the moment: another object once the language or its words have
+   * changed. For the one text of the form that is written through the pipe, which is pure and so is
+   * drawn anew for a new answer.
+   */
+  wordsNow(): unknown {
+    return this.translate.texts()
+  }
+
   readonly englishOnly = englishOnly
 
   // The text alternatives of the icons in the language and expansion choices: the same names the

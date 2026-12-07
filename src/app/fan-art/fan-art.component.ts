@@ -1,7 +1,8 @@
-import { Component, Input, OnChanges, inject, signal } from '@angular/core'
+import { Component, ElementRef, Input, OnChanges, afterEveryRender, inject, signal } from '@angular/core'
 import { BirdCard } from '../store/app.interfaces'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
+import { markEnglish } from '../words.directive'
 import { CommunityArtService } from './community-art.service'
 import {
   FanArtPicture, PERMISSION_CREDIT, PICTURE_TEXT, PLAYER_CREDIT, ROBBIE_CREDIT, ROBBIE_HELPER, around, englishName, fanArtPictures, filled,
@@ -59,6 +60,25 @@ export class FanArtComponent implements OnChanges {
 
   readonly helper = ROBBIE_HELPER
 
+  private readonly host = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement
+
+  constructor() {
+    afterEveryRender(() => this.markAsWritten())
+  }
+
+  /**
+   * Two elements of the template are held to their exact form by test/fan-art-section.test.mjs: the
+   * sentence that the bird has no fan art, and the sentence of a picture that is shown by its
+   * artist's permission. The template has no place there to say that the words are English inside
+   * another language, so it is said here, on each of them, once the part is drawn.
+   */
+  private markAsWritten() {
+    for (const element of this.host.querySelectorAll('.none'))
+      markEnglish(element, 'content', this.english('No fan art for this bird yet.'))
+    for (const element of this.host.querySelectorAll('.permission'))
+      markEnglish(element, 'content', this.english(PERMISSION_CREDIT))
+  }
+
   // Every card the part is handed asks for the file. The service has one request for a visit, so
   // this is a request only for the first card and for a card after a request that failed.
   ngOnChanges() {
@@ -94,7 +114,6 @@ export class FanArtComponent implements OnChanges {
   readonly pictureWords = PICTURE_TEXT
   readonly playerWords = PLAYER_CREDIT
   readonly robbieWords = ROBBIE_CREDIT
-  readonly permissionWords = PERMISSION_CREDIT
 
   /** What a picture is and by whom, for a reader who does not see it. */
   pictureText(picture: FanArtPicture): string {
