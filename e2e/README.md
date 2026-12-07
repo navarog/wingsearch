@@ -176,8 +176,9 @@ drawn from the site's Material Icons file,
 the letters of a listed name written backwards,
 as a control,
 must not come out as one glyph.
-A second test looks at the icons where they are: the open filter panel with a search typed and a bonus card chosen, and a bonus card's dialog.
-A bird's page must draw none: the cross of its bar is a character of a font the device has.
+A second test looks at the icons where they are: the open filter panel with a search typed and a bonus card chosen, a bonus card's dialog and a bird's page.
+The dialog draws its close button and the mark of the note beside each ruling, and the page that mark alone.
+The bar of a bird's page must draw none: its cross is a character of a font the device has.
 
 [offline-fonts.spec.ts](offline-fonts.spec.ts) and [offline-pictures.spec.ts](offline-pictures.spec.ts) are the two specs that let the service worker register,
 and they are about a visitor who comes back without a connection.
