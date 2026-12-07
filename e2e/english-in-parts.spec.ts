@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { COUNTS, LINE, MORE, QUESTION, SAYS } from './count-lines'
 import { test, expect } from './fixtures'
@@ -8,7 +10,8 @@ import { test, expect } from './fixtures'
 // beside texts it lacks, which are marked `lang="en" dir="ltr"`; the rows no language has today
 // are emptied by name, so that the test is the same on the day a translator fills one.
 // (The daily puzzle's sentences are held by daily-languages.spec.ts, the plates' older lines by
-// plates.spec.ts.)
+// plates.spec.ts.) The part about the bird is the other way round: the whole part says that it
+// is English, and a word of the site's in it that the language has says the site's language.
 
 type Rows = { [text: string]: string | null }
 
@@ -250,4 +253,32 @@ test('in German the lines about the count without cookies are marked where the l
   await english(footer)
   // The sentence under them is a row the language still has.
   await own(question.locator('.text'))
+})
+
+test('in German the part about the bird says that it is English, and a word of the site\'s in it that German has says German', async ({
+  page, context, baseURL,
+}) => {
+  const repo = (file: string) => JSON.parse(readFileSync(join(__dirname, '..', file), 'utf8'))
+  type Card = { id: number, 'Common name': string }
+  const SWAN = (repo('src/assets/data/master.json') as Card[]).find(card => card['Common name'] === 'Trumpeter Swan').id
+  await germanWith(context, { Range: 'Verbreitung', Close: null })
+  await german(context, baseURL)
+  const dialog = await openCard(page, SWAN)
+  const part = dialog.locator('app-bird-side')
+  await expect(part.locator('#sources')).toBeAttached()
+  await expect(part).toHaveAttribute('lang', 'en')
+
+  const language = (locator: Locator) => locator.evaluate(element => element.getAttribute('lang'))
+  // A word of the site's that the language has: in the section's heading and in the row of names.
+  await expect(part.locator('#range h2')).toHaveText('Verbreitung')
+  await expect.poll(() => language(part.locator('#range h2'))).toBe('de')
+  await expect(part.locator('.sx-jump a[href$="#range"]')).toHaveText('Verbreitung')
+  await expect.poll(() => language(part.locator('.sx-jump a[href$="#range"]'))).toBe('de')
+  // A word it lacks, and the page's own title, are English like the part around them.
+  await expect(part.locator('[popover] button.shut').first()).toHaveText('Close')
+  expect(await language(part.locator('[popover] button.shut').first())).toBeNull()
+  expect(await language(part.locator('#lead h2'))).toBeNull()
+  // Nothing else in the part says German.
+  const inGerman = part.locator('[lang="de"]')
+  expect(await inGerman.evaluateAll(all => [...new Set(all.map(element => element.textContent.trim()))])).toEqual(['Verbreitung'])
 })

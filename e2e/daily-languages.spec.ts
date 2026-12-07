@@ -150,6 +150,9 @@ test(marked, async ({ page, context, baseURL }) => {
   await expect(page.locator('.said')).toHaveAttribute('lang', 'en')
   expect(await unmarked(page)).toEqual(['Birdle', inGerman(NAMED)].sort())
 
+  // A row's button holds a picture and no word: its name, English words round the bird's name, says its language.
+  await expect(rows(page).first().locator('button.open')).toHaveAttribute('aria-label', `Open the card of ${inGerman(NAMED)}`)
+  await expect(rows(page).first().locator('button.open')).toHaveAttribute('lang', 'en')
   // A guessed bird's card, opened over the puzzle: the way back in its bar is the puzzle's sentence,
   // handed to the card's page, and says that it is English like the page's own words.
   await rows(page).first().locator('button.open').click()
