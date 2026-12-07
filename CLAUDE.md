@@ -437,6 +437,13 @@ every mask is the 1-bit file its record pins and no mask is left over,
 every credit says what the record's operations make and nothing else,
 no edit has an operation that changes a colour and no licensed plate has an edit,
 the three plates that were looked at and left are the files they were,
+a plate that the folder's README lists as looked at and left in a later batch,
+or as not mended,
+has no edit and is the cutter's own picture,
+a fade that is wider than the rules' 28 pixels of the card is named,
+with its width,
+in its plate's row of the folder's README,
+a plate with an edge that fades has the bird's mask,
 the tool is plain code that loads the cutter and names no model outside the mask step,
 its folder holds no weights,
 every note a file of the tool names is a file of the repository,
@@ -645,7 +652,7 @@ a press at the middle of the link on a first visit,
 with the cookie question unanswered;
 and nothing of the pack asked for on such a bird's page with the silhouettes chosen.
 `e2e/plates-edited.spec.ts` holds the plates that were edited after the cut,
-on the six that were edited first:
+on the six that were edited first and on the first that was only cut again:
 the line that says so and what was done,
 under the page's plate after the line where the scan is from and in the bird's row of the credits list,
 with the edited picture drawn on the card and in the plate's place;
@@ -2534,7 +2541,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (410 of the 491; see "The larger picture" under "The historical plates"):
+    where the plate has one (391 of the 491; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -2633,7 +2640,7 @@ A bonus card keeps its dialog.
     and one that was not edited to 281.8px,
     which was the room (282px) before that.
     Three plates whose scan is under a licence that asks for credit come to those 281.8px in the narrow column: such a credit has a line more than the others, two lines of text (38px) in either column.
-    So do two more of the edited plates, in Polish (the Asian Koel's and the Andean Condor's).
+    So do some of the plates that were edited after the cut, in Polish, Portuguese or Ukrainian, and the tallest of them, the Violet-Green Swallow's, comes to 283.8px in Spanish, Dutch and Polish.
     The longest of a hummingbird's page are the credits of the hummingbirds whose scan is under such a licence, 200.4px in the narrow column and 181.6px in the wide one.
     Before the plates from books the room of a bird's page was 244 and 223px,
     and it was 264px while their credit said in a shorter sentence that the source states no rights;
@@ -4728,9 +4735,9 @@ One more asset pack, `plates`: "Historical plates", the last option of the publi
 14.7 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 491 of the 747 bird and hummingbird cards (65.7%).
-410 of the 491 plates have a larger picture for a card's page as well,
+391 of the 491 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-35.2 MB,
+33.6 MB,
 which no list names and only that page asks for ("The larger picture" below).
 409 are files of Wikimedia Commons and 82 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
@@ -5241,10 +5248,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  410 of the 491 plates have a larger picture: 410 from the scan's own pixels and none enlarged by an upscaler.
-  81 keep the card's picture: 12 whose scans have hardly more of the bird than the card's picture, and of which an enlarged picture did not pass what is below, and the 63 that were edited after the cut.
+  391 of the 491 plates have a larger picture: 391 from the scan's own pixels and none enlarged by an upscaler.
+  100 keep the card's picture:
+  10 whose scans have hardly more of the bird than the card's picture,
+  and of which an enlarged picture did not pass what is below,
+  and the 84 that were edited after the cut.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 35.2 MB, 86 kB a plate and 220 kB at the most.
+  Together they are 33.6 MB, 86 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -5487,6 +5497,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the Andean Condor's (604),
   whose pale ruff and wing feathers the cut had taken for paper.
   Three were looked at with them and left as they are (the Alpine Swift's, 498, the American Crow's, 6, and the American Robin's, 11).
+  The tool's checks were then run over every picture of the pack, and the plates they flag are gone through in batches, with plates whose fault only the eye had found.
+  A flag says where the code counts something and not what it is, so a plate whose mark lies on the picture's own drawing stays byte for byte.
+  The folder's README has a row of its table for every plate a batch edited,
+  a list of the plates a batch looked at and left as they are,
+  each with why,
+  and a list of the plates that are faulted and were not mended,
+  which are in the pack as they were.
   The tool, its rules with the numbers behind them, the checks and the tool's own tests are in [scripts/plates/style/](scripts/plates/style/README.md).
   - **An edit changes how much of a pixel shows, and nothing else.**
     `plate_style.py` loads `cut-plate.py` as a module (there is no second copy of the cutter) and has four operations the pack takes:
@@ -5494,7 +5511,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `remove-frame` (cut from a box just inside a drawn frame),
     `remove-background` (what lies outside the bird's mask and a perch's is made clear;
     a soft patch of ground may be kept under the feet) and `fade` (a straight cut edge fades to nothing over 28 pixels of the card,
-    or over fewer where the faded thing is narrower than that and the record says so).
+    or over a wider way on an edge where 28 does not give what the rules ask for,
+    or over fewer where the faded thing is narrower than that and the record says so:
+    the plate's row of the table in the folder's README then names the width,
+    and `test/plate-style.test.mjs` fails on a fade of another width that no row names).
     Every pixel that shows is a pixel of the scan, scaled; a fade ends in transparency and never in a paper tone, because the site draws a plate on two papers.
     Nothing is drawn, filled, repainted, recoloured or mirrored.
     The tool has a fifth operation, `levels`, which changes a colour: the import refuses a plate with it.
@@ -5618,7 +5638,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Lithuanian and Turkish show them in English.
   The three strings about a licence (the credit's line, the sentence about the same licence and the list's third paragraph) came later and without translations:
   every language shows them in English until its translators have them.
-  So did the six about a plate that was edited after the cut: the line `Edited for Wingsearch: {what}`, the four things that can have been done and the list's first paragraph as it reads since.
+  So did the six about a plate that was edited after the cut: the line `Edited for Wingsearch: {what}`, the four things that can have been done and the list's first paragraph as it read then.
+  That paragraph was reworded once more, and again without translations, when the first plate came that was only cut again: it now names a new cut among the things this site did to some plates.
   And so did the three that came with the painted scenes:
   the sentence that a plate's painted scene was removed,
   the sentence about such plates that follows the list's first paragraph,
@@ -5641,6 +5662,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and it names no day now,
   because the table has the time of each file.
   That one came with a translation for each of the nine languages, so none of them lost the paragraph.
+  The first paragraph went that way a second time when a plate's credit first said "recut" and nothing else:
+  its sentence named three things this site did to some plates and a new cut was not among them,
+  and no language had translated it.
   `test/plates.test.mjs` fails if one of the old switch's two strings or a retired string comes back into a language file, or is still in the app.
 
 ## Data pipeline

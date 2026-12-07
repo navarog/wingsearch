@@ -805,8 +805,9 @@ what the pack keeps of an edit.
 opacity of the cut and nothing else: `remove-frame` (the scan is cut again from a box just inside
 a drawn frame), `recut` (cut again with other settings), `remove-background` (what lies outside
 the bird's mask, and a perch's, is made clear; a soft ground patch may be kept under the feet) and
-`fade` (a straight cut edge fades to nothing over 28 pixels of the card, or over fewer where the
-faded thing is narrower than that and the record says so). Every pixel that shows
+`fade` (a straight cut edge fades to nothing over 28 pixels of the card, or over a width that
+the plate's row of the table below names, which is fewer where the faded thing is narrower than
+that and the record says so). Every pixel that shows
 is a pixel of the scan, scaled to the card. Nothing is drawn, filled, repainted, recoloured or
 mirrored, and the bird itself is never faded. The tool has one operation that changes colour,
 `levels` (every pixel times one number); the pack takes no plate with it, and the import refuses
@@ -923,10 +924,66 @@ masks:
 | Surfbird (594) | the two birds fly before a painted scene, which the cut kept as a block of sea and cloud with straight ends at the left, the right and the bottom, with blots of the sky's wash round the upper bird and pieces of the lettering under the block: the scene and the lettering are taken away, and both birds stay whole by their mask | background removed |
 | Wood Duck (255) | the branch and the hollow trunk that holds the nest ended at the right in the plate's own straight edge: that side fades from the branch's end down to the trunk's foot, and the leaves above are as they were; the four ducks, of which the perched female's wing tip and the sitting female lie where it fades, are as they were | edges softened |
 | Wrybill (357) | the two plovers stood in a painted vignette of sky, a far headland and water, which the scan's right edge cut straight: the scene is taken away, and both birds, the rock the upper one stands on and a soft patch of sand under the Wrybill's feet stay | background removed, edges softened |
+| American Cliff Swallow (574) | the cliff's rock behind the nests was a block that the plate's own edge cut straight at the top, at the right and at the bottom, with a piece of the plate number and the engraver's line beside it: the rock and the lettering are taken away outside the birds' and the nests' outlines, the egg is kept, and the nests fade at the right | background removed, edges softened |
+| Black-Bellied Whistling-Duck (34) | a ruled frame was drawn round the picture, with rests of the plate's lettering over its top corners: the scan is cut from a box just inside it, and the hill the duck stands on fades where it ran into the frame | frame removed, edges softened |
+| Carrion Crow (64) | a ruled frame was drawn round the picture, with the plate number and a handwritten note over its top edge: the scan is cut from a box just inside it, and the ground the crow stands on fades where it ran into the frame | frame removed, edges softened |
+| Common Iora (371) | the cut kept the engraver's line of lettering in the pale lower rim of the ground and the tips of the title's letters under it: the scan is cut again from a page that ends above the lettering, and the ground, which that page cuts straight, fades at the bottom | recut, edges softened |
+| Common Nighthawk (89) | the cut kept the engraver's line of lettering under the leaves at the lower right: the scan is cut again from a page that ends above the line, and the leaves fade at the plate's own straight lower edge | recut, edges softened |
+| Common Sandpiper (373) | a painted frame with ruled lines ran round the picture, with scraps of the plate's lettering on and over it: the scan is cut from a box just inside it, and the mound the bird stands on fades where it ran into the frame | frame removed, edges softened |
+| Greater Scaup (480) | the cut kept the plate's caption under the ground and the engraver's two lines along its lower edge, and the strip of ground the ducks lie on ended in the plate's own straight cuts: the scan is cut again from a page that ends at the ground's lower edge, and the ground fades at the left, at the right and at the bottom | recut, edges softened |
+| Hermit Thrush (146) | the cut kept a piece of the engraver's line of lettering under the trunk's end: the scan is cut again from a page that ends above the line, with a smaller `minArea`, which keeps the berries beside the trunk | recut |
+| Killdeer (157) | the cut kept rests of the caption under the ground and the engraver's two lines along its lower edge, and the strip of rocks ended in the print's straight edges: the scan is cut again from a page that ends above the lettering, and the ground fades at the bottom, at the right and at the low left, there from below over 80 pixels of the card and not 28, because a fade from the left would be measured at the flying bird's pale tail tips, which stand at the same edge | recut, edges softened |
+| Laughing Gull (586) | the cut kept the engraver's two lines and the top of the title under the ground and a figure number of the caption over the young gull's head, and the block of ground the gulls stand on ended in ruled straight cuts: the scan is cut again from a box round the picture that ends at the ground's lower edge, which leaves the lettering, the figure and specks of the scan's paper out, and the ground fades at the bottom, at the left and at the right | recut, edges softened |
+| Lincoln's Sparrow (161) | the cut kept letters of the plate's title in a row under the ground, and the block of earth under the plants ended in the plate's own straight cuts: the scan is cut again down to the row above the title, and the earth fades at the right, at the lower left and at the bottom, there over 44 pixels of the card and not 28, so that what shows beside the two small birds stays inside the rules' measure | recut, edges softened |
+| Magpie-Lark (308) | the cut kept the print's scale line close under the ground, and the cutter's page ended inside the hooked tip of the bill: the scan is cut again from a box that takes the tip in and ends above the line, with a smaller `minArea`, which keeps the stippled shading along the lower edge of the pale underparts; on that smaller page the cutter still drops single stipple specks of the pale underparts and of the ground that the first cut had kept | recut |
+| Mourning Dove (172) | pieces of the plate's caption were left under the picture, and the spray the doves sit in ended in the plate's own straight edges: the scan is cut again from a page that ends above the caption, and the spray fades at the right and at the bottom | recut, edges softened |
+| Northern Saw-Whet Owl (487) | the cut kept pieces of the plate's caption under the ground, and the rock the lower owl stands on and the upper owl's branch ended in the plate's own straight cuts: the scan is cut again from a box that ends above the caption, and the rock and the branch fade at the left, at the bottom and at the right | recut, edges softened |
+| Pine Grosbeak (489) | the cut kept stained paper of the scan as cream blotches between and beside the birds, and the trunk ended in the plate's own straight cut: the scan is cut again with a threshold and a hole area that leave the stained paper out, which also thins the pine needles a little, and the trunk's end fades | recut, edges softened |
+| Purple Martin (192) | the cut kept bits of the plate's lettering, the engraver's line on the ground's lower left edge, letters of the caption under it and the end of a word against the tall stem: the scan is cut again from a box that ends above the caption, the ground, which that box cuts straight, fades at the bottom, and the word's end is taken away inside a small region beside the stem, outside the bird's outline; three faint pixels of the word's last stroke stay against the stem | recut, background removed, edges softened |
+| Red Crossbill (194) | the cut kept a piece of the caption, a word of the legend under the picture, as a speck under the lowest leaves: the scan is cut again from the same page, ended above the caption, which also leaves out two patches of the scan's paper that the first cut had kept between the branches | recut |
+| Red-Headed Woodpecker (203) | the cut kept pieces of the plate's title under the trunk's foot and the end of the imprint line at the lower left: the scan is cut again from a box that ends above the title, with a threshold that keeps the insect in the lower bird's bill, and the trunk's foot, which that box cuts level, fades; three figure numbers of the print stay beside the birds as pale specks about 2 pixels of the card across, as the cut had them | recut, edges softened |
+| Varied Thrush (497) | the cut kept a figure number of the caption and a stain of the sheet beside the lower thrush's bill, and at the right the plate's own edge cut three leaves and the bough's end in one straight line: the scan is cut again with settings that leave the figure and the stain out, and the leaves and the bough fade at the right; the figure number under the male's bill stays as a smudge of 3 pixels on paper that the cutter keeps there, as the cut had it | recut, edges softened |
+| Violet-Green Swallow (239) | the cut kept the plate's caption under the picture, a block of painted far water at the lower left and a patch of painted sky beside the flying Bank Swallow, and the bank the Bank Swallows nest in ended in the plate's straight border: the scan is cut again with a threshold that leaves the sky out, which also makes that swallow's white belly a little more see-through, the water and the caption are taken away outside the birds' and the bank's outlines, and the bank fades at the bottom and at the right | recut, background removed, edges softened |
+| White-Booted Racket-Tail (2015) | the cut had dropped the rackets at the ends of both males' tails, which stand apart from their hair-thin shafts, as specks: the scan is cut again with a smaller `minArea`, which keeps them; the shafts still show short breaks | recut |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
 they were; `test/plate-style.test.mjs` holds that.
+
+<!-- the plates the checks flag -->
+**The plates the checks flag.** The tool's checks (`style/plate_style.py measure`) were then run over
+every picture of the pack, and the plates they flag are gone through in batches, each plate by the
+same three steps: an examiner decides by the rules, the tool makes the picture, and a verifier who
+has not seen the examiner's work looks at it beside the scan. The rows of the table above after
+the Asian Koel's are of the first batch, which also took plates whose fault only the eye had
+found. A flag says where the code counts something and not what it is: where the mark
+lies on the picture's own drawing, the plate stays byte for byte.
+
+Looked at in a batch and left as they are:
+
+<!-- left -->
+- Black Redstart (29): what the check counts are crayon dashes of the trunk's own stippled base
+- Eurasian Curlew (508): what the check counts are the hair-thin tips of the picture's own pale grass blades
+- Gould's Finch (289): what the check counts are the grass's own stem pieces and the fragments the cut left of its pale seed heads
+- Lesser Whitethroat (160): what the check counts are the stamens, sepals and bud stalks of the cherry branch's white blossoms
+- Loggerhead Shrike (164): what the check counts are pieces of the vine's own thin stem and tendrils
+- Western Meadowlark (240): not examined: its scan is under a licence that asks for credit, and no such plate is edited after the cut
+<!-- /left -->
+
+Faulted and not mended, because the tool cannot make the edit cleanly, because the edit would leave
+something that shows more than the fault, or because a verifier sent the edit back twice; each is in
+the pack as it was:
+
+<!-- not mended -->
+- Australian Magpie (267): a scale fraction of the print, "2/3", stands in the painted wash beside the feet, closed in by the feet, the leaves and the branch; taking it away leaves a see-through oval of about 8 by 16 pixels of the card in the wash, which shows more than the fraction does, and the credit would say "background removed" under a wash that still stands
+- Dovekie (477): the lowest patch of the rock ends in a straight cut of 27 pixels of the card, which a fade would mend; the tool takes no picture with a red check, and the lettering check counts seven ink dabs that are the rock's own drawing
+- Northern Cardinal (175): the lower branch's right end is a straight cut of the plate's own vignette, 15 pixels of the card tall, which a fade would mend; the tool takes no picture with a red check, and the check of a fade's width reads the upper twig's own pointed tip, which lies at the same edge
+- South Island Robin (341): a block of the scan's paper with another bird's caption stands under the picture, and the birds stand in a painted scene that fills the block; a cut that leaves the caption out ends in a hard straight edge at the foot, and what would mend that needs the bird's outline, which the scan's own edge cuts at the tail's tip
+<!-- /not mended -->
+
+Neither kind has an `edit`, and the file of each is the picture the cutter makes;
+`test/plate-style.test.mjs` holds the two lists to that.
+<!-- /the plates the checks flag -->
 
 A plate that is edited and then held back keeps its `edit` with its record. The import takes its
 picture out of the pack, and to bring it back the folder has to hold the edited picture, which is
@@ -1123,13 +1180,13 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-410 of the 491 plates have a larger picture: 410 from the scan's own pixels and none
-enlarged by an upscaler. 81 keep the card's picture: 12 because the scan has hardly more of the
+391 of the 491 plates have a larger picture: 391 from the scan's own pixels and none
+enlarged by an upscaler. 100 keep the card's picture: 10 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
-and 63 because the plate was edited after the cut ("An edited plate has none", below).
+and 84 because the plate was edited after the cut ("An edited plate has none", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 35.2 MB (the card's pictures are 14.7 MB); the mean is 86 kB and
+Together the larger pictures are 33.6 MB (the card's pictures are 14.7 MB); the mean is 86 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -1155,8 +1212,8 @@ larger picture of what the card shows, and the page of such a plate draws the ca
 every screen. The import refuses a `large` beside an `edit`, and so does `cut-plate.py --check`.
 The edit is made at the scan's size and only its last step scales it to the card (`to_card()` in
 `style/plate_style.py`), so a larger picture of an edited plate would be that tool's to write, with
-a look of its own at what the larger size shows of a mask's edge; it writes none today. Sixty-three plates
-are of this kind (cards 2, 4, 9, 12, 14, 30, 33, 40, 49, 76, 77, 83, 84, 87, 88, 96, 132, 136, 140, 141, 144, 148, 166, 167, 179, 188, 200, 201, 205, 206, 224, 245, 254, 255, 271, 274, 277, 282, 292, 337, 348, 357, 359, 369, 393, 426, 428, 434, 453, 466, 473, 488, 496, 504, 580, 582, 592, 594, 604, 667, 2010, 2012 and 2036).
+a look of its own at what the larger size shows of a mask's edge; it writes none today. Eighty-four plates
+are of this kind (cards 2, 4, 9, 12, 14, 30, 33, 34, 40, 49, 64, 76, 77, 83, 84, 87, 88, 89, 96, 132, 136, 140, 141, 144, 146, 148, 157, 161, 166, 167, 172, 179, 188, 192, 194, 200, 201, 203, 205, 206, 224, 239, 245, 254, 255, 271, 274, 277, 282, 292, 308, 337, 348, 357, 359, 369, 371, 373, 393, 426, 428, 434, 453, 466, 473, 480, 487, 488, 489, 496, 497, 504, 574, 580, 582, 586, 592, 594, 604, 667, 2010, 2012, 2015 and 2036).
 
 A plate has a larger picture only where it is worth a second file: where it is at least a quarter
 wider (`WORTH`, 1.25) than the bird is in the card's picture.
@@ -1164,7 +1221,7 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (fifteen
-plates came later and sixty-one were edited, and the pack has 410). Two ways lead under 40, fewer pixels or
+plates came later and eighty were edited, and the pack has 391). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -1193,13 +1250,13 @@ colour than the card's picture is.
 
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
-the pairs under 40 MB differ by little. With the fifteen plates that came later, and without the sixty-one
-that were edited after the cut, the pack's larger pictures are 35.2 MB. At these qualities no picture of the 456 is
+the pairs under 40 MB differ by little. With the fifteen plates that came later, and without the eighty
+that were edited after the cut, the pack's larger pictures are 33.6 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 86 kB, so the pack has room for fifty-six more.
+**When the 40 MB are full.** A larger picture is about 86 kB, so the pack has room for seventy-four more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -1336,7 +1393,7 @@ drew the fine parallel lines of a feather harder than the scan has them), 1 was 
 (card 236: 1.2), the first look kept 33 out (cards 40, 54, 63, 67, 72, 97, 115, 130, 134, 146, 157, 161, 175, 200, 201, 221, 225, 234, 246, 310, 328, 358, 369, 454, 473, 480, 506, 521, 550, 574, 580, 591 and 593),
 and the closer look the 16 that the first had passed (cards 7, 28, 44, 69, 73, 105, 123, 153, 183, 189, 254, 257, 279, 476, 496 and 518:
 thirteen by one reader at three places each, and cards 28, 476 and 518 by two more readers at twelve).
-Of the 52, 32 have a larger picture of the scan's own pixels and 20 keep the card's picture.
+Of the 52, 28 have a larger picture of the scan's own pixels and 24 keep the card's picture.
 `test/plates-large.test.mjs` names the 49 that a look kept out and fails on an enlarged picture of
 one of them: a picture of such a plate comes back only by a change of that list, with a new look.
 No plate whose scan is under a licence that asks for credit is enlarged, and the import refuses one that

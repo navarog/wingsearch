@@ -471,6 +471,116 @@ test('the plates the READMEs name as edited are the edited plates of the pack, e
         assert.match(section, new RegExp(`\\(${id}\\)`), `scripts/plates/README.md no longer names the plate ${id} that was left as it is`)
 })
 
+// The rules' fade is 28 pixels of the card wide. A plate may have a wider one on an edge where 28 does
+// not give what the rules ask for, and its row of the README's table then names the width, so that a
+// reader of the table knows which plates depart from the rule, and by how much.
+const FADE = 28
+const fadeProblems = (readme, records) => {
+    const section = readme.slice(readme.indexOf('\n## The edit\n'), readme.indexOf('\n## The frame on a card\'s page\n'))
+    const found = []
+    for (const id of Object.keys(records).filter(id => records[id].edit)) {
+        const row = new RegExp(`^\\| [^|(]+ \\(${id}\\) \\|([^|]*)\\|`, 'm').exec(section)?.[1] ?? ''
+        const said = [...row.matchAll(/over (\d+) pixels of the card/g)].map(match => Number(match[1])).filter(width => width !== FADE)
+        const has = [...new Set(records[id].edit.ops.filter(op => op.op === 'fade' && op.width !== FADE).map(op => op.width))]
+        for (const width of has)
+            if (!said.includes(width)) found.push(`${id} ${records[id].bird}: a fade over ${width} pixels of the card, which its row of the table does not name`)
+        for (const width of said)
+            if (!has.includes(width)) found.push(`${id} ${records[id].bird}: its row of the table names a fade over ${width} pixels of the card, which it does not have`)
+    }
+    return found
+}
+
+test('a fade is 28 pixels of the card wide, and a plate with another width names it in its row of the README\'s table', () => {
+    const readme = read('scripts/plates/README.md')
+    assert.deepEqual(fadeProblems(readme, now.records), [])
+    assert.match(readme.replace(/\s+/g, ' '), new RegExp(`fades to nothing over ${FADE} pixels of the card, or over a width that the plate's row of the table below names`),
+        'scripts/plates/README.md no longer says how wide a fade is')
+
+    // The rule finds a wider fade that no row names, and a row that names a width its plate does not have.
+    const id = edited.find(id => now.records[id].edit.ops.some(op => op.op === 'fade' && op.width === FADE))
+    const wider = structuredClone(now.records)
+    wider[id].edit.ops.find(op => op.op === 'fade').width = 60
+    assert.deepEqual(fadeProblems(readme, wider), [`${id} ${now.records[id].bird}: a fade over 60 pixels of the card, which its row of the table does not name`])
+    const row = new RegExp(`^(\\| [^|(]+ \\(${id}\\) \\|[^|]*)(\\|)`, 'm')
+    assert.deepEqual(fadeProblems(readme.replace(row, '$1, over 60 pixels of the card $2'), now.records),
+        [`${id} ${now.records[id].bird}: its row of the table names a fade over 60 pixels of the card, which it does not have`])
+})
+
+// A fade never reaches the bird: the tool makes none without the bird's mask, also on a plate where nothing
+// else is taken away. The list of credits speaks of the program that marked a bird's outline only where a
+// background was taken away, so the notes say the rest, and say it of no number of plates.
+const fadeMaskProblems = records => Object.entries(records)
+    .filter(([, plate]) => plate.edit?.ops.some(op => op.op === 'fade') && !plate.edit.masks?.bird)
+    .map(([id, plate]) => `${id} ${plate.bird}: an edge fades and the edit names no mask of the bird`)
+
+test('a plate with an edge that fades has the bird\'s mask, and the notes say that a fade reads it', () => {
+    assert.deepEqual(fadeMaskProblems(now.records), [])
+    assert.match(read('scripts/plates/README.md').replace(/\s+/g, ' '),
+        /A `fade` reads the bird's mask as well, also on a plate where nothing else is taken away/,
+        'scripts/plates/README.md no longer says that a fade reads the bird\'s mask')
+    const guide = read('CLAUDE.md')
+    assert.match(guide, /A plate whose perch or ground only fades uses the bird's mask as well, to keep the fade off the bird/)
+    assert.doesNotMatch(guide, /\b(?:two|\d+) plates whose perch only fades\b/, 'CLAUDE.md counts the plates whose edge only fades')
+
+    // The rule finds a plate that fades without the mask.
+    const id = edited.find(id => now.records[id].edit.ops.some(op => op.op === 'fade'))
+    const without = structuredClone(now.records)
+    delete without[id].edit.masks.bird
+    assert.deepEqual(fadeMaskProblems(without), [`${id} ${now.records[id].bird}: an edge fades and the edit names no mask of the bird`])
+})
+
+// A later pass over the plates looks at more of them than it edits. The folder's README names, between
+// two pairs of marks, the plates that were looked at and are good as they are, and the plates that are
+// faulted and could not be mended and so stay as they were. Such a plate has no edit: its file is the
+// picture the cutter makes, and its credit says nothing of an edit. A plate that is edited later
+// leaves its list in the same commit.
+const LEFT_LISTS = ['left', 'not mended']
+const leftRows = text => LEFT_LISTS.map(mark => {
+    const from = text.indexOf(`<!-- ${mark} -->`), to = text.indexOf(`<!-- /${mark} -->`)
+    assert.ok(from >= 0 && to > from, `scripts/plates/README.md has no list between <!-- ${mark} --> and <!-- /${mark} -->`)
+    return [mark, text.slice(from + `<!-- ${mark} -->`.length, to).split('\n').filter(line => line.trim())]
+})
+const leftProblems = (text, { records, credits, pack }) => {
+    const found = []
+    const seen = new Set()
+    for (const [mark, rows] of leftRows(text)) {
+        for (const row of rows) {
+            const named = /^- ([^()]+) \((\d+)\): \S/.exec(row)
+            if (!named) { found.push(`the list "${mark}": a row that is not "- Bird (card): why": ${row}`); continue }
+            const [, bird, id] = named
+            if (seen.has(id)) found.push(`${id} ${bird}: named twice`)
+            seen.add(id)
+            if (records[id]?.bird !== bird) { found.push(`${id}: the record's bird is ${records[id]?.bird}, not ${bird}`); continue }
+            if (records[id].edit) found.push(`${id} ${bird}: the list "${mark}" names a plate that has an edit`)
+            if (pack[id]?.bytes !== records[id].picture.bytes || pack[id]?.sha256 !== records[id].picture.sha256)
+                found.push(`${id} ${bird}: the list "${mark}" names it, and its file is not the picture the cutter makes`)
+            if (credits[id]?.edited !== undefined) found.push(`${id} ${bird}: the list "${mark}" names it, and its credit says it was edited`)
+        }
+    }
+    return found
+}
+
+test('a plate the README lists as looked at and left, or as not mended, has no edit and is the cutter\'s own picture', () => {
+    const readme = read('scripts/plates/README.md')
+    assert.deepEqual(leftProblems(readme, now), [])
+
+    // The rule finds each fault: a listed plate that has an edit, one whose file is another picture, one whose
+    // credit speaks of an edit, a row under another bird's name, a row that is no row, and a plate named twice.
+    const [[, [first]]] = leftRows(readme).filter(([, rows]) => rows.length)
+    assert.ok(first, 'neither list names a plate')
+    const [, bird, id] = /^- ([^()]+) \((\d+)\):/.exec(first)
+    const planted = change => { const copy = structuredClone({ records: now.records, credits: now.credits, pack: now.pack }); change(copy); return leftProblems(readme, copy) }
+    assert.match(planted(copy => { copy.records[id].edit = { outcome: 'fade' } }).join('\n'), new RegExp(`^${id} ${bird}: the list "[a-z ]+" names a plate that has an edit$`, 'm'))
+    assert.match(planted(copy => { copy.pack[id].sha256 = '0'.repeat(64) }).join('\n'), new RegExp(`^${id} ${bird}: the list "[a-z ]+" names it, and its file is not the picture the cutter makes$`, 'm'))
+    assert.match(planted(copy => { copy.credits[id].edited = ['recut'] }).join('\n'), new RegExp(`^${id} ${bird}: the list "[a-z ]+" names it, and its credit says it was edited$`, 'm'))
+    assert.match(leftProblems(readme.replace(first, first.replace(bird, 'Another Bird')), now).join('\n'), new RegExp(`^${id}: the record's bird is ${bird}, not Another Bird$`, 'm'))
+    assert.match(leftProblems(readme.replace(first, `${first}\n- a row without a card`), now).join('\n'), /a row that is not "- Bird \(card\): why"/)
+    assert.match(leftProblems(readme.replace(first, `${first}\n${first}`), now).join('\n'), new RegExp(`^${id} ${bird}: named twice$`, 'm'))
+    // And a plate of either list is in no row of the table of the edited plates.
+    for (const [, rows] of leftRows(readme))
+        for (const row of rows) assert.ok(!edited.includes(/\((\d+)\)/.exec(row)[1]), `${row}: listed as left, and edited`)
+})
+
 // ---- With the scans at hand: every edited picture, made again ------------------------------------------
 const canEdit = hasPython && spawnSync(python, ['-c', 'import numpy, PIL, scipy']).status === 0
 const withScans = {
