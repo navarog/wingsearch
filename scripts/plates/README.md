@@ -1511,7 +1511,8 @@ file carries a copyright notice, and Pesquet's Parrot's, card 322, whose file wa
 second time: "The file histories were read", below). They are for birds that had no plate.
 Three of the other fifteen came on 7 December 2026, each through an edit after the cut ("Three more files",
 below); until there, this section is about the twenty. The other twelve are at its
-end ("More files found by the bird's name" and "The files that were cut later, for an edit").
+end ("More files found by the bird's name", and after it the paragraph on the files that were cut
+later for an edit).
 
 **How they were found.** By the bird's name, on 4 and 5 December 2026: the page of the category that
 Wikimedia Commons keeps under the card's scientific name (`Category:<Genus species>`) and under
