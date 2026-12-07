@@ -1865,7 +1865,17 @@ on the site's own page**:
 for every bird the browser must draw a stroke on the coast's paths and on no other and smooth no fill,
 and a picture of the map where it stands in the page is handed to the build's own measure (`scripts/bird-side/site-maps.py`, which needs `python3`),
 by which no pixel may have another colour than it must have along the edges two areas share and away from them.
-The test then gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
+That is a test for every five birds,
+in the order of the part's index,
+so a bird that gets the part makes no test longer:
+the measure is most of a test's time,
+some seconds before its first picture and some seconds a picture.
+A test loads its first bird from the card's address and the page then goes on to each next bird ([open-page.ts](open-page.ts));
+the pictures of every map were the same,
+byte for byte,
+taken either way.
+The measure's floors, which say that enough pixels were compared for the count to mean anything, hold for the maps of each test together, which asks more than the maps of all the birds together did.
+A test of its own gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
 In another language of the site the page above the part must speak that language,
 the part must say `lang="en"`,
 its fixed words must follow a translation that arrives after the part is drawn,

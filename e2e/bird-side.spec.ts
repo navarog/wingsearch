@@ -5,7 +5,7 @@ import { join } from 'node:path'
 import { Browser, BrowserContext, Page, chromium } from '@playwright/test'
 import { ZONE, answerOf, guess, openDaily, rows } from './daily'
 import { test, expect, expectPath, birdTile, searchBox } from './fixtures'
-import { resizeTo } from './open-page'
+import { goOnTo, resizeTo } from './open-page'
 import { type PaintedText, paintedTexts } from './contrast'
 import { type Shift, watchThePage } from './page-watch'
 
@@ -803,61 +803,108 @@ function measure(folder: string) {
   return { lines: said.filter(line => line.picture) as Measured[], sum, passed: run.status === 0 }
 }
 
-test('the map on the site draws the coast and no other line, and leaves no seam between two areas', async ({ page, context, baseURL }) => {
-  test.setTimeout(600_000)
-  await visitor(context, baseURL)
+/** How many paths the lands have: the coast's, and the areas'. */
+function landsOf() {
   const base = repo('src/assets/bird-side/map-base.svg')
   const pathsOf = (group: string) => (base.split(`<g class="${group}"`)[1].split('</g>')[0].match(/<path /g) ?? []).length
   const [coast, land, over] = ['coast', 'land', 'over'].map(pathsOf)
   expect(coast, 'the paths of the coast').toBeGreaterThan(100)
   expect(land + over, 'the areas').toBeGreaterThan(400)
+  return { coast, areas: land + over }
+}
+
+/** A window tall enough to hold the tallest map whole, under the page's bar. */
+async function tallWindow(page: Page) {
   const { width } = page.viewportSize()
-  // A window tall enough to hold the tallest map whole, under the page's bar.
   await page.setViewportSize({ width, height: 1400 })
-  const shots = mkdtempSync(join(tmpdir(), 'bird-side-maps-'))
-  for (const { id, name, slug } of BIRDS) {
-    await open(page, id)
-    await allArrives(page)
-    const map = side(page).locator('svg.rangemap')
-    await map.scrollIntoViewIfNeeded()
-    const lines = await map.evaluate(svg => {
-      const stroked = (el: Element) => { const style = getComputedStyle(el); return style.stroke !== 'none' && parseFloat(style.strokeWidth) > 0 }
-      const paths = Array.from(svg.querySelectorAll('g.rm-b path'))
-      const areas = paths.filter(path => !path.closest('.coast'))
-      return {
-        coast: paths.filter(path => path.closest('.coast') && stroked(path)).length,
-        paths: paths.length,
-        others: areas.filter(stroked).map(path => path.id),
-        smoothed: areas.filter(path => getComputedStyle(path).shapeRendering !== 'crispedges').map(path => path.id),
-        outlined: [svg, ...Array.from(svg.querySelectorAll('g, use'))].filter(el => {
-          const style = getComputedStyle(el)
-          return style.outlineStyle !== 'none' || style.filter !== 'none' || parseFloat(style.borderTopWidth) > 0 && el !== svg
-        }).length,
-      }
-    })
-    expect(lines.paths, `${name}: the paths of the map`).toBe(coast + land + over)
-    expect(lines.coast, `${name}: the coast is drawn with its line`).toBe(coast)
-    expect(lines.others, `${name}: paths that are not the coast and have a stroke`).toEqual([])
-    expect(lines.smoothed, `${name}: fills that are smoothed, so that a seam can show`).toEqual([])
-    expect(lines.outlined, `${name}: a line around a group of the map`).toBe(0)
+  return width
+}
 
-    await mapPicture(page, shots, `${slug}.${width}`)
-  }
+// A test for every five birds, in the order of the part's index, so a bird that gets the part adds a
+// map to the last test or a test, and no test grows with the list. The measure is the time: it takes
+// some 10 s before its first picture and 1 to 6 s a picture after that, where a bird's page and the
+// picture of its map take a second. Each test hands the measure its own pictures, so the measure's
+// floors (so many pixels compared for each picture, on the sum) hold for the maps of each test together,
+// where they held for the maps of all the birds together: that asks more. A test whose maps are all of
+// small islands could fall under the floor where the whole list would not; of today's maps the five
+// with the fewest pixels pass together.
+//
+// A test loads its first bird from the card's address, and the page then goes on to each next bird
+// (e2e/open-page.ts). The pictures of all the maps were the same, byte for byte, taken either way
+// (7 Dec 2026, at both sizes of the window).
+const MAPS_A_TEST = 5
+for (let first = 0; first < BIRDS.length; first += MAPS_A_TEST) {
+  const birds = BIRDS.slice(first, first + MAPS_A_TEST)
+  const which = birds.length > 1 ? `${birds[0].name} to ${birds.at(-1).name}` : birds[0].name
+  const title = `the map on the site draws the coast and no other line, and leaves no seam between two areas (${which})`
+  test(title, async ({ page, context, baseURL }) => {
+    // 30 s for the first page and for the measure to begin, and 15 s a map. On 7 Dec 2026 a test of five took
+    // 22 to 32 s at the desktop's size and 27 to 36 s at the phone's, on a busy machine; in the workflow the one
+    // test of all the maps took 0.8 to 1.3 times what it took on that machine.
+    test.setTimeout(30_000 + birds.length * 15_000)
+    await visitor(context, baseURL)
+    const { coast, areas } = landsOf()
+    const width = await tallWindow(page)
+    const shots = mkdtempSync(join(tmpdir(), 'bird-side-maps-'))
+    for (const [n, { id, name, slug }] of birds.entries()) {
+      if (n) {
+        await goOnTo(page, id)
+        await expect(side(page).locator(`svg[id="map-${slug}"]`), `${name}: the part is this bird's`).toBeAttached()
+        await expect(side(page).locator('#sources')).toBeAttached()
+      } else await open(page, id)
+      await allArrives(page)
+      const map = side(page).locator('svg.rangemap')
+      await map.scrollIntoViewIfNeeded()
+      const lines = await map.evaluate(svg => {
+        const stroked = (el: Element) => { const style = getComputedStyle(el); return style.stroke !== 'none' && parseFloat(style.strokeWidth) > 0 }
+        const paths = Array.from(svg.querySelectorAll('g.rm-b path'))
+        const areas = paths.filter(path => !path.closest('.coast'))
+        return {
+          coast: paths.filter(path => path.closest('.coast') && stroked(path)).length,
+          paths: paths.length,
+          others: areas.filter(stroked).map(path => path.id),
+          smoothed: areas.filter(path => getComputedStyle(path).shapeRendering !== 'crispedges').map(path => path.id),
+          outlined: [svg, ...Array.from(svg.querySelectorAll('g, use'))].filter(el => {
+            const style = getComputedStyle(el)
+            return style.outlineStyle !== 'none' || style.filter !== 'none' || parseFloat(style.borderTopWidth) > 0 && el !== svg
+          }).length,
+        }
+      })
+      expect(lines.paths, `${name}: the paths of the map`).toBe(coast + areas)
+      expect(lines.coast, `${name}: the coast is drawn with its line`).toBe(coast)
+      expect(lines.others, `${name}: paths that are not the coast and have a stroke`).toEqual([])
+      expect(lines.smoothed, `${name}: fills that are smoothed, so that a seam can show`).toEqual([])
+      expect(lines.outlined, `${name}: a line around a group of the map`).toBe(0)
 
-  // No pixel of another colour than it must have, by the build's own measure.
-  const measured = measure(shots)
-  expect(measured.lines.filter(line => line.wrong).map(line => line.words), 'maps with a pixel of another colour').toEqual([])
-  expect(measured.sum.pictures).toBe(BIRDS.length)
-  expect(measured.sum.along_edges, 'pixels compared along the edges').toBeGreaterThan(300 * BIRDS.length)
-  expect(measured.sum.within, 'pixels compared away from the edges').toBeGreaterThan(20_000 * BIRDS.length)
-  expect(measured.passed, 'the measure passes').toBe(true)
+      await mapPicture(page, shots, `${slug}.${width}`)
+    }
 
-  // The measure sees what the site draws: with the land of one map a shade off its colour, it says so. (A shade
-  // of the land, and no line: a map with a border is drawn nowhere, not for a test either.)
-  rmSync(shots, { recursive: true, force: true })
-  const { slug } = BIRDS.at(-1)
+    // No pixel of another colour than it must have, by the build's own measure.
+    const measured = measure(shots)
+    rmSync(shots, { recursive: true, force: true })
+    expect(measured.lines.filter(line => line.wrong).map(line => line.words), 'maps with a pixel of another colour').toEqual([])
+    expect(measured.sum.pictures, `the pictures the measure read, of ${which}`).toBe(birds.length)
+    expect(measured.sum.along_edges, `pixels compared along the edges, in the maps of ${which} together`)
+      .toBeGreaterThan(300 * birds.length)
+    expect(measured.sum.within, `pixels compared away from the edges, in the maps of ${which} together`)
+      .toBeGreaterThan(20_000 * birds.length)
+    expect(measured.passed, 'the measure passes').toBe(true)
+  })
+}
+
+// The measure sees what the site draws: with the land of one map a shade off its colour, it says so. (A shade
+// of the land, and no line: a map with a border is drawn nowhere, not for a test either.)
+test('the measure of the map’s seams says so when the land of a map is a shade off its colour', async ({ page, context, baseURL }) => {
+  // On 7 Dec 2026 the test took 15 s on a busy machine, of which the measure of the one picture took 11 s.
+  test.setTimeout(60_000)
+  await visitor(context, baseURL)
+  await tallWindow(page)
+  const { id, slug } = BIRDS.at(-1)
+  await open(page, id)
+  await allArrives(page)
   await side(page).locator('svg.rangemap').evaluate((svg: SVGElement) => svg.style.setProperty('--map-land', '#e4e1d4'))
   await twoFrames(page)
+  const shots = mkdtempSync(join(tmpdir(), 'bird-side-maps-'))
   await mapPicture(page, shots, `${slug}.off`)
   const off = measure(shots)
   rmSync(shots, { recursive: true, force: true })
