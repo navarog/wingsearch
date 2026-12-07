@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { COUNTS, LINE, MORE, QUESTION, SAYS } from './count-lines'
-import { test, expect } from './fixtures'
+import { test, expect, openFilters } from './fixtures'
 
 // English inside another language says that it is English, in the parts of the site that say
 // their texts through their component: one view of each, in German. The German file is answered
@@ -12,6 +12,8 @@ import { test, expect } from './fixtures'
 // (The daily puzzle's sentences are held by daily-languages.spec.ts, the plates' older lines by
 // plates.spec.ts.) The part about the bird is the other way round: the whole part says that it
 // is English, and a word of the site's in it that the language has says the site's language.
+// The buttons of the filter rows and the line about a plate's upscaled picture say their names
+// and words through a directive and a method, and are held here with the others.
 
 type Rows = { [text: string]: string | null }
 
@@ -281,4 +283,84 @@ test('in German the part about the bird says that it is English, and a word of t
   // Nothing else in the part says German.
   const inGerman = part.locator('[lang="de"]')
   expect(await inGerman.evaluateAll(all => [...new Set(all.map(element => element.textContent.trim()))])).toEqual(['Verbreitung'])
+})
+
+test('in German the buttons of the filter rows say which of their names are English', async ({ page, context, baseURL }) => {
+  await germanWith(context, {
+    'brown power': 'braune Fähigkeit', 'pink power': null, fish: 'Fisch', seed: null, '{food} excluded': null,
+    'ground nest': null, 'Show all nest types': null, 'beak pointing left': null,
+    '{pack} promo pack': 'Promo-Set {pack}', 'Birds of Canada': null, 'Promo packs': null,
+    'Toggle birds with a specific power color': null,
+  })
+  await german(context, baseURL)
+  await page.goto('./')
+  await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+  await openFilters(page)
+  const panel = page.locator('mat-expansion-panel')
+  const named = (name: string) => panel.locator(`[aria-label="${name}"]`)
+  const one = async (name: string) => {
+    await expect(named(name), name).toHaveCount(1)
+    return named(name)
+  }
+
+  // A name the language has is said in it and carries no mark; one it lacks is English and says so.
+  await own(await one('braune Fähigkeit'), 'a colour the language has')
+  await english(await one('pink power'), 'a colour the language lacks')
+  await own(await one('Fisch'), 'a food the language has')
+  await english(await one('seed'), 'a food the language lacks')
+  await english(await one('ground nest'))
+  await english(await one('beak pointing left'))
+  // A pack's name stands in a sentence the language has: the sentence says nothing, whatever fills it.
+  await own(await one('Promo-Set Birds of Canada'), 'a pack, in a sentence the language has')
+  // A group holds its buttons, so its English name cannot say a language.
+  await own(await one('Toggle birds with a specific power color'), 'a group of buttons')
+  await own(await one('Promo packs'), 'the group of the packs')
+
+  // A food that must not be there: the food is the language's, the sentence round it is English.
+  await (await one('Fisch')).click()
+  await (await one('Fisch')).click()
+  await expect(named('Fisch excluded')).toHaveAttribute('aria-pressed', 'true')
+  await english(named('Fisch excluded'), 'the sentence about an excluded food')
+  // The way back of a row that filters is a button with an icon and no word: its name says its language.
+  await (await one('ground nest')).click()
+  await english(await one('Show all nest types'), 'the way back of the nests\' row')
+})
+
+test.describe('on a screen with two device pixels to a CSS pixel', () => {
+  test.use({ deviceScaleFactor: 2 })
+
+  test('in German the line about an upscaled picture is marked, under the plate and in the list of credits', async ({
+    page, context, baseURL, request,
+  }) => {
+    test.setTimeout(120_000)
+    // No plate of the pack was enlarged by an upscaler. The build's file of credits is answered
+    // with one plate that has a larger picture from its scan said to be upscaled: that word is
+    // all the page knows of an upscaler, and the picture is the plate's own.
+    type Credit = { large?: string, licence?: unknown, edited?: unknown, scene?: unknown }
+    const plates: { [id: string]: Credit } = (await (await request.get('assets/data/plates.json')).json()).plates
+    const PLATE = Number(Object.keys(plates).find(id => plates[id].large === 'scan' && !plates[id].licence))
+    expect(Number.isFinite(PLATE), 'a plate with a larger picture').toBe(true)
+    await context.route('**/assets/data/plates.json', async route => {
+      const response = await route.fetch()
+      const file = await response.json()
+      file.plates[PLATE].large = 'upscaled'
+      await route.fulfill({ response, json: file })
+    })
+    await germanWith(context, { 'Upscaled for Wingsearch': null })
+    await german(context, baseURL, 'plates')
+
+    const dialog = await openCard(page, PLATE)
+    const credit = dialog.locator('app-page-plate figcaption')
+    await expect(credit.getByRole('button')).toBeVisible()
+    await expect(credit.locator('.upscaled')).toHaveText('Upscaled for Wingsearch')
+    await english(credit.locator('.upscaled'), 'under the plate')
+    await own(credit.locator('.ground').first(), 'the ground, which the language has')
+
+    await expect(credit.getByRole('button')).toHaveCount(1)
+    await credit.getByRole('button').click()
+    const row = page.locator('.plate-credits li', { has: page.locator('.upscaled') })
+    await expect(row).toHaveCount(1)
+    await expect(row.locator('.upscaled')).toHaveText('Upscaled for Wingsearch')
+    await english(row.locator('.upscaled'), 'in the plate\'s row of the list')
+  })
 })
