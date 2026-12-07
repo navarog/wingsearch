@@ -2369,8 +2369,9 @@ or the card before this one.
   So an Enter that pressed a cross presses nothing else while it is held: its repeats are cancelled wherever they land, until Enter is let go (`enterPressesOnce()` in `src/app/held-enter.ts`).
   Both crosses hand their keys to it,
   the one in the bar of a card's page and the one in the corner of a bonus card's dialog,
-  and it takes Enter with Shift or another such key held for the Enter it is:
+  and it takes Enter with Shift held for the Enter it is:
   a browser clicks at that too.
+  With Control, Alt or Meta held Enter clicks nothing in Chromium and the card stays; the rule is made for such an Enter all the same, and ends when Enter is let go.
   Without that, an Enter held for a second went from the second of two cards to the list, and over the daily puzzle it left the card and opened it again from the guess's row.
   From a bonus card that was reached from a bird's page it went past the page to the list where the key repeats fast: the dialog keeps the keyboard on its cross while it fades out.
   No other button of the site has the rule.

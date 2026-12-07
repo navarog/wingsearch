@@ -3,12 +3,14 @@
  * corner of a bonus card's dialog. Each hands every keydown on it here.
  *
  * A browser clicks the button or the link that has the keyboard at every repeat of an Enter that is
- * held down, with Shift or another modifier held as well, and such a click says nothing of the key
- * it came from. The first Enter leaves the card. By the time the key repeats, the keyboard is on
- * the cross of the card before, or back on what the card was opened with (a guess's row of the
- * daily puzzle): a repeat would go a step further, or open the card again. So an Enter that pressed
- * a cross presses nothing else while it is held: its repeats are cancelled wherever they land,
- * until Enter is let go. Space clicks once, when it is let go, and is left alone.
+ * held down, with Shift held as well, and such a click says nothing of the key it came from. (With
+ * Control, Alt or Meta held Chromium clicks nothing at Enter, and the card stays; the rule is made
+ * for such an Enter all the same, and ends when Enter is let go.) The first Enter leaves the card.
+ * By the time the key repeats, the keyboard is on the cross of the card before, or back on what the
+ * card was opened with (a guess's row of the daily puzzle): a repeat would go a step further, or
+ * open the card again. So an Enter that pressed a cross presses nothing else while it is held: its
+ * repeats are cancelled wherever they land, until Enter is let go. Space clicks once, when it is
+ * let go, and is left alone.
  */
 export function enterPressesOnce(key: KeyboardEvent, view: Window) {
   if (key.key !== 'Enter')
