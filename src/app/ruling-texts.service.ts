@@ -1,5 +1,5 @@
 import { HttpClient } from '@angular/common/http'
-import { Injectable, Injector, inject, signal, untracked } from '@angular/core'
+import { Injectable, inject, signal, untracked } from '@angular/core'
 import { Store } from '@ngrx/store'
 import { AppState } from './store/app.interfaces'
 
@@ -61,9 +61,7 @@ const rows = (part: unknown): ReadonlyMap<string, TranslatedRuling> =>
  */
 @Injectable({ providedIn: 'root' })
 export class RulingTexts {
-  // Asked for when a file is fetched and not before: a place that draws rulings in a language
-  // without a rulings file needs no HttpClient, and neither does its spec.
-  private readonly injector = inject(Injector)
+  private readonly http = inject(HttpClient)
 
   /** The language whose rulings file the site reads: empty in English and in a language without one. */
   private readonly language = signal('')
@@ -128,7 +126,7 @@ export class RulingTexts {
     if (asked === true || (asked !== undefined && Date.now() - asked < RETRY_AFTER))
       return
     this.asked.set(language, true)
-    this.injector.get(HttpClient).get<RulingsFile>(`assets/data/rulings/${language}.json`).subscribe({
+    this.http.get<RulingsFile>(`assets/data/rulings/${language}.json`).subscribe({
       next: file => {
         this.asked.delete(language)
         this.files.update(files => new Map(files).set(language, { rulings: rows(file?.rulings), headings: rows(file?.headings) }))

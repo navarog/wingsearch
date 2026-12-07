@@ -28,10 +28,12 @@ const corpus: RulingCard[] = rulingCorpus(initialState.birdCards, initialState.b
 const [first, second, third] = corpus.filter(ruling => ruling.name && !ruling.name.includes(' / '))
 const translated = (texts: { [english: string]: string }) =>
   Object.fromEntries(Object.entries(texts).map(([english, t]) => [english, { t, m: true as const }]))
-const file: RulingsFile = {
+// Made when a spec asks for it: a card data without such rulings is then said by the first spec,
+// and not by a file of specs that cannot be read.
+const rulingsFile = (): RulingsFile => ({
   rulings: translated({ [first.text]: 'Zzz: das erste', [second.text]: 'Zzz: das zweite' }),
   headings: translated({ [first.name]: 'Zzz Kopf eins', [second.name]: 'Zzz Kopf zwei' }),
-}
+})
 
 describe('RulingTexts', () => {
   let store: MockStore
@@ -53,7 +55,7 @@ describe('RulingTexts', () => {
 
   it('has rulings to translate in the card data', () => {
     expect([first, second, third].every(ruling => ruling?.text && ruling.name)).toBe(true)
-    expect(new Set([first.text, second.text, third.text]).size).toBe(3)
+    expect(new Set([first, second, third].map(ruling => ruling?.text)).size).toBe(3)
   })
 
   it('asks for nothing in English, and says every ruling in English', () => {
@@ -66,14 +68,14 @@ describe('RulingTexts', () => {
     http.expectNone(() => true)
   })
 
-  it('asks for nothing in a language that has no rulings file, and needs no HttpClient there', () => {
-    TestBed.configureTestingModule({ providers: [provideMockStore({ initialState: site('de') })] })
-    texts = TestBed.inject(RulingTexts)
+  it('asks for nothing in a language that has no rulings file', () => {
+    start(site('de'))
 
     expect(texts.text(first.text)).toBe(first.text)
     expect(texts.inEnglish(first.text)).toBe(true)
     expect(texts.heading(first.name)).toBe(first.name)
-    // No request can have been made: there is nothing here to make one with.
+    expect(texts.headingInEnglish(first.name)).toBe(true)
+    http.expectNone(() => true)
   })
 
   it('asks for the language\'s rulings file when a ruling is first asked for, and not before', () => {
@@ -92,7 +94,7 @@ describe('RulingTexts', () => {
     texts.inEnglish(third.text)
     http.expectNone(() => true)
 
-    request.flush(file)
+    request.flush(rulingsFile())
     expect(texts.text(first.text)).toBe('Zzz: das erste')
     expect(texts.inEnglish(first.text)).toBe(false)
     expect(texts.heading(second.name)).toBe('Zzz Kopf zwei')
@@ -108,7 +110,7 @@ describe('RulingTexts', () => {
   it('finds a ruling by its English text as it is: a changed text has no translation', () => {
     start(site('zz', true))
     texts.text(first.text)
-    http.expectOne(FILE('zz')).flush(file)
+    http.expectOne(FILE('zz')).flush(rulingsFile())
 
     expect(texts.text(`${first.text} And one sentence more.`)).toBe(`${first.text} And one sentence more.`)
     expect(texts.inEnglish(`${first.text} And one sentence more.`)).toBe(true)
@@ -117,7 +119,7 @@ describe('RulingTexts', () => {
   it('translates a heading the list joined from two when it has both, and leaves it English otherwise', () => {
     start(site('zz', true))
     texts.heading(first.name)
-    http.expectOne(FILE('zz')).flush(file)
+    http.expectOne(FILE('zz')).flush(rulingsFile())
 
     expect(texts.heading(`${first.name} / ${second.name}`)).toBe('Zzz Kopf eins / Zzz Kopf zwei')
     expect(texts.headingInEnglish(`${first.name} / ${second.name}`)).toBe(false)
@@ -143,7 +145,7 @@ describe('RulingTexts', () => {
 
       jasmine.clock().tick(1)
       expect(texts.text(second.text)).toBe(second.text)
-      http.expectOne(FILE('zz')).flush(file)
+      http.expectOne(FILE('zz')).flush(rulingsFile())
       expect(texts.text(second.text)).toBe('Zzz: das zweite')
     } finally {
       jasmine.clock().uninstall()
@@ -153,7 +155,7 @@ describe('RulingTexts', () => {
   it('follows the language: English again, another language\'s own file, and a file it has is not asked for twice', () => {
     start(site('zz', true))
     texts.text(first.text)
-    http.expectOne(FILE('zz')).flush(file)
+    http.expectOne(FILE('zz')).flush(rulingsFile())
     expect(texts.text(first.text)).toBe('Zzz: das erste')
 
     store.setState(site('en'))
@@ -202,13 +204,29 @@ describe('RulingTexts', () => {
   })
 
   it('takes a file that is not a rulings file as one without translations', () => {
-    start(site('zz', true))
-    texts.text(first.text)
-    http.expectOne(FILE('zz')).flush(['not', 'a', 'rulings', 'file'])
+    // What a reader of the file throws is handed on in a later task, which the clock makes this spec's own.
+    jasmine.clock().install()
+    try {
+      start(site('en'))
+      const answers: [string, unknown][] = [['za', ['not', 'a', 'rulings', 'file']], ['zb', 'nothing'], ['zc', null],
+        ['zd', { rulings: 'none', headings: 7 }], ['ze', { rulings: { [first.text]: 'Zzz' }, headings: { [first.name]: { t: 7 } } }]]
+      for (const [language, answer] of answers) {
+        store.setState(site(language, true))
+        texts.text(first.text)
+        http.expectOne(FILE(language)).flush(answer as object)
+        jasmine.clock().tick(1)
 
-    expect(texts.text(first.text)).toBe(first.text)
-    expect(texts.heading(first.name)).toBe(first.name)
-    http.expectNone(() => true)
+        expect(texts.text(first.text)).withContext(language).toBe(first.text)
+        expect(texts.inEnglish(first.text)).withContext(language).toBe(true)
+        expect(texts.heading(first.name)).withContext(language).toBe(first.name)
+        // The file has arrived, such as it is: it is not asked for again.
+        jasmine.clock().tick(RETRY_AFTER)
+        texts.text(second.text)
+        http.expectNone(() => true)
+      }
+    } finally {
+      jasmine.clock().uninstall()
+    }
   })
 
   // The list's panel of a ruling, which is OnPush like every component: drawn before the file is
@@ -235,7 +253,7 @@ describe('RulingTexts', () => {
       expect(marked(text())).toBe(true)
       expect(marked(heading())).toBe(true)
 
-      request.flush(file)
+      request.flush(rulingsFile())
       fixture.detectChanges()
       expect(text().textContent).toBe('Zzz: das erste')
       expect(unmarked(text())).toBe(true)
@@ -247,7 +265,7 @@ describe('RulingTexts', () => {
     it('marks a ruling the file has no translation of as English, and its heading', () => {
       const { fixture, heading, text } = panel(site('zz', true), third)
       fixture.detectChanges()
-      http.expectOne(FILE('zz')).flush(file)
+      http.expectOne(FILE('zz')).flush(rulingsFile())
       fixture.detectChanges()
 
       expect(text().innerHTML).not.toContain('Zzz')
