@@ -277,6 +277,19 @@ three boxes), and `test/bird-art-form.test.mjs` fails when one side changes with
 `issue-form.mjs` is that test's reader of the form: the repository has no YAML library, so the
 form is written in a small part of YAML and the reader refuses the rest.
 
+## [card-page/](card-page/) — the words of a card's page
+
+`strings.py` is the one change a card's page makes to the translation workbooks, as a script that
+can be run again on a newer `master`: it adds the row `Loading…` (the line of the sign a page shows
+while it waits for its pictures and fonts) to the `Other` sheet of `i18n/template.xlsx`, takes the
+row `Back to {name}` out of the template and of every language's workbook (the bar of a card's
+page has one control, its cross, and nothing reads that row any more), has
+`transform/sync-i18n-sheets.py` copy the new row into every workbook and regenerates the language
+JSON. It is the one script here that takes a row out: the others only add, and the sync never
+removes, so a row the site no longer shows would otherwise be asked of every translator for good.
+It stops at a row somebody has translated. `--check` writes nothing.
+`test/card-page.test.mjs` fails while the page's words lack a row or the row that went is back.
+
 ## [fan-art/](fan-art/) — the words of a bird's "Fan art" part
 
 `add-strings.py` puts the strings of the "Fan art" part of a bird's page into the `Other` sheet

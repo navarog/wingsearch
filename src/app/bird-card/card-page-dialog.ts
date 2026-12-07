@@ -1,16 +1,20 @@
-import { MatDialogConfig } from '@angular/material/dialog'
+import { hasModifierKey } from '@angular/cdk/keycodes'
+import { MatDialogConfig, MatDialogRef } from '@angular/material/dialog'
+import { Observable, merge } from 'rxjs'
+import { filter, tap } from 'rxjs/operators'
 import { BirdCard } from '../store/app.interfaces'
 
 /** What the page of a bird's or a hummingbird's card is opened with. */
 export interface CardPageData {
   card: BirdCard
-  /** Whether the card was opened from a rules question, which is where the bar's way back then leads. */
-  fromQuestion?: boolean
   /**
-   * For a card that was opened from a place with a name of its own (the daily puzzle): what the
-   * bar's way back reads, in the language in use. The way back then closes the page as Close does.
+   * How the page is left when the visitor asks to, by the cross of its bar or by a click beside the
+   * sheet, for a page that is not open by the address of its card: the daily puzzle's, which is
+   * open by a mark on the history entry. It is handed the press. Without it the page is a card of
+   * the list's, and is left as `WayBackService` leaves one. Either way the page does not close
+   * itself: leaving is a step back in the history, and the entry that step ends at closes it.
    */
-  wayBack?: () => string
+  leave?: (by?: Event) => void
 }
 
 /**
@@ -30,6 +34,17 @@ export const cardPageDialog = (id: string, data: CardPageData): MatDialogConfig<
   autoFocus: 'dialog',
   ariaLabelledBy: 'bird-dialog-title',
 })
+
+/**
+ * What a visitor asks to leave a card with that its dialog would act on by itself: Escape, and a
+ * click on the backdrop. A card's dialog is opened with `disableClose`, so that it closes in one
+ * way only, when the history entry it is open by is left; these are handed on to whatever makes
+ * that step (`WayBackService` for a card of the list's, the daily puzzle for a card over it).
+ */
+export function wishesToLeave(card: MatDialogRef<unknown>): Observable<Event> {
+  const escape = card.keydownEvents().pipe(filter(event => event.key === 'Escape' && !hasModifierKey(event)))
+  return merge<Event[]>(card.backdropClick(), escape).pipe(tap(event => event.preventDefault()))
+}
 
 /**
  * Holds what is behind a card's page at the width it has. While a page is open the window's

@@ -1,131 +1,181 @@
 import { TestBed, ComponentFixture } from '@angular/core/testing'
-import { NO_ERRORS_SCHEMA, signal } from '@angular/core'
-import { MatDialogModule, MatDialogRef } from '@angular/material/dialog'
+import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
-import { BACK_TO_THE_QUESTION, CardPageBarComponent, TO_THE_LIST } from './card-page-bar.component'
+import { CardPageBarComponent } from './card-page-bar.component'
 import { TranslatePipe } from '../../translate.pipe'
 
-// The bar of a card's page: the way back, the card's name, Close. The way back says where it leads,
-// and what it closes the page with is what takes the visitor there: `DisplayComponent` goes to the
-// list when it hears TO_THE_LIST, and to where the card was opened from when it hears anything else
-// (display.component.spec.ts holds that half).
+// The bar of a card's page: the card's name, and one control, the cross. The cross closes nothing
+// itself: the bar tells the page that it was pressed, and the page leaves the card
+// (bird-card-detail.component.spec.ts; where that leads is way-back.service.spec.ts).
 describe('CardPageBarComponent', () => {
   let fixture: ComponentFixture<CardPageBarComponent>
   let store: MockStore
-  let closed: jasmine.Spy
+  let left: MouseEvent[]
 
   const app = (translatedContent = {}) => ({ app: { translatedContent, language: 'en' } })
-  const bar = (fromQuestion: boolean, wayBackWords?: () => string): HTMLElement => {
+  const bar = (named = false): HTMLElement => {
     fixture = TestBed.createComponent(CardPageBarComponent)
     fixture.componentRef.setInput('name', 'Bronzed Cowbird')
-    fixture.componentRef.setInput('fromQuestion', fromQuestion)
-    if (wayBackWords)
-      fixture.componentRef.setInput('wayBack', wayBackWords)
+    fixture.componentRef.setInput('named', named)
+    left = []
+    fixture.componentInstance.left.subscribe(press => left.push(press))
     fixture.detectChanges()
     return fixture.nativeElement
   }
-  const wayBack = (el: HTMLElement) => el.querySelector<HTMLButtonElement>('button.back')
-  const close = (el: HTMLElement) => el.querySelector<HTMLButtonElement>('button.close')
-  // The words a screen reader says for the way back: the arrow before them is hidden from it.
-  const said = (button: HTMLElement) => Array.from(button.childNodes)
-    .filter(node => !(node instanceof HTMLElement && node.getAttribute('aria-hidden') === 'true'))
-    .map(node => node.textContent).join('').trim()
-  /** What the page was closed with by the last press. */
-  const closedWith = () => closed.calls.mostRecent().args[0]
+  const cross = (el: HTMLElement) => el.querySelector<HTMLButtonElement>('button.close')
 
   beforeEach(() => {
-    closed = jasmine.createSpy('close')
     TestBed.configureTestingModule({
-      imports: [MatDialogModule],
       declarations: [CardPageBarComponent],
-      providers: [
-        provideMockStore({ initialState: app() }),
-        { provide: MatDialogRef, useValue: { close: closed } },
-        TranslatePipe,
-      ],
-      // The close button's icon is left undrawn.
+      providers: [provideMockStore({ initialState: app() }), TranslatePipe],
+      // Material's button is left undrawn: the cross is the page's own text.
       schemas: [NO_ERRORS_SCHEMA],
     })
     store = TestBed.inject(MockStore)
   })
 
-  it('reads "All cards" and closes the page with the word for the list', () => {
-    const el = bar(false)
+  it('has one control, the cross, after the card\'s name', () => {
+    const el = bar()
 
-    expect(el.querySelectorAll('button.back').length).toBe(1)
-    expect(said(wayBack(el))).toBe('All cards')
-    wayBack(el).click()
-    expect(closed).toHaveBeenCalledTimes(1)
-    expect(closedWith()).toBe(TO_THE_LIST)
-  })
-
-  it('reads "Back to the question" on a card opened from a rules question, and closes the page as Close does', () => {
-    const el = bar(true)
-
-    expect(el.querySelectorAll('button.back').length).toBe(1)
-    expect(said(wayBack(el))).toBe('Back to the question')
+    expect(el.querySelectorAll('button, a, [role="button"], [tabindex]').length).toBe(1)
+    expect(Array.from(el.children).map(child => child.className)).toEqual(['bar-name', 'close'])
+    expect(el.querySelector('.bar-name').textContent).toBe('Bronzed Cowbird')
+    expect(cross(el).type).toBe('button')
+    // Nothing of the ways back the bar used to have, each with its own words.
+    expect(el.querySelector('.back')).toBeNull()
     expect(el.textContent).not.toContain('All cards')
-    wayBack(el).click()
-    expect(closed).toHaveBeenCalledTimes(1)
-    const how = closedWith()
-    expect(how).not.toBe(TO_THE_LIST)
-
-    close(el).click()
-    expect(closed).toHaveBeenCalledTimes(2)
-    expect(closedWith()).toBe(how)
+    expect(el.textContent).not.toContain('Back to')
   })
 
-  // A card opened from the daily puzzle is handed the words of its way back, which name the puzzle.
-  it('reads the words it is handed, in the language they are in at the time, and closes the page as Close does', () => {
-    const words = signal('Back to Birdle')
-    const el = bar(false, () => words())
+  // A character of whatever font the device has, and not the name of an icon for the icon font to
+  // turn into one: the icon font is a file, and while it is on its way an icon is a gap.
+  it('draws the cross as a character, hidden from a screen reader, which is told "Close"', () => {
+    const el = bar()
+    const button = cross(el)
 
-    expect(el.querySelectorAll('button.back').length).toBe(1)
-    expect(said(wayBack(el))).toBe('Back to Birdle')
-    expect(el.textContent).not.toContain('All cards')
-    // The language file arrives after the bar is drawn.
-    words.set('Zurück zu Birdle')
-    fixture.detectChanges()
-    expect(said(wayBack(el))).toBe('Zurück zu Birdle')
-
-    wayBack(el).click()
-    expect(closed).toHaveBeenCalledTimes(1)
-    const how = closedWith()
-    expect(how).not.toBe(TO_THE_LIST)
-    close(el).click()
-    expect(closedWith()).toBe(how)
-    // The handed words win over the question's: the card was opened from one place.
-    expect(said(wayBack(bar(true, () => 'Back to Birdle')))).toBe('Back to Birdle')
+    expect(button.textContent.trim()).toBe('×')
+    expect(button.querySelector('mat-icon')).toBeNull()
+    expect(el.querySelector('.material-icons')).toBeNull()
+    expect(button.querySelector('.cross').getAttribute('aria-hidden')).toBe('true')
+    expect(button.getAttribute('aria-label')).toBe('Close')
   })
 
-  it('is the same button either way: the arrow, then the words, first in the bar', () => {
-    for (const [fromQuestion, handed] of [[false], [true], [false, () => 'Back to Birdle']] as [boolean, (() => string)?][]) {
-      const el = bar(fromQuestion, handed)
-      const button = wayBack(el)
+  // With the press itself, by which the second press of a double press is told from a press of its own
+  // (way-back.service.spec.ts).
+  it('tells the page when the cross is pressed, and with which press', () => {
+    const el = bar()
 
-      expect(el.firstElementChild).toBe(button)
-      expect(button.type).toBe('button')
-      expect(button.className).toBe('back')
-      expect(button.firstElementChild.textContent).toBe('‹')
-      expect(button.firstElementChild.getAttribute('aria-hidden')).toBe('true')
-      expect(el.querySelector('.bar-name').textContent).toBe('Bronzed Cowbird')
-      expect(close(el).getAttribute('aria-label')).toBe('Close')
+    cross(el).click()
+    expect(left.length).toBe(1)
+    expect(left[0]).toBeInstanceOf(MouseEvent)
+    const second = new MouseEvent('click', { detail: 2, bubbles: true })
+    cross(el).dispatchEvent(second)
+    expect(left).toEqual([left[0], second])
+  })
+
+  // A browser makes a click of every keydown of Enter that is not cancelled, on whatever button or
+  // link has the keyboard, the repeats of a held key among them and with Shift held as well, and
+  // the click does not say which it came from. Whether a key was cancelled is what the browser goes
+  // by. The rule is `enterPressesOnce()`, which the bar hands every key on its cross.
+  describe('Enter that is held', () => {
+    const key = (on: EventTarget, name: string, repeat = false, held: KeyboardEventInit = {}) => {
+      const event = new KeyboardEvent('keydown', { key: name, repeat, bubbles: true, cancelable: true, ...held })
+      on.dispatchEvent(event)
+      return event.defaultPrevented
     }
+    const letGo = (name: string) => document.body.dispatchEvent(new KeyboardEvent('keyup', { key: name, bubbles: true }))
+    // What the keyboard is on when the repeats come and the card is gone: the button it was opened with.
+    let opener: HTMLButtonElement
+
+    beforeEach(() => {
+      opener = document.createElement('button')
+      document.body.appendChild(opener)
+    })
+    afterEach(() => {
+      letGo('Enter')
+      opener.remove()
+    })
+
+    it('lets the first Enter press the cross and no repeat of it', () => {
+      const el = bar()
+
+      expect(key(cross(el), 'Enter')).toBe(false)
+      expect(key(cross(el), 'Enter', true)).toBe(true)
+      expect(key(cross(el), 'Enter', true)).toBe(true)
+    })
+
+    it('lets no repeat of an Enter that pressed the cross press what has the keyboard next, until Enter is let go', () => {
+      const el = bar()
+
+      key(cross(el), 'Enter')
+      // The card is left, and its bar with it.
+      fixture.destroy()
+      expect(key(opener, 'Enter', true)).toBe(true)
+      expect(key(opener, 'Enter', true)).toBe(true)
+      letGo('Enter')
+      expect(key(opener, 'Enter', true)).toBe(false)
+      expect(key(opener, 'Enter')).toBe(false)
+    })
+
+    // `keydown.enter` in a template hears the bare key only, and a browser clicks at Shift+Enter too.
+    for (const [name, held] of [['Shift', { shiftKey: true }], ['Control', { ctrlKey: true }], ['Alt', { altKey: true }],
+      ['Meta', { metaKey: true }]] as [string, KeyboardEventInit][]) {
+      it(`takes an Enter with ${name} held for the Enter it is, also once ${name} is let go before it`, () => {
+        const el = bar()
+
+        expect(key(cross(el), 'Enter', false, held)).toBe(false)
+        expect(key(cross(el), 'Enter', true, held)).toBe(true)
+        fixture.destroy()
+        expect(key(opener, 'Enter', true, held)).toBe(true)
+        // The other key is let go first: Enter is still down, and still repeats.
+        letGo(name)
+        expect(key(opener, 'Enter', true)).toBe(true)
+        letGo('Enter')
+        expect(key(opener, 'Enter', true)).toBe(false)
+      })
+    }
+
+    // A key that is let go while another window has the keyboard is not heard of.
+    it('is over at the next press of Enter, whether or not the page heard the key let go', () => {
+      const el = bar()
+
+      key(cross(el), 'Enter')
+      fixture.destroy()
+      expect(key(opener, 'Enter', true)).toBe(true)
+      expect(key(opener, 'Enter')).toBe(false)
+      expect(key(opener, 'Enter', true)).toBe(false)
+    })
+
+    it('leaves alone an Enter that was pressed elsewhere, and Space and Escape on the cross', () => {
+      const el = bar()
+
+      expect(key(opener, 'Enter')).toBe(false)
+      expect(key(opener, 'Enter', true)).toBe(false)
+      letGo('Enter')
+      expect(key(cross(el), ' ')).toBe(false)
+      expect(key(cross(el), ' ', true)).toBe(false)
+      expect(key(opener, ' ', true)).toBe(false)
+      expect(key(cross(el), 'Escape', true)).toBe(false)
+      expect(left).toEqual([])
+    })
   })
 
-  // "All cards" is a row of the Other sheet. The words for the question are English in every
-  // language, like the page they lead to, and are not handed to the translation at all.
-  it('takes "All cards" from the Other sheet, and leaves the words for the question in English', () => {
-    const translated = {
-      'All cards': { Translated: 'Alle Karten' },
-      [BACK_TO_THE_QUESTION]: { Translated: 'Zurück zur Frage' },
-    }
-    const list = bar(false)
-    store.setState(app(translated))
-    fixture.detectChanges()
-    expect(said(wayBack(list))).toBe('Alle Karten')
+  it('shows the card\'s name only when it is told to, and keeps it from a screen reader, which has the page\'s heading', () => {
+    const hidden = bar(false).querySelector('.bar-name')
+    expect(hidden.classList.contains('shown')).toBe(false)
+    expect(hidden.getAttribute('aria-hidden')).toBe('true')
 
-    const question = bar(true)
-    expect(said(wayBack(question))).toBe('Back to the question')
+    expect(bar(true).querySelector('.bar-name').classList.contains('shown')).toBe(true)
+  })
+
+  // "Close" is a row of the Other sheet. The pipe is pure, so the name is read through the
+  // component, which follows the language file when it arrives after the bar is drawn.
+  it('takes the cross\'s name from the Other sheet, also when the language arrives after the bar is drawn', () => {
+    const el = bar()
+    expect(cross(el).getAttribute('aria-label')).toBe('Close')
+
+    store.setState(app({ Close: { Translated: 'Schließen' } }))
+    fixture.detectChanges()
+    expect(cross(el).getAttribute('aria-label')).toBe('Schließen')
   })
 })

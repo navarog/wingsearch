@@ -1,14 +1,14 @@
 <!-- The page of a bird or a hummingbird card. The whole of it scrolls: the bar stays at the top, and around
-     the sheet the site's background shows, where a click goes back to the list. -->
+     the sheet the site's background shows, where a click leaves the card. -->
 @let plate = plate$ | async;
-<!-- `arriving`: what the sheet holds, and the bar's way back, are laid out at once and shown when the
-     card's symbols and the page's fonts are here, so that the page is seen once, as it will stay
-     (`holdUntilWhole()` in the component). -->
+<!-- `arriving`: what the sheet holds is laid out at once and shown when the card's symbols and the
+     page's fonts are here, so that the page is seen once, as it will stay (`holdUntilWhole()` in the
+     component). The bar is not held back: its cross is there with it. -->
 <div #content matDialogContent class="detail-container card-page" [class.phone]="phone" [class.with-plate]="!!plate"
   [class.arriving]="arriving()" (mousedown)="onPress($event)" (mouseup)="onRelease($event)" (click)="onClick($event)">
   <!-- The name is in the bar only while the page's own heading is out of view. -->
   <app-card-page-bar class="page-bar" [name]="data.card['Common name']" [named]="nameInBar()"
-    [fromQuestion]="!!data.fromQuestion" [wayBack]="data.wayBack"></app-card-page-bar>
+    (left)="leave($event)"></app-card-page-bar>
 
   <article class="sheet" [class.hummingbird]="hummingbird" [attr.aria-busy]="arriving() ? 'true' : null">
     <!-- The card as the app draws it. What stands under the picture is a line each, inside the card's
@@ -113,6 +113,12 @@
     }
   </article>
 </div>
+
+<!-- While the sheet is held back: what it says once it has been empty for half a second. It lies over
+     the page and takes no room, and goes when the page is shown. -->
+@if (arriving()) {
+  <app-card-page-sign [name]="data.card['Common name']"></app-card-page-sign>
+}
 
 <ng-template #related>
   <div class="rules" [class.alone]="data.card.additionalRulings.length === 1"

@@ -12,10 +12,11 @@ import { take } from 'rxjs/operators'
 import ExtraAssets from '../../assets/data/extra-assets.json'
 import { AnalyticsService } from '../analytics.service'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
-import { cardPageDialog, holdWidthBehind, releaseWidthBehind } from '../bird-card/card-page-dialog'
+import { cardPageDialog, holdWidthBehind, releaseWidthBehind, wishesToLeave } from '../bird-card/card-page-dialog'
 import { CountService } from '../count.service'
 import { AppState, BirdCard } from '../store/app.interfaces'
 import { birdCards as englishBirds } from '../store/card-data'
+import { NOWHERE_AFTER, ownWish } from '../way-back.service'
 import { CLUES, GUESS_LIMIT, allMatch, valuesOf } from './daily-clues'
 import { HINT_AFTER, answerOf, gameOf, guessable, wasSent, withGiveUp, withGuess, withHint, withSent } from './daily-game'
 import { DailyHelpComponent } from './daily-help.component'
@@ -60,6 +61,10 @@ interface OpenCard {
   fromReveal: boolean
   page: MatDialogRef<BirdCardDetailComponent>
   pin: BlockScrollStrategy
+  /** The visitor has asked to leave the card, and the browser has not made the step back yet. */
+  asked: boolean
+  /** What ends the wait for a step back that never comes. */
+  nowhere: ReturnType<typeof setTimeout> | null
 }
 
 /**
@@ -85,12 +90,13 @@ interface OpenCard {
  *
  * **A bird's card** opens over the puzzle from the button of a guess's row and, once the game is
  * over, from the day's bird's card in the reveal: the page the list opens for a card
- * (`cardPageDialog`), with a way back that names the puzzle. The address stays
+ * (`cardPageDialog`), with a way out of its own. The address stays
  * `/birdle`. Opening adds one entry to the history, told apart by a mark in its state
  * (`CARD_MARK`), so Back closes the card, Forward opens it again, and a page loaded again on that
- * entry shows the puzzle with the card open: the browser keeps an entry's state. Close, Escape
- * and the way back in the card's bar go Back, so they end where Back ends. Nothing is sent for
- * it, and nothing of it is in the address for another script to read.
+ * entry shows the puzzle with the card open: the browser keeps an entry's state. The cross in the
+ * card's bar, Escape and a click beside the sheet are that same step Back (`leaveCard`) and close
+ * nothing themselves, so they cannot end anywhere but where Back ends: at the puzzle as it was.
+ * Nothing is sent for it, and nothing of it is in the address for another script to read.
  */
 @Component({
   selector: 'app-daily-page',
@@ -314,6 +320,11 @@ export class DailyPageComponent {
     const id = cardIn(state)
     const bird = id === null ? undefined : this.shown(id)
     const fromReveal = !!(state as Record<string, unknown> | null)?.[FROM_REVEAL]
+    // The browser has moved: a step back that the visitor asked for has been made.
+    if (this.card) {
+      clearTimeout(this.card.nowhere)
+      this.card.asked = false
+    }
     if (!bird) {
       this.card?.page.close()
       return false
@@ -340,11 +351,16 @@ export class DailyPageComponent {
     const pin = createBlockScrollStrategy(this.injector)
     holdWidthBehind(this.document)
     const page = this.dialog.open(BirdCardDetailComponent, {
-      ...cardPageDialog(CARD_DIALOG, { card: bird, wayBack: () => this.w(WORDS.backTo, { name: DAILY_NAME }) }),
+      // No address names this card for the page to leave by, so the page is handed its way out, and
+      // the dialog does not close itself: the cross, a click beside the sheet and Escape each ask
+      // to leave (`leaveCard`), as on a card of the list's.
+      ...cardPageDialog(CARD_DIALOG, { card: bird, leave: by => this.leaveCard(by) }),
+      disableClose: true,
       // The dialog's usual way of holding the page behind it, made here so that `leave` can end it at once.
       scrollStrategy: pin,
     })
-    const card = this.card = { id: bird.id, fromReveal, page, pin }
+    wishesToLeave(page).subscribe(by => this.leaveCard(by))
+    const card: OpenCard = this.card = { id: bird.id, fromReveal, page, pin, asked: false, nowhere: null }
     // The page behind an open card is pinned and reads as scrolled to the top. Left to restore
     // that, Forward to this entry would put the puzzle at its top before the card opens.
     const history = this.document.defaultView.history
@@ -354,20 +370,49 @@ export class DailyPageComponent {
   }
 
   /**
-   * The card has closed. By the visitor (Close, Escape, the way back in its bar, a click beside
-   * the sheet), the browser is still on the card's entry, and leaves it the way Back does. By Back,
-   * it already has. Either way the keyboard returns to what opened the card: the button of the
-   * bird's row, or the card in the reveal.
+   * The visitor asks to leave the open card: by the cross in its bar, by Escape, by a click beside
+   * the sheet. That is the browser's own step back, the step Back is: the entry before the card's
+   * is the puzzle's, and the card closes when the browser has arrived there (`followEntry`). So
+   * the three and Back end at the same place in the same way, with the puzzle where the browser
+   * and the page put it, and no entry is added.
+   *
+   * A press or a key that is no wish of its own (the second press of a double press, an Escape that
+   * is held) is not counted, and neither is a wish made again before the step is made: a second step
+   * would leave the puzzle. A tab whose history begins at the card's entry has nothing to step back
+   * to, and a step that is not heard of within `NOWHERE_AFTER` had nothing either (a browser keeps
+   * a limited number of entries, and a visitor can clear them): the card then closes where it
+   * stands, and `cardClosed` takes the mark off its entry.
+   */
+  private leaveCard(by?: Event) {
+    const card = this.card
+    if (!card || card.asked || !ownWish(by))
+      return
+    card.asked = true
+    if (cardIn(this.location.getState()) === card.id && this.document.defaultView.history.length > 1) {
+      card.nowhere = setTimeout(() => card.page.close(), NOWHERE_AFTER)
+      this.location.back()
+    } else
+      card.page.close()
+  }
+
+  /**
+   * The card has closed: the browser has left its entry, by Back or by the step back the visitor's
+   * wish made, and `followEntry` closed it. The keyboard returns to what opened the card: the
+   * button of the bird's row, or the card in the reveal.
+   *
+   * A card that closed with the browser still on its entry had nothing behind it to step back to
+   * (`leaveCard`), and the mark is taken off the entry. Closed in any other way than by a wish to
+   * leave, it leaves its entry the way Back does.
    */
   private cardClosed(card: OpenCard) {
+    clearTimeout(card.nowhere)
     if (this.card === card)
       this.card = null
     if (this.gone)
       return
     releaseWidthBehind(this.document)
     if (cardIn(this.location.getState()) === card.id) {
-      // A tab whose history begins at this entry has nothing to go back to: the mark is taken off.
-      if (this.document.defaultView.history.length > 1)
+      if (!card.asked && this.document.defaultView.history.length > 1)
         this.location.back()
       else
         this.location.replaceState(this.location.path(true))

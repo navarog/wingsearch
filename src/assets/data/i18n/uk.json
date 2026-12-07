@@ -4805,9 +4805,6 @@
     "Open the card of {bird}": {
       "Translated": null
     },
-    "Back to {name}": {
-      "Translated": null
-    },
     "The bird": {
       "Translated": null
     },
@@ -5229,6 +5226,9 @@
       "Translated": "\u041a\u043d\u0438\u0436\u043a\u0430 \u043d\u0430\u0437\u0438\u0432\u0430\u0454 \u0446\u044c\u043e\u0433\u043e \u043f\u0442\u0430\u0445\u0430 {name}; \u0446\u044e \u043d\u0430\u0437\u0432\u0443 \u0441\u043f\u0435\u0440\u0448\u0443 \u0431\u0443\u043b\u043e \u0434\u0430\u043d\u043e \u0456\u043d\u0448\u043e\u043c\u0443 \u043f\u0442\u0430\u0445\u043e\u0432\u0456."
     },
     "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
+      "Translated": null
+    },
+    "Loading\u2026": {
       "Translated": null
     }
   },

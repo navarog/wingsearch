@@ -5919,9 +5919,6 @@
     "Open the card of {bird}": {
       "Translated": null
     },
-    "Back to {name}": {
-      "Translated": null
-    },
     "The bird": {
       "Translated": null
     },
@@ -6343,6 +6340,9 @@
       "Translated": "Le livre nomme cet oiseau {name}, un nom qui fut d'abord donn\u00e9 \u00e0 un autre oiseau."
     },
     "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
+      "Translated": null
+    },
+    "Loading\u2026": {
       "Translated": null
     }
   },

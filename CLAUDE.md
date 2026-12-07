@@ -104,6 +104,18 @@ a screen that changes,
 the page on its way to paper,
 a larger picture that does not arrive,
 and the line "Upscaled for Wingsearch" under the plate and in the list of credits.
+`src/app/way-back.service.spec.ts` holds where a card leads when the visitor leaves it (see "Leaving a card"):
+a step back for a card that was opened on the site,
+the list in the card's place for a card the visit started on,
+one step for a wish that is made twice,
+and the list when the step back is not heard of.
+`src/app/display/display.component.spec.ts` holds that no kind of card closes itself and that Escape and a click on the backdrop ask to leave it,
+`src/app/bird-card/card-page-bar/card-page-bar.component.spec.ts` holds the bar of a card's page to its one control and to an Enter that is held on it,
+with Shift or another such key or without,
+pressing the cross once and nothing after it,
+and `src/app/bird-card/card-page-sign/card-page-sign.component.spec.ts` holds the sign of a page that waits:
+its half second by the stylesheet's clock,
+and its line told to a screen reader once.
 `search.component.spec.ts` also renders the real search template,
 to cover the toggle's keyboard handling and the rows of filter buttons,
 and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does (see "The rows of filter buttons").
@@ -145,6 +157,7 @@ what is written and read,
 and when (see "View in the address").
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
+the mark that says an entry was written by the site,
 and Back,
 Forward and a page shown again ending at the site.
 `src/app/store/ruling-finder.spec.ts` holds the rules question search to its fixture,
@@ -712,10 +725,50 @@ that nothing moves while the page loads (also at the widths where the card is na
 that a page that is shown stays shown when the visitor's language arrives after it,
 that the species links are one line at every width,
 when the bar names the card,
-the keyboard,
-the ways back to the list,
-the way back to the question from a card that was opened from one,
+the bar's one cross at four widths (its size, its place, the device's font),
+the keyboard (the first Tab is the cross; Enter, Space and Escape leave the card for its tile),
+that with the cookie question unanswered the cross takes a press at its middle and just inside each end at 1280,
+1000 and 390px,
 and that a visitor who has not chosen the historical plates gets no plate on the page and that none is asked for.
+`e2e/way-back.spec.ts` holds where a card leads when it is left (see "Leaving a card"):
+it opens a card from the list,
+from a rules question,
+over the daily puzzle (from a guess's row and from the reveal's card),
+from a ruling's link in a card over the puzzle,
+from another card's page,
+from a bonus card's dialog,
+by its own address and in a new tab,
+leaves it by the cross,
+by Escape and by Back,
+and requires the place the visitor came from as it was,
+no entry added to the history and no way back onto the card that was left;
+the same after the card was loaded again;
+the same with what a page holds besides its card opened on it and closed again (a name of the row of the part about the bird,
+a box behind a small "i",
+the note beside a ruling,
+the list of plate credits),
+none of which is a step and each of which takes Escape for itself while it is open,
+and with a box or a note still open;
+the note beside a ruling also in a bonus card's dialog and beside the result of a rules question a card is opened from;
+a place of the part about the bird,
+opened by its address or in a tab of its own,
+left for the list;
+every link of a page that leaves the site opening a tab of its own;
+with a views address,
+one view of a card counted for a step back to the card before,
+by each way out,
+and none for the list or for a card over the puzzle;
+and one step for the second press of a double press of the cross and for Escape,
+Enter or Space that is held,
+for Enter held with Shift,
+from the second of two cards and over the puzzle,
+and for Enter held on the cross of a bonus card's dialog.
+`e2e/card-page-sign.spec.ts` holds a page whose files are late:
+the cross in the bar in every frame,
+the card's name and "Loading…" on the empty sheet once the page has been seen for half a second and not before,
+told to a screen reader once,
+nothing of it on a page that is shown sooner,
+and that such a page can be left while it waits.
 `e2e/fan-art-section.spec.ts` holds the "Fan art" part of that page (see "The Fan art part of a bird's page"):
 a bird with Robbie's drawing,
 one with a card in the Fan Art Pack and no picture,
@@ -1768,7 +1821,9 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   so the router never sees it (`ViewUrlStrategy`) and whatever keeps the view from another script on the page keeps the question from it by the same code (see "View in the address").
   Not `q`: that is the first name Google's tag reads from the address bar as a site search.
   **Do not navigate with the router to change the question.**
-  The one time the router writes this page's address is a card closed by its button (`/rulings`, without the question), and `RulingFinderLinkComponent` then puts the question the reader left back.
+  The router writes this page's address when the page is opened and never with a question to lose:
+  a card that was opened from a result is left by a step back to the entry that holds the question (see "Leaving a card").
+  It used to be closed by a navigation to `/rulings`, without the question, which `RulingFinderLinkComponent` then put back.
   Back or Forward between two entries of the page with different questions is no move to the router; `ViewAddressService.questionMoved` says it.
 - **The CDK's `Dialog`, not `MatDialog`.**
   `DisplayComponent` calls `MatDialog.closeAll()` whenever the address stops naming a card, which would close this one too.
@@ -1863,27 +1918,18 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   `RulingFinderLinkComponent` asks it for its `place()` (how far down the results, which card link had the focus, which card lists were open) and hands that back when the same question returns,
   as the list keeps its scroll position and gives the focus back to the tile.
   Closed by the person, or opened on another question, it starts at the top.
-- **Closing a card goes back to where it was opened from.**
-  `DisplayComponent.returnUrl` is the last address of the router's that was not a card, so a card opened from a result closes onto `/rulings`, where the question the reader left is put back (see above).
-  `leaveCard()` navigates only when the person closed the dialog:
-  when `closeAll()` closed it the address has already moved on,
-  and navigating from there used to be harmless only because the list was the one place to be.
-  **The way back in the bar of a bird's or a hummingbird's page goes there too, and says so.**
-  `openPage()` tells the page whether it was opened from a rules question (`fromQuestion`:
-  whether `returnUrl` is that page's at that moment;
-  `returnUrl` cannot change while a page is open,
-  and `showCard()` keeps what the page was told).
-  On such a card the bar reads "Back to the question" and closes the page as the close button does,
-  so the bar,
-  the close button,
+- **Leaving a card goes back to where it was opened from.**
+  A card that was opened from a result is left by a step back in the history (see "Leaving a card"),
+  so its cross,
   Escape,
-  a click beside the sheet and Back all return to the question,
+  a click beside the sheet and Back all return to the entry of the question,
+  with the question in its address and the reader's place as it was,
   and the list is one press further,
   by the question's own Close.
-  On any other card the bar reads "All cards" and closes the page with a word of its own (`TO_THE_LIST`), on which `DisplayComponent` goes to the list.
-  The words change with the place because a control that read "All cards" and opened the question would be a false label.
-  "Back to the question" is English in every language and not a row of the sheets, like every string of the page it leads to.
-  A page that is loaded anew (a reload, a link) knows nothing of a question: it reads "All cards" and leads to the list, and the question is still behind it for Back.
+  No entry is added, so Back from the question does not lead to the card that was just left.
+  The bar of the card's page says nothing of where it leads: it has one cross on every card.
+  A card that is loaded anew is still a card that was opened on the site, because the mark that says so is the history entry's own: its cross leads to the question.
+  A card opened from a result in a tab of its own has nothing behind it, and its cross puts the list in its place.
 - **English strings, on purpose not in the translation sheets.**
   The rulings are English in every language, like the headings above them in the card dialogs.
   The card links carry the names of the language in use, and the search knows a card by both names.
@@ -2302,17 +2348,10 @@ and a row holding only the English name that identifies it is indistinguishable 
 `app-routing.module.ts` defines a single route `card/:id` (served as a real file per card, see "A real page for every card") that renders `AppComponent` itself — the detail view is a Material dialog,
 not a routed component.
 `selectCard` in [src/app/store/router.ts](src/app/store/router.ts) resolves the route param against the card arrays;
-`DisplayComponent` subscribes and opens/updates/closes dialogs with fixed dialog ids (`'0'` bird, `'1'` bonus, `'2'` hummingbird),
-navigating on close back to the last address that was not a card (the list, or the rules question the card was opened from),
-and only when it was the visitor who closed the card (`leaveCard()`):
-a card that closed because the address had already left it,
-as on Back to a rules question or to the daily puzzle,
-stays where the address is.
+`DisplayComponent` subscribes and opens/updates/closes dialogs with fixed dialog ids (`'0'` bird, `'1'` bonus, `'2'` hummingbird).
+A dialog is open exactly while the address names its card: it does not close itself, and what a visitor closes it with is a step back to where the card was opened from (see "Leaving a card").
 A card opened from the daily puzzle is not one of these dialogs: the puzzle opens it over itself, at the puzzle's address (see "The daily puzzle").
-A link in such a card to another card leaves the puzzle for that card's address,
-and that card leads to the list when it is closed:
-the list is not on the page while the puzzle is,
-so the list that is drawn for that card has heard of no address before the card's.
+A link in such a card to another card leaves the puzzle for that card's address, and that card, when it is left, leads back to the puzzle with the first card open over it.
 A bird and a hummingbird card open the same component, `BirdCardDetailComponent`, as a dialog the size of the window (see "A bird's page"); a bonus card opens the smaller dialog it always had.
 A card of the same kind as the open one goes to the open dialog's `showCard()`,
 which replaces `data`,
@@ -2349,9 +2388,109 @@ the carousel and the close button turn it back on individually.
 That is what lets a click anywhere else in the panel reach the backdrop and navigate back,
 and it is the constraint on anything added to that dialog:
 a full-width wrapper that takes pointer events would silently stop the click-outside-to-close.
-A bird's page is the other case: its scroller covers the whole pane and has to take pointer events, so it closes itself on a click on its own background (next section).
+A bird's page is the other case: its scroller covers the whole pane and has to take pointer events, so it leaves the card itself on a click on its own background ("A bird's page").
 Below 600px the pane is widened to the viewport (`styles.scss`, `!important` because `MatDialog` writes the config's width inline) while the card keeps its own `80vw`,
 which is what puts the close button in a corner of the viewport rather than on the card's own corner.
+
+### Leaving a card
+
+A card's page has one control in its bar, the cross at the right end, and a bonus card's dialog has its cross in the corner.
+**The cross,
+Escape,
+a click beside the card and the browser's Back all lead to where the visitor came from**:
+the list as it was (its search, its filters, its place, the tile with the focus),
+the rules question,
+the daily puzzle with its guesses,
+or the card before this one.
+[src/app/way-back.service.ts](src/app/way-back.service.ts) is the one place that decides it, for every card that is open because the address names it.
+
+- **A card closes when the address leaves it, and in no other way.**
+  `DisplayComponent` opens a card's dialog with `disableClose` and closes it with `closeAll()` when the address stops naming a card.
+  What a visitor closes a card with asks `WayBackService.leave()` instead:
+  the cross of the page's bar and a click beside the sheet (`BirdCardDetailComponent.leave()`),
+  the bonus dialog's cross and a click beside its card,
+  and Escape and a click on the backdrop (`leftByTheVisitor()` in `DisplayComponent`).
+  Before, the dialog closed first and the app then navigated to an address it remembered, which added an entry: Back from there led onto the card that had just been closed.
+- **Leaving is the browser's own step back** (`Location.back()`) for a card that was opened on the site.
+  So the cross,
+  Escape and Back cannot disagree,
+  no entry is added,
+  Forward leads to the card again,
+  and where the step ends is the browser's to know:
+  nothing in the app remembers where a card was opened from.
+  From a card that was reached from another card's page the step ends at that card, and the page that is open shows it (`showCard()`).
+- **A card the visit started on has nothing of the site behind it** (a shared link, a search engine, a bookmark, a new tab): a step back would leave the site, or do nothing.
+  There the cross and Escape put the list in the card's place (`navigateByUrl('/', { replaceUrl: true })`): the list as a first visit shows it, or with the view the card's address held.
+  Back is left to the browser, and leaves the site.
+  The other way would be to add the list as a new entry, as the app did before; Back from the list then leads onto the card that was closed.
+- **Which of the two a card is,
+  is a mark in its history entry** (`fromSite`, in [src/app/browser-history.ts](src/app/browser-history.ts)):
+  `ownHistory.push` sets it,
+  `ownHistory.replace` keeps what the entry had,
+  and the entry a visit starts on has none.
+  A browser keeps an entry's state, so a card that is loaded again is still what it was, and so is one reached by Back or Forward.
+  It is read at the moment of the wish.
+  A count of the app's own navigations would be lost by a reload.
+- **A step back that is not heard of within a second ends at the list** (`NOWHERE_AFTER`):
+  a browser keeps a limited number of entries and a visitor can clear them,
+  and then the mark is there and the page behind it is not.
+- **One wish, one step.**
+  After a step from a card to the card before it the same cross is under the pointer, so the second press of a double press would go one card further than was meant.
+  `leave()` is handed the press,
+  and takes the second and later presses of a multiple press (`MouseEvent.detail`) and the repeats of an Escape that is held for the wish the first was;
+  a wish made again before the address has moved counts once as well.
+  Enter and Space on the cross come as clicks, which do not say what key they came from.
+  Space clicks once, when it is let go.
+  A browser clicks whatever button has the keyboard at every repeat of an Enter that is held.
+  When the repeats come the keyboard is on the cross of the card before, or back on the button the card was opened with.
+  So an Enter that pressed a cross presses nothing else while it is held: its repeats are cancelled wherever they land, until Enter is let go (`enterPressesOnce()` in `src/app/held-enter.ts`).
+  Both crosses hand their keys to it,
+  the one in the bar of a card's page and the one in the corner of a bonus card's dialog,
+  and it takes Enter with Shift held for the Enter it is:
+  a browser clicks at that too.
+  With Control, Alt or Meta held Enter clicks nothing in Chromium and the card stays; the rule is made for such an Enter all the same, and ends when Enter is let go.
+  Without that, an Enter held for a second went from the second of two cards to the list, and over the daily puzzle it left the card and opened it again from the guess's row.
+  From a bonus card that was reached from a bird's page it went past the page to the list where the key repeats fast: the dialog keeps the keyboard on its cross while it fades out.
+  No other button of the site has the rule.
+  What the rule for a multiple press costs: every press that a system counts together with the one before it (within half a second of it, on most) does nothing.
+  So of a quick run of presses only the first is a step, and a visitor who means two steps has to pause between them.
+- **A card over the daily puzzle is not open by an address** but by a mark in its entry's state (see "The daily puzzle").
+  So the puzzle hands the page its own way out (`leave` of `CardPageData`) and opens the dialog with `disableClose`, as the list does.
+  The cross, Escape and a click beside the sheet are then each the step back (`leaveCard()` in `daily-page.component.ts`), and the card closes when the browser has arrived at the entry before its own.
+  The rule of one wish is the list's (`ownWish`), and a step that is not heard of within the same second closes the card where it stands and takes the mark off its entry.
+  The puzzle's card used to close first and step back afterwards.
+  The two orders end at the same entry and,
+  on a puzzle that was drawn anew under the card (a page loaded again, the way back from a card that the puzzle's card links to),
+  not at the same place of the page:
+  the browser put the puzzle where it had been scrolled to after the cross and after Escape,
+  and Back left it at its top.
+  With one order the three end at one place, which on such a puzzle is its top.
+  A link in such a card to another card leaves the puzzle for that card's address;
+  that card is one of the list's,
+  opened on the site,
+  and its cross steps back to the puzzle with the first card open over it.
+- **What a page opens over itself is no step, and takes Escape first.**
+  A name of the row of the part about the bird scrolls the page,
+  a small "i" of that part and the mark beside a ruling each open a box,
+  and "Plate credits" opens a list over the page:
+  none of them adds an entry to the history.
+  While one of them is open Escape is its own, because the key ends there before the card hears it: the box or the list closes, the page stays, and the next Escape leaves the card.
+  Back leaves the card with a box, a note or the list still open, in one step, and so does the cross with a box or a note open; Forward shows the card with nothing open.
+  A click beside the sheet closes an open box of the part about the bird and leaves the page where it is (`boxOpen()`),
+  and the next click leaves the card;
+  with a note open the one click closes the note and leaves the card,
+  because a press anywhere else closes a note.
+  A place of the part about the bird that is opened by its address (`card/<id>#range`) is a card the visit started on: the cross and Escape put the list in its place, at the list's own address.
+  Every link of a page that leaves the site opens a tab of its own, so none is a step of the card's tab.
+- **Analytics hears nothing of it.**
+  The step back ends at the site's own listeners like any Back (see "View in the address"),
+  the list put in a card's place is a write through `ownHistory`,
+  and no event is sent for leaving a card;
+  `e2e/view-address.spec.ts` walks the ways out with its stand-in for the tag.
+- **The count without cookies is told what it is told at Back.**
+  A step back from a card to the card before it shows a card again, so with a views address it is one view of a card, by the cross and by Escape as by Back.
+  A card that is left for the list, the rules question or the puzzle it was opened over is none: that page never left (see "The count without cookies").
+  The build ships without a views address and sends none of it.
 
 ### A bird's page
 
@@ -2392,7 +2531,7 @@ A bonus card keeps its dialog.
   the arrows,
   Home and End on to the scroller (`forwardScrollKeys`).
   And a click beside the sheet no longer reaches the backdrop:
-  the scroller closes the page itself,
+  the scroller leaves the card itself (`leave()`, see "Leaving a card"),
   and only when the button was pressed and let go on its own background too (`onPress`, `onRelease`),
   because a browser reports a click on the nearest element that holds both ends of a drag:
   a selection dragged out of the sheet and let go beside it is a click on the scroller,
@@ -2462,6 +2601,20 @@ A bonus card keeps its dialog.
   Its words are rows the sheets had, read through `words()`, and its styles are in a stylesheet of its own, because the page's is near the size at which the build warns.
   That stylesheet writes the page's ink, its soft brown and its measure again, as the other parts of the page do theirs; `test/card-page.test.mjs` holds each copy to the page's value.
   The page written at build time says the same in one sentence of words, after the card's facts (`describePackBeak` in `tools/card-pages/card-pages.mjs`).
+- **The bar has one control: the cross at its right end.**
+  It is the character `×` in a font the device has (`system-ui`),
+  and not an icon of the icon font:
+  the icon font is a file,
+  and while it was on its way the bar stood without its control,
+  or spelt the icon's name out in letters,
+  so a page that waited for its files could not be left by it.
+  The cross is drawn with the bar, from the bar's first frame.
+  A screen reader is told `Close`, a row of the `Other` sheet, read through `words()`.
+  The bar closes nothing: it tells the page that the cross was pressed (`left`), and the page leaves the card (see "Leaving a card").
+  The cross is a box of 48px above 760px and of 44px up to there, where the bar is 48px tall, and takes touches over Material's 48px either way.
+  Its middle is where the close icon had its middle at every width, and the bar is as tall as it was with two controls (52px, and 48px up to 760px).
+  `styles.scss` trims the corner button of the bonus card's dialog to 40px below 600px and leaves the page's bar out of that rule (`:not(.card-page-panel)`): it used to trim the bar's button too.
+  The bar had a way back in words at its left end ("All cards", "Back to the question", "Back to Birdle"); it is gone, and the card's name, when the bar shows it, begins at the bar's left edge.
 - **The bar names the card only while the page's heading is out of view.**
   An `IntersectionObserver` rooted in the scroller,
   with the bar's height taken off the top,
@@ -2475,7 +2628,7 @@ A bonus card keeps its dialog.
   Every string the page hands over is a row of the `Other` sheet (`test/card-page.test.mjs` reads the templates and fails otherwise;
   the words of a plate's credit are the plates' own rows,
   see the plate below).
-  The bar's "Back to the question" is not handed over at all: it is English in every language, like the rules question page it leads to (see "The rules question page").
+  The bar hands over one, the name of its cross, and the sign of a page that waits one, its line.
   The headings the dialog always had in English ("Appendix entry", "Official rulings", "Compatible bonus cards") are still English.
 - **The plate is one question**: `PagePlates.plateOf(id)` ([src/app/page-plate/](src/app/page-plate/)) answers with a picture and its credit, or `null`.
   **It follows the "Bird display" choice**:
@@ -2684,9 +2837,33 @@ A bonus card keeps its dialog.
   and two frames more,
   in which the texts are fitted.
   With that class,
-  what the sheet holds and the bar's "All cards" are laid out but `visibility: hidden` (not `display: none`: a font is only asked for by a text that is laid out),
+  what the sheet holds is laid out but `visibility: hidden` (not `display: none`: a font is only asked for by a text that is laid out),
   so a visitor sees the bar and the empty sheet,
-  and then the page as it will stay (Close is not held back: it is there from the start, drawn as soon as the icon font is).
+  and then the page as it will stay.
+  The bar is not held back: its cross is set in a font the device has, so it is there from the bar's first frame, and a page that waits can be left.
+  **A sheet that is still empty after half a second says so.**
+  While the sheet is held back the page has `app-card-page-sign` in it ([src/app/bird-card/card-page-sign/](src/app/bird-card/card-page-sign/)):
+  the card's name and "Loading…",
+  in a font the device has,
+  over the empty sheet.
+  It takes no room and no press (`position: absolute`, `pointer-events: none`), and goes with the class `arriving`, in the frame the page is shown in.
+  It is placed in the page's own box, which is a positioned box only while the sheet is held back (`:host:has(> .arriving)`).
+  Left positioned on a page that is shown, a phone's browser drew some hundred pixels at the edges of the card's pictures a shade off, with nothing in another place.
+  It is not seen at first.
+  The half second is the delay of an animation of its stylesheet (`SAYS_SO_AFTER`), which the browser counts by itself, and not a timer of the page's, which a busy page comes to late.
+  **It is counted from the first frame in which the page can be seen**: the sign gives itself the animation in its second frame (the class `counting`), not in its first.
+  A page is put into the document in a frame in which it is not seen yet (its dialog fades in from the frame after),
+  a stylesheet's animation counts from the frame its element is first given it in,
+  and how long the browser takes to draw that unseen frame is the device's:
+  with the processor slowed four times it was 0.3 to 0.5 s,
+  so the sign came 0.1 to 0.25 s after the bar was first seen,
+  and faintly on pages that were not late.
+  The sign then fades in over 0.4 s, slowly at first (`ease-in`), so a page that arrives just after the half second has shown next to nothing of it.
+  A page that is shown within the half second never shows it, and on an ordinary connection that is every page.
+  A screen reader is told "Loading…" once, when the sign begins to show (`animationstart` fills a `role="status"` line that was empty until then), and not the card's name, which the dialog is named by.
+  With reduced motion the sign does not fade: it is there when the half second is over.
+  "Loading…" is a row of the `Other` sheet.
+  The sign has a stylesheet of its own, so that the page's does not grow past the size at which the build warns.
   One thing still changes a page that is shown: the words of another language, when they arrive after it (below).
   A page opened from the list whose files are all here is held for two or three frames.
   It waits like any other for a file the visit has not loaded yet:
@@ -2712,14 +2889,12 @@ A bonus card keeps its dialog.
   and it would need to be told when the file has failed,
   or every card of such a visit would be held for the three seconds.
   **While the next card is held back the keyboard focus is with the dialog.**
-  What is not shown cannot keep the focus:
-  with it on "All cards" or on a link of the sheet,
-  the browser handed it to the document when the page moved to another card,
-  where the keys that scroll do nothing.
+  What is not shown cannot keep the focus: with it on a link of the sheet, the browser handed it to the document when the page moved to another card, where the keys that scroll do nothing.
   `keepFocus()` gives it to the dialog's container for that time,
   as when a page opens,
   and the page gives it back when it is shown,
   if what had it is still in the page and the visitor has not moved it since.
+  The cross of the bar is never hidden, so a focus that is on the cross stays there.
   **The page also waits for the file of the players' pictures** (`assets/data/community-art.json`, asked for once a visit):
   the "Fan art" part draws those pictures from it,
   and until then a bird the site has no other picture of says that it has none,
@@ -2755,7 +2930,7 @@ A bonus card keeps its dialog.
   and then the faces the Polish words ask for:
   once the page is shown,
   no later frame may be without the sheet's content.
-  And it moves an open page to another card with the focus on "All cards", which must have it afterwards, and with the focus on a link of the sheet, after which it must be in the page.
+  And it moves an open page to another card with the focus on the cross, which must keep it, and with the focus on a link of the sheet, after which it must be in the page.
   It compares the place of every element before the links and after,
   because the browser's layout-shift entries are not enough alone:
   they leave out the first move of an element that was first drawn as the dialog began to fade in,
@@ -3329,14 +3504,17 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   with the dialog's settings from `cardPageDialog()` in `src/app/bird-card/card-page-dialog.ts`,
   which `DisplayComponent.openPage()` reads too.
   The puzzle's components are standalone and the card's page is the app module's, so the page is made by its class (`MatDialog.open`) and no template of the puzzle names it.
-  The way back in the page's bar reads "Back to Birdle" (`wayBack` of `CardPageData`, a row with the place `{name}`) and closes the page as Close does.
+  The page is handed its way out (`leave` of `CardPageData`),
+  and its dialog closes nothing by itself:
+  the cross of its bar,
+  a click beside the sheet and Escape each ask the puzzle to leave the card (see "Leaving a card").
   The page has no step to the bird before or after, here as on the list.
   - **The address stays `/birdle`, and the card is a history entry of its own.**
     `showCard()` in `daily-page.component.ts` adds an entry with the same address whose state names the bird (`CARD_MARK`).
     It goes through Angular's `Location`, which ends at the browser's own two functions, and it hears of Back and Forward through `Location` as well (see "View in the address" for why nothing else may).
     Back closes the card, Forward opens it again, and one more Back leaves the puzzle.
-    Close, Escape, the bar's way back and a click beside the sheet go Back (`cardClosed()`), so every way out ends on the puzzle's entry and none leaves an entry behind.
-    In a tab whose history begins on the card's entry there is nothing to go back to, and the mark is taken off that entry.
+    The cross, Escape and a click beside the sheet go Back (`leaveCard()`), and the entry that step ends at closes the card, so every way out ends on the puzzle's entry and none leaves an entry behind.
+    In a tab whose history begins on the card's entry there is nothing to go back to: the card closes where it stands and the mark is taken off that entry (`cardClosed()`).
     A page loaded again on the card's entry shows the puzzle with the card open, because a browser keeps an entry's state; the game is in `localStorage` either way.
     The card's own address, `/card/<id>`, is the list's: the puzzle is not on the page there, and a page loaded again on it would show the list.
     Nothing of the card is in the address, so a script that reads the address does not learn which bird was opened.

@@ -21,6 +21,15 @@ $measure: 540px;
     height: 100%;
 }
 
+// What the empty sheet says while the page waits (`app-card-page-sign`) is placed in this box, so the
+// box is a positioned one for as long as the sheet is held back, and no longer. A browser draws what
+// is inside a positioned box in another pass: left positioned on a page that is shown, a phone's
+// browser drew some hundred pixels at the edges of the card's pictures a shade off, with nothing in
+// another place.
+:host:has(> .arriving) {
+    position: relative;
+}
+
 // The page itself is what scrolls. The pane around it lets clicks through (`.card-detail-panel`), and
 // the page takes them back: the wheel has to work over the margins beside the sheet as well.
 .card-page.detail-container {
@@ -69,7 +78,7 @@ $measure: 540px;
 // Until the card's symbols and the page's fonts are here the sheet is paper with nothing on it. Its
 // content is laid out all the same and has its room: what arrives changes places inside the sheet,
 // and none of that is seen. `visibility`, not `display`: the fonts are only asked for by a text that
-// is laid out. The bar hides its way back by the same class, in its own stylesheet.
+// is laid out. The bar is shown at once: its cross is set in a font the device has.
 .arriving .sheet > * {
     visibility: hidden;
 }

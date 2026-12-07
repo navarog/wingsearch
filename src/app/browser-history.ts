@@ -13,15 +13,37 @@ import { Injectable } from '@angular/core'
 const pushState = history.pushState
 const replaceState = history.replaceState
 
+// The mark an entry of the history carries when the visitor reached it from a page of this site:
+// the entry before it is then that page, and going one step back stays on the site. Every entry
+// the site adds has it, because the site adds an entry only from one of its own pages. An entry
+// the browser made has none: the page a visit starts on, whatever came before it. The mark is part
+// of the entry's own state, which the browser keeps with the entry, so it is still there after a
+// reload and when Back or Forward comes to the entry again. A card is closed by it (WayBackService).
+const FROM_SITE = 'fromSite'
+
+/** `state` with the mark, or without it. */
+function marked(state: unknown, fromSite: boolean): unknown {
+  const had = !!(state as Record<string, unknown> | null)?.[FROM_SITE]
+  if (fromSite === had)
+    return state
+  const rest: Record<string, unknown> = { ...(state as object) }
+  delete rest[FROM_SITE]
+  return fromSite ? { ...rest, [FROM_SITE]: true } : rest
+}
+
 /** The browser's history, written to with the functions the browser made. */
 export const ownHistory = {
-  /** Adds an entry for `url`. */
+  /** Adds an entry for `url`. The entry before it is the page this is called on, a page of the site. */
   push(state: unknown, url: string) {
-    pushState.call(history, state, '', url)
+    pushState.call(history, marked(state, true), '', url)
   },
-  /** Puts `url` in place of the current entry. */
+  /** Puts `url` in place of the current entry, which is still reached from where it was reached from. */
   replace(state: unknown, url: string) {
-    replaceState.call(history, state, '', url)
+    replaceState.call(history, marked(state, ownHistory.fromSite()), '', url)
+  },
+  /** Whether the visitor reached the entry they are at from a page of this site. */
+  fromSite(): boolean {
+    return !!(history.state as Record<string, unknown> | null)?.[FROM_SITE]
   },
 }
 
