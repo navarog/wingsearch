@@ -375,6 +375,19 @@ describe('SearchComponent', () => {
       expect(cookies.setCookie).not.toHaveBeenCalled()
       expect(bar.entries).toEqual(['?lang=en'])
     })
+
+    // "Keep German" on the first visit's line, and the language in use picked in the picker.
+    it('that is in use and is chosen again is kept, and is not loaded a second time', () => {
+      cookieJar = { consent: 'denied' }
+      open()
+      component.languageChange('de')
+      cookies.setCookie.calls.reset()
+      component.languageChange('de')
+
+      expect(cookies.setCookie).toHaveBeenCalledOnceWith('language', 'de', 180)
+      expect(dispatched(changeLanguage.type).map(action => action.language)).toEqual(['de'])
+      expect(component.language).toBe('de')
+    })
   })
 
   describe('Back and Forward', () => {
@@ -424,7 +437,6 @@ describe('SearchComponent', () => {
       component.query.main = 'owl'
       component.onQueryChange()
       component.toggleFanArt()
-      component.language = 'de'
       component.languageChange('de')
       cookies.setCookie.calls.reset()
       analytics.setLanguage.calls.reset()

@@ -543,8 +543,11 @@ export class SearchComponent implements OnInit {
   languageChange(language: string) {
     // The visitor's own choice from here on, and not a step that Back should undo.
     this.address.choose(language)
-    this.language = language
-    this.showLanguage(language)
+    // "Keep German", and a pick of the language in use, are choices that show nothing new.
+    if (this.language !== language) {
+      this.language = language
+      this.showLanguage(language)
+    }
 
     this.analytics.setLanguage(language)
 

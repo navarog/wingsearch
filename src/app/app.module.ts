@@ -54,6 +54,7 @@ import { PressToOpenDirective } from './press-to-open.directive'
 import { RulingSourcePipe } from './ruling-source.pipe'
 import { RulingNoteComponent } from './ruling-note/ruling-note.component'
 import { LanguagePickerComponent } from './language-picker/language-picker.component'
+import { FirstVisitComponent } from './first-visit/first-visit.component'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
@@ -96,6 +97,7 @@ import { SitePlatformLocation } from './browser-history'
     RulingSourcePipe,
     RulingNoteComponent,
     LanguagePickerComponent,
+    FirstVisitComponent,
     FitTextDirective,
     SafePipe,
     SpeciesLinksComponent,

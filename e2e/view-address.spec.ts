@@ -387,7 +387,7 @@ test.describe('the language', () => {
   test('is in the address beside a search that is not in English, and the link opens in it', async ({ page, browser, baseURL }) => {
     await page.goto('./')
     // A pick is the visitor's own once the cookie question is answered; until then it rides in the
-    // address (e2e/language-choice.spec.ts).
+    // address (e2e/first-visit.spec.ts).
     await banner(page).getByRole('button', { name: 'Decline' }).click()
     await pickLanguage(page, 'Deutsch')
     await expect(tiles(page).first().locator('.title')).toHaveText('Abbott-Tölpel')
