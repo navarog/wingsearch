@@ -905,6 +905,12 @@ that nothing drawn is at another place when the part arrives after its page is s
 that every text of the part and of its boxes stands out from its ground as the page's own text has to;
 and the page on paper.
 It needs `python3`, for the passed pages and for the map's measure.
+`e2e/open-page.ts` is the road some tests of `e2e/plates.spec.ts`,
+`e2e/plate-large.spec.ts` and `e2e/bird-side.spec.ts` take from one look to the next without a load:
+the next card inside the open page,
+the way Back and Forward go on to it,
+and the same page in a window made another size.
+Its head says what was measured to be the same on that road as on a page loaded for every look, and a test takes it for nothing else.
 `e2e/readable-text.spec.ts` holds the page's own text to 4.5 to 1 against its ground (see "Grey text, and what switched off looks like").
 `e2e/fan-art-filter.spec.ts` reads the flag of the Fan Art Pack filter and holds the build to the state it says (see "The Fan Art Pack").
 Hidden:
@@ -1177,17 +1183,28 @@ no `if` on that step,
 and no `always()` or other status function in the deploy's `if`,
 with which a job runs after a job it needs has failed).
 **For more shards, add a number to the list and change nothing else.**
-**More shards do not make the slowest shard much shorter.**
+**From about twelve shards on, more shards make the slowest shard only a little shorter.**
 Playwright cuts the list by the number of tests and not by their time,
 and the slow tests stand together in it:
-the desktop tests of `e2e/plates.spec.ts`,
-of which two take over 6 minutes each,
-those of `e2e/plate-large.spec.ts` before them,
-and those of `e2e/bird-side.spec.ts`.
-By the times of the runs of 7 Dec 2026 the slowest of nineteen shards takes about 10 minutes of tests and most of the others under 5, and no number up to forty brings the slowest under 8.
-The shard that holds those tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
+the desktop tests of `e2e/plate-large.spec.ts`,
+those of `e2e/plates.spec.ts` after them,
+and those of `e2e/bird-side.spec.ts` on both screens.
+In the runs of 7 Dec 2026 nine tests of those files took from a minute and a half to over 7 minutes each, and by those runs' times the slowest of nineteen shards took about 10 minutes of tests.
+Those nine are tests a language,
+a bird or a handful of birds now,
+and some go on from one look to the next inside an open page (`e2e/open-page.ts`),
+where that was measured to be the same look as a load.
+By the same runs' times the slowest of nineteen shards takes a little over 7 minutes of tests and most of the others under 5.
+**No browser test should take a minute or more in the workflow.**
+`e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
+`node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
+run it when a shard has become slow,
+after a pull request that adds such a test,
+and before the number of shards is changed.
+`test/slow-browser-tests.test.mjs` holds it to a log the test makes up.
+The shard that holds those files' tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
 On master the `deploy` job runs as soon as the build job and every shard have passed,
-so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take about 11 minutes, then the deploy):
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 8 or 9 minutes, then the deploy):
 nothing in the workflow waits for an approval.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).
@@ -3436,8 +3453,10 @@ The first layout of this part, for three birds and from old books alone, is gone
   The number is that column's own for a bird's page, written a second time at the end of `bird-card-detail.component.scss`.
   `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
   `e2e/bird-side.spec.ts` holds the credit back,
-  lets it go and requires every part of the sheet to begin where it began,
-  at the widths of each layout in English and in every language on a screen 320px wide.
+  lets it go and requires every part of the sheet to begin where it began:
+  for every bird at the widths of each layout in English,
+  and in every other language for one bird on a screen 320px wide,
+  where the test then goes on to the other birds and holds each credit to the room that page held before its credit came.
 - **On paper.**
   A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
   Where a page has it,
@@ -6124,7 +6143,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `rulings/` (the official-rulings pipeline),
 `species/` (the species links),
 `images/` (card art),
-`plates/` (the historical plates pack) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
+`plates/` (the historical plates pack),
+`ci/` (what a run of the workflow's browser tests took, from its log) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
 **None of it runs during a build or in CI** (the exceptions are data tests that run a script to hold it to something,
 and write nothing in the tree:
 `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index,
@@ -6133,6 +6153,7 @@ and write nothing in the tree:
 `i18n-files.test.mjs` runs `i18n/import.mjs` and `i18n/build.mjs`,
 which need Node and nothing else,
 with `--check` and on copies in a temp folder,
+`slow-browser-tests.test.mjs` runs `ci/slow-browser-tests.mjs` on the log of a run that it makes up in a temp folder,
 `plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
 plain Python with no package to install,
 on the committed record and on changed copies in a temp folder,

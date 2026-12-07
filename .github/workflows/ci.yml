@@ -145,26 +145,34 @@ jobs:
   # 7.9 and 6.5 minutes on master, the third shard's job 19m 38s of the 20 minutes it then
   # had, and with the tests of the next pull request (#191) that job was cancelled at the
   # limit. Playwright cuts by the number of tests and not by their time, and the slow tests
-  # stand together in the list: the desktop tests of e2e/plates.spec.ts are 18 to 19
-  # minutes of tests in a row (two of them over 6 minutes each, side by side on a shard's
-  # two workers), those of e2e/plate-large.spec.ts, just before them, 12, and those of
-  # e2e/bird-side.spec.ts 8 or 9 on the desktop and 10 to 16 on the phone (one of them 4
-  # and a half to 7 minutes alone). So more shards make the other shards shorter and the
-  # slowest one hardly. With every test's time from those logs laid on the cuts of 6 to 20
-  # shards, the slowest of nineteen is expected to take about 10 minutes of tests, with the
-  # tests of #191 and without them, the next three or four 5 to 10 minutes and the rest
-  # under 5. The slowest of sixteen, seventeen or twenty takes 10 to 11 and a half minutes
-  # and that of eighteen 13 to 14, and no number up to forty brings it under 8. Add to each
-  # a shard's set-up: about a minute in those twelve jobs.
+  # stand together in the list: the desktop tests of e2e/plate-large.spec.ts, those of
+  # e2e/plates.spec.ts after them (e2e/plates-edited.spec.ts and e2e/plates-licence.spec.ts
+  # stand between), and those of e2e/bird-side.spec.ts, on the desktop and on the phone.
+  # In those logs nine tests of the three files took from a minute and a half to over 7
+  # minutes each, and by the logs' times the slowest of nineteen shards took about 10
+  # minutes of tests. Those nine are tests a language, a bird or a handful of birds now,
+  # and no test should take a minute or more here: e2e/README.md ("How long a test may
+  # take") has the rule, and scripts/ci/slow-browser-tests.mjs lists the slow tests of a
+  # run from its log.
+  #
+  # What is expected now, with every test's time from each of those two logs laid on the
+  # list as it is and played two at a time (a test that is newer than the logs takes its
+  # time on another machine, brought to the log's speed by the test it took the place of):
+  # the slowest of nineteen takes a little over 7 minutes of tests, one or two more 5 and
+  # a half to 7 minutes, and the rest under 5. More shards make the slowest one shorter
+  # quickly up to about twelve and slowly after that: it takes about 13 minutes as six
+  # shards, 11 as eight or ten, 8 to 8 and a half as twelve, just under 8 as sixteen and
+  # 6 and a half to 7 as twenty-four. Add to each a shard's set-up: about a minute in
+  # the twelve jobs of those two runs.
   #
   # Two things move these numbers. GitHub's machines differ: the same tests took between
   # two thirds and four thirds of the time from one of those two runs to the other. And a
-  # test added anywhere before the slow ones moves the cuts: with the tests of 7 Dec the
-  # slowest of nineteen can come to 15 minutes. The limit is for a stuck run, not for a
-  # slow machine or a suite that has grown: it is three and a half times the 11 minutes
-  # expected for the slowest job. A shard that is slow by the three files named above gets
-  # shorter only when their tests do. When a shard that holds none of them takes over 8
-  # minutes, add shards.
+  # test added anywhere before the slow ones moves the cuts: the slowest of nineteen can
+  # come to a little over 8 minutes, and that of twelve to 10. The limit is for a stuck
+  # run, not for a slow machine or a suite that has grown: it is four to five times the 8
+  # or 9 minutes expected for the slowest job. A shard that is slow by the three files
+  # named above gets shorter only when their tests do. When a shard that holds none of
+  # them takes over 8 minutes, add shards.
   browser-tests:
     needs: build
     runs-on: ubuntu-latest
