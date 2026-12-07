@@ -144,8 +144,11 @@ export const importWorkbook = (site, code, book) => {
  */
 export const imported = (site, code, book, before) => {
   const { lines, parameters, stats } = importWorkbook(site, code, book)
-  const memory = before ?? new Memory({ site: 'wingsearch', language: code, file: `src/assets/data/i18n/${code}.json` })
-  memory.header = { ...memory.header, parameters }
+  const file = `src/assets/data/i18n/${code}.json`
+  const memory = before ?? new Memory({ site: 'wingsearch', language: code, file })
+  if (memory.header.language !== code) throw new Error(`i18n/tm/${code}.jsonl: its first line says the language is ${JSON.stringify(memory.header.language)}`)
+  // A memory that was made elsewhere may name no file, or the file of a code the language had before.
+  memory.header = { ...memory.header, file, parameters }
   memory.replaceWorkbookLines(lines)
   return { memory, stats }
 }

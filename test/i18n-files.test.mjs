@@ -346,6 +346,20 @@ test('a text typed into a workbook takes the place of a machine\'s, and never th
   assert.equal(emptied.lines.size, 2)
 })
 
+test('a memory that was made elsewhere is given the file it is built into, and keeps what else its first line says', () => {
+  // As a translation run writes one for a language the site does not have yet: no file, no parameters,
+  // and the commit of the English it was run against.
+  const elsewhere = () => new Memory({ site: 'wingsearch', language: 'zz', english: 'a commit' })
+  const { memory } = imported(site, 'zz', madeUpWorkbook(), elsewhere())
+  assert.deepEqual(memory.header, { tm: 1, site: 'wingsearch', language: 'zz', english: 'a commit', file: 'src/assets/data/i18n/zz.json',
+    parameters: { 'Show bonus cards match symbols': { Value: null } } })
+  // And for a language whose code was another one when the memory was made.
+  const renamed = new Memory({ site: 'wingsearch', language: 'zz', file: 'src/assets/data/i18n/zy.json' })
+  assert.equal(imported(site, 'zz', madeUpWorkbook(), renamed).memory.header.file, 'src/assets/data/i18n/zz.json')
+  // A memory of another language under this language's name is a mistake, and nothing is made of it.
+  assert.throws(() => imported(site, 'zy', madeUpWorkbook(), elsewhere()), /i18n\/tm\/zy\.jsonl: its first line says the language is "zz"/)
+})
+
 // =============================================================================================
 // the language files
 // =============================================================================================
