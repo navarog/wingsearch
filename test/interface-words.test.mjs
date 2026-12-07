@@ -21,7 +21,8 @@
 //                   (`[appEnglish]`, or `[attr.lang]` where the directive is not at hand); `w()`
 //                   inside `{{ }}` in an element that does not say `[appEnglish]="w.english(…)"`
 //                   of the same text; a text of a table of the code shown without the lookup
-//                   (`{{ words.failed }}`)
+//                   (`{{ words.failed }}`); a word joined to a value where a visitor is told it,
+//                   inside `{{ }}` or in a binding of a name or a tooltip (`color + ' power'`)
 //   in code         a string that reads like a phrase (two words with a space between), and a
 //                   string given to a property called label, title, text, display, ...; in a
 //                   table that `satisfies Phrases`, a value that is not a plain string
@@ -37,10 +38,11 @@
 // longer matches anything fails too, so the lists do not outlive what they were for.
 //
 // The rule for code is a heuristic. It does not see a text of one word outside such a property,
-// a text put together from pieces, a text that reaches the lookup through a variable (those
-// tables are named in TABLES_FROM_DATA), or which text a string that the code has put together
-// holds: for what such a member answers, the template's element has to say whether it is
-// English, and this test holds it to saying something, not to saying the right thing.
+// a text that the code puts together from pieces, a text that reaches the lookup through a
+// variable (those tables are named in TABLES_FROM_DATA), or which text a string that the code
+// has put together holds: for what such a member answers, the template's element has to say
+// whether it is English, and this test holds it to saying something, not to saying the right
+// thing.
 //
 // Run with `npm run test:data`.
 import { test } from 'node:test';
@@ -261,9 +263,10 @@ function namedIn(code, names) {
 }
 
 /**
- * The quoted texts of a template expression: `[{ text, through }]`, where `through` says the text
- * is handed to a member that asks the lookup. A name of a field (`card['Common name']`,
- * `englishOnly(card, 'Note')`) and a value that is compared (`layout !== 'mobile'`) are not texts.
+ * The quoted texts of a template expression: `[{ text, through, joined }]`, where `through` says the
+ * text is handed to a member that asks the lookup and `joined` that it is put together with
+ * something else by `+`. A name of a field (`card['Common name']`, `englishOnly(card, 'Note')`) and
+ * a value that is compared (`layout !== 'mobile'`) are not texts.
  */
 function literalsOf(code, reaches = callee => /(^|\.)words$/.test(callee ?? '')) {
   const found = [];
@@ -275,7 +278,7 @@ function literalsOf(code, reaches = callee => /(^|\.)words$/.test(callee ?? ''))
     if (/[!=]==?\s*$/.test(before) || /^\s*[!=]==?/.test(after)) continue;
     const through = reaches(calleeAt(code, match.index));
     if (!through && FIELDS.has(text)) continue;
-    found.push({ text, through });
+    found.push({ text, through, joined: /\+\s*$/.test(before) || /^\s*\+/.test(after) });
   }
   return found;
 }
@@ -342,11 +345,16 @@ function readTemplate(source, file = null) {
   s = s.replace(/@(if|for|else if|switch|case|defer)\s*\((?:[^()]|\([^()]*\))*\)\s*\{?/g, blank)
     .replace(/@(else|empty|default)\s*\{/g, blank);
   // In an expression: a text handed to a member that asks the lookup is a key, any other quoted text is written bare.
-  const expression = (written, index, { names = false } = {}) => {
-    for (const { text, through } of literalsOf(written, reaches)) {
+  // `said`: the expression is what a visitor is told (between `{{ }}`, a name, a tooltip). There a
+  // word that is joined to a value (`color + ' power'`) is a piece of a text, however short it is;
+  // a symbol's marker (`points + '[point]'`) is no word.
+  const expression = (written, index, { names = false, said = false } = {}) => {
+    for (const { text, through, joined } of literalsOf(written, reaches)) {
       if (through) key(index, text);
       else if (names && !NAMES.includes(text)) fault(index, text, 'a text in [fill] that is not handed to the lookup and is not in NAMES');
       else if (!names && looksLikeText(text)) fault(index, text, 'a quoted text in an expression');
+      else if (said && joined && hasLetter(text) && !NAMES.includes(clean(text)) && !/^\s*(\[[a-z\-_]+\]\s*)+$/.test(text))
+        fault(index, text, 'a piece of a text, joined to a value: say the whole text through the lookup, with a {place} for the value');
     }
     for (const { index: at, name } of namedIn(written, new Set(component ? component.holders.keys() : [])))
       if (reaches(calleeAt(written, at))) handed(name);
@@ -383,7 +391,7 @@ function readTemplate(source, file = null) {
       }
       else if (plain === 'fill') expression(value, index, { names: true });
       else if (bound) {
-        expression(value, index);
+        expression(value, index, { said: SHOWN.has(plain) || VISIBLE.has(plain) });
         if (SHOWN.has(plain) && asks(value) && !marked(own))
           fault(index, value, `what the lookup answers, in ${name} of an element that does not say whether it is English ([appEnglish])`);
         if (SHOWN.has(plain) || VISIBLE.has(plain)) shownBare(value, index);
@@ -398,7 +406,7 @@ function readTemplate(source, file = null) {
   const noTags = s.replace(/<mat-icon\b[^>]*>[\s\S]*?<\/mat-icon>/g, blank).replace(/<\/?[a-zA-Z][^>]*>/g, m => '\u0002' + blank(m).slice(1));
   const elementAt = elementsOf(s);
   for (const inner of noTags.matchAll(/\{\{([\s\S]*?)\}\}/g)) {
-    expression(inner[1], inner.index);
+    expression(inner[1], inner.index, { said: true });
     // A text of a table, said with the component's `w()`: the element says whether it is English.
     const said = saidWith(inner[1]);
     if (said.length && clean(elementAt(inner.index).get('[appEnglish]') ?? '') !== `w.english(${said.join(', ')})`)
@@ -643,6 +651,9 @@ test('the reader finds a text written in each way a template or the code can wri
   assert.deepEqual(template('<img alt="{{pack}} promo pack">'), ['promo pack']);
   assert.deepEqual(template('<div [matTooltip]="(on ? \'Hide\' : \'Show\') + \' official rulings\'"></div>'), ['Hide', 'Show', 'official rulings']);
   assert.deepEqual(template('<h2>{{ on ? "Related rulings" : heading }}</h2>'), ['Related rulings']);
+  // A word joined to a value is a piece of a text, in a name, a tooltip and between tags.
+  assert.deepEqual(template('<span role="button" [attr.aria-label]="color + \' power\'"></span>'), ['power']);
+  assert.deepEqual(template('<span [matTooltip]="button.name + \' excluded\'"></span><b>{{ count + \' birds\' }}</b>'), ['excluded', 'birds']);
   assert.deepEqual(template('<span>{{ \'Applies to\' | translate }}:</span>'), ['| translate', 'Applies to']);
   assert.deepEqual(template('<h2>{{words(\'Fan Art Pack\')}}</h2>'), ['words(\'Fan Art Pack\')']);
   assert.deepEqual(template('<span class="icons" [innerHTML]="symbols || words(\'Neither\') | iconize"></span>'), ['symbols || words(\'Neither\') | iconize']);
@@ -666,6 +677,8 @@ test('the reader finds a text written in each way a template or the code can wri
     '<p appSentence="{font} by {name}," [fill]="{ name: \'Owen Earl\' }"><ng-template appPart="font"><a href="#">Jost*</a></ng-template></p>',
     '<img appAlt="{pack} promo pack" [fill]="{ pack: words(\'British Birds\') }">',
     '<h1 [class.phone]="layout === \'mobile\'">{{data.card[\'Common name\']}}</h1>',
+    '<span role="button" [appLabel]="on ? \'{food} excluded\' : button.name" [fill]="{ food: words(button.name) }"></span>',
+    '<span [innerHTML]="card[\'Victory points\'] + \'[point]\' | iconize" [class]="\'tile-\' + kind"></span><i>{{ name + \': \' + credit }}</i>',
     '<!-- A comment is not text. -->\n<mat-icon>close</mat-icon> <span>+{{hidden}}</span> <span>“{{ typed }}”.</span>',
     '<img src="assets/icons/png/{{nest}}.webp" alt="{{card[\'Nest type\']}}" [alt]="card.Set">',
     '<p class="what" [appEnglish]="w.english(words.heading)">{{ w(words.heading) }}</p>',
