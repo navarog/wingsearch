@@ -763,6 +763,11 @@ each number with its point symbol:
 Photographer's 3 points for 4 to 5 birds and 6 for 6+ birds,
 where the site said 7 until December 2026,
 and Anatomist's 3 and 7.
+It opens Photographer in German and in Lithuanian too,
+by the `language` cookie,
+under the name the language file has for the card:
+both said 4 and 7 points until December 2026 and say 3 and 6 in their own words,
+which a script wrote from the English card's numbers with no printed German or Lithuanian card read.
 Anatomist has two printings, and the last sentence of the note under its card says what the Asia expansion's printing pays.
 The test finds that sentence once,
 at the end of the note,

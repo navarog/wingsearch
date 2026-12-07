@@ -235,9 +235,28 @@ Anatomist has two printings and one row: the row keeps the 7 points for 4+ birds
 The test also holds the other lines of the Update Pack,
 score bands that do not overlap,
 and every translation that keeps the English counts of birds to the English points,
-with the rows that say otherwise listed by name:
-German and Lithuanian say 4 and 7 for Photographer,
-were not checked against a printed card and were left as they are.
+with the rows that say otherwise listed by name.
+The German and the Lithuanian Photographer said 4 and 7 points until December 2026,
+and the test holds each to the 3 and 6 it says since:
+a script wrote the English card's numbers into the two lines,
+and no printed German or Lithuanian card was read (see "Internationalization").
+`test/aligned-with-english.test.mjs` holds the record of the translated lines whose numbers a script set to the English card's,
+`i18n/aligned-with-english.json` (see "Internationalization"):
+the record names exactly the lines that are aligned,
+which the test lists with what became of each;
+each is the line of its language file,
+has the numbers and symbols of the English card as the card data has it today,
+and has the words of the cards of the same language that the record names;
+it tries the check on the record without each of its lines and without all of them,
+and on a made-up record with one fault each;
+and it runs `scripts/transform/align-with-english.py`,
+the script that writes the record's lines into the workbooks,
+on the workbooks,
+on copies put back to what they were,
+and on a made-up record about copies of two workbooks:
+lines it has to write,
+and workbooks and records it has to stop at.
+No test in it names a line of the record but through `LINES`, so a line that leaves the record or joins it changes one line of the test, its line of `LINES`.
 `test/ruling-notes.test.mjs` holds three things about the note beside a ruling that are about files beside the app (see "The note beside a ruling"):
 every ruling the site shows,
 and every row of `rulings.tsv`,
@@ -662,7 +681,9 @@ and that the button moves nothing in a row.
 `e2e/daily-wingspan.spec.ts` holds the number in the wingspan's tile to the line of the points' and the eggs'.
 `e2e/daily-reveal.spec.ts` holds the card in the reveal to the list's card of the same bird, its size at four widths, the text a game shares, and the page standing still while the reveal arrives.
 `e2e/bonus-points.spec.ts` holds the scoring lines of two bonus cards as their dialogs draw them,
-Photographer's 3 and 6 points and Anatomist's 3 and 7,
+Photographer's 3 and 6 points,
+in German and in Lithuanian too,
+and Anatomist's 3 and 7,
 and the sentence in Anatomist's note about the Asia expansion's printing:
 once,
 at the note's end,
@@ -2120,6 +2141,45 @@ There is no compile-time locale build.
   `test/de-asia-bonus-cards.test.mjs` holds the eleven to that and says where the two lines were read,
   and `scripts/transform/de-asia-bonus-cards.py` is how the workbook was changed (a workbook cannot be merged, so it is a script that can be run again).
   The bonus search reads `VP` and not `Note`, so a word that stands only in a card's appendix entry does not find the card.
+- **A line whose numbers a script set to the English card's is on a record.**
+  The German and the Lithuanian Photographer (id 1023) said 4 points for 4 to 5 birds and 7 for 6+ birds, where every printed card that was read pays 3 and 6 (see `test/data-corrections.test.mjs`).
+  Each line had stood in the repository since the commit that brought the language's points lines (German in July 2023, Lithuanian in January 2025),
+  when the English card said 3 and 7;
+  the 4 was never the English number,
+  and nothing in the repository says where it was read.
+  Since 6 December 2026 both say 3 and 6, in the words the language's own cards use for such a line (those of Large Bird Specialist and Passerine Specialist, which score in the same bands).
+  The numbers are the English card's, and no printed German or Lithuanian card was read.
+  The Portuguese Photographer is the same kind of line and the first of them:
+  it said 3 and 7 as the English card's row did,
+  and was set to 3 and 6 in the commit that corrected that row to the printed cards,
+  with no Portuguese card read.
+  `i18n/aligned-with-english.json`,
+  beside the workbooks,
+  is the record of such lines:
+  the language,
+  the card,
+  the field,
+  the line as it was and as it is,
+  the English line its numbers were taken from,
+  the cards whose words it has,
+  "aligned with English, no printed card read",
+  and the date.
+  `scripts/transform/align-with-english.py` writes exactly the record's lines into the workbooks,
+  one cell each with every other part of the file kept,
+  and can be run again on a newer `master`'s workbooks;
+  it stops at a cell that somebody has changed since.
+  `test/aligned-with-english.test.mjs` holds the record to the workbooks, the language files and the English cards.
+  The site shows nothing of the record: a visitor gets the card with the line.
+  **A line leaves the record on the day a printed card of its language is read.**
+  Take its entry out of `i18n/aligned-with-english.json` and write where the line was read beside its key in `LINES` of that test, which fails until both are done.
+  It passes once they are, whichever line it was and also when the record is empty after it.
+  If the card prints another line,
+  change the cell with a script,
+  as that one changes it,
+  never by hand,
+  make the language file again,
+  and give `test/data-corrections.test.mjs` the new line where it holds the old one.
+  To align another line, add it to the record and to `LINES`, run the script and make the language files again.
 - `TranslatePipe` translates static UI strings from the `other` sheet.
   It's both declared as a pipe and provided as a service, and components inject it directly (e.g. `bird-card.component.ts` for power titles).
   A missing or blank key falls back to the English string,

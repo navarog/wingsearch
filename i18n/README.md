@@ -92,6 +92,10 @@ Write a code exactly as the table, or the English text of the same card, has it,
 | VP| Victory points scoring system. Multiple scoring systems are separated by `;`. Please, follow the format from this examples: Anatomist - `2 to 3 birds: 3[point]; 4+ birds: 7[point]`, Behaviorist - `3[point] per column` |
 | Note| Additional information from the appendix |
 
+A few `VP` lines were not written by a translator and not read on a card: a script set their numbers to the English card's, in the words the language's other cards use for such a line. [aligned-with-english.json](aligned-with-english.json), beside the workbooks, lists each of them with the line it replaced. The first were the Photographer's in three languages: the Portuguese line said 3 and 7 points, as the English card's row did until it was corrected to the printed 3 and 6, and the German and the Lithuanian line said 4 and 7. If you have the printed card of a line that is listed there, please tell us what it prints and where you read it (the card itself, a page of the rulebook, a photo).
+
+When a printed card has been read, take the line's entry out of `aligned-with-english.json` and write where it was read beside the line's key in `LINES` of `test/aligned-with-english.test.mjs`; `npm run test:data` fails until both are done and passes once they are, also when the line was the record's last. If the card prints another line than the workbook has, the cell is changed by a script, as `scripts/transform/align-with-english.py` changes one, the language file is made again, and a test that holds the old line (`test/data-corrections.test.mjs` holds the German and the Lithuanian Photographer's) is given the new one.
+
 ### Other
 | Field | Description |
 | ----------- | ----------- |
