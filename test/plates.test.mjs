@@ -366,6 +366,9 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
     else if (!printed.some(title => line.why.includes(title))) found.push(`${id}: the line under "species" names the name lettered on the plate`)
     return found
 }
+// The files found by the bird's name whose pictures were cut on 7 Dec 2026 (the others were cut on 5 Dec, and the
+// American Bittern's wider scan on 6 Dec): the test of the typed numbers holds the project notes to it.
+const CUT_ON_7_DECEMBER = ['326', '418', '443', '445', '546', '634', '639', '681', '690']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
