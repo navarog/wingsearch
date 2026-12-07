@@ -9,6 +9,10 @@
 // changed by hand, each fail here. It tries that on copies with one fault each, so that a check that
 // stopped looking fails too.
 //
+// scripts/i18n/build.mjs makes the files the site loads (src/assets/data/i18n/<code>.json) from the
+// memory. They are committed, so they are a third copy, and this test holds each to being, byte for
+// byte, what the builder makes. It also holds what the builder does with a line by who wrote it.
+//
 // The languages of these tests' own examples are made up and stand in no file of the repository: a
 // workbook of them is cells written here, and a memory of them is lines written here.
 import { test } from 'node:test'
@@ -19,9 +23,10 @@ import os from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { crc32 } from 'node:zlib'
+import { asTitle, build, dump, run as runBuild, staysEnglish } from '../scripts/i18n/build.mjs'
 import { imported, importWorkbook, run as runImport } from '../scripts/i18n/import.mjs'
 import { FIELD_ORDER, Memory, byCodePoints, fromWorkbook, ordered } from '../scripts/i18n/memory.mjs'
-import { memoryCodes, places, readSite, workbookCodes } from '../scripts/i18n/site.mjs'
+import { FLAGS, memoryCodes, places, readSite, workbookCodes } from '../scripts/i18n/site.mjs'
 import { readWorkbook, sheetParts, table, unzip } from '../scripts/i18n/workbook.mjs'
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -325,4 +330,220 @@ test('a text typed into a workbook takes the place of a machine\'s, and never th
   const emptied = imported(site, 'zz', madeUpWorkbook(), memory).memory
   assert.equal(emptied.get('name', card['Common name']), undefined)
   assert.equal(emptied.lines.size, 2)
+})
+
+// =============================================================================================
+// the language files
+// =============================================================================================
+
+const languageFiles = () => fs.readdirSync(at.languageFiles).filter(file => file.endsWith('.json')).map(file => file.slice(0, -'.json'.length)).sort()
+
+test('every language file is what the builder makes of its memory, byte for byte', () => {
+  assert.deepEqual(languageFiles(), memoryCodes(at), 'src/assets/data/i18n/<code>.json: one for every memory, and none without')
+  const wrong = Object.entries(runBuild({ at, check: true })).filter(([, { differs }]) => differs.length).map(([, { differs }]) => differs).flat()
+  assert.deepEqual(wrong, [], 'a language file is not what its memory builds. The files are made, not written: '
+    + 'run `npm run i18n`, which reads the workbooks into the memory and builds the files again')
+})
+
+test('the builder\'s command says the same, and writes nothing', () => {
+  const before = languageFiles().map(code => read(`src/assets/data/i18n/${code}.json`))
+  const ran = spawnSync(process.execPath, [path.join(root, 'scripts/i18n/build.mjs'), '--check'], { encoding: 'utf8' })
+  assert.equal(ran.status, 0, ran.stdout + ran.stderr)
+  assert.deepEqual(languageFiles().map(code => read(`src/assets/data/i18n/${code}.json`)), before)
+})
+
+test('a language file that was changed by hand is found', t => {
+  const folder = scratch(t)
+  for (const code of ['de', 'uk']) fs.copyFileSync(path.join(at.languageFiles, `${code}.json`), path.join(folder, `${code}.json`))
+  const check = () => Object.fromEntries(Object.entries(runBuild({ at, out: folder, codes: ['de', 'uk'], check: true })).map(([code, { differs }]) => [code, differs.length]))
+  assert.deepEqual(check(), { de: 0, uk: 0 })
+  // One letter of one text, and nothing else.
+  const file = path.join(folder, 'uk.json')
+  const text = fs.readFileSync(file, 'utf8')
+  const name = JSON.parse(text).birds[Object.keys(JSON.parse(text).birds)[0]]['Common name']
+  const written = JSON.stringify(name).replace(/[\u007f-\uffff]/g, unit => `\\u${unit.charCodeAt(0).toString(16).padStart(4, '0')}`)
+  assert.ok(text.includes(written))
+  fs.writeFileSync(file, text.replace(written, `${written.slice(0, -1)}x"`))
+  assert.deepEqual(check(), { de: 0, uk: 1 })
+  // Built again, it is the file it was.
+  runBuild({ at, out: folder, codes: ['uk'] })
+  assert.equal(fs.readFileSync(file, 'utf8'), text)
+})
+
+test('a built file is written as the language files always were', () => {
+  const file = new Map([['birds', new Map([['10', { 'English name': 'Ö', n: null, m: ['a', 'b'], c: { x: '"' } }], ['2', { t: 'line\nbreak \u{1f426}\u007f' }]])],
+    ['goals', new Map()], ['parameters', new Map([['p', { Value: false }], ['q', { Value: 0 }]])]])
+  // The keys in the order they were put in (a plain object would list 2 before 10), two spaces a
+  // level, nothing but ASCII, and no line end after the last brace.
+  assert.equal(dump(file), ['{', '  "birds": {', '    "10": {', '      "English name": "\\u00d6",', '      "n": null,', '      "m": [', '        "a",', '        "b"',
+    '      ],', '      "c": {', '        "x": "\\""', '      }', '    },', '    "2": {', '      "t": "line\\nbreak \\ud83d\\udc26\\u007f"', '    }', '  },',
+    '  "goals": {},', '  "parameters": {', '    "p": {', '      "Value": false', '    },', '    "q": {', '      "Value": 0', '    }', '  }', '}'].join('\n'))
+  assert.deepEqual(JSON.parse(dump(file)).birds['2'], { t: 'line\nbreak \u{1f426}\u007f' })
+})
+
+// ---- who wrote a text: a made-up language ----
+
+const idOf = name => String(english(name).id)
+const memoryOf = lines => {
+  const memory = new Memory({ site: 'wingsearch', language: 'zz', parameters: { 'Show bonus cards match symbols': { Value: false } } })
+  for (const line of lines) {
+    const key = `${line.kind}\u0000${line.en}\u0000${line.ctx ?? ''}`
+    assert.ok(!memory.lines.has(key), `the example has ${line.kind} ${line.en} once`)
+    memory.lines.set(key, line)
+  }
+  // What is built is built from the memory as its file holds it.
+  return Memory.parse(memory.text())
+}
+const printed = { from: 'official', source: 'i18n/zz.xlsx, sheet Birds: printed edition, typed in by a player' }
+const machine = { from: 'machine', by: 'a model', run: 'a run', glossary: 1 }
+const people = by => ({ from: 'community', by })
+const noFlags = Object.fromEntries(FLAGS.map(flag => [flag, null]))
+
+// Three cards that print one English power text, and more that print it too.
+const [sharedPower, [first, second, third, fourth]] = (() => {
+  const [key, cards] = [...site.cardsWith].find(([one, all]) => one.startsWith('power\u0000') && all.length >= 4)
+  return [key.split('\u0000')[1], cards]
+})()
+
+test('a built entry says who wrote each of its texts, in the short form', () => {
+  const memory = memoryOf([
+    { kind: 'name', en: first, t: 'Gedruckter Name', ...printed },
+    { kind: 'name', en: second, t: 'name von leuten', ...people('Wikidata'), licence: 'CC0' },
+    { kind: 'name', en: third, t: 'Maschinenname', ...machine },
+    { kind: 'power', en: sharedPower, t: 'Maschinentext', ...machine },
+    { kind: 'flavor', en: english(first)['Flavor text'], t: 'Gedruckt', ...printed },
+    { kind: 'flavor', en: english(third)['Flavor text'], t: 'Von einer Leserin', ...people('a reader'), issue: 12 },
+    { kind: 'flag', en: 'Anatomist', ctx: first, t: 'X', ...printed },
+    { kind: 'ui', en: 'GAME END', t: 'Ende', from: 'official', source: 'i18n/zz.xlsx, sheet Other: printed edition, typed in by a player' },
+    { kind: 'ui', en: 'Reset', t: 'Zurück', from: 'community', by: 'the translators of the workbook', source: 'i18n/zz.xlsx, sheet Other: a label of the site, not printed on a card' },
+    { kind: 'ui', en: 'Language', t: 'Sprache', ...machine },
+  ])
+  const { file, counted } = build(site, memory)
+  const birds = file.get('birds')
+  // A printed text has no mark; a machine's fields are listed; a field by people names them.
+  assert.deepEqual(birds.get(idOf(first)), { 'English name': first, 'Common name': 'Gedruckter Name', 'Power text': 'Maschinentext', 'Flavor text': 'Gedruckt', Note: null,
+    ...noFlags, Anatomist: 'X', m: ['Power text'] })
+  // A name from a list that people keep gets its capital here; the memory keeps the list's letters.
+  assert.deepEqual(birds.get(idOf(second)), { 'English name': second, 'Common name': 'Name von leuten', 'Power text': 'Maschinentext', 'Flavor text': null, Note: null,
+    ...noFlags, c: { 'Common name': 'Wikidata' }, m: ['Power text'] })
+  assert.deepEqual(birds.get(idOf(third)), { 'English name': third, 'Common name': 'Maschinenname', 'Power text': 'Maschinentext', 'Flavor text': 'Von einer Leserin', Note: null,
+    ...noFlags, m: ['Common name', 'Power text'], c: { 'Flavor text': 'a reader' } })
+  // A card that has nothing but a machine's text is in the file all the same.
+  assert.deepEqual(birds.get(idOf(fourth)), { 'English name': fourth, 'Common name': null, 'Power text': 'Maschinentext', 'Flavor text': null, Note: null, ...noFlags, m: ['Power text'] })
+  // The interface: a row a machine translated says so, a row by the workbook's translators does not.
+  assert.deepEqual(file.get('other').get('GAME END'), { Translated: 'Ende' })
+  assert.deepEqual(file.get('other').get('Reset'), { Translated: 'Zurück' })
+  assert.deepEqual(file.get('other').get('Language'), { Translated: 'Sprache', m: true })
+  assert.deepEqual(file.get('other').get('Expansions'), { Translated: null })
+  assert.deepEqual([...file.get('other').keys()], site.other, 'every row of the template is in the file, in the template\'s order')
+  assert.deepEqual(Object.fromEntries(file.get('parameters')), { 'Show bonus cards match symbols': { Value: false } })
+  assert.deepEqual([...file.keys()], ['birds', 'bonuses', 'goals', 'other', 'parameters'])
+  assert.equal(file.get('bonuses').size + file.get('goals').size, 0)
+  assert.equal(counted.machine, birds.size + 2)
+  // And the file as the site is given it reads back the same.
+  assert.deepEqual(JSON.parse(dump(file)).birds[idOf(third)], birds.get(idOf(third)))
+})
+
+test('a card\'s own line is taken before the plain one', () => {
+  const { file } = build(site, memoryOf([
+    { kind: 'power', en: sharedPower, t: 'für alle', ...printed },
+    { kind: 'power', en: sharedPower, ctx: second, t: 'nur hier', ...printed },
+    { kind: 'power', en: sharedPower, ctx: third, t: 'von Leuten', ...people('a reader') },
+  ]))
+  assert.deepEqual([first, second, third, fourth].map(card => file.get('birds').get(idOf(card))['Power text']), ['für alle', 'nur hier', 'von Leuten', 'für alle'])
+  assert.deepEqual(file.get('birds').get(idOf(third)).c, { 'Power text': 'a reader' })
+  assert.equal('c' in file.get('birds').get(idOf(first)), false)
+})
+
+test('a line whose English no card has any more is not built', () => {
+  const { file } = build(site, memoryOf([
+    { kind: 'name', en: first, t: 'Verwaist', ...machine, orphan: true },
+    { kind: 'power', en: sharedPower, ctx: second, t: 'verwaist', ...machine, orphan: true },
+    { kind: 'power', en: sharedPower, t: 'gilt', ...machine },
+    { kind: 'power', en: `${sharedPower} (as it once read)`, t: 'alt', ...machine },
+    { kind: 'ui', en: 'Reset', t: 'verwaist', ...machine, orphan: true },
+  ]))
+  assert.equal(file.get('birds').get(idOf(first))['Common name'], null)
+  assert.equal(file.get('birds').get(idOf(second))['Power text'], 'gilt', 'an orphan of the card\'s own gives way to the plain line')
+  assert.deepEqual(file.get('other').get('Reset'), { Translated: null })
+  assert.ok(!dump(file).includes('alt'), 'a text is found by the English of today')
+})
+
+test('a text that the list says stays English is not built from a machine\'s line', () => {
+  const lines = [
+    { kind: 'power', en: sharedPower, t: 'Maschinentext', ...machine },
+    { kind: 'name', en: first, t: 'Maschinenname', ...machine },
+    { kind: 'name', en: second, t: 'Gedruckter Name', ...printed },
+    { kind: 'ui', en: 'Reset', t: 'Maschine', ...machine },
+  ]
+  const list = [{ kind: 'power', en: sharedPower, why: 'the English tells apart two words the printed edition words the same', run: 'a run', glossary: 1, rule: 'collision' },
+    { kind: 'name', en: second, why: 'a reason' }, { kind: 'ui', en: 'Reset', why: 'a reason' }].map(line => JSON.stringify(line)).join('\n')
+  const stays = staysEnglish(`${list}\n`)
+  assert.equal(stays.size, 3)
+  const without = build(site, memoryOf(lines)).file
+  assert.equal(without.get('birds').get(idOf(third))['Power text'], 'Maschinentext')
+  const { file, counted } = build(site, memoryOf(lines), { stays })
+  assert.equal(file.get('birds').has(idOf(third)), false, 'a card whose only text stays English has no entry')
+  assert.deepEqual(file.get('birds').get(idOf(first)), { 'English name': first, 'Common name': 'Maschinenname', 'Power text': null, 'Flavor text': null, Note: null, ...noFlags, m: ['Common name'] })
+  // The list is about what a machine may not translate: a printed text stands.
+  assert.equal(file.get('birds').get(idOf(second))['Common name'], 'Gedruckter Name')
+  assert.deepEqual(file.get('other').get('Reset'), { Translated: null })
+  assert.ok(counted.staysEnglish > 0)
+})
+
+test('a machine\'s line never stands where a printed text or a text by people does', () => {
+  // A memory holds one line under a key, so the two can only meet as a card's own line and the plain
+  // one. The card's own line is taken first, but not a machine's before a person's.
+  const other = english(first)['Flavor text']
+  const { file } = build(site, memoryOf([
+    { kind: 'power', en: sharedPower, t: 'gedruckt', ...printed },
+    { kind: 'power', en: sharedPower, ctx: first, t: 'Maschine', ...machine },
+    { kind: 'flavor', en: other, t: 'von Leuten', ...people('a reader') },
+    { kind: 'flavor', en: other, ctx: first, t: 'Maschine', ...machine },
+    { kind: 'name', en: second, ctx: second, t: 'Maschine', ...machine },
+    { kind: 'name', en: second, t: 'Gedruckt', ...printed },
+  ]))
+  assert.deepEqual(file.get('birds').get(idOf(first)), { 'English name': first, 'Common name': null, 'Power text': 'gedruckt', 'Flavor text': 'von Leuten', Note: null,
+    ...noFlags, c: { 'Flavor text': 'a reader' } })
+  assert.equal(file.get('birds').get(idOf(second))['Common name'], 'Gedruckt')
+  assert.ok(!dump(file).includes('Maschine'))
+  // A printed text that was typed in for other cards only is not this card's: there the machine's stands.
+  const some = build(site, memoryOf([
+    { kind: 'power', en: sharedPower, t: 'gedruckt', ...printed, on: [second] },
+    { kind: 'power', en: sharedPower, ctx: first, t: 'Maschine', ...machine },
+  ])).file
+  assert.deepEqual([first, second, third].map(card => some.get('birds').get(idOf(card))?.['Power text']), ['Maschine', 'gedruckt', undefined])
+})
+
+test('a printed text is given to the cards it was typed in for, and with `shared` to every card that prints its English', () => {
+  const memory = memoryOf([{ kind: 'power', en: sharedPower, t: 'gedruckt', ...printed, on: [first, second] }])
+  const typed = build(site, memory).file.get('birds')
+  assert.deepEqual([first, second, third, fourth].map(card => typed.has(idOf(card))), [true, true, false, false])
+  const shared = build(site, memory, { shared: true }).file.get('birds')
+  assert.equal(shared.get(idOf(first)).o, undefined)
+  assert.deepEqual(shared.get(idOf(third)), { 'English name': third, 'Common name': null, 'Power text': 'gedruckt', 'Flavor text': null, Note: null, ...noFlags, o: ['Power text'] })
+})
+
+test('a name gets its capital by the rules of its language', () => {
+  assert.equal(asTitle('tyranovec zelenavý', 'cs'), 'Tyranovec zelenavý')
+  assert.equal(asTitle('Already', 'de'), 'Already')
+  assert.equal(asTitle('ızgara', 'tr'), 'Izgara')
+  assert.equal(asTitle('ibis', 'tr'), 'İbis')
+  assert.equal(asTitle('ibis', 'de'), 'Ibis')
+  assert.equal(asTitle('ijsvogel', 'nl'), 'IJsvogel')
+  assert.equal(asTitle('ijsvogel', 'nl-BE'), 'IJsvogel')
+  assert.equal(asTitle('ʻakepa', 'en'), 'ʻakepa')
+  assert.equal(asTitle('', 'de'), '')
+})
+
+test('the order of a file\'s rows is the order of the language\'s workbook', () => {
+  // Rows that were added to a workbook later stand at its end, whatever their id: a file built in the
+  // order of the ids would be the same texts and another file.
+  // Read from the file's text: a program's reading lists keys that are numbers in rising order.
+  const text = read('src/assets/data/i18n/de.json')
+  const de = [...text.slice(text.indexOf('\n  "birds": {'), text.indexOf('\n  "bonuses": {')).matchAll(/^ {4}"(\d+)": \{$/gm)].map(([, id]) => id)
+  assert.equal(de.length, Object.keys(JSON.parse(text).birds).length)
+  const rows = table(readWorkbook(fs.readFileSync(path.join(at.workbooks, 'de.xlsx'))), 'Birds').rows.map(row => String(row.id))
+  assert.deepEqual(de, rows.filter(id => de.includes(id)))
+  assert.notDeepEqual(de, [...de].sort((a, b) => a - b), 'and that is not the order of the ids')
 })
