@@ -24,7 +24,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 487 plates: 451 birds and 36 hummingbirds; 409 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 23 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 6 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 263 credits name who the scan comes from.
+The pack holds 487 plates: 451 birds and 36 hummingbirds; 409 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 24 more have a record and are held back: 10 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 6 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 263 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -43,8 +43,8 @@ when it was fetched on 4 December, not that this was the only time anyone asked 
 That is the 402 records that are still of the first import's 403. Nineteen more are of files that
 were found later, by the bird's name ("The plates found by the bird's name", below): their file
 pages and renditions were fetched in the same way on 4 December 2026, one rendition on 5 December,
-each once, and their pictures were cut here on 5 December from those very files. One more file
-was found in the same way and its picture cut on 7 December ("More files found by the bird's name",
+each once, and their pictures were cut here on 5 December from those very files. Two more files
+were found in the same way and their pictures cut on 7 December ("More files found by the bird's name",
 below). One record, the
 American Bittern's (card 4), was of the first import and is now of another file, a wider scan of
 the same plate, fetched on 5 December ("The American Bittern's wider scan", below).
@@ -279,7 +279,7 @@ and the credit then says each in a sentence of its own, under the plate and in t
 |---|---|---|
 | `pageSays.rights`: `"none"` | "The source states no rights in its record of the book." The plate stands on the years that were read, and on nothing the source says | 0: no record of the pack says nothing about rights at all; the tests show it on a made-up plate |
 | `pageSays.rights`: `"notice"`, with `pageSays.copyrightNotice`: `{"field": …, "words": …, "year": …}` | "The source notes a copyright of 1855 in its record of the book and says nothing else about rights." The plate stands on the years that were read. Cassin's *Illustrations* (Philadelphia, 1862): its record at the Archive has no field about rights, and one line of its description is "Copyright 1855 by John Cassin" | 6 |
-| `evidence.painter`: `{"who": …, "died": …}` beside a ground that rests on a year | "Louis Agassiz Fuertes died in 1927." The ground holds as it is written (published in the United States before 1929), and the credit does not leave out that the painter died less than 100 years ago. `read.died` quotes the words that give the year | 0: the one record that has it is held back |
+| `evidence.painter`: `{"who": …, "died": …}` beside a ground that rests on a year | "Louis Agassiz Fuertes died in 1927." The ground holds as it is written (published in the United States before 1929), and the credit does not leave out that the painter died less than 100 years ago. `read.died` quotes the words that give the year | 0: the two records that have it are held back |
 
 All are fields, not free text: the import refuses `rights` that is neither `"none"` nor
 `"notice"`, or that stands beside a statement of rights, or under a ground that rests on the
@@ -1073,17 +1073,18 @@ plate was found, in the survey's two words.
 ### More files found by the bird's name
 
 <!-- more-by-name -->
-One more record is of a file of Wikimedia Commons that was found in the same way, on 4 December
-2026, on the pages of the categories under the card's scientific name, for a bird that had no plate.
-Its file page and rendition are in `fetched.tsv` as they were fetched on 4 December, each once, and
-the record quotes under `read.name` the words of the page that give the card's scientific name, as
-the nineteen do. The picture its record pins was cut on 7 December by `cut-plate.py`. None of these
-plain cuts could enter the pack as it was: one of the plates is in the pack edited after the cut
-("The edit", above), and none is held back.
+Two more records are of files of Wikimedia Commons that were found in the same way, on 4 December
+2026, on the pages of the categories under the card's scientific name, for birds that had no plate.
+Their file pages and renditions are in `fetched.tsv` as they were fetched on 4 December, each once,
+and each record quotes under `read.name` the words of its page that give the card's scientific name,
+as the nineteen do. The pictures their records pin were cut on 7 December by `cut-plate.py`. None of
+these plain cuts could enter the pack as it was: one of the plates is in the pack edited after the
+cut ("The edit", above), and one is held back.
 <!-- /more-by-name -->
 
 | plate | what became of it |
 |---|---|
+| Princess Stephanie's Astrapia (326) | held back from the start. The file has two versions: the first of 16 April 2021, and the current one of 3 May 2021, entered with the word "lightened"; the file's embedded data names GIMP as the software used. So the file is not the scan as it was made, and the plate is held back as Pesquet's Parrot's is. Its record also names a painter who died less than 100 years ago (Gyula Madarász, 1931) beside a ground that rests on the year 1885 |
 | Red-Crowned Crane (418) | in the pack, edited after the cut. The page names the Naturalis Biodiversity Center as where the sheet is from and asks that it is named as the source; the credit names it |
 
 ## The American Bittern's wider scan

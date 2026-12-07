@@ -4086,7 +4086,7 @@ listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds
 a plate for 487 of the 747 bird and hummingbird cards (65.2%).
 409 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
-Another 23 plates have a record and are held back ("A plate can be held back" below).
+Another 24 plates have a record and are held back ("A plate can be held back" below).
 Chosen,
 a bird that has a plate is painted with it in the list and on its card,
 and the bird's page shows the plate whole with its credit under it;
@@ -4217,7 +4217,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     and the credit does not leave out that its painter died less than 100 years ago).
     No plate of the pack has the first or the third today:
     no record of the pack says nothing about rights at all,
-    the one record with such a painter is held back,
+    the two records with such a painter are held back,
     and the made-up plate of the tests shows both.
     **The six plates said "The source states no rights" until the line in the description was read**: the check read the names of the record's fields and not their words.
     The sentences have `{year}`, and `{artist}` and `{year}`, where the year and the name go, and a translation that has lost a place is not used.
@@ -4300,7 +4300,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   is refused ("A licence that asks for credit" below).
   402 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 20 were found later by the bird's name,
+  The other 21 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
@@ -4320,6 +4320,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the current one entered with "higher resolution, color, brightness",
   so that plate is held back from the start,
   as the plates of the first import with such words are.
+  So is Princess Stephanie's Astrapia's (card 326), whose file has two as well, the current one entered with "lightened".
   `check-fetched.py` now counts the versions in the file history of every fetched file page against the record's `pageSays.versions`,
   and the test fails on a plate found by the bird's name whose file has more than one version and that is not held back with the words of the current version's entry.
   `scripts/plates/decisions.json` is the hand review of those plates (51 left out for good,
@@ -4595,7 +4596,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from its wider scan,
   on 6 December,
   and those of the files found after these 19,
-  1 in all,
+  2 in all,
   on 7 December),
   the leaves and records of the books at the Internet Archive on 4 and 5 December,
   and `scripts/plates/fetched.tsv` lists every file with its address,
@@ -4618,8 +4619,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  23 are held back:
-  9 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
+  24 are held back:
+  10 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
   2 whose file carries a copyright notice in its embedded data (one of 2012, and one that names the library that gave the scan with "all rights reserved", in data that dates itself to 2012),
   1 whose page states a licence without saying clearly whom it asks to be named (the Black Vulture's, card 32, under CC BY-SA 4.0),
   1 whose page states a licence that asks for credit while its record does not hold the credit yet (the Many-Colored Fruit-Dove's,

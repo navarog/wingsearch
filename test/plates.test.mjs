@@ -337,7 +337,7 @@ test('the plates of the first import are the files and the pictures the first im
 const foundByName = Object.keys(everything).filter(id => everything[id].source.name === COMMONS && !FIRST_IMPORT.includes(id))
 // The files found by the bird's name whose pictures were cut on 7 Dec 2026 (the others were cut on 5 Dec, and the
 // American Bittern's wider scan on 6 Dec): the test of the typed numbers holds the project notes to it.
-const CUT_ON_7_DECEMBER = ['418']
+const CUT_ON_7_DECEMBER = ['326', '418']
 const nameProblems = records => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
