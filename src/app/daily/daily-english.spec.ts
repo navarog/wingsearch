@@ -218,6 +218,20 @@ describe('DailyPageComponent in another language', () => {
     expect(unmarked(second.querySelector('.name'))).toBe(true)
     // The row's own name for a screen reader holds the bird's name: the row says nothing of English.
     expect(unmarked(first.querySelector('.row'))).toBe(true)
+    // Its button holds a picture and no word, so the button's name is all it says, and that is
+    // English words whichever name fills them: around an English name and around a German one.
+    expect(first.querySelector('button.open').getAttribute('aria-label')).toBe('Open the card of Belted Kingfisher')
+    expect(second.querySelector('button.open').getAttribute('aria-label')).toBe('Open the card of Fischadler')
+    expect([first, second].map(row => english(row.querySelector('button.open')))).toEqual([true, true])
+    const state = elsewhere(cards) as { app: { translatedContent: object } }
+    store.setState({ app: { ...state.app, translatedContent: {
+      ...state.app.translatedContent, [WORDS.openCard]: { Translated: 'Karte öffnen: {bird}' },
+    } } })
+    fixture.detectChanges()
+    expect(second.querySelector('button.open').getAttribute('aria-label')).toBe('Karte öffnen: Fischadler')
+    expect([first, second].every(row => unmarked(row.querySelector('button.open')))).toBe(true)
+    store.setState(state)
+    fixture.detectChanges()
     const tiles = [...first.querySelectorAll('app-daily-tile')]
     expect(tiles.map(tile => tile.getAttribute('aria-label').endsWith('Treffer.'))).toEqual(tiles.map(tile => !english(tile)))
     expect(tiles.some(english)).toBe(true)

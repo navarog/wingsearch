@@ -156,6 +156,7 @@ export class DailyPageComponent {
         label: this.w.english(WORDS.guessNumber),
         name: englishOnly(bird, 'Common name'),
         note: this.w.english(WORDS.twin),
+        opens: this.w.english(WORDS.openCard),
         spoken: this.w.english(WORDS.guessNumber, ...(twin ? [WORDS.twin] : [])) && tiles.every(tile => tile.english),
       }
       return {
