@@ -544,9 +544,11 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         return found
       }, selector)
       const under = await missed(credit(page), '.credit, .source, .source a, .ground, .note, button.all')
-      // Who made it, where the scan is from and the link in that line, the ground and what it has
-      // beside it, the sentence about the beak, and the button.
-      expect(under.length, 'the parts under the frame').toBeGreaterThanOrEqual(6)
+      // Who made it, where the scan is from and the link in that line, the ground, the sentence about
+      // the beak, and the button: this plate's credit has those six parts and no sentence beside its
+      // ground. A credit that has one, on an edited plate from a book, takes its taps on the Acorn
+      // Woodpecker's page (plates.spec.ts).
+      expect(under.length, 'the parts under the frame').toBe(6)
       expect(under.map(part => part.part)).toEqual(expect.arrayContaining(['Wikimedia Commons', 'Plate credits']))
       expect(under.filter(part => !part.lines || part.missed.length), 'parts under the frame a tap would miss').toEqual([])
       // The frame itself takes a tap at its middle too: nothing lies over the picture.
