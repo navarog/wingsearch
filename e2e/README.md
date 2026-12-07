@@ -930,6 +930,11 @@ and every line of the bird's row in the list are hit at their middle,
 line by line,
 and each must be what is there;
 the question must still be on the page afterwards.
+The same is tried on the Double-Crested Cormorant's credit and on the Orange-Breasted Bunting's,
+each with the sentence after its ground among its lines:
+that the book's name for the bird was first given to another bird,
+and that the source states no rights.
+The test waits until the page is shown before it hits anything: a page holds back what it holds until its symbols and its fonts are there, and a tap lands on nothing that is held back.
 
 On the Coal Tit, which has six eggs, the beak marker touches neither the eggs, the wingspan nor the power text.
 On the Barn Owl, which faces neither way, it is both beak icons, faded, under a stroke at least 2px thick.
