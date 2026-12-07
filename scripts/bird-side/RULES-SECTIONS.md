@@ -275,7 +275,7 @@ number of eggs). A note of any other kind is refused, unless the kind stands in
 reason why no list of words can find it or rule it out. Today it holds one: **threats** (a threat to the
 bird, or whether its numbers rise or fall). A kind in other words ("the weight", "body mass") is refused
 with the list of kinds, so that a note cannot slip past the search by its name. A kind is added to either
-list by the lane that has the generator open, never by a writer. (G, T) The twenty use: weight (five notes),
+list by whoever has the generator open, never by a writer. (G, T) The twenty use: weight (five notes),
 wingspan (four), threats (two). Two more kinds are the generator's own and stand where their part is: the
 **map** (section 10) and the **status** (section 2).
 
@@ -551,9 +551,9 @@ Sea-Eagle). What they showed that no rule held yet, and what holds it now:
 | A page without a map made the measure of the maps inside the pages fail, and the checker counted a map among the Range's tiles that was not there | `tools/test_page_maps.py` leaves such a page out and names it (a page that lost the map its list asks for is still red); the checker counts the note that stands in the map's place |
 | The note under the food pictures says "not yet read" until the pictures are read, and changes when they are | one more round of second readings after `workshop/icons.py merge` (the checker is red until then) |
 | Brazil on the Swainson's Hawk's map (section 10) | filled on the owner's answer of 6 Dec 2026; the list of the twenty's hashes was written again with the Hawk's page and map list |
-| A note of "not found" written without one of its keys (`kind` where `what` belongs) ended in a traceback | refused in the generator's own sentence, which names the key and the kinds; the planted faults now count a traceback as no refusal (found by the second reading of the lane) |
-| A book that sets an account's name over its later pages ("TREE-PIPIT." over the page after "THE TREE-PIPIT."): the chooser took that line for the next heading and cut the account after its first page | the chooser goes on under such a line and writes into each passage below it what the line is (`heading_note`), which the proof asks for (found by the second reading of the lane) |
-| The tool that takes a writer's two lines under the map into one (`workshop/integrate.py`) took the second it found, whatever map the page draws, and had no test | it takes the line for the map as the page draws it and refuses what it cannot decide; tested, with planted faults (found by the second reading of the lane) |
+| A note of "not found" written without one of its keys (`kind` where `what` belongs) ended in a traceback | refused in the generator's own sentence, which names the key and the kinds; the planted faults now count a traceback as no refusal (found by a second reading) |
+| A book that sets an account's name over its later pages ("TREE-PIPIT." over the page after "THE TREE-PIPIT."): the chooser took that line for the next heading and cut the account after its first page | the chooser goes on under such a line and writes into each passage below it what the line is (`heading_note`), which the proof asks for (found by a second reading) |
+| The tool that takes a writer's two lines under the map into one (`workshop/integrate.py`) took the second it found, whatever map the page draws, and had no test | it takes the line for the map as the page draws it and refuses what it cannot decide; tested, with planted faults (found by a second reading) |
 
 What no code holds of these (to section 12): whether a band of a book's page is a figure of this bird and what
 lettering stands on the cut (the builder's eye; the reader of pictures comes after); which passages of an account
