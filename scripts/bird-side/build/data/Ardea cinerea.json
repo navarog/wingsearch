@@ -1,0 +1,689 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ardea cinerea",
+ "common": "Grey Heron",
+ "card": {
+  "id": 142,
+  "common": "Grey Heron",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 185,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "These large herons have 19 vertebrae in their necks.",
+  "power": "Place this bird sideways, so that it covers 2 [wetland] spaces. Pay the lower egg cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 597,
+   "page": "367",
+   "lines": [
+    [
+     597,
+     2
+    ],
+    [
+     597,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 597,
+     "page": "367",
+     "text_layer": "THE COMMON HERON. Ardea cinerea, Linneeus.",
+     "text": "THE COMMON HERON. Árdea cinérea, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Ardea cinerea, Linneeus",
+       "scan": "Árdea cinérea, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Common Heron”, Ardea cinerea, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n596/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 597,
+   "page": "367",
+   "lines": [
+    [
+     597,
+     15
+    ],
+    [
+     597,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 597,
+     "page": "367",
+     "text_layer": "On the coast of Norway it ranges to 68° N. lat., though it does not reach beyond 57\" in Sweden and Russia; while southward it is found, in suitable localities, over the greater part of Europe, and considerable numbers breed in colonies in the marshes of Northern and Central Italy, the valley of the Danube, and Southern Russia.",
+     "text": "On the coast of Norway it ranges to 68° N. lat., though it does not reach beyond 57° in Sweden and Russia; while southward it is found, in suitable localities, over the greater part of Europe, and considerable numbers breed in colonies in the marshes of Northern and Central Italy, the valley of the Danube, and Southern Russia.",
+     "differences": [
+      {
+       "text_layer": "57\"",
+       "scan": "57°"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n596/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n596/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 598,
+   "page": "368",
+   "lines": [
+    [
+     598,
+     4
+    ],
+    [
+     598,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 598,
+     "page": "368",
+     "text_layer": "To the Spanish Peninsula, the Azores, Madeira, the Canaries, the Mediterranean basin, Africa as far as Cape Colony, Ascension Island, the islands of the Indian Ocean, and Australia, the Heron is either a winter-visitor or a wanderer; but it breeds throughout Asia, from about 60° N. down to Ceylon.",
+     "text": "To the Spanish Peninsula, the Azores, Madeira, the Canaries, the Mediterranean basin, Africa as far as Cape Colony, Ascension Island, the islands of the Indian Ocean, and Australia, the Heron is either a winter-visitor or a wanderer; but it breeds throughout Asia, from about 60° N. down to Ceylon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 598,
+   "page": "368",
+   "lines": [
+    [
+     598,
+     9
+    ],
+    [
+     598,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 598,
+     "page": "368",
+     "text_layer": "In January, if the season is very mild in England, but as a rule in February, Herons resort to their breeding-places, and these are often occupied for years in succession; while, like the Rooks, in whose vicinity they often build, they usually nest in company.",
+     "text": "In January, if the season is very mild in England, but as a rule in February, Herons resort to their breeding-places, and these are often occupied for years in succession; while, like the Rooks, in whose vicinity they often build, they usually nest in company.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 598,
+   "page": "368",
+   "lines": [
+    [
+     598,
+     12
+    ],
+    [
+     598,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 598,
+     "page": "368",
+     "text_layer": "According to circumstances they avail themselves of high trees, precipitous sea-clififs, crags covered with ivy and shrubs, bare hill-sides, the walls of ruins, the level ground, low bushes, or reeds and bull-rushes.",
+     "text": "According to circumstances they avail themselves of high trees, precipitous sea-cliffs, crags covered with ivy and shrubs, bare hill-sides, the walls of ruins, the level ground, low bushes, or reeds and bull-rushes.",
+     "differences": [
+      {
+       "text_layer": "sea-clififs",
+       "scan": "sea-cliffs"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 598,
+   "page": "368",
+   "lines": [
+    [
+     598,
+     16
+    ],
+    [
+     598,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 598,
+     "page": "368",
+     "text_layer": "The nest is fiat, rather broad, and formed of sticks, with a lining of small twigs, roots and dry grass; the 3-4 eggs are uniform bluishgreen: measurements 2*5 by 17 in.",
+     "text": "The nest is flat, rather broad, and formed of sticks, with a lining of small twigs, roots and dry grass; the 3–4 eggs are uniform bluish-green: measurements 2·5 by 1·7 in.",
+     "differences": [
+      {
+       "text_layer": "fiat",
+       "scan": "flat"
+      },
+      {
+       "text_layer": "bluishgreen",
+       "scan": "bluish-green"
+      },
+      {
+       "text_layer": "2*5 by 17",
+       "scan": "2·5 by 1·7"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 598,
+   "page": "368",
+   "lines": [
+    [
+     598,
+     18
+    ],
+    [
+     598,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 598,
+     "page": "368",
+     "text_layer": "Incubation lasts 25-26 days (W. Evans); and a second clutch of eggs is sometimes laid while the first brood is still in the nest.",
+     "text": "Incubation lasts 25–26 days (W. Evans); and a second clutch of eggs is sometimes laid while the first brood is still in the nest.",
+     "differences": [
+      {
+       "text_layer": "25-26",
+       "scan": "25–26"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 598,
+   "page": "368",
+   "lines": [
+    [
+     598,
+     20
+    ],
+    [
+     598,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 598,
+     "page": "368",
+     "text_layer": "Heronries are occupied from spring to August,' and are occasionally visited in the winter, but except in the breeding-season the bird is often solitary and shy.",
+     "text": "Heronries are occupied from spring to August, and are occasionally visited in the winter, but except in the breeding-season the bird is often solitary and shy.",
+     "differences": [
+      {
+       "text_layer": "August,' and",
+       "scan": "August, and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 598,
+   "page": "368",
+   "lines": [
+    [
+     598,
+     22
+    ],
+    [
+     598,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 598,
+     "page": "368",
+     "text_layer": "The food consists of reptiles, molluscs, crustaceans, worms, insects, small mammals — such as water-rats and field-mice, and still more largely of eels, pike, flounders and other coarse fish, but trout and the young of water-fowl are not despised.",
+     "text": "The food consists of reptiles, molluscs, crustaceans, worms, insects, small mammals—such as water-rats and field-mice, and still more largely of eels, pike, flounders and other coarse fish, but trout and the young of water-fowl are not despised.",
+     "differences": [
+      {
+       "text_layer": "mammals — such",
+       "scan": "mammals—such"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 598,
+   "page": "368",
+   "lines": [
+    [
+     598,
+     28
+    ],
+    [
+     598,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 598,
+     "page": "368",
+     "text_layer": "The alarm-note \\?> Q.\\o\\idfrajik, frank, which is especially startling to other birds, but at the nest it is a prolonged kronk or kraak.",
+     "text": "The alarm-note is a loud frank, frank, which is especially startling to other birds, but at the nest it is a prolonged kronk or kraak.",
+     "differences": [
+      {
+       "text_layer": "\\?> Q.\\o\\idfrajik, frank",
+       "scan": "is a loud frank, frank"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 598,
+   "page": "368",
+   "lines": [
+    [
+     598,
+     35
+    ],
+    [
+     598,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 598,
+     "page": "368",
+     "text_layer": "Length 36 in.; wing 17 \"25 in.",
+     "text": "Length 36 in.; wing 17·25 in.",
+     "differences": [
+      {
+       "text_layer": "17 \"25",
+       "scan": "17·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 598,
+   "page": "368",
+   "lines": [
+    [
+     598,
+     35
+    ],
+    [
+     598,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 598,
+     "page": "368",
+     "text_layer": "Length 36 in.",
+     "text": "Length 36 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up"
+   ],
+   "label": "Length",
+   "value": "36",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "91.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 598,
+   "page": "368",
+   "lines": [
+    [
+     598,
+     35
+    ],
+    [
+     598,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 598,
+     "page": "368",
+     "text_layer": "wing 17 \"25 in.",
+     "text": "wing 17·25 in.",
+     "differences": [
+      {
+       "text_layer": "17 \"25",
+       "scan": "17·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n597/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "17·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range2",
+     "nest1",
+     "habitat2",
+     "nest2",
+     "nest3",
+     "nest4",
+     "food1",
+     "nest5",
+     "size1",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 597,
+   "parts": [
+    [
+     "The Heron sometimes",
+     "in 1856."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 597,
+   "parts": [
+    "In France there is one",
+    {
+     "leaf": 598,
+     "p": [
+      "very large heronry",
+      "many districts."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "range2",
+  "nest1",
+  "habitat2",
+  "nest2",
+  "nest3",
+  "nest4",
+  "food1",
+  "nest5",
+  "size1",
+  "number1",
+  "number2"
+ ]
+}

@@ -1,0 +1,1001 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sterna forsteri",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird it looks most like is the common tern. Its upper side is pale grey and its underside white.",
+   "key_sha256": "f4e902e543c574cae96a58c1c47aee1700b552eb7cb5693f4b0a28b586248d70",
+   "note": "The grounds say 'most similar to […]', and the line keeps this.",
+   "rests_on": [
+    "wp:lead/p5/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the two are unlikely to be mixed up, for this tern then has a black mask at the eye. In breeding plumage they look much more alike.",
+   "key_sha256": "3eb4825f9adab42b829d5b741b1b1e265540203cb5c267c2209bad0aa1c4e11d",
+   "note": "The grounds say 'unlikely to be […]', and the mask 'remains' in winter.",
+   "rests_on": [
+    "wp:lead/p6/s1",
+    "wp:lead/p5/s4"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it similar to a bird it names S. hirundo, but larger: the bill longer and stouter, the wings shorter, the tail longer, the feet larger.",
+   "key_sha256": "40d0ea4361b07a1f966fcd309172851cbef96b591d1fc70757357ff4503ebcb2",
+   "note": "Coues 1903 says 'Similar to S. hirundo; larger; bill longer, stouter; wings shorter, tail longer; feet larger', and the line matches it.",
+   "rests_on": [
+    "like"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book tells what first drew attention to this tern: its two streamers are white on the outer web and dusky grey on the inner, exactly the reverse of hirundo’s. Writers, it adds, have perhaps made too much of so handy a mark.",
+   "key_sha256": "77cac87890893b9fc54707352fcdfc56c106663d885d7f8f470d0f641d3f005a",
+   "note": "The book says the streamers are 'white on the outer web, dusky-gray on the inner', 'exactly the reverse of hirundo', that this 'was the first to draw attention to forsteri', and that 'writers have perhaps laid too much stress upon it'. The hedge 'perhaps' is kept.",
+   "rests_on": [
+    "streamers"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is named for Johann Reinhold Forster, a German naturalist: he was the first to suggest that this tern was a different bird from the common tern.",
+   "key_sha256": "6e655ab3118f404e12ae098b281011fd020448f0590a7da1f8e8bb2a2f4803df",
+   "note": "The grounds say it was named 'in honor of […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 33–36 cm",
+   "key_sha256": "4e829320f5a0d2c7f13844abd1d77c23c62370252b02e9f61a83005286f1db8e",
+   "note": "The sentence gives '33–36 cm […]'.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 78–80 cm",
+   "key_sha256": "fe6d7c7ef3e460221a5da19d899364f8405ca92cb697007f3e883c7a767aa826",
+   "note": "The sentence gives 'a 78–80 cm ... wingspan'.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 130–190 g",
+   "key_sha256": "3f303814a34048da9ad6c4527d23428d3b3990e5b04e4f5861476b87171e57b6",
+   "note": "The sentence gives 'a weight ranging […]'.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on the breeding adult: the bill is orange-yellow, black for nearly its end half, and yellowish at the very tips. The black cap barely takes in the eye, whose lower lid is white.",
+   "key_sha256": "1109b703432728f40c94c7ec7673b275716048023a8dece3ba2d87b04b8024ac",
+   "note": "Coues says the bill is 'orange-yellow, black for nearly its terminal half, the extreme points of both mandibles yellowish', and the cap is 'barely embracing eye (the lower lid of which is white)'. The line matches both.",
+   "rests_on": [
+    "bill",
+    "cap"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives the breeding bird a deep black cap that runs down the neck, and bright orange legs.",
+   "key_sha256": "162f5f739b2c35e26b6039a0234411a05d05e6aa6416594a836e1fe00933d4ae",
+   "note": "The grounds say 'When breeding, an […]' and 'bright orange legs'. The legs sentence is not tied to breeding, but saying the breeding bird has them goes against nothing in the grounds.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter plumage, the book says, the black cap is more or less mixed with white. There is always a good deal of black on the nape, and a clear black bar runs along the sides of the head and takes in the eyes.",
+   "key_sha256": "8a79d6d90dd2a1f5efd9bb1825cd5399ba40473870471a924843377a261b4e83",
+   "note": "Matches Coues 1903: 'black cap more or less variegated with white', 'always considerable black on the nape', 'a distinct black bar ... embracing eyes'. Calling it 'the book' fits the grounds.",
+   "rests_on": [
+    "wintercap"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article’s bird, when not in breeding plumage, has a white crown, a black bill and legs of a dull brownish red.",
+   "key_sha256": "a8d016d31740b49a7ba1a35174a21fdfa56e731c5b90f878a38950952daeb3e0",
+   "note": "'In its non […].' The bill and legs sentence carries no plumage limit, so saying it of the non-breeding bird is not more than it says.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is a tern of the marshes. The water may be fresh, brackish or salt.",
+   "key_sha256": "e96755937d977e0d82b9c8f9b0d3c6801095fbdf847d2ff71d09a966fd27c474",
+   "note": "'a marsh dwelling species' and 'can be found […]'. 'May be' keeps the hedge of 'can be found'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it is found above water that is shallow and open, far inside a marsh.",
+   "key_sha256": "8ae02cecc5f07588f79f2d544f12c034eddd1fd460ab5880801f31435fb2c6b6",
+   "note": "'It is often […].' The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main homes are marshes and salt marshes, estuaries, islands, and marshy ground around lakes and streams.",
+   "key_sha256": "d9a05ba75f28160df9c8a91125e0f4b72a9d6bac47c91495471cde4bcb05e5b5",
+   "note": "Lists the same habitats as 'Main habitats are […].'",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish are the main part of its food.",
+   "key_sha256": "29dbce834be96e5f6f1bd2c5466d136e6c502ab3d39a4fe89215402f76d3f5a6",
+   "note": "'The major constituent […].'",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In fresh water its common prey includes trout, perch, carp, sunfish and minnows. In brackish or sea water it often eats herring, menhaden and pompano.",
+   "key_sha256": "e3f76a18054e3742d3f511b62f31ac5cade559762f4ffa78abb1b3d3b3ad64a8",
+   "note": "The prey named are all among 'common prey in freshwater' and those 'often consumed in […]'. Leaving some out is no fault.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are often eaten too, such as grasshoppers, dragonflies and caddisflies. Crustaceans, amphibians and the larvae of water insects can add to the diet.",
+   "key_sha256": "40dacefa15931ecf0b8b11031bba5de534a7bc1d9eb0637a8a21c0bd8f7ac89d",
+   "note": "'Insects such as […]' and larvae, crustaceans and amphibians 'can complement the diet'. The hedges are kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches fish by plunge-diving, though it does not go deep. Usually it hovers first, then dives head first with its wings partly folded back.",
+   "key_sha256": "ec7b8cece1f2cb652f648534bc98c157af85980078890279d61ad2f560917ac6",
+   "note": "'shallow plunge-diver' and 'The attack usually […].' 'Usually' is kept.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:Behavior/p1/s2",
+    "wp:Diet_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "06e27a5bd2f34840764663e90448507a8a2dc9fff1d012bf55283d81ce3c5b64",
+   "note": "The source says 'A typical clutch […]'. The figure drops the hedge 'typical', so it can be read as the full range.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs may last: 24–25 days",
+   "key_sha256": "9fd06c976e2dd9c808c3ee5ed5241c9a1f91c7064204f648bb5351de69d2053d",
+   "note": "The ground says \"may last 24 […]\". The line keeps the hedge \"may\" and gives the same span.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: 28 days",
+   "key_sha256": "2077a215cf44910bf531254816c047b03d481d664e7daeada7cbe832b827b111",
+   "note": "The ground says \"Fledging occurs 28 […]\", which is the same figure and the same thing measured.",
+   "rests_on": [
+    "wp:Reproduction/p2/s6"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the nest is commonly in marshes, and that the eggs are commonly laid on grass or seaweed.",
+   "key_sha256": "8013f4b73b9160c3afe12294c4f10407c39534a060807e55afb65c2c3d0664d7",
+   "note": "The grounds say \"Nest commonly in marshes\" and \"commonly laid on grass or seaweed\" (Coues, 1903), and the line keeps both hedges and the year. The second fragment does not show its subject, but it plainly refers to the eggs.",
+   "rests_on": [
+    "nest",
+    "laid"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the article, nests are built of the marsh plants next to them. Many count as floating nests: marsh grasses resting on top of plants, or on rafts of plants that float.",
+   "key_sha256": "fb0611e994436367f03d7d36c6547ba076cf79533755cb1d0303bb3edae20c11",
+   "note": "The grounds say nests are \"composed […]\" and \"Many nests are […]\". The line keeps \"many\" and the two placements.",
+   "rests_on": [
+    "wp:Nest/p1/s3",
+    "wp:Nest/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs, by the 1903 book: of changing tone, from buffy or pale brownish to olive-coloured, freely but unevenly spotted and dashed with shades of brown and blackish.",
+   "key_sha256": "df2a10d16f00f6d62e41fe27f1151cad3f5c2b1c84e421016498b3de24fe0e6a",
+   "note": "The ground says \"of variable tone from buffy or pale brownish to olivaceous, freely but irregularly spotted and dashed with different shades of brown and blackish\" (Coues, 1903). The line renders this faithfully in plainer words.",
+   "rests_on": [
+    "eggs",
+    "eggslook"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually the chicks are four days old when they leave the nest with their parents, for places where plants grow thicker.",
+   "key_sha256": "0eff58a2b529397382d26b6a0d5a6e58bb03e847b529dd298fd9a19a9b15a367",
+   "note": "The ground says \"usually leave the […]\". The line keeps \"usually\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "chick1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nestlings, says the 1903 book, are buffy-brown, turning white on the belly, with black blotches on the upper parts.",
+   "key_sha256": "9cbf719132cf3b0538913d501533cbaf7c3456d93db188ecf11d7232edaa956a",
+   "note": "The ground says \"Nestlings buffy-brown, whitening on the belly, blotched with black on the upper parts\" (Coues, 1903). The line matches it.",
+   "rests_on": [
+    "nestlings"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in colonies. One may hold just a few pairs, another a thousand birds.",
+   "key_sha256": "c82d40184cc35039d32208ec4545777fc8b6e4c8cc8e1c4f9204a18dd662a9bb",
+   "note": "The grounds say \"colonial nesting species\" and \"may vary in […]\". The line keeps \"may\" and the span.",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Disturb a nest, and the colony mobs whoever did it: the terns dive at the intruder, calling loudly.",
+   "key_sha256": "1e76337f2b9367f4d6a52fac8c699e74cd756d3e65e8c5bcd0b3e9245e4b3c93",
+   "note": "The ground says \"if a nest […]\", which the line restates.",
+   "rests_on": [
+    "wp:Mobbing/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents care for the brood. By day it tends to be the male who guards the nest more often; at night the female is present more.",
+   "key_sha256": "cac212e6c8f7f6c95076da0d3e47fc5cbf0d97f97d03b4793b48d157f7d56fb8",
+   "note": "The grounds say \"Both parents are […]\". The line keeps the hedge \"tend\".",
+   "rests_on": [
+    "wp:Behavior/p3/s1",
+    "wp:Behavior/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its common call is a falling “kerr”. Attacking in defence, it gives a threat call: a low, harsh “zaar”.",
+   "key_sha256": "3d03e17b4ff0fe23889de082d9a19c44fc3e2359378133c45a8360890793d5b2",
+   "note": "Matches \"common call … is a descending kerr\" and \"threat call used […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In courtship the male offers the female fish, and she begs for food with a run of “kerr” calls.",
+   "key_sha256": "b5e4c13720f5b4e3067e1bed2237641e95d0c332f40ef85b0808c037c6d21f54",
+   "note": "Matches \"offering of fish […]\" and \"a succession of […]\".",
+   "rests_on": [
+    "wp:lead/p4/s4",
+    "wp:Vocalization/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled whole for the book’s “North America at large”. The book’s words on where the bird breeds and where it winters name only the ends of each range, and are not drawn; so Brazil is not filled. “About this map” lists them.",
+   "key_sha256": "e366a9c57e0b1f5334d74cd27fb783b54ac82d16ed49494390bd9ed96f45de70",
+   "note": "The map fills North America under Lives for \"North America at large\". It lists \"breeds locally from Texas to the Fur countries; winters as far as Guatemala and even Brazil\" as named in the book, not drawn, and Brazil is not among the filled areas.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding grounds lie inland: the south of Canada and the north of the United States. For the winter it moves south: to Mexico, the Caribbean, the southern United States and the north of Central America.",
+   "key_sha256": "4769d3650522292a432055a0483893404ce7727356e9c31305f227d4bff834eb",
+   "note": "Matches \"breeds inland in […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it common in North America at large: breeding locally from Texas to the “Fur countries”, both along the coasts and inland, and wintering as far as Guatemala and even Brazil.",
+   "key_sha256": "731121c33ed1b252dff50024f528ad108a0212e660e460e5e7d97b15737b8ecb",
+   "note": "The grounds give Coues, Key to North American Birds, 1903, as a book. The line follows \"North America at large, common; breeds locally from Texas to the Fur countries, both coastwise and inland; winters as far as Guatemala and even Brazil\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In western Europe it is a rare stray, yet one turns up every year or nearly so. A number of times it has spent the winter in Great Britain and in Ireland.",
+   "key_sha256": "ecad6b6cdc00e696c5f091a34fa0d4fa42e17894edad03f2042a14038a27f3ef",
+   "note": "\"Every year or nearly so\" covers both \"rare but annual vagrant\" and \"near-annual vagrant\". \"A number of times\" follows \"on a number […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Habitat_and_distribution/p4/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The spoiling of its marshes may be a threat. Boating may also affect the plants of the nests and add to erosion, and that may spoil the terns’ nesting grounds further.",
+   "key_sha256": "0c43727b9d12247186eba530ee46fd0feec3ce9edcc9891cfcd1601f1cf27214",
+   "note": "Keeps the hedges in \"degradation of marsh […]\" and \"Boating activity may […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under a U.S. act, “Migratory Birds Treaty”, it is a listed species. It is an endangered bird in Wisconsin and Illinois, and one of special concern in Minnesota and Michigan.",
+   "key_sha256": "53630f11fa0d212b6427ff9e4fbdde62fbaea49819f3ba4bd2feef8e2b082361",
+   "note": "Matches \"listed under the […].\" and \"endangered in Illinois […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "con4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Protecting wetlands and adding man-made nesting sites may help it where the risk is high.",
+   "key_sha256": "1577dcfa5c63f3285734c09bfd955345102a5f811529a6b73f997c0c93a8609a",
+   "note": "Keeps the hedge in \"Preservation of wetlands […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "con4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Wisconsin, most notably, people built platforms for nesting, and terns were recorded using them, with overall success.",
+   "key_sha256": "626332dbdb38306fe793876ef50f6ec5291cf3c8d2b83d0699d995c762338454",
+   "note": "Rests on \"recorded using man […]\" and \"They demonstrated overall success\". \"For nesting\" is borne out by the terns using them instead of a natural nest.",
+   "rests_on": [
+    "wp:Nest/p4/s1",
+    "wp:Nest/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ducks and grebes with nests nearby often benefit when the terns turn on a possible predator.",
+   "key_sha256": "4a658de3475cfefcd503e06afcf9692ad52035c1cff82720bfbc2952aec4557d",
+   "note": "The line keeps the hedge: \"often benefit from […]\" becomes \"often benefit when the terns turn on a possible predator\". Ducks and grebes […] match \"with nests nearby\".",
+   "rests_on": [
+    "wp:Mobbing/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yellow-headed blackbirds that share the terns’ nesting places have been known to join in the mobbing of a predator.",
+   "key_sha256": "2ba19ce3d83e027eed1b94f61fe3fd5da2d96334bde7c54d18449d9bc0273f31",
+   "note": "The grounds say \"Yellow-headed blackbirds […]\". The line restates this faithfully, with the same hedge \"have been known\".",
+   "rests_on": [
+    "wp:Mobbing/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Manitoba, its nests are strongly tied to muskrat houses, which are much sought after as places to nest.",
+   "key_sha256": "f0de5e8aa7755ce7b5743d8f6b376e376804ef91526bd6b6e27bab6f0aea78de",
+   "note": "The grounds say \"In Manitoba, there […]\" and that these are \"highly solicited nesting grounds\". \"Much sought after as places to nest\" is a fair plain rendering.",
+   "rests_on": [
+    "wp:Nest/p1/s5",
+    "wp:Nest/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may drop a fish and catch it again before it swallows it.",
+   "key_sha256": "bd8fc27cda50876b0982bd5caeb7aa6c8bab08f1c8f2a9c491fd893203d16ffd",
+   "note": "The grounds say \"Prey handling behavior […]\". The line keeps the \"may\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thomas Nuttall gave the tern Forster’s name. A 1903 book adds a second English name for it: Havell’s Tern.",
+   "key_sha256": "66a028ebad1876fa1cec9030de027caf1447fb9e2f6032c737481f6a20098b87",
+   "note": "Wikipedia says the tern \"was named […]\". Coues's 1903 Key lists \"Forster's Tern. Havell's Tern.\", so a second English name in a 1903 book is carried.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the adult in winter plumage the same book says: in this plumage the bird is “S. havelli Aud.”",
+   "key_sha256": "1960fd062f205cb120187572f82bcbc3d46b5056796524071a3da098eee16a7b",
+   "note": "The 1903 Key says under \"Adult, winter plumage\": \"(In this plumage the bird is S. havelli Aud.)\". The line quotes it exactly.",
+   "rests_on": [
+    "havelli"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sterna, the name of its genus, comes from “stearn”, an Old English word for a tern.",
+   "key_sha256": "059f5dc89e841f9f458e059710f4d385a1a0e430d650bc199593d381c2b0d8a0",
+   "note": "The grounds say \"The genus name […]\\\"\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book’s length is greater than Wikipedia’s, and its “extent” a little less than Wikipedia’s wingspan. “Extent” is the book’s word; this page reads it as the spread of the wings.",
+   "key_sha256": "efe521bb5c79a7c970a015c98fed4993152c84c17e76307a74c32440f3853bc5",
+   "note": "The book's \"Length about 15.00\" (inches) is 38.1 cm, more than Wikipedia's 33–36 cm. Its \"extent 30.00\" is 76.2 cm, a little less than the 78–80 cm wingspan. The line names \"extent\" as the book's word and the page's reading of it as its own.",
+   "rests_on": [
+    "wp:lead/p5/s1",
+    "len",
+    "wp:lead/p5/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, and a cricket is meant to stand for “grasshoppers”. All three words are Wikipedia’s.",
+   "key_sha256": "bc8a27d2c63bbe6ebfecd448ca118dbe38992d2ea5dfdf571ef9c1157d6d65eb",
+   "note": "The beetle picture was held to be a \"stand-in\" for \"insects\". The cricket picture was \"unread\", so \"is meant to stand for\" claims no more than intent. \"insects\", \"grasshoppers\" and \"insect larvae\" all stand in the Wikipedia sentences.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:Diet_and_feeding/p1/s4",
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeds locally from Texas to the Fur countries”, and the map does not draw it: a limit (“from … to”): Texas is one end of it, and no area of the map’s set is named “the Fur countries”.",
+   "key_sha256": "825cea40548d2a99960fb4693a36b79765a956aa74d9ceaecabe53c4fd51abdd",
+   "note": "The book's words are \"breeds locally from Texas to the Fur countries\", a from–to limit and not a list of breeding areas. The line rightly says the map does not draw it.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “winters as far as Guatemala and even Brazil”, and the map does not draw it: a limit (“as far as”): the two names after it are ends of the winter range, not places of their own.",
+   "key_sha256": "815af63af8e2f3ac9a3f476ed7d6acc5d28b64295c42ebaefb4c72753c5f6dbc",
+   "note": "The book's words are \"winters as far as Guatemala and even Brazil\". That is a limit (\"as far as\"), so it is rightly left undrawn.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled from a book of 1903. Canada is marked “Breeds”, and Mexico and the Caribbean “Winters”, for one sentence of Wikipedia’s; Canada is filled whole, though that sentence names only its south. The United States stays “Lives”: the first line below has the bird breed in its north and winter in its south. Western Europe, in the third line, is not drawn.",
+   "key_sha256": "2028f419beee2e311d7e7ceeb6893135d734e91e4dcb5f928571ffd0c24fcb26",
+   "note": "The map fills Lives: North America from Coues 1903, Breeds: Canada and Winters: Mexico, Caribbean from the sentence that names only \"southern Canada\". The same sentence has the bird breed in the northern and winter in the […]. The western Europe vagrant line is not drawn.",
+   "rests_on": [
+    "range",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:Habitat_and_distribution/p4/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North America at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9d0462537626ceb0289d757d8dabb6c6f0b58272fa8ce0e25246eea1f9e7e1bf",
+   "note": "\"North America at large, common\" names the area by its name and says the bird is found there, which fits Lives. Under the rule the whole area is filled even if the book means only part of it.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a88d65e36eea8aaa1a2abf3fd089efcc4eb839d6b2e9c35553f8d1874244b363",
+   "note": "\"It breeds inland ... in ... southern Canada\" says the bird breeds in a part of Canada. Under the stated clause a part fills the land whole.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Mexico” and “Caribbean” are filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico, the Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4cb435f63e3eb5ac103b06fa81be8554171212b8f976126beb67b883eceecee0",
+   "note": "\"migrates south to […] ... Mexico, the Caribbean\" says, without a hedge, that the bird winters in both.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ae83135302dab3b5235c25595413344146ad16278a987a907180a85442d205fa",
+   "note": "\"According to the […] ... is of little concern\" matches least concern. It gives no other status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3e341d8baf75f050dfe2a09216349a4017eded691cb4631b6c9414233a3955dc",
+   "note": "The Migratory Bird Treaty Act and the endangered or special-concern listings in Illinois, Wisconsin, Michigan and Minnesota are a federal law and state lists. None of them is a Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The common tern’s look-alike",
+   "key_sha256": "19e19bb047c9930167b6466fb04b2d962d08df575e98c03a1ec74e3ed6ad2ebf",
+   "note": "\"It is most […]\" and Coues's \"Similar to S. hirundo\" carry the title \"the common tern's look-alike\".",
+   "rests_on": [
+    "wp:lead/p5/s2",
+    "wp:lead/p6/s1",
+    "wp:lead/p5/s4",
+    "like",
+    "streamers",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "e861a6ccd5a2ddaa526ba3a6519b09031a35e077f2432aea49fd2c57dfcabb87",
+   "note": "\"33–36 cm […]\" is a length, as the row name says.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in a 1903 book",
+   "key_sha256": "1b132a4b61b815459c493ba60eaae2e687b648487e2ae0b2e1a6157753a4a132",
+   "note": "Coues 1903 gives \"Length about 15.00\", which the row name rightly calls a length from a 1903 book. The figure keeps the hedge \"about\". The unit is not printed in the ground, and 38.1 cm reads it as inches.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "3d82e3017975146dc4d8f050582783847b15718459feccf41aec776883e40927",
+   "note": "The row stands over \"a 78–80 […]\", so \"Its wings, spread\" names the wingspan correctly.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Extent” in the 1903 book",
+   "key_sha256": "a979b7f2db41662bbf80928e3d16c026e346604bb32a28f84e8790d737249771",
+   "note": "The row stands over \"extent 30.00\" from Coues, Key to North American Birds, vol. 2, 1903, so the word and the year are right. 30.00 inches is 76.2 cm.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c70010a696730c46e30eed6b994e47a12740e97b0dd90f2cff58ef389ab481ea",
+   "note": "Under the title stand length, wingspan and weight, and the bill, cap, crown and leg colours from the article and the 1903 book. That is size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p5/s1",
+    "wp:lead/p5/s1",
+    "wp:lead/p5/s1",
+    "len",
+    "ext",
+    "bill",
+    "cap",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3",
+    "wintercap",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The typical clutch.",
+   "key_sha256": "45c0e594c1b844e22a7469701ba939ffc10dc6f278aa24efe1abe1b25c5e8e7e",
+   "note": "The ground says \"A typical clutch […]\", which carries \"The typical clutch\" over 2–4 eggs.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "fed6413d3acf63ebf412996ed7cdc41597682d5aa2fae396402b9fbb1fc25324",
+   "note": "The quotation is \"eggs 2–3\" from Coues, Key to North American Birds, vol. 2, 1903, p. 1010, so \"A 1903 book\" names the right kind of source and year.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", which the label introduces as it stands.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "2dfb9a98d67e9de5cf9fbcd7e05f106567ac47c7103c99798d45806831643272",
+   "note": "Under the title stand colonial nesting, mobbing of nest predators, parental care, the \"kerr\" and \"zaar\" calls, and courtship feeding with begging calls. That is behaviour and voice, and the title claims nothing beyond it.",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2",
+    "wp:Mobbing/p1/s1",
+    "wp:Behavior/p3/s1",
+    "wp:Behavior/p3/s2",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:lead/p4/s4",
+    "wp:Vocalization/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "0842de9778db1af3036fb245b2032a7d7b04365812fc008b9d5baf09f29a20b9",
+   "note": "The title \"Eggs in a clutch\" names what stands under it, \"two to four\", which rests on \"A typical clutch […].\" It claims nothing more.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The typical clutch.",
+   "key_sha256": "fb0640163b8c9d9c3e658fd8effebae806d1722cbc81e9c0f9c4e28955cb03c5",
+   "note": "\"The typical clutch.\" keeps the source's hedge \"A typical clutch […]\". It does not present two to four as the full range.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, and a cricket is meant to stand for “grasshoppers”. All three words are Wikipedia’s.",
+   "key_sha256": "d221e61690094e5c9233a90a81cd7f3e69af4ee117323b6502b247f9ce1a13cd",
+   "note": "“Insects”, “grasshoppers” and “insect larvae” all appear in the Wikipedia sentences given. The beetle picture is judged a stand-in for “insects”, and the cricket picture is read as a grasshopper or cricket that fits “grasshoppers”, so the note claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:Diet_and_feeding/p1/s4",
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The eggs, by the 1903 book: of varying tone, from buffy or pale brownish to olive-coloured, freely but unevenly spotted and dashed with shades of brown and blackish.",
+   "key_sha256": "ea760c1ad3bed89343a65c11fa239a7f4dfcb7a8315e73f57c4b03bcfb3181b0",
+   "note": "Coues 1903, p. 1010: \"of variable tone from buffy or pale brownish to olivaceous, freely but irregularly spotted and dashed with different shades of brown and blackish\". The line is a faithful plain-word rendering, and it names the right book and year.",
+   "rests_on": [
+    "eggs",
+    "eggslook"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three words are Wikipedia’s.",
+   "key_sha256": "ec9386119aa924d9252513e2c3edf284370ea534a53c3e43098969332060a281",
+   "note": "The note admits the beetle picture is only a stand-in for \"insects\". \"insects\", \"grasshoppers\" and \"insect larvae\" all stand in the Wikipedia sentences given, so \"All three words are Wikipedia's\" holds.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:Diet_and_feeding/p1/s4",
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  }
+ ]
+}

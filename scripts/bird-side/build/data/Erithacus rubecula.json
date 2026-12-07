@@ -1,0 +1,636 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Erithacus rubecula",
+ "common": "European Robin",
+ "card": {
+  "id": 121,
+  "common": "European Robin",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 22,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Folklore says the bad or good fortune you bring to a robin will come back to you.",
+  "power": "From the supply, gain 1 food of a type you already gained this turn.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 155,
+   "page": "37",
+   "lines": [
+    [
+     155,
+     2
+    ],
+    [
+     155,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "37",
+     "text_layer": "THE REDBREAST. Erithacus rubecula (Linnsus).",
+     "text": "THE REDBREAST. Eríthacus rubécula (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Erithacus rubecula (Linnsus)",
+       "scan": "Eríthacus rubécula (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Redbreast”, Erithacus rubecula (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n154/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 155,
+   "page": "37",
+   "lines": [
+    [
+     155,
+     4
+    ],
+    [
+     155,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "37",
+     "text_layer": "The Redbreast, familiarly known as the Robin, is probably the most characteristic of our British species; for, in addition to the early and legendary associations which combine to render it a favourite, it is also a resident species, conspicuous from its bright plumage.",
+     "text": "The Redbreast, familiarly known as the Robin, is probably the most characteristic of our British species; for, in addition to the early and legendary associations which combine to render it a favourite, it is also a resident species, conspicuous from its bright plumage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n154/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 155,
+   "page": "37",
+   "lines": [
+    [
+     155,
+     8
+    ],
+    [
+     155,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "37",
+     "text_layer": "Generally distributed throughout the British Islands, it has undoubtedly increased in the north with the spread of plantations, and it is now found breeding in some of the Hebrides and sparingly in the Orkneys, although as yet only a migrant in the Shetlands.",
+     "text": "Generally distributed throughout the British Islands, it has undoubtedly increased in the north with the spread of plantations, and it is now found breeding in some of the Hebrides and sparingly in the Orkneys, although as yet only a migrant in the Shetlands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n154/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 156,
+   "page": "38",
+   "lines": [
+    [
+     156,
+     3
+    ],
+    [
+     156,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "38",
+     "text_layer": "Southwards it breeds throughout Europe down to the South of Spain (where it is very local), North-western Africa, the Canaries, Madeira and the Azores; eastward, across Russia — where it is not abundant — to the Ural Mountains.",
+     "text": "Southwards it breeds throughout Europe down to the South of Spain (where it is very local), North-western Africa, the Canaries, Madeira and the Azores; eastward, across Russia—where it is not abundant—to the Ural Mountains.",
+     "differences": [
+      {
+       "text_layer": "Russia — where it is not abundant — to",
+       "scan": "Russia—where it is not abundant—to"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 156,
+   "page": "38",
+   "lines": [
+    [
+     156,
+     16
+    ],
+    [
+     156,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "38",
+     "text_layer": "The nest, made of dead leaves and moss, lined with hair and a few feathers, is placed in banks, holes of walls, amongst ivy, and in hollow trees; but pages might be filled with details of the extraordinary sites sometimes selected.",
+     "text": "The nest, made of dead leaves and moss, lined with hair and a few feathers, is placed in banks, holes of walls, amongst ivy, and in hollow trees; but pages might be filled with details of the extraordinary sites sometimes selected.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 156,
+   "page": "38",
+   "lines": [
+    [
+     156,
+     19
+    ],
+    [
+     156,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "38",
+     "text_layer": "The 5-6, often 7 eggs, are usually white with light reddish blotches, but sometimes they are pure white: measurements, \"8 by \"6 in.",
+     "text": "The 5–6, often 7 eggs, are usually white with light reddish blotches, but sometimes they are pure white: measurements, ·8 by ·6 in.",
+     "differences": [
+      {
+       "text_layer": "\"8 by \"6 in",
+       "scan": "·8 by ·6 in"
+      },
+      {
+       "text_layer": "5-6",
+       "scan": "5–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 156,
+   "page": "38",
+   "lines": [
+    [
+     156,
+     21
+    ],
+    [
+     156,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "38",
+     "text_layer": "Nesting begins in March, and two, or even three broods are produced in the year.",
+     "text": "Nesting begins in March, and two, or even three broods are produced in the year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 156,
+   "page": "38",
+   "lines": [
+    [
+     156,
+     22
+    ],
+    [
+     156,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "38",
+     "text_layer": "The song, musical but of little compass, is resumed after the moult.",
+     "text": "The song, musical but of little compass, is resumed after the moult.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 156,
+   "page": "38",
+   "lines": [
+    [
+     156,
+     23
+    ],
+    [
+     156,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "38",
+     "text_layer": "The food is mostly insects and worms, but berries and fruit are by no means despised, and in winter, as is well known, bread-crumbs, meat, &c. are acceptable.",
+     "text": "The food is mostly insects and worms, but berries and fruit are by no means despised, and in winter, as is well known, bread-crumbs, meat, &c. are acceptable.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 156,
+   "page": "38",
+   "lines": [
+    [
+     156,
+     28
+    ],
+    [
+     156,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "38",
+     "text_layer": "In the adult male the upper parts are olive-brown; frontal band, lores, chin, throat and upper breast reddish-orange, bordered with bluish-grey on the sides of the neck and shoulders; lower breast and belly dull white; flanks and lower tail-coverts pale brown; bill black; legs and feet brown.",
+     "text": "In the adult male the upper parts are olive-brown; frontal band, lores, chin, throat and upper breast reddish-orange, bordered with bluish-grey on the sides of the neck and shoulders; lower breast and belly dull white; flanks and lower tail-coverts pale brown; bill black; legs and feet brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 156,
+   "page": "38",
+   "lines": [
+    [
+     156,
+     32
+    ],
+    [
+     156,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "38",
+     "text_layer": "Length 575 in.; wing to the end of the 5th and longest quill 3 in.",
+     "text": "Length 5·75 in.; wing to the end of the 5th and longest quill 3 in.",
+     "differences": [
+      {
+       "text_layer": "575 in.",
+       "scan": "5·75 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 156,
+   "page": "38",
+   "lines": [
+    [
+     156,
+     32
+    ],
+    [
+     156,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "38",
+     "text_layer": "Length 575 in.",
+     "text": "Length 5·75 in.",
+     "differences": [
+      {
+       "text_layer": "575",
+       "scan": "5·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n155/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5·75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name1",
+     "nest1",
+     "habitat1",
+     "nest2",
+     "nest3",
+     "nest4",
+     "voice1",
+     "food2",
+     "size1",
+     "size2",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 155,
+   "parts": [
+    [
+     "In autumn the",
+     "universally welcome."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 155,
+   "parts": [
+    [
+     "At this season",
+     "Arctic circle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 156,
+   "parts": [
+    [
+     "The Redbreast has",
+     "in autumn."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 156,
+   "parts": [
+    [
+     "Its winter migrations",
+     "upper tail-coverts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 156,
+   "parts": [
+    [
+     "On migration the",
+     "less familiar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name1",
+  "nest1",
+  "habitat1",
+  "nest2",
+  "nest3",
+  "nest4",
+  "voice1",
+  "food2",
+  "size1",
+  "size2",
+  "number1"
+ ]
+}

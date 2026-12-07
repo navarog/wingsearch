@@ -1,0 +1,1067 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mergellus albellus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male smew, the drake, is unmistakable: he has a “cracked ice” or “panda” look. In flight he seems very black and white.",
+   "key_sha256": "6a160522da9bae3176cec25a28d9719a3ea27c0710606c7ad7044b98a4773518",
+   "note": "The grounds say the adult drake, with its 'cracked […]'. The line keeps this.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the smew is sometimes called the Nun, from the male’s sharply contrasted plumage.",
+   "key_sha256": "8efed210e74fc146e44e617e2ca920adbe2b37c2ce6359885b58c295ee8b367e",
+   "note": "Saunders 1899: 'sometimes called Nun, from the sharply contrasted plumage of the male'. The source kind, the year and the hedge 'sometimes' are all kept.",
+   "rests_on": [
+    "name"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the male in spring: a short slate-blue bill, a black patch round each eye, and a forehead, crown and long crest of satin white, the crest set off by a three-cornered patch of greenish black.",
+   "key_sha256": "adf5ea519ef06052c13301f210244e68d5e120a588d733e138a985a289658da6",
+   "note": "Saunders 1899 on 'the adult male in spring' gives 'short bill slate-blue', 'round each eye a black patch', 'forehead, crown and elongated crest satin-white', 'set off by a triangular patch of greenish-black'. Leaving out the white nail is no fault.",
+   "rests_on": [
+    "male"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females and young males are grey; the forehead and crown are chestnut, the cheeks and chin white. They often go by the name “redhead” smew, and an 1899 book has fishermen calling the young birds and females Red-headed Smews.",
+   "key_sha256": "11d6874b0580c53d9effe7900e8e8f51da024450a1fdc8cec1cf46238ab485de",
+   "note": "Wikipedia: 'females and immature […]'. Saunders 1899: 'Young birds and females, known to fishermen as Red-headed Smews'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "redheads"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 38–44 cm",
+   "key_sha256": "c1b1090e19f05fdcadad97329c1f897a4e31acf9b62c0b8b6b181bc163a1fbb9",
+   "note": "The sentence gives '38–44 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 56–69 cm",
+   "key_sha256": "dc447bd3c1ff2a915f1263ccb5e46ebe04c7e3efa93476c807d58e0b3c275fcd",
+   "note": "The sentence gives 'a wingspan of […]', and the page calls it the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 450–650 g",
+   "key_sha256": "bea4f735b03405c0da377766b26672acec9f140f938fdbde8014094377a86638",
+   "note": "The sentence gives 'a weight of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight it shows oval white patches on its wings. An 1899 book says the hen-bird is much smaller, with a reddish-brown head and pure white under parts.",
+   "key_sha256": "d24afab9911d57257b8a1a0a91bfa0cb3623bdfe6d56d3da36bfb525dcbfd165",
+   "note": "Wikipedia: 'oval white wing […]'. Saunders 1899: 'The hen-bird is much smaller… head reddish-brown… under parts pure white'.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "hen"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on lakes that are rich in fish and on slow rivers. To breed, it must have trees.",
+   "key_sha256": "d6c83fa7e7afc4254f91fe4901c05b0feb14ce7eb916046fe9e3c9e97a42a500",
+   "note": "The grounds say 'lives on fish […]' and 'It needs trees […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a lake it likes the edges best, and is often under small trees there.",
+   "key_sha256": "5403524c0bc50beecd20f2a10b597bd6474e1c9495bc8472e66e2bdbab57c6be",
+   "note": "The grounds say 'On lakes it […]'. 'Often' is kept. The line ties 'under small trees' to the bird rather than to the areas, but the source sentence is just as loose.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it moves to sheltered coasts or to lakes inland.",
+   "key_sha256": "42bc4da6c85a1c0bc664b1900f6d3fe56f847973c4b37b7d7c99075796aaae2e",
+   "note": "The source says \"As a migrant […]\", which carries the line.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says males in full dress were seldom met with on the eastern side of England and Scotland: they keep further out at sea, and rarely come near the shore except in very severe weather.",
+   "key_sha256": "d76c894a19c1b3f2fec7e9ef6b03d17a57a3386f93a19117f28316b3830cce02",
+   "note": "Saunders 1899: \"males in full dress are seldom met with, as they keep further out at sea, and rarely approach the shore, except in very severe weather\". The sentence places this on the eastern side of England and Scotland.",
+   "rests_on": [
+    "redheads"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food, an 1899 book says, is fish, crustaceans and so on.",
+   "key_sha256": "6856c4714067f64dfbe44ad4e6feed42957f6004ca948912a0bc6fe22b58c5ed",
+   "note": "Saunders 1899: \"The food consists of fish, crustaceans &c.\"",
+   "rests_on": [
+    "food"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tip of its bill is hooked and the edges are serrated. That helps it to catch the fish it dives for.",
+   "key_sha256": "a5a4188868762f40c088966af9dc0bc7e53f5b40782a6d8c4aa692cdb36dff4c",
+   "note": "The source says \"hooked tip and […]\".",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1899 book counts it among three “Saw-bills”, and calls it the smallest of its genus.",
+   "key_sha256": "38ca54b9fcc48073a39d2672c69a5438de9521a6da264e3262e4cbfb235eab58",
+   "note": "The book speaks of \"the three 'Saw-bills' which frequent our islands\". By dropping that limit, the line can be read as saying there are only three saw-bills in all. \"Smallest member of the genus\" is carried.",
+   "rests_on": [
+    "name"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 7–11 eggs",
+   "key_sha256": "c4374acdfd5ec2c6d0a651c7df2d87acbbf7107f87e1f06b8b7ed539fbd88cae",
+   "note": "The source says \"lays 7–11 […]\".",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 26–28 days",
+   "key_sha256": "6894953b9798b12c5da0bb7d54bda73e8d6423dde2b345a05a8eda1d71633c50",
+   "note": "The source says \"incubated by the […]\".",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young can fly within: about […]",
+   "key_sha256": "f395220bfe381d4a171dc885793fd52da9290b443dea6c6671721478b94d3d30",
+   "note": "The source says \"learn to fly […]\", and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in holes in trees, for example in old nests of woodpeckers. Once hatched, the ducklings soon leave the nest.",
+   "key_sha256": "63d9ba59db0f78a761c09735237d00d669380fd5ec6335572cae4cb33c21e6c4",
+   "note": "The sources say \"nests in tree […]\" and \"Ducklings leave the […]\".",
+   "rests_on": [
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in May. The eggs are cream-coloured, and it is the female that sits on them.",
+   "key_sha256": "0ff47d293eeac25e5cb6c61f7e0b0dd0e602ce6b9a3e7a5e13d998376244af07",
+   "note": "The source says \"breeds in May […]\".",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is shy, and quick to fly up when something disturbs it.",
+   "key_sha256": "95f976e234c62635014a73ce45de928e31db05b7cdf0493fbd7b4da3bbff32bd",
+   "note": "The ground says \"It is a […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it an excellent diver, like the rest of its genus. It walks with difficulty, the book says, because its legs are set far back.",
+   "key_sha256": "0830e6edc66dcf2e93796f4502de9751014b94c60c83bbe72d3da5789f237414",
+   "note": "Saunders 1899, p. 476, says \"like the rest of the genus, is an excellent diver, but it walks with difficulty, owing to the backward position of its legs\". The line names the right kind of source and year.",
+   "rests_on": [
+    "diver"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "moult1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young male gets the grown male’s plumage late in his first winter, at about 8 to 10 months old. In autumn and late summer grown males wear an eclipse plumage: they look much like females then, but with more white left in the wing.",
+   "key_sha256": "d5df79b1891e78f4d7e36ce0946093adb65123546b84c1cf65702f81d4d0a6b6",
+   "note": "The ground says young males moult \"late in their […]\", and adult males have […]\". The line keeps the hedge \"about\" and says nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "England and Scotland are filled whole, though the book speaks of their eastern side, and India is filled whole for “Northern India”. Siberia is drawn as the part of Russia that lies in Asia, Northern Russia as the part in Europe. Wales and Ireland are not drawn; “About this map” says why.",
+   "key_sha256": "a83295aed2dff505a18041d6086ed20712ff9dbdd6220d5c17ba659e47f9f429",
+   "note": "The grounds match the fills for England, Scotland, India and the two parts of Russia, and they list Wales and Ireland as \"Named in the book, not drawn\". But no ground shows what \"About this map\" says, so the claim that it says why is not carried.",
+   "rests_on": [
+    "redheads",
+    "siberia",
+    "breeds",
+    "lakes",
+    "south",
+    "ireland"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding grounds are in the northern taiga of the Palearctic, from the north of Scandinavia eastward as far as Chukotka.",
+   "key_sha256": "1c2ff2929f843f755a416e5c27b25e79fd55c8c00487cea3fd6dfc95489c50cd",
+   "note": "The ground says it \"breeds in the […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant. In Europe it winters in Great Britain (mainly in the south-east of England, though some get to Scotland), in the Low Countries and northern Germany, and on the Baltic and Black Seas.",
+   "key_sha256": "7186b87635e6deb05de788a03b65294f1490cce2ed155867a2b75cbbe8cdc0a7",
+   "note": "The ground says \"As a migrant ... in Europe in […])\". The line keeps the hedges \"mainly\" and \"some\".",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Asia its winter places are the Caspian Sea, Japan, Korea and eastern China; a small number get as far as northern India.",
+   "key_sha256": "5ad6dc28c7e6666c543af1a0e62d41b175d04770b6d88e3f35e5c39f4c9f716a",
+   "note": "The ground says \"in Asia in […]\". The line keeps \"a small number\".",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stray birds are on record from North America (Canada, and Alaska, where the Aleutian Islands see it regularly) and from northern Africa (Egypt and Algeria).",
+   "key_sha256": "268456c0e70cdea1c9c35a7722a9e93af52cd41b6c2d9052e8f0f6d6c9d87455",
+   "note": "The ground says \"Vagrants have been […])\". The line matches it.",
+   "rests_on": [
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The population of smews is going down.",
+   "key_sha256": "9ae1502e791ca3594a5dca2fbbbe35df82c04af7eb414fbd84e5e2462506b89e",
+   "note": "The ground says \"its population is decreasing\", which the line restates.",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "AEWA, an agreement on conserving the migratory waterbirds of Africa and Eurasia, applies to the smew among other species.",
+   "key_sha256": "43aad5371ebccb03fd183de0e350907f1299ea33856bbd44f5bc2db4df6e3a46",
+   "note": "The ground says \"The smew is […]\". The line's gloss of the name matches.",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells how Wolley searched and asked for four years before he got three smew eggs, taken with the female from a hollow in an old rotten birch-stump on 8 June 1857. It says the eggs he obtained in Finnish Lapland were the first authenticated ones on record.",
+   "key_sha256": "b2336ca25b4a6c2c85e9715fdd4b2bcfe234bad9c623981f3fa0044306d79f8e",
+   "note": "The book says 'after four years of arduous research, and persistent inquiry … Wolley succeeded in obtaining three eggs, which, with the female bird, had been taken from a hollow in an old rotten birch-stump, on June 8th 1857'. It also says 'there [Finnish Lapland] Wolley obtained the first authenticated eggs on record'.",
+   "rests_on": [
+    "wolley",
+    "breeds"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hybrids of the smew and the common goldeneye, a different species, are known.",
+   "key_sha256": "697c6d7efcfd53afb6e372eaccbea03523cf0beec567582022c48ae620449285",
+   "note": "The ground says 'The smew has […])'. The goldeneye's separate binomial carries 'a different species'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subfossils of smews, from the Early Pleistocene, have been found at West Runton in England.",
+   "key_sha256": "be91e1c7206e97ccf8a2fbcc3a0ac8cfc591821d8d20ce94e24540f58224022f",
+   "note": "The ground says 'Subfossils from this […]', which the line matches.",
+   "rests_on": [
+    "wp:Fossil_history/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the smew in 1758 and named it Mergus albellus. An 1899 book still has it under that name.",
+   "key_sha256": "bd8f9de336fbf029d2d8a95bc1b10962901caf35c0fdadcb2703e062f4d07ce6",
+   "note": "Linnaeus described it 'in 1758 … under the binomial […]'. The 1899 book heads it 'THE SMEW. Mergus albéllus, Linnæus.'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Prideaux Selby, an English naturalist, introduced the genus Mergellus in 1840. The smew is its only living species today.",
+   "key_sha256": "36a844b75f485caca30721a175b45eaed46ca82e0a6af70dfa0179b09b84c958",
+   "note": "The ground says 'now the only […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mergellus is the diminutive of Mergus, Pliny’s Latin word for some diving bird; it is linked with mergo, which means to dive. The second word, albellus, is the Latin albus, “white”, made diminutive.",
+   "key_sha256": "613c3b6e74832da55b86a8664b21d40222622e10436faa69d1fa2cdae28b6578",
+   "note": "The ground says Mergus is 'a Latin word […]', and albellus is 'a […]\"'. 'Pliny's word' is a plain rewording of 'used by Pliny'.",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word “smew” has been in use from the 17th century on. Where it comes from is uncertain: probably from “smee”, a dialect word for a wild duck.",
+   "key_sha256": "a154e3b618ed761a233868ab6b90ea28b58baf6c7865940a1f2a9869c5da362e",
+   "note": "The ground says the word has been 'used […]', and is 'probably derived […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Etymology/p2/s1",
+    "wp:Etymology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives “Smee” as a second name for the bird, and says the Finns call it “Uinilo”.",
+   "key_sha256": "fe4e862104b910261671f95327d17f55826ef7df4758cd572baaf82d9a1098c2",
+   "note": "The book has 'The Smew, or Smee' and '“Uinilo,” as the Finns call the Smew'.",
+   "rests_on": [
+    "name",
+    "wolley"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1899 book’s length lies a little above the span that Wikipedia gives.",
+   "key_sha256": "54e3c39bbcda9699c978d08c8ec1c78f5a41f52f5c81b095f7c3b0070207336c",
+   "note": "The book's 'Length 17·5 in.' is 44.5 cm, which lies just above Wikipedia's '38–44 cm'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s male is a little above the span that Wikipedia gives.",
+   "key_sha256": "5d06a0df1e22115618f2c1f2f23acc73101ab0d22cc29a91f9246fe178b89b63",
+   "note": "Wikidata's adult male mass is '652 gram', which lies just above Wikipedia's '450–650 g'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”, an 1899 book’s word.",
+   "key_sha256": "bb0d56f2cbe2eb4bdeacf61dd4d51346ec3d136d9697137baf86049b4edf940f",
+   "note": "The 1899 Saunders manual says \"The food consists of fish, crustaceans &c.\", so the word and the year are right.",
+   "rests_on": [
+    "food"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Wales”, and the map does not draw it: the book says only that the bird is comparatively scarce along its west coast.",
+   "key_sha256": "c8fb5a5701301e7914ab95f40f665452c7c9e0d0778984ea971bb88a4ea83d9e",
+   "note": "The book says \"comparatively scarce along the west coast of England and Wales\", which matches the line.",
+   "rests_on": [
+    "south"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “To Ireland it is an irregular visitor”, and the map does not draw it: the book calls the bird an irregular visitor there, not a regular one.",
+   "key_sha256": "93c99af7a1c35f227555ad2ed0b0579aa912d651c4709461c5b0d922e6af16f6",
+   "note": "The book says \"To Ireland it is an irregular visitor ... in the cold season\", which matches the line.",
+   "rests_on": [
+    "ireland"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “not known in the Færoes, Iceland or Greenland”, and the map does not draw it: the book says the bird is not known in these three lands.",
+   "key_sha256": "66d9db4f0853547249d30eb13a20927cea71d9b6330cbc66c0b305480207617e",
+   "note": "The book says \"This species is not known in the Færoes, Iceland or Greenland\", which matches the line.",
+   "rests_on": [
+    "north"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “seldom found on the coast of Norway or of that portion of Sweden which lies outside the Baltic”, and the map does not draw it: the book says the bird is seldom found on these coasts, even in winter.",
+   "key_sha256": "b28b3a1bf292bf0cb323dae9df97e69d6c93d614335ca33b5ffb9f883a9d614e",
+   "note": "The book says \"even in winter is seldom found on the coast of Norway or of that portion of Sweden which lies outside the Baltic\", which matches the line.",
+   "rests_on": [
+    "north"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “skirts the Atlantic sea-board of Europe and reaches Morocco”, and the map does not draw it: a coast that no area of the map’s set names, and the end that its migrations reach.",
+   "key_sha256": "78712f3bd57c01ab440205c045f70faac0e5e7076bc9eb7c57eb539381193815",
+   "note": "The book says \"on its south-westerly migrations it skirts the Atlantic sea-board of Europe and reaches Morocco\": a coast, and the place the migration reaches. The map's set of areas is not given, so the claim about the set rests on the line alone.",
+   "rests_on": [
+    "north"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Central Europe prove attractive to a tolerable number, and many pass down the Rhone valley to the Mediterranean”, and the map does not draw it: no area of the map’s set is called Central Europe; the Rhone valley is the valley of a river, and the Mediterranean is a sea.",
+   "key_sha256": "7eb7852407f45f0beb2381333a2580e8bbae07d2adf5bb1450451d16b0426725",
+   "note": "The book says \"Central Europe ... many pass down the Rhone valley to the Mediterranean\": a broad region, a river valley and a sea, as the line says. The map's set is not shown.",
+   "rests_on": [
+    "lakes"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Its western breeding-limit appears to be in Finnish Lapland”, and the map does not draw it: a limit of the range, and the book says it with “appears”.",
+   "key_sha256": "c6d4553a8bf2b1edf134e9ebdd64730862517a7ea6a004853b42e7eddd931026",
+   "note": "The book says \"Its western breeding-limit appears to be in Finnish Lapland\": a limit, hedged with \"appears\", as the line says.",
+   "rests_on": [
+    "breeds"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “southward along the Ural Mountains; while lines of migration run down to the Ægean, the Black Sea, and the Caspian”, and the map does not draw it: a direction along a range of mountains, and three seas that the lines of migration run down to.",
+   "key_sha256": "6c601e7646f7aed406737fc33f60f13e4218aa5ef4e4e1e7787ee993a0ab3d1e",
+   "note": "The book says \"southward along the Ural Mountains; while lines of migration run down to the Ægean, the Black Sea, and the Caspian\": a direction along a range and three seas, as the line says.",
+   "rests_on": [
+    "breeds"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-12",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Germany and the Low Countries, which a sentence of Wikipedia’s adds as winter lands. Scandinavia, Korea, the seas and the lands of stray birds that the lines below name are not drawn. India is filled whole, though a line below says that only a small number get as far as its north.",
+   "key_sha256": "57451d09cfb0e46ff9a74c53cbcd7980716b0e2abfded2cdc7ca49b33fa90c01",
+   "note": "In the map's summary, only Germany, the Netherlands, Belgium and Luxembourg are not from the book; they rest on Wikipedia's \"northern Germany, the […]\". Scandinavia, Korea, the seas and the vagrant lands (Alaska, Canada, Egypt, Algeria) are unfilled, and India is filled whole while the line names \"a small number […]\".",
+   "rests_on": [
+    "redheads",
+    "breeds",
+    "siberia",
+    "siberia",
+    "lakes",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “not uncommon in winter along the eastern side of England and Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "060acb7ef2564bf5e7f40ac6e119cd3cbea057eddcdbe72219d83dbf2b4690dc",
+   "note": "The book says the bird is \"not uncommon in winter along the eastern side of England\", so England is named as a winter place. The book means only the eastern side, which the rule allows.",
+   "rests_on": [
+    "redheads"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “not uncommon in winter along the eastern side of England and Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3eeb6544b6a840ef25e2e7c4725d8efcc0c95e5509221f81ef32da21ebb61b25",
+   "note": "The same words name Scotland, \"not uncommon in winter along the eastern side of … Scotland\", as a winter place. Only the eastern side is meant, which the rule allows.",
+   "rests_on": [
+    "redheads"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in cold weather it visits Japan, China, and Northern India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a9fe9a8ef6fe977a0e27a4dacb7621d1069a92aeb763fad5b232a3953dd3ddad",
+   "note": "\"In cold weather it visits Japan\" names Japan as a place the bird spends the winter.",
+   "rests_on": [
+    "siberia"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in cold weather it visits Japan, China, and Northern India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a4eb10849bd9afe7aa7dd98f67853ae7f72768a4da58aefef0250e983a8fb90d",
+   "note": "\"In cold weather it visits … China\" names China, the older and shorter name of the same land, as a winter place.",
+   "rests_on": [
+    "siberia"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in cold weather it visits Japan, China, and Northern India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4b9caa16ed92463823b2a5c73d7b1f4bb4c43e0f2df4ae417675547ed9aff59e",
+   "note": "\"In cold weather it visits … Northern India\" names a part of India as a winter place, which the rule allows. The book's India of 1899 also held lands now outside India, but the fill claims only India.",
+   "rests_on": [
+    "siberia"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it also nests in Northern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "100a2d23cb0be07fb53c4bb95c98f755ed72f0131622687e2333298e59ffbf55",
+   "note": "\"It also nests in Northern Russia\" is a breeding statement for a part of European Russia, which the rule allows. The Ural Mountains clause is not what the fill rests on.",
+   "rests_on": [
+    "breeds"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In summer the Smew is found across Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "593379df61e5452913a9b7e27e017953954d76afec71eafb8c7b3cf06717c8c8",
+   "note": "\"In summer the Smew is found across Siberia\" says the bird is found there, and Siberia is an older name for Asian Russia. \"Up to the limit of forest-growth\" is a limit within the area and does not take away the presence.",
+   "rests_on": [
+    "siberia"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Switzerland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The extensive lakes of Switzerland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b0eac22c4b92763c7fb4a74ea935adf9c3f3bfb94496000f2593678384867c9a",
+   "note": "\"The extensive lakes of Switzerland … prove attractive to a tolerable number\" says the bird is found in Switzerland, which carries \"Lives\".",
+   "rests_on": [
+    "lakes"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” is filled and listed under “Winters”, for these words of Wikipedia’s: “Germany”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0d78a937a37c06e7271caf5c940e06df5288cb4c42351ee1a14728654501bb6e",
+   "note": "\"Winters … in Europe in … northern Germany\" names a part of Germany as a winter place, and the clause fills the land whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Netherlands”, “Belgium” and “Luxembourg” are filled and listed under “Winters”, for these words of Wikipedia’s: “the Low Countries”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b9cdfeeb8ab6fdbf82dc201ab087b9b02c0e9176b143923a18ca6189faa77df2",
+   "note": "\"Winters … in Europe in … the Low Countries\" names the region without a hedge. The Low Countries are commonly taken as Belgium, Luxembourg and the Netherlands.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e7ba0d387b83213d98e26bddb5af8566a68d727a179216b08adf88bb01b93ea1",
+   "note": "The sentence says only \"not considered threatened […]\". It names no other Red List status and gives no year, so it does not go against \"least concern\" (2021).",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The “cracked ice” drake",
+   "key_sha256": "362d710cae49791c11083af490d5ccc5536229eb5d5aeef6ca3c855c87f194b4",
+   "note": "The grounds say \"Adult drake smew […]\". The title names the drake's look, which is what the part leads with, and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "name",
+    "male",
+    "wp:Description/p2/s2",
+    "redheads"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "cc4f184081a4154fa1a866d4be94c69560dd1a9723fc233cd4a196f5363cdba4",
+   "note": "\"The smew is […]\": the row name \"Its length\" fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in an 1899 book",
+   "key_sha256": "63588658ce2c300e7604462d603f468fed295cc388882d6bca6bdf0e6c4951b7",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899 gives \"Length 17·5 in\", which is about 44.5 cm. The book's year and the measure match the row name.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "e7faa6fbfaa5d322bdab35f046ff2b397b4e01d3788ffe1f84c2e601adb174ea",
+   "note": "\"with a wingspan […]\": \"Its wings, spread\" names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "1dfabc88685f802bcc6d8f651fdb7a123f8bc983749c5d15da5d1e2dd67a6205",
+   "note": "\"a weight of […]\": the row name \"Its weight\" fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult male, on Wikidata",
+   "key_sha256": "df7f59a6251368684ca3f189facf5baa7d9d12e33f10049952b17f1c43226038",
+   "note": "Wikidata gives \"mass: 652 gram; sex or gender: male organism; role: adult weight\", which matches \"An adult male, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult female, on Wikidata",
+   "key_sha256": "5649f0345e55758272af0adca6b977ab87988ad82948f8352112eac8fca2f378",
+   "note": "Wikidata gives \"mass: 568 gram; sex or gender: female organism; role: adult weight\", which matches \"An adult female, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c6c2f35064d8cd59c16007a50a32e56866de284fd0f554b818c7a2f8041c12d7",
+   "note": "The part holds the length, wingspan and weight figures and the plumage descriptions (\"oval white wing-patches\", the hen's reddish-brown head). \"Size and look\" covers these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p2/s4",
+    "hen"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the words before it introduce exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and moult",
+   "key_sha256": "d192e926373947120652017d13729bbf44559cf006ffdb61e23f6cbd24cd8cd5",
+   "note": "The title fits what stands under it. 'Shy bird and […]' and 'excellent diver… walks with difficulty' are behaviour, and 'moult into adult plumage… eclipse plumage' is moult. It claims nothing more than that.",
+   "rests_on": [
+    "wp:Ecology/p2/s2",
+    "diver",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book of British birds calls it the smallest of its genus, and one of the three “Saw-bills” that frequent “our islands”.",
+   "key_sha256": "e090b72727858a54b459c50eb114e8f6ace9c220df77b3493b9d9fa45001d893",
+   "note": "The 1899 Saunders 'Illustrated Manual of British Birds' says it 'is the smallest member of the genus, and the least numerous of the three \"Saw-bills\" which frequent our islands'. Calling it 'one of the three' leaves out 'least numerous' but adds nothing.",
+   "rests_on": [
+    "name"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "England and Scotland are filled whole, though the book speaks of their eastern side, and India is filled whole for “Northern India”. Siberia is drawn as the part of Russia that lies in Asia, Northern Russia as the part in Europe. Wales and Ireland are named in the book and not drawn.",
+   "key_sha256": "89646fe3e042cfdc4021c985f3b195af3385c2ff86381754c2ff9bbc33e9055b",
+   "note": "The legend fills England and Scotland for 'along the eastern side of England and Scotland' and India for 'Northern India'. It draws Siberia as Russia (in Asia) and 'Northern Russia' as Russia (in Europe). The map's 'Named in the book, not drawn' list holds Wales and 'To Ireland it is an irregular visitor', so the line matches what the map does.",
+   "rests_on": [
+    "redheads",
+    "siberia",
+    "breeds",
+    "lakes",
+    "south",
+    "ireland"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”, an 1899 book’s word.",
+   "key_sha256": "5bb19713e8ef168a024664503fc98c4b7db0548a59e6a565ff251ebffe7b86dc",
+   "note": "Saunders' 1899 Manual says \"The food consists of fish, crustaceans &c.\", so \"crustaceans\" is the 1899 book's word. The picture is read as a shrimp or prawn and fits the word.",
+   "rests_on": [
+    "food"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "which",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "England and Scotland are filled whole, though the book speaks of their eastern side, and India is filled whole for “Northern India”. Siberia is drawn as the part of Russia that lies in Asia, Northern Russia as the part in Europe. Wales and Ireland are named in the book and not drawn.",
+   "key_sha256": "cc45a8ad2b97964a3422d35a2300a9f0bd5c8d36d4d4e40722e128e82353ccac",
+   "note": "The legend fills England and Scotland for “along the eastern side of England and Scotland”, India for “Northern India”, Russia (in Asia) for “across Siberia” and Russia (in Europe) for “nests in Northern Russia”. The map’s “Named in the book, not drawn” list holds Wales and “To Ireland it is an irregular visitor”.",
+   "rests_on": [
+    "redheads",
+    "siberia",
+    "breeds",
+    "lakes",
+    "south",
+    "ireland"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book names “The extensive lakes of Switzerland and Central Europe prove attractive to a tolerable number, and many pass down the Rhone valley to the Mediterranean”, and the map does not draw it: Switzerland is drawn; no area of the map’s set is called Central Europe; the Rhone valley is the valley of a river, and the Mediterranean is a sea.",
+   "key_sha256": "d6e16d35aac8bfb23d8161e26758022d06158cbdf2d2d67b164f09d5b3df1afa",
+   "note": "The book’s words are “The extensive lakes of Switzerland and Central Europe … pass down the Rhone valley to the Mediterranean”, and the map lists Switzerland under Lives. Central Europe is no area of the set, the Rhone valley is a river’s valley and the Mediterranean is a sea, as the line says.",
+   "rests_on": [
+    "lakes"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-12",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Germany and the Low Countries, which a sentence of Wikipedia’s adds as winter lands. Scandinavia, Korea, the seas and the lands of stray birds that the lines below name are not drawn. India is filled whole, though a line below says that only a small number get as far as its north.",
+   "key_sha256": "3c41dcead63ed17868d40c663bbc9ca2ac8657b3197cd32b96a0b25876770c47",
+   "note": "Every fill rests on the 1899 book except Germany and the Low Countries, which rest on Wikipedia’s “winters … northern Germany, the […]”. Scandinavia, Korea, the seas and the stray-bird lands (Algeria, Egypt, Alaska, Canada) are not among the map’s fills. India is filled whole while the article says “a small number […]”, as the line says.",
+   "rests_on": [
+    "redheads",
+    "breeds",
+    "siberia",
+    "siberia",
+    "lakes",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s5"
+   ]
+  }
+ ]
+}

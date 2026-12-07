@@ -1,0 +1,909 @@
+{
+ "bird": "Colaptes auratus",
+ "slug": "northern-flicker",
+ "name": "Northern Flicker",
+ "sources": {
+  "wikipedia": "Northern_flicker",
+  "wikidata": "Q16819"
+ },
+ "why": [
+  "The lead is how it feeds: a woodpecker that looks for its food on the ground and eats ants. Wikipedia has the two figures that show it (the share of ants in its food, the reach of its tongue), and the 1903 book’s own words for the bird, a great ant-eater, are the title.",
+  "The 1903 book knows only the eastern bird, so the map takes one land from it (Alaska) and the others from sentences of the article; the story of the two former species stands under Its names. The article says nothing of the bird’s numbers, so Conservation holds the status, the life span and the predators of the young."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf79",
+  "alt": "An old black-and-white engraving of a bird clinging upright to a broken tree stump, seen from the side, with its long pointed bill raised. It has a dark stripe on its cheek, a dark crescent on its upper breast, round dark spots on its underside and dark bars on its back and wing.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap413"
+  },
+  "credit": "From Coues, 1903, vol. 2, p. 599, in the middle of the page. The caption says “From Brehm”. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A great ant-eater",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A flicker often looks for its food down on the ground, where it probes with its beak. Of all woodpeckers only flickers feed there frequently, says the Audubon field guide.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Ants alone can be this much of its food",
+       "stat": {
+        "id": "ants",
+        "fig": "45",
+        "unit": "%",
+        "as": "45%",
+        "on": [
+         "wp:Diet/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "How far past the bill its tongue can dart",
+       "stat": {
+        "id": "tongue",
+        "fig": "50",
+        "unit": "mm",
+        "as": "50 mm",
+        "on": [
+         "wp:Diet/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Other woodpeckers drill wood; a flicker hammers at the soil in the same way. It often breaks into ant colonies under the ground to reach the nourishing larvae.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A 1903 book calls it a great ant-eater and berry-picker.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length, mid-sized to large birds",
+       "stat": {
+        "id": "len",
+        "fig": "28–36",
+        "unit": "cm",
+        "as": "28–36 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wingspan, mid-sized to large birds",
+       "stat": {
+        "id": "span",
+        "fig": "42–54",
+        "unit": "cm",
+        "as": "42–54 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "86–167",
+        "unit": "g",
+        "as": "86 to 167 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is brown; black bars cross its back and wings. A black patch like a necklace sits on the upper breast. Below it, belly and breast are beige and spotted with black. The rump is white and easy to see in flight.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "At the base of his beak a male has a moustache stripe: black in the east of the range, red in the west. A female has none.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It may be seen in open places with trees near: woodland, edges, yards and parks.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the west of the United States it can be found in mountain forests, as high as the tree line.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "Ants"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food. It eats nuts, seeds, berries and fruits as well.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Berries and seeds are on its menu too, most of all in winter: elderberries, sunflower and thistle seeds, and those of dogwood, wild cherry and poison ivy.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "6–8",
+        "unit": "eggs",
+        "as": "typical clutch consists of six to eight eggs",
+        "on": [
+         "wp:Reproduction/p4/s8"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "Eggs 5",
+         "to": "usually 6 or 7"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "11–12",
+        "unit": "days",
+        "as": "about 11 to 12 days",
+        "on": [
+         "wp:Reproduction/p4/s10"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The entrance hole, across",
+        "stat": {
+         "id": "hole-w",
+         "fig": "8",
+         "unit": "cm",
+         "as": "about 8 cm",
+         "on": [
+          "wp:Habitat/p1/s6"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The nest hole, deep",
+        "other": true,
+        "stat": {
+         "id": "hole-d",
+         "fig": "33–41",
+         "unit": "cm",
+         "as": "33–41 cm",
+         "on": [
+          "wp:Habitat/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a hole, typically in a tree. It prefers to dig the hole itself; male and female both help.",
+      "on": [
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s3",
+       "wp:Habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: it generally takes natural holes in decayed trees, and is known to have burrowed even into a haystack.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs have pure white shells, smooth and very glossy.",
+      "on": [
+       "wp:Reproduction/p4/s8"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Among the woodpeckers of North America only the pileated woodpecker lays larger eggs.",
+      "on": [
+       "wp:Reproduction/p4/s9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "call",
+      "say": "Ki ki ki ki: its call sounds like a long laugh.",
+      "on": [
+       "wp:Call_and_flight/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "drum",
+      "say": "It often drums on trees, or even on things made of metal, to claim its territory.",
+      "on": [
+       "wp:Call_and_flight/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Flickers that sleep in a hole on migration, on average",
+       "stat": {
+        "id": "roost",
+        "fig": "75",
+        "unit": "%",
+        "as": "75%",
+        "on": [
+         "wp:Wintering_and_migration/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "back",
+      "say": "A breeding pair keeps coming back to the very nest hole it used the year before.",
+      "on": [
+       "wp:Wintering_and_migration/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-AK",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "pure to the Pacific in Alaska",
+       "to": "pure to the Pacific in Alaska"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "Eastern N. Am.",
+       "to": "the Arctic circle"
+      },
+      "why": "a part of a continent, told by a direction, and then how far north it reaches (“N. to”, “N. W. to”); no area of the map’s set is named Eastern North America"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "casual in California",
+       "to": "Greenland and Europe"
+      },
+      "why": "the book calls the bird casual in the first and accidental in the other two: a stray there, not a bird that lives there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "in the West regularly to the Great Plains",
+       "to": "foothills of the Rocky Mts."
+      },
+      "why": "limits in the west, told by plains and by the foothills of a range of mountains; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "to the Upper Missouri",
+       "to": "to the Upper Missouri"
+      },
+      "why": "a limit, told by the upper part of a river"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Alaska is the one land filled for the 1903 book’s words; its “Eastern N. Am.” is not drawn. Canada and the main part of the United States are each filled whole, though their sentences name only the prairie provinces and the west.",
+    "on": [
+     "range",
+     "range1",
+     "wp:Wintering_and_migration/p2/s2",
+     "wp:Habitat/p1/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat/p1/s2",
+      "from": "western United States"
+     }
+    },
+    {
+     "area": [
+      "CUB",
+      "CYM"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Cuba",
+      "to": "Cayman Islands"
+     }
+    },
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Wintering_and_migration/p2/s2",
+      "from": "provinces of Canada"
+     }
+    },
+    {
+     "area": [
+      "US-TX",
+      "US-OK",
+      "US-AR"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Wintering_and_migration/p2/s2",
+      "from": "Texas",
+      "to": "Arkansas"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Alaska is filled from a book of 1903, the other lands from sentences of Wikipedia’s. Central America, named in the first line below, is not filled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is at home across most of North America. It also lives in Cuba, on the Cayman Islands and in parts of Central America.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Few kinds of woodpecker migrate, and this is one of them. Not all flickers do: some populations in the south never leave.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Wintering_and_migration/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Flickers that breed in Canada’s prairie provinces, in the Dakotas and in the states around them spend the winter in Arkansas, Oklahoma and Texas.",
+      "on": [
+       "wp:Wintering_and_migration/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "A study from 2006 followed tagged flickers for six years. Only one or two adults in every 300 were seven years old or more.",
+      "on": [
+       "wp:Lifespan/p1/s1",
+       "wp:Lifespan/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "life2",
+      "say": "At least 9 years and 2 months is the greatest age known so far for a yellow-shafted flicker.",
+      "on": [
+       "wp:Lifespan/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pred",
+      "say": "Young flickers in the nest are often helpless when a predator gets in. The common ones are hawks, raccoons, squirrels and snakes.",
+      "on": [
+       "wp:Reproduction/p4/s2",
+       "wp:Reproduction/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A 1903 book records a nest robbed so steadily that one bird laid 71 eggs in 73 days.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Flickers have been watched picking cow dung apart to get at the insects inside.",
+      "on": [
+       "wp:Diet/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A flicker also uses ants to look after its feathers. This is called anting: acid from the ants helps with preening and keeps parasites off.",
+      "on": [
+       "wp:Diet/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "More than 100 common names are known for it, among them yellowhammer, wake-up, heigh-ho, harry-wicket, clape and gawker bird. Many began as attempts to copy some of its calls.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2",
+      "say": "A 1903 book adds Golden-winged Woodpecker, Pigeon Woodpecker, High-hole and Yucker.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The word auratus is Latin; it means “ornamented with gold”, or “gilded”.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book says the main wing feathers, the primaries, are blackish with golden shafts, and glossed with golden underneath.",
+      "on": [
+       "wings"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam5",
+      "say": "Yellow-shafted and red-shafted flickers once counted as two species. They commonly breed with each other where their ranges meet, and now count as one.",
+      "on": [
+       "wp:Subspecies/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The young leave the nest when some 25–28 days old; the parents feed them with food brought up again.",
+   "on": [
+    "wp:Reproduction/p4/s12"
+   ],
+   "why": "the page ran long; “fledge” would need explaining, and the two figures of Nesting are the clutch and the days on the eggs"
+  },
+  {
+   "say": "It also eats snails, beetles, moths, butterflies and flies.",
+   "on": [
+    "wp:Diet/p1/s4"
+   ],
+   "why": "a list; the page ran long, and the lead says how it hunts ants"
+  },
+  {
+   "say": "A 1903 book finds it in any woodland, and sometimes feeding in open country far from trees.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; the first line of Habitat says nearly the same from the article"
+  },
+  {
+   "say": "A 1903 book calls it a lively bird of sunny temperament, like its feathers, and a good housekeeper.",
+   "on": [
+    "lively"
+   ],
+   "why": "praise more than a fact; the book speaks five times on the page already"
+  },
+  {
+   "say": "Like many woodpeckers it flies in waves: a few quick flaps, then a pause, again and again, a little like a roller coaster.",
+   "on": [
+    "wp:Call_and_flight/p2/s1",
+    "wp:Call_and_flight/p2/s2"
+   ],
+   "why": "the page ran long, and the article says this of many woodpeckers; Behaviour keeps what is the flicker’s own"
+  },
+  {
+   "say": "The Rocky Mountains part the flickers into an eastern and a western population, and each has its own route.",
+   "on": [
+    "wp:Wintering_and_migration/p2/s1"
+   ],
+   "why": "the page ran long; Range keeps the map and three lines"
+  },
+  {
+   "say": "A 1903 book has its bird meeting and mixing with another, which it names C. mexicanus, in the easternmost foothills of the Rocky Mountains.",
+   "on": [
+    "range"
+   ],
+   "why": "the line of Its names on the two former species says as much from the article; the book’s words stand in the box “About this map”"
+  },
+  {
+   "say": "Males tend to go farther south for the winter than females.",
+   "on": [
+    "wp:Wintering_and_migration/p1/s5"
+   ],
+   "why": "the page ran long; the reason the article offers for it is hard for a child of ten"
+  },
+  {
+   "say": "Flickers that migrate tend to set off in spring around the start of April and to come back in September or October.",
+   "on": [
+    "wp:Wintering_and_migration/p1/s2"
+   ],
+   "why": "the page ran long; Range says who migrates and where to"
+  },
+  {
+   "say": "Birds of the Pacific Northwest and of British Columbia winter between the middle of California and the peninsula of Baja California.",
+   "on": [
+    "wp:Wintering_and_migration/p2/s3"
+   ],
+   "why": "a second list of places; one route is told under the map, and the map marks its winter lands"
+  },
+  {
+   "say": "Mark Catesby, an English naturalist, described and drew it in a book that came out between 1729 and 1732; Linnaeus named it Cuculus auratus in 1758.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps the names people gave it and what auratus means"
+  },
+  {
+   "say": "It hunts the European corn borer, a moth from elsewhere that does over a billion dollars of harm a year to farming in the United States.",
+   "on": [
+    "wp:Diet/p1/s9"
+   ],
+   "why": "about farming more than about the bird; the page ran long"
+  },
+  {
+   "say": "Inside, the hole is bare but for a layer of wood chips under the eggs and chicks, and it is wider at the bottom than at the top.",
+   "on": [
+    "wp:Habitat/p1/s7",
+    "wp:Habitat/p1/s8"
+   ],
+   "why": "Nesting has its four tiles; the ruler shows the hole’s size"
+  },
+  {
+   "say": "From about 17 days old the nestlings cling to the wall of the hole and no longer lie on its floor.",
+   "on": [
+    "wp:Habitat/p1/s9"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "By day both parents take turns on the eggs; overnight it is commonly the male.",
+   "on": [
+    "wp:Reproduction/p4/s10",
+    "wp:Reproduction/p4/s11"
+   ],
+   "why": "Nesting has its four tiles; the days on the eggs stand as a figure"
+  },
+  {
+   "say": "The opening of the hole often looks east to south-east.",
+   "on": [
+    "wp:Reproduction/p4/s6"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "A pair stays together through the breeding season and not after it.",
+   "on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s3"
+   ],
+   "why": "the page ran long; the return to the old nest hole is the more telling line"
+  },
+  {
+   "say": "A male finds a female by bobbing his head and by a call of his own.",
+   "on": [
+    "wp:Reproduction/p2/s5"
+   ],
+   "why": "the page ran long; the article’s sentences on these calls are hard to follow"
+  },
+  {
+   "say": "Other hole-nesters, the common starling for one, sometimes drive it from its nesting place.",
+   "on": [
+    "wp:Reproduction/p1/s6"
+   ],
+   "why": "the page ran long; Conservation keeps the predators of the young"
+  },
+  {
+   "say": "Holes that flickers leave become homes for other birds that nest in holes.",
+   "on": [
+    "wp:Reproduction/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Now and then it has nested in old burrows in the earth that kingfishers or bank swallows had left.",
+   "on": [
+    "wp:Habitat/p1/s4"
+   ],
+   "why": "the page ran long; the 1903 book’s haystack is the odder nesting place"
+  },
+  {
+   "say": "How well a nestling is fed affects the colour of its feathers, says a study the article reports.",
+   "on": [
+    "wp:Influence_of_diet_on_offspring/p1/s1"
+   ],
+   "why": "the sentences that follow are hard science, and the page could not say plainly how the colour changes"
+  },
+  {
+   "say": "The biggest flickers were found far north, level with Alaska and Labrador; the smallest on Grand Cayman.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; Size and look has its four tiles"
+  },
+  {
+   "say": "A 1903 book knows of 18 to 23 eggs taken from one hole, and of 19 young in good order in one nest.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the first fun fact rests on the same passage and is the stranger case"
+  },
+  {
+   "say": "The greatest age known so far for a red-shafted flicker is at least 8 years and 9 months.",
+   "on": [
+    "wp:Lifespan/p1/s5"
+   ],
+   "why": "the page ran long; the older of the two records is shown"
+  },
+  {
+   "say": "When woodpeckers drum to be heard they want all the noise they can make, so they sometimes pick metal.",
+   "on": [
+    "wp:Call_and_flight/p1/s3",
+    "wp:Call_and_flight/p1/s4"
+   ],
+   "why": "a second reader doubted which cases the article’s sentence on loudness means; the line on drumming keeps to the sentence before it"
+  },
+  {
+   "say": "Wikidata has a wingspan of 49.4 and a litter size of 6.",
+   "on": [
+    "wd:P2050",
+    "wd:P7725"
+   ],
+   "why": "both lie inside the article’s spans; the pinned item gives the wingspan’s unit only as an item number"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s bird and the article’s: Coues (1903) treats the eastern, yellow-shafted flicker and gives the western bird an article of its own (C. mexicanus); the article’s species holds both. What the book says is told as the book’s, and nothing of the book is said of the western birds.",
+  "The lead’s first line: the Audubon guide’s words, as the article quotes them, are said of flickers, a word that may hold more than this one species. The line keeps the word “flickers”.",
+  "Ants: the sentence gives the 45% with the hedge “can”; that hedge is no hedge the generator knows, so it stands in the name over the figure (“can be this much”).",
+  "Length and wingspan: the article’s figures are of a flicker of middle to large size, and the names over the two figures say so. The 1903 book’s length (30.5–33.0 cm) and extent (45.7–53.3 cm) lie inside the article’s spans and stand behind the “i”. The card prints a wingspan of 51 cm; Wikidata has 49.4 and names its unit only by an item number: not shown.",
+  "The clutch: the article’s typical clutch is six to eight, the 1903 book has 5–9, usually 6 or 7. Both are shown. Wikidata’s 6 (from a paper on clutch sizes) lies inside both and is not shown.",
+  "The entrance hole: one sentence of the article puts it at about 8 cm across, another at roughly 5–10 cm wide. The ruler shows the first; the second holds it and is not shown.",
+  "Who makes the hole: the article says the bird prefers to dig its own; the 1903 book says its bill is weaker than most woodpeckers’ and that it generally takes natural holes in decayed trees. Both stand in Nesting, the book’s as the book’s.",
+  "The map, the book: “Eastern N. Am.” is a part of a continent named by the continent. By the rule of names it would fill North America from Greenland to Panama, and the book itself calls the bird accidental in Greenland; no ruling lists the words, so they are not drawn (a request asks for a ruling). The one land the book’s words fill is Alaska (“pure to the Pacific in Alaska”).",
+  "The map, the sentences: the United States (main part) is filled as “Lives” for the article’s western United States (clause “part”), Canada as “Breeds” for its prairie provinces (clause “part”), the Cayman Islands and Cuba as “Lives” (clause “named”), and Texas, Oklahoma and Arkansas as “Winters” (clause “named”) for the sentence on the prairie birds. The three states are drawn as winter lands alone: no sentence says of them whether flickers are there in summer too, and the map shows what its sentence says.",
+  "The map, not added: Mexico and Baja California (named only as the end of one winter stretch), British Columbia (inside the filled Canada), Ontario and Michigan (ends of a breeding stretch, inside filled lands), California (casual for the book’s eastern bird; for the article an end of a winter stretch inside the filled United States), Central America (the article says “parts of” it; the set’s area of that name runs to Panama), the Dakotas (inside the filled United States).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; only the article’s box gives one, the same.",
+  "Numbers and threats: the article has no sentence on how many flickers there are or whether they grow fewer. It names predators and a caption speaks of window strikes, so no note “looked for, and not found” of the kind “threats” is written; Conservation holds the status, the life span and the predators of the young.",
+  "The oldest birds: the article gives two records, each hedged as a least age: a yellow-shafted bird of 9 years and 2 months, a red-shafted one of 8 years and 9 months. The page shows the first with its hedge; the second was cut for length and is among the candidates.",
+  "The drumming: a first wording added that the bird drums as loudly as it can. A second reader doubted it: the sentence on loudness begins “In such cases” and does not say which. The line now rests on the one sentence on drumming to declare territory; the loudness is among the candidates.",
+  "The line under the legend first said “the United States (without Alaska and Hawaii)”; a second reader doubted Hawaii, which no ground names. It now says “the main part of the United States”, as the legend does.",
+  "The 71 eggs in 73 days: the 1903 book gives the case with an exclamation mark and no source; the page tells it as the book’s record.",
+  "Not used from Wikidata: the range map image (no source, and nothing is read from a map of someone else’s).",
+  "The picture’s lines (its description and credit) are not yet read by a reader of pictures; the page builds only with SECTIONS_ICONS_UNREAD=1 until they are."
+ ]
+}

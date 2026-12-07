@@ -1,0 +1,828 @@
+{
+ "bird": "Sula nebouxii",
+ "slug": "blue-footed-booby",
+ "name": "Blue-Footed Booby",
+ "sources": {
+  "wikipedia": "Blue-footed_booby",
+  "wikidata": "Q457267"
+ },
+ "why": [
+  "The lead is the blue feet: Wikipedia’s article knows the bird by them, tells how the male shows them off in his dance, where the colour comes from and what it tells a mate; the 1903 book, too, tells this booby from others by its feet.",
+  "The book’s account is ten short passages, and each one that says something is used: the colours, the two measures, the range, the two breeding islands, the egg, the downy young. Numbers are drawn where the sources have them: the lengths against the book’s spread of wings on one ruler, the plunge against the depth on another. The book names no land that the map can fill, so the map is filled from one sentence of the article and shows the Galápagos Islands alone. Habitat was thin and stands with Range under “Where it lives”. The build holds no picture of a fish, so Food shows no pictures. The page has no picture from the book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The blue feet",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird of the sea is easy to recognise by its bright blue feet.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book says this large booby resembles “cyanops” in some respects and “piscator” in others, but is easily distinguished by the blue feet.",
+      "on": [
+       "like"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In courtship the male dances to impress the female. He begins by strutting in front of her and showing his blue feet, which he lifts up and down; then he presents nest material, and he ends with one last show of his feet.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Part of the dance is “sky-pointing”: he points bill and head up at the sky, with tail and wings held raised.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The blue of the webbed feet comes from the skin: collagens in it lie lined up in a way that makes it look blue. Carotenoid pigments, which the bird gets from the fresh fish it eats, alter that colour.",
+      "on": [
+       "wp:Foot_pigmentation/p1/s1",
+       "wp:Foot_pigmentation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The colour underneath: a flat, purplish blue. In healthy birds carotenoids change it to aquamarine.",
+      "on": [
+       "wp:Foot_pigmentation/p1/s3",
+       "wp:Foot_pigmentation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "The feet tell quickly and honestly how well fed a booby is. In an experiment, boobies kept without food for 48 hours had less bright feet.",
+      "on": [
+       "wp:Foot_pigmentation/p1/s7",
+       "wp:Foot_pigmentation/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "Females tend to choose younger males as mates: their feet are brighter, for the brightness fades with age.",
+      "on": [
+       "wp:Female_selection/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length, on average",
+       "stat": {
+        "id": "len",
+        "fig": "81",
+        "unit": "cm",
+        "as": "81 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "1.5",
+        "unit": "kg",
+        "as": "1.5 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "A female’s wings, spread",
+       "stat": {
+        "id": "span",
+        "fig": "1.5",
+        "unit": "m",
+        "as": "up to 1.5 m",
+        "on": [
+         "wp:lead/p1/s5"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Average length"
+       },
+       {
+        "label": "A female’s length",
+        "other": true,
+        "stat": {
+         "id": "flen",
+         "fig": "90",
+         "unit": "cm",
+         "as": "up to 90 cm",
+         "on": [
+          "wp:lead/p1/s5"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "label": "Wings spread, in the 1903 book",
+        "kind": "span",
+        "stat": {
+         "id": "ext",
+         "number": "ext"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "An adult male weighs",
+       "stat": {
+        "id": "w-m",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "An adult female weighs",
+       "stat": {
+        "id": "w-f",
+        "wd": "P2067:3"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The wings are brown, long and pointed. Head and neck are light brown, streaked with white; the belly and the rest of the underside are pure white. The eyes are yellow, and the male’s irises hold more yellow than the female’s.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book gives grown birds of both sexes a dull olivaceous blue bill, a slaty-blue sac and face, a yellow iris and bright blue feet. It calls the plumage white, plain below, with head and neck streaked with brown or dark grey, and back and scapulars dusky with only whitish tips.",
+      "on": [
+       "look",
+       "plumage"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "title": "Food and diving",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a specialist at eating fish. Its prey is small fish that swim in schools, such as flying fish, mackerel, anchovies and sardines; squid and offal are taken as well.",
+      "on": [
+       "wp:Hunting_and_feeding/p1/s1",
+       "wp:Hunting_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "To hunt, it dives into the ocean after its prey, sometimes from very high up, and it can chase prey by swimming under water, too. It usually eats its prey while it is still below the surface.",
+      "on": [
+       "wp:Hunting_and_feeding/p1/s3",
+       "wp:Hunting_and_feeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Plunges can start from",
+        "stat": {
+         "id": "dive",
+         "fig": "10–30.5",
+         "unit": "m",
+         "as": "10.0–30.5 m",
+         "on": [
+          "wp:Hunting_and_feeding/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "… and even from",
+        "other": true,
+        "stat": {
+         "id": "dive-top",
+         "fig": "100",
+         "unit": "m",
+         "as": "up to 100 m",
+         "on": [
+          "wp:Hunting_and_feeding/p2/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "How deep it can go",
+        "stat": {
+         "id": "depth",
+         "fig": "25",
+         "unit": "m",
+         "as": "25 m",
+         "on": [
+          "wp:Hunting_and_feeding/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "It hits the water at",
+       "stat": {
+        "id": "speed",
+        "fig": "97",
+        "unit": "km/h",
+        "as": "around 97 km/h",
+        "on": [
+         "wp:Hunting_and_feeding/p2/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "usually lays one to three eggs",
+        "on": [
+         "wp:lead/p3/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggone"
+        }
+       }
+      },
+      {
+       "kicker": "Nests with two eggs",
+       "stat": {
+        "id": "two",
+        "fig": "80",
+        "unit": "%",
+        "as": "80%",
+        "on": [
+         "wp:Brood_hierarchy_due_to_asynchronous_hatching/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "41–45",
+        "unit": "days",
+        "as": "41–45 days",
+        "on": [
+         "wp:Rearing_young/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a small dip in the ground, on bare black lava. One bird may use two or three such sites and defend them, and comes to prefer one of them a few weeks ahead of laying.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has the egg laid on bare rock, in April and May. It calls the egg long ovate, “2.40 × 1.60”, its colour “as usual” but generally stained with guano.",
+      "on": [
+       "egg"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "It has no brood patch: the eggs are kept warm with the feet instead. Male and female sit by turns, and the one that is not sitting keeps watch.",
+      "on": [
+       "wp:Rearing_young/p1/s4",
+       "wp:Rearing_young/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "The first egg is sat on as soon as it is laid, so the chicks hatch at different times. The first chick is out four days before the next, which gives it four days’ head start in growing.",
+      "on": [
+       "wp:Brood_hierarchy_due_to_asynchronous_hatching/p1/s3",
+       "wp:Brood_hierarchy_due_to_asynchronous_hatching/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "chick1b",
+      "say": "A chick has a black beak, black feet and a coat of soft white down. A 1903 book calls the downy young pure white.",
+      "on": [
+       "wp:Description/p1/s6",
+       "downy"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It usually hunts in a group, at times alone or in a pair. Groups of about 12 head for water where small fish gather in large schools.",
+      "on": [
+       "wp:lead/p2/s5",
+       "wp:Hunting_and_feeding/p1/s4",
+       "wp:Hunting_and_feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A shoal is spotted by the bird in front, which signals the rest; then the whole group dives at once, each body pointed down like an arrow.",
+      "on": [
+       "wp:Hunting_and_feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "If food is short, the first-hatched chick will kill its younger sibling. In lean times it may peck hard at it, or simply drag it out of the nest by the neck.",
+      "on": [
+       "wp:Facultative_siblicide/p1/s2",
+       "wp:Facultative_siblicide/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "The parents do not step in, even when one chick kills the other. But the nests they make have steep sides, which serve to hinder the older chick from throwing the younger one out early.",
+      "on": [
+       "wp:Parental_role_in_siblicide/p1/s2",
+       "wp:Parental_role_in_siblicide/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its calls are grunts or shouts, raucous or of many syllables, and thin whistling noises. Male and female alike can pick out the call of their mate.",
+      "on": [
+       "wp:Communication/p1/s1",
+       "wp:Communication/p2/s1",
+       "wp:Communication/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": []
+   },
+   "which": {
+    "id": "which",
+    "say": "The Galápagos Islands are filled whole, as a place where pairs nest. The 1903 book’s words fill nothing.",
+    "on": [
+     "wp:lead/p2/s3",
+     "range",
+     "breeds"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-ECG",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s3",
+      "from": "Galápagos Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map shows the Galápagos Islands alone, filled for a sentence of Wikipedia’s: about half the pairs nest there. The first line below names more, and none of it is drawn: the Gulf of California, which is no land of the map; the west coasts of Central America and of South America, two wide regions that are not filled whole for a coast; and Peru, an end of the range that would stand apart on the map. Nothing is filled for the 1903 book’s words.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range begins at the Gulf of California. From there the bird can be found southward down the west coasts of Central America and South America, as far as Peru.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book gives it the Gulf of California, and south to the Galapagos and “Chili”. It says the bird breeds in profusion on San Pedro Martir Island, in the Gulf near latitude 28°, and on the Tres Marias Islands.",
+      "on": [
+       "range",
+       "breeds"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is strictly a bird of the sea. Land it needs only for breeding and for raising its young, on rocky shores in the east of the Pacific.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Of all the pairs that breed, about half have their nests on the Galápagos Islands.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "On the Galápagos Islands, worry that the boobies were growing fewer led to a research project into the cause. The project was finished in April 2014 and confirmed the decline. The population appears to have trouble breeding, and so is slowly going down.",
+      "on": [
+       "wp:Population_decline/p1/s1",
+       "wp:Population_decline/p1/s2",
+       "wp:Population_decline/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Problems with food may be why the birds were seen not even to try to breed: sardines, an important part of what the boobies eat, have declined. No sign was found of other possible causes, such as effects of people, introduced predators or disease.",
+      "on": [
+       "wp:Population_decline/p2/s1",
+       "wp:Population_decline/p2/s2",
+       "wp:Population_decline/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its nostrils are closed for good, because it catches fish by diving head first into the water. It must breathe through the mouth, at its corners.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Its skull holds special air sacs. They shield the brain against enormous pressure.",
+      "on": [
+       "wp:Hunting_and_feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In one experiment make-up was used to dull the feet of males whose mates already had one egg in the nest. The second eggs, laid a few days later, were smaller.",
+      "on": [
+       "wp:Female_selection/p1/s4",
+       "wp:Female_selection/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A nesting female keeps turning to face the sun all day long, and so droppings come to lie all round the nest.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Booby” goes back to bobo, a Spanish word for “stupid”, “foolish” or “clown”: on land these birds are clumsy, as other seabirds are. People also think them foolish because they seem to have no fear of humans.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Alphonse Milne-Edwards, a French naturalist, described the bird in 1882 as Sula nebouxii, the name it still has. The second word was chosen to honour Adolphe-Simon Neboux, a surgeon, naturalist and explorer who lived from 1806 to 1844.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3",
+      "say": "A 1903 book heads its account with three English names: Blue-footed Booby, Neboux’s Booby and Goss’ Booby.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The Peruvian booby is its nearest relative. It looks similar, but its feet are grey, its head and neck whiter, and its wing coverts spotted with white.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The boobies that breed on the Galápagos Islands are a subspecies of their own, larger than the other and lighter in plumage, above all on head and neck.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "needs “subspecies” explained; the map and a line already single out the Galápagos"
+  },
+  {
+   "say": "Its eyes sit one on each side of the bill and look forward, which gives it excellent sight with both eyes together.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "Size and look has one line of the article’s and one of the book’s already"
+  },
+  {
+   "say": "In colour the feet run from pale turquoise to deep aquamarine; those of younger birds and of males are lighter than those of females.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ],
+   "why": "the lead was full, and “lighter” sits oddly beside the sentence that has brightness fade with age; told in the doubts"
+  },
+  {
+   "say": "Females start to breed at 1 to 6 years of age, males at 2 to 6.",
+   "on": [
+    "wp:Natal_dispersal/p1/s1"
+   ],
+   "why": "the page ran long; Nesting keeps to the eggs, the nest and the chicks"
+  },
+  {
+   "say": "Young pairs breed for the first time not far from the nest they hatched in, which leads to dense colonies of hundreds.",
+   "on": [
+    "wp:Natal_dispersal/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It is monogamous but may be bigamous: cases are known of two females and a male with one nest between them.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Natal_dispersal/p1/s5"
+   ],
+   "why": "Behaviour is kept to hunting, the chicks and the voice; the dance stands in the lead"
+  },
+  {
+   "say": "Breeding cycles come 8 to 9 months apart.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "a figure for which no part had room"
+  },
+  {
+   "say": "Only one other booby brings up more than a single chick per breeding cycle.",
+   "on": [
+    "wp:Rearing_young/p1/s1"
+   ],
+   "why": "would need the other species named; the clutch already shows more than one egg"
+  },
+  {
+   "say": "The eggs come five days apart by one sentence, about four to five by another.",
+   "on": [
+    "wp:Brood_hierarchy_due_to_asynchronous_hatching/p1/s2",
+    "wp:Rearing_young/p1/s2"
+   ],
+   "why": "two sentences that do not quite agree; the first chick’s head start is shown instead"
+  },
+  {
+   "say": "Male and female fish differently: he is smaller, with a tail larger for his size, and can fish in shallow places as well as deep ones; she is the larger and carries more food.",
+   "on": [
+    "wp:Hunting_and_feeding/p2/s6",
+    "wp:Hunting_and_feeding/p2/s7",
+    "wp:Hunting_and_feeding/p2/s8"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Both parents feed the chicks with fish they bring up again; when there is too little for all, only the biggest chick is fed.",
+   "on": [
+    "wp:Hunting_and_feeding/p2/s9",
+    "wp:Rearing_young/p1/s11"
+   ],
+   "why": "the line on the chicks’ rivalry says what follows when food is short"
+  },
+  {
+   "say": "When nests were flattened in an experiment, the parents made them steep again.",
+   "on": [
+    "wp:Parental_role_in_siblicide/p2/s5"
+   ],
+   "why": "the steep nests are told; one experiment among many"
+  },
+  {
+   "say": "Chicks that hatch first grow faster and more often live past infancy, yet as adults the two kinds of sibling breed equally well.",
+   "on": [
+    "wp:Long-term_effects_of_hierarchies/p1/s2"
+   ],
+   "why": "hard for a child of ten, and the page ran long"
+  },
+  {
+   "say": "A male has been known to whistle, head thrown up, when a female flies past.",
+   "on": [
+    "wp:Communication/p1/s2"
+   ],
+   "why": "the voice has one line; the page had passed 60 statements"
+  },
+  {
+   "say": "The fall in numbers on the Galápagos is feared to last, but data of every year are needed to be sure it is no normal swing.",
+   "on": [
+    "wp:Population_decline/p1/s4"
+   ],
+   "why": "the page ran long; Conservation keeps the finding and the likely cause"
+  },
+  {
+   "say": "In 2012–13 only about half of the prey in the boobies’ diet was sardines.",
+   "on": [
+    "wp:Population_decline/p2/s5"
+   ],
+   "why": "a figure of one study period; the line on sardines says why they matter"
+  },
+  {
+   "say": "A 2011 study of several genes put the split from the Peruvian booby at 0.8 to 1.1 million years back.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "hard for a child of ten"
+  },
+  {
+   "say": "With a brighter-footed foster father, chicks grew faster than with a duller-footed one.",
+   "on": [
+    "wp:Female_selection/p1/s2"
+   ],
+   "why": "the lead is full; the make-up experiment among the fun facts is the more telling one"
+  },
+  {
+   "say": "Males judge their mates too: larger and brighter eggs get more of their care.",
+   "on": [
+    "wp:Male_selection/p1/s1",
+    "wp:Male_selection/p1/s2",
+    "wp:Male_selection/p1/s3"
+   ],
+   "why": "the lead is full, and the experiments behind it are hard to tell shortly"
+  },
+  {
+   "say": "Wikidata gives a birth weight of 61 gram.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the item marks it as a birth weight; the page shows the two adult weights and has no line on a hatchling’s size to set it beside"
+  },
+  {
+   "say": "Its range and the Peruvian booby’s overlap in the sea off southern Ecuador and northern Peru.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "it was the ground of two fills of the map that a second reader doubted (waters, not land); without them the line had no place"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: the article’s opening has the bird usually lay one to three eggs; a later sentence says two or three, and another says one to three, with 80% of nests holding exactly two. The 1903 book says “Egg single”. The opening’s figure stands on the face with the book’s words right under it and the share of nests with two eggs beside it; the page does not say which is right.",
+  "The wingspan: Wikipedia’s “up to 1.5 m” is said of females. The 1903 book’s extent, 62.00–66.00 inches, is 157.5–167.6 cm, which lies above Wikipedia’s most. Both are shown: Wikipedia’s as a figure, the book’s on the ruler under it. The game card prints 152 cm.",
+  "The length: 81 cm on average and up to 90 cm for a female (Wikipedia); 34.00 inches, which is 86.4 cm, in the book. They agree; all three stand on one ruler.",
+  "The weight: the article’s sentence puts “on average” before the length and then gives the weight; the page reads it as said of both and names the two figures “Length, on average” and “Weight, on average”. Wikidata’s two adult weights (male 1.283 kg, female 1.801 kg, from a paper on avian body sizes) stand under them as Wikidata’s; Wikipedia’s 1.5 kg lies between them.",
+  "The egg’s size, “2.40 × 1.60”: the book states no unit there (its other measures are inches). The page gives the figures as the book prints them, in quotation marks, and converts nothing.",
+  "“cyanops” and “piscator” in the book’s comparison are its names for two other birds of the genus; the passage itself does not say what they are, so the page keeps the two words as the book prints them.",
+  "“sac” in the book’s colours (“sac and face slaty-blue”) is kept as the book’s word; the passage does not say which sac is meant. “Scapulars” is kept too.",
+  "The plumage: the book has head and neck streaked with brown or dark grey on white; the article has them light brown, streaked white. Both are shown, the book’s under the article’s.",
+  "The range: the article’s opening starts the range at the Gulf of California, a later sentence at California; the page follows the opening, with which the book agrees. The southern end is Peru in the article and “Chili” (Chile) in the book of 1903: both are shown, each as its source’s.",
+  "The map, the book: it names a gulf, two ends of the range after “S. to” (the Galapagos and Chili), one island and one group of islands for which no area of the map’s set is named. Nothing is filled for the book.",
+  "The map, the article: filled are the Galápagos Islands alone, as “Breeds” (about half the pairs nest there; clause “named”). A first form also filled Peru and the main part of Ecuador as “Lives”, for the sentence on where this bird’s range meets the Peruvian booby’s, which names waters off southern Ecuador and off northern Peru; a second reader doubted both (sea, not land, and said in passing), and they were taken out. Not filled: Peru (two sentences name it as the southern end; it would stand apart from the Galápagos), California (named once as the northern end; it would stand apart, and the opening says the Gulf of California), Central America and South America (a sentence names their western coasts; the two wide areas would be filled far beyond a coast, and no ruling fills them), Chile (a limit of the book’s). So the map shows less than the range: the line under it says so.",
+  "The feet: one sentence gives younger birds and males lighter feet than females, another has the brightness fade with age. The page shows the second, with what females choose, and keeps the first among the candidates.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no status; its part on the decline speaks of the Galápagos population.",
+  "Food pictures: the build holds no picture of a fish or of a squid, so the foods are said in a line and no picture stands for them.",
+  "The chicks’ rivalry stands under “Behaviour and voice”, not under Nesting, which has its four tiles.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and the birth weight of 61 gram.",
+  "Length: 59 statements; the cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

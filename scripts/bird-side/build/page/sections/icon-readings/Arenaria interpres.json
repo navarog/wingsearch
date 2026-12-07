@@ -1,0 +1,23 @@
+{
+ "bird": "Arenaria interpres",
+ "readings": [
+  {
+   "icon": "delapouite/flying-beetle",
+   "word": "Insects",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a scarab beetle seen from above, as on Egyptian emblems: oval body with split wing cases, wings spread to both sides, front legs raised and holding a round ball above the head, two hind legs below (could also be: a fly or other winged bug, or an Egyptian ornament rather than a living animal; beetle is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a scarab beetle from above with spread wings, and a beetle is a plain example of the group insects, though the ball held above its head makes it look a little like an Egyptian ornament.",
+   "round": "701"
+  },
+  {
+   "icon": "delapouite/shrimp",
+   "word": "small crustaceans",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled: head with a round eye and long feelers, pointed snout, ringed body in segments, small legs underneath, tail fan at the bottom (could also be: a crayfish or small lobster (but no big claws are drawn); shrimp is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a shrimp or prawn from the side, which is a plain example of a small crustacean.",
+   "round": "701"
+  }
+ ]
+}

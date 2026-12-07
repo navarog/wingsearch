@@ -1,0 +1,89 @@
+{
+ "bird": "Ardea purpurea",
+ "fills": [
+  {
+   "area": "NLD",
+   "kind": "breeds",
+   "words": "Its nesting-places nearest to our shores are in Holland",
+   "fact": "map1"
+  },
+  {
+   "area": "FRA",
+   "kind": "breeds",
+   "words": "it breeds in considerable numbers in the marshy districts of the Loire, and in some parts of the south and east of France",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "breeds",
+   "words": "In the Spanish Peninsula it nests freely",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PRX",
+   "kind": "breeds",
+   "words": "In the Spanish Peninsula it nests freely",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "lives",
+   "words": "It is found in Madeira, the Canaries (rarely) and Cape Verde Islands, as well as in Northern Africa",
+   "fact": "map4"
+  },
+  {
+   "area": "CPV",
+   "kind": "lives",
+   "words": "It is found in Madeira, the Canaries (rarely) and Cape Verde Islands, as well as in Northern Africa",
+   "fact": "map4"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "It is found in Madeira, the Canaries (rarely) and Cape Verde Islands, as well as in Northern Africa",
+   "fact": "map4"
+  },
+  {
+   "area": "ETH",
+   "kind": "lives",
+   "words": "in Abyssinia it has been obtained",
+   "fact": "map5"
+  },
+  {
+   "area": "SEN",
+   "kind": "breeds",
+   "words": "Senegal",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MDG",
+   "kind": "breeds",
+   "words": "Madagascar",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "principally a visitor on passage to Belgium",
+   "why": "the book has it there mainly as a bird of passage, one that goes through and does not stay",
+   "fact": "nd1"
+  },
+  {
+   "words": "from Central Germany to the swampy parts of Southern Russia",
+   "why": "a limit (“from … to”): the two ends of a stretch of land, not places of their own",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Canaries (rarely)",
+   "why": "the book says “rarely”: a straggler’s land is not filled",
+   "fact": "nd3"
+  },
+  {
+   "words": "down to Cape Colony and Madagascar",
+   "why": "a limit (“down to”): the names after it are ends of the range, not places of their own",
+   "fact": "nd4"
+  }
+ ]
+}

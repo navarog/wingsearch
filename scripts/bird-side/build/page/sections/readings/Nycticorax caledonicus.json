@@ -1,0 +1,821 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This heron is almost wholly a bird of the night. Soon after sunset it tends to come out of its roost, and from dusk to dawn it is at its busiest.",
+   "key_sha256": "3094af8da98a8efa111dcafca957facc4df4ffa72519b5d519b0185b75970cc1",
+   "note": "The grounds say \"almost fully nocturnal\", \"tend to leave […]\"; the line keeps both hedges.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 55–65 cm",
+   "key_sha256": "92bc06aebedfb471e410660f8a4cbae0eb2e161ee568c1e21f0d85912fc8b988",
+   "note": "The sentence gives \"55 to 65 […]\", and the line shows the same figure, unit and span.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 95–105 cm",
+   "key_sha256": "a33d96814ea656567739a69181f841eb01d82e33a5efd3b9d60052787f7d18ae",
+   "note": "The sentence says \"the wingspan ranges […]\"; the line's figure is that wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day it roosts in the thick cover of trees, bushes or reeds.",
+   "key_sha256": "a805a9bd3ddd32fb701afb0a9006da40c352c3090280dd40bde11a3091644f05",
+   "note": "The sentence says it \"roosts during the […]\". The \"mainly\" there qualifies \"nocturnal\", which the line does not claim.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "Gould, whom the 1873 book quotes, says it sleeps the whole day in the forest, among the branches of large trees.",
+   "key_sha256": "35ab9dfe535dbffb9e7d95553a1979f7b4e07d58e561f345f1d9d0d77c5faed2",
+   "note": "The 1873 Buller passage says it \"retires to the forests and perches among the branches of large trees ... it sleeps the whole day\", but nothing in the grounds names Gould or shows that the book is quoting anyone. The attribution is added.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a rich cinnamon above and white below. Because of that distinctive reddish-brown colour, people also commonly call it the rufous night heron.",
+   "key_sha256": "459881e8ea7ff585b1487dcd255747fd5ffca50df7ced771c818591359147ded",
+   "note": "The grounds give \"rich cinnamon upperparts […]\" and \"Due to its […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 810–1,014 g",
+   "key_sha256": "c143fc24927a77801b37587273c1378f677096b0d8a3d98c4bad7c75d7580bac",
+   "note": "The sentence says \"Its weight varies […]\", which matches the line's figure and unit.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is black and heavy, about as long as its head. The face is white, tinted with cinnamon; breeding adults have a grey-black crown and nape.",
+   "key_sha256": "2f3929c3f2958e1a5fecdaba4da30488d52fbba05c0285b01d4c4b946c49d7c9",
+   "note": "The grounds say \"heavy black bill […]\" and \"face is white […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "plumes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it usually also has thin white plumes, two or three of them, from the crown down towards the neck.",
+   "key_sha256": "6973e14044e88db7c3c0c72cb02a61ad579c00ba50bb0c77218324ea5d03b256",
+   "note": "The sentence says \"During the breeding […]\", and the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "plumes-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book counts three plumes at the back of an adult’s head: pure white, six inches long, of extremely fine feathers.",
+   "key_sha256": "57107208a9142adef51a8e116de839289464da5bdfe8e3169fed30f47d093633",
+   "note": "The 1873 Buller passage on the adult gives \"three occipital plumes, consisting of extremely fine feathers ... six inches long, pure white\". The line leaves out the brown shaft-line, which is no fault.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most often it is found by rivers and streams, but it lives in many kinds of place: swamps, forests, grassland, beaches and reefs among them.",
+   "key_sha256": "6f005b4deb8e685bb9ada31dbc30b7d771358088088482a34b556475b10cae63",
+   "note": "\"Most commonly found […]\" and the habitat list (grasslands, forests, beaches, reefs, swamps) carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Gould, whom the 1873 book quotes, says it is seldom seen: it haunts swamps and the sedgy banks of rivers.",
+   "key_sha256": "81c3d8ce0d06612372a62490196b5b3a1c5f860fb8638ba5008f4a5f7fff4a79",
+   "note": "The words match Buller 1873 (\"swamps, the sedgy banks of rivers… it is seldom seen\"). But the grounds do not show that the passage is Gould's, quoted by the book.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In towns it favours trees such as pines and cypresses for roosting and nesting. It also lives in parks, gardens, ponds, town wetlands and airports.",
+   "key_sha256": "20a822cc5adec1a2430506c90e4b33329f08b8eb8dcffa5cb07449166f79ea00",
+   "note": "\"In urban areas… favours nesting and […]\" and \"urban wetlands… gardens, ponds, airports […]\" carry it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s7"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats lives in water. Crayfish appear to be its chief prey; crabs, fish such as carp, and newly hatched sea turtles are taken too.",
+   "key_sha256": "9640b59c6221f983130b1f95a573e81f98fecfa98a075fdf747151adcb2c65aa",
+   "note": "\"Consists mostly of […]\", and crabs, carp and sea turtle hatchlings are all named.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mice, lizards and frogs are prey too. So are insects, such as wasps, ants, caterpillars, crickets, water beetles and the larvae of dragonflies.",
+   "key_sha256": "4f82ba7b78ccbbfd89b27cf2996dd341a4ceef17a3ccc9eedafcf575e81d93ca",
+   "note": "\"Frogs, lizards, mice […]\" carries it.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food mainly in the morning and at night. Typically it walks slowly and looks into the shallows for prey; it can also plunge from a perch into deep water.",
+   "key_sha256": "a931796fe2a3e24e3f91307fed8fc22303ca07200e72dc6cd2ef5eeb9218d986",
+   "note": "\"Mainly forage at […]\" and \"forage in deep […]\" carry it.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s1",
+    "wp:Diet_and_feeding/p3/s2",
+    "wp:Diet_and_feeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: usually 21 days",
+   "key_sha256": "d3deb8aff17c9e59c234dc9831fecac8d269b482c14d2e54e282f1a7742bb0ab",
+   "note": "\"Incubation typically lasts […]\": 'usually' keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is loosely put together from sticks. Typically it sits in a dense tree, but marshes and swamps are nesting places too.",
+   "key_sha256": "e4c2e8dc5624c9af93b8c4f0dbba26edd58f1d1ace888163c2e643096bf06fc2",
+   "note": "\"Typically nest in […]\" and \"loosely constructed with sticks\" carry it.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Gould, whom the 1873 book quotes, calls the nest rather large and flat, and has it in large trees, on shelving rocks or in caverns.",
+   "key_sha256": "90bbe87597267e1702a927d9889abf5ff43f3e9ee1b6381191dd894e5713860c",
+   "note": "The content matches (\"branches of large trees, points of shelving rocks, and caverns\", nest \"rather large and flat\"). But the grounds do not show that the words are Gould's, quoted by the 1873 book.",
+   "rests_on": [
+    "breeds"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest is typically 20–30 cm across and 3–4 cm high: only just big enough for the clutch.",
+   "key_sha256": "29e3aec40e3cb146ac555ca576847e95502ac5cb986f4918721075c02b91c721",
+   "note": "\"Typically 20–30 […]\" carries it.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are a pale green-blue. Both parents take part in sitting on them and in caring for the young.",
+   "key_sha256": "305228b6b77996c28a7db593114e0e01186fb94600fd6cea79734ec3ba78ea3e",
+   "note": "The grounds say \"a pale green […]\"; the line says only that.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Gould, whom the 1873 book quotes, describes a slow, flapping flight, with the head drawn back between the shoulders and the legs stretched out behind.",
+   "key_sha256": "1c2bd616cfa64459155f18e35af0f982064bd46b414969fb972d6c47f7f64d08",
+   "note": "The flight description matches \"slow and flapping\", \"head is drawn back between the shoulders\" and \"legs are stretched out backwards\" in Buller's 1873 book. Nothing in the quoted grounds shows that these are Gould's words quoted by the book.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a grown male leaves the roost at night he calls “qu-arck”. Females and young birds call “qu-ook”, at a higher pitch.",
+   "key_sha256": "b6a1d3da257c5a8e01212fd40b52df85a45f52afbaa2ff5888d122f8aa72bf18",
+   "note": "The grounds give \"Adult male ... qu-arck sound […]\" and \"females and juvenile ... higher pitched qu […]\", which the line follows.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Faced with a threat, a male will draw himself fully upright and snap his bill or make rasping sounds. Hostile behaviour has not been recorded from females.",
+   "key_sha256": "e431e89de9936f294d2cc86f22e6df2833bdd177a5807209a490543c79b8f1ba",
+   "note": "The grounds give \"stand fully erect […]\" and \"no records of […]\"; \"hostile behaviour\" is a plainer word for agonistic.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often breeds in large colonies shared with other kinds of bird; these can include ibises, cormorants, spoonbills and other herons.",
+   "key_sha256": "e2142f0a3e7f0664f2efff5ac7dc7a14d41d66ef225bb52e36009d2ad9ae1f7a",
+   "note": "The line keeps the hedges of \"often breed within […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Australia is filled whole for an 1873 book, though it has the bird less abundant on the western coast; Gould, whom it quotes, names the two states. In New Zealand the book knew the bird only as a straggler: see “About this map”.",
+   "key_sha256": "8c180cda249330263ff32524264cf77132a41e131c7065e78acc00f7625decbd",
+   "note": "The book's \"universally dispersed, although less abundant on the western coast\" and \"only ... as an occasional straggler\" support those parts of the line. The book's words name \"New South Wales and South Australia\", but the grounds do not show that this passage is Gould's, quoted by the book.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides Australia it is found in New Zealand, Papua New Guinea, New Caledonia, the Solomon Islands, Palau, the Philippines, on Java and in the Caroline Islands.",
+   "key_sha256": "2ba73d858728cfd12cc2d56157463bf5c99e56588cedbe335b943687f6b404e2",
+   "note": "Each place in the line stands in the list \"Australia, New Zealand […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to Australia. Most states there have it widely; the west is the exception, where it is absent or rare.",
+   "key_sha256": "88b9b7f896d9213e7aa105d36345f516bb076ce0f63c1251881c244647803d62",
+   "note": "The grounds say \"native to Australia […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds in Australia are seen to be partly migratory: they move in winter, and with big events such as floods. Some of those that travel with the seasons can also turn up in New Zealand.",
+   "key_sha256": "48142964ae333e42821faa9fc6f2dd456a21d35b06750e2406dfd3bae72424aa",
+   "note": "The grounds say \"partially migratory, moving […]\" and \"some can also […]\", said of populations that migrate with the seasons.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers rise and fall but are not declining, and the species is judged to be stable.",
+   "key_sha256": "b0fae93f462b2610a60f38805554e1b1808b20886610206d5763442a6b06b7ce",
+   "note": "The grounds say \"assessed as stable\" with \"a fluctuating but […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its six subspecies lived only on the Bonin Islands of Japan; that subspecies has been extinct from the late 1800s on.",
+   "key_sha256": "ea871ac7f63df750e5ae49d3e96b7fe8841e00ebeb19a784b7705ba5aa4ded0a",
+   "note": "The grounds say \"six subspecies\", \"endemic to Bonin […]\" and \"extinct since the […]\"; \"lived only on\" is a plain rendering of \"endemic to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks are aggressive towards every adult that comes near the nest, their own parents included.",
+   "key_sha256": "0006b49381c39d700574daa7d28f9c782f38e77d914d747f1f349b13309be6fb",
+   "note": "The grounds say \"aggressive to all […]\", which the line matches.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feet and legs are creamy yellow, yet in courtship and early in breeding the legs can turn bright pink.",
+   "key_sha256": "f6f5bf04ddc48e067c2d92ea6464acb68424515145f76062368926288460bfb4",
+   "note": "The grounds say \"legs and feet […]\" and the legs \"can become bright […]\"; the line keeps \"can\" and says the change only of the legs.",
+   "rests_on": [
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s9"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Built on the ground, a nest may be just a ring of sticks, which stops the eggs rolling away.",
+   "key_sha256": "a2bc953bd11fdbffd8cf6a62bb450a13e37e7c1d8b541cfbd0b398b8caaa9b7e",
+   "note": "The grounds say ground nests \"can be merely […]\"; the line keeps the hedge with \"may\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Nankeen” is a pale yellow cotton cloth. The word comes from Nanjing, the city where the cloth was first made.",
+   "key_sha256": "099a7bbceac72a457991ba963d7286285b00314c0cbe26288bc64807deccc224",
+   "note": "The grounds say \"a type of […]\" and that the term \"originates […]\"; the line only leaves out \"originally from China\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s10",
+    "wp:Taxonomy/p1/s11"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nycticorax is made of two Ancient Greek words, one for “night” and one for “raven”.",
+   "key_sha256": "c41e91fbe64ff109103dc2a10f2b8a0277f89d8df6a00a0513b07fd53bfb9985",
+   "note": "The grounds say the word is from Ancient Greek, combining nux \"night\" and korax \"raven\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the second voyage Captain James Cook made to the Pacific, in September 1774, the bird was observed on New Caledonia.",
+   "key_sha256": "f2762a9cf6a8bd8ca814d02bbf86a91ae926f40b1a975a73e5d3e8e98fd45e32",
+   "note": "The grounds say the bird was \"observed in September […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Nankeen Night-Heron”.",
+   "key_sha256": "686a0e3d1c37a57f46a6f01fa7c3a205a05007084a5d96973aa18b8ae06f3e2c",
+   "note": "Buller's 1873 History of the Birds of New Zealand, p. 233, heads the account \"(NANKEEN NIGHT-HERON.)\"; the kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “shot in the Wellington Province”, and the map does not draw it: one specimen shot there; the book counts the species only an occasional straggler from Australia.",
+   "key_sha256": "ff04cae8049482db271c03d491e27eb7f95062a3282d617f7c271d3fc6a7a788",
+   "note": "The book says \"A specimen ... was shot in the Wellington Province\" and \"can only be included in our list as an occasional straggler from Australia\", which carries the line.",
+   "rests_on": [
+    "range3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its occurrence in the South Island”, and the map does not draw it: several reported instances only; the book counts the species only an occasional straggler from Australia.",
+   "key_sha256": "a1cc2c25982d3c969de213e85a2baf3a7384636d883e00dd5e411cad5116494c",
+   "note": "The book says \"several instances have since been reported of its occurrence in the South Island\" and calls the species \"an occasional straggler from Australia\", which carries the line.",
+   "rests_on": [
+    "range3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “less abundant on the western coast”, and the map does not draw it: a coast of Australia, told by a direction: not a land with a name of its own.",
+   "key_sha256": "2720bfe49bcffda91475cf6a0ac642a56ff8d05a24bc9c695b6a224af234bea3",
+   "note": "The book says \"less abundant on the western coast than elsewhere\" of Australia. That is a coast told by a direction, not a named land, and the map's list shows it is not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia is filled from a book of 1873; New Zealand and five more lands for a sentence of Wikipedia’s. Java and the Caroline Islands, named in the first line below, are not drawn.",
+   "key_sha256": "354b3763b14de4ee29707f1497f25911ce202887f4e92a71faabe57b50ba5a05",
+   "note": "Buller 1873 gives \"Australia, where it is said to be universally dispersed\". The Wikipedia sentence gives New Zealand plus five lands that the map fills (Philippines, Papua New Guinea, Solomon Islands, New Caledonia, Palau). The map's list shows that Java and the Caroline Islands, named in the page line, are not drawn.",
+   "rests_on": [
+    "range2",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Australia, where it is said to be universally dispersed”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "569fc96da34b6d26f8258715735c74b95493a4fa373277fc3ea760f270ba7e87",
+   "note": "\"Australia, where it is said to be universally dispersed\" says the bird is found throughout Australia. The word \"straggler\" refers to New Zealand, not Australia. The \"said to be\" hedges only how widely it is spread, not whether it is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “arriving in New South Wales and South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "de95a0034b1a979cd1f808f14cc4a19f3ad5b1a99dcb213318aeeede4c709c04",
+   "note": "\"a summer visitant, arriving in New South Wales and South Australia in August and September\" says the bird is found in New South Wales. That carries Lives (found there), though not Breeds or All year.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “arriving in New South Wales and South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "95343b0d3726d18ba19f21cc4d479e5cf9b7305ba15630f71ff46f5af0dd33c1",
+   "note": "The same words, \"arriving in New South Wales and South Australia\" as a summer visitant, say the bird is found in South Australia, which carries Lives.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “New Zealand”, “Philippines”, “Papua New Guinea”, “Solomon Islands”, “New Caledonia” and “Palau” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand, the Philippines, Papua New Guinea, the Solomon Islands, Java, New Caledonia, Palau”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "befa0979cd23c3050d8dbf8cf3941b0517b57fb8dd590a2b9dcb5e1e6b25c4eb",
+   "note": "\"are found in […]\" names each of the six filled lands as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3ea7d9beacf02ad08e983be1edb0dc5438a932eca92739ea9ffa059622551934",
+   "note": "\"classified as a […] ... IUCN\" states the same status as Wikidata and gives no year.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "eeb5ab7b141c23e0c26b6357629333282af0e24a2d76742a50a805c8e5753fc7",
+   "note": "\"has not been […]\" denies a status rather than stating another one, and gives no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "225f6694577442a7111732b99d2a26b80aefea8dad92e1e7a0840f10902563cf",
+   "note": "\"evaluated as a […]\" states the same status as Wikidata and gives no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A heron of the night",
+   "key_sha256": "21386b13fa55b667a1d0021b47d45ac227c0de86eb53952ea44a107dc8f9c00d",
+   "note": "\"almost fully nocturnal\" and \"most active from […]\" carry the title \"A heron of the night\". The title claims no more than this and does not say \"wholly\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7b7689aaeb5b662e2ad26241a27d476ac93f44fad82536b67eded5e1263f7d5d",
+   "note": "The title stands over the weight (810–1014 g), the bill, the face and crown colours, and the white plumes. All of these are size and look, so the title claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "09e2d438fec5e13afe29104fef1b9896c5e762a43c7ad486d30a87dc26465042",
+   "note": "The figure rests on \"the clutch ranges […]\", which is the number of eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Gould, whom an 1873 book quotes:",
+   "key_sha256": "40eef3616ac9974fcbb381d2f1b93edc02b99b08149304ed55a242e2063532b8",
+   "note": "The quoted words \"usually three in number\" are from Buller's 1873 book, p. 234, so \"an 1873 book\" is right. But nothing in the grounds names Gould as the one being quoted, so the attribution is not carried.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which matches the label and what stands under it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "de09855f5b87f006afebd23b40bf736c1ecaa8bc7f0bd428cd73f37b78fed4c6",
+   "note": "The title stands over the flight manner, the qu-arck and qu-ook calls, the threat display and breeding in mixed colonies. These are behaviour and voice, so it claims nothing beyond what stands under it.",
+   "rests_on": [
+    "habits1",
+    "wp:Voice/p1/s1",
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s3",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Australia is filled whole for an 1873 book, though it has the bird less abundant on the western coast. In New Zealand the book knew the bird only as a straggler: see “About this map”.",
+   "key_sha256": "cff7facc83b58a077e0c43c2c617201d8a5589fb8df65d1f597f16d8cc945fdc",
+   "note": "Buller's 1873 book says the bird is in Australia, \"where it is said to be universally dispersed, although less abundant on the western coast\", which carries the whole fill with the hedge kept. It says the bird \"can only be included in our list as an occasional straggler\" in New Zealand, and the map fills New Zealand from Wikipedia's words, not the book's, as the line points out.",
+   "rests_on": [
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A heron of the night",
+   "key_sha256": "61832d43e539b4a435e8aaec9847d2e0dc2fd5e9b84ef2ddaac5bcd6f705b1fd",
+   "note": "The title rests on \"The nankeen night […]\" and \"most active from […]\", which stand under it. It claims nothing more than that.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "In an 1873 book:",
+   "key_sha256": "0c9df384ad7f01e812524b16b91e0ca7eb2cd513715e0f0ad808f0d0faa79ffb",
+   "note": "The quotation under it, \"usually three in number\", is from Walter Lawry Buller, A History of the Birds of New Zealand, 1873, p. 234, which is a book of 1873.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Nycticorax caledonicus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "792e5a83b685fb7cb1d2ba90bf94ca260b2649ac0031f3a8aad8ac81c5128b20",
+   "note": "Under it stand the flight (\"slow and flapping\"), the calls (\"qu-arck\", \"qu-ook\"), the threat display and breeding in \"large mixed-species colonies\". These are all behaviour or voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "habits1",
+    "wp:Voice/p1/s1",
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s3",
+    "wp:Breeding/p1/s5"
+   ]
+  }
+ ]
+}

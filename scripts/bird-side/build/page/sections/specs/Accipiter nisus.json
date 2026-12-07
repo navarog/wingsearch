@@ -1,0 +1,981 @@
+{
+ "bird": "Accipiter nisus",
+ "slug": "eurasian-sparrowhawk",
+ "name": "Eurasian Sparrowhawk",
+ "sources": {
+  "wikipedia": "Eurasian_sparrowhawk",
+  "wikidata": "Q25380"
+ },
+ "why": [
+  "The article opens with a hunter of woodland birds that takes its prey by surprise, and the 1895 book says the bird is known everywhere for swiftness and courage. So the lead is the surprise attack, with the hunter weighed against its prey on one ruler: the page has no picture, because the packet names no figure of the book.",
+  "The article is long (229 sentences), so the page is a choice. Where it gives numbers they are drawn: male beside female in length and wings, and the nests of west Germany before and after the poisons. The 1895 book, written in India, stands beside the article where it saw the bird itself (the wooded hills, the prey up to a pigeon’s size, the nest and the eggs of the Himalayas), and the map is filled from its words, with two island groups added from a sentence."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The surprise attack",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small bird of prey is a specialist at catching woodland birds, and surprise is its way of hunting.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s4",
+       "wp:Diet_and_predation/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It waits out of sight until birds come close, then bursts from cover, flying fast and low.",
+      "on": [
+       "wp:Diet_and_predation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "In the chase that may follow, it may even flip upside-down to seize the bird from underneath, or go after it on foot.",
+      "on": [
+       "wp:Diet_and_predation/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An adult male weighs",
+        "stat": {
+         "id": "w-m",
+         "fig": "110–196",
+         "unit": "g",
+         "as": "110–196 g",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Birds he regularly kills",
+        "other": true,
+        "stat": {
+         "id": "prey-m",
+         "fig": "40",
+         "unit": "g",
+         "as": "up to 40 g",
+         "on": [
+          "wp:Diet_and_predation/p4/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "A female weighs",
+        "stat": {
+         "id": "w-f",
+         "fig": "185–342",
+         "unit": "g",
+         "as": "185–342 g",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Prey she can tackle, or more",
+        "other": true,
+        "stat": {
+         "id": "prey-f",
+         "fig": "500",
+         "unit": "g",
+         "as": "up to 500 g",
+         "on": [
+          "wp:Diet_and_predation/p4/s1"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead-book",
+      "say": "An 1895 book says it is known everywhere for swiftness and courage, and glides among trees and bushes with marvellous ease.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An adult male’s length",
+        "stat": {
+         "id": "len-m",
+         "fig": "29–34",
+         "unit": "cm",
+         "as": "29–34 cm",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "35–41",
+         "unit": "cm",
+         "as": "35–41 cm",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "His wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span-m",
+         "fig": "59–64",
+         "unit": "cm",
+         "as": "59–64 cm",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Her wings, spread",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span-f",
+         "fig": "67–80",
+         "unit": "cm",
+         "as": "67–80 cm",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bigger",
+      "say": "A female can be as much as a quarter bigger than a male, and up to twice as heavy. Among all bird species, that is one of the greatest gaps in size between the sexes.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look",
+      "say": "A grown male is bluish grey above, with orange bars below. Females and young birds are brown above and barred brown below.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is common in most kinds of woodland where it lives, and where the land is more open and dotted with trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Unlike the Eurasian goshawk, a bigger relative, it also shows up in gardens and towns. It will even nest in a city park where tall trees stand densely enough.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab-book",
+      "say": "An 1895 book found it in the Indian Peninsula in jungly, well wooded hilly tracts: not in dense forest, not in very open country.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "eat1",
+      "say": "Males tend to go for the smaller birds, such as sparrows, tits and finches; females mostly catch starlings and thrushes.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eat1b",
+      "say": "An 1895 book: it feeds chiefly on birds, and catches them up to the size of a pigeon.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Of its hunting attacks, only this many succeed",
+       "stat": {
+        "id": "hit",
+        "fig": "10",
+        "unit": "%",
+        "as": "only 10%",
+        "on": [
+         "wp:Diet_and_predation/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eat2",
+      "say": "Sometimes it also catches small mammals, such as voles, mice and young rabbits. It eats insects only very rarely.",
+      "on": [
+       "wp:Diet_and_predation/p5/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "Usually a clutch of four or five eggs",
+        "on": [
+         "wp:Reproduction_and_breeding/p1/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1895 book, of nests in the Himalayas:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "usually 4 eggs",
+         "to": "6 or 7"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "33",
+        "unit": "days",
+        "as": "33 days",
+        "on": [
+         "wp:Reproduction_and_breeding/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest-new",
+      "say": "Each year a new nest of loose twigs is made in a tree, generally near last year’s. Most of the building is the male’s.",
+      "on": [
+       "wp:Reproduction_and_breeding/p4/s4",
+       "wp:Reproduction_and_breeding/p4/s5",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest-book",
+      "say": "In the Himalayas, an 1895 book says, it builds a rough nest of sticks on a tree or takes over a deserted crow’s nest.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are spotted with brown on pale blue.",
+      "on": [
+       "wp:Reproduction_and_breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "By the age of 24–28 days the chicks perch near the nest and make a first flight. Their parents feed them for 28–30 days more.",
+      "on": [
+       "wp:Reproduction_and_breeding/p3/s1",
+       "wp:Reproduction_and_breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "fly1",
+      "say": "Its flight has a typical rhythm: flap, flap, glide.",
+      "on": [
+       "wp:Description/p6/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "wings1",
+      "say": "A long tail and wings that are broad but short fit it for weaving between trees.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "kill1",
+      "say": "A small bird dies from the blow itself, or when the hawk’s foot squeezes it, above all the two long claws.",
+      "on": [
+       "wp:Diet_and_predation/p6/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Throughout Europe",
+       "to": "Throughout Europe"
+      }
+     },
+     {
+      "area": [
+       "IND",
+       "CHN",
+       "sub-northern-africa"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "a winter visitant to the Peninsula of India, China, and Northern Africa",
+       "to": "a winter visitant to the Peninsula of India, China, and Northern Africa"
+      }
+     },
+     {
+      "area": "MMR",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat1",
+       "from": "it is rare in Burma",
+       "to": "it is rare in Burma"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Northern Asia",
+       "to": "Northern Asia"
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "size3",
+       "from": "resident and breeds on the Himalayas",
+       "to": "resident and breeds on the Himalayas"
+      },
+      "why": "a range of mountains; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "has not been hitherto obtained in Ceylon",
+       "to": "has not been hitherto obtained in Ceylon"
+      },
+      "why": "the book says the bird had not been found there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled whole, though the book names its Peninsula. Northern Asia, Ceylon and the Himalayas, which it names too, get no fill of their own.",
+    "on": [
+     "range1",
+     "habitat1",
+     "size3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-PMD",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Madeira"
+     }
+    },
+    {
+     "area": "su-ESC",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Canary Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1895; a sentence of Wikipedia’s adds Madeira and the Canary Islands. Northern Asia, which the book names, is not drawn. Nor is east Africa, which the last line below names.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is widespread in the Old World, in all its temperate and subtropical parts.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Hawks of the colder north of Europe and Asia fly south for winter. Some reach north Africa or India; some go on to east Africa at the equator. Southern hawks stay, or spread out.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers crashed in the years following the Second World War. Insect poisons, put on seed before it was sown, built up in birds.",
+      "on": [
+       "wp:lead/p3/s3",
+       "wp:lead/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Enough gathered in sparrowhawks to kill some of them outright. Affected birds laid eggs whose fragile shells broke while being sat on.",
+      "on": [
+       "wp:lead/p3/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "West Germany, pre-1950s: nests with young",
+        "stat": {
+         "id": "nests-then",
+         "fig": "80",
+         "unit": "%",
+         "as": "around 80%",
+         "on": [
+          "wp:Pollutants/p1/s5"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "West Germany, 1960s–’70s: nests with young",
+        "other": true,
+        "stat": {
+         "id": "nests-later",
+         "fig": "54",
+         "unit": "%",
+         "as": "only 54%",
+         "on": [
+          "wp:Pollutants/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Once the chemicals were banned, its numbers recovered. Today it ranks among Europe’s commonest birds of prey.",
+      "on": [
+       "wp:lead/p3/s5",
+       "wp:lead/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "What could one pair take in a year? 110 wood pigeons, or 600 common blackbirds, or 2,200 house sparrows.",
+      "on": [
+       "wp:Diet_and_predation/p4/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Great tits give a high-pitched alarm call when they see a sparrowhawk flying far off. Only the tit can hear that call well.",
+      "on": [
+       "wp:Diet_and_predation/p8/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Once believed in some parts of England: in winter the cuckoo became a sparrowhawk.",
+      "on": [
+       "wp:In_culture/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A cuckoo’s underparts are barred like the hawk’s, and a study with stuffed models found small birds less likely to come near cuckoos.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name is from Old English. There the bird was spearhafoc: a hawk that hunts sparrows.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Falconers call a male a “musket”. The musket, a sort of crossbow bolt at first and a small cannon later, was named after him for its size.",
+      "on": [
+       "wp:Falconry/p2/s2",
+       "wp:In_culture/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Falconers have used it at least since the 1500s. It is reputed hard to train; an 1895 book calls it easily trained.",
+      "on": [
+       "wp:lead/p4/s4",
+       "food2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s5",
+   "why": "the same status as Wikidata’s (least concern), given as BirdLife International’s; it names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p1/s2",
+   "why": "the same status as Wikidata’s (least concern), given as the IUCN’s; it names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p1/s3",
+   "why": "says that one island race is threatened, by what, and names an annex of a European directive: no Red List status of the species, and no year"
+  },
+  {
+   "on": "wp:Conflict_with_humans/p11/s1",
+   "why": "calls the bird not threatened in the UK, as one that copes with towns: no Red List status is named, and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has an adult male at 150 g and an adult female at 290 g.",
+   "on": [
+    "wd:P2067:3",
+    "wd:P2067:4"
+   ],
+   "why": "both lie inside the article’s spans, which stand on the lead’s ruler; Wikidata does not say whether they are averages"
+  },
+  {
+   "say": "Wikidata has a wingspan of 0.67 metre, with no sex named.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "the article gives a span for each sex, and 67 cm is where the female’s begins; a third figure for neither sex would only blur the ruler"
+  },
+  {
+   "say": "Wikidata’s item gives the habitat as forest.",
+   "on": [
+    "wd:P2974"
+   ],
+   "why": "the article’s lines under Habitat say more, and say it of woodland, gardens and towns"
+  },
+  {
+   "say": "A male sometimes kills birds of up to 120 g or more.",
+   "on": [
+    "wp:Diet_and_predation/p4/s1"
+   ],
+   "why": "the ruler keeps to what he kills regularly; a fifth row made it hard to read"
+  },
+  {
+   "say": "On average what a female catches is 2.5 times as heavy as a male’s prey, a recent study found.",
+   "on": [
+    "wp:Diet_and_predation/p4/s2"
+   ],
+   "why": "the lead’s ruler shows the same gap"
+  },
+  {
+   "say": "A grown male eats an estimated 40–50 g a day, a female 50–70 g.",
+   "on": [
+    "wp:Diet_and_predation/p4/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Over 120 kinds of bird are on record as its prey, and single hawks may specialise.",
+   "on": [
+    "wp:Diet_and_predation/p5/s2"
+   ],
+   "why": "cut for length; it stood as a second figure under Food"
+  },
+  {
+   "say": "Its blunted wings take it through a narrow gap in a hedge or a fence, and the long tail with its square end helps it turn tightly.",
+   "on": [
+    "wp:Diet_and_predation/p3/s1"
+   ],
+   "why": "cut for length; the line on tail and wings under Behaviour says the gist"
+  },
+  {
+   "say": "Nisus is Latin for the sparrowhawk, and in Greek myth a king of Megara by that name was changed into one.",
+   "on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "cut for length; the myth’s story of the lock of hair is not for this page"
+  },
+  {
+   "say": "Folk names in England: blue hawk, for the grown male’s colour, hedge hawk, stone falcon.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "cut for length; Its names keeps the musket and the book’s names"
+  },
+  {
+   "say": "Linnaeus described it in 1758 as Falco nisus; Brisson put it into Accipiter in 1760.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "two names and two years; not for a child of ten"
+  },
+  {
+   "say": "Four years is the typical life span. The oldest wild one known turned up dead in Denmark more than 20 years after its ringing.",
+   "on": [
+    "wp:Lifespan_and_demography/p1/s1",
+    "wp:Lifespan_and_demography/p1/s2"
+   ],
+   "why": "a record by itself is no fun fact, and Conservation has its four tiles"
+  },
+  {
+   "say": "Of the young, 34% get through their first year; of adults, 69% live on from a year to the following one.",
+   "on": [
+    "wp:Lifespan_and_demography/p1/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Of migrants ringed at Kaliningrad, males had moved 1,328 km on average when found again, females 927 km.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "a ruler of two journeys was weighed; the page has four rulers and ran long"
+  },
+  {
+   "say": "In Ireland no bird of prey is more common, and it nests even close to the middle of Dublin.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ],
+   "why": "the line on gardens and city parks says it of towns in general"
+  },
+  {
+   "say": "The nest is about 60 cm across on average.",
+   "on": [
+    "wp:Reproduction_and_breeding/p4/s5"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The male does the hunting: six kills a day at most in the chicks’ first week, ten a day in their final week as nestlings.",
+   "on": [
+    "wp:Reproduction_and_breeding/p2/s3"
+   ],
+   "why": "a fourth fun fact; three is the most"
+  },
+  {
+   "say": "A ruler of the days of a brood: 33 on the eggs, 24–28 to the first flight, 28–30 more of feeding by the parents.",
+   "on": [
+    "wp:Reproduction_and_breeding/p2/s1",
+    "wp:Reproduction_and_breeding/p3/s1",
+    "wp:Reproduction_and_breeding/p3/s2"
+   ],
+   "why": "cut for length: the ruler with its fixed line cost more words than the one line that now says it"
+  },
+  {
+   "say": "In 2009 the world was estimated to hold 1.5 million of them.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "In the UK, nests that failed while still eggs fell to 6% by 2000, from 17%.",
+   "on": [
+    "wp:Pollutants/p4/s1"
+   ],
+   "why": "the ruler of west German nests shows the same turn with its before and after"
+  },
+  {
+   "say": "Studies of lost racing pigeons put under 1% of the losses down to sparrowhawks.",
+   "on": [
+    "wp:lead/p4/s3",
+    "wp:Conflict_with_humans/p8/s2"
+   ],
+   "why": "a quarrel among people, long to tell; cut for length"
+  },
+  {
+   "say": "Large counts over many years in the UK did not find that more sparrowhawks made the songbirds of farmland fewer.",
+   "on": [
+    "wp:Conflict_with_humans/p6/s2"
+   ],
+   "why": "needs the whole argument to be fair; not for this page’s length"
+  },
+  {
+   "say": "One young great tit in three, in woodland, is killed by a sparrowhawk.",
+   "on": [
+    "wp:Diet_and_predation/p8/s4"
+   ],
+   "why": "the same sentence gives the alarm call, which is the fun fact"
+  },
+  {
+   "say": "A bird carrying a certain blood parasite was 25 times likelier to be caught by a sparrowhawk or a goshawk, one study found.",
+   "on": [
+    "wp:Diet_and_predation/p9/s1"
+   ],
+   "why": "said of two hawks together, and hard to explain shortly"
+  },
+  {
+   "say": "Owls, larger hawks, eagles, the red fox and martens prey on it.",
+   "on": [
+    "wp:Predators/p1/s1"
+   ],
+   "why": "a bare list, and it holds an eagle of North America, which makes the list doubtful"
+  },
+  {
+   "say": "Pale below and darker above, it is countershaded, which helps to hide its outline.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "a hard word for a child of ten; cut for length"
+  },
+  {
+   "say": "It casts pellets of what it cannot digest, 25 to 35 mm long.",
+   "on": [
+    "wp:Diet_and_predation/p6/s8",
+    "wp:Diet_and_predation/p6/s9"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "A female of average weight could go seven days without food, it has been estimated: three days more than a male.",
+   "on": [
+    "wp:Lifespan_and_demography/p1/s8"
+   ],
+   "why": "a fourth fun fact; three is the most"
+  },
+  {
+   "say": "An 1895 book, by the passage before it of the eggs: bluish white, much spotted and blotched with rufous-brown.",
+   "on": [
+    "eggs"
+   ],
+   "why": "the passage as held begins with “These are” and does not itself name the eggs; the article’s colours stand on the page"
+  },
+  {
+   "say": "An 1895 book: the iris is yellow in young birds and orange in old ones; legs and toes are yellow, the claws black.",
+   "on": [
+    "soft"
+   ],
+   "why": "cut for length; the article sorts eye colour by sex as well as by age"
+  },
+  {
+   "say": "An 1895 book gives the female’s length as about 15 and the male’s as about 13.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage as held names no unit, and its measures are no figures of the data: they could stand only in the book’s own words, which would puzzle a child"
+  },
+  {
+   "say": "An 1895 book says the birds that stay and breed in the Himalayas are rather large and very dark above, a race Hume named.",
+   "on": [
+    "size3"
+   ],
+   "why": "a matter of subspecies; the map’s box tells that the Himalayas are named and not drawn"
+  },
+  {
+   "say": "An 1895 book heads its account “The Sparrow-Hawk”, and gives “The European Sparrow-Hawk” as Jerdon’s name for it.",
+   "on": [
+    "H:s",
+    "names"
+   ],
+   "why": "cut last, for length: the page stood at 1,016 words with it. A second reader had read the line true in round 601"
+  },
+  {
+   "say": "An 1895 book gives names used in India, Basha for the female and Bashin for the male, and a footnote wonders at the genders of the two words.",
+   "on": [
+    "names",
+    "names_note"
+   ],
+   "why": "the passage gives the languages only as letters (“H.”, “Tel.”), which the page cannot spell out from its sources"
+  },
+  {
+   "say": "An 1895 book says the female has been taught to take partridges and sand-grouse.",
+   "on": [
+    "food2"
+   ],
+   "why": "the same passage’s “easily trained” stands under Its names beside the article; the rest was cut for length"
+  },
+  {
+   "say": "The emperor Akbar favoured it for falconry, and in Tunisia and Georgia migrants are still used to catch quail.",
+   "on": [
+    "wp:Falconry/p1/s1",
+    "wp:Falconry/p1/s2"
+   ],
+   "why": "about people more than about the bird; cut for length"
+  },
+  {
+   "say": "Within Great Britain the birds of the north are bigger than those further south.",
+   "on": [
+    "wp:Description/p7/s1"
+   ],
+   "why": "a detail of one island; cut for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The lead: the surprise attack is taken as what the bird is known for (the article’s opening and its part on diet; the 1895 book’s swiftness and courage). The great difference between the sexes, which the article’s opening also stresses, stands on the lead’s ruler and under Size and look.",
+  "The lead’s ruler sets each sex beside its prey. The article gives the female’s prey as up to 500 g or more and her own weight as 185–342 g; no sentence says in words that she can kill a bird heavier than herself, so the page does not say it either. “Or more” is no hedge the generator knows and stands in the row’s name.",
+  "Size: the 1895 book gives lengths of about 15 (female) and about 13 (male) with no unit in the passage as held; read as inches they are about 38 and 33 cm, inside the article’s spans. They are not shown. Wikidata’s wingspan of 0.67 metre names no sex; the game card prints 65 cm; neither is shown beside the article’s two spans.",
+  "Weights: the article’s spans stand on the ruler. Wikidata’s 150 g (adult male) and 290 g (adult female) lie inside them and are not shown. Wikidata’s first mass (110, with a unit the item page has no word for) cannot be shown. Wikidata’s 22.5 g, marked as a birth weight, is the same number the article gives for the weight of an egg.",
+  "The clutch: the article has usually four or five; the 1895 book usually 4, sometimes as many as 6 or 7, said of the Himalayas. Both are shown. Wikidata’s 4.2 has a fraction and may not be shown.",
+  "Training: the article says the bird has a name among falconers for being hard to train; the 1895 book, written in India, calls it easily trained. One line under Its names gives both, each as its source’s.",
+  "Food: the game card’s food is a rodent; the sources have a hunter of birds that catches small mammals only sometimes. The card’s food is not shown (only the nest is). No food pictures: the build’s one picture of a small bird was read as crow-like and does not fit songbirds, and a main food without a picture is said in a line.",
+  "The map, the book’s fills: “Throughout Europe” fills the continent as “Lives”; “a winter visitant to the Peninsula of India, China, and Northern Africa” fills India whole (the book names its Peninsula), China (the area “People’s Republic of China”: the whole land, since the book names no far parts by themselves) and the subregion “Northern Africa”, which in the map’s set holds Sudan and Western Sahara too. “It is rare in Burma” fills Myanmar as “Lives”: rare is not missing and not a straggler, and the legend shows the book’s own words.",
+  "The map, not drawn: “Northern Asia” (no area of the set has that name; Russia in Asia is an area of another name), so the map shows nothing north of China, where both sources have the bird. The Himalayas, where the book has it resident and breeding, are a range of mountains; India and China, in which they partly lie, show as winter lands only. Ceylon: the book says the bird had not been obtained there.",
+  "The map, from a sentence: Madeira and the Canary Islands are filled as “All year” (clause “named”) for the article’s sentence on the race that is resident there with 100 and 200 pairs. The rule does not fill a land for a cut-off population; here the land named is the island itself and the sentence speaks of all its birds, so nothing is filled beyond what the sentence says. A second reader may see it otherwise. Not added: Ireland (inside the filled Europe; the sentence would only change its word to “Breeds”), Tunisia, Georgia and Turkey (named for falconers who catch migrants), Denmark (one ring found), Germany, Sweden, Norway and the United Kingdom (inside Europe).",
+  "S3: Wikidata’s status is Least Concern, from the Red List’s edition 2021.3. Two sentences of the article give the same status with no year (one as BirdLife International’s, one as the IUCN’s). Two more use the word threatened without a Red List status: of the island race and a European directive, and of the bird in British towns. All four are in status_read; none is shown beside the status.",
+  "Conservation: the opening dates the crash after World War Two; the part on pollutants puts it into the later 1900s, with the seed dressings brought in in 1956. The page follows the opening and names no year.",
+  "The nests of west Germany: the sentence gives around 80% before the 1950s and only 54% in the two decades from 1960. The rows’ names are turned round (place, time, what is counted) because a name in the sentence’s order was refused as close.",
+  "“The 1500s” stands for the article’s 16th century, to keep the line clear of the article’s wording.",
+  "The book’s passage on the eggs begins “These are” and names the eggs only through the passage before it; it is not used. The egg colours on the page are the article’s.",
+  "The article’s figures for home ranges are written as lengths in km with square miles after them; the unit is garbled and none is used. Its list of predators holds the bald eagle, a bird of North America; the list is not used.",
+  "Length: 56 statements and just under 1,000 words on the face. The first build had 60 statements and 1,137 words; a ruler of the days of a brood, a line on the scientific name, a second line on the wings and, last, the line on the book’s heading were cut, and stand among the candidates."
+ ]
+}

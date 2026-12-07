@@ -1,0 +1,877 @@
+{
+ "bird": "Podargus strigoides",
+ "slug": "tawny-frogmouth",
+ "name": "Tawny Frogmouth",
+ "sources": {
+  "wikipedia": "Tawny_frogmouth",
+  "wikidata": "Q788512"
+ },
+ "why": [
+  "The lead is the disguise: the article gives a whole section to how the bird passes for a broken branch by day, and the 1865 book says it can scarcely be told from the dead branch it sleeps on. The packet names no figure of the book, so the page has no picture and opens with its lead.",
+  "Where the sources give numbers they are drawn: the length, the weights of males and females on one ruler, the clutch, the width of a nest. The 1865 book stands beside the article wherever its writer saw the thing himself (the sleep, the nest, the eggs in his own measure, a bird’s stomach, the night-call). The map is the book’s New South Wales, with the rest of the mainland and Tasmania from a sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "It looks like a broken branch",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "By day it perches on a low branch. Its silvery-grey feathers, streaked and mottled with white, black and brown, let it pass for a broken branch, nearly invisible in bright daylight.",
+      "on": [
+       "wp:Camouflage/p1/s2",
+       "wp:Camouflage/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It typically picks a spot where the branch shows signs of a break, and perches there with its head tilted upwards.",
+      "on": [
+       "wp:Camouflage/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Often a pair sits side by side, both heads tilted up at the same time.",
+      "on": [
+       "wp:Camouflage/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1865 book says it sleeps all day upright across a dead branch, never along it, and can scarcely be told from the branch.",
+      "on": [
+       "sleep1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "34–53",
+        "unit": "cm",
+        "as": "34 to 53 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "55 males of one race, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "354",
+         "unit": "g",
+         "as": "a mean of 354 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "39 females of that race, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "297",
+         "unit": "g",
+         "as": "a mean of 297 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Together these birds weighed from 157 to 555 g."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a stocky, compact bird with a big head, short legs and rounded wings. Large yellow eyes are a trait it shares with owls.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its bill is broad and heavy, hooked at the tip, with tufts of bristles on top.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "owl1",
+      "say": "People often take it for an owl: it is active at night and similarly coloured. But an owl’s eyes face fully forward, while the frogmouth’s sit at the sides of its face.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Differences_from_owls/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "owl1b",
+      "say": "An owl has powerful talons, strong legs and special toes for catching prey. The frogmouth has fairly weak feet and prefers to catch prey with its bill.",
+      "on": [
+       "wp:Differences_from_owls/p1/s2",
+       "wp:Differences_from_owls/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It can be met in nearly any kind of country, woodland, forest, scrub, heath and savannah among them. In heavy rainforest and treeless desert it is rarely seen.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1865 book says that in New South Wales it lives alike in thick brush near the coast, in hilly districts and on the thinly wooded plains of the interior.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It has adapted to people and is a common night animal of towns, residential suburbs above all.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_feeding/p2/s3",
+        "from": "large insects"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet_and_feeding/p1/s4",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “large insects” and a snake for “reptiles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of its food is big insects of the night, such as moths, along with snails, slugs, worms and spiders.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats frogs, birds, reptiles and small mammals.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1865 book tells of a bird shot in the middle of the night: its stomach was full of freshly caught mantis and locusts.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It feeds mainly by a pounce from a tree or another high perch, taking prey from the ground with its bill.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "one to three eggs",
+        "on": [
+         "wp:Bonding_and_breeding/p3/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs1",
+         "from": "generally two in number",
+         "to": "generally two in number"
+        }
+       }
+      },
+      {
+       "kicker": "Width of a nest",
+       "stat": {
+        "id": "nest-w",
+        "fig": "30",
+        "unit": "cm",
+        "as": "up to 30 cm",
+        "on": [
+         "wp:Bonding_and_breeding/p2/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest usually sits on a level, forked branch: loose sticks heaped together, with grass stems and leaf litter to soften the middle. It is very fragile and can easily fall apart.",
+      "on": [
+       "wp:Bonding_and_breeding/p2/s3",
+       "wp:Bonding_and_breeding/p2/s4",
+       "wp:Bonding_and_breeding/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1865 book describes a slight, flat nest of sticks carelessly woven together, most often in a eucalyptus.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs2",
+      "say": "An 1865 book calls the eggs a beautiful spotless white, and long ovals. Their size, in its words:",
+      "on": [
+       "eggs1"
+      ]
+     },
+     "more": {
+      "id": "eggs2q",
+      "quote": "eggs1",
+      "from": "one inch and ten lines in length",
+      "to": "three lines in diameter"
+     }
+    },
+    {
+     "line": {
+      "id": "incub",
+      "say": "At night both parents share the sitting on the eggs; by day the male sits.",
+      "on": [
+       "wp:Bonding_and_breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "incub-b",
+      "say": "The writer of an 1865 book always found one bird on the eggs and the other perched on a bough close by, both asleep.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair bonds for life and, once settled, usually keeps to one territory for ten years or more.",
+      "on": [
+       "wp:Bonding_and_breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "In the breeding season the two roost close together on one branch, and often they touch.",
+      "on": [
+       "wp:Bonding_and_breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "At night it grunts a deep, unbroken “oom-oom-oom”, about eight calls every 5 seconds, and often repeats the grunts a number of times in a night.",
+      "on": [
+       "wp:Vocalisations/p2/s1",
+       "wp:Vocalisations/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1865 book calls its night-call a loud hoarse noise of two distinct sounds, which cannot be correctly described.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Disturbed at rest, it can buzz softly in warning, sounding like a bee. Threatened, it can hiss loudly and clack its bill.",
+      "on": [
+       "wp:Vocalisations/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It cannot survive the winter, when food runs very short, without passing much of each day and night in torpor: heart and metabolism slow right down, the body cools, and energy is saved.",
+      "on": [
+       "wp:Torpor/p1/s1",
+       "wp:Torpor/p1/s2",
+       "wp:Torpor/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "plentifully dispersed over New South Wales",
+       "to": "plentifully dispersed over New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "the low swampy islands studding the mouth of the Hunter",
+       "to": "near the Liverpool Range"
+      },
+      "why": "islands in the mouth of a river, flats named for a place, and a range of mountains; no area of the map’s set has any of these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New South Wales is filled whole for the 1865 book’s words. The places where its writer found the bird breeding (islands at a river’s mouth, and flats near a range of mountains) are not drawn. Six more lands of the mainland, and Tasmania, are filled for a sentence of Wikipedia’s.",
+    "on": [
+     "habitat2",
+     "nest1",
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "AU-QLD",
+      "AU-NT",
+      "AU-WA",
+      "AU-SA",
+      "AU-VIC",
+      "AU-ACT"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "the Australian mainland"
+     }
+    },
+    {
+     "area": "AU-TAS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Tasmania"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1865 and from a sentence of Wikipedia’s. Every land is filled whole: the parts of Queensland, of the Northern Territory and of the Nullarbor Plain that the first line below takes out are not left plain.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives across most of mainland Australia, but not in the far west of Queensland, the middle of the Northern Territory or the greater part of the Nullarbor Plain.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Tasmania it is common all through the north and the east.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Two serious threats are fierce bushfires and the clearing of eucalypt trees over large areas, because the birds tend not to move away when their homes are destroyed.",
+      "on": [
+       "wp:Human_impact/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "On country roads cars often kill or hurt them as they feed: chasing insects lit up by headlights, the birds fly out in front.",
+      "on": [
+       "wp:Human_impact/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Of the predators that people brought in, house cats matter most to the frogmouth. Foxes and dogs are also known to kill it now and then.",
+      "on": [
+       "wp:Human_impact/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "The continued wide use of poisons against insects and rodents is a hazard too: the poison stays in the animal it was meant for, and can kill a frogmouth that eats that animal.",
+      "on": [
+       "wp:Human_impact/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "Life expectancy is given as up to 14 years, on average, for wild birds, and as much as 30 years or more in captivity.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "By day a healthy frogmouth generally does not go looking for food. But it may sit with its mouth open and snap it shut when an insect comes in.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It sometimes sunbathes on the ground in the daytime, keeping still for up to 5 minutes.",
+      "on": [
+       "wp:Thermoregulation/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "It opens its bill wide, shuts its eyes and turns its head sideways, so the sun’s rays get in under its thick feathers.",
+      "on": [
+       "wp:Thermoregulation/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1865 book says it sleeps so heavily by day that it is almost impossible to wake, and is sometimes even taken with the hand.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People in the past sometimes called it a mopoke or mopawk by mistake. That name is the Australian boobook’s; the calls of the two birds are often confused.",
+      "on": [
+       "wp:Names/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "John Latham, an English naturalist, was the first to describe it, in 1801.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The second word of its scientific name, strigoides, is built from strix, a Latin word for “owl”, and oides, “form”.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book heads its account with the English name “Tawny-shouldered Podargus”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It comes out of hiding only when something gets very near: then it flies off, or gives warning signals.",
+   "on": [
+    "wp:Camouflage/p2/s4"
+   ],
+   "why": "the lead has its three tiles, and the page ran long"
+  },
+  {
+   "say": "Faced with a threat, the adults give an alarm call of a distinctive kind, telling their chicks to keep silent and still.",
+   "on": [
+    "wp:Camouflage/p3/s1",
+    "wp:Camouflage/p3/s2"
+   ],
+   "why": "cut for length; Behaviour keeps the night call and the warning sounds"
+  },
+  {
+   "say": "It has three colour forms; grey is the commonest, in males and females alike.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the lead tells the grey plumage; the other forms are told by subspecies, which a child of ten does not need"
+  },
+  {
+   "say": "Wild birds have been weighed at up to 680 g, which the article calls exceptionally high; it also gives weights for two other subspecies.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "the ruler keeps to the one sample that tells males from females"
+  },
+  {
+   "say": "Where river gums and casuarinas are many it is seen in large numbers, and along rivers too if trees grow there.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "cut for length; Habitat keeps the wide choice of country and the towns"
+  },
+  {
+   "say": "There are reports of it nesting in gardens and parks that have trees.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "cut for length; the line on towns says it lives beside people"
+  },
+  {
+   "say": "Scorpions, millipedes, centipedes, wasps, beetles and bugs are on its menu as well.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ],
+   "why": "a long list; the first line of Food names the bulk of the diet"
+  },
+  {
+   "say": "Moths and some other smaller prey can be caught in the air.",
+   "on": [
+    "wp:Diet_and_feeding/p2/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "People count it among the best pest-control birds of Australia, since much of what it eats is thought a pest in gardens, farms and houses.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ],
+   "why": "a judgement about people’s use of the bird; the fun facts are things the bird does"
+  },
+  {
+   "say": "It carries prey in the tip of its bill to a branch close by. Insects are generally pulped before they are swallowed; a lizard or a mouse is generally beaten hard against the branch first.",
+   "on": [
+    "wp:Diet_and_feeding/p3/s2",
+    "wp:Diet_and_feeding/p3/s3"
+   ],
+   "why": "a strong fact, but a rough one for a children’s page; a reader may rule it in as a fun fact"
+  },
+  {
+   "say": "The young fledge in 25 to 35 days, and in that time reach half the weight of a grown bird.",
+   "on": [
+    "wp:Bonding_and_breeding/p3/s6"
+   ],
+   "why": "cut for length: Nesting has its four tiles, and “fledging” would need explaining"
+  },
+  {
+   "say": "Breeding runs from August to December; in dry country birds are known to breed after heavy rain.",
+   "on": [
+    "wp:Bonding_and_breeding/p2/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Male and female build together: they gather leaves by the mouthful and twigs, and drop them into place.",
+   "on": [
+    "wp:Bonding_and_breeding/p2/s2"
+   ],
+   "why": "cut for length; the nest has two lines already"
+  },
+  {
+   "say": "While the eggs are sat on, the birds rarely leave the nest alone; the one that is not sitting roosts close by and feeds its partner.",
+   "on": [
+    "wp:Bonding_and_breeding/p3/s3",
+    "wp:Bonding_and_breeding/p3/s4"
+   ],
+   "why": "cut for length; the book’s sleeping pair stands in its place"
+  },
+  {
+   "say": "The male grooms the female, stroking her feathers with his bill, and may go on for ten minutes and more.",
+   "on": [
+    "wp:Bonding_and_breeding/p1/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Currawongs, butcherbirds and ravens may steal eggs for their own young; hobbies, falcons, tree-climbing snakes and rodents take eggs and nestlings too.",
+   "on": [
+    "wp:Conservation_and_threats/p1/s4",
+    "wp:Conservation_and_threats/p1/s5"
+   ],
+   "why": "natural enemies; Conservation keeps to what people do"
+  },
+  {
+   "say": "Since 1998 a number of frogmouths around Sydney have fallen ill with a disease of the nerves that a rat lungworm causes.",
+   "on": [
+    "wp:Conservation_and_threats/p1/s7"
+   ],
+   "why": "a local matter, and hard words"
+  },
+  {
+   "say": "After a pounce to the ground it is slow to take off again, which leaves it open to cats, dogs and foxes.",
+   "on": [
+    "wp:Human_impact/p1/s5"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Poison can lie in the bird’s fat with no sign of illness until winter, when the fat is used up and the poison reaches the blood.",
+   "on": [
+    "wp:Human_impact/p2/s3"
+   ],
+   "why": "cut for length; the line on poisons says the main thing"
+  },
+  {
+   "say": "Its range takes in places where winter nights regularly come near freezing or below, and where summer extremes pass 40 °C.",
+   "on": [
+    "wp:Thermoregulation/p1/s1"
+   ],
+   "why": "cut for length; winter torpor stands under Behaviour"
+  },
+  {
+   "say": "Tests have shown it can triple its breathing rate with its bill shut; it starts to pant once its body has warmed by 4 to 5 °C at the most.",
+   "on": [
+    "wp:Thermoregulation/p2/s3",
+    "wp:Thermoregulation/p2/s4"
+   ],
+   "why": "hard to say plainly, and the page ran long"
+  },
+  {
+   "say": "In winter it picks branches that face north and catch more sun, and pairs commonly huddle to share warmth.",
+   "on": [
+    "wp:Thermoregulation/p3/s1",
+    "wp:Thermoregulation/p3/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "A bout of torpor at night lasts several hours and can cool the body by as much as 10 °C.",
+   "on": [
+    "wp:Torpor/p1/s6"
+   ],
+   "why": "cut for length; the line on torpor says what it is for"
+  },
+  {
+   "say": "Most of its sounds are low and quiet, though some warning screams carry for miles.",
+   "on": [
+    "wp:Vocalisations/p1/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Before and during the breeding season male and female call in duets, and the birds also make drumming noises.",
+   "on": [
+    "wp:Vocalisations/p2/s4",
+    "wp:Vocalisations/p2/s5"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Its genus, Podargus, also holds the two other frogmouths of Australia, the Papuan and the marbled; frogmouths are related to owls, but nearer to nightjars, owlet-nightjars, potoos and oilbirds.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "about the family more than this bird; Its names has three tiles"
+  },
+  {
+   "say": "An 1865 book adds that a bird woken by day flies lazily to a tree close by and sleeps on until evening, when it turns as lively as it was dull before.",
+   "on": [
+    "habits2"
+   ],
+   "why": "cut for length; the fun fact keeps the deep sleep"
+  },
+  {
+   "say": "An 1865 book: the nest is now and then in an Apple-tree (Angophora) or a Swamp-Oak (Casuarina); its writer found the bird breeding at the mouth of the Hunter and on the flats of Yarrundi.",
+   "on": [
+    "nest3",
+    "nest1"
+   ],
+   "why": "names of trees and places a child does not know; the places are told as not drawn in “About this map”"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Tawny frogmouth”, the revision of 9 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q788512, as it stood on 15 November 2026: no wingspan among the statements read. Gould, 1865, vol. 1, pp. 84–86: the passages held give no measure of the bird."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The map, the book: Gould (1865) names one land of the map’s set, New South Wales, and it is filled as “Lives”. The mouth of the Hunter, the flats of Yarrundi and the Liverpool Range, where he found the bird breeding, are a river’s mouth, a place no area is named for and a range of mountains: they are listed as not drawn, in one entry.",
+  "The map, Wikipedia: the opening sentence of the article names the mainland and Tasmania as the bird’s home. The area that holds the first name, “Australia (main part)”, holds New South Wales too, and the generator refuses a fill of Wikipedia’s that would paint over the whole of the book’s fill. So the six other lands of the mainland that the set has (Queensland, Northern Territory, Western Australia, South Australia, Victoria, Australian Capital Territory) are filled for those words as one place, with the clause “named”, and Tasmania as a second. A reader may rule that only the book’s New South Wales and Tasmania should be drawn.",
+  "The map, the missing parts: one sentence of the article takes the far west of Queensland, the middle of the Northern Territory and the larger share of the Nullarbor Plain out of the range. No area of the set is one of these parts, so the lands are filled whole and the line under the map says so. The article’s list of subspecies also names Western Australia, Victoria and Queensland, but a list is no sentence and is not cited.",
+  "Tasmania: the opening sentence has the bird native there; another has it common in the north and east of the state. The map fills the state whole for the first (clause “named”); the second stands as a line under the map.",
+  "The clutch: Wikipedia has one to three eggs, the 1865 book “generally two”; both are shown. Wikidata’s “litter size” of 1.7 is no whole number and is not shown.",
+  "Days on the eggs: the article gives no figure. Wikidata’s 30 days names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown.",
+  "The length is Wikipedia’s alone (34 to 53 cm; its sentence says the birds can measure so much). The passages of the 1865 book hold no measure of the bird, only of its eggs.",
+  "The egg’s size stands in the book’s own words, in inches and lines: the passage is a quotation, not a number, so nothing is turned into metric, and the page does not explain the old measure “line”, for which it has no source.",
+  "Weights: the ruler shows the means of 55 males and 39 females of the nominate race, the one sample that tells the sexes apart, and under it their common span (157 to 555 g). The article’s highest wild weight (680 g, which it calls exceptionally high) and its figures for two other subspecies are not shown.",
+  "The wingspan: the article gives none; the game card prints 82 cm, which a page does not show. Said once, in the sources.",
+  "The night call: the article writes it “oom-oom-oom”, eight calls or so every 5 seconds; the 1865 book hears two distinct sounds that cannot be described. Both are shown, each as its source’s. The three syllables are the only words of the article’s that stand inside a line of the page’s own.",
+  "The roost: the article has the bird on low branches, at a spot that looks broken; the 1865 book on a dead branch, upright and across it. They do not contradict each other, and each stands in the lead as its source’s.",
+  "Who sits by day: the article says the male; the 1865 book’s writer shot a bird on the nest that proved to be a male. The page tells the article’s line and, of the book, only that one bird sat and the other slept close by.",
+  "Life expectancy: the article’s sentence joins “on average” with “up to”, and writes “30+” for captivity. The page keeps both hedges in a line and draws no figure, because “30+” has no upper end.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. One sentence of the article gives the same status and names no year (status_read); the article’s box says the same.",
+  "Not used from Wikidata: “endemic to: Australia” (no source), “diel cycle: nocturnal” (its source is given only as an item number; the article and the book say the same), the litter size and the incubation period (above).",
+  "Food pictures: the three pairs (a beetle under “large insects”, an ant under “ants”, a snake under “reptiles”) were all read before, so the page asks for no new reading of a picture. The build has no picture of a moth, a spider, a worm, a slug or a snail: the bulk of the diet is said in a line.",
+  "The 1865 book’s writer shot the birds he tells of. The page says so once (the stomach of a bird shot at night) and leaves the shooting out of its other lines from the book.",
+  "The mopoke: the article says only that the Australian boobook is the bird the name is used for. The page does not call the boobook an owl, because the sentence does not.",
+  "“The writer of an 1865 book”: in round 601 a second reader doubted that the “I” of a passage is shown to be the book’s writer and not someone he quotes. The line on the bird shot at night now says only that the book tells of it. Two lines the readers passed still speak of the writer (the sleeping pair on and by the nest; the places of breeding under the map): the passages are held as the book’s own words, with no other speaker marked.",
+  "Length: 59 statements and 1,224 words on the face, above the guide’s aim; the map’s legend, the status and the fixed lines are counted too, and the other pages of this batch stand between 1,060 and 1,280. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_and_threats/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

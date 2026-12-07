@@ -1,0 +1,99 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures and punctuation agree. The stress mark after 'monocera' is printed as a short slanted stroke (like a prime); the words give a straight apostrophe in the same place. The two Greek words are small in the scan: the accents look like an acute on the omicron of the first and an acute on the epsilon of the second, as in the words, but they are fine marks.",
+   "words": "C. monocera'ta. (Gr. μόνος, monos, only, single; κέρας, keras, horn. Figs. 722, 723, 724.) Unicorn Auklet. Horn-bill Auklet."
+  },
+  "g-1": {
+   "same": true,
+   "note": "Bold capitals. The stress mark after 'RHI' is printed as a short slanted stroke (like a prime); the words give a straight apostrophe in the same place. Full stop after the name is there.",
+   "words": "CERATORHI'NA."
+  },
+  "g-2": {
+   "same": true,
+   "note": "Set in capitals and small capitals.",
+   "words": "Rhinoceros Auklet."
+  },
+  "horn-1": {
+   "same": true,
+   "words": "base of upper mandible with a large upright horn, and under mandible with an accessory horny piece lying between its rami; this piece and the horn deciduous, when base of upper mandible covered with a soft cere."
+  },
+  "one-1": {
+   "same": true,
+   "words": "Size large for this subfamily. One species."
+  },
+  "summer-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in summer: Bill orange; culmen and base of upper mandible dusky; feet some yellowish color, tarsi behind and soles blackish; claws black."
+  },
+  "plumes-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in summer:"
+  },
+  "plumes-2": {
+   "same": true,
+   "words": "Sharp plumes of head white, about 1.00 long."
+  },
+  "colors-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in summer:"
+  },
+  "colors-2": {
+   "same": true,
+   "words": "Entire upper parts dusky; a line of white along edge of forearm. Sides of head and neck, of body under wings, with chin, throat, and fore-breast, clear grayish-ash, or bluish-gray; under parts from breast pure white, shading insensibly into color of sides and flanks."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in summer:"
+  },
+  "len-2": {
+   "same": true,
+   "note": "The dash after 14.00 stands at the line end and 15.50 begins the next line.",
+   "words": "Length 14.00–15.50"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in summer:"
+  },
+  "ext-2": {
+   "same": true,
+   "words": "extent 26.00"
+  },
+  "winter-1": {
+   "same": true,
+   "words": "In winter: Plumage similar; iris white; no horn nor accessory piece under bill, these being shed;"
+  },
+  "young-1": {
+   "same": true,
+   "words": "Young: Bill like that of adults in winter, lacking horn, but hardly more than half as large."
+  },
+  "spring-1": {
+   "same": true,
+   "words": "Young:"
+  },
+  "spring-2": {
+   "same": true,
+   "note": "There is a small dot between 'spring' and 'the', about at the height of the baseline or slightly above, with no wider space after it; it looks like a speck on the page and not a full stop, but I cannot be certain from the picture.",
+   "words": "The first spring the horn grows, the accessory piece develops, and the plumage clears up."
+  },
+  "nestlings-1": {
+   "same": true,
+   "words": "Nestlings are covered with smoky-brown down resembling those of Lunda cirrata both in size and color."
+  },
+  "egg-1": {
+   "same": true,
+   "note": "The print goes on with a comma after 'single', after the last word given.",
+   "words": "Egg single"
+  },
+  "egglook-1": {
+   "same": true,
+   "words": "colorless or nearly so, but more or less obscurely marked, as in Lunda and Fratercula; size 2.70 × 1.80."
+  },
+  "range-1": {
+   "same": true,
+   "words": "Both coasts and islands of North Pacific to Lower California and Japan; not specially Arctic; has bred as far S. as the Farallone Islands."
+  }
+ }
+}

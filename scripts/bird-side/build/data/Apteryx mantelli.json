@@ -1,0 +1,1597 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Apteryx mantelli",
+ "common": "North Island Brown Kiwi",
+ "card": {
+  "id": 318,
+  "common": "North Island Brown Kiwi",
+  "set": "oceania",
+  "points": 6.0,
+  "wingspan_cm": "*",
+  "egg_limit": 1.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "The brown kiwi’s egg grows to take up 20 percent of the mother’s body mass before being laid.",
+  "power": "Discard a bonus card. If you do, draw 4 bonus cards, keep 2, and discard the other 2.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 422,
+   "page": "358",
+   "lines": [
+    [
+     422,
+     1
+    ],
+    [
+     422,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "358",
+     "text_layer": "APTERYX MANTELLI. (NORTH-ISLAND KIWI.)",
+     "text": "APTERYX MANTELLI. (NORTH-ISLAND KIWI.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Apteryx mantelli, “North-Island Kiwi”",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 423,
+   "page": "359",
+   "lines": [
+    [
+     423,
+     19
+    ],
+    [
+     423,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 423,
+     "page": "359",
+     "text_layer": "The wings are rudimentary, and are entirely concealed by the plumage of the body: in a bird of the largest size the humerus measures only 2 inches, and the cubitus 1:25.",
+     "text": "The wings are rudimentary, and are entirely concealed by the plumage of the body: in a bird of the largest size the humerus measures only 2 inches, and the cubitus 1·25.",
+     "differences": [
+      {
+       "text_layer": "1:25",
+       "scan": "1·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n422/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n422/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 424,
+   "page": "360",
+   "lines": [
+    [
+     424,
+     19
+    ],
+    [
+     424,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "360",
+     "text_layer": "During my residence in Wanganui, I have had in my possession at various times no less than seventeen of these birds, of different ages, and all obtained from the same locality, which appears to be the last stronghold of the Apteryx in the North Island.",
+     "text": "During my residence in Wanganui, I have had in my possession at various times no less than seventeen of these birds, of different ages, and all obtained from the same locality, which appears to be the last stronghold of the Apteryx in the North Island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n423/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n423/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 424,
+   "page": "360",
+   "lines": [
+    [
+     424,
+     21
+    ],
+    [
+     424,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "360",
+     "text_layer": "In former years they were very abundant in the mountainous part of the Hokianga district, north of Auckland; but according to all accounts they are now comparatively scarce in that part of the country.",
+     "text": "In former years they were very abundant in the mountainous part of the Hokianga district, north of Auckland; but according to all accounts they are now comparatively scarce in that part of the country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n423/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n423/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 424,
+   "page": "360",
+   "lines": [
+    [
+     424,
+     38
+    ],
+    [
+     424,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "360",
+     "text_layer": "Night is the time of its activity; and the whole nature of the bird then undergoes a change: coming forth from its diurnal retreat full of animation, it moves about the aviary unceasingly, tapping the walls with its long slender bill, and probing the ground in search of earth-worms.",
+     "text": "Night is the time of its activity; and the whole nature of the bird then undergoes a change: coming forth from its diurnal retreat full of animation, it moves about the aviary unceasingly, tapping the walls with its long slender bill, and probing the ground in search of earth-worms.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n423/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n423/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food8",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 426,
+   "page": "362",
+   "lines": [
+    [
+     426,
+     16
+    ],
+    [
+     426,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "362",
+     "text_layer": "While hunting for its food the bird makes a continual sniffing sound through the nostrils, which are placed at the extremity of the upper mandible.",
+     "text": "While hunting for its food the bird makes a continual sniffing sound through the nostrils, which are placed at the extremity of the upper mandible.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n425/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food13",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 426,
+   "page": "362",
+   "lines": [
+    [
+     426,
+     37
+    ],
+    [
+     426,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "362",
+     "text_layer": "On getting the worm fairly out of the ground, it throws up its head with a jerk, and swallows it whole.",
+     "text": "On getting the worm fairly out of the ground, it throws up its head with a jerk, and swallows it whole.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n425/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 427,
+   "page": "363",
+   "lines": [
+    [
+     427,
+     40
+    ],
+    [
+     427,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 427,
+     "page": "363",
+     "text_layer": "The enormous size of the Kiwi’s egg has often been the subject of speculation and comment; for, till the fact was established beyond all question, it seemed almost impossible that the very large eggs occasionally brought in by the natives were the produce of this bird.",
+     "text": "The enormous size of the Kiwi’s egg has often been the subject of speculation and comment; for, till the fact was established beyond all question, it seemed almost impossible that the very large eggs occasionally brought in by the natives were the produce of this bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n426/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n426/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size16",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 428,
+   "page": "364",
+   "lines": [
+    [
+     428,
+     17
+    ],
+    [
+     428,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 428,
+     "page": "364",
+     "text_layer": "An egg of this species, obtained at Whangaroa, is broadly elliptical in form, measuring 5°3 inches in length by 3:1 in breadth, with a granulate surface, or, more correctly, covered with minute puncta, and of a creamy-white colour, more or less stained.",
+     "text": "An egg of this species, obtained at Whangaroa, is broadly elliptical in form, measuring 5·3 inches in length by 3·1 in breadth, with a granulate surface, or, more correctly, covered with minute puncta, and of a creamy-white colour, more or less stained.",
+     "differences": [
+      {
+       "text_layer": "5°3",
+       "scan": "5·3"
+      },
+      {
+       "text_layer": "3:1",
+       "scan": "3·1"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n427/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n427/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "names1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 422,
+   "page": "358",
+   "lines": [
+    [
+     422,
+     5
+    ],
+    [
+     422,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "358",
+     "text_layer": "Native names.—Kiwi and Kiwi-parure.",
+     "text": "Native names.—Kiwi and Kiwi-parure.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenm",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 422,
+   "page": "358",
+   "lines": [
+    [
+     422,
+     20
+    ],
+    [
+     422,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "358",
+     "text_layer": "Male. Extreme length, followmg the curvature of the back 23 inches",
+     "text": "Male. Extreme length, following the curvature of the back 23 inches",
+     "differences": [
+      {
+       "text_layer": "followmg",
+       "scan": "following"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up"
+   ],
+   "label": "Extreme length, male",
+   "value": "23",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "58.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenf",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 422,
+   "page": "358",
+   "lines": [
+    [
+     422,
+     23
+    ],
+    [
+     422,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "358",
+     "text_layer": "Female. Extreme length, following the curvature of the body, 27:5 inches",
+     "text": "Female. Extreme length, following the curvature of the body, 27·5 inches",
+     "differences": [
+      {
+       "text_layer": "27:5",
+       "scan": "27·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up"
+   ],
+   "label": "Extreme length, female",
+   "value": "27·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "69.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "billm",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 422,
+   "page": "358",
+   "lines": [
+    [
+     422,
+     20
+    ],
+    [
+     422,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "358",
+     "text_layer": "Male. Extreme length, followmg the curvature of the back 23 inches; bill, along the ridge 4°25",
+     "text": "Male. Extreme length, following the curvature of the back 23 inches; bill, along the ridge 4·25",
+     "differences": [
+      {
+       "text_layer": "followmg",
+       "scan": "following"
+      },
+      {
+       "text_layer": "4°25",
+       "scan": "4·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up"
+   ],
+   "label": "Bill, along the ridge, male",
+   "value": "4·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "10.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "billf",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 422,
+   "page": "358",
+   "lines": [
+    [
+     422,
+     23
+    ],
+    [
+     422,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "358",
+     "text_layer": "Female. Extreme length, following the curvature of the body, 27:5 inches; bill along the ridge 6",
+     "text": "Female. Extreme length, following the curvature of the body, 27·5 inches; bill along the ridge 6",
+     "differences": [
+      {
+       "text_layer": "27:5",
+       "scan": "27·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up"
+   ],
+   "label": "Bill along the ridge, female",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "obs1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 422,
+   "page": "358",
+   "lines": [
+    [
+     422,
+     26
+    ],
+    [
+     422,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "358",
+     "text_layer": "As will be at once apparent from the above measurements, the male is considerably smaller than the female.",
+     "text": "As will be at once apparent from the above measurements, the male is considerably smaller than the female.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n421/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "day1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 424,
+   "page": "360",
+   "lines": [
+    [
+     424,
+     34
+    ],
+    [
+     424,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "360",
+     "text_layer": "During the day it retires into a small dark chamber, where it remains coiled up in the form of a ball—and if disturbed or dislodged, moves drowsily about, and seeks the darkest corner of its prison, when it immediately rolls itself again into an attitude of repose.",
+     "text": "During the day it retires into a small dark chamber, where it remains coiled up in the form of a ball—and if disturbed or dislodged, moves drowsily about, and seeks the darkest corner of its prison, when it immediately rolls itself again into an attitude of repose.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n423/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n423/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "defence1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 426,
+   "page": "362",
+   "lines": [
+    [
+     426,
+     10
+    ],
+    [
+     426,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "362",
+     "text_layer": "When provoked it erects the body, and, raising the foot to the breast, strikes downwards with considerable force and rapidity, thus using its sharp and powerful claws as weapons of defence.",
+     "text": "When provoked it erects the body, and, raising the foot to the breast, strikes downwards with considerable force and rapidity, thus using its sharp and powerful claws as weapons of defence.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n425/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "worms1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 426,
+   "page": "362",
+   "lines": [
+    [
+     426,
+     30
+    ],
+    [
+     426,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 426,
+     "page": "362",
+     "text_layer": "It is interesting to watch the bird, in a state of freedom, foraging for worms, which constitute its principal food: it moves about with a slow action of the body; and the long, flexible bill is driven into the soft ground, generally home to the very root, and is either immediately withdrawn with a worm held at the extreme tip of the mandibles, or it is gently moved to and fro, by an action of the head and neck, the body of the bird being perfectly steady.",
+     "text": "It is interesting to watch the bird, in a state of freedom, foraging for worms, which constitute its principal food: it moves about with a slow action of the body; and the long, flexible bill is driven into the soft ground, generally home to the very root, and is either immediately withdrawn with a worm held at the extreme tip of the mandibles, or it is gently moved to and fro, by an action of the head and neck, the body of the bird being perfectly steady.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n425/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "egg1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 428,
+   "page": "364",
+   "lines": [
+    [
+     428,
+     17
+    ],
+    [
+     428,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 428,
+     "page": "364",
+     "text_layer": "measuring 5°3 inches in length",
+     "text": "measuring 5·3 inches in length",
+     "differences": [
+      {
+       "text_layer": "5°3",
+       "scan": "5·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n427/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n427/mode/1up"
+   ],
+   "label": "Egg, length",
+   "value": "5·3",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "13.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size8",
+     "range3",
+     "habitat1",
+     "food1",
+     "food8",
+     "food13",
+     "nest10",
+     "size16",
+     "names1",
+     "lenm",
+     "lenf",
+     "billm",
+     "billf",
+     "obs1",
+     "day1",
+     "defence1",
+     "worms1",
+     "egg1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size3",
+   "leaf": 422,
+   "parts": [
+    [
+     "A young male",
+     "long and"
+    ],
+    {
+     "leaf": 423,
+     "p": [
+      "of a white horn-colour;",
+      "blackish brown."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 423,
+   "parts": [
+    [
+     "In this bird",
+     "the tip."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 423,
+   "parts": [
+    [
+     "There is also",
+     "sharp claws."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 423,
+   "parts": [
+    [
+     "(In the adult",
+     "tarsus 2.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 423,
+   "parts": [
+    [
+     "The tongue is",
+     "the extremity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 423,
+   "parts": [
+    [
+     "At the extremity",
+     "the female."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 423,
+   "parts": [
+    [
+     "The tubes of the quills in",
+     "thickest part."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 423,
+   "parts": [
+    [
+     "The fore part",
+     "perfectly black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 423,
+   "parts": [
+    [
+     "A FULL and complete",
+     "a volume."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 423,
+   "parts": [
+    [
+     "As, however, the",
+     "known to us"
+    ],
+    {
+     "leaf": 424,
+     "p": [
+      "appear to be",
+      "foregoing Plate."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 424,
+   "parts": [
+    [
+     "Whether we are",
+     "yet agreed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 424,
+   "parts": [
+    [
+     "My reasons, however,",
+     "subsequent page."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 424,
+   "parts": [
+    [
+     "The others remained",
+     "and habit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 424,
+   "parts": [
+    [
+     "In the letter",
+     "the river."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 424,
+   "parts": [
+    "There are great numbers still to be found in this district."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 424,
+   "parts": [
+    [
+     "To the present",
+     "Little Barrier."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 424,
+   "parts": [
+    [
+     "I cannot better",
+     "Wanganui river."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 424,
+   "parts": [
+    [
+     "The feeding of",
+     "interesting sight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 424,
+   "parts": [
+    "This annelid, which often",
+    {
+     "leaf": 425,
+     "p": [
+      "attains a length",
+      "phosphoric light."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 425,
+   "parts": [
+    [
+     "The mucous matter",
+     "distinctly visible."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 425,
+   "parts": [
+    [
+     "Seizing one of",
+     "hard object."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 425,
+   "parts": [
+    [
+     "There is no longer",
+     "for food.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 425,
+   "parts": [
+    [
+     "The next entry",
+     "doubtful sex."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 425,
+   "parts": [
+    [
+     "The old birds",
+     "the feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 425,
+   "parts": [
+    [
+     "The young birds",
+     "her nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 425,
+   "parts": [
+    [
+     "I have only once",
+     "the Kiwi."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 425,
+   "parts": [
+    [
+     "On being thrust",
+     "perceptible odour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 425,
+   "parts": [
+    [
+     "On taking my",
+     "any check."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 425,
+   "parts": [
+    [
+     "Iam informed by",
+     "readily of 3B"
+    ],
+    {
+     "leaf": 426,
+     "p": "minced liver, or pounded flesh of any sort.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 426,
+   "parts": [
+    [
+     "For the first",
+     "offered them.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size15",
+   "leaf": 426,
+   "parts": [
+    [
+     "The story of",
+     "killing a dog!”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 426,
+   "parts": [
+    [
+     "Whether it is",
+     "find it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 426,
+   "parts": [
+    [
+     "I have remarked,",
+     "manner described."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 426,
+   "parts": [
+    [
+     "It is interesting",
+     "perfectly steady."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 426,
+   "parts": [
+    [
+     "It is amusing",
+     "breaking it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 426,
+   "parts": [
+    [
+     "The stomach of",
+     "white quartz."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food15",
+   "leaf": 426,
+   "parts": [
+    [
+     "Dr. Day writes",
+     "the Hinau-berry.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice9",
+   "leaf": 427,
+   "parts": [
+    [
+     "In preparing my",
+     "made of it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 427,
+   "parts": [
+    [
+     "On the eve of",
+     "the Equator."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice10",
+   "leaf": 427,
+   "parts": [
+    [
+     "The following notes",
+     "an Apteryx."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 427,
+   "parts": [
+    [
+     "In the year 1859",
+     "that time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice11",
+   "leaf": 427,
+   "parts": [
+    [
+     "This was known",
+     "shorter note."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 427,
+   "parts": [
+    [
+     "On the 7th of",
+     "was deposited."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 427,
+   "parts": [
+    [
+     "The two birds",
+     "the wall."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice12",
+   "leaf": 427,
+   "parts": [
+    [
+     "During the time",
+     "kept apart."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 427,
+   "parts": [
+    [
+     "I found the eggs",
+     "by side."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 427,
+   "parts": [
+    [
+     "The male bird",
+     "the bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 427,
+   "parts": [
+    [
+     "The male continued",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 427,
+   "parts": [
+    "On examining the eggs I found no traces of young birds."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 427,
+   "parts": [
+    [
+     "I have witnessed",
+     "its allies.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 427,
+   "parts": [
+    "In the spring of",
+    {
+     "leaf": 428,
+     "p": [
+      "1870 I had the",
+      "in wtero."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 428,
+   "parts": [
+    [
+     "It had been presented",
+     "the bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 428,
+   "parts": [
+    [
+     "He considered the",
+     "the bird.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 428,
+   "parts": [
+    [
+     "The period of",
+     "staggering manner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 428,
+   "parts": [
+    [
+     "She laid a very",
+     "the 25th."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 428,
+   "parts": [
+    [
+     "They vary not",
+     "at Whakatane."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size17",
+   "leaf": 428,
+   "parts": [
+    [
+     "But the ege we",
+     "each extremity.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 428,
+   "parts": [
+    [
+     "Some examples are",
+     "iii. p. 73."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 424,
+   "parts": [
+    [
+     "They go together",
+     "shrill cry."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 427,
+   "parts": [
+    [
+     "On the 2nd January",
+     "constantly sitting."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size8",
+  "range3",
+  "habitat1",
+  "food1",
+  "food8",
+  "food13",
+  "nest10",
+  "size16",
+  "names1",
+  "lenm",
+  "lenf",
+  "billm",
+  "billf",
+  "obs1",
+  "day1",
+  "defence1",
+  "worms1",
+  "egg1"
+ ]
+}

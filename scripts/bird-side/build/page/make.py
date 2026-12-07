@@ -83,13 +83,14 @@ def read_json(path):
         return json.load(f)
 
 
-WORKS = read_json(os.path.join(TOOLS, 'works.json'))['works']
-BOOKS = read_json(os.path.join(TOOLS, 'books.json'))['books']
-FILES = read_json(os.path.join(TOOLS, 'sources.json'))['files']
-FIGURES = read_json(os.path.join(WS, 'figures', 'figures-made.json'))
+import lists  # noqa: E402  (tools/lists.py: each list is the shared one of the twenty with the files later birds added)
+WORKS = lists.works()
+BOOKS = lists.books()
+FILES = lists.sources()
+FIGURES = lists.figures_made()
 ICONS = read_json(os.path.join(HERE, 'icons.json'))['icons']
 COMPARE = read_json(os.path.join(WS, 'data', '_compare.json'))
-PICTURES_READ = read_json(os.path.join(HERE, 'pictures-read.json'))['readings']
+PICTURES_READ = lists.pictures_read()
 
 # Wikidata's figures are held in one of three ways, and a page shows a figure in the way it is held:
 #   WD                 page/wikidata-records.json (tools/wikidata_hold.py): per bird the statements taken, and the works they cite

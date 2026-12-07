@@ -1,0 +1,953 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Strix nebulosa",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Measured by length, this is the largest kind of owl in the world.",
+   "key_sha256": "4c962756f9a6d8ca819f76bab5eddb5c69d2be2aeb9a2d8bc4ee1c285a4a9512",
+   "note": "The grounds say it \"is the world's […]\", which is what the line says.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In length it is believed to beat both Blakiston’s fish owl and the Eurasian eagle-owl. Those two species weigh more, and so do several others.",
+   "key_sha256": "bb025dff04deaf0804c5efa6c6ec099dd41c5a6112716c8013ba0e40ed5d1bf6",
+   "note": "The line keeps the hedge in \"is believed to […]\". It also matches \"outweighed by those […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 61–84 cm",
+   "key_sha256": "37ee9c0530675ab375198075483d14bcd721da03e8e50d0b1f7228f9a12e83a1",
+   "note": "\"The length ranges […]\" gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, females on average: 142 cm",
+   "key_sha256": "1b1ce4ae4af2a88d734e33238f61985182e4e6f25af6bf722708949362b9132d",
+   "note": "The wingspan \"averages 142 cm […] the line names it as the female average of the spread wings.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body is lighter than most other big owls’ bodies. It looks so large because of fluffy feathers, a big head and a tail longer than any other living owl has.",
+   "key_sha256": "95eb5f78a0827e16c4419a1aa751e8fe7775e962ee39dcf99ba5b44018b1a631",
+   "note": "The grounds give \"fluffy feathers, large […]\". The line's \"living\" stands for \"extant\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it an immense owl, one of the largest of all.",
+   "key_sha256": "c4baaa6cc02bc2bd20c176976fc59b08b526a11eca7e0303b2a4001166463a43",
+   "note": "Coues, Key to North American Birds, 1903, says \"An immense Owl, one of the largest of all\". The line names the right kind of source and year.",
+   "rests_on": [
+    "immense"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No raptor has a larger facial disc, and this owl has no ear tufts.",
+   "key_sha256": "a30db6687dcfef66bedfa80745650368fbca6fb8588fc29a3dc40f8fba69823f",
+   "note": "The grounds say it \"does not have […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the great disc as ringed with dark brown and light grey around each eye, with a ragged white collar below.",
+   "key_sha256": "406cb3c6edf9319c7a6b3c8c69deb2848cc0e98e44154cc58893e64ea446f68e",
+   "note": "The 1903 book says \"watered with dark brown and light gray in regular rings concentric with each eye ... bounded below with a ragged white collar\". The line only simplifies this.",
+   "rests_on": [
+    "disc"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "wt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s weight: 580–1,900 g",
+   "key_sha256": "b768f3e722b2eec79e202766cf557d600a084a9fcdc58f8b4d6edae0200bab3f",
+   "note": "\"The adult weight […]\" is the same span, said of adults as the line's \"grown bird\" means.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "wtf",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, on average: 1,290 g",
+   "key_sha256": "7e373542b1822c67110aa9388f74fb6b1c724837e01a6c3aefe3972323c648dd",
+   "note": "The grounds say \"averaging 1,290 g […]\", the same figure said of females.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "wtm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, on average: 1,000 g",
+   "key_sha256": "bb2fcfa0df1008640c29499b6e355c7b7bf964001fa68d4e45700c65450a921c",
+   "note": "The ground says \"averaging ... 1,000 g (2.2 […]\"; the figure, the unit and \"on average\" all match.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird has a big, round head and a grey face. Its yellow eyes have darker circles round them, and just under the beak sits a white collar, the “bow-tie”.",
+   "key_sha256": "e9e95e5003c2d9638a834d84c0c245e4ecdb76f97d6e9c794b8d714b4a25995b",
+   "note": "The line follows \"large, rounded heads […]\" and \"A white collar […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book notes a yellow bill and yellow eyes, and feet feathered right down to the claws.",
+   "key_sha256": "7ce1da2c68a53e3d2e9a1cac98c8e3c9833bc7108e9ee2d4a6b902fc855c4e08",
+   "note": "The 1903 Coues Key says \"Feet completely feathered to claws; bill and eyes yellow\", and the line names the right kind of source and year.",
+   "rests_on": [
+    "feet"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north it often breeds in thick conifer forest of the taiga, close to open ground such as bogs or meadows. It has also been found to nest in woods of mixed oak, in California and Oregon.",
+   "key_sha256": "2b5fa6ed95156f288d98b48fcd351d90e8f4f2675079312f710eb8bd8333064f",
+   "note": "The line keeps the hedge in \"often the dense […]\". It also matches \"In Oregon and […].\"",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book calls it a wood owl, common in wooded regions, which does not frequent the barren grounds.",
+   "key_sha256": "83628c61a9a017f5ac6abee5ee2778740daf748f383767cee099fa278738d826",
+   "note": "The book says \"common in wooded regions of the fur countries and Alaska\". The line drops that limit, so \"common in wooded regions\" can be read as true of wooded regions everywhere.",
+   "rests_on": [
+    "wood",
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People once believed this owl needed a cold climate. Today we know it survives in a small number of areas where summer temperatures climb above 38 °C.",
+   "key_sha256": "f5922c65d64047fedc4d74e28d096f6b25a2a85523ebb4308aae8bedee5415af",
+   "note": "The line follows \"Once believed to […])\". \"A small number of areas\" keeps \"a few\".",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives almost wholly on small rodents, unlike the more adaptable eagle owls and horned owls. In northern Canada it eats mainly lemmings; in the Sierra Nevada of California, in its dry parts, mostly pocket gophers.",
+   "key_sha256": "f0e5789d8b45342f7d0df580a854fe6d8ab68464729777706c7cc9e733c4b76a",
+   "note": "The line keeps \"rely almost fully […]\", \"In northern Canada ... lemmings primarily\" and \"In dry parts […]\"; the hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s3",
+    "wp:Feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other prey is taken in some places and usually makes up less than 20% of its food: hares, squirrels, weasels, grouse, ducks, frogs and big beetles among them.",
+   "key_sha256": "7b2eec41299ef653f24c5ef73af89c028ee4bbf4a610fabfbc7e6a0750985933",
+   "note": "The ground says \"Locally, alternative prey […] ...\". Every prey the line names is in that list, and \"in some places\" and \"usually\" are kept.",
+   "rests_on": [
+    "wp:Feeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says its prowess lets it prey on creatures up to the size of grouse and hares.",
+   "key_sha256": "349b4b9939f1d10a1d26f2f190179bd8c863cdc959a01330cd4586f22a1c16ef",
+   "note": "The 1903 Coues Key says \"its prowess enables it to prey upon creatures up to the size of Grouse and Hares\"; the line matches it.",
+   "rests_on": [
+    "prey"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts by waiting, listening and watching, then swooping down; it may also fly low over open ground, looking for prey.",
+   "key_sha256": "217e1d13834c119e3d78a98b0a90cdc37bb782a49bd9bf96f87354dfcd95d909",
+   "note": "The ground says \"wait, listen, and […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "f601975b915c27defef1ce866dccdf567bdd30871430ae56bb382d046cbc2581",
+   "note": "The ground says \"Clutches contain between […]\", and the line gives the same span and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 30 days",
+   "key_sha256": "c8bc253a6540639acbe67aca859b2efad2a5d7e3c827c1a31a060b882c5d2bb9",
+   "note": "The ground says \"The incubation period […]\"; the line keeps the hedge \"about\" and leaves out the 28–36 range, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds no nest of its own. Typically it takes over an old nest of some large bird, a raptor for example. It also nests on trees with broken tops and in hollows of big trees.",
+   "key_sha256": "1d9cbe5fa56c16f123698598969f32a62023edcbdcce607145730b87c904d95b",
+   "note": "The line matches \"do not build nests\", \"typically use nests […]\" and \"nest in broken […]\", keeping \"typically\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book puts the nest in trees and has it made of sticks, mosses and feathers.",
+   "key_sha256": "55912ac408d0702193afe4b43e573353e7df0e0dc92b7223dc4df9cba21bee24",
+   "note": "The 1903 book (Coues, Key to North American Birds) says \"Nest in trees, of sticks, mosses, and feathers\", and the line names the source and year rightly.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How much food there is usually affects how many eggs a female lays. In years with very few small mammals the owl may not try to nest at all.",
+   "key_sha256": "2aa3e6a495db925f079f2a8d54b58d0e75441f14b244ff87c1cf9a45901c8709",
+   "note": "The line keeps \"usually\" from \"abundance of food ... usually affects the […]\" and \"may\" from \"when small mammal […] ... may not attempt nesting\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting may happen from March to May. A 1903 book has the eggs laid from April to July, and calls them rather small for the bird’s apparent size.",
+   "key_sha256": "e458f001838e2ba927cb800d6442c91f5a06729adf04e0cb314da5a47b7699bf",
+   "note": "\"Nesting may occur […]\" keeps its hedge, and the 1903 Coues book gives \"laid from April to July\" and \"rather small for the bird’s apparent dimensions\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "season",
+    "eggslook"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When 3 to 4 weeks old, the young leave the nest by jumping or falling; flying begins 1 to 2 weeks later. Straight away the fuzzy white young must climb back up into trees with beak and feet.",
+   "key_sha256": "48334b96a47e2f0f0230435e1de355424fae852fb3c9bd403eea81f4915fa64a",
+   "note": "The line matches \"jump or fall […]\" and \"Immediately after fledging […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is less aggressive than most other top predators, and guards no large nesting territory.",
+   "key_sha256": "796c179d19913bc093b23568c4228f9f9f268ae55d6278d04bdd045c4fdcc385",
+   "note": "The line matches \"not as aggressive […]\" and \"do not protect […]\".",
+   "rests_on": [
+    "wp:Territorial_behavior/p1/s1",
+    "wp:Territorial_behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females are the exception: they are aggressive in guarding eggs and owlets, above all when the young have just left the nest and cannot fly yet.",
+   "key_sha256": "9dfffa9c68c42c73a96e58e415e711bc1ea1406d8e9903b2145747b825bc6bbe",
+   "note": "The line matches \"As an exception […]\".",
+   "rests_on": [
+    "wp:Territorial_behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is hard to find: it often ignores a recording of its own call, and often stays still even with a person close by.",
+   "key_sha256": "1d2c7ed0defe609148de9fac97cbd98db4564397c9c56385e4cbec18ab798e30",
+   "note": "The ground says \"difficult to find […]\", \"often ignore such calls\" and \"often remains still […]\", and the line keeps both uses of \"often\". The line leaves out that the calls are played back in […], which is an allowed omission.",
+   "rests_on": [
+    "wp:Territorial_behavior/p2/s1",
+    "wp:Territorial_behavior/p2/s2",
+    "wp:Territorial_behavior/p2/s3",
+    "wp:Territorial_behavior/p2/s5"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown bird’s call is a row of rhythmic “who” notes, very deep, usually heard in matters of territory or with its young. The young may hiss, shriek or chatter.",
+   "key_sha256": "06077caae7ac2405ca4003d3fb12243ef510ce345c2dfa8f72d5bd223c1a81c8",
+   "note": "Matches 'a series of […]' and 'The young may […]'; the hedges 'usually' and 'may' are kept.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book Alaska alone is filled, and whole, though the book speaks of its wooded regions. What else the book names is not drawn for it; “About this map” lists it.",
+   "key_sha256": "ea7200c5284ad32673b475ecab693e4e471a8fffce675785b4d6af74db76f763",
+   "note": "The map rule lists only Alaska under Lives for the book's words 'common in wooded regions of the fur countries and Alaska'. The rest of what the book names stands under 'Named in the book, not drawn', so the line describes the map correctly.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in North America from Quebec in the east to Alaska and the Pacific coast, and from Finland across the north of Asia. In Europe it breeds in Sweden and Norway, and in greater numbers through Russia and Finland.",
+   "key_sha256": "5f4a8a49a7a3dab6e45df6a8a72213257975fd2fe4832c9e06ae5040acbbaf12",
+   "note": "Rests on 'from as far […]' and 'breeding in Norway […]'. Leaving out Estonia is an omission, not a fault.",
+   "rests_on": [
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate, but when food runs short northern birds may shift to the south and south-east.",
+   "key_sha256": "66299f0c2655299d89131a5b88f6f27ad7f8213f1b6410bbcbf097f5c5f4ecb3",
+   "note": "Matches 'permanent residents, although […]' and 'they do not migrate'; the hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Range/p1/s2",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found all year in the south of Quebec and Ontario. In the west of the United States it breeds in Wyoming, Montana and Idaho, and populations that stay put live in Washington, Oregon and California.",
+   "key_sha256": "7c95c0fe62223e52dab24b7c0500a241df832a7c94aef7eca9f504f70fd570f8",
+   "note": "Matches 'found year-round […]' and 'Sedentary populations exist […]'.",
+   "rests_on": [
+    "wp:Range/p7/s1",
+    "wp:Range/p6/s1",
+    "wp:Range/p2/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it straying irregularly south into the United States in winter, to states from southern New England across to Oregon and northern California.",
+   "key_sha256": "7b08fdefa3edaf487537bc391e1083bee583553d8c7964695a46d351fb580a14",
+   "note": "The Coues 1903 book says 'straying irregularly south into the U. S. in winter, to southern New England ... Oregon, and northern California'. The year and the kind of source are right.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Perhaps the biggest danger to this owl is the felling of trees for timber where it lives.",
+   "key_sha256": "627b851620477f20318d9ae06d3b05837a65832de6770fdd1d6d19a365689c65",
+   "note": "Matches 'The harvest of […]', with the hedge 'perhaps' kept.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More intensive forestry typically leaves fewer big trees, living or dead, for nesting, and fewer leaning trees where young birds roost before they can fly.",
+   "key_sha256": "562087d8d314e59f912b276470a9040a93d48deb051713a5e6939de44a0556a3",
+   "note": "Matches 'Intensified timber management […]'; 'typically' is kept and the canopy point is only left out.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other dangers include the West Nile virus, crashes with vehicles and poisons put out for rodents.",
+   "key_sha256": "690708ca4b854265d103200987c686c327c609270aa5f6552319ecbb75cfa136",
+   "note": "Matches 'rodenticides, collisions with […]'. Leaving out the climate-change clause is an omission, not a fault.",
+   "rests_on": [
+    "wp:Threats/p2/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By hearing alone it may find prey moving in tunnels under 60 cm of snow, and catch it.",
+   "key_sha256": "049e9b813d109b2594da31958ab6a21374f91c1002e4543ebd7052204cfcea83",
+   "note": "Matches 'may locate (and […]'; 'may' and the figure are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To grab the prey it can crash into the snow, to a depth of roughly its own body size. “Snow-plunging” like this is known only from this species and, less often, from other fairly large owls of the genus Strix.",
+   "key_sha256": "ce1c76d54754f69cbc134c14c4eac446b90e757421e42871324fdd4f96469c6a",
+   "note": "The line keeps the hedges: \"can crash to […]\" and \"Only this species […]'\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Guarding a nest, these owls are known to have driven off animals as big as black bears.",
+   "key_sha256": "eecff21b929c3d76b2f81d1b970ed08521c02389ec1c8d32d68697e3d2692a06",
+   "note": "The ground says \"owls have been […]\".",
+   "rests_on": [
+    "wp:Threats/p3/s2"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study of Yosemite’s owls shows that they have been cut off, in their genes, from the owls of Oregon and the lands north of it for over 25,000 years. In 1914 a nest was found at Yosemite, the first one south of Canada.",
+   "key_sha256": "244bc33afa2c772798cff08388ce158c9e26fcb1c6fe39814ff829f6ca4d555f",
+   "note": "The ground says the population \"has been […]\", and \"the first nest […]\" at Yosemite.",
+   "rests_on": [
+    "wp:Range/p4/s6",
+    "wp:Range/p4/s5"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "American English spells it “great gray owl”. Its scientific name is Strix nebulosa.",
+   "key_sha256": "cd3156003b7cbc67d4e2bf33a54f80c8788a2aa6bd2f9ef9ae4f1782fc28a262",
+   "note": "The ground says \"(Strix nebulosa) (also […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists it under another scientific name, S. cinerea, as the Great Gray Owl or Spectral Owl, and gives cinerea as Latin for ashy.",
+   "key_sha256": "da8a3e9cbb298f6111889ae559fdc34863a7228d95b4b66ad23dd42eef9996d7",
+   "note": "Coues, Key to North American Birds, 1903, prints \"S. cine'rea. (Lat. cinerea, ashy.) Great Gray Owl. Spectral Owl.\" This is another name than Wikipedia's Strix nebulosa.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Manitoba, in Canada, has this owl as its provincial bird.",
+   "key_sha256": "5b8778bff4b80f37426b063fd4f7ebba87b3f74443a5c1a05e1655cd0ebfe203",
+   "note": "The ground says \"the provincial bird […]\".",
+   "rests_on": [
+    "wp:Provincial_bird/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article adds that the wingspan can be more than 152 cm.",
+   "key_sha256": "40e37d549a3c5770c5840ea2c18841a82cdde2fba6e91a865d426b020571c999",
+   "note": "The ground says \"The wingspan can […]\". The line keeps the \"can\".",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "len",
+    "wp:Description/p2/s5",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average a female is heavier than a male.",
+   "key_sha256": "1ee89abf08352b0ab9c366740790273c7cb37e3efe8177b40e6d5a3c771fb8de",
+   "note": "The ground gives averages of \"1,290 g ... for females and […] ... for males\".",
+   "rests_on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”, which are nearly all of its food.",
+   "key_sha256": "5cac622f96dba3733690b62db90a38066b687865e8cdc9a07050d56f968fa858",
+   "note": "\"rely almost fully […]\" carries \"nearly all of its food\". The picture is held as a stand-in for the word \"rodents\", and the reader saw a rat or mouse.",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “inhabiting Northern N. Am.”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "b26b4db8addb4750b89c23f47ee633ab4abd9d6c3a217595a7f0a8ced4048125",
+   "note": "The book's words \"inhabiting Northern N. Am.\" name part of a continent by a direction. No area of a fixed map set has that name.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “straying irregularly south into the U. S. in winter, to southern New England, New York, New Jersey, Ohio, Illinois, Dakota, Montana, Wyoming, Idaho, Oregon, and northern California”, and the map does not draw it: the book has the bird straying to these lands irregularly, in winter; a stray’s place is not filled for the book.",
+   "key_sha256": "91ae255a2b610a159a1629fb888bf6b6fd14ad8c872e5c86ca61119967e3a620",
+   "note": "The book says \"straying irregularly south into the U. S. in winter\" to these lands. These are strays' places, so leaving them undrawn matches the line.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the fur countries”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "e096dfdd8d3a2144205eb965e985e42b7ca07176b221a55c4c8ab13bfbdf9cb4",
+   "note": "\"the fur countries\" is an old regional term, not a name in the map's set, so it is rightly not drawn.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alaska is filled from a book of 1903. The other lands are filled, each whole, for sentences of Wikipedia’s that name them; for “Russia” the map fills Russia in Europe. The first line below gives a wider breeding range, as far as the Pacific coast and across the north of Asia; where it names no land of the map, nothing is drawn.",
+   "key_sha256": "3c7169924ac792190dd09b6dd04f193b381ad08dd1d7df41ac067f7ad7bcef38",
+   "note": "Alaska rests on the 1903 Coues book. Norway, Sweden, Finland, Russia, Québec, Ontario, Idaho, Montana, Wyoming, California, Oregon and Washington rest on Wikipedia sentences that name them, and Russia is filled in Europe because the sentence begins \"In Europe\". The summary line \"from Quebec … to the […] … across northern Asia\" only leaves out Estonia, which is an allowed omission.",
+   "rests_on": [
+    "range",
+    "wp:Range/p1/s3",
+    "wp:Range/p7/s1",
+    "wp:Range/p6/s1",
+    "wp:Range/p2/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in wooded regions of the fur countries and Alaska”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ce3b149d141b550e19db5cdd2064e7b5172d12b50d9a4794a594dfb6d91ff80a",
+   "note": "\"common in wooded regions of the fur countries and Alaska\" says the bird is found in Alaska, which carries Lives. The book means only the wooded regions, a part of the area, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Norway”, “Sweden”, “Finland” and “Russia (in Europe)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Norway and Sweden and more numerously through Finland and Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "93d02d407c6e1e89d9357a5022fa43b0abb3a556139a99a3ffa2e01cf8d61795",
+   "note": "\"In Europe, they […]\" carries Breeds for all four. \"In Europe\" supports filling only Russia in Europe.",
+   "rests_on": [
+    "wp:Range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Québec” and “Ontario” are filled and listed under “All year”, for these words of Wikipedia’s: “southern Quebec and Ontario”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "65b40fddaafcc10c5bd5c5180242d3c903b3aef4aef940fd8b2729bbccf19e5c",
+   "note": "\"found year-round […]\" carries All year. The sentence names only the southern part, and the stated rule fills the whole land for a part.",
+   "rests_on": [
+    "wp:Range/p7/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Idaho”, “Montana” and “Wyoming” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Idaho, Montana, and Wyoming”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8e29ef14ac9ec19446532803186354c2ebcbe18c054e85f8f4197b7082002fc0",
+   "note": "\"great grey owls […]\" states breeding with no hedge.",
+   "rests_on": [
+    "wp:Range/p6/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “California”, “Oregon” and “Washington” are filled and listed under “All year”, for these words of Wikipedia’s: “California, Oregon, and Washington”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c77b0ed70dd7211b82638f68c2b99ba590c5a3725d11e0a6f6a79b2881b76262",
+   "note": "\"Sedentary populations exist […]\": sedentary means present the whole year, which carries All year.",
+   "rests_on": [
+    "wp:Range/p2/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5f452883b6dff005efb58d76e15508afd303eea2a498c983dae2770096249210",
+   "note": "\"listed as endangered […]\" is a state law listing, not a Red List status, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Range/p4/s2"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in a 1903 book",
+   "key_sha256": "5114c439f50ca020f8e6317ac6e8918659f8964cfdfc504830e28f17c3627ac0",
+   "note": "\"Length 2 feet or more\" is from Coues's 1903 book, and 61.0 cm or more equals 2 feet or more. The label claims nothing beyond this.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, a 1903 book’s “extent”",
+   "key_sha256": "5158d2b70ada4434a6c68f44720a372d279c8508281102c5ab8fa0089bb6b042",
+   "note": "Coues 1903 gives \"extent about 5 feet\". The row calls that figure the 1903 book's \"extent\" and places it under wings spread, and the page shows it as \"about 152.4 cm\".",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The longest owl",
+   "key_sha256": "621503f40f868defb57fce469bbf834a11d47753582ff3e713560273fc3554fa",
+   "note": "The article says flatly that it \"is the world's […]\". The page keeps the hedge \"believed\" where it compares the bird with the eagle-owl and the fish owl.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "len",
+    "wp:Description/p2/s5",
+    "ext",
+    "wp:Description/p2/s3",
+    "immense",
+    "wp:Description/p1/s3",
+    "disc"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "94318d0712533b0d0300bb1e16e6f8649a8dd4a82a93fe3426f1dbc900fd614e",
+   "note": "The part under this title gives weights and describes the head, face, eyes, collar, bill and feet. That is size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s6",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "feet"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food and hunting",
+   "key_sha256": "7ec678badfc8082970cdfd7a3ba8fd6206a1aac3633051b65b00a9a8ed269580",
+   "note": "The part under this title covers prey, which it \"rely almost fully […]\", and hunting, as in \"wait, listen, and […]\". The title fits what stands under it.",
+   "rests_on": [
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s3",
+    "wp:Feeding/p3/s4",
+    "wp:Feeding/p3/s6",
+    "prey",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "cc1b0d5009c1161480e6d89cd82d38a07277202b0ffc343ffbaa1a7b846957f7",
+   "note": "The words introduce \"eggs 2, 3, or 4\", quoted from Coues, Key to North American Birds, 1903. The kind of source and the year are right.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "560aab41f69e3122e7692567a236588a4f2298494f1df4813909584deb3f9a53",
+   "note": "The part under this title covers aggression, territory and how hard the bird is to find, which is behaviour. It also covers the call, \"a series of […]\", and the young's chatter, which is voice.",
+   "rests_on": [
+    "wp:Territorial_behavior/p1/s1",
+    "wp:Territorial_behavior/p1/s3",
+    "wp:Territorial_behavior/p1/s4",
+    "wp:Territorial_behavior/p2/s1",
+    "wp:Territorial_behavior/p2/s2",
+    "wp:Territorial_behavior/p2/s3",
+    "wp:Territorial_behavior/p2/s5",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book calls it a wood owl: common in the wooded regions of Alaska and the fur countries, but not frequenting the barren grounds.",
+   "key_sha256": "7110fdc54c276f0b3976c6092c764d4f57b0b96496124a143e9fca03d74c0582",
+   "note": "The grounds are Coues's Key to North American Birds, vol. 2, 1903: \"it is a wood Owl\" and \"common in wooded regions of the fur countries and Alaska, but not frequenting the barren grounds\". The line names the right kind of source and year, and reordering \"fur countries and Alaska\" changes nothing.",
+   "rests_on": [
+    "wood",
+    "range"
+   ]
+  }
+ ]
+}

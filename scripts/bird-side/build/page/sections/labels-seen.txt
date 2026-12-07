@@ -3,296 +3,1165 @@
 1,000
 1,200
 1,500
+1,600
 10
 10,000
 100
+100,000
 120
 15
 150
 160
 18
+180
+2
 2,000
 20
+20,000
 200
 240
 25
+250
 3,000
 30
+30,000
 300
 320
 36
+39 females of that race, on average
+4
 4,000
 40
+40,000
 400
 5
 5,000
 50
+50,000
+500
 54
+55 males of one race, on average
+6
 6,000
 60
+60,000
 600
 72
+8
 8,000
 80
+80,000
 800
 90
 900
+A 1903 book has:
 A 1903 book says of its genus:
 A 1903 book says “Temperate N. Am.”. For those words Canada and the main part of the United States are each filled whole, which is more land than the book means. Alaska, Mexico and Guatemala are filled for one sentence of Wikipedia’s, which has the bird breeding from Alaska south to Mexico and Guatemala; each is filled whole. The small cut-off populations farther south, named in the line below, are not drawn.
 A 1903 book says “central portions” of the United States; the map fills the country whole, without Alaska and Hawaii. North Dakota, South Dakota and Montana are marked as breeding lands, for the book’s “Dakota and Montana”. Alberta, Saskatchewan and Manitoba are marked as breeding lands for one sentence of Wikipedia’s; it speaks of the south of the first two and the south-west of the third, and each province is filled whole. Mexico, where the bird also spends the winter, is not filled; the lines below name it.
 A 1903 book says:
+A 1903 book, of various specimens:
+A 1903 book:
 A 1903 book’s words, for the American form.
+A 1903 book’s words.
+A 1909 book says:
+A 1909 book, of the adult male; its preface says all its measurements are metric:
+A Eurasian reed warbler chick, hatching to fledging
 A Spanish study: boxes of wood mixed with concrete that were used
-A beetle stands for “insects”, a heaped bowl for “berries”.
+A beetle stands for “Insects”, Wikipedia’s word, and a shrimp for “small crustaceans”, the words of an 1899 book.
+A beetle stands for “insects” and a rat for “small mammals”. Both are an 1899 book’s words.
+A beetle stands for “insects” and a shrimp for “crustaceans”. Both words are Wikipedia’s.
+A beetle stands for “insects” and a shrimp for “crustaceans”. The three words are Wikipedia’s.
+A beetle stands for “insects” and cherries stand for “fruits”. All three words are Wikipedia’s.
+A beetle stands for “insects”, a shrimp for “small crustaceans”. Fish, the main food, have no picture here.
+A beetle stands for “insects”, a word of an 1873 book. “Berries” and “seeds” are Wikipedia’s words; the bird takes those only sometimes.
+A beetle stands for “insects”, an 1899 book’s word.
+A beetle stands for “insects”, an 1899 book’s word. “Caterpillars” and “seeds” are Wikipedia’s words.
+A beetle stands for “insects”, which is Wikipedia’s word.
+A beetle stands for “insects”, which is Wikipedia’s word. The other three are an 1865 book’s words.
+A beetle stands for “insects”, which is an 1865 book’s word. “Ants” and “caterpillars” are Wikipedia’s words.
+A beetle stands for “insects”, which is an 1873 book’s word; “maggots” is Wikipedia’s word.
+A beetle stands for “insects”, which is an 1895 book’s word.
+A beetle stands for “insects”, which young chicks mainly prey on. Both words are Wikipedia’s.
 A beetle stands for “insects”.
+A beetle stands for “insects”. All three words are Wikipedia’s.
+A beetle stands for “insects”. Both words are Wikipedia’s.
+A beetle stands for “insects”. Both words are an 1899 book’s.
+A beetle stands for “insects”. The four words are Wikipedia’s.
+A beetle stands for “insects”. The three words are an 1899 book’s.
+A beetle stands for “insects”. “Berries” and “seeds” are Wikipedia’s words for what is plentiful where the bird feeds.
+A beetle stands for “insects”. “Caterpillars” is an 1895 book’s word; “insects” is Wikipedia’s word.
+A beetle stands for “insects”. “Insects” and “berries” are an 1899 book’s words; “caterpillars” is Wikipedia’s word.
+A beetle stands for “insects”. “Insects” and “berries” are an 1899 book’s words; “seeds” is Wikipedia’s word.
+A beetle stands for “insects”. “Insects” and “seeds” are Wikipedia’s words; “grubs” is the word of a book of 1899.
+A beetle stands for “insects”. “Insects” and “seeds” are an 1899 book’s words.
+A beetle stands for “insects”. “Insects” and “seeds” are an 1899 book’s words; “caterpillars” is Wikipedia’s word.
+A beetle stands for “insects”. “Seeds” and “insects” are Wikipedia’s words; “grain” is an 1899 book’s word.
+A beetle stands for “insects”. “Seeds” and “insects” are an 1899 book’s words.
+A beetle stands for “insects”; the seeds meant are grass seeds.
+A beetle stands for “large insects” and a snake for “reptiles”.
+A bill with a spoon
+A bird of many songs
+A bird of the high mountains
 A bird that wants its grass short
 A bit of blue sky
+A cherry stands for “fruits” and a beetle for “insects”. “Insects” is an 1873 book’s word; “seeds” and “fruits” are Wikipedia’s.
+A cock’s length
+A cock’s weight, on average
+A cock’s wings spread, typically
+A cuckoo chick, hatching to fledging
+A cygnet just hatched
+A dawn song can go on for 10 to 40 minutes.
+A female falcon’s weight
+A female weighs
 A female weighs, on average
+A female, also about
 A female, on average
+A female’s bill, 1873 book
+A female’s full length, 1873 book
 A female’s length
+A female’s song
+A female’s weight
+A female’s weight, roughly
 A female’s weight, the mean
+A female’s weight, typically about
 A female’s wings, spread
+A female’s wings, spread, in a 1903 book
 A female’s:
-A flying beetle stands for “insects”, a sprouting seed for “seeds”.
+A flying beetle stands for “beetles”, an 1899 book’s word; a frog for “amphibians”, Wikipedia’s word.
+A flying beetle stands for “insects”.
+A frog stands for “amphibians” (Wikipedia’s word), a beetle for “insects” and a rat for “small mammals” (an 1899 book’s words). Fish has no picture here.
+A frog stands for “amphibians”, a snake for “reptiles” and a rat for “small mammals”. Fish have no picture here.
+A great ant-eater
+A grown bird, by Wikidata
+A grown bird’s length
+A grown bird’s weight
+A grown female
+A grown female in a 1903 book
+A grown female in a 1903 book:
+A grown female, in Wikidata
+A grown female, on average
+A grown female’s length
+A grown female’s weight
+A grown male
+A grown male in an 1873 book
+A grown male, in Wikidata
+A grown male, on average
 A hen in the same book
 A hen weighs
+A hen’s length
+A hen’s weight, on average
+A hen’s wings, spread
+A heron of the night
 A journey can take at least
+A large fish it can take
+A large rail of the marshes
+A life that runs its full course, to old age, can last 16 years or more.
 A long journey
+A male
+A male falcon’s usual weight
+A male that feeds his mate: this is called courtship feeding, and it plays an important part when riflemen breed.
+A male weighs
 A male weighs, on average
 A male, on average
+A male’s airspeed
+A male’s bill, 1873 book
+A male’s full length, 1873 book
 A male’s length
+A male’s length in a 1903 book
+A male’s length in an 1873 book
+A male’s length, 1903 book
+A male’s length, in a 1903 book
+A male’s spread of wings, 1903 book
+A male’s territory, in Queensland
+A male’s total length in an 1873 book
+A male’s weight
 A male’s weight, on average
+A male’s weight, typically
+A male’s wing in the 1903 book
 A male’s wings, spread
+A male’s wings, spread, in a 1903 book
+A male’s “extent”, in a 1903 book
+A much-used nest can grow this wide
+A much-used nest, across
+A nest with many additions, across
+A nest with many additions, deep
+A new nest is usually this wide
+A new nest, across
 A place marked “Wikipedia” in the list beside the map is filled, or left unfilled, for a sentence of Wikipedia’s that names it; every other place is filled for an old book’s words. Not here: the sentence says the bird is missing from that land, and the map leaves it plain.
+A rat stands for “rodents” and a flying beetle for “beetles”. Both words are an 1899 book’s.
+A rat stands for “rodents” and a snake for “reptiles”.
+A rat stands for “rodents”, which are nearly all of its food.
+A rat stands for “small mammals” and a bushy-tailed squirrel for “ground squirrels”. All three words are Wikipedia’s.
+A rat stands for “small mammals”, a snake for “reptiles” and a frog for “amphibians”. The first two are an 1899 book’s words; the third is Wikipedia’s.
+A rat stands for “small mammals”, which are an 1895 book’s words. “Waterfowl” is Wikipedia’s word.
+A rat stands for “woodrats” and a squirrel for “northern flying squirrels”. Both are Wikipedia’s words.
+A robin’s life expectancy, on average
 A rooster weighs
+A scarab beetle stands for “beetles”, a rat for “rodents”.
 A scarab beetle stands for “beetles”.
+A shrimp stands for “crustaceans” and a beetle for “insects”. “Crustaceans” is a 1903 book’s word; the other four words are Wikipedia’s.
+A shrimp stands for “crustaceans”, an 1899 book’s word.
+A shrimp stands for “crustaceans”.
 A shrimp stands for “minute crustaceans”, which are an 1888 book’s words.
+A small auk, in huge numbers
+A snake stands for “reptiles”.
+A song like bells
 A song like no other
-A sprouting seed stands for “seeds”, a sack beside a heap of loose grains for “grain”, a flying beetle for “insects”.
-A sprouting seed stands for “seeds”, cherries for “fruits”.
+A spring day’s flight, the mean of 16 eagles
+A squirrel stands for “ground squirrels” and a rat for “small mammals”. Both are Wikipedia’s words.
+A starling’s weight
 A swallow in violet and green
+A tail like a boat’s keel
+A typical dive
 A voice that gives it away
+A water snake it can take
+A wild cock of the largest size can also be 100 cm long.
+A wild heron’s average life
+A winter covey, on average
 A winter flock can number
+About 1,000 g on average.
 About this map
 Acorns
+Across its wings
+Across the spread wings
+Adult female
+Adult female, on Wikidata
+Adult male
+Adult male, on Wikidata
+Adult robin deaths that come from fights over territory, in some areas
+Age at fledging
+Age at which the young fledge
+Age on leaving the nest
 Age when most pairs form
+Age when the young leave the nest
+Alaska is filled from a book of 1903, the other lands from sentences of Wikipedia’s. Central America, named in the first line below, is not filled.
+Alaska is filled from a book of 1903. The other lands are filled, each whole, for sentences of Wikipedia’s that name them; for “Russia” the map fills Russia in Europe. The first line below gives a wider breeding range, as far as the Pacific coast and across the north of Asia; where it names no land of the map, nothing is drawn.
 All About Birds
 All four are a 1903 book’s measures, turned from inches.
+All races, on average
+All the world’s pairs, estimated
 All three are a 1903 book’s measures.
+All three are shares of its food in Hungary. The hare’s is of 8,543 prey items: no study of its diet in Europe to date has been larger.
+All three rows are of a grown male of the subspecies rustica.
 All year
+An 1865 book says:
+An 1873 book has it seen
 An 1873 book says:
+An 1895 book says:
+An 1895 book, of nests in the Himalayas:
 An 1899 book says:
-An insect that could as well be a grasshopper stands for “crickets”, a scarab beetle for “beetles”, a heaped bowl for “berries”.
+An 1899 book’s measure.
+An 1899 book’s words.
+An acrobat when it feeds
+An adult female weighs
+An adult female, on Wikidata
+An adult male weighs
+An adult male, on Wikidata
+An adult male’s length
+An average clutch
+An average colony
+An average dive lasts 21 seconds; the longest on record, 90 seconds.
+An average egg, across
+An average egg, long
+An eagle’s nest, mainly on the ground
+An egg weighs
+An egg’s length
+An egg’s weight, on average
+An egg’s width
+An insect that could as well be a grasshopper stands for “crickets”, a scarab beetle for “beetles”.
+An owl of old forests
 Another count says 12 pairs.
 Another source
 Ants
+Ants alone can be this much of its food
+At about these distances it is generally known to attack.
+At birth, by Wikidata
+At home in barns
+At times it goes deeper still, past 25 m.
+Attackers that are male
+Attacks that succeed
+Australia and New Zealand are filled from a book of 1903, Antarctica for a sentence of Wikipedia’s. The map draws no sea, and neither North America nor Great Britain, off which the lines below have the bird, is filled.
+Australia is filled from a book of 1873; New Zealand and five more lands for a sentence of Wikipedia’s. Java and the Caroline Islands, named in the first line below, are not drawn.
+Average length
+Average life span
+Bare skin exposed, to start with
+Before it migrates
 Behaviour
+Behaviour and migration
+Behaviour and moult
 Behaviour and voice
+Bewick’s swan young may fledge after
+Bill
+Bill tip, across
+Bill, in an 1899 book
+Bird species it can mimic
+Birds he regularly kills
 Birds in one family group
+Birds in the world, an estimate
+Birds in the world, estimated
 Birds once, before the increase
+Birds to a hectare, most areas
+Birds to a hectare, the Kimberley
 Birds today
+Birds, of prey counted in nesting time
+Black-billed magpie
+Both are estimates. The earlier one perhaps shows a fall of 88% since 2002.
+Both are measures from a 1903 book.
+Both are words of an 1873 book. A shrimp stands for “Small crustacea”.
 Both figures are from one Spanish study of nest boxes.
 Both figures are from one experiment.
+Both measures are an 1899 book’s.
+Both parents feed the young.
+Both parents sit on them.
+Both shares are from that one study.
+Both speeds are of one male, clocked when an aeroplane flushed a group of the birds.
+Both weights are Wikidata’s figures.
+Both weights are Wikidata’s, each marked there as an adult weight.
 Breeding males in one group
+Breeding pairs in Southern Africa, an estimate
+Breeding pairs in all
 Breeds
+British Columbia: grown females, on average
+British Columbia: grown males, on average
+Broods in a season
+Broods in one season
 Brought from Germany and set free in April 1870, by one count
+By 2017, with sheepdogs on guard
 By a Col. Feilden, an 1899 book says.
+By how much a male’s streamers are longer than a female’s.
+By number of prey animals, in 21 studies taken together.
+By reclamation, as long-term studies by remote sensing have shown.
+By these figures the lightest male weighs more than the heaviest female.
+By this estimate most of the pairs are Kazakhstan’s.
+Caged birds: animal food a day
+Caged birds: plant food a day
+Calls and songs
+Canada, the United States without Alaska and Hawaii, and Ontario are filled from a 1903 book. Alaska is marked for words of Wikipedia’s: the most pairs breed there. Mexico, where the bird is counted as gone, is not filled.
 Cherries stand for “Fruit”.
+Cherries stand for “fruits”.
+Chicks that died before breeding age without mammal pest control (1996 study)
+Click types a skilled singer has
 Close
+Commonest: 4 or 5.
 Conservation
+Conservation and beekeepers
+Conservation and enemies
+Conservation and life span
+Conservation and numbers
 Conservation and people
+Counted on 49 nests in Mongolia. The rest were on cliffs or on things people made, a car tyre among them.
+Counted when breeding is over. Russia has up to 350,000 of them.
 Country bird, town bird
+Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.
+Crossing at Bab-el-Mandeb, autumn of 1987
+Cruising speed, an estimate
+Cyclists: distance from the nest
+Days a chick stays
+Days a chick stays at the nest
+Days a chick takes to fledge
 Days an egg takes to develop
+Days before the young fledge
+Days from hatching to first flight
+Days from hatching until the chicks fledge
+Days from hatching until the young usually fledge
+Days in the nest
 Days in the nest after hatching
+Days more before the chicks fledge, normally
 Days more until the young can fly
 Days more until the young fledge
+Days of incubation
+Days on the egg
 Days on the eggs
+Days on the eggs, it is said
+Days on the eggs, normally
+Days on the eggs, on average
+Days the chick is fed
+Days the egg is sat on
 Days the eggs are sat on
 Days the eggs are sat on, on average
 Days the eggs are sat on, typically
 Days the young stay in the nest
+Days till the young fledge
 Days to build the nest
+Days to hatching
+Days until hatching
+Days until the chick hatches
+Days until the chicks fledge
+Days until the chicks leave the nest
 Days until the eggs hatch
 Days until the young fledge
+Decline in England, 1995 to 2015
+Deepest dives recorded
+Dives as deep as
+Down the trunk, head first
+Drop at 13 colonies
+Drop in numbers in the Murchison Mountains, in two decades
+Ducks are among the water birds it takes; crabs it may eat when it gets the chance.
 Each bar is a share of the food, as a book of 1911 found it for the California woodpecker. Together the three are not all of it.
+Eagles weighed for one handbook, of Russia.
+East Asia’s wintering birds
 Eggs in a clutch
+Eggs in a clutch, generally
 Eggs in a clutch, on average
 Eggs in a clutch, typically
+Eggs in other birds’ nests
+Eggs that hatch
+Eight is the average. Rarely there are only four or five.
+Elevation, California subspecies
+Elevation, Mexican spotted owl
+Elevation, northern subspecies
+Endangered: the Red List’s name for a species at very high risk of dying out in the wild.
+England, Wales and Scotland are filled from a book of 1899. Europe, Africa and Southern Asia are each filled whole for sentences of Wikipedia’s, though the first line below says most of Europe. That line takes the breeding range on to the East Siberian Mountains; beyond Europe the map fills no breeding land.
+England, Wales, Scotland, Japan and China are filled from an 1899 book, the other lands for sentences of Wikipedia’s; each land is filled whole. Not filled: Korea, and the British Isles beyond England, Wales and Scotland. Alaska shows as a breeding land only.
+Estimate for 2009–2010
+Estimate for 2016, at most
+Estimated fall in North America since 1966
+Estimated share that died of the virus, 2004–2006
+Europe and Australia are filled from a book of 1873, Kenya for a sentence of Wikipedia’s. The lands east of Europe and the rest of Africa and Australasia, of which the first line below speaks, are not drawn.
 Europe, Algeria and Tunisia are filled from a book of 1899; the Philippines and Missouri for two sentences of Wikipedia’s, and people brought the bird to both. The rest of Asia, where the first line below puts much of its natural range, is not drawn.
+Europe, Italy and Russia in Europe are filled from a book of 1899, Asia and Africa for a sentence of Wikipedia’s. Africa is filled whole, though a line below says most of it, and Europe whole, though another line has the bird only as a vagrant in Iceland.
+European hamster, share of prey
+European hare, share of prey
+Europe’s breeding birds, an estimate
+Even the heaviest new cygnet weighs less than the lightest egg.
+Every place in the list beside the map is filled for a sentence of Wikipedia’s that names it, and is marked “Wikipedia”; no place is filled for an old book’s words.
+Expected with headstarting
 Facts from:
+Fall from its highest numbers, by a 2011 study
+Fall in Europe by 2021, over a study of 21 years
+Fall in Great Britain since the peak of the early 1970s
+Fall in numbers on French farmland
+Fall in numbers, 1966 to 2019
 Family life
+Family life and voice
+Farthest it feeds from its colony
+Farthest recovery of a banded bird
+Feeding the chicks, at least
+Female, in Wikipedia’s article
+Female, length
+Female, on average
+Female, weight
+Females
+Females in Germany, average
 Females nesting together
+Females on Prince Edward Island, average
 Females one territorial male may defend
+Females, in British studies
+Females, on average
+Filled from a 1903 book: the United States (without Alaska and Hawaii) and Mexico, each whole, though the book has the bird only “rather southerly” in the one and in the north of the other. Alberta is marked for a sentence of Wikipedia’s. Hawaii and the rest of Canada, named below, are not drawn.
+Filled from a book of 1895, but for Europe and Africa (Wikipedia’s). Europe is filled whole; the second line below names Iceland and the Faroe Islands for vagrants. The rest of Asia, named in the first line below, is not drawn. Australia is filled for the book’s words; no line below names it.
+Filled from a book of 1895, but for Morocco and Tunisia (Wikipedia’s). All Europe and all Africa are filled for the book’s two words, though the lines below name only parts of them. Sweden, Germany and Estonia keep the book’s fill; the small line below says it no longer nests there. Iraq, Siberia and Xinjiang, named in the first line below, are not drawn. Of “Morocco to Tunisia” only the two ends are filled as breeding lands; the land between them is not.
+Filled from a book of 1895; Kazakhstan and Saudi Arabia are added for sentences of Wikipedia’s. Africa and the rest of the Middle East, winter lands in the second line below, are not drawn. Eastern Europe is filled, though by the first line the bird bred in Europe only in the past.
+Filled from a book of 1899, but for North America and Argentina (Wikipedia’s). Deserts and the cold far north are filled too, though it does not breed there. Winter is drawn only in Africa and in Argentina.
+Filled from a book of 1899, but for Pakistan (Wikipedia’s). “Lives” stands for the book’s “on migration”. Nothing is marked “Breeds”: of the breeding forests the book names only the two ends, Norway and Kamchatka. North Africa, in the last line below, is not drawn.
+Filled from a book of 1899, but for the places marked “Wikipedia”. All of Russia is filled for Russia’s far east, in the first line below. The United Kingdom and Ireland are marked for winter, though the last line has godwits there all year. Central Asia, the Indian subcontinent and New Zealand are not drawn.
+Filled from a book of 1899, but for the places marked “Wikipedia”. The winter lands of the first line below, round the Mediterranean and the Black Sea, are not drawn as such. Russia is filled whole, though the first line below has the bird nest in two separate zones.
+Filled from a book of 1899, but for the three winter lands (Wikipedia’s), each filled whole: all Africa, though the second line below says only as far south as the Equator. Western Europe, where that line has birds wintering too, keeps the book’s “Breeds”.
+Filled from a book of 1903, but for nine winter lands that one sentence of Wikipedia’s adds, each filled whole. The first line below, from Wikipedia, names the Chukchi Peninsula and Kamchatka’s isthmus as breeding grounds, and not Alaska. Japan, Korea and China, passed on migration, have no mark of their own.
+Filled from a book of 1903, but for the places marked “Wikipedia”. All of North America is filled, though a line below has the bird in most of it, and another has it in Greenland only as a stray.
+Filled only for sentences of Wikipedia’s, which name four lands. Other coasts and islands of the Southern Hemisphere have no fill of their own; nor has the United States, where the bird is a rare stray.
+Filled only for sentences of Wikipedia’s. Of the four countries in the first line below, Russia and Japan are filled only in the parts the legend lists; Korea and China are not filled. The sea, the river and the island groups in the other lines have no fill of their own.
+Fish in the diet
+Fish it usually prefers
+Five females weighed
+Five males weighed
+Flickers that sleep in a hole on migration, on average
 Food
+Food and diving
+Food and hunting
+For North America, from two counts of its birds: the Christmas Bird Count and the Breeding Bird Survey.
 For all its scientific name, it is not as a rule a bird of the mountains.
 Forest along rivers that the Central Valley of California lost between 1850 and 1977
+Found again over 20 km away
+Found again under 5 km away
+Found dead or dying
 Found nesting on Grinell Land, at
+Four is the most common number.
 From a 1903 book, for the American form.
 From a 1903 book, for the form it calls the Arizona Acorn Woodpecker.
 From a 1903 book.
 From a 1903 book: the United States and Canada, each filled whole though the book says “Eastern”, and Arizona for one form of the bird. Bermuda is filled for a sentence of Wikipedia’s. Nothing south of the United States is filled, though the first line below runs the range down to Nicaragua: its sentence names that land as an end, and no land between.
 From a 1903 book: the United States and Canada, each filled whole, though the book names only parts of them. For sentences of Wikipedia’s: Mexico, for the winter, and Alaska.
 From an 1899 book.
+From bill to tail
+From hatching to fledging
+From its nest a young bird may settle as far as
 From the same book.
 Fruit
 Fun facts
+Germany’s averages are the lightest cited, and those of Canada’s Prince Edward Island the heaviest. In both places the males averaged more than the females.
 Greatest age known in the wild, at least
+Greece
 Grown birds, down by
 Habitat
+Habitat and food
+Habitat and territory
+Half its dives are no deeper than
 Hay cut 1.5 weeks later can raise survival by
+Head first down the trunk
 Heard more often than seen
+Heard, but hardly seen
+Heaviest weight reported
+Height above the sea of nests in Mexico, California and Nevada
+Height above the sea where it breeds in Tennessee
+Height it hunts from
+Height it regularly reaches, soaring
+Height of scrub and brambles in the places it prefers
+Height reached, Himalayan foothills
+Height reached, hottest tropics
+Height where people gliding have met it
+Heights above sea level. It lives from the sea up into the lower ranges of mountains.
+Her bill
+Her wings, spread
+Her “spoon”, across
+Hidden in the reeds
 Hiding in plain sight
+Highest in Europe
+Highest in Morocco
+His cruising height in display
+His wings, spread
+How deep it can go
+How deep it dives
+How far UK numbers fell, 1970s to 2007
+How far from the tree top they tend to be, at most
 How far it turns to the right
 How far most of them travel each way on migration
+How far one subspecies migrates
+How far past the bill its tongue can dart
+How fast it flies, on average
 How heavy
+How heavy Eudyptula penguins are, on average
+How heavy an adult is
+How heavy it is. The female is the heavier of the two.
+How heavy they are. She is noticeably the bigger bird.
 How heavy, a female
 How heavy, a male
+How heavy, full-grown
+How heavy, grown
 How heavy, on average
+How heavy, typically
+How heavy: females, by report
+How heavy: males
+How high a nest can be
+How high it breeds in Europe
+How high it hovers
+How high it is found in eastern Africa
+How high the nest hole is
+How high up it can reach
+How high up it lives
+How high up it lives in Bhutan
+How high up its nests tend to be
+How it hunts, and its call
+How it looks
 How long
+How long an adult can get
+How long an egg is
+How long it can get
 How long it can live
+How long it generally lives
+How long its beak is
+How long its prey can be
 How long, a female
+How long, a grown bird
 How long, a male
+How long, fully grown
+How long, nominate subspecies
 How long, on average
+How long, typically
+How much it can weigh
+How much of its winter food may be seeds
+How much of their food is fish, where they nest on the Amur
+How tall Eudyptula penguins grow
+How tall it stands
 How the map is made
+How this note is written down
+How wide its wings can reach
+Hungary and Russia in Asia are filled from a book of 1899; sentences of Wikipedia’s add the rest. Russia in Europe is filled whole, though the first line below names its south, and Serbia, named there too, is not filled.
+Hungary, late 1970s
+Hungary, late 2000s, an estimate
+Hunting on the wing
+In 2005 fewer than 10 penguins were left.
+In Asia and on the mainland of Europe the owl may live much higher up.
 In Vermont, 1966 to 2007: a fall of
+In a book of 1899:
+In a large flock, at one feeder
+In a tree
+In an 1873 book:
+In captivity one may, very rarely, reach
 In captivity, lived to
+In the 1899 book the female is the longer; it gives its lengths in inches.
 In the game
+Increase in Scotland, 1995 to 2015
+India is filled from a book of 1895, the other lands for sentences of Wikipedia’s; Kazakhstan and the three regions of Russia are filled whole, though those sentences say “much of” or “most of”. The lines below name much more land than the map fills, and in India the second line takes the bird only as far south as four states.
+Insects, same study
+It has been hard to estimate.
+It hits the water at
+It looks like a broken branch
+It mostly breeds in lowlands. The Everest record is of a bird on passage: migrating.
+It takes on bigger birds
+It tends to pick nests that sit higher than most of the others.
 Its DNA shared with the chicken, by one study
 Its bill
+Its bill, in an 1899 book
+Its call
 Its call and its song, in Wikipedia’s words
+Its call, in Wikipedia’s words
+Its commonest call, in Wikipedia’s words
+Its commonest calls, in Wikipedia’s words
+Its cry, in Wikipedia’s words
 Its decline in Great Britain, 1970 to 1998
+Its food for one day, weighed dry
 Its full length
+Its height
 Its hind claw
 Its length
 Its length in a 1903 book
+Its length, in a 1903 book
+Its length, in an 1899 book
+Its length, in another sentence
+Its length, in one sentence
+Its length, on average
+Its life span
 Its long decline since the 1960s
+Its longest prey: eels
+Its main call, in Wikipedia’s words
+Its main calls, in Wikipedia’s words
 Its many names
+Its migration route
+Its name and two other grackles
 Its names
 Its size
+Its smallest prey
+Its soft cooing
+Its song in the breeding season, in Wikipedia’s words
 Its song, in Wikipedia’s words
+Its sounds run, as Wikipedia quotes the Sunshine Coast Council, from a
 Its tail
+Its tail in the 1903 book
+Its two calls, in Wikipedia’s words
+Its usual height
+Its usual weight
 Its voice, in Wikipedia’s words
+Its weight
+Its weight, by Wikipedia
+Its weight, on average
+Its wing
+Its wing in the 1903 book
+Its wing, in an 1899 book
+Its wings in flight are heard from
+Its wings spread, in Wikidata
+Its wings spread, on average
 Its wings, spread
 Its wings, spread, in a 1903 book
+Its wings, spread: Wikidata’s figure
+Its wingspan
+Its “extent”, in a 1903 book
+Key habitat destroyed in China and the two Koreas
+Kinds of birds recorded as hosts
 Known in the wild by 1933: fewer than
+Known to live this high, locally higher
+Koryakan mountains and Penshina bay
+Large flies, of its food where it breeds
 Learn more about this bird
 Least Concern: the Red List’s name for a species that is not threatened, and not close to it.
+Length
+Length in a 1903 book
+Length in an 1899 book
+Length of a female, in the same book
+Length of a grown male (subspecies rustica)
+Length of a male, in an 1899 book
+Length of an adult
+Length of fish it may sometimes take
+Length of the fish it mainly eats
+Length, in Wikipedia
+Length, in a 1903 book
+Length, in a book of 1899
+Length, mid-sized to large birds
+Length, on average
+Life expectancy, as Wikipedia gives it
+Life in the wild, on average
+Lightest and heaviest adults reported; the heaviest likely in captivity
+Lightest to heaviest
+Lightest weight reported
+Likely fall in numbers since 1900, at least
 Lives
 Lives: the book says it is found there. Breeds: it nests and raises its young there. Winters: it spends the winter there. All year: it stays there the whole year.
+Lives: the sentence says it is found there. Breeds: it nests and raises its young there. Winters: it spends the winter there. All year: it stays there the whole year.
+Living beside people
 Longest life known in the wild
+Longest life of a wild bird
+Longest life on record, in captivity
+Longest on record
 Looked for, and not found:
+Lost each year, a survey suggests
+Magpies that swoop
+Male and female are of the nominate race.
+Male and female wear the same plumage; on average the male is slightly the heavier.
+Male, in Wikipedia’s article
+Male, length
+Male, on average
+Male, weight
+Males
+Males are known as cobs. No heavier flying bird than the Polish one has ever been verified, though some doubt it could still take off.
+Males in Germany, average
 Males of the control group that lost theirs
+Males on Prince Edward Island, average
 Males that lost their territory after their red patches were dyed black
+Males with a territory
+Males, in British studies
+Males, on average
+Male’s size, in a 1903 book
+Male’s streamers longer, Finland
+Male’s streamers longer, Spain
+Male’s wing extent, 1903 book
+Mammals, by a pellet study
+Mammals, of prey counted in nesting time
+Many of the birds never grow up: some die in severe winters, and road traffic kills others at night.
+Many robins die in their first year. One that gets past it can expect to live longer.
+Marked “birth weight” on Wikidata:
+Mature birds, 2025 estimate
+Mexico is filled from a 1903 book, five states of the United States for sentences of Wikipedia’s. Each state is filled whole, though the first line below has only southern California. Arizona and Texas, which lie between the filled states and Mexico, stay plain: no line here names either as a place of the bird.
+Mice and mammals as small, in its diet
+Millions of them, and hard to see from land
+Most die before this age
+Most of the map is filled from a book of 1899. Norway, Sweden, Russia, Alaska, Africa and South America are filled for sentences of Wikipedia’s; Russia and Alaska whole, though the sentence names only northern Russia and western Alaska. New Zealand, Tasmania and the Pacific islands, named in a line below, are not drawn.
+Most prey is light enough for even a male, the smaller sex, to carry a long way back to the nest.
+Most prey, at the most
+Named for its tumbling flight
 Named in the book, not drawn
+Names and look-alikes
 Names and types
 Near Threatened: the Red List’s name for a species that is not threatened now, but close to it.
 Nepal: it has bred
 Nesting
+Nests in 22 colonies in 1939, roughly
+Nests in 45 colonies, 2004 survey, roughly
+Nests in one colony
+Nests one female may visit in a season
+Nests parasitized, same study
+Nests with two eggs
+New Mexico: this far from water was not unusual
+New South Wales and South Australia are filled from a book of 1865; Australia and thirteen more countries, each whole, for one sentence of Wikipedia’s.
 New South Wales is filled from a book of 1865. Queensland and Victoria are filled for one sentence of Wikipedia’s, which has the range run from Queensland’s north to the middle of Victoria. Each state is filled whole, though the bird prefers the wetter parts in the east.
+New South Wales is filled from a book of 1865; Australia and the two main islands of New Zealand, each whole, for sentences of Wikipedia’s, though they say “most of Australia” and “eastern South Island”. Southern New Guinea, named below, is not drawn.
 No waterfowl in the world has a larger one.
-North America and Ontario are filled from a 1903 book. Two lands are marked for words of Wikipedia’s: Alaska, where the most pairs breed, and Mexico, “not here”, where the bird is counted as gone.
 North America is filled from a 1903 book on the birds of that continent; Europe and Asia for one word of Wikipedia’s, “Eurasia”. A land is filled whole, though the bird breeds in conifer forests.
+North America is filled from a 1903 book; the lands marked “Breeds” and “Winters” rest on two sentences of Wikipedia’s. British Columbia and South America are filled whole, though those sentences name only the far north of the one and the south of the other. Western Europe, where the second line below has a scarce migrant, is not drawn.
+North America is filled from a book of 1903. Canada is marked “Breeds”, and Mexico and the Caribbean “Winters”, for one sentence of Wikipedia’s; Canada is filled whole, though that sentence names only its south. The United States stays “Lives”: the first line below has the bird breed in its north and winter in its south. Western Europe, in the third line, is not drawn.
 North America’s heaviest bird
+North America’s largest native heron
+Northern Africa, Egypt and three groups of Atlantic islands are filled from a book of 1899; a sentence of Wikipedia’s adds Europe, Asia and Africa, each whole. Of Africa, a line below names North Africa and the north of the lands south of the Sahara.
 Northern Caucasus: a height where it has bred
+Not a duck
 Not here
+Not rarely it takes fish that weigh
 Not shown:
+Notes a second in its loudest call
 Now settled in and near St. Louis, North America
+Nowhere are the pairs packed closer than in Scandinavia, where no bird is commoner. Switzerland lies at the breeding range’s southern edge.
+Nowhere were the increases stronger than in Hungary.
+Of 108 ringed birds found again in the United Kingdom. Distances are from where each bird was first caught.
+Of all eggs: laid in another’s nest, in a study of 4 years
+Of its hunting attacks, only this many succeed
+Of that, his long tail feathers (subspecies rustica)
+Oldest ages on record
+On average 21 g.
+On average it is slightly the smaller of the two, though their sizes overlap.
+On average males are the heavier, but the two overlap a good deal.
+On average the males are slightly larger.
+On one square metre, in peak season
+On record: one acorn carried as far as
+On rocks: columns or big boulders
 On the game card, the nest is:
+On the ground
 On this page
+Once hatched, the young are out of the nest within
+One bird in Tibet was recorded at
 One dive in 2005, as a television programme told it
+One egg
+One kestrel on record lived
 One male in a 1909 book
 One map of the world serves every bird. A place is drawn when the book says the bird is there and its words hold the name of an area of a fixed set, or an older name of it. The whole area is then filled, also where the book means a part of it; the legend keeps the book’s own words. A word for the whole world fills the world. A limit (“south to …”), a direction, a river, or a place whose name is no area’s name is listed here and not drawn, even where it lies inside an area. The picture is cut to a frame of a fixed list: the one made for what is filled, or else the smallest that holds it. Two birds found in the same stretch of the world get the same frame.
+One map of the world serves every bird. On this page a place is drawn when a sentence of Wikipedia’s says the bird is there and names an area of a fixed set. The whole area is then filled, also where the sentence means a part of it; the legend keeps the sentence’s own words for the place. A direction, a river, a range of mountains, or a place whose name is no area’s name is not drawn, even where it lies inside an area. The picture is cut to a frame of a fixed list: the one made for what is filled, or else the smallest that holds it. Two birds found in the same stretch of the world get the same frame.
+One survey weighed five birds of each sex.
 One tracked bird, over a year
+One very large Polish cob
 One wing
+One wing, in that book
+Only when food is short.
+Out over the ocean it has no chance to stop, feed or drink.
+Pairs in England, as of 2019
+Pairs in Kazakhstan, estimated
+Pairs in one colony
 Pairs, calls and courage
+Part over open ocean
+Per km² in Scandinavia
+Per km² in Switzerland
+Per km² in central Siberia, at the peak
+Pheasants, share of prey
 Picture:
+Plunges can start from
+Prey she can tackle, or more
 Protected in 1940. “Today” and “current” are the source’s own words; neither sentence names a year for the 5,000.
+Pure notes in a usual dawn song
 Range
+Range it could lose if it gets 3 °C warmer
 Read for it, and not found
 Read for it, and not shown
 Read from Wikidata alone, not from the Red List itself.
 Read it in this revision
+Recorded in China, above sea level
+Recorded on Mount Everest
 Red List status
 Red shoulders and a screaming call
+Reptiles, of prey counted in nesting time
+Rise in numbers over 40 years
+Ruffs in the world, at least
+Running to take off, it reaches around 48 km/h.
+Russia, Poland and Germany are filled from a book of 1899, the lands marked “Wikipedia” from sentences of the article, each whole. The Alps of Austria and Italy, named below, are not drawn. Neither is Scotland, where the bird died out and was brought back.
+Satellite males
+Scales and a cotton top
+Scotland’s Tay mouth, possibly over
 See the item on Wikidata
 See the page in the scan
 See the pages in the scan:
+Seeds in its diet on temperate farmland, by several studies
+Seeds stored overnight, as a share of body weight
+Serbia
+Share of her food that comes from him, around laying
+Share of its food that is invertebrates
+Share of its weight it may eat as sunflower seeds in a particularly severe winter
+Share of the food he collects that goes to her
+Shares of its diet. Pellets are what the birds cannot digest and bring up again.
+Sheffield’s breeding Great Tits, a rough estimate
+Sitting on the egg
+Sitting on the eggs
+Sitting on the eggs may last
 Size and look
+Small males without breeding finery
 Smallest females, down to
+Soaring on broad wings
+Some years many may go south, some years hardly any
+Song and calls
+Song types a skilled singer has
+Song types of one bird, on average
 Sources
+Speed in flight
+Speed on hitting the water
+Squid in the diet
+Stand still, then strike
+Standing, its height
+Stored in the crop, a part of its gullet, as extra food for cold days.
+Subspecies melodia, on average
+Subspecies now accepted
+Subspecies recognised in 1994, in eight groups
+Survival rate before
 Switzerland: the highest it gets
 Tamed, by a 2020 study of 863 chickens
 Tamed, by molecular evidence
+Texas, New Mexico and Arizona are filled from a book of 1903; Colorado, Kansas, Oklahoma and Mexico for a sentence of Wikipedia’s. Each is filled whole, though the first line below names only parts of the states, and in Mexico the range ends at the states the smaller line names. The places where people released the bird are not drawn.
+Thailand is filled from a 1909 book, which says “Siam”; Malaysia, Singapore and Indonesia for one sentence of Wikipedia’s on the native range. Each is filled whole, though that sentence names only Peninsular Malaysia and, of Indonesia, the islands Sumatra and Java. The Philippines are not filled: the book names Luzon, for which the map has no area, and Wikipedia says only that the bird may be native there. Nothing is filled for Tenasserim, or for the birds that people set free: Laos, Hawaii and the Seychelles, for example, stay plain.
+The 1873 book gives a “total length”; Wikipedia’s figure is how tall the birds grow.
+The 1899 book’s length lies a little above the span that Wikipedia gives.
+The 1903 book calls the bird’s size “very variable”. Before its male’s first number it prints no word such as “length”; the second number it calls “extent”.
+The 1903 book’s length is greater than Wikipedia’s, and its “extent” a little less than Wikipedia’s wingspan. “Extent” is the book’s word; this page reads it as the spread of the wings.
+The 1903 book’s length lies inside the span that Wikipedia’s article gives; its “extent” is larger than the article’s widest wingspan. “Extent” is the book’s word; this page reads it as the spread of the wings.
+The 1903 book’s two figures are of males, and both reach higher than Wikipedia’s. “Extent” is the book’s word; this page takes it to be the spread of the wings.
+The 1903 book’s two measures are of grown males. Its length lies inside the span Wikipedia gives, and Wikipedia’s 38 cm for the wings lies inside the book’s span.
+The 1909 book, one wing of five males:
+The Australian mainland is filled from a book of 1873, Tasmania and New Zealand for sentences of Wikipedia’s. The whole mainland is filled, though a line below has the bird only across the south of Australia. Chile and Namibia, where a line below tells of sightings, are not filled.
 The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. For a sentence of Wikipedia’s the map adds four winter lands, the Netherlands, Germany, Poland and Ukraine, each filled whole. North America and Greenland, which the lines below name, are not drawn.
+The French partridge
+The Khabarovsk region
+The Kimberley is in Western Australia.
 The Philippines are filled from a 1909 book of Philippine birds. Fourteen more countries are filled for one sentence of Wikipedia’s, which names the lands of the native range; each is filled whole. Southern China, which it names too, is not drawn; nor are the lands where people have released the bird.
+The Tay site is the United Kingdom’s largest; the bird first settled there early in the 1990s.
+The United States (without Alaska and Hawaii) and Canada are each filled whole, though the 1903 book they are filled from says only “Eastern U. S. and Canada”. Mexico is a winter land that a sentence of Wikipedia’s adds. Norway and Great Britain, where the last line below has a few strays, are not filled.
 The United States and Mexico are filled from a 1903 book; Central America is filled as a winter land for a sentence of Wikipedia’s. Each land is filled whole. Canada’s southern plains, where the first line below says it breeds too, are not drawn.
 The United States and Mexico are filled from a book of 1903; Central America and Colombia from a sentence of Wikipedia’s. A land is filled whole, also where only parts of it are meant.
 The United States are filled from a 1903 book, Canada for a word of Wikipedia’s. Both are filled whole, though the first line below places the bird in the mountain country of their west.
+The United States without Alaska and Hawaii, and Mexico, are filled from a book of 1903, each whole. Three provinces of Canada are filled for a sentence of Wikipedia’s. By Wikipedia’s article, in a line below, the bird belongs to the west of the United States and the north of Mexico; the map fills more land than that.
+The Waikato is filled from a book of 1873, the South Island for a sentence of Wikipedia’s. The first line below has the bird all through the North Island too, and on the Auckland Islands: the map fills the North Island only in the Waikato, and does not draw the Auckland Islands.
 The acorn store
+The adults’ calls: like a peregrine’s, but higher-pitched
+The age one robin on record reached
+The average life may be about
 The averages reported differ, possibly with the season, the food and the age of the birds; so each is a span.
+The bee hunter
+The biggest bird of prey in Australia
+The biggest coveys reported
+The biggest wild cocks reach
 The bill
 The bill, along its curve
+The bill’s length
 The bird
 The bird in flight stands for “pigeons and doves”.
+The bird that sews its nest
+The birds nest in colonies, not each pair by itself.
+The bird’s length
+The bird’s own length
+The black head that is brown
+The blue feet
+The book measured each bill along its ridge. Its male’s bill, 10.8 cm, is shorter than 13 cm, where the span of the bill’s length begins.
 The book’s heading
+The book’s length is of a European bird, measured to the end of the tail.
 The book’s words
+The borrowed nest
+The buried acorns
 The card, its numbers, its power, its bonus cards and the rulings stand here, as on the live page.
+The chick’s swim south
+The cock’s display
+The colony in 2001
+The common tern’s look-alike
+The crest
+The crest and the dance
+The cross-bearing eagle
 The crossed bill
+The crowded ledges
+The cuckoo’s host
+The cygnets grow fast, for the nests are in cold regions: a whistling swan’s are fledged twice as quickly as a mute swan’s.
+The deepest dive on record
 The dive
+The drop a chick glides down
+The drumming dive
+The egg, as a share of the female’s weight
+The eggs are sat on
+The enormous egg
+The entrance hole, across
+The falcon of the dry West
+The female is the lighter of the two, but the two spans overlap.
+The female keeps the chicks warm
+The female sits on the eggs. Both parents feed the young and look after them.
+The females are the heavier birds.
+The fills are a 1903 book’s, but for Canada and Alaska, which a sentence of Wikipedia’s gives as breeding lands. The rest of the United States is drawn as a winter land only, though the first line below has the bird breeding in its western mountains and its north too.
+The fills are a 1903 book’s, but for Canada, Alaska and the Northeast of the United States as breeding lands and Mexico as a winter land, which two sentences of Wikipedia’s add. The west of the United States, where the first line below also has the bird breeding, is not marked as a breeding land.
+The fills are a book’s of 1899; a sentence of Wikipedia’s adds Spain and, as one area, eastern Asia. Spain and Scotland are filled whole, where the first line below names northern Spain and the south-east of Scotland, and eastern Asia whole, where that line takes the bird only from the Altai Mountains to northern Japan and the north and west of China. Western Russia, named there, is not drawn.
+The fills are from a book of 1895, but for Armenia, which a sentence of Wikipedia’s adds. The mountains and other places named in the first line below are not drawn as places of their own.
+The fills are from a book of 1895; a sentence of Wikipedia’s adds Madeira and the Canary Islands. Northern Asia, which the book names, is not drawn. Nor is east Africa, which the last line below names.
+The fills are from a book of 1899, but for Africa, which a sentence of Wikipedia’s adds as the winter land. Europe and Africa are filled whole; the first line below speaks of temperate and northern Europe, the second of Africa south of the Sahara.
+The fills are from a book of 1899, but for Algeria, which a sentence of Wikipedia’s adds; another leaves Iceland plain, where the bird is a vagrant. Western Siberia, the Caucasus and Iran, named in the first line below, are not drawn.
+The fills are from a book of 1899, but for England, Wales and Iceland, which sentences of Wikipedia’s add. The book’s “rest of Europe” is not drawn, so the map shows less of Europe than the first line below, by which the bird breeds over much of it. Greenland, Newfoundland, northern Africa and the north-east of North America, named in the lines below, are not drawn either.
+The fills are from a book of 1899, but for Germany and the Low Countries, which a sentence of Wikipedia’s adds as winter lands. Scandinavia, Korea, the seas and the lands of stray birds that the lines below name are not drawn. India is filled whole, though a line below says that only a small number get as far as its north.
+The fills are from a book of 1899, but for Northern Africa, India, Iran, Iraq, Israel and Syria: each is filled whole for a sentence of Wikipedia’s. Nepal and north-western China, named in the first line below, are not drawn, nor are the lands where people released the bird.
+The fills are from a book of 1899, but for Northern Africa, which a sentence of Wikipedia’s adds. Europe and Asia are each filled whole; the book’s line below names where the range ends in Asia: Kamchatka, China and Japan.
+The fills are from a book of 1899, but for South Sudan and Eritrea, which a sentence of Wikipedia’s adds as winter lands. Europe is filled whole, where the first line below says much of it. Not drawn are that line’s north-western Africa and western Asia, nor the winter birds of Great Britain and Ireland in the last line.
+The fills are from a book of 1899, but for Spain, France, Denmark, Sweden and Finland, which sentences of Wikipedia’s add. Of the British Isles only England is filled; the Manchurian region, where the first line below ends the range, is not drawn.
+The fills are from a book of 1899, but for Western Asia, Northern Africa and Southern Africa, which a sentence of Wikipedia’s adds. Central Europe and tropical Africa, named in the lines below, are not marked as such.
+The fills are from a book of 1899, but for those marked “Wikipedia”: Southern Europe and Northern Africa as winter lands, Western Europe for the whole year, and Greenland, filled whole though the first line below names its south-east. Of south-western Asia only the book’s Turkey is drawn. No area is filled for the Caucasus Mountains.
+The fills are from a book of 1899, except Senegal and Madagascar, which a sentence of Wikipedia’s adds. The lines below reach much farther than the map: in Europe only the Netherlands, France, Spain and Portugal are filled, and in Asia nothing. France and the Netherlands are filled as whole countries, not as their main parts alone: any land overseas that the map counts to them is coloured with them, though the book names only Holland and parts of France. A fun fact below has French Guiana only among stray records.
+The fills are from a book of 1899, except the Americas, the United Kingdom, Sweden and Denmark, which sentences of Wikipedia’s add. The first line below names Africa, Asia and southern Europe; of those the map draws only the lands that the book names.
+The fills are from a book of 1899. Sweden, Finland and Norway (its main part alone) are added as breeding lands for a sentence of Wikipedia’s. Great Britain, named in the first line below, has no fill of its own; New Guinea and Australia, named in the second, are not drawn. France and the Netherlands are filled as whole countries, not as their main parts alone: any land overseas that the map counts to them is coloured with them, though the book names only the north of France and Holland.
+The fills are from a book of 1899: Europe, filled whole though the book sets it limits in the north and the east, and inside it England, Wales, Scotland, Ireland and Northern Ireland. North-west Africa and the parts of Asia that a line below names are not filled.
+The fills are from a book of 1899; a sentence of Wikipedia’s adds Africa, whole. North America’s east coast, which the first line below has the bird reach now and then, is not drawn.
+The fills are from a book of 1899; a sentence of Wikipedia’s adds Northern Africa, filled whole. The lands where people released the bird, named in the second line below, are not filled, and much of the first line’s Eurasia is not drawn.
+The fills are from a book of 1899; sentences of Wikipedia’s add Central Asia, Asian Russia, Mongolia and China, and leave Iceland plain. China is filled whole, though the first line below takes the range east only as far as the Amur River. More of Northern Africa is filled than that line names; the north of Scandinavia stays filled, and most of the Middle East is not drawn.
+The fills are from a book of 1899; sentences of Wikipedia’s add Norway and Northern America. That area is filled whole, though the first line below gives only the north of North America; of Europe, only the lands in the legend are drawn.
+The fills are from a book of 1903, but for British Columbia, Washington and Oregon, which a sentence of Wikipedia’s adds. Utah and Texas, named in the last line below for separate groups of the bird, are not filled. In Mexico that line names only four states; the map fills the whole country.
+The fills are from a book of 1903, but for British Columbia, which a sentence of Wikipedia’s adds. The first line below has the bird breeding across North America; of Canada the map fills British Columbia alone. The Caribbean is filled as a winter land for the book’s words; that line does not name it.
+The fills are from a book of 1903, but for Mexico and Ontario, which a sentence of Wikipedia’s adds; the book has the bird in Ontario casually. The United States is filled whole, though the book speaks of its east and the first line below of the east of North America. In the South, drawn as “Winters”, the birds of the south-eastern coasts stay all year, as the second line says.
+The fills are from a book of 1903, but for Mexico and the Caribbean, marked “All year” for two sentences of Wikipedia’s. No state is marked for the Pacific and south-western United States, where the first line below has the bird all year; the north of South America, in the second line, is not drawn.
+The fills are from a book of 1903, but for Mexico, which a sentence of Wikipedia’s adds. Wikipedia’s article, in the line on breeding below, gives the bird less land than the map fills: of Canada only the south, of Florida only the north.
+The fills are from a book of 1903, but for two sentences of Wikipedia’s: they mark Florida, Louisiana and Texas, and the seven lands of Central America from Belize to Panama, as winter lands. The far north that the first line below leaves out of the range is filled all the same. Texas is all “Winters”, though that line has the bird breed in its north; California stays “Breeds”, though the second line has it winter in the south of that state.
+The finch of streets and gardens
+The first bar is a fall that has happened. The second is a loss that could come.
+The first row is Wikipedia’s average. The one below is Wikidata’s, marked there as an adult weight.
 The first row is Wikipedia’s range. The two below are Wikidata’s weights of a grown male and a grown female.
+The fishing bird
 The flight south, at its longest
+The flute-player
+The four words are an 1873 book’s. Its “honey” is the honey of bush-flowers. A beetle stands for “insects”.
 The game card
+The gardener’s friend
+The great winter flocks
+The heavyweight eagle
+The height it prefers for breeding
+The heights at which each of the three can be found. The Mexican one lives rather higher than the other two.
 The highest reliably measured, other sources say
+The horn on its bill
+The hover
+The hovering mouse-hunter
 The item
+The kingfisher that seldom fishes
 The largest male known
 The largest males
+The least its numbers fell in the 20 years before 2015, an estimate
 The length and the wing are a 1903 book’s, for the American form; the spread of the wings is Wikidata’s.
+The length and the wing are an 1899 book’s; the spread of the wings is Wikidata’s.
+The length in the book of 1899 is slightly more than the longest that Wikipedia gives.
 The length is Wikipedia’s average; the wings are a 1903 book’s measure.
+The length is Wikipedia’s figure, the spread of the wings Wikidata’s.
 The licence
+The long bill
+The long journey
+The long migration
 The long tail feathers
 The long way south
+The longest owl
 The longest, in Wikipedia’s article
+The look-alike
+The lower Amur
+The male’s length
+The male’s mating song, in Wikipedia’s words
+The male’s shining head
 The male’s voice, in Wikipedia’s words
+The male’s weight
 The map fills Canada, the main part of the United States and Mexico, each whole, for a 1903 book’s “Eastern N. Am.” and “S. into Mexico”: more land than the book’s words cover. The first line below names less land than the map fills: the east of North America, California’s coast and a part of Mexico.
+The map fills the South of the United States, for one sentence of Wikipedia’s that names the Southeastern United States. The first line below places the bird over much of North America; no other land is filled for that.
+The map is filled for Wikipedia’s sentences alone. In Asia the first line below takes the range only as far as China and the Himalayas. New Zealand, where the bird was brought in, is not filled; the United Kingdom lies inside the fill of Europe.
 The map is filled from a 1903 book. For its “Chiefly eastern U. S. and Canada” the map fills Canada and the main part of the United States, which is more land than the book means. For the book’s winter lands it fills the West Indies, Central America and South America. A line below says where in South America it mainly winters.
+The map is filled from a book of 1865 and from a sentence of Wikipedia’s. Every land is filled whole: the parts of Queensland, of the Northern Territory and of the Nullarbor Plain that the first line below takes out are not left plain.
+The map is filled from a book of 1865 and from two sentences of Wikipedia’s. Indonesia is filled whole, though the sentence names only its east. Lord Howe Island, the Kermadec Islands and the Solomon Islands, which the lines below name, are not drawn as places of their own.
+The map is filled from a book of 1865. A line below tells of occasional visits to northern Tasmania, which is not filled.
+The map is filled from a book of 1865. Southern New Guinea, named in the first line below, is not drawn.
+The map is filled from a book of 1873 and shows the two provinces it names, Canterbury and Otago. The Tasman Mountains, the Victoria Range and the Southern Alps, named in the second line below, are not drawn.
+The map is filled from a book of 1873, and the whole North Island is coloured. The lines below speak of separate populations and name the places where the bird is found; the map does not show those places one by one, nor the islands nearby.
+The map is filled from a book of 1873: the North Island and the South Island, each whole. A line below says the bird occurs only rarely north of Te Aroha; the map does not show that.
 The map is filled from a book of 1895 and shows Sri Lanka alone. The Western Ghats of India, named in the line below, are not drawn.
+The map is filled from a book of 1895. The book has no word for breeding in Europe or Central Asia, so they are marked “Lives”. Its “Northern Asia” is not drawn, and the north of Asia stays plain. North America, Australia and Brazil, which the last line below names, are not filled.
+The map is filled from a book of 1899; Australia and New Zealand are added for a sentence of Wikipedia’s. North America’s Atlantic coast, named in a line below, is not drawn, and no land of Africa is filled.
+The map is filled from a book of 1899; Portugal and Wales are added for sentences of Wikipedia’s, Wales filled whole though its sentence speaks of flat areas. Italy’s main part is filled whole, where the book and the first line below say only the north-west. Sutherland, Gran Canaria and Elba, named in the lines below, are not drawn.
 The map is filled from a book of 1903 that calls the bird cosmopolitan. New Zealand is left plain for a sentence of Wikipedia’s; the other lands the first line below names as missing are not taken out.
+The map is filled from a book of 1903, and fills California whole. The first line below names a smaller home inside that state: its Central Valley, with the foothills and mountains beside it.
+The map is filled from a book of 1903, but for Canada, marked “Breeds” for a sentence of Wikipedia’s. The United States stays “Lives”, though the lines below tell more of its north, its south and its Pacific coast. South America is filled whole; a line below names only its north. The Chukchi Peninsula is not drawn.
 The map is filled from a book of 1903: Mexico, Canada and the main part of the United States as its home, and the Dakotas and Montana as breeding grounds. The first line below is more exact about the three lands: which parts are for breeding and which for the winter.
+The map is filled from a book of 1903: the main part of the United States, Canada and Mexico, each whole. That is more land than the book’s words cover, and more than the first line below, which has only the middle and the west of North America.
+The map is filled from an 1873 book and from two sentences of Wikipedia’s. New Zealand is filled whole, though the lines below give the South Island few birds. Of Indonesia only its part of New Guinea is filled; Melanesia and Polynesia are not filled as wholes. The Moluccas, the Marquesas, the Tuamotus and Oeno are not drawn.
 The map is filled from an 1873 book and its newer edition of 1888. Otago is marked as a breeding land for a sentence of Wikipedia’s, which the line below rests on too.
+The map is filled from one sentence of Wikipedia’s, and fills the whole South of the United States, though the first line below places the bird along the coasts. That line also names the Mid-Atlantic states: no fill is made for those words.
+The map is filled only for a sentence of Wikipedia’s. Novaya Zemlya and Franz Josef Land, named in the first line below, are not drawn; neither are Nova Scotia and Great Britain, named in the second.
+The map is filled only for one sentence of Wikipedia’s, each land whole. In North America it fills the two ends of the stretch that the first line below gives, California and Alaska; no land between them is named, so none is drawn. The Korean Peninsula is not drawn, and of Japan only Hokkaidō and Honshū are. The 1903 book’s words name a sea and the ends of a range; none of them is drawn.
+The map is filled only for two sentences of Wikipedia’s, each land whole, and shows far less than the range in the first line below: that line names two oceans, and an ocean is no land of the map. Both lands are marked “Lives” and no more, though the fourth line has UK birds generally staying near their breeding colonies all year. The lands that northern birds travel south to, in the third line, are not drawn: the sentence speaks of open water near them. Nothing is drawn for the 1903 book’s words.
+The map is filled only for two sentences of Wikipedia’s, which speak of the colonies; each land is filled whole. England and Northern Ireland stay plain. No winter land is drawn: the line on its travels after breeding names seas and coasts. What the 1903 book names is not drawn either.
+The map is the 1899 book’s; sentences of Wikipedia’s add the United Kingdom, Ireland, Mongolia and China. Europe beyond the lands named one by one is shown only as a winter land. North America, southern Africa and Australasia, named below, are not drawn.
+The map shows the Galápagos Islands alone, filled for a sentence of Wikipedia’s: about half the pairs nest there. The first line below names more, and none of it is drawn: the Gulf of California, which is no land of the map; the west coasts of Central America and of South America, two wide regions that are not filled whole for a coast; and Peru, an end of the range that would stand apart on the map. Nothing is filled for the 1903 book’s words.
+The mock nightingale
+The most in one clutch
 The most northerly passerine on record
+The moustache
+The murmuration
+The native population, young included
+The nest hole, deep
 The nest, across
-The north of the map is filled from a book of 1903: Canada and the United States with Alaska, each whole, though the bird breeds in the west. Argentina and Uruguay are filled for a sentence of Wikipedia’s; southern Brazil, which that sentence also names, is not drawn.
+The nest’s height
+The nest’s width
+The north of the map is filled from a book of 1903: Canada and the United States with Alaska, each whole, though the bird breeds in the west. Argentina, Uruguay and Brazil are filled for a sentence of Wikipedia’s; Brazil is filled whole, though that sentence names only its south.
+The oldest bird recorded
+The oldest tundra swan on record
+The owl of Athena
+The plumes
+The plunge dive
+The plunge takes it down
+The prey size it prefers
+The problem solver
 The red shoulders
+The rise is what headstarting was expected to bring.
+The ruff
 The same Spanish study: wooden boxes that were used
 The same bird, in a single day, up to
+The same male, over land
+The same rise, by the decade
+The saw bill
 The scan
+The secretive sparrow
 The sentence is not copied here. Wikipedia’s text is under CC BY-SA 4.0.
+The shell trick
+The shine
+The sky-blue wing
+The smallest bird found only in New Zealand
+The smallest penguin
+The smallest prey weighs under 1 g. The article also names carps 30 cm long.
+The song flight
 The song from the sky
+The sources do not agree: the book and Wikidata each give more than Wikipedia.
+The species’ average life
+The spoon of a grown female, in a 1903 book:
 The status is read from Wikidata alone; this site has not read the Red List itself.
+The stone-turner
+The surprise attack
+The survey is the Breeding Bird Survey of North America; its years here are 1968 to 2015.
+The swan called mute
+The swan of the tundra
+The three lower bars are one grown female’s, from a 1903 book.
+The two lower rows are Wikidata’s figures. Both lie inside the span that Wikipedia gives.
+The two measures of the 1903 book lie inside the spans that Wikipedia gives.
+The two rows of 1903 are a book’s measures of a grown male.
+The two sources do not agree: the 1903 book’s males are wider across the wings than Wikipedia’s widest bird.
+The typical clutch.
+The weight at birth is Wikidata’s; the other is Wikipedia’s.
+The weight of that bird
+The weights of male and female are Wikipedia’s; the male is the larger bird. The weight at birth is Wikidata’s.
 The white eyebrow
+The white spot on its nape
+The wing of Bewick’s Swan, 1899 book
+The wing, in the 1903 book
+The wings of one female, Tasmania, 1931
 The wings, spread
+The winnowing display
+The winter land, the South of the United States, is from a book of 1903. The breeding lands are from one sentence of Wikipedia’s, each filled whole. The west of the United States, where that sentence also has the bird breeding, is not filled; nor is the Midwest, nor the north of Mexico, named in a line below.
 The words of a book of 1853–55.
 The words under the pictures are Wikipedia’s. A rat stands for “rodents”, a frog for “amphibians”, a beetle for “large insects”.
-The words under the pictures are Wikipedia’s. A sprouting seed stands for “seeds”, a scarab beetle for “beetles”.
+The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.
 The words under the pictures are a 1903 book’s. A rat stands for “small mammals”, a snake for “reptiles”.
 The words under the pictures are an 1865 book’s. A flying beetle stands for “insects”, a heaped bowl for “occasionally fruits and berries”.
-The words under the pictures are an 1899 book’s. A beetle stands for “insects”, a sprouting seed for “seeds”.
-The words under the pictures are an 1899 book’s. A sprouting seed stands for “seeds”, a beetle for “insects”.
+The words under the pictures are an 1899 book’s. A beetle stands for “insects”.
+The world total, Asia’s breeders added
+The yellow bill
+The yellow head
+The young can fly within
+The young fledge at
+The young stay in the nest
+The “cracked ice” drake
 Their age when the young go from the nest
 Their age when they stop depending on the parents
+Then it swims down, on average
+These in its food, a Spanish study
+They fledge fairly quickly, probably because the nests are so open to danger.
 This frame:
+This is the average.
 This revision
 Three figures that do not agree. Wikipedia gives all three, and so does this page.
-Three stalks of a cereal stand for “grains”, a beetle for “insects”.
+Three kinds of male
+Time on the eggs, in a book of 1899
+Together these birds weighed from 157 to 555 g.
+Total length in an 1873 book
+Tunes one bird may know
+Two eggs also make a full brood, one that can be sat on properly.
+Two is the average.
 Two sources side by side: Wikipedia’s article and a 1903 book.
+Two sources side by side: Wikipedia’s article and a 1903 book. In the book the tail is longer than the wing.
+Typically the female is the heavier.
+United Kingdom: usually found below
+Until the young can fly
+Voice and display
+Voice and hearing
 Voice and ways
 Vulnerable: the Red List’s name for a species at high risk of dying out in the wild.
+Walkers: distance from the nest
 Weeks in the nest
+Weeks the eggs are sat on
+Weeks the young spend in the nest
 Weight
+Weight in the Indian race, on average
+Weight of a female
+Weight of a female, full-grown
+Weight of a grown female
+Weight of a grown male
+Weight of a male
+Weight of an adult
+Weight, on average
+Weights reported
+West Germany, 1960s–’70s: nests with young
+West Germany, pre-1950s: nests with young
+What James Cook thought of its singing voice:
 What a 2021 study found where American bison had been brought back across the United States.
+What an adult can weigh
+What an egg weighs
+What changes of posture can raise it to
 What it can weigh
 What it is known for
+What one researcher’s analysis of a penguin diet found.
 What some sources say it can pass in a dive
+What that could mean over 47 years
 What the game card prints is named as the card’s; it is the game’s, not a statement about the bird.
 What the words mean
 What was measured:
@@ -300,34 +1169,85 @@ Where Wikipedia says it
 Where a source gives two figures, the fainter end of a bar or a line shows the larger.
 Where chickens come from
 Where it lives
+While the eggs are being sat on, the female is fed by the male.
+Whistling swan young fledge after
+Whistling swans, estimated around 1990
+Width of a nest
 Wikidata has:
+Wikidata’s figure for an adult.
+Wikidata’s figure, for an adult.
+Wikidata’s figure, marked there as an adult’s weight.
 Wikidata’s figure.
+Wikidata’s figure; that is 18 cm.
+Wikidata’s figure; that is 26 cm.
+Wikidata’s figure; that is 27 cm.
+Wikidata’s figure; that is 87 cm.
+Wikidata’s male is a little above the span that Wikipedia gives.
 Wikidata’s statement
+Wikidata’s weights of a grown male and a grown female.
 Wikipedia
+Wikipedia’s article adds that the wingspan can be more than 152 cm.
+Wikipedia’s article beside a 1903 book. Each of the book’s two figures stands just above the top of Wikipedia’s span.
+Wikipedia’s article gives two lengths, which do not agree.
 Wikipedia’s article:
+Wikipedia’s length lies inside the span of the 1903 book. The book’s “extent” is a larger figure than Wikipedia’s wingspan.
 Wikipedia’s words.
 Wild in North America by 2010
+Wing
 Wings spread
+Wings spread, a 1903 book’s “extent”
 Wings spread, a typical adult
 Wings spread, approximately
+Wings spread, females on average
+Wings spread, grown birds
+Wings spread, in the 1903 book
+Wings spread, on Wikidata
+Wings spread, on average
+Wings spread, the largest, by report
+Wings spread, the smallest
+Wings spread, the smallest birds
+Wings spread, typically
+Wings spread, up to
+Wings spread, usually
+Wings, tip to tip
+Wingspan
+Wingspan of an adult
+Wingspan, in Wikipedia
+Wingspan, mid-sized to large birds
+Winter: usually no farther from water than
 Winters
-Words in a box marked “Wikipedia · CC BY-SA 4.0” are Wikipedia’s own and stay under that licence; so do the few words of Wikipedia’s quoted behind an “i”, in the map’s legend or under a food picture. Words in quotation marks are an old book’s own, unless the page marks them as Wikipedia’s; the books are in the public domain. Every other line is this site’s own wording of a fact. Wikipedia’s sentences are not copied here: an “i” names the place in the article and links to it.
-Words in quotation marks are an old book’s own, unless the page marks them as Wikipedia’s; the books are in the public domain. Every other line of this page is this site’s own wording of a fact. Wikipedia’s sentences are not copied here: an “i” names the place in the article and links to it. The few words of Wikipedia’s quoted behind an “i”, in the map’s legend or under a food picture are Wikipedia’s own, under CC BY-SA 4.0.
+Words in a box marked “Wikipedia · CC BY-SA 4.0” are Wikipedia’s own and stay under that licence; so do the few words of Wikipedia’s quoted behind an “i”, in the map’s legend, under a food picture or as a figure. Every other line is this site’s own wording of a fact. Wikipedia’s sentences are not copied here: an “i” names the place in the article and links to it.
+Words in a box marked “Wikipedia · CC BY-SA 4.0” are Wikipedia’s own and stay under that licence; so do the few words of Wikipedia’s quoted behind an “i”, in the map’s legend, under a food picture or as a figure. Words in quotation marks are an old book’s own, unless the page marks them as Wikipedia’s; the books are in the public domain. Every other line is this site’s own wording of a fact. Wikipedia’s sentences are not copied here: an “i” names the place in the article and links to it.
+Words in quotation marks are an old book’s own, unless the page marks them as Wikipedia’s; the books are in the public domain. The few words of Wikipedia’s quoted behind an “i”, in the map’s legend, under a food picture or as a figure are Wikipedia’s own, under CC BY-SA 4.0. Every other line of this page is this site’s own wording of a fact. Wikipedia’s sentences are not copied here: an “i” names the place in the article and links to it.
+Worker bees eaten, where it lives
+World estimate, 2019
+World total, an estimate
 Yearly fall over most of the range where it breeds, 1966 to 2015: more than
 Years before today. The two datings do not agree; Wikipedia gives both, and so does this page.
 Young birds, down by
+Young can fly within
 birds
 cm
 days
 eBird
+eggs
 g
 i
 kg
+km
 km/h
 m
+mm
+nests
+notes
 on the map:
+pairs
 per cent
 this revision
+types
 weeks
 years
 ×
+“Extent” in the 1903 book
+“Extent” is the book’s word; this page takes it to be the spread of the wings.
+… and even from

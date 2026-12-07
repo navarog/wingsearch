@@ -1,0 +1,424 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Xenicus gilviventris",
+ "common": "New Zealand Rock Wren",
+ "card": {
+  "id": 532,
+  "common": "New Zealand Rock Wren",
+  "set": "promoNZ",
+  "points": 6.0,
+  "wingspan_cm": 15,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "The curious bobbing behavior of these endangered birds remains an adorable mystery",
+  "power": "Draw 1 new bonus card. Up to 2 times, you may discard 1 bonus card to draw 1 new bonus card.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 151,
+   "page": "117",
+   "lines": [
+    [
+     151,
+     1
+    ],
+    [
+     151,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "117",
+     "text_layer": "XENICUS GILVIVENTRIS. (ROCK-WREN.)",
+     "text": "XENICUS GILVIVENTRIS. (ROCK-WREN.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Xenicus gilviventris, “Rock-Wren”",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n150/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 151,
+   "page": "117",
+   "lines": [
+    [
+     151,
+     20
+    ],
+    [
+     151,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "117",
+     "text_layer": "Total length 3°75 inches; wing, from flexure, 2:1; tail*75 (nearly two thirds of it being concealed by the coverts); bill, along the ridge °4, along the edge of lower mandible ‘6; tarsus 1; middle toe and claw ‘9; hind toe and claw -9.",
+     "text": "Total length 3·75 inches; wing, from flexure, 2·1; tail ·75 (nearly two thirds of it being concealed by the coverts); bill, along the ridge ·4, along the edge of lower mandible ·6; tarsus 1; middle toe and claw ·9; hind toe and claw ·9.",
+     "differences": [
+      {
+       "text_layer": "3°75",
+       "scan": "3·75"
+      },
+      {
+       "text_layer": "2:1",
+       "scan": "2·1"
+      },
+      {
+       "text_layer": "tail*75",
+       "scan": "tail ·75"
+      },
+      {
+       "text_layer": "ridge °4",
+       "scan": "ridge ·4"
+      },
+      {
+       "text_layer": "mandible ‘6",
+       "scan": "mandible ·6"
+      },
+      {
+       "text_layer": "middle toe and claw ‘9",
+       "scan": "middle toe and claw ·9"
+      },
+      {
+       "text_layer": "hind toe and claw -9",
+       "scan": "hind toe and claw ·9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n150/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 151,
+   "page": "117",
+   "lines": [
+    [
+     151,
+     33
+    ],
+    [
+     151,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "117",
+     "text_layer": "My first specimens of this bird were received from Dr. Haast, F.R.S., who discovered it in the Southern Alps, during a topographical survey of the Canterbury Province.",
+     "text": "My first specimens of this bird were received from Dr. Haast, F.R.S., who discovered it in the Southern Alps, during a topographical survey of the Canterbury Province.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n150/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 151,
+   "page": "117",
+   "lines": [
+    [
+     151,
+     34
+    ],
+    [
+     152,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "117",
+     "text_layer": "In a notice which I communicated to ‘The Ibis’ (/. ¢.), I described the species as new, and named it Xenicus haasti,",
+     "text": "In a notice which I communicated to ‘The Ibis’ (l. c.), I described the species as new, and named it Xenicus haasti,",
+     "differences": [
+      {
+       "text_layer": "(/. ¢.)",
+       "scan": "(l. c.)"
+      }
+     ]
+    },
+    {
+     "leaf": 152,
+     "page": "118",
+     "text_layer": "wishing thus to dedicate it to one of the most/earnest pioneers of science in New Zealand.",
+     "text": "wishing thus to dedicate it to one of the most earnest pioneers of science in New Zealand.",
+     "differences": [
+      {
+       "text_layer": "most/earnest",
+       "scan": "most earnest"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n150/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n150/mode/1up",
+    "https://archive.org/details/historyofbirdsof00bull/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 152,
+   "page": "118",
+   "lines": [
+    [
+     152,
+     12
+    ],
+    [
+     152,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "118",
+     "text_layer": "Dr. Hector found it frequenting the stunted vegetation growing on the mountain-sides in the Otago Province; and Mr. John Buchanan, the artist attached to the Geological Survey, met with it on the Black Peak, at an elevation of 8000 feet.",
+     "text": "Dr. Hector found it frequenting the stunted vegetation growing on the mountain-sides in the Otago Province; and Mr. John Buchanan, the artist attached to the Geological Survey, met with it on the Black Peak, at an elevation of 8000 feet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 152,
+   "page": "118",
+   "lines": [
+    [
+     152,
+     14
+    ],
+    [
+     152,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "118",
+     "text_layer": "There, where the vegetation is reduced to a height of only a few inches, it was constantly to be seen, flutterimg over the loose rocks or upon the ground in its assiduous search for minute insects and their larve.",
+     "text": "There, where the vegetation is reduced to a height of only a few inches, it was constantly to be seen, fluttering over the loose rocks or upon the ground in its assiduous search for minute insects and their larvæ.",
+     "differences": [
+      {
+       "text_layer": "flutterimg",
+       "scan": "fluttering"
+      },
+      {
+       "text_layer": "larve",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 152,
+   "page": "118",
+   "lines": [
+    [
+     152,
+     17
+    ],
+    [
+     152,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "118",
+     "text_layer": "It is worthy of remark that in this species the claw of the hind toe is considerably more developed than in the tree-frequenting X. longipes, even exceeding the toe in length—a modification of structure specially adapted to the peculiar habits of the bird.",
+     "text": "It is worthy of remark that in this species the claw of the hind toe is considerably more developed than in the tree-frequenting X. longipes, even exceeding the toe in length—a modification of structure specially adapted to the peculiar habits of the bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "name1",
+     "size2",
+     "size3",
+     "habits2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 152,
+   "parts": [
+    [
+     "It lives exclusively",
+     "the mountain-sides."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 152,
+   "parts": [
+    [
+     "It reminded me",
+     "sunilar localities."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "hides1",
+   "leaf": 152,
+   "parts": [
+    [
+     "Instead of flying",
+     "are composed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "name1",
+  "size2",
+  "size3",
+  "habits2"
+ ]
+}

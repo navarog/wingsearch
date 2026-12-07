@@ -1,0 +1,811 @@
+{
+ "bird": "Alectoris rufa",
+ "slug": "red-legged-partridge",
+ "name": "Red-Legged Partridge",
+ "sources": {
+  "wikipedia": "Red-legged_partridge",
+  "wikidata": "Q754863"
+ },
+ "why": [
+  "The lead is the name the bird goes by in Britain, the French partridge: the article and the 1899 book both tell that people brought it over from France, and the book dates its settling in England to about 1770.",
+  "The article gives no length, no weight and no count of eggs, so the figures are the book’s (length, wing, eggs, days on the eggs) and Wikidata’s (the spread of the wings, a clutch); the length stands on one ruler with the wing and the spread wings. The running, the flocks and the call stand under Behaviour and voice. The map is the 1899 book’s, with Wales and Portugal from two sentences of the article."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf783",
+  "alt": "An old black-and-white engraving of one plump bird seen from the side, crouching low with its head stretched forward to the right. It has a short bill, a dark band that runs from the eye round a pale throat, and bold curved bars on its flank; leafy plants stand behind it and grass at its feet.",
+  "credit": "From Saunders, 1899, p. 503, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The French partridge",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is sometimes called the French partridge. The name tells it apart from the grey partridge, also called the English partridge.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It came to Great Britain from France, brought in during the 18th century. Since then it has grown into an important game bird there.",
+      "on": [
+       "wp:Great_Britain/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book says it was successfully settled in England about 1770, when large numbers of eggs were hatched under domestic fowls on two estates in Suffolk.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "People breed these partridges for shooting. As game they are sold, and eaten.",
+      "on": [
+       "wp:Cultivation_and_consumption/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       },
+       "whose": "From an 1899 book."
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "One wing",
+        "stat": {
+         "id": "wing",
+         "number": "number2"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread"
+       }
+      ],
+      "note": "The length and the wing are an 1899 book’s; the spread of the wings is Wikidata’s."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a round bird: light brown on the back, grey on the breast and buff on the belly. Its face is white and carries a black gorget, a band bordering the throat behind and below.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2",
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The flanks carry bold bars of bright rufous-brown, each with a narrow black front edge. Typically there are eight to ten.",
+      "on": [
+       "wp:Description/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The legs are red, or pinkish-red. The eye-ring is bright red, and so is the bill.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Description/p4/s1",
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1899 book says the female is rather smaller and duller in colour and has no knobs on her legs; the male’s red legs have rudimentary spur-knobs.",
+      "on": [
+       "female1",
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Dry, low-lying country is where it breeds: farmland, say, or open ground full of stones.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Being a bird of the Mediterranean, it thrives where it is hot and dry and the soil is sandy.",
+      "on": [
+       "wp:Great_Britain/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1899 book says the birds of its group are alike in their liking for dry or mountainous districts.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Seeds” and “insects” are an 1899 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a seed-eater. The young above all also take insects, which give them protein they cannot do without.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book lists leaves, seeds and insects as its food, found chiefly on waste land that is drier and more open than the land where the Grey Partridge is often found.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest3",
+        "from": "15–18 eggs",
+        "to": "15–18 eggs"
+       },
+       "whose": "An 1899 book’s words.",
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "word": "incub1",
+        "from": "23 days",
+        "to": "23 days"
+       },
+       "whose": "An 1899 book’s words."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is on the ground.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book calls the nest scanty and finds it usually on grassy banks, often in thick brushwood, and not seldom in the side or on the top of a stack.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book describes the eggs as yellowish-white with rufous-brown speckles, and measures them at 1·6 by 1·25 inches.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "two1",
+      "say": "This partridge is able to breed two clutches at the same time. Because of that it is widely reared in captivity and then set free for shooting.",
+      "on": [
+       "wp:Great_Britain/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Disturb it, and it would sooner run than fly. If it has to fly, it goes only a short way, on rounded wings.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It lives on the ground and does not migrate. Outside the breeding season it gathers in flocks.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Now and then it perches in a tree, says an 1899 book, and it may often be seen on gates and palings.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call has three syllables: ka-chu-chu.",
+      "on": [
+       "wp:lead/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book writes the note as a grating “chuk, chuk, chukar”.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-FXX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "In the centre, east, and south of France it is generally distributed",
+       "to": "In the centre, east, and south of France it is generally distributed"
+      }
+     },
+     {
+      "area": "su-ESX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "indigenous to the Spanish Peninsula",
+       "to": "indigenous to the Spanish Peninsula"
+      }
+     },
+     {
+      "area": [
+       "su-PAZ",
+       "su-PMD"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "also found in the Azores, Madeira",
+       "to": "also found in the Azores, Madeira"
+      }
+     },
+     {
+      "area": [
+       "su-ESI",
+       "su-FXC",
+       "su-ITX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range4",
+       "from": "the Balearic Islands, Elba, Corsica, and part of North-western Italy",
+       "to": "bird"
+      }
+     },
+     {
+      "area": "su-ENG",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "nest1",
+       "from": "successfully acclimatized in England",
+       "to": "successfully acclimatized in England"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "on the island of Gran Canaria",
+       "to": "on the island of Gran Canaria"
+      },
+      "why": "a single island, which the book names by itself"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "Elba",
+       "to": "Elba"
+      },
+      "why": "an island; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "which also occupies Sicily",
+       "to": "which also occupies Sicily"
+      },
+      "why": "the book names the island as another bird’s (C. saxatilis), not as a place of this partridge"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range4",
+       "from": "Sardinia is held by the Barbary Partridge",
+       "to": "Sardinia is held by the Barbary Partridge"
+      },
+      "why": "the book names the island as the Barbary Partridge’s, not as a place of this bird"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range4",
+       "from": "In the Alps and the Apennines",
+       "to": "In the Alps and the Apennines"
+      },
+      "why": "two ranges of mountains, where the book says its progress eastward is barred"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest1",
+       "from": "not only in the above county",
+       "to": "Thames valley"
+      },
+      "why": "counties, a district and a river’s valley inside England; no area of the map’s set has these names, and England, which holds them, is drawn"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main parts of France and Italy and all of England are filled, though the book names less: the centre, east and south of France, part of north-western Italy and some counties of England. For the book’s “Spanish Peninsula” Spain is filled, without its islands; Portugal is filled for a sentence of Wikipedia’s. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range2",
+     "range3",
+     "range4",
+     "nest1",
+     "wp:Great_Britain/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-WLS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Wales"
+     }
+    },
+    {
+     "area": "su-PRX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Great_Britain/p1/s1",
+      "from": "Portugal"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899; Portugal and Wales are added for sentences of Wikipedia’s, Wales filled whole though its sentence speaks of flat areas. Italy’s main part is filled whole, where the book and the first line below say only the north-west. Sutherland, Gran Canaria and Elba, named in the lines below, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds naturally in the south-west of Europe: France, Iberia (that is, Spain and Portugal) and the north-west of Italy.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Great_Britain/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In south-eastern Europe a very similar bird, the rock partridge, takes its place.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In England and Wales it now lives wild in flat country, having been brought in as a game bird. Sutherland is the farthest north it has been seen breeding.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book also finds it on the Azores, on Madeira and on Gran Canaria, probably brought by the early settlers, and on the Balearic Islands, Elba and Corsica.",
+      "on": [
+       "range3",
+       "range4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are thought to be going down throughout its range.",
+      "on": [
+       "wp:Great_Britain/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "New Zealand’s aviary red-legs are all descended from an attempt, one of the last made, to establish the species in the wild.",
+      "on": [
+       "wp:New_Zealand/p1/s1",
+       "wp:New_Zealand/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In July 1980, 1,500 eggs were sent off from the United Kingdom. Two days late, the boxes arrived, and they had evidently grown too hot on the way; only 135 chicks hatched.",
+      "on": [
+       "wp:New_Zealand/p2/s1",
+       "wp:New_Zealand/p2/s2",
+       "wp:New_Zealand/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Wild rabbits and these partridges have been known to live together.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says few species bear a cage better: by a southern practice, thousands were carried about in cages for most of their lives, to lure their wild relatives within shot.",
+      "on": [
+       "range5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its genus name, Alectoris, goes back to an Ancient Greek word for a chicken of the farmyard. Rufa means red, or rufous, in Latin.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758 and named it Tetrao rufus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book heads its account “The Red-legged Partridge” and gives the scientific name Cáccabis rúfa.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book, too, says it is often called the French Partridge.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the article’s line says the same; the page had passed 60 statements, and the book’s account of the settling in England stands in the lead"
+  },
+  {
+   "say": "By its own year, an 1899 book says, the bird was thoroughly established in Suffolk, Norfolk, Lincolnshire, Cambridgeshire and Essex, in some of the Midlands and on dry ground along the Thames valley.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a list of counties, long for a child of ten; the box “About this map” names them, and the page had passed 60 statements"
+  },
+  {
+   "say": "Today the genus Alectoris holds seven species of partridge; Johann Jakob Kaup, a naturalist from Germany, set the genus up in 1829.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page had passed 60 statements; a point of classification, hard for a child of ten"
+  },
+  {
+   "say": "The article counts three subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs “subspecies” explained; where each lives stands only in a list, which the page does not cite"
+  },
+  {
+   "say": "Linnaeus gave southern Europe as the home of the bird he named; today that is narrowed to northern Italy.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a point of naming for specialists"
+  },
+  {
+   "say": "It belongs to the pheasant family.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a plain fact of classification; Its names keeps to the names"
+  },
+  {
+   "say": "Two more loads, 638 eggs in all, followed in the middle of 1981, and 53 chicks came of them.",
+   "on": [
+    "wp:New_Zealand/p2/s5",
+    "wp:New_Zealand/p2/s6"
+   ],
+   "why": "the first load tells the story; a second pair of numbers would make the fun fact long"
+  },
+  {
+   "say": "When the breeding season of 1983 ended, the New Zealand birds numbered 940.",
+   "on": [
+    "wp:New_Zealand/p2/s9"
+   ],
+   "why": "a count of captive birds in one country, some forty years old"
+  },
+  {
+   "say": "The plan was to take the birds through six rounds of breeding in two years, with the help of controlled lighting.",
+   "on": [
+    "wp:New_Zealand/p2/s7"
+   ],
+   "why": "a plan; the next sentence says the programme was soon ended"
+  },
+  {
+   "say": "Whether any of these partridges live wild in New Zealand and sustain themselves is called questionable.",
+   "on": [
+    "wp:New_Zealand/p3/s1"
+   ],
+   "why": "the first fun fact speaks of the aviary birds; this doubt is the reason New Zealand is not on the map, and it is told in the doubts"
+  },
+  {
+   "say": "In New Zealand a few zoos and parks on farms show the bird, and the public seldom eats it.",
+   "on": [
+    "wp:New_Zealand/p3/s3",
+    "wp:New_Zealand/p3/s4"
+   ],
+   "why": "about people in one country, not about the bird"
+  },
+  {
+   "say": "The chukar has lived wild on New Zealand’s South Island since the 1930s.",
+   "on": [
+    "wp:New_Zealand/p4/s1"
+   ],
+   "why": "about another bird"
+  },
+  {
+   "say": "An 1899 book: in the Alps and the Apennines the larger and stronger C. saxatilis bars its way east.",
+   "on": [
+    "range4"
+   ],
+   "why": "the article’s line on the rock partridge says who takes its place in the south-east; the mountains stand in the box “About this map”"
+  },
+  {
+   "say": "An 1899 book gives Sicily to C. saxatilis and Sardinia to the Barbary Partridge.",
+   "on": [
+    "range4"
+   ],
+   "why": "said in the box “About this map”; Range has its three tiles beside the map"
+  },
+  {
+   "say": "An 1899 book on the grown male: crown grey, upper parts hair-brown, tail feathers chestnut, throat white, breast pearl-grey, belly fawn, flanks barred with black and chestnut.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s colours stand on the face, and Size and look has its four tiles; the book’s male is used for the spur-knobs"
+  },
+  {
+   "say": "The top of the head is a warm pinkish-brown with pale blue-grey edges, and a narrow whitish stripe runs above the eye.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "fine detail of the head; the look has two lines already"
+  },
+  {
+   "say": "An 1899 book says the birds of its group look alike in both sexes and that the males have blunt spurs on their legs.",
+   "on": [
+    "voice1"
+   ],
+   "why": "said of the group; the male’s spur-knobs, said of this bird, stand under Size and look"
+  },
+  {
+   "say": "Wikidata has one mass, 20.1 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "not a grown bird’s weight, and nothing read says whether an egg or a hatchling was weighed"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird.",
+   "looked": "Wikipedia, “Red-legged partridge”, the revision of 23 November 2026: no sentence, list, table or caption gives a weight. Wikidata, item Q754863, as it stood on 15 November 2026: one mass, 20.1 gram, marked “birth weight”; none of a grown bird. Saunders, 1899, pp. 503–504: none."
+  }
+ ],
+ "doubts": [
+  "The lead: the name “French partridge” and the bringing of the bird from France to Britain are taken as what it is known for; the article and the 1899 book both tell it. The running, which the article’s opening tells, stands under Behaviour and voice; the red legs of the name under Size and look.",
+  "The length: the article gives none, in a sentence, a list or its box. The 1899 book’s 13·5 inches (34.3 cm) stands on the face as the book’s.",
+  "The wingspan: Wikidata’s 48 cm (its source is the British Trust for Ornithology’s BirdFacts) stands as Wikidata’s; the card prints 48 too; the article has none. The book’s “wing 6·25 in.” is one wing as the book measures it; it stands on the ruler under the name “One wing”.",
+  "The clutch: the article gives no number of eggs. The 1899 book’s “15–18 eggs” stands as the figure and Wikidata’s 12 (from a paper on clutch sizes) right under it. The two disagree and both are shown.",
+  "Days on the eggs: only the 1899 book has them (23 days); they stand in the book’s words.",
+  "The legs: the article’s opening calls them red, its Description once pink and once pinkish-red; the 1899 book says red. The page says “red, or pinkish-red” and rests on the two sentences that say so.",
+  "The natural range: one sentence of the article (Distribution and habitat) gives France, Iberia and the north-west of Italy; another (under Great Britain) gives France, Spain and Portugal and leaves Italy out. The line rests on both and names Italy; the 1899 book also has the bird in part of north-western Italy.",
+  "The call: the article writes it ka-chu-chu, the 1899 book “chuk, chuk, chukar”. Both are shown, each with its source.",
+  "When it came to England: the article says the 18th century, the book about 1770. They agree.",
+  "The ban on breeding chukars and hybrids stands in the article’s part on Great Britain, and its sentence names no country. A line that told it without the country stood after a line about the whole range and read as if the ban held everywhere; it was taken out in the fix round (7 Dec 2026), since no reader of the line could be given the country.",
+  "The eggs of 1980: the sentences on the eggs do not say in so many words where the eggs went; they stand in the article’s part on New Zealand, right after the sentence on the attempt to settle the species. The fun fact sets the two side by side and does not join them in words.",
+  "The map, France: the main part alone (su-FXX), because the book names Corsica by itself; Corsica is filled for its own name.",
+  "The map, the Spanish Peninsula: the book’s name holds Spain and Portugal. A first form filled the main parts of both for it; a second reader took the name for Spain and doubted Portugal, which the book does not name. Spain’s main part is now the book’s fill (the book names the Balearic Islands and Gran Canaria by themselves), and Portugal’s main part is filled for the article’s sentence on the natural range, which names Portugal (clause “named”). The main part, not the whole country: the Azores and Madeira are the book’s fills already.",
+  "The map, Italy: the main part is filled whole for the book’s “part of North-western Italy”, as the rule of names says. Sicily and Sardinia are not filled: the book gives them to two other birds.",
+  "The map, Gran Canaria and Elba: named by the book as places of the bird and not drawn. Neither name is an area of the map’s set; Gran Canaria is one island of the set’s Canary Islands, a name the book does not use, and the rule of names fills by names. The reason given for Gran Canaria was doubted twice (first for speaking of the set’s Canary Islands, then for saying that no area has the name: the reader is not shown the set, though the same words were read true for Elba). It now says only what the book’s words show: a single island, named by itself.",
+  "The map, Britain: England is filled for the book’s words and Wales for a sentence of the article (clause “part”: the sentence speaks of flat areas). Scotland is not filled: the sentence names Sutherland only as the farthest north where breeding was seen, and no sentence names Scotland (a caption of a photograph does; the page cites no caption). “Great Britain”, in another sentence, is no area of the set: the set’s United Kingdom holds Northern Ireland too.",
+  "New Zealand is not on the map: the article has the bird there in aviaries and calls the standing of wild birds questionable.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. No sentence of the article names a Red List status; its box names the same one, and a page cites no box. Three sentences speak of numbers without naming a status: the decline across the range (shown as a line), the captive birds of New Zealand, the wild ones there. The generator found no sentence that speaks of a status, so nothing stands under `status_read`.",
+  "The book’s C. saxatilis is named only in the box “About this map”. The article calls the similar bird of south-eastern Europe the rock partridge (Alectoris graeca); no source in hand says that the two names mean one bird, and the page does not say so.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and the mass of 20.1 gram marked “birth weight”.",
+  "The picture: no lettering was read on the cut, so the page gives no caption.",
+  "Length: 60 statements and 1130 words on the face, above the guide’s 900 to 1000; the legend with its seven places and the two lines of the map take about 250 of them. Three statements were cut when the page passed 60 (the book’s echo of the French name, its list of English counties, the article’s line on the genus); they stand among the candidates."
+ ]
+}

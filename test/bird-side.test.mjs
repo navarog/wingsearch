@@ -277,7 +277,7 @@ test('the signs’ fonts the site serves are the build’s, byte for byte, with 
 // its titles among them, are no rows, and the site hands the translation only what a page's file
 // names. A title that happened to be a row some language has translated would otherwise change its
 // language in the middle of an English page.
-test('the fixed words of the pages are rows of every language file, and a page names no other for the translation', () => {
+test('the fixed words of the pages are rows of every language file, and a page names no other for the translation', t => {
   const approved = read(`${HERE}/build/page/sections/labels-approved.txt`).split('\n').filter(line => line)
   assert.ok(approved.length > 70)
   const languages = files('src/assets/data/i18n').filter(name => name.endsWith('.json'))
@@ -294,12 +294,19 @@ test('the fixed words of the pages are rows of every language file, and a page n
     page.labels.forEach(label => drawn.add(label))
   }
   // Three lines of the list are the words of the frame a page was made in, around the part: the site
-  // has its own frame and draws none of them. A fourth is noticed here.
-  assert.deepEqual(approved.filter(line => !drawn.has(line)).sort(), [
+  // has its own frame and draws none of them.
+  const frame = [
     'In the game',
     'The card, its numbers, its power, its bonus cards and the rulings stand here, as on the live page.',
     '×',
-  ])
+  ]
+  assert.deepEqual(frame.filter(line => !approved.includes(line)), [], 'the frame’s words have left the list')
+  assert.deepEqual(frame.filter(line => drawn.has(line)), [], 'a page of the site draws a word of the frame it was made in')
+  // The list is the build's, for every page it can make, and the pages come in batches: a unit that no
+  // figure has yet, or the sentence of a page without a status, is a row before a page draws it. Such
+  // lines are said here and not pinned, so that the batch that draws one changes nothing in this file.
+  const waiting = approved.filter(line => !drawn.has(line) && !frame.includes(line))
+  t.diagnostic(`${waiting.length} of the ${approved.length} fixed words are drawn by no page yet: ${waiting.map(line => line.length > 40 ? line.slice(0, 40) + '…' : line).join(' | ')}`)
 })
 
 // A file for each bird, and at 747 birds a file for each of them. Listed among the files the service

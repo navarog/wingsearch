@@ -1,0 +1,25 @@
+{
+ "bird": "Podiceps cristatus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "the well-known Podiceps cristatus of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "that inhabiting Australia",
+   "fact": "map2"
+  },
+  {
+   "area": "KEN",
+   "kind": "all-year",
+   "words": "Kenya",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

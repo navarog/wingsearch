@@ -1,0 +1,150 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "American Buzzard. Swainson's Buzzard. (straight apostrophe ')",
+     "picture_has": "AMERICAN BUZZARD. SWAINSON’S BUZZARD. (curly apostrophe ’)",
+     "class": "quotes"
+    }
+   ],
+   "note": "Only difference is the straight apostrophe in 'Swainson's' where the print has a typographic (curly) apostrophe. Everything else agrees. The stress mark in swain'soni is printed as a slanted prime-like stroke; not counted as a difference.",
+   "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Read at 250%. Print: \"B. swain'soni. (To Wm. Swainson.) COMMON AMERICAN BUZZARD. SWAINSON’S BUZ-/ZARD.\" Curly apostrophe in SWAINSON’S; Buzzard divided at the line end and joined in words.",
+    "words": "B. swain'soni. (To Wm. Swainson.) Common American Buzzard. Swainson’s Buzzard."
+   },
+   "words": "B. swain'soni. (To Wm. Swainson.) Common American Buzzard. Swainson's Buzzard."
+  },
+  "light-1": {
+   "same": true,
+   "words": "A light-weight Hawk, with only 3 primaries cut — not 4, as in the foregoing species of Buteo."
+  },
+  "extm-1": {
+   "same": true,
+   "note": "Print: 'claws bluish-black. Adult ♂: Under parts showing ...'. The sign after 'Adult' is the male sign (circle with an arrow pointing up and to the right), followed by a colon. Checked also on an enlarged copy.",
+   "words": "Adult ♂:"
+  },
+  "extf-1": {
+   "same": true,
+   "note": "Print: '1.50. Adult ♀ : Much darker underneath than ♂ ; ...'. The sign after 'Adult' is the female sign (circle with a cross below), followed by a colon (thin space before the colon in the print, not counted). The male sign appears only later in the line, after 'than'.",
+   "words": "Adult ♀:"
+  },
+  "range-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "N. to Hudson's Bay and the (straight apostrophe ')",
+     "picture_has": "N. to Hudson’s Bay and the (curly apostrophe ’)",
+     "class": "quotes"
+    }
+   ],
+   "note": "Only difference is the straight apostrophe in 'Hudson's' where the print has a typographic (curly) apostrophe. Letters and punctuation otherwise agree.",
+   "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Read at 250%. Words begin in the middle of line 1 (after \"white fluffy down.\") and end in the middle of line 4 (before \"Habits\"). All four semicolons, the curly apostrophe in Hudson’s, capitals (Hawks, States, Fur) and abbreviations (N. Am., E., N., S.) agree.",
+    "words": "Western N. Am., Mississippi Valley to the Pacific, abundant; in many regions the commonest and most characteristic of the large Hawks; occasionally E. through the northern States to New England; N. to Hudson’s Bay and the Fur countries, including Alaska; S. to Central and South America."
+   },
+   "words": "Western N. Am., Mississippi Valley to the Pacific, abundant; in many regions the commonest and most characteristic of the large Hawks; occasionally E. through the northern States to New England; N. to Hudson's Bay and the Fur countries, including Alaska; S. to Central and South America."
+  },
+  "food-1": {
+   "same": true,
+   "words": "food mainly small mammals, reptiles, and insects, especially the grasshoppers and large crickets which abound in the West."
+  },
+  "resident-1": {
+   "same": true,
+   "words": "It is a resident bird in most localities, but migratory from extremes of its range"
+  },
+  "nest-1": {
+   "same": true,
+   "words": "Nests indifferently on the ground, cliffs, bushes, trees"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs usually 2 — I have never found more, sometimes only one, but there are many clutches of 3, and a few of 4 eggs"
+  },
+  "which-1": {
+   "same": true,
+   "words": "This Buzzard represents the European B. vulgaris (fig. 469) in N. Am., being, in fact, little different in plumage, though with only 3 instead of 4 primaries cut."
+  },
+  "lenm-1": {
+   "same": true,
+   "note": "Print: 'claws bluish-black. Adult ♂: Under parts ...'. The sign is the male sign (circle with an arrow pointing up and to the right), followed by a colon.",
+   "words": "Adult ♂:"
+  },
+  "lenf-1": {
+   "same": true,
+   "note": "Print: '1.50. Adult ♀ : Much darker underneath than ♂ ; ...'. The sign after 'Adult' is the female sign (circle with a cross below), followed by a colon (thin space before the colon in the print, not counted).",
+   "words": "Adult ♀:"
+  },
+  "wear-1": {
+   "same": true,
+   "note": "Single line; words stand after italic 'Buteo.' as 'Adult', male sign, female sign, colon (print goes on 'Upper parts dark brown, ...'). The signs are set close to 'Adult' and to each other, with a thin space before the colon; spacing only, not counted. Marks clear.",
+   "words": "Adult ♂ ♀:"
+  },
+  "soft-1": {
+   "same": true,
+   "note": "Single line; words stand after italic 'Buteo.' as 'Adult', male sign, female sign, colon (print goes on 'Upper parts dark brown, ...'). The signs are set close to 'Adult' and to each other, with a thin space before the colon; spacing only, not counted. Marks clear.",
+   "words": "Adult ♂ ♀:"
+  },
+  "male-1": {
+   "same": true,
+   "words": "Adult ♂: Under parts showing a broad pectoral area of bright chestnut, usually with a glaucous cast, and sharp, black shaft-lines; this area contrasting sharply with pure white throat."
+  },
+  "female-1": {
+   "same": true,
+   "words": "Adult ♀: Much darker underneath than ♂; throat pure white, but other under parts probably never whitening decidedly."
+  },
+  "nestlings-1": {
+   "same": true,
+   "words": "Nestlings are covered with white fluffy down."
+  },
+  "eggslook-1": {
+   "same": true,
+   "words": "they are about 2.25 × 1.75, resembling hen’s eggs, being nearly colorless and unmarked, like those of the Marsh Hawk"
+  },
+  "cap469-1": {
+   "same": true,
+   "note": "Small, slightly worn type; the 'f' of 'of' is a little broken but reads as 'of'.",
+   "words": "Fig. 469. — Buteo vulgaris of Europe"
+  },
+  "cap469-2": {
+   "same": true,
+   "words": "not distinguishable in the cut from one of the plumages of B. swainsoni. (From Brehm.)"
+  },
+  "wear-2": {
+   "same": true,
+   "note": "Words begin on line 1 after 'bars.' and end on line 2 at 'dark brown.' (print goes on 'The tail, however,'). Commas after 'quills', 'tail', 'wear' and 'slate-colored' clear; hyphen in 'slate-colored' printed mid-line.",
+   "words": "These large quills, and particularly those of tail, vary much in shade according to wear, new feathers being strongly slate-colored, old ones plain dark brown."
+  },
+  "soft-2": {
+   "same": true,
+   "note": "Words begin at the end of line 1 after italic 'B. lineatus.' with 'Iris brown,' and end on line 3 at 'bluish-black.' (print goes on 'Adult', male sign, ': Under parts ...'). Print sets a thin space before the two semicolons; spacing only, not counted. Hyphens in 'chrome-yellow' and 'bluish-black' printed mid-line. All marks clear.",
+   "words": "Iris brown, never yellow; feet, cere, gape, and base of under mandible rich chrome-yellow; rest of bill and claws bluish-black."
+  },
+  "extm-2": {
+   "same": true,
+   "note": "Print: 'Length 19.00–20.00 ; ex-' at the end of the first line, 'tent about 49.00 ;' at the start of the second. 'extent' is divided at the line end with a hyphen. The print sets a thin space before the semicolon; not counted as a difference. Short dash between the figures.",
+   "words": "Length 19.00–20.00; extent about 49.00"
+  },
+  "extf-2": {
+   "same": true,
+   "note": "Print: 'Length 20.00–' at the end of the first line (dash at the line end), '22.00 ; extent 50.00–54.00 ;' at the start of the second. Thin space before the semicolons in the print, not counted. The full stop in '22.00' is faint but present.",
+   "words": "Length 20.00–22.00; extent 50.00–54.00"
+  },
+  "lenm-2": {
+   "same": true,
+   "note": "Print: 'Some feathers of this area are commonly dark brown. Length 19.00–20.00 ; ex-'. Short dash between the figures.",
+   "words": "Length 19.00–20.00"
+  },
+  "lenf-2": {
+   "same": true,
+   "note": "Print: 'Length 20.00–' at the end of the first line, '22.00 ;' at the start of the second. The dash stands at the line end; the full stop in '22.00' is faint but present.",
+   "words": "Length 20.00–22.00"
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "1201. Aquila heliaca. The Imperial Eagle."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "All three decimal points (11·5, 3·6, 2·4) are raised points in the print, as in the words.",
+   "words": "Length of male about 29; tail 11·5; wing 22; tarsus 3·6; bill from gape to point 2·4; of females—length about 31; tail 13; wing 24."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "From Central and South-eastern Europe to China, ranging north to Southern Siberia."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "The Imperial Eagle is chiefly a winter visitor to India, but breeds in the extreme North-west and perhaps occasionally in the North-west Provinces, or even, according to Jerdon, in the Deccan."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "In the print the i of 'is' ('locally it is a rare') has no dot: it looks like a dotless i or a figure 1 ('ıs'). Worn or broken type; the word cannot be anything but 'is' in context, but the letter itself is not certain.",
+   "words": "Except locally it is a rare bird, being most common on the Indo-Gangetic plain."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Habits, &c. A sluggish heavy bird, often seen sitting on trees, sometimes on the ground in open country."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It feeds much on carrion, though it also kills small mammals, birds, and lizards for food."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "It lays, as a rule, two eggs in the usual large nest of sticks lined with a few green leaves, and generally placed on a tree."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "In the print the i of 'either' has no dot ('eıther'); worn or broken type, the letter itself is not certain. Decimal points 2·2, 2·7, 2·09 are raised points in the print, as in the words.",
+   "words": "The eggs vary from unspotted greyish white to white greatly blotched with rufous, but are generally either white or but faintly coloured; they measure about 3 by 2·2, Indian examples about 2·7 by 2·09."
+  }
+ }
+}

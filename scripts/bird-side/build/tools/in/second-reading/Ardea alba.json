@@ -1,0 +1,77 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE GREAT WHITE HERON. with a full stop. Second line: the name is set in a capital A followed by small capitals (ARDEA ALBA, with no large capital to ALBA), then a comma and Linnæus. in ordinary letters with the æ ligature and a full stop. The small capitals were taken as type style, so Ardea alba in the words was counted as agreeing.",
+   "words": "THE GREAT WHITE HERON. Ardea alba, Linnæus."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "north-east with a hyphen; semicolon after Poland; A. von Homeyer; 1863 in old-style figures.",
+   "words": "The Great White Heron occasionally visits the south of Sweden, and the north-east of Prussia, but is of very rare occurrence in Poland; although near Glogau, in Silesia, a pair was found breeding by A. von Homeyer in 1863."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Commas after summer and plumes, semicolon after years, commas round however and after Russia, all as in the words.",
+   "words": "Over a great part of the area drained by the Danube and its tributaries it was formerly plentiful in summer, but owing to persecution for the sake of its plumes, its numbers have been much reduced of late years; in the Black Sea district, however, and the south of Russia, it is still common."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Throughout the basin of the Mediterranean and in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain; and sometimes wanders to the Azores."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A. intermedia is in italics in the print (type style).",
+   "words": "It inhabits the warmer portions of Asia as far as Burma, but in the Indian region a smaller species, A. intermedia, predominates."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "table-lands with a hyphen; semicolon after Abyssinia.",
+   "words": "In North Africa it occurs principally in winter, and has been found, like the Purple Heron, on the high table-lands of Abyssinia; while it has been obtained as far south as the Orange Free State."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "fir-tree with a hyphen; June 28th in old-style figures.",
+   "words": "The nest found by Homeyer was slightly built and placed in an old fir-tree, and three recently hatched birds were found in it on June 28th."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Between 3 and 4 the print has a short dash set at mid height, a little longer and thinner than the hyphen in greenish-blue; read as the en dash the words have, but hyphen against en dash cannot be told apart for certain at this size. Colon after greenish-blue. 2·5 and 1·5 have raised points.",
+   "words": "The 3–4 eggs are pale greenish-blue: measurements 2·5 by 1·5 in."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "No comma after molluscs in the print, as in the words.",
+   "words": "The food consists of small fish, reptiles, molluscs and aquatic insects."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "tibiæ with the æ ligature; breeding-season with a hyphen; semicolons as in the words.",
+   "words": "The adult has the whole plumage white; the feathers at the bottom and sides of the neck in front fairly developed; dorsal train very long and filamentous in spring, but absent in autumn; bill black during the breeding-season, but afterwards yellow; lores and orbits pale green; irides yellow; tarsi and toes blackish; the tibiæ being paler."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "35 in. (bill 6 in.); wing 17 in. The figures are old-style; a full stop stands after each in. and a semicolon after the closing bracket. about ends the upper line and 35 in. begins the next.",
+   "words": "Length of the European bird to end of tail about 35 in. (bill 6 in.); wing 17 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "bill 6 in."
+  },
+  "number3-1": {
+   "same": true,
+   "words": "wing 17 in."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "half-submerged with a hyphen; comma after Ceylon; (Blanford). in brackets with the full stop outside.",
+   "words": "In Northern India and Burma the nests are built from June to August in half-submerged groves, but in the Carnatic and Ceylon, this and all Herons breed from December to February (Blanford)."
+  },
+  "length1-1": {
+   "same": true,
+   "note": "about ends the upper line and 35 in. begins the next.",
+   "words": "Length of the European bird to end of tail about 35 in."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Spinus spinus",
+ "files": {
+  "sections/wikipedia/Eurasian_siskin.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_siskin",
+   "fetched": "2026-12-06T15:14:06Z",
+   "bytes": 307040,
+   "sha256": "62f3626ee87596c1bef9693b0a528a372f0c6d566e2f5b03dce36f044b1745d0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27075864.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27075864.json",
+   "fetched": "2026-12-05T05:45:15Z",
+   "bytes": 175219,
+   "sha256": "f65301a7adcb566cd4e55cb3d8f359ad9a473c98c673ec7544eabc088c818744",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075864.html": {
+   "url": "https://www.wikidata.org/wiki/Q27075864",
+   "fetched": "2026-12-06T15:14:16Z",
+   "bytes": 629842,
+   "sha256": "e5f6c5174264175c9e3099597e062700f22b845fbd7177fe04ae46a3374433e3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

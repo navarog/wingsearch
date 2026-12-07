@@ -1,0 +1,768 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Colaptes auratus",
+ "common": "Northern Flicker",
+ "card": {
+  "id": 176,
+  "common": "Northern Flicker",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 51,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "These woodpeckers seek out ground-dwelling insects rather than pecking wood.",
+  "power": "Gain all [invertebrate] that are in the birdfeeder.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 79,
+   "page": "599",
+   "lines": [
+    [
+     79,
+     21
+    ],
+    [
+     79,
+     23
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "C. aura'tus. (L;it. auratus, gulden, gildccl. Figs. 412. 41:}.) Goldex-wixgei) Woodpecker. Yellow-shafted Woodpecker. Pigeon Woodpecker. Flicker. Yucker. Yarup. Wake-up. Clape. High-hole. High-holder. Yellow-hammer.",
+     "text": "C. aura'tus. (Lat. auratus, golden, gilded. Figs. 412, 413.) Golden-winged Woodpecker. Yellow-shafted Woodpecker. Pigeon Woodpecker. Flicker. Yucker. Yarup. Wake-up. Clape. High-hole. High-holder. Yellow-hammer.",
+     "differences": [
+      {
+       "text_layer": "(L;it.",
+       "scan": "(Lat."
+      },
+      {
+       "text_layer": "gulden, gildccl.",
+       "scan": "golden, gilded."
+      },
+      {
+       "text_layer": "412. 41:}.)",
+       "scan": "412, 413.)"
+      },
+      {
+       "text_layer": "Goldex-wixgei)",
+       "scan": "Golden-winged"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. auratus, “Golden-winged Woodpecker”, “Flicker”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "wings",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 79,
+   "page": "599",
+   "lines": [
+    [
+     79,
+     26
+    ],
+    [
+     79,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "Primaries blackish, with golden shafts, and glossed with golden underneath, at their bases paler and more tawny yellow.",
+     "text": "Primaries blackish, with golden shafts, and glossed with golden underneath, at their bases paler and more tawny yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 79,
+   "page": "599",
+   "lines": [
+    [
+     79,
+     40
+    ],
+    [
+     79,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "Length 12.00-13.00; extent 1800-21.00, usually about",
+     "text": "Length 12.00–13.00; extent 18.00–21.00, usually about",
+     "differences": [
+      {
+       "text_layer": "1800-21.00",
+       "scan": "18.00–21.00"
+      },
+      {
+       "text_layer": "12.00-13.00",
+       "scan": "12.00–13.00"
+      }
+     ]
+    },
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "20.00; wiuii 5.75-6.2.5; tail 4. .50; bill 1.25-1.50; whole",
+     "text": "20.00; wing 5.75–6.25; tail 4.50; bill 1.25–1.50; whole",
+     "differences": [
+      {
+       "text_layer": "wiuii 5.75-6.2.5",
+       "scan": "wing 5.75–6.25"
+      },
+      {
+       "text_layer": "4. .50",
+       "scan": "4.50"
+      },
+      {
+       "text_layer": "1.25-1.50",
+       "scan": "1.25–1.50"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    },
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "fiot 2. .■{:{.",
+     "text": "foot 2.33.",
+     "differences": [
+      {
+       "text_layer": "fiot 2. .■{:{.",
+       "scan": "foot 2.33."
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 79,
+   "page": "599",
+   "lines": [
+    [
+     79,
+     40
+    ],
+    [
+     79,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "Length 12.00-13.00",
+     "text": "Length 12.00–13.00",
+     "differences": [
+      {
+       "text_layer": "12.00-13.00",
+       "scan": "12.00–13.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up"
+   ],
+   "label": "Length",
+   "value": "12.00–13.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5–33.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 79,
+   "page": "599",
+   "lines": [
+    [
+     79,
+     40
+    ],
+    [
+     79,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "extent 1800-21.00",
+     "text": "extent 18.00–21.00",
+     "differences": [
+      {
+       "text_layer": "1800-21.00",
+       "scan": "18.00–21.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "18.00–21.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "45.7–53.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 79,
+   "page": "599",
+   "lines": [
+    [
+     79,
+     42
+    ],
+    [
+     79,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "Eastern l^Bw/ ^i* v, . i X. .\\m.; \\. to Labrador, Hudson's Bay, etc., and farther",
+     "text": "Eastern N. Am.; N. to Labrador, Hudson’s Bay, etc., and farther",
+     "differences": [
+      {
+       "text_layer": "Eastern l^Bw/ ^i* v, . i X. .\\m.; \\. to",
+       "scan": "Eastern N. Am.; N. to"
+      },
+      {
+       "text_layer": "Hudson's",
+       "scan": "Hudson’s"
+      }
+     ]
+    },
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "X. \\V. to the Arctic circle; casual in California; a(^ci-",
+     "text": "N. W. to the Arctic circle; casual in California; acci",
+     "differences": [
+      {
+       "text_layer": "X. \\V. to",
+       "scan": "N. W. to"
+      },
+      {
+       "text_layer": "a(^ci-",
+       "scan": "acci"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    },
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "dental in Greenland and Europe; in the West regularly to the Great Plains. l)Ut in the easternmost foothills of the Rocky Mts. meeting and mixing with C. mc.ricanus (see ni-xt article).",
+     "text": "dental in Greenland and Europe; in the West regularly to the Great Plains, but in the easternmost foothills of the Rocky Mts. meeting and mixing with C. mexicanus (see next article).",
+     "differences": [
+      {
+       "text_layer": "the Great Plains. l)Ut in",
+       "scan": "the Great Plains, but in"
+      },
+      {
+       "text_layer": "C. mc.ricanus",
+       "scan": "C. mexicanus"
+      },
+      {
+       "text_layer": "ni-xt",
+       "scan": "next"
+      }
+     ],
+     "joins": "runs on in the middle of a word; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 79,
+   "page": "599",
+   "lines": [
+    [
+     79,
+     48
+    ],
+    [
+     79,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "The species keeps pretty pure to the Upper .Missouri, wiiere adulterated with mexicanns; pure to the Pacific in Alaska.",
+     "text": "The species keeps pretty pure to the Upper Missouri, where adulterated with mexicanus; pure to the Pacific in Alaska.",
+     "differences": [
+      {
+       "text_layer": ".Missouri, wiiere",
+       "scan": "Missouri, where"
+      },
+      {
+       "text_layer": "mexicanns",
+       "scan": "mexicanus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 80,
+   "page": "600",
+   "lines": [
+    [
+     80,
+     2
+    ],
+    [
+     80,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "600",
+     "text_layer": "One of the most abundant and best-known species of the family, in any woodland, sometimes foraging for food in open country far from trees: a great ant-eater and berry-|)icker.",
+     "text": "One of the most abundant and best-known species of the family, in any woodland, sometimes foraging for food in open country far from trees; a great ant-eater and berry-picker.",
+     "differences": [
+      {
+       "text_layer": "trees: a great",
+       "scan": "trees; a great"
+      },
+      {
+       "text_layer": "berry-|)icker",
+       "scan": "berry-picker"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lively",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 80,
+   "page": "600",
+   "lines": [
+    [
+     80,
+     4
+    ],
+    [
+     80,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "600",
+     "text_layer": "A lively bird, of sunny temperament, like its feathers, faithful and devoted, assiduous and successful in domestic affairs, and a good housekeeper.",
+     "text": "A lively bird, of sunny temperament, like its feathers, faithful and devoted, assiduous and successful in domestic affairs, and a good housekeeper.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 80,
+   "page": "600",
+   "lines": [
+    [
+     80,
+     6
+    ],
+    [
+     80,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "600",
+     "text_layer": "The bill of the Flicker is not so strong a \"hammer and tongs \" as that of most Woodpeckers, and the bird excavates sound wood for a nest less extensively than those of other genera; it generally takes advantage of natural holes in decayed trees, stumps, posts, etc., and sometimes selects very odd nooks — it is known to have burrowed even a haystack, and has nested within buildings.",
+     "text": "The bill of the Flicker is not so strong a “hammer and tongs” as that of most Woodpeckers, and the bird excavates sound wood for a nest less extensively than those of other genera; it generally takes advantage of natural holes in decayed trees, stumps, posts, etc., and sometimes selects very odd nooks — it is known to have burrowed even a haystack, and has nested within buildings.",
+     "differences": [
+      {
+       "text_layer": "\"hammer and tongs \"",
+       "scan": "“hammer and tongs”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 80,
+   "page": "600",
+   "lines": [
+    [
+     80,
+     10
+    ],
+    [
+     80,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "600",
+     "text_layer": "Eggs 5-9, usually 6 or 7; under exceptional circumstances 18 to 23 have been taken from one hole; a case is recorded of 19 young birds in good order in one nest; and another in which systematic robbery induced one bird to lay 71 eggs in 73 days!",
+     "text": "Eggs 5–9, usually 6 or 7; under exceptional circumstances 18 to 23 have been taken from one hole; a case is recorded of 19 young birds in good order in one nest; and another in which systematic robbery induced one bird to lay 71 eggs in 73 days!",
+     "differences": [
+      {
+       "text_layer": "5-9",
+       "scan": "5–9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap413",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 79,
+   "page": "599",
+   "lines": [
+    [
+     79,
+     52
+    ],
+    [
+     79,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "fio. 413. — Golden- wing««d Woodpecker,",
+     "text": "Fig. 413. — Golden-winged Woodpecker,",
+     "differences": [
+      {
+       "text_layer": "fio. 413. — Golden- wing««d Woodpecker,",
+       "scan": "Fig. 413. — Golden-winged Woodpecker,"
+      }
+     ]
+    },
+    {
+     "leaf": 79,
+     "page": "599",
+     "text_layer": "» \"\"'• \"\"\"• <'''°'\" \"\"\"'\"\"■'",
+     "text": "⅓ nat. size. (From Brehm.)",
+     "differences": [
+      {
+       "text_layer": "» \"\"'• \"\"\"• <'''°'\" \"\"\"'\"\"■'",
+       "scan": "⅓ nat. size. (From Brehm.)"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n78/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "wings",
+     "size2",
+     "len",
+     "ext",
+     "range",
+     "range1",
+     "food1",
+     "lively",
+     "nest1",
+     "nest2",
+     "cap413"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 79,
+   "parts": [
+    "Yellow-shafted Woodpecker."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 79,
+   "parts": [
+    "Hill and feet dark plumbeous."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 79,
+   "parts": [
+    [
+     "V/ X. \\V. to",
+     "ni-xt article)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 79,
+   "parts": [
+    [
+     "The first deviation",
+     "of meximnus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 80,
+   "parts": [
+    [
+     "The eggs average",
+     "measurements (Bendire)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "wings",
+  "size2",
+  "len",
+  "ext",
+  "range",
+  "range1",
+  "food1",
+  "lively",
+  "nest1",
+  "nest2",
+  "cap413"
+ ]
+}

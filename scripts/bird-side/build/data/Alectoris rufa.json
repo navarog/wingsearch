@@ -1,0 +1,892 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Alectoris rufa",
+ "common": "Red-Legged Partridge",
+ "card": {
+  "id": 204,
+  "common": "Red-Legged Partridge",
+  "set": "european",
+  "points": 1.0,
+  "wingspan_cm": 48,
+  "egg_limit": 6.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "Partridges nest on the ground; they don't generally roost in pear trees.",
+  "power": "Lay 1 [egg] on each bird in this column, including this one.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 783,
+   "page": "503",
+   "lines": [
+    [
+     783,
+     4
+    ],
+    [
+     783,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 783,
+     "page": "503",
+     "text_layer": "THE RED-LEGGED PARTRIDGE. Caccabis rufa (Linnsus).",
+     "text": "THE RED-LEGGED PARTRIDGE. Cáccabis rúfa (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Caccabis rufa",
+       "scan": "Cáccabis rúfa"
+      },
+      {
+       "text_layer": "Linnsus",
+       "scan": "Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Red-legged Partridge”, Caccabis rufa (Linnæus): the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n782/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 783,
+   "page": "503",
+   "lines": [
+    [
+     783,
+     6
+    ],
+    [
+     783,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 783,
+     "page": "503",
+     "text_layer": "This species — often called the French Partridge — belongs to a well-defined group; the members of which resemble each other in their partiality for dry or mountainous districts, their main pattern of coloration, the similarity of the sexes in plumage, and the presence of blunt spurs on the legs of the males.",
+     "text": "This species—often called the French Partridge—belongs to a well-defined group; the members of which resemble each other in their partiality for dry or mountainous districts, their main pattern of coloration, the similarity of the sexes in plumage, and the presence of blunt spurs on the legs of the males.",
+     "differences": [
+      {
+       "text_layer": "species — often",
+       "scan": "species—often"
+      },
+      {
+       "text_layer": "Partridge — belongs",
+       "scan": "Partridge—belongs"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n782/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n782/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 783,
+   "page": "503",
+   "lines": [
+    [
+     783,
+     10
+    ],
+    [
+     783,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 783,
+     "page": "503",
+     "text_layer": "The Red-legged Partridge was successfully acclimatized in England about 1770, when large numbers of eggs were hatched under domestic fowls on two estates in Suffolk; and as the result of this and subsequent introductions it is now thoroughly established, not only in the above county, but also in Norfolk, Lincolnshire, Cambridgeshire, Essex, some of the Midlands, and on dry ground along both sides of the Thames valley.",
+     "text": "The Red-legged Partridge was successfully acclimatized in England about 1770, when large numbers of eggs were hatched under domestic fowls on two estates in Suffolk; and as the result of this and subsequent introductions it is now thoroughly established, not only in the above county, but also in Norfolk, Lincolnshire, Cambridgeshire, Essex, some of the Midlands, and on dry ground along both sides of the Thames valley.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n782/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n782/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     8
+    ],
+    [
+     784,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "In the centre, east, and south of France it is generally distributed, and it is the only red-legged species indigenous to the Spanish Peninsula.",
+     "text": "In the centre, east, and south of France it is generally distributed, and it is the only red-legged species indigenous to the Spanish Peninsula.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     14
+    ],
+    [
+     784,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "The Red-legged Partridge is also found in the Azores, Madeira, and on the island of Gran Canaria: probably introduced by the early settlers.",
+     "text": "The Red-legged Partridge is also found in the Azores, Madeira, and on the island of Gran Canaria: probably introduced by the early settlers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     16
+    ],
+    [
+     784,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "In the Alps and the Apennines its progress east\\vard is barred by the presence of the larger and stronger C. saxatilis, which also occupies Sicily; Sardinia is held by the Barbary Partridge; but the Balearic Islands, Elba, Corsica, and part of North-western Italy are left to the ' French ' bird.",
+     "text": "In the Alps and the Apennines its progress eastward is barred by the presence of the larger and stronger C. saxatilis, which also occupies Sicily; Sardinia is held by the Barbary Partridge; but the Balearic Islands, Elba, Corsica, and part of North-western Italy are left to the ‘French’ bird.",
+     "differences": [
+      {
+       "text_layer": "east\\vard",
+       "scan": "eastward"
+      },
+      {
+       "text_layer": "' French '",
+       "scan": "‘French’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 400 %, the dot after “Apennines” is a pale speck, far smaller and paler than the points over the letters i beside it; a small-letter “its” follows in the same sentence; it is read as a speck of the paper and no stop",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "the Apennines its progress",
+        "picture_has": "the Apennines. its progress",
+        "class": "punctuation"
+       }
+      ],
+      "note": "UNCERTAIN, not a firm reading. Directly after 'Apennines', on the baseline, the picture shows a small round dot where the words have nothing. It is smaller and greyer than the full stops of the same line (for instance the one after 'settlers') and may be a speck in the paper or a worn point or comma; I cannot tell which from the picture. Everything else agrees, including the semicolons and the single curly quotation marks round French.",
+      "words": "In the Alps and the Apennines its progress eastward is barred by the presence of the larger and stronger C. saxatilis, which also occupies Sicily; Sardinia is held by the Barbary Partridge; but the Balearic Islands, Elba, Corsica, and part of North-western Italy are left to the ‘French’ bird.",
+      "then": "kept: enlarged to 400 %, the dot after “Apennines” is a pale speck, far smaller and paler than the points over the letters i beside it; a small-letter “its” follows in the same sentence; it is read as a speck of the paper and no stop"
+     }
+    ]
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     20
+    ],
+    [
+     784,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "Few species bear confinement better, for thousands of birds are carried about in cages during the greater part of their lives, owing to the southern practice of using them to lure their wild relatives within shot.",
+     "text": "Few species bear confinement better, for thousands of birds are carried about in cages during the greater part of their lives, owing to the southern practice of using them to lure their wild relatives within shot.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     24
+    ],
+    [
+     784,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "The scanty nest is usually on grassy banks, often in thick brushwood, and not infrequently in the side or on the top of a stack; the 15-18 eggs are yellowish-white, speckled with rufous-brown: measurements 1-6 by 1-25 in.",
+     "text": "The scanty nest is usually on grassy banks, often in thick brushwood, and not infrequently in the side or on the top of a stack; the 15–18 eggs are yellowish-white, speckled with rufous-brown: measurements 1·6 by 1·25 in.",
+     "differences": [
+      {
+       "text_layer": "1-6 by 1-25 in",
+       "scan": "1·6 by 1·25 in"
+      },
+      {
+       "text_layer": "15-18",
+       "scan": "15–18"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     27
+    ],
+    [
+     784,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "The food consists of leaves, seeds and insects, obtained chiefly on waste land of a drier and more open nature than that frequented by the Grey Partridge.",
+     "text": "The food consists of leaves, seeds and insects, obtained chiefly on waste land of a drier and more open nature than that frequented by the Grey Partridge.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     31
+    ],
+    [
+     784,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "The Red-legged Partridge occasionally perches on trees, and may often be seen on gates and palings.",
+     "text": "The Red-legged Partridge occasionally perches on trees, and may often be seen on gates and palings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     33
+    ],
+    [
+     784,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "The note is a grating chuk, chuk, chukar.",
+     "text": "The note is a grating chuk, chuk, chukar.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     39
+    ],
+    [
+     784,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "Length 13-5 in.; wing 6-25 in.",
+     "text": "Length 13·5 in.; wing 6·25 in.",
+     "differences": [
+      {
+       "text_layer": "13-5",
+       "scan": "13·5"
+      },
+      {
+       "text_layer": "6-25",
+       "scan": "6·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     39
+    ],
+    [
+     784,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "Length 13-5 in.",
+     "text": "Length 13·5 in.",
+     "differences": [
+      {
+       "text_layer": "13-5",
+       "scan": "13·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "label": "Length",
+   "value": "13·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "34.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     39
+    ],
+    [
+     784,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "wing 6-25 in.",
+     "text": "wing 6·25 in.",
+     "differences": [
+      {
+       "text_layer": "6-25",
+       "scan": "6·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "6·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "incub1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     27
+    ],
+    [
+     784,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "Incubation lasts 23 days.",
+     "text": "Incubation lasts 23 days.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     34
+    ],
+    [
+     784,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "The adult male has the bill red; crown grey; a black streak from each eye backwards and downwards to a gorget of the same colour; general upper parts hair-brown; tail-feathers chestnut; throat white; breast pearl-grey; belly fawn-colour; flanks greyish, handsomely barred with black and chestnut; legs red, with rudimentary spurknobs.",
+     "text": "The adult male has the bill red; crown grey; a black streak from each eye backwards and downwards to a gorget of the same colour; general upper parts hair-brown; tail-feathers chestnut; throat white; breast pearl-grey; belly fawn-colour; flanks greyish, handsomely barred with black and chestnut; legs red, with rudimentary spur-knobs.",
+     "differences": [
+      {
+       "text_layer": "spurknobs",
+       "scan": "spur-knobs"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 784,
+   "page": "504",
+   "lines": [
+    [
+     784,
+     39
+    ],
+    [
+     784,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 784,
+     "page": "504",
+     "text_layer": "The female is rather smaller and duller in colour, without any knobs on her legs.",
+     "text": "The female is rather smaller and duller in colour, without any knobs on her legs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n783/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "nest1",
+     "range2",
+     "range3",
+     "range4",
+     "range5",
+     "nest3",
+     "food1",
+     "habits2",
+     "voice2",
+     "size1",
+     "number1",
+     "number2",
+     "incub1",
+     "look1",
+     "female1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 783,
+   "parts": [
+    [
+     "Owing to similar",
+     "East Anglia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 783,
+   "parts": [
+    [
+     "There it has",
+     "walking it up;"
+    ],
+    {
+     "leaf": 784,
+     "p": [
+      "but since 'driving",
+      "the table."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 784,
+   "parts": [
+    [
+     "In the Channel",
+     "almost unknown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 784,
+   "parts": [
+    [
+     "On the Rock of",
+     "footing here."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "nest1",
+  "range2",
+  "range3",
+  "range4",
+  "range5",
+  "nest3",
+  "food1",
+  "habits2",
+  "voice2",
+  "size1",
+  "number1",
+  "number2",
+  "incub1",
+  "look1",
+  "female1"
+ ]
+}

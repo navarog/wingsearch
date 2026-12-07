@@ -1,0 +1,946 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sitta canadensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small songbird climbs up and down the trunks and big branches of trees to look for food. On the way down it often goes head first.",
+   "key_sha256": "1937b4c36c0e772017572d3f102c6389365e280b7d28b25e973d6191506b7f79",
+   "note": "The grounds say it 'forages on […]' and is 'hitching itself up […]'. The line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s7",
+    "wp:Feeding_behaviour_and_diet/p1/s1",
+    "wp:Feeding_behaviour_and_diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can “walk” along a branch’s underside, too.",
+   "key_sha256": "9850f241d595e6c6acf64f1dcf0d6d0106a7924daac00d059c537c170fe82ca1",
+   "note": "The ground says 'It can \"walk […].'",
+   "rests_on": [
+    "wp:Feeding_behaviour_and_diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Woodpeckers and creepers prop themselves on their tails when they climb. This bird does not.",
+   "key_sha256": "83178c7b1ae629c891f8df1929dbdc996de94a3910729c3f85dc13b226033996",
+   "note": "The ground says 'Unlike woodpeckers and […].'",
+   "rests_on": [
+    "wp:Feeding_behaviour_and_diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11 cm",
+   "key_sha256": "c9e17defe931e2c6383bd2b26b871ca32bbc9c27295fa78489d8c4d216af1ec0",
+   "note": "The sentence gives 'measuring 4.5 in […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 22 cm",
+   "key_sha256": "1089403c9682d511d867f3e15b4dd7e9bd006e7473e45f8c20585983d9d14eec",
+   "note": "The sentence gives 'a wingspan of […])', so the figure is the wingspan and not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 9.9 g",
+   "key_sha256": "1d18c142dcea7968287154d629383deb91445c0004c412a012ad4d952942548f",
+   "note": "The sentence gives 'a weight of […])'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is blue-grey above and rusty, or cinnamon, below. Its cap is black. A white stripe runs over the eye and a black one through it; the throat is white and the straight bill grey.",
+   "key_sha256": "3be93f64381ff712b249fbfdabfdd0fffc46cb7c3515fc0a9add21a08fac1dd6",
+   "note": "Every part is in the grounds: 'The adult has […]', 'underparts are rust-coloured' and 'a white […])'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female wear much the same feathers. A grown male is a brighter orange below; females and young birds have duller heads and are paler underneath.",
+   "key_sha256": "53136def3acc88595580589075f31fe9e4da646d0e888666b26dacf7035a4337",
+   "note": "The ground says 'Sexes are similarly […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book says of the female that her crown is like her back, and that the stripe along the side of her head is merely blackish.",
+   "key_sha256": "1a973851bad5c514795384d78a0ec076aee1f546fdaadf126c1fd94f12ed63b8",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says '♀: Crown like back; lateral stripe on head merely blackish.' The kind of source and the year match.",
+   "rests_on": [
+    "female"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food changes with the season: mostly insects in summer, now and then one caught in the air, and conifer seeds in winter.",
+   "key_sha256": "f57f75da8fb584a6bd436eab27a3d866151509609dca996309ec287fe0761af4",
+   "note": "The grounds say the 'diet changes depending […]' and 'In the summer […].' The line keeps the hedges 'mostly' and 'occasionally' ('now and then').",
+   "rests_on": [
+    "wp:Feeding_behaviour_and_diet/p2/s1",
+    "wp:Feeding_behaviour_and_diet/p2/s2",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sunflower seeds, suet and peanut butter are what it takes at bird feeders.",
+   "key_sha256": "a8f3f9145b3c4d638ce04f30caa212818356849b94636430ecd1b1dbef66c71b",
+   "note": "The ground says \"At feeders, it […].\" The line names the same three foods and adds no \"only\".",
+   "rests_on": [
+    "wp:Feeding_behaviour_and_diet/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–8 eggs",
+   "key_sha256": "442e9efecc344d806f0dc8a7fa81d025a47f78455e78e0f0e23191431b9cefea",
+   "note": "The ground says \"The female lays […])\". The span 2–8 is given as the full range, which is how the line gives it.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–13 days",
+   "key_sha256": "0aedf1c421be7a3152a624790676ad9f59e80c7b20b4fed428c638410bfd406b",
+   "note": "The ground says \"Incubation is done […].\" The number, unit and span all match.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "nestling",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the young spend in the nest: 2–3 weeks",
+   "key_sha256": "14fc118425066e2c689aa4ed8bf4a21efda19d33ed4534e659001ebefb555eec",
+   "note": "The ground says the young \"stay in the […]\". The line matches.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high the nest hole is: 1.53–37 m",
+   "key_sha256": "62708ef765e036ec2c6a6350700fc958298df1d1b6d5350a9a14cb268c7cb643",
+   "note": "The ground says \"excavates its own […] ... above ground\". The span and unit match, and the name of the figure fits.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "nest-u",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual height: about 4.6 m",
+   "key_sha256": "0cb305ddf6f17c05be6aedc1e8dd81036b1751dcf370921d2fda14e665e81d74",
+   "note": "The ground says \"usually around 4.6 […])\". The line keeps the hedge as \"usual\" and \"about\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a hole that it digs for itself in dead wood, often not far above the ground. The pair share the digging, which takes from one week to eight.",
+   "key_sha256": "48cd4f93ff8d99ca834141107dfcff1611c6c3a64a3a0ebbde6b28e255b55784",
+   "note": "The grounds say \"excavates its nest […]\" and \"Excavation is done […].\" The line keeps the hedge \"often\" and the span.",
+   "rests_on": [
+    "wp:lead/p1/s9",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each egg is white, cream or pinkish under a cover of reddish-brown speckles. A clutch is usually 5 or 6 eggs.",
+   "key_sha256": "1748028d13a2b8a51d94a58772682666a37f5909b94cebb940ed91156ff2c9b6",
+   "note": "The ground says the eggs \"are white, creamy […]\" and gives \"usually 5–6\". The line keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg is 1.0–1.3 cm across and 1.5–1.8 cm from end to end.",
+   "key_sha256": "3a8a5277cbd4ded1784e9caa0bd094818974fd8f9d36f44093f0e95eccb5524e",
+   "note": "The ground says \"(1.5–1.8 cm […] ... (1.0–1.3 cm) wide\". The line has width 1.0–1.3 cm and length 1.5–1.8 cm, which match.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call sounds high, nasal and weak. Written down, it is “yenk” or “ink”.",
+   "key_sha256": "13e16d6dc5eb3fee2834d1b72d14c5c16d8cd6e100148b2d23f3565962f5523b",
+   "note": "The grounds say \"call is high […]\" and \"Transcribed as yenk […]\". The line says the same.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "court",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To court a female, a male turns his back to her, lifts his head and his tail, lets his wings droop and sways from one side to the other.",
+   "key_sha256": "73979c626e6c5d21d459806ca2ce9a14c55c7d96fa9e8f317bfb8c60411662a0",
+   "note": "The grounds say 'lifting his head […]'. The line restates this without adding anything.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "pair",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs and broods the young; both parents bring the food.",
+   "key_sha256": "5ddcd292cd581ec4de3327e4ff6171c464c68300825942b295e446b7e14aab06",
+   "note": "The grounds say 'Incubation is done […] the young are 'brooded by the […]'. The line matches.",
+   "rests_on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South of the United States is filled whole for the book’s “S. States”, the Southern States. Its “Temperate N. Am.” and its “northern tier of States” are not drawn: “About this map” says why.",
+   "key_sha256": "e74b51bfec935b8e9f142b4ba05aba5d2a462cb3da5e348b4d1f0d3ae966daa5",
+   "note": "The book says 'winters S. through the S. States', and the legend fills South (United States of America) as Winters. The grounds list 'Temperate N. Am' and 'northern tier of States' under 'Named in the book, not drawn'. The grounds do not show the 'About this map' text itself, so the claim that it says why rests only on that list.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conifer forests are where it breeds: across Canada and Alaska, and in the north-east and the west of the United States.",
+   "key_sha256": "50bfafaac09d9bb0ddccb90694bf289a327d74bddfdbfd4eb2037e9daded56a5",
+   "note": "The grounds say 'breeds in coniferous […]'. The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often a resident, staying all year. Yet it regularly moves farther south when its food supply fails; how many birds go, and where they winter, differs from one year to the next.",
+   "key_sha256": "d41e3b026f6abd2189d07b2731d60d9f2b115afc4738f92e20a592036e94ead2",
+   "note": "'Often a permanent resident' keeps its hedge in 'often a resident'. 'Regularly irrupts further […]' and 'number migrating and […]' are carried faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Habitat_and_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then some reach the north of Mexico, where the bird is a rare visitor in winter.",
+   "key_sha256": "852ea67047be315de6a600e32a9bef881ee05b0747dc43c3921a653f9d16662e",
+   "note": "The grounds say 'They sometimes reach […]'. 'Now and then' keeps the hedge of 'sometimes'.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it breeding from the northern tier of States northward, and farther south only in mountains. The book calls the bird common in woodland.",
+   "key_sha256": "8afa49e364aee70490743af07b909f1f6df57e4ccf8083ad4f4b681d064ae02b",
+   "note": "Coues, Key to North American Birds, 1903, says 'breeding from the northern tier of States northward, and further south only in mountainous regions' and 'common in woodland'. The kind of source and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range across the world is large, and its numbers are going up.",
+   "key_sha256": "a8d782bf80b6127fcfb6acf5035307361eef55f719667c54e530596d09eefd53",
+   "note": "The grounds say 'its large global […] line matches.",
+   "rests_on": [
+    "wp:Conservation_status_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Americas a law protects it, a Migratory Bird Treaty Act that dates from 1918.",
+   "key_sha256": "03edf417b30ff2feb28f5b24391fc5203ffc33644c99902bc0b42eef9cb09da6",
+   "note": "The grounds say 'In the Americas […]'. The line matches.",
+   "rests_on": [
+    "wp:Conservation_status_and_threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its life span: about 6 years",
+   "key_sha256": "b1a35aa8a9f2509014f1858cd0b05640120de1781384e6af0c843aad83fee5cc",
+   "note": "The grounds say 'Lifespan is around […]'. The line's 'about 6 years' keeps the same number and hedge.",
+   "rests_on": [
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "guad",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It once lived on Guadalupe, an island off Mexico’s west coast. It seems to be gone from there: the last known record on the island is from 1971.",
+   "key_sha256": "a968b855905d254a2f1ba6e3ed8431cb1cfcb6d7d9730c0825e86805363d09a1",
+   "note": "'formerly resident on […] ... dating from 1971'. The line keeps the hedge as 'seems to be gone'.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female smear sap round the entrance to their nest hole, presumably to help keep predators away.",
+   "key_sha256": "a8f51ddd78730db38d63911ba2e57b4d223875fc75a736a61aa7f73781cd4e35",
+   "note": "'The pair smears […]'. The line keeps 'presumably', and 'male and female' is a plain reading of 'the pair'.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People compare its call to a child’s noisemaker, a tin trumpet or a toy horn made of tin.",
+   "key_sha256": "2a05fe4e1ed7e4515c16c35d594f2a887a8d428a096250d9bb241fd1b0bfcf71",
+   "note": "'likened to a […]' and 'likened to a […]'. All three comparisons are in the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe this bird is a stray, and an extremely rare one. Yet one bird came safely through a winter in eastern England.",
+   "key_sha256": "484163bbab3be0cb493e7d1ed4a91736c6787ac14bb746d2d2b06742ead8c2e1",
+   "note": "'an extremely rare […]'. The line leaves out the two records but adds nothing.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word “nuthatch” began as “nuthack”. It tells of a habit: the bird jams a nut into a crack in the bark of a tree, then hacks at it till it breaks open.",
+   "key_sha256": "7d9184fe92d9abd314ef46e00df222f148df66dde521e944757daa2dde53f628",
+   "note": "'a linguistic corruption […]'.",
+   "rests_on": [
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The “red breast” of its name is the male’s underparts, which are rusty in colour.",
+   "key_sha256": "a17156c7c353cf4c2c21289d3385e45346a37fb79227608088cd51599544f9f3",
+   "note": "'\"Red-breasted\" is […]'.",
+   "rests_on": [
+    "wp:Etymology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Red-bellied Nuthatch, and also the Canada Nuthatch.",
+   "key_sha256": "b78c181cd76c932d2fc305f7e533ab676bbd6bf147c5a4c18aac9c2208a447ee",
+   "note": "Coues, Key to North American Birds, 1903, prints 'Red-bellied Nuthatch. Canada Nuthatch.' The kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Sitta canadensis. The second word is Neo-Latin and means “belonging to Canada”.",
+   "key_sha256": "c7f8ec67f3e104f3bbce0d8011553d23dd3b802da35de9eb1a767a63894d8e68",
+   "note": "'(Sitta canadensis)' and 'The specific epithet […]\"'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mathurin Jacques Brisson, a French zoologist, described the bird in 1760, from a specimen that had been collected in Canada. He called it Le torchepot de Canada in French.",
+   "key_sha256": "e5925a7914de9b7a55391cab67a5ff430f44d1ac996f949b9f19f0b49ee3e5d2",
+   "note": "'In 1760, the […]' and 'He used the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two rows of 1903 are a book’s measures of a grown male.",
+   "key_sha256": "eddb14a5f16752650fb4f72b50417555ee2425725a81cd669e272b65326d3e8c",
+   "note": "Both 1903 rows rest on Coues's '♂, adult: ... Length 4.50–4.75' and 'extent 8.00–8.50', so they are a grown male's measures. In inches these give 11.4–12.1 cm and 20.3–21.6 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "47507ea3c462035aebcae5ed42afbfc932e11e884c84d555c335dbb1665060c2",
+   "note": "The picture under “insects” is described as “a scarab beetle” and judged a stand-in for the word, so a beetle does stand for “insects”.",
+   "rests_on": [
+    "wp:lead/p1/s8",
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Temperate N. Am.”, and the map does not draw it: a part of a continent, told by its climate; no area of the map’s set has that name.",
+   "key_sha256": "8b102d16c9aba8d2500bdc0bffa361c558494631b74bf7ed8c4e0605c87bc844",
+   "note": "The book's words begin “Temperate N. Am.”, a part of a continent named by its climate. The map's legend lists it under “Named in the book, not drawn”.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeding from the northern tier of States northward, and further south only in mountainous regions”, and the map does not draw it: a limit and a direction (“from … northward”), then a kind of country (“mountainous regions”); no area of the map’s set is called the northern tier of States.",
+   "key_sha256": "4caf1286bab36d4329401c3c314e343496441b726894ffffb5b7af417368caaa",
+   "note": "“breeding from the northern tier of States northward, and further south only in mountainous regions” is a limit with a direction, then a kind of country. The map lists it as named in the book but not drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The winter land, the South of the United States, is from a book of 1903. The breeding lands are from one sentence of Wikipedia’s, each filled whole; the map’s West holds Hawaii too, which the sentence does not name. The Midwest is not filled, nor is the north of Mexico, named in a line below.",
+   "key_sha256": "f9057491f13826e7a49be5e72da2e2979f131430624d532ed0bc9729cbe7661e",
+   "note": "The South (winters, from the 1903 book), the breeding areas, the unfilled Midwest and the unfilled north of Mexico all match the map's grounds. That the map's West “holds Hawaii too” is not shown by any ground; the extent to 177° W does not settle it.",
+   "rests_on": [
+    "nest1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Habitat_and_range/p1/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” (a region of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters S. through the S. States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "698e015a485bada2f66db7e6f63f6634db6c1f78381246a912e886bf01aad213",
+   "note": "“winters S. through the S. States” names the Southern States as the bird's winter land. That matches the area South (USA) under Winters, and the book may mean only part of it, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "75d81d0aece81652a17cfc2bce498bad250173cc864e0ee65ccd33236087b170",
+   "note": "“It breeds in […]” says without hedge that the bird breeds in Canada.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4aab73feec6f85c247a85acdce6b94881cf1f124448a9321ec6093832c2d3994",
+   "note": "“breeds … across Canada, Alaska” says without hedge that the bird breeds in Alaska.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Northeast (United States of America)” and “West (United States of America)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “northeastern and western United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5c29719f4a05af1c9f836a2b39ba055ed0cb29e4cf609f10c6954bbf7dd679dc",
+   "note": "“breeds … across … the northeastern and […]” carries Breeds for the areas Northeast and West of the USA.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c40ac9579bc11a532079f5024898a405dd24282c602d8f7d9ac6380b744a1066",
+   "note": "The sentence gives only “Least Concern” by the IUCN, with no year. It states no other or newer status.",
+   "rests_on": [
+    "wp:Conservation_status_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9d89e29edf2b579d87ac3adc073e4deecc866e1d88205949c594ed511c8e779d",
+   "note": "The sentence speaks of the bird being extirpated on Isla Guadalupe, last recorded in 1971. It states no Red List status of the bird at all.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Head first down the trunk",
+   "key_sha256": "ee9323710e030751eec6046191433e4f138d769f8c8d66e8ade7b1c731d96eca",
+   "note": "The grounds say \"It goes headfirst […]\" and that it forages \"on […]\", which carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s7",
+    "wp:Feeding_behaviour_and_diet/p1/s1",
+    "wp:Feeding_behaviour_and_diet/p1/s2",
+    "wp:Feeding_behaviour_and_diet/p1/s3",
+    "wp:Feeding_behaviour_and_diet/p1/s4",
+    "cap138"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "93de80ec2dad2da918f0e67bb3fc00b654a6a36d27d0fa9aa8b3b03394f97f6a",
+   "note": "The 11 cm stands under \"measuring 4.5 in […]\", so the row name is right.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length in a 1903 book",
+   "key_sha256": "2fb3fa0164ea667f325d9b90552e15ee77ca7e21021d155db746cb09992a2e8b",
+   "note": "\"♂, adult: … Length 4.50–4.75\" in Coues 1903 converts to 11.4–12.1 cm, so this is a male's length in a 1903 book.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c8f5e73fecaae1ad43d9bbfc5b4bf9ad228673063693548c752f94e8536a68a8",
+   "note": "The 22 cm stands under \"a wingspan of […])\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings, spread, in a 1903 book",
+   "key_sha256": "66f9bc77b365e6339cd7072068ea142e7903bea1a32cf0fe385897d2c1b6ce11",
+   "note": "\"♂, adult: … extent 8.00–8.50\" in Coues 1903 converts to 20.3–21.6 cm, and \"extent\" means the spread wings.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2d59109d2226d161089fe9fcb62181bec3318acd3213503891b0305218d2ede6",
+   "note": "What stands under the title is length, wingspan, weight and plumage, all from the cited sentences, so \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "ext",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "female"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song, in Wikipedia’s words",
+   "key_sha256": "68e0c059a745d6b44e4a080c4a095ef8a6d01fc4f0aa58420583513f7318efe1",
+   "note": "The block is Wikipedia's own sentence \"Its song is […]\".",
+   "rests_on": [
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voice and ways",
+   "key_sha256": "089796d745b867ecbefc3c54351353401cd83546a4ee40268d0b101580bae13f",
+   "note": "What stands under the title is call, song, courtship display and care of the eggs and young, which fits \"Voice and ways\".",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s3",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "4711e60742ca32ebe70c3f4a8d7167b9e4b5979a11e58fd982ccd21043a450c3",
+   "note": "What stands under the title is breeding range, residency and irruptions, winter visits to Mexico and the 1903 book's range, all about where it lives.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:Habitat_and_range/p1/s1",
+    "wp:Habitat_and_range/p1/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "a89266201fe355c93d6254b9a10056873135fa7399fae9c0e294f3b4f23bad9c",
+   "note": "The title fits what stands under it: the Least Concern rating, the Migratory Bird […] protection and the loss from Isla Guadalupe are conservation matters, and 'Lifespan is around […]' is the life span. It claims nothing beyond these grounds.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status_and_threats/p1/s1",
+    "wp:Conservation_status_and_threats/p1/s2",
+    "wp:Breeding/p3/s6",
+    "wp:Habitat_and_range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The winter land, the South of the United States, is from a book of 1903. The breeding lands are from one sentence of Wikipedia’s, each filled whole. The Midwest is not filled, nor is the north of Mexico, named in a line below.",
+   "key_sha256": "0a80c6d8a112b8d67ec486b062477efc04015de6f8d64d736393ac75ed4ac406",
+   "note": "The map rule lists Breeds: Canada, Alaska, Northeast, West, all from 'It breeds in […]'. It lists Winters: South (United States), from the 1903 Coues line 'winters S. through the S. States'. The Midwest and northern Mexico are not among the filled areas, and northern Mexico is named in the page line 'Now and then some reach the north of Mexico'.",
+   "rests_on": [
+    "nest1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Habitat_and_range/p1/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The South of the United States is filled whole for the book’s “S. States”, the Southern States. Its “Temperate N. Am.” and its “northern tier of States” are not drawn: “About this map” says why.",
+   "key_sha256": "ef6f2490be8bd2ce48cb4a1bc092bd57298265bc9ca323764775f0f8039cb149",
+   "note": "The book says \"winters S. through the S. States\", which carries the South filled under Winters. The map statement confirms that \"Temperate N. Am\" and the \"northern tier of States\" clause are named in the book but not drawn. The \"About this map\" reason is not among the grounds, so I could not check it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The winter land, the South of the United States, is from a book of 1903. The breeding lands are from one sentence of Wikipedia’s, each filled whole. The west of the United States, where that sentence also has the bird breeding, is not filled; nor is the Midwest, nor the north of Mexico, named in a line below.",
+   "key_sha256": "8f7322b265ee7d77b3e4ce942278de0b5b192ded0e28590484bc531ea8be2ade",
+   "note": "The map fills only Canada, Alaska and the Northeast under Breeds, though the sentence also says \"western United States\". The South is filled for the 1903 Coues book. Neither the Midwest nor Mexico is filled, and northern Mexico is named below as a place of \"rare winter visitors\".",
+   "rests_on": [
+    "nest1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Habitat_and_range/p1/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Northeast (United States of America)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northeastern and western United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "63351c3ae8c8390866ec2b7ea3edd05627a6ac1ba655d4797a01e1e53362f564",
+   "note": "\"It breeds in […] ... the northeastern ... United States\" names the Northeast as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "317fe169085c4f16f2542dfda0a3342f3f6ec2fb30d7818fd495ef6094966f81",
+   "note": "The title stands over where the bird breeds, winters and stays as a resident, as the grounds state it (\"breeds in […]...\", \"winters S. through the S. States\", \"often a permanent […] claims nothing more than these.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:Habitat_and_range/p1/s1",
+    "wp:Habitat_and_range/p1/s2",
+    "nest1"
+   ]
+  }
+ ]
+}

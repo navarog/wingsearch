@@ -1,0 +1,25 @@
+{
+ "bird": "Hirundo rustica",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf325",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird flying to the left, its bill open just behind a small insect in the air. It is dark, with white on its underside, and has long pointed wings and a deeply forked tail that ends in two long thin feathers.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving of a swallow seen from the side, flying to the left with its bill wide open and a small winged insect in the air just in front of the bill. The bird is dark, with a white patch on the underside by the base of the tail, long pointed wings swept back, and a deeply forked tail ending in two long thin feathers, so everything the line says can be seen and it adds nothing that is not there. It leaves out the background of fine horizontal lines standing for sky, the pale ring round the eye, the lighter chin and throat under the open bill, and the white streaks on the tail feathers.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf325",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 163, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top of the page is 163, beside the running head HIRUNDINIDAE, and the figure stands in the upper part of the page, above the heading THE SWALLOW and the first lines of text. I searched the four quarters and read no name, initials or monogram on the figure; the only marks near lettering are faint show-through of print from the back of the leaf at the upper right and a short irregular stroke in the shading at the lower right that forms no letters. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

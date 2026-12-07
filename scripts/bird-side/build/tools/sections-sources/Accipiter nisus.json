@@ -1,0 +1,26 @@
+{
+ "bird": "Accipiter nisus",
+ "files": {
+  "sections/wikipedia/Eurasian_sparrowhawk.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_sparrowhawk",
+   "fetched": "2026-12-06T15:14:47Z",
+   "bytes": 600591,
+   "sha256": "1bfef19fcb7ac0ea25b729c818b0b0057f762afaa20618c15adcf403df2f7934",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25380.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25380.json",
+   "fetched": "2026-12-05T02:52:34Z",
+   "bytes": 264741,
+   "sha256": "b0e60e91ab711e98754e70c0ab45346f05a4921f4f78586051df81661dcb7824",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25380.html": {
+   "url": "https://www.wikidata.org/wiki/Q25380",
+   "fetched": "2026-12-06T15:14:58Z",
+   "bytes": 953300,
+   "sha256": "f06fe07c2f38d631fea7a3900c4bb49bc6db44d17a3ece7bd8c9874ccb274167",
+   "licence": "CC0 1.0"
+  }
+ }
+}

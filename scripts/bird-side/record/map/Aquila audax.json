@@ -1,0 +1,29 @@
+{
+ "bird": "Aquila audax",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "universally spread over the southern portion of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "as numerous in Tasmania",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Swan River on the west to Moreton Bay on the east",
+   "why": "the two ends of a stretch (“from … to …”), a river and a bay; no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "all the larger islands in Bass’s Straits",
+   "why": "islands named only by the strait they lie in; no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

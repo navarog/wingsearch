@@ -698,6 +698,21 @@
    "line": "Not shown: the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Chestnut-collared longspur”, the revision of 1 December 2026: its section Description gives a weight in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 399–400: none. Wikidata, item Q927367, as it stood on 4 December 2026: one mass, 2.03 gram, marked “birth weight”; none of a grown bird.",
    "key_sha256": "243a8e9dfc8e5e145afc24da73830bc59595c6dbb9081bf3deb9ca9f5a79041e",
    "note": "The weight stands only in the list under \"Description\" (\"Weight: 0.6–0.8 oz (17–23 g)\"), which follows the line \"Measurements:\"; no sentence gives it. Coues's passages give no weight, and Wikidata's only mass is \"2.03 gram\" marked \"birth weight\", so the claims hold, though \"Measurements:\" is a line of text rather than a true heading."
+  },
+  {
+   "bird": "Calcarius ornatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "0852dc9b8a3dbadb1df37f002bffd6a2912abd32d56b0c81727e5554ba77525e",
+   "note": "The words \"seeds\", \"beetles\" and \"ants\" all stand in the sentence \"Their diet consists […].\" The picture under \"beetles\" is described as \"it looks like an Egyptian scarab\" and is judged a stand-in, which the note says plainly.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s1",
+    "wp:Diet_and_foraging/p2/s1",
+    "wp:Diet_and_foraging/p2/s1"
+   ]
   }
  ]
 }

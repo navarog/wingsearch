@@ -1,0 +1,26 @@
+{
+ "bird": "Falco vespertinus",
+ "files": {
+  "sections/wikipedia/Red-footed_falcon.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-footed_falcon",
+   "fetched": "2026-12-06T15:16:36Z",
+   "bytes": 228381,
+   "sha256": "f1adfef7c1bffc70a57b8b406280c291a2aa3961bce3d53b1c52aee76b2c27b8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q179625.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q179625.json",
+   "fetched": "2026-12-05T05:50:40Z",
+   "bytes": 199739,
+   "sha256": "adcc3ccaae83f97dae73bd97884c6054e24422a54506c5b6a9061a1d286fb74a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q179625.html": {
+   "url": "https://www.wikidata.org/wiki/Q179625",
+   "fetched": "2026-12-06T15:16:47Z",
+   "bytes": 701769,
+   "sha256": "48cf9c54fd4e363dbb3bed636dbc9587d6ebd0d2fbe488f4df96807c41543522",
+   "licence": "CC0 1.0"
+  }
+ }
+}

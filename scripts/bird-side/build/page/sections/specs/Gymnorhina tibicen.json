@@ -1,0 +1,943 @@
+{
+ "bird": "Gymnorhina tibicen",
+ "slug": "australian-magpie",
+ "name": "Australian Magpie",
+ "sources": {
+  "wikipedia": "Australian_magpie",
+  "wikidata": "Q1140949"
+ },
+ "why": [
+  "The lead is the voice: the article ranks the bird among the best-regarded songbirds of Australia, the Latin word in its scientific name means flute-player, and the 1865 book, which calls it the Piping Crow-Shrike, cannot put its notes into words. The page has no picture, because the packet names no figure of the book.",
+  "Swooping, the other thing the bird is known for, fills Behaviour, where the article gives numbers: two shares as figures and two distances on one ruler. The map shows how the knowledge of the bird has grown: the 1865 book believed it confined to New South Wales; Australia and the two main islands of New Zealand are filled for sentences of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The flute-player",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In Australia it ranks with the most highly regarded songbirds. It has many kinds of call, and many of them are complex.",
+      "on": [
+       "wp:Magpie_Sounds/p2/s1",
+       "wp:lead/p3/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The word tibicen in its scientific name is Latin for “flute-player” or “piper”: a nod to the bird’s tuneful call.",
+      "on": [
+       "wp:Taxonomy_and_nomenclature/p1/s1",
+       "wp:Taxonomy_and_nomenclature/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "carol",
+      "say": "Pairs often carol: one bird starts a loud, musical call and a second joins in, sometimes more. It announces their territory, or defends it.",
+      "on": [
+       "wp:Magpie_Sounds/p3/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Bird species it can mimic",
+       "stat": {
+        "id": "mimic",
+        "fig": "35",
+        "unit": "species",
+        "as": "over 35 species",
+        "on": [
+         "wp:Magpie_Sounds/p2/s2"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "pen",
+      "say": "The writer of an 1865 book found its notes impossible to describe.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "penq",
+      "quote": "voice1",
+      "from": "To describe the notes",
+      "to": "power of my pen"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "37–43",
+         "unit": "cm",
+         "as": "37 to 43 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "65–85",
+         "unit": "cm",
+         "as": "65–85 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy, grown",
+        "stat": {
+         "id": "weight",
+         "fig": "220–350",
+         "unit": "g",
+         "as": "220–350 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are black and white, pure and glossy. Male or female, it has a black head, wings and underparts, and white shoulders.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The back of a male’s head is pure white; on a female the white shades into grey.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers open ground with scattered trees or a forest not far off: grassland, fields, and where people live, in parks, gardens, streets and golf courses.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It nests and shelters in trees, and looks for its food mainly on the open ground.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Much of its time is spent on the ground, where it walks on its long legs; it does not waddle or hop.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is an 1865 book’s word. “Ants” and “caterpillars” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is invertebrates, found on or near the ground: snails, spiders, scorpions, millipedes, earthworms and many kinds of insect.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1865 book: it lives almost entirely on insects, and devours an immense number of locusts and grasshoppers.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "toad",
+      "say": "The cane toad is poisonous, but the magpie has learnt to eat it safely: it flips the toad over and eats the underparts.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "two to five light blue or greenish eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "either three or four in number",
+         "to": "either three or four in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "20",
+        "unit": "days",
+        "as": "around 20 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A bowl of sticks makes the nest, with a softer lining such as bark and grass. Only females build, generally high in a tree fork.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1865 book calls the nest round, deep and open, with sticks, leaves and wool outside.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its oval eggs are light blue or greenish and measure about 30 mm by 40 mm.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "broods",
+      "say": "An 1865 book: breeding lasts from August until January, and each pair generally rears two broods.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In spring, and now and then in autumn, some breeding magpies, a small minority, turn aggressive: they swoop at anyone who comes near their nests, and attack.",
+      "on": [
+       "wp:lead/p3/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Magpies that swoop",
+       "stat": {
+        "id": "pct",
+        "fig": "9",
+        "unit": "%",
+        "as": "less than 9%",
+        "on": [
+         "wp:Targets/p1/s1"
+        ],
+        "q": "under"
+       },
+       "whose": "It has been hard to estimate."
+      },
+      {
+       "kicker": "Attackers that are male",
+       "stat": {
+        "id": "male",
+        "fig": "99",
+        "unit": "%",
+        "as": "around 99%",
+        "on": [
+         "wp:Targets/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Walkers: distance from the nest",
+        "stat": {
+         "id": "d-walk",
+         "fig": "50",
+         "unit": "m",
+         "as": "around 50 m",
+         "on": [
+          "wp:Targets/p1/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Cyclists: distance from the nest",
+        "other": true,
+        "stat": {
+         "id": "d-bike",
+         "fig": "100",
+         "unit": "m",
+         "as": "around 100 m",
+         "on": [
+          "wp:Targets/p1/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "At about these distances it is generally known to attack."
+     }
+    },
+    {
+     "line": {
+      "id": "hat",
+      "say": "A broad-brimmed hat or an umbrella will put an attacking bird off. Bicycle helmets and beanies help little: the birds go for the neck and each side of the head.",
+      "on": [
+       "wp:Prevention/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "name3",
+       "from": "universally diffused over the colony of New South Wales",
+       "to": "universally diffused over the colony of New South Wales"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "New South Wales is filled for an 1865 book, whose writer believed the bird confined to that colony. The other fills rest on sentences of Wikipedia’s.",
+    "on": [
+     "name3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AUS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "most of Australia"
+     }
+    },
+    {
+     "area": "su-NZN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:New_Zealand/p1/s2",
+      "from": "the North"
+     }
+    },
+    {
+     "area": "su-NZS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:New_Zealand/p1/s2",
+      "from": "eastern South Island"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New South Wales is filled from a book of 1865; Australia and the two main islands of New Zealand, each whole, for sentences of Wikipedia’s, though they say “most of Australia” and “eastern South Island”. Southern New Guinea, named below, is not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives across most of Australia, except Cape York’s tip, two deserts (the Great Sandy and the Gibson) and Tasmania’s south-west; and in the Trans-Fly, in the south of New Guinea.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Over 1,000 were taken to New Zealand between 1864 and 1874, to control farm pests. Later they were judged to be pushing out native birds; now they are treated as a pest.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:New_Zealand/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is common and widespread, and has taken well to living beside people.",
+      "on": [
+       "wp:lead/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1865 book: with the slightest protection it grows so tame that it perches round houses in small families of six to ten.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Australia it is a protected native bird, so killing or harming one is against the law.",
+      "on": [
+       "wp:Prevention/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long it generally lives",
+        "stat": {
+         "id": "life",
+         "fig": "25",
+         "unit": "years",
+         "as": "around 25 years",
+         "on": [
+          "wp:Description/p2/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Oldest ages on record",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "30",
+         "unit": "years",
+         "as": "up to 30 years",
+         "on": [
+          "wp:Description/p2/s3"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A magpie knows people apart: research has shown it can tell at least 100 of them from one another.",
+      "on": [
+       "wp:lead/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It may swoop less readily at a person it has befriended.",
+      "on": [
+       "wp:lead/p3/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In a 2022 study, researchers put tracking devices on magpies in a specially made harness. The birds helped one another to get them off.",
+      "on": [
+       "wp:Behaviour/p5/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Magpies that live close to people have been noted copying human speech.",
+      "on": [
+       "wp:Magpie_Sounds/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "They have also been known to copy other sounds around them, such as the noise of emergency vehicles in the bushfire season of 2019-20.",
+      "on": [
+       "wp:Magpie_Sounds/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It got its name because its colours are like those of the Eurasian magpie. The two birds are not close relatives.",
+      "on": [
+       "wp:Taxonomy_and_nomenclature/p4/s1",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book heads its account “Piping Crow-Shrike”, and gives “Ca-ruck” as the name among the Aborigines of New South Wales.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "An 1865 book names cleared lands, open flats and plains edged with belts of trees as its favourite places.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "it says in old words what the first line of Habitat says; left out for length"
+  },
+  {
+   "say": "It paces across open ground, methodically hunting for insects and for their larvae, and probes the earth with its bill.",
+   "on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s4"
+   ],
+   "why": "left out for length; Habitat already has it feeding on open ground"
+  },
+  {
+   "say": "The attacks start when the eggs hatch, get more frequent and more severe while the chicks are growing, and fade once the young have left the nest.",
+   "on": [
+    "wp:Swooping/p1/s3"
+   ],
+   "why": "left out for length; Behaviour keeps the numbers and one line of advice"
+  },
+  {
+   "say": "The writer of the 1865 book was sorry that his readers could not listen to the notes in the wild, as he had.",
+   "on": [
+    "voice1"
+   ],
+   "why": "left out for length; the lead keeps his words on the notes"
+  },
+  {
+   "say": "In winter and spring a group sings a short, repeating form of the carol just before dawn, and again in the twilight after sundown.",
+   "on": [
+    "wp:Magpie_Sounds/p3/s5"
+   ],
+   "why": "the lead has the carol itself; left out for length"
+  },
+  {
+   "say": "A bird by itself may warble quietly; such songs have been recorded lasting up to 70 minutes.",
+   "on": [
+    "wp:Magpie_Sounds/p3/s1",
+    "wp:Magpie_Sounds/p3/s2"
+   ],
+   "why": "the build has no unit for minutes, and the lead has its four tiles"
+  },
+  {
+   "say": "A poem from New Zealand, Denis Glover’s “The Magpies”, writes the call out in made-up words.",
+   "on": [
+    "wp:Magpie_Sounds/p2/s5"
+   ],
+   "why": "to show the line the page would need a marked block of Wikipedia’s words; the lead quotes the old book instead"
+  },
+  {
+   "say": "The 1865 book finds its morning carol as amusing and attractive as its pied plumage is pleasing to the eye.",
+   "on": [
+    "carol"
+   ],
+   "why": "the lead quotes the same writer on the notes; one quotation is enough"
+  },
+  {
+   "say": "Its strong bill is shaped like a wedge, bluish-white with black edges, and ends in a small hook.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A grown bird’s eyes are dull red, and a young one’s dark brownish until it is about two.",
+   "on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the article’s opening gives another colour and the 1865 book a third; told in the doubts, not on the page"
+  },
+  {
+   "say": "An 1865 book describes a bird with a black back and a white nape, and a bill that is bluish ash at the base and black at the tip.",
+   "on": [
+    "look"
+   ],
+   "why": "it fits the black-backed forms alone; the page’s line on the look holds for every subspecies"
+  },
+  {
+   "say": "The 1865 book’s writer had little doubt that a caged bird, which ate animal food of almost every kind, would take berries and fruits as gladly.",
+   "on": [
+    "food2"
+   ],
+   "why": "a guess of the writer’s about birds in captivity"
+  },
+  {
+   "say": "Walnuts, figs, tubers, grain and carrion, and small animals such as frogs, skinks and mice, have been noted in its diet as well.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "left out for length; the line on food names the main kinds"
+  },
+  {
+   "say": "One study showed it could find the larvae of scarab beetles by sound or by vibration.",
+   "on": [
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Small prey goes down whole, but first it rubs the stings off bees, wasps and stinging ants, and the irritating hairs off caterpillars.",
+   "on": [
+    "wp:Feeding/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A tiny bird, the striated pardalote, has been known to dig its breeding burrow into the base of a magpie’s nest, and the magpies put up with it.",
+   "on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "a fourth fun fact; the three shown are about the magpie’s own wits"
+  },
+  {
+   "say": "It is known to breed cooperatively: helper birds assist with feeding and raising the young, though rarely or never in pairs and small groups.",
+   "on": [
+    "wp:Breeding/p2/s8",
+    "wp:Breeding/p2/s9"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "Breeding runs from June to September in the north of Australia, starts in August or September where it is cooler, and in a few high, alpine parts may last until January.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "Nesting keeps the 1865 book’s season, which adds the two broods; the two sources agree on August and on January"
+  },
+  {
+   "say": "Three weeks out of the nest, young birds begin to look for food themselves; by six months they mostly feed themselves.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "On average a bird first breeds when it is three to five years old.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It mostly stays put, in a group that holds a territory and may defend the same one for many years.",
+   "on": [
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s2"
+   ],
+   "why": "Behaviour is given to the swooping, where the article has the numbers"
+  },
+  {
+   "say": "Young birds play: they tug at sticks, at stones, at pieces of wire, and pass them to each other, and may even play-fight.",
+   "on": [
+    "wp:Behaviour/p4/s6",
+    "wp:Behaviour/p4/s7",
+    "wp:Behaviour/p4/s9"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "No other bird of its family gets about by walking: currawongs, butcherbirds and woodswallows tend, all of them, to hop.",
+   "on": [
+    "wp:Behaviour/p2/s1"
+   ],
+   "why": "the walk is told under Habitat; the family’s name would need explaining"
+  },
+  {
+   "say": "It is active almost only by day, though it may go on calling after dark.",
+   "on": [
+    "wp:Behaviour/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It likes best to swoop from behind; watching the bird all the while can put it off.",
+   "on": [
+    "wp:Prevention/p2/s2"
+   ],
+   "why": "one line of advice is enough"
+  },
+  {
+   "say": "Nearly all can get back home when moved less than 25 km away.",
+   "on": [
+    "wp:Prevention/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Roads and power lines often kill magpies, and so does poison in prey that had eaten bait.",
+   "on": [
+    "wp:Behaviour/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The evidence suggests, in general, that it spread and grew in number as land was cleared; local declines were noted in Queensland after a drought of 1902, and in the 1930s in Tasmania.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It has settled in the west of Taveuni, an island of Fiji; birds released in Sri Lanka and the Solomon Islands did not take hold.",
+   "on": [
+    "wp:New_Zealand/p1/s5",
+    "wp:New_Zealand/p1/s6"
+   ],
+   "why": "small, far-off releases; Range keeps to Australia, New Guinea and New Zealand"
+  },
+  {
+   "say": "John Latham, an English ornithologist, first described it for science in 1801, under the name Coracias tibicen.",
+   "on": [
+    "wp:Taxonomy_and_nomenclature/p1/s1"
+   ],
+   "why": "the lead tells what tibicen means; left out for length"
+  },
+  {
+   "say": "It has also been called maggie, piper, organ-bird, flute-bird and piping shrike.",
+   "on": [
+    "wp:Taxonomy_and_nomenclature/p2/s2"
+   ],
+   "why": "left out for length; Its names keeps the old book’s two names"
+  },
+  {
+   "say": "South Australia’s government took the white-backed magpie, as the “piping shrike”, for its emblem in 1901; since 1904 it has been on the state flag.",
+   "on": [
+    "wp:Cultural_references/p2/s1"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "It won the first poll for Australia’s Bird of the Year, late in 2017, with 19,926 votes.",
+   "on": [
+    "wp:Cultural_references/p3/s5",
+    "wp:Cultural_references/p3/s6"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "Wikidata has an adult weight of 300 g.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "it lies inside Wikipedia’s span, which stands on the ruler"
+  },
+  {
+   "say": "Wikidata has a litter size of 4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it lies inside the article’s two to five and is one of the book’s two numbers, which both stand under the figure"
+  },
+  {
+   "say": "For a large part of the 1900s, books counted three species: black-backed, white-backed and western magpies. In 1969 they were made one, and most recent writers agree.",
+   "on": [
+    "wp:Taxonomy_and_nomenclature/p7/s1",
+    "wp:Taxonomy_and_nomenclature/p7/s3"
+   ],
+   "why": "left out for length; a history of names that a child of ten can do without"
+  },
+  {
+   "say": "Wikidata has a mass of 16.2 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "taken out in the fix round of 7 Dec 2026: the second reading found that the figure fits the weight of an egg and not of a chick, and Wikidata does not say which; the pages that landed before show no such figure"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The lead: the bird is known for two things, its song and its swooping at people. The song is taken for the lead, because the scientific name, the old book’s name and the old book’s own words are all about it; the swooping has Behaviour to itself.",
+  "The map, the book: Gould’s 1865 words fill New South Wales (“universally diffused over the colony of New South Wales”), and he adds that he believes the bird confined to it. The article says that Gould himself named the white-backed bird as a species of its own in 1837 and that three species were counted for a large part of the last century, so the book’s account is very likely of the black-backed bird alone. No source in hand says so of the book, and the page does not say it; the line under the legend gives the writer’s belief as his.",
+  "The book’s “Ca-ruck, Aborigines of New South Wales” (range1) is a name, not a statement of range, and is used under Its names only.",
+  "The map, Australia: the article has the bird over most of the continent, with four exceptions. The country is filled whole for those words (clause “part”); Cape York’s tip, the two deserts and Tasmania’s south-west, where the sentence says the bird is missing, lie inside the fill, and the first line under the map names them. The book’s New South Wales lies inside it too and keeps its own place in the legend.",
+  "The map, New Zealand: one sentence has the white-backed forms on the North Island and on the east of the South Island. The two islands are filled, the North as named and the South for its east (clause “part”); the country as a whole is not named as an area, since the islands are the smaller areas. That sentence speaks of forms of the bird without naming it; the second reader passed both places.",
+  "The map, not drawn: southern New Guinea (the map’s set has no area of that name: the island is shared by lands of the set, and the sentence names none of them); Fiji, where the bird is settled only in the west of one island; Sri Lanka and the Solomons, where the article says it did not take hold.",
+  "Fiji and the Solomon Islands: the article’s opening says the bird was introduced to both and is not counted as invasive there; its section on New Zealand says the releases in Sri Lanka and in the Solomons failed and only western Taveuni, in Fiji, has it. Neither stands on the page.",
+  "The eye: the article’s opening says gold brown, its description dull red for a grown bird, and the 1865 book “rich reddish hazel”. The page gives no eye colour.",
+  "The clutch: Wikipedia has two to five, the 1865 book three or four, Wikidata a “litter size” of 4. Wikipedia’s span is the figure and the book’s words stand under it.",
+  "Days on the eggs: the article has the chicks hatch about 20 days from the start of incubation. Wikidata’s 21 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The weight at birth: Wikidata’s 16.2 g, marked “birth weight”, is not shown: it fits the weight of an egg of the size the page gives, and Wikidata does not say which (fix round, 7 Dec 2026). Wikidata’s adult weight of 300 g lies inside Wikipedia’s span and is not shown.",
+  "The wingspan: Wikipedia’s 65–85 cm stands; the game card prints 75.",
+  "The nest: the game card says “platform”, the article a bowl, the 1865 book “round, deep, and open”. The card’s word is shown as the card’s.",
+  "The breeding season: the 1865 book has August to January and two broods; the article has June to September in the north and a later start in cooler parts, to January in a few alpine parts. The book’s stands on the page as the book’s; the article’s is among the candidates.",
+  "The share of magpies that swoop: the article calls it hard to estimate and puts it under 9%; the small line under the figure says so. Its sentence on the distances says “generally”; the note under that ruler keeps the word.",
+  "The status: no sentence of the article names the Red List, the IUCN or a category. “Protected” in Australia, and in New Zealand until 1951, is a matter of law, not a Red List status; nothing stands in status_read.",
+  "Not used from Wikidata: the two range map images (no source of their own, and a page reads nothing from a map of someone else’s); “endemic to Australia” (no source, and the article has the bird in New Guinea too); “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Food pictures: all three pairs were read before (“insects” under the beetle as a stand-in, “ants” under the ant, “caterpillars” under the caterpillar); no new pair is asked for.",
+  "The scientific name: the article’s sentence on its meaning runs the genus and the species name together; the page takes from it only what it says of the Latin word tibicen.",
+  "Length: 55 statements and 1,014 words on the face, of which the map with its legend and its two lines takes close to 200. Hard cuts were made for it (the old book on habitat, how it hunts, when the attacks start and stop, the three species of the last century); they stand among the candidates."
+ ]
+}

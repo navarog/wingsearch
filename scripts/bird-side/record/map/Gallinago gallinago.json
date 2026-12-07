@@ -1,0 +1,82 @@
+{
+ "bird": "Gallinago gallinago",
+ "fills": [
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "in Iceland, the Færoes, and throughout northern and temperate Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "FRO",
+   "kind": "breeds",
+   "words": "in Iceland, the Færoes, and throughout northern and temperate Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "in Iceland, the Færoes, and throughout northern and temperate Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "south of 70° N. in Siberia, it breeds",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-southern-europe",
+   "kind": "winters",
+   "words": "southern and western Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-africa",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-asia",
+   "kind": "winters",
+   "words": "tropical southern Asia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "is said to have occurred in South Greenland",
+   "why": "the book only passes on that the bird is said to have occurred there, and it names only the south of that land",
+   "fact": "nd1"
+  },
+  {
+   "words": "down to the marshes of Northern Italy",
+   "why": "a limit (“down to”): the book says how far south in Europe it breeds",
+   "fact": "nd2"
+  },
+  {
+   "words": "in the Atlantic Islands, as well as on the African side of the Mediterranean basin",
+   "why": "islands named only by their ocean, and a shore named only by its sea; no area of the map’s set has either name",
+   "fact": "nd3"
+  },
+  {
+   "words": "it ascends the Nile valley to Abyssinia, and reaches Aden",
+   "why": "a river valley followed up to a limit (“to Abyssinia”) and a place the bird reaches (“reaches Aden”): the ends of a journey, not lands the book fills",
+   "fact": "nd4"
+  },
+  {
+   "words": "it occurs in Senegambia",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "down to the lofty table-lands of Yarkand, crosses the great central ranges on migration, and is found in winter as far as the Moluccas",
+   "why": "two limits (“down to”, “as far as”): the book says how far south it breeds and how far it goes in winter; between them it names ranges of mountains that the bird crosses",
+   "fact": "nd6"
+  }
+ ]
+}

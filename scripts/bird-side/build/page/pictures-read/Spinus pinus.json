@@ -1,0 +1,35 @@
+{
+ "bird": "Spinus pinus",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf448",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 392, in the upper part of the page. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 392, and the figure stands in the upper left of the page, so page number and place are right. The caption under it on the page reads 'Fig. 256. - Pine Finch, reduced. (Sheppard del. Nichols sc.)', as the line quotes it; on the figure itself NICHOLS is lettered at lower left as spelled, while Sheppard is not spelled out there, only the initials E S. (the first letter could also be read as F) at the foot of the stem at lower right. The author Coues and the year 1903 cannot be seen on these pictures: the running head reads only 'Systematic Synopsis. - Passeres - Oscines.'",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-1-leaf448",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird with dark streaks on its head, back and underside, perched with its head bent low and its short, pointed bill beside a round ball covered in small knobs. The ball sits among thin twigs, and a leaf with a jagged edge shows at the right.",
+   "agrees": true,
+   "remark": "The figure is a black-line engraving of a small finch-like bird streaked and spotted dark on head, back and flanks, leaning steeply forward with its head down at the left and its short conical, pointed bill touching the left side of a round ball covered in small knobs; the ball is held among thin twigs and a jagged-edged leaf shows at the lower right. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the bird appears to cling to the ball itself with its toes spread over the top of it, that its tail points to the right with a notched tip and its folded wing shows pale feather edges, that a thicker upright stem crosses behind the bird, that the background is an oval of ruled horizontal lines, and that the figure carries the lettering NICHOLS at the lower left and the initials E S. at the lower right.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "703"
+  },
+  {
+   "figure": "coues1903-1-leaf448",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 392, in the upper part of the page. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols.",
+   "agrees": true,
+   "remark": "The printed page number at the top of the page is 392, and the figure stands in the upper part of the page, at the upper left with the text running round it. The caption under it on the page reads 'Fig. 256. - Pine Finch, reduced. (Sheppard del. Nichols sc.)', so the quoted words and their reading (drawn by Sheppard, engraved by Nichols) hold; on the figure itself I read NICHOLS at the lower left, spelled as the credit gives it, and only the initials E S. (the first letter could be E or F) at the foot of the stem at the lower right, so Sheppard's name in full is in the caption and not on the figure, as the credit itself says. The author Coues, the year 1903 and volume 1 cannot be seen on these pictures (the running head reads only SYSTEMATIC SYNOPSIS. - PASSERES - OSCINES.), so those were not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "703"
+  }
+ ]
+}

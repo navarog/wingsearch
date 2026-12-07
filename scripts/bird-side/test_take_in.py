@@ -17,7 +17,12 @@ on that folder and on changed copies of it:
   a bird less                its page, its lines of the record and its list for the map taken out: exit 1, the bird
                              named as having no part any more and its files as taken out;
   a file on neither list     (TAKE, LEFT): refused before anything is planned, exit 2, the file named;
+  a new kind of file         in a folder of its own below a folder a list takes, and below one a list leaves:
+                             refused, exit 2, both named. A name in a list is for the files of one folder, so
+                             what a later batch brings in a new folder is asked about and never passed in silence;
   a pinned source            (a book's text layer) among the files a list takes: refused, exit 2;
+  a scan's picture           among the records of the scans, of which a list takes the records: refused, exit 2;
+  a folder of sources        at the hand-over's top, with a pinned article in it: refused, exit 2;
   a page the record lacks    refused, exit 2.
 
 So a change to take-in.py or to pieces.py that breaks the way in fails in `npm run test:data`
@@ -160,6 +165,17 @@ def cases(given):
     yield ('a file that is on neither list: refused before anything is written, and the file is named',
            code == 2 and 'refused, and nothing written' in said and 'somebody-s-notes.txt' in said, said)
 
+    # ---- a new kind of file, in a folder of its own
+    below_taken, below_left = 'build/page/sections/a-new-kind/Avis nova.json', 'build/tools/in/a-new-kind/Avis nova.json'
+    folder = copy_of(given)
+    write(folder, below_taken, '{}\n')
+    write(folder, below_left, '{}\n')
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('a new kind of file in a folder of its own, below a folder a list takes and below one a list leaves: refused, and both are named',
+           code == 2 and 'refused, and nothing written' in said and 'neither on the list of what is taken' in said
+           and below_taken in said and below_left in said, said)
+
     # ---- a pinned source among the files a list takes
     folder = copy_of(given)
     write(folder, 'build/data/abook00auth_djvu.xml', '<book/>\n')
@@ -167,6 +183,22 @@ def cases(given):
     shutil.rmtree(folder)
     yield ('a book’s text layer among the files a list takes: refused, as a file that never goes into a repository',
            code == 2 and 'refused, and nothing written' in said and 'abook00auth_djvu.xml' in said and 'never goes into a repository' in said, said)
+
+    # ---- a scan's picture beside the records of the scans
+    folder = copy_of(given)
+    write(folder, 'build/tools/in/scans/abook1900/n12_w1200.jpg', b'\xff\xd8\xff\xe0 not a picture\n')
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('a picture of a book’s page among the records of the scans, of which a list takes the records: refused, and the picture is named',
+           code == 2 and 'refused, and nothing written' in said and 'build/tools/in/scans/abook1900/n12_w1200.jpg' in said, said)
+
+    # ---- a folder of pinned sources at the hand-over's top
+    folder = copy_of(given)
+    write(folder, 'sources/sections/wikipedia/Avis nova.html', '<p>An article.</p>\n')
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('a folder of pinned sources at the top of the hand-over: refused, and the article is named',
+           code == 2 and 'refused, and nothing written' in said and 'sources/sections/wikipedia/Avis nova.html' in said, said)
 
     # ---- a page the record does not name
     folder = copy_of(given)

@@ -1,0 +1,978 @@
+{
+ "bird": "Calidris pugnax",
+ "slug": "ruff",
+ "name": "Ruff",
+ "sources": {
+  "wikipedia": "Ruff_(bird)",
+  "wikidata": "Q28122714"
+ },
+ "why": [
+  "The lead is the ruff itself: the male’s collar of feathers, which named the bird, and the show the males put on with it at the lek. Wikipedia and the 1899 book are both at their best there, and the book’s picture shows the collar.",
+  "Where the sources give numbers they are drawn: male against female in length and in weight, and the three kinds of male as shares of all males. Behaviour is titled for those three kinds. The map is the 1899 book’s, with Sweden, Finland and Norway added for a sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf907",
+  "alt": "An old black-and-white engraving of two long-legged birds with thin bills on a grassy mound. The upper one stands on top with a wide collar of barred feathers puffed out round its neck and breast; the lower one, in front, has no collar and scale-like marks on its back and breast.",
+  "credit": "From Saunders, 1899, p. 599, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The ruff",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "For the breeding season the male grows a big collar of decorative feathers round his neck, and bright tufts on his head. The collar gave the bird its English name.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "An 1899 book: the ruff is grown by the beginning of May and lasts through June.",
+      "on": [
+       "spring1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The males display at a lek, a traditional arena on open, grassy ground. Those that hold a territory jump, flutter their wings, crouch with the ruff raised, or lunge at rivals.",
+      "on": [
+       "wp:Mating/p1/s1",
+       "wp:Mating/p2/s1",
+       "wp:Mating/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book says that in spring they “hill”: they gather on knolls and spar bill to bill for the females, with little damage to themselves.",
+      "on": [
+       "hill1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The ruff and tufts differ from bird to bird: black, chestnut or white; plain, barred or irregular. An 1899 book says each bird gets the same colour back every year.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8",
+       "spring1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice",
+      "say": "Territorial males are usually silent, even while displaying, though a soft call, “gue-gue-gue”, may be given now and then. An 1899 book gives the note as a low “tu-whit, tu-whit”.",
+      "on": [
+       "wp:Mating/p2/s1",
+       "wp:Mating/p2/s4",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "The male’s length",
+       "stat": {
+        "id": "len-m",
+        "fig": "29–32",
+        "unit": "cm",
+        "as": "29–32 cm",
+        "on": [
+         "wp:Description/p1/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "The male’s weight",
+       "stat": {
+        "id": "wt-m",
+        "fig": "130–254",
+        "unit": "g",
+        "as": "130–254 g",
+        "on": [
+         "wp:Description/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len-m",
+        "label": "Male, length"
+       },
+       {
+        "label": "Female, length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "22–26",
+         "unit": "cm",
+         "as": "22–26 cm",
+         "on": [
+          "wp:Description/p3/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "wt-m",
+        "label": "Male, weight"
+       },
+       {
+        "label": "Female, weight",
+        "other": true,
+        "stat": {
+         "id": "wt-f",
+         "fig": "70–170",
+         "unit": "g",
+         "as": "70–170 g",
+         "on": [
+          "wp:Description/p3/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "When he is not breeding, the male has lost his ruff and tufts. He and the female are then both grey-brown above and mainly white below, but differ in size.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p2/s1",
+       "wp:lead/p2/s3",
+       "wp:Description/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1899 book gives a length of 12·5 inches, and 10 inches for the female.",
+      "on": [
+       "size1",
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in big freshwater marshes of the lowlands and on damp grassland. It prefers deltas and hummocky marshes where the water is shallow, and avoids bare tundra.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "When it is not breeding it uses more kinds of shallow wetland, such as irrigated fields, the edges of lakes and flooded land. The seashore, tidal mudflats and dry grassland are used less often.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s8",
+       "wp:Distribution_and_habitat/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "While it breeds it eats almost nothing but insects, adults and larvae alike, of the land and of the water: beetles and flies, for example.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In winter and while it migrates it eats insects, and with them frogs, small fish, worms, spiders, molluscs and crustaceans, and seeds such as those of water plants, rice and other cereals.",
+      "on": [
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It usually walks steadily and pecks at food it finds by sight, but will also wade in deep and dip its head under water.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "typical clutch is four eggs",
+        "on": [
+         "wp:Nesting_and_survival/p2/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "incub",
+        "fig": "20–23",
+        "unit": "days",
+        "as": "20–23 days",
+        "on": [
+         "wp:Nesting_and_survival/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest there is a shallow scrape on the ground, lined with grass and hidden in tall grass or among marsh plants. An 1899 book places the nests in tussocks of grass and the like, on the drier part of swamps.",
+      "on": [
+       "wp:Nesting_and_survival/p1/s1",
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are green or olive with dark blotches. An 1899 book calls them greyish-green, blotched and spotted with reddish-brown, and 1·8 by 1·2 inches in size.",
+      "on": [
+       "wp:Nesting_and_survival/p1/s3",
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "The female sits on the eggs alone and raises the chicks by herself. The male does not help with the nest or with the chicks.",
+      "on": [
+       "wp:lead/p2/s5",
+       "wp:Nesting_and_survival/p2/s2",
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Three kinds of male",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males with a territory",
+        "stat": {
+         "id": "terr",
+         "fig": "84",
+         "unit": "%",
+         "as": "about 84%",
+         "on": [
+          "wp:Mating/p2/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Satellite males",
+        "other": true,
+        "stat": {
+         "id": "sat",
+         "fig": "16",
+         "unit": "%",
+         "as": "about 16%",
+         "on": [
+          "wp:Mating/p4/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Small males without breeding finery",
+        "stat": {
+         "id": "mimic",
+         "fig": "1",
+         "unit": "%",
+         "as": "About 1%",
+         "on": [
+          "wp:Mating/p6/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Territorial males have strongly coloured ruffs, black or chestnut. Each holds a patch about 1 m across on the lek and is very aggressive to the other residents.",
+      "on": [
+       "wp:Mating/p2/s1",
+       "wp:Mating/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A satellite male has a white or mottled ruff and holds no territory. He comes onto a lek and tries to mate with females visiting the residents’ territories.",
+      "on": [
+       "wp:Mating/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "The residents put up with them: a territory with both kinds of male on it draws more females.",
+      "on": [
+       "wp:Mating/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The third kind, the “faeder”, is very rare and looks like a female all its life. Its first description dates from 2006.",
+      "on": [
+       "wp:Mating/p1/s3",
+       "wp:Mating/p6/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "On migration it is found over the rest of Europe",
+       "to": "On migration it is found over the rest of Europe"
+      }
+     },
+     {
+      "area": "su-RUE",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "It breeds far north in Scandinavia, and in Russia",
+       "to": "It breeds far north in Scandinavia, and in Russia"
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "breeds",
+      "word": {
+       "id": "map6",
+       "word": "nest3",
+       "from": "In Siberia the Ruff nests",
+       "to": "In Siberia the Ruff nests"
+      }
+     },
+     {
+      "area": [
+       "POL",
+       "DEU",
+       "NLD",
+       "BEL",
+       "FRA"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest2",
+       "from": "it nests in Poland",
+       "to": "the north of France"
+      }
+     },
+     {
+      "area": "con-africa",
+      "kind": "winters",
+      "word": {
+       "id": "map4",
+       "word": "range4",
+       "from": "its winter-range",
+       "to": "both sides of Africa"
+      }
+     },
+     {
+      "area": [
+       "IND",
+       "MMR"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map5",
+       "word": "nest3",
+       "from": "during the cold season it visits Turkestan, India, Burma",
+       "to": "during the cold season it visits Turkestan, India, Burma"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest2",
+       "from": "far north in Scandinavia",
+       "to": "far north in Scandinavia"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest2",
+       "from": "up to Waigats Island",
+       "to": "up to Waigats Island"
+      },
+      "why": "a limit (“up to”): the book says how far north in Russia it breeds, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "to Cape Colony",
+       "to": "to Cape Colony"
+      },
+      "why": "a limit (“to”): the book says how far down Africa the winter range runs, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest3",
+       "from": "Turkestan",
+       "to": "Turkestan"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest3",
+       "from": "occasionally Borneo, China and Japan",
+       "to": "occasionally Borneo, China and Japan"
+      },
+      "why": "the book says the bird visits these only occasionally"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe and Africa are filled whole for the book’s wide words, and France whole though the book says only its north. Siberia is drawn as Russia in Asia, Holland as the Netherlands, Burma as Myanmar.",
+    "on": [
+     "range4",
+     "nest2",
+     "nest3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "SWE",
+      "FIN",
+      "su-NOR"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Sweden",
+      "to": "Norway"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899. Sweden, Finland and Norway (its main part alone) are added as breeding lands for a sentence of Wikipedia’s. Great Britain, named in the first line below, has no fill of its own; New Guinea and Australia, named in the second, are not drawn. France and the Netherlands are filled as whole countries, not as their main parts alone: any land overseas that the map counts to them is coloured with them, though the book names only the north of France and Holland.",
+    "of": [
+     "map1",
+     "map2",
+     "map6",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range runs from Great Britain and Scandinavia across Europe and Asia, almost as far as the Pacific.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the northern winter it moves to the tropics, mostly to Africa. A minority winter on Europe’s Atlantic and Mediterranean coasts, or farther east, as far as New Guinea and, here and there, southern Australia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Males usually fly less far and winter farther north than females. Nearly all the ruffs that winter in Britain are males, while most of those in Kenya are females.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Least Concern too, last assessed worldwide in 2016. In 2021 the IUCN rated Europe’s ruffs as Near Threatened.",
+      "on": [
+       "wp:Conservation_status/p1/s3",
+       "wp:Conservation_status/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Ruffs in the world, at least",
+       "stat": {
+        "id": "pop",
+        "fig": "2,000,000",
+        "unit": "birds",
+        "as": "at least 2,000,000 birds",
+        "on": [
+         "wp:Conservation_status/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Over much of Europe its range is shrinking: land is drained, more fertiliser is used, mown or grazed breeding places are lost, and too many birds are hunted.",
+      "on": [
+       "wp:lead/p3/s4",
+       "wp:Conservation_status/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "An 1899 book already blames drainage for its lost haunts in England, and collectors for trying to wipe out the birds that came in spring to nest.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Some ruffs that breed in Siberia make a round trip of as much as 30,000 km every year, to winter grounds in West Africa and back.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In England, ruffs were once trapped in great numbers for food. At the banquet for Archbishop Neville’s enthronement in 1465, 2,400 of them were served.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "An 1899 book says captive birds used to be fattened on boiled wheat or bread-and-milk. It gives 6 ounces as the ordinary weight, and 10 ounces for a fatted bird.",
+      "on": [
+       "food1",
+       "size1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On the winter grounds ruffs crowd into huge, dense groups. A single flock in Senegal was a million strong.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name “ruff” was first written down in 1634. It comes from the ruff, an oversized collar in fashion from the middle of the 1500s to the middle of the 1600s, which the male’s neck feathers look like.",
+      "on": [
+       "wp:Taxonomy_and_nomenclature/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The female is called a reeve; an 1899 book uses the name too. Where it comes from is unknown.",
+      "on": [
+       "wp:Taxonomy_and_nomenclature/p3/s1",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In its scientific name, pugnax comes from the Latin for “combative” and points to the bird’s aggressive ways at its mating arenas. An 1899 book prints the name as Machétes púgnax.",
+      "on": [
+       "wp:Taxonomy_and_nomenclature/p2/s5",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wings spread: 54–60 cm for the male, 46–49 cm for the female.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p3/s1"
+   ],
+   "why": "the page ran long; length and weight show the gap between the sexes, and two rulers stand under Size already"
+  },
+  {
+   "say": "The young can fly 25 to 28 days after they hatch.",
+   "on": [
+    "wp:Nesting_and_survival/p2/s2"
+   ],
+   "why": "the page ran long; the days on the eggs are shown"
+  },
+  {
+   "say": "An egg is 44 by 31 mm and weighs 21 g.",
+   "on": [
+    "wp:Nesting_and_survival/p2/s1"
+   ],
+   "why": "the book’s inches stand in the line on the eggs; a second measure of the same egg would crowd it"
+  },
+  {
+   "say": "Laying runs from the middle of March into early June, by latitude.",
+   "on": [
+    "wp:Nesting_and_survival/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The nest lies at most 400 m away from the lek; an 1899 book has nests made about the middle of May.",
+   "on": [
+    "wp:Nesting_and_survival/p1/s1",
+    "nest4"
+   ],
+   "why": "cut from the line on the nest for length"
+  },
+  {
+   "say": "The chicks are on their feet soon after hatching and find their own small prey, though their mother still broods them.",
+   "on": [
+    "wp:lead/p2/s5",
+    "wp:Nesting_and_survival/p2/s3"
+   ],
+   "why": "the page ran long; the line on the female’s care says who raises them"
+  },
+  {
+   "say": "An 1899 book finds the young rather less able to look after themselves than the young of most waders.",
+   "on": [
+    "habits1"
+   ],
+   "why": "one writer’s comparison, beside an article that has the chicks feeding themselves; told in the doubts"
+  },
+  {
+   "say": "An 1899 book: the males keep apart and seem to take no share in rearing the young; in autumn flocks form, sometimes very large ones.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the article says the same of the male, and the line on the female’s care rests on it"
+  },
+  {
+   "say": "An 1899 book: after the moult the male looks like the female but is about one-third larger.",
+   "on": [
+    "moult1"
+   ],
+   "why": "the two rulers say it with newer figures"
+  },
+  {
+   "say": "A feeding ruff often lifts its back feathers into a loose peak, a habit that only the black-tailed godwit shares.",
+   "on": [
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "a good fun fact, but it needs a second bird explained; the page ran long"
+  },
+  {
+   "say": "It feeds in the dark as well as by daylight, and on the salty lakes of eastern Africa it is often seen swimming, picking food from the top of the water.",
+   "on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the page ran long; Food keeps how it usually feeds"
+  },
+  {
+   "say": "Where it winters, rice can be nearly 40% of its food: mostly waste left after harvest and threshing.",
+   "on": [
+    "wp:Relationship_with_humans/p4/s1"
+   ],
+   "why": "the page ran long; Food names rice among the seeds"
+  },
+  {
+   "say": "Before it migrates it gains about 1% of its weight a day.",
+   "on": [
+    "wp:Feeding/p2/s1"
+   ],
+   "why": "the point lies in a comparison with another bird, which is hard to tell briefly"
+  },
+  {
+   "say": "A ruff past the chick stage lives about 4.4 years on average, and can first breed in its second year.",
+   "on": [
+    "wp:Nesting_and_survival/p4/s5"
+   ],
+   "why": "the page ran long; Conservation keeps the status, the count and the threats"
+  },
+  {
+   "say": "In Europe it is a bird of cool temperate regions; in Russia it belongs to the Arctic, mostly north of a line at about 65°N.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "cut from the first range line for length"
+  },
+  {
+   "say": "Other places where a minority winter: Burma and the south of China.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "cut from the second range line for length; the map fills Burma as a winter land for the book’s words"
+  },
+  {
+   "say": "Europe’s 200,000–510,000 pairs seem to have fallen by up to 30% in ten years, though the birds may only have moved.",
+   "on": [
+    "wp:Conservation_status/p1/s2"
+   ],
+   "why": "hedged twice in the article, and its count for Europe sits oddly beside the million pairs another sentence gives Russia; told in the doubts"
+  },
+  {
+   "say": "Russia’s and Sweden’s breeding birds hold steady and Norway’s have spread south, while Poland, Finland, the Netherlands, Latvia and Estonia have lost more than half.",
+   "on": [
+    "wp:Conservation_status/p2/s1"
+   ],
+   "why": "the page ran long; the line on Europe’s shrinking range stands"
+  },
+  {
+   "say": "In England it was nearly gone by the 1880s; since 1963 small numbers have come back.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s1"
+   ],
+   "why": "the page ran long; the 1899 book’s own line on England stands under Conservation"
+  },
+  {
+   "say": "On a lek, 5 to 20 territorial males hold patches; nine in ten come back to the same lek in later seasons.",
+   "on": [
+    "wp:Mating/p2/s2",
+    "wp:Mating/p3/s1"
+   ],
+   "why": "the page ran long; Behaviour keeps to the three kinds"
+  },
+  {
+   "say": "The kind of male a ruff becomes is inherited and stays for life.",
+   "on": [
+    "wp:Mating/p1/s4"
+   ],
+   "why": "true and short, but it calls for genes to be explained; the sections on genetics are not for a child of ten"
+  },
+  {
+   "say": "The oldest English name, known from 1465 at the latest, was “ree”; “reeve” may come from a feudal officer in fine robes, the shire-reeve.",
+   "on": [
+    "wp:Taxonomy_and_nomenclature/p3/s1"
+   ],
+   "why": "cut from Its names for length; the guess about the officer is hedged twice"
+  },
+  {
+   "say": "Linnaeus described it in 1758 under the name Tringa pugnax; in 1804 it was given a genus of its own, Philomachus, and DNA work has since placed it in Calidris.",
+   "on": [
+    "wp:Taxonomy_and_nomenclature/p2/s1",
+    "wp:Taxonomy_and_nomenclature/p2/s2",
+    "wp:Taxonomy_and_nomenclature/p2/s3"
+   ],
+   "why": "the page ran long; Its names keeps the English names and what pugnax means"
+  },
+  {
+   "say": "It is the largest of the birds in its genus, Calidris.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "needs “genus” explained"
+  },
+  {
+   "say": "An 1899 book: seeds of water plants, rice and other plant food are freely eaten.",
+   "on": [
+    "food1"
+   ],
+   "why": "the book’s words “insects” and “seeds” stand under the two food pictures, and the article’s line lists the same foods"
+  },
+  {
+   "say": "More than a million waterbirds, ruffs among them, were caught in one year at Lake Chilwa in Malawi.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s5"
+   ],
+   "why": "a count of many kinds of bird together, not of ruffs"
+  },
+  {
+   "say": "It has bred now and then in Alaska and has been recorded breeding in northern Kazakhstan; it has strayed to Iceland, the Americas, Madagascar and New Zealand.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p3/s7"
+   ],
+   "why": "places named with a hedge: not for the map, and the range lines are full"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 29–32 cm for the male and 22–26 cm for the female. The 1899 book’s 12·5 inches (31.8 cm) and, for the female, 10 inches (25.4 cm) lie inside those spans. Wikipedia’s stand on the face and on the ruler; the book’s stand in a small line, in inches. The book’s passage does not say that its first length is the male’s, so the line does not say it either.",
+  "The weight: Wikipedia has 130–254 g for the male and 70–170 g for the female. The book’s 6 ounces (about 170 g) and its 10 ounces for a fattened bird (about 283 g, above Wikipedia’s span) are told with the fun fact on fattening, in ounces; the page does not turn them into grams. Wikidata’s adult weights (male 170 g, female 102 g; its source is the Handbook of Australian, New Zealand and Antarctic Birds) lie inside Wikipedia’s spans and are not shown; its 21 g is a birth weight.",
+  "The wingspan (male 54–60 cm, female 46–49 cm) stands in the article and is not shown: the page ran long. The card prints 56 cm.",
+  "The clutch: Wikipedia’s typical four, the book’s “4 in number” and Wikidata’s 4 (from a paper on clutch sizes) agree. Wikipedia’s figure stands alone on the face; the book’s words were cut to keep the page at sixty statements.",
+  "Days on the eggs: Wikipedia has 20–23. Wikidata’s 21 (its source: the British Trust for Ornithology) lies inside the span and is not shown.",
+  "The eggs: the article has them green or olive with dark blotches, the book greyish-green with reddish-brown blotches and spots; one line gives both. The book’s 1·8 by 1·2 inches is close to the article’s 44 by 31 mm, which is not shown.",
+  "The voice: the article has the displaying males mostly silent, with a soft call now and then; the book gives a low note in other syllables. Both stand in one line. The article’s sentence speaks of the territorial males, so the line does too.",
+  "The young: the book finds them rather less able to look after themselves than other waders’ young; the article has the chicks up soon after hatching and feeding themselves. Neither is on the page; both are among the candidates.",
+  "The pairs: one sentence of the article gives Europe 200,000–510,000 pairs, another gives Russia alone more than a million (it may count Russia’s Asian part). The page shows neither as a figure; the map’s legend quotes the pairs of Sweden and Finland together with the lands’ names, as the sentence writes them.",
+  "The three kinds of male: about 84%, about 16% and about 1% are the figures of three sentences and add up to 101; the ruler shows each as given.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says Least Concern too and names 2016 as the year of the last global assessment; it adds that Europe’s population was assessed as Near Threatened in 2021. Both are told in the second line of the status tile. Two more sentences speak of the bird’s place under the waterbird agreement AEWA; the generator’s search does not find them, and they are named in status_read all the same.",
+  "Wikidata’s three “endemic to” statements name three reserves in India, each with a web address as its reference. A bird of three continents is endemic to none of them; they are not shown. Not used either: the range map image (no source of its own).",
+  "The map, Europe: the book’s words that it is found on migration over the rest of Europe fill the continent as “Lives”; the set’s Europe holds the lands the book has just named as breeding lands, and the United Kingdom, where the book says it used to breed in England. Iceland, which the set’s Europe also holds, stays filled with it, though the article has the bird there only as a wanderer: a “not here” for that sentence was read false in round 601 (a stray is not a bird that is missing) and was taken out.",
+  "The map, Russia: the book names Russia and, apart from it, Siberia. By the rule of a land that the set has twice, “Russia” fills Russia in Europe; Siberia is read as an older name of Russia in Asia and fills that. The book’s limits (Waigats Island, latitude 75° N.) are not drawn.",
+  "The map, France and Holland: filled as the whole countries of the set, as the guide rules where a book does not name a land’s far parts. On the frame of the world that the map gets, France’s parts overseas (French Guiana among them) and the Caribbean Netherlands are therefore painted as breeding lands, which no source says. The main parts alone (su-FXX, su-NLD) would be truer; that is the caller’s to rule. Fix round (7 Dec 2026): the line under the map now says that the two are filled as whole countries and that any land overseas the map counts to them is coloured with them; a first wording that named those lands as breeding lands was doubted by its reader (the grounds do not show which lands the fills hold) and was reworded. Norway, which stood whole for a sentence of Wikipedia’s, is now its main part (su-NOR), so that Svalbard and Jan Mayen are no longer painted as breeding lands. They are not plain: they now show the “Lives” of the set’s Europe, which holds them and which the book’s wide words fill whole (seen on a picture of the page).",
+  "The map, Africa: the continent is filled as “Winters” for the book’s words on both sides of Africa; the Canaries and Madeira, which the book names, belong to the set’s Africa and are painted with it. Cape Colony is a limit and has no area.",
+  "The map, Asia: India and Burma (Myanmar) are winter lands for the book’s words. Turkestan has no area. Borneo, China and Japan are visited only occasionally by the book and are not filled; the article has a minority wintering as far as the south of China, New Guinea and southern Australia, which would stand apart or paint a whole land for a few birds, and they are not filled either.",
+  "The map, Wikipedia’s places: Sweden, Finland and Norway are filled as “Breeds” for the sentence that gives their pairs (clause “named”); the book’s Scandinavia has no area. Not added: Denmark, Estonia and Latvia (small numbers, inside the filled Europe), Great Britain as a breeding land (the sentences name Britain, not the United Kingdom of the set), Kazakhstan and Alaska (hedged), Senegal and Kenya (inside the filled Africa).",
+  "The lead: the collar and the display at the lek are taken as what the bird is known for; the three kinds of male, which the article spends most words on, have Behaviour to themselves.",
+  "Length: 60 statements; the words on the face stand above the guide’s aim because the map’s legend quotes five stretches of the book. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:lead/p3/s5",
+   "why": "a listing under an agreement on waterbirds (AEWA), not a Red List status; no year"
+  },
+  {
+   "on": "wp:Conservation_status/p4/s1",
+   "why": "the same agreement (AEWA) and its own category; not a Red List status, no year"
+  }
+ ]
+}

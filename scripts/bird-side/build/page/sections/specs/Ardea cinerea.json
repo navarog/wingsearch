@@ -1,0 +1,936 @@
+{
+ "bird": "Ardea cinerea",
+ "slug": "grey-heron",
+ "name": "Grey Heron",
+ "sources": {
+  "wikipedia": "Grey_heron",
+  "wikidata": "Q25273"
+ },
+ "why": [
+  "The lead is the heron’s way of hunting: it stands still, or stalks, and then strikes. The article comes back to it three times, and in the Middle Ages that stance stood for patience. A child can watch it at any pond.",
+  "The sources give many numbers, and they are drawn: how tall it stands against its length and its wings, the shortest prey against the longest, the usual life against the oldest bird on record. The life span stands under Conservation, which is titled for it, because the article has no part on conservation. The map is the 1899 book’s for Europe and Asia; Africa is added for a sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf597",
+  "alt": "An old black-and-white engraving of a tall bird standing on long thin legs, seen from the side and facing left, with a long neck bent in a curve and a long pointed bill. A dark stripe runs from above its eye to thin feathers that hang behind its head, dark streaks run down the front of its neck, and long loose feathers hang from its breast.",
+  "credit": "From Saunders, 1899, p. 367, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Stand still, then strike",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grey heron may stand without moving, in shallow water or beside it on a sandbank or rock, and wait for prey to come close enough to strike.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Or it stalks: it moves through the water slowly and stealthily, neck bent like an S. From there it is able to straighten the neck and strike very quickly with its bill.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Diet_and_feeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In the Middle Ages, people of the British Isles came to see patience and nobility in the stance of a fishing heron, and herons were common on coats of arms.",
+      "on": [
+       "wp:In_human_culture/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How tall it stands",
+       "stat": {
+        "id": "tall",
+        "fig": "100",
+        "unit": "cm",
+        "as": "up to 100 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "84–102",
+        "unit": "cm",
+        "as": "84–102 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "155–195",
+        "unit": "cm",
+        "as": "155–195 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "What it can weigh",
+       "stat": {
+        "id": "weight",
+        "fig": "1.02–2.08",
+        "unit": "kg",
+        "as": "1.02–2.08 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "tall",
+        "label": "Standing, its height"
+       },
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Largely ashy-grey above, greyish white below. An adult’s head and neck are white, and a wide black stripe runs from the eye to a slender, dangling crest. The bill is long and pinkish yellow; the very long legs are brown.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:lead/p2/s2",
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It can turn up anywhere in its range that has suitable water with food in it. The water must be shallow enough for wading, or have a shelving edge.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s1",
+       "wp:Distribution_and_habitat/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is commonest in the lowlands, but is also found on the sea shore, on estuaries, rivers, lakes, ponds and marshes, and at mountain tarns.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Sometimes it forages in pasture, away from the water. It has also been recorded hunting lizards and beetles in desert areas.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "small mammals",
+        "to": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A frog stands for “amphibians” (Wikipedia’s word), a beetle for “insects” and a rat for “small mammals” (an 1899 book’s words). Fish has no picture here."
+    },
+    {
+     "line": {
+      "id": "fd1",
+      "say": "It feeds mostly on water creatures. With its long bill it catches insects, crustaceans, amphibians and fish in the shallows.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "fd1b",
+      "say": "An 1899 book says it eats, above all, eels, pike, flounders and other coarse fish, and does not turn down trout.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its smallest prey",
+        "stat": {
+         "id": "prey-small",
+         "fig": "1",
+         "unit": "cm",
+         "as": "1 cm-long fish",
+         "on": [
+          "wp:Diet_and_feeding/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its longest prey: eels",
+        "other": true,
+        "stat": {
+         "id": "prey-eel",
+         "fig": "57",
+         "unit": "cm",
+         "as": "57cm eels",
+         "on": [
+          "wp:Diet_and_feeding/p2/s1"
+         ]
+        }
+       }
+      ],
+      "note": "The smallest prey weighs under 1 g. The article also names carps 30 cm long."
+     }
+    },
+    {
+     "line": {
+      "id": "fd2",
+      "say": "It also catches small mammals such as rats, water voles, stoats and young rabbits, and has been seen to kill young birds such as ducklings.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s3",
+       "wp:Diet_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "usually three to five bluish-green eggs",
+        "on": [
+         "wp:lead/p3/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "3–4 eggs",
+         "to": "3–4 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "25",
+        "unit": "days",
+        "as": "about 25 days",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "incub-wd",
+          "wd": "P7770"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "The young fledge at",
+       "stat": {
+        "id": "fledge",
+        "fig": "7–8",
+        "unit": "weeks",
+        "as": "7–8 weeks",
+        "on": [
+         "wp:lead/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nst1",
+      "say": "A nest begins as a small platform made of sticks. It is used again each year and added to, so it grows bulky, until it is blown down.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nst2",
+      "say": "Herons breed in colonies called heronries, usually high in trees close to a lake, the sea shore or another wetland.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nst2b",
+      "say": "An 1899 book has them also use steep sea cliffs, walls of ruins, low bushes, reeds and the level ground.",
+      "on": [
+       "nest1",
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are greenish blue with a matt surface, on average 60 mm by 43 mm.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its flight is slow, with the long neck pulled back into an S. Herons and bitterns fly so; spoonbills, cranes and storks stretch their necks out.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "On the ground, where it spends much time, it strides about or stands still and upright for long periods, often on one leg.",
+      "on": [
+       "wp:Behaviour/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its main call, a croaking “fraaank”, is loud.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book writes its alarm note “frank, frank”, and its call at the nest “kronk” or “kraak”.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A small fish goes down head first. Eels and other larger prey it carries to the shore, to beat them on the ground or stab them with its bill.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "over the greater part of Europe",
+       "to": "over the greater part of Europe"
+      }
+     },
+     {
+      "area": [
+       "ITA",
+       "su-RUE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "considerable numbers breed in colonies",
+       "to": "Southern Russia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "On the coast of Norway",
+       "to": "in Sweden and Russia"
+      },
+      "why": "limits: the book says how far north the bird goes in these lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "the valley of the Danube",
+       "to": "the valley of the Danube"
+      },
+      "why": "the valley of a river; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "To the Spanish Peninsula",
+       "to": "a winter-visitor or a wanderer"
+      },
+      "why": "the book does not say in which of these lands the bird spends the winter and in which it only wanders"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "it breeds throughout Asia",
+       "to": "down to Ceylon"
+      },
+      "why": "not filled as “Breeds”: the same sentence has the bird only as a winter visitor or a wanderer in the Mediterranean basin and on the islands of the Indian Ocean, and the map’s one area for Asia holds lands of both; “from … down to” are limits"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe, Italy and Russia in Europe are each filled whole, though the book says less: the greater part of Europe, parts of Italy, the south of Russia. The book’s Asia is not drawn as “Breeds”: Asia is filled as “Lives” for Wikipedia’s word. “About this map” says why, and lists the other places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Asia"
+     }
+    },
+    {
+     "area": "con-africa",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "most of Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe, Italy and Russia in Europe are filled from a book of 1899, Asia and Africa for a sentence of Wikipedia’s. Africa is filled whole, though a line below says most of it, and Europe whole, though another line has the bird only as a vagrant in Iceland.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native all over Europe and Asia and in most of Africa, and in much of that range it stays all year.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In autumn, some populations of Europe’s more northerly parts migrate south. Some birds stop in Southern and Central Europe; others go on, south of the Sahara, into Africa.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is known as a vagrant (a stray) in Iceland, Greenland, Bermuda, the Caribbean, Newfoundland and the Aleutian Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A wild heron’s average life",
+        "stat": {
+         "id": "life",
+         "fig": "5",
+         "unit": "years",
+         "as": "about 5 years",
+         "on": [
+          "wp:Breeding/p4/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The oldest bird recorded",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "23",
+         "unit": "years",
+         "as": "23 years",
+         "on": [
+          "wp:Breeding/p4/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Many young herons do not live through their first winter: only about a third reach their second year, and many are taken by predators.",
+      "on": [
+       "wp:lead/p3/s4",
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Estonia, a heron colony at Vandu village (up to 125 trees with nests) was put under protection in 1990. In 2001 every tree fit for nesting there was cut down, against the rules.",
+      "on": [
+       "wp:Breeding/p5/s1",
+       "wp:Breeding/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Grey herons have recently been seen to “stress and wash” great crested newts and smooth newts before eating them. This is believed to rinse toxins off the newts’ skin.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Herons are always about in Amsterdam. They hunt in their usual way, but also turn up at snack bars and street markets.",
+      "on": [
+       "wp:City_life/p1/s3",
+       "wp:City_life/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "At zoos, herons have been seen visiting the water enclosures of seals, pelicans, otters and penguins and taking the food meant for them.",
+      "on": [
+       "wp:City_life/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One grey heron, tracked by GPS for two years, flew between Dongting Lake in China, where it wintered, and the grounds in Russia where it bred. It travelled by day and by night and used no stopover sites.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus named it Ardea cinerea in 1758. In Latin, ardea means “heron” and cinereus “ash-coloured” or “ash-grey”.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book heads its account “The Common Heron”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In Ireland people often call it a “crane”.",
+      "on": [
+       "wp:Taxonomy/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Heron, Herne, Hernshaw and Earnshaw are English surnames that all come from the heron. The ending “-shaw” means a wood: one where herons nested.",
+      "on": [
+       "wp:In_human_culture/p4/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Dawn and dusk are its main times to hunt, though it is busy at other hours too.",
+   "on": [
+    "wp:Diet_and_feeding/p2/s10"
+   ],
+   "why": "the page ran long; the lead keeps to how it hunts, not when"
+  },
+  {
+   "say": "For the night it goes to roost on cliffs or in trees, where it tends to keep company.",
+   "on": [
+    "wp:Diet_and_feeding/p2/s11"
+   ],
+   "why": "the page ran long; Behaviour has four tiles already"
+  },
+  {
+   "say": "A young bird is generally duller than an adult: its head stripe is grey, and its crest small.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long; the look of the adult stands in one line"
+  },
+  {
+   "say": "It is usually the male that gathers the sticks, and the female that builds with them.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long; Nesting is full"
+  },
+  {
+   "say": "Clutches as small as two eggs and as big as seven are on record.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "the usual clutch is shown as a figure; the two ends are rare cases"
+  },
+  {
+   "say": "Both parents sit on the eggs, and both bring food to the young.",
+   "on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5"
+   ],
+   "why": "the page ran long; Nesting is full"
+  },
+  {
+   "say": "In courtship a heron stretches its neck forward, lowers its head to its feet and snaps its bill shut hard, perhaps 20 to 40 times over.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "a good one, but it needs the whole ceremony told to be understood; the three fun facts are shorter"
+  },
+  {
+   "say": "A pair greet each other at the nest by lifting and dropping their wings and plumes.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "the page ran long; Behaviour has four tiles already"
+  },
+  {
+   "say": "A few have been seen for certain elsewhere in North America, and in South America most sightings are from Brazil.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2"
+   ],
+   "why": "the page ran long; Range names the lands of vagrants in one line"
+  },
+  {
+   "say": "One form of the bird goes as far north as 70 degrees in Norway (66 in Sweden); an 1899 book has 68 for Norway’s coast and 57 for Sweden.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1"
+   ],
+   "why": "degrees of latitude are hard for a child of ten, and the article says it of one subspecies; told in the doubts"
+  },
+  {
+   "say": "Four subspecies are counted; one lives in Madagascar, one only in Mauritania and on islands off it.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Heron, roasted, was a prized dish in Britain long ago: 400 were served at one feast in 1465.",
+   "on": [
+    "wp:In_human_culture/p3/s2",
+    "wp:In_human_culture/p3/s3"
+   ],
+   "why": "the sentences say herons and do not name this species; a fun fact must be said of the species"
+  },
+  {
+   "say": "Ancient Egypt drew its god Bennu as a heron, and in ancient Rome a heron’s call was read as a sign of things to come.",
+   "on": [
+    "wp:In_human_culture/p1/s1",
+    "wp:In_human_culture/p2/s1"
+   ],
+   "why": "about people’s beliefs, and said of herons, not of this species by name"
+  },
+  {
+   "say": "Grown herons have few enemies, yet two kinds of eagle take them, and goshawks more rarely.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1"
+   ],
+   "why": "the page ran long; the line on the young birds names predators already"
+  },
+  {
+   "say": "The felling in Estonia set off a project, “The Heron Seeker”, that mapped every colony and feeding ground of the land from 2007 to 2014.",
+   "on": [
+    "wp:Breeding/p5/s3",
+    "wp:Breeding/p5/s4"
+   ],
+   "why": "the page ran long; Conservation tells what happened to the colony"
+  },
+  {
+   "say": "It brings up pellets of what it cannot digest: fur, bones, hard parts of insects.",
+   "on": [
+    "wp:Diet_and_feeding/p2/s9"
+   ],
+   "why": "the page ran long; Food has four tiles already"
+  },
+  {
+   "say": "Fish farmers have long counted it a pest; a German study found that it also eats many sick fish.",
+   "on": [
+    "wp:Harm_caused_by_grey_herons/p1/s1",
+    "wp:Harm_caused_by_grey_herons/p3/s1"
+   ],
+   "why": "a long quarrel with many sides, in sentences that are hard to say plainly"
+  },
+  {
+   "say": "A Czech study counted 29 kinds of parasitic worm in the herons of Central Europe.",
+   "on": [
+    "wp:Predators_and_parasites/p2/s1"
+   ],
+   "why": "not a thing a child would want to repeat"
+  },
+  {
+   "say": "In the Maldives, where it is common, it goes by the name Maakana.",
+   "on": [
+    "wp:In_human_culture/p5/s1"
+   ],
+   "why": "Its names has four tiles already"
+  },
+  {
+   "say": "In Australia people often give the grey heron’s name, by mistake, to the white-faced heron.",
+   "on": [
+    "wp:Taxonomy/p3/s4"
+   ],
+   "why": "about another bird"
+  },
+  {
+   "say": "An 1899 book: a second clutch is sometimes laid while the first young are still in the nest.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article has one brood a year as the rule and two as a thing on record; told in the doubts"
+  },
+  {
+   "say": "An 1899 book: heronries are in use from spring to August, and outside the breeding season the bird is often alone and shy.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the page ran long; the article gives February to June for breeding"
+  },
+  {
+   "say": "A garden pond with ornamental fish draws herons, and may teach a young one to hunt.",
+   "on": [
+    "wp:City_life/p1/s7"
+   ],
+   "why": "the page ran long; the town herons have a fun fact"
+  },
+  {
+   "say": "A colony mostly lies near its feeding places, yet birds sometimes fly as far as 20 km from the nest to feed.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s5"
+   ],
+   "why": "the page ran long; Habitat keeps to the kind of water it needs"
+  },
+  {
+   "say": "An 1899 book gives the folded wing as 17·25 inches, which is 43.8 cm.",
+   "on": [
+    "number2"
+   ],
+   "why": "a folded wing beside the spread wings would puzzle more than it tells"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 84–102 cm; the 1899 book’s 36 inches is 91.4 cm and lies inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The height and the weight: the opening of the article says up to 1 metre and 1 to 2 kg, its Description up to 100 cm and 1.02–2.08 kg. The page shows the Description’s figures, which are the more exact; the two do not disagree.",
+  "The wingspan: Wikipedia’s 155–195 cm stands alone. Wikidata’s 1.73 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 185.",
+  "The clutch: Wikipedia says usually three to five, the 1899 book 3–4. Both are shown. Wikidata’s “litter size” of 3.9 has a fraction, is by its look a mean, and may not be shown.",
+  "Days on the eggs: Wikipedia says about 25, the 1899 book 25–26, Wikidata 27 (its source is the British Trust for Ornithology). Wikipedia’s stands on the face and Wikidata’s behind its “i” as another source; the book’s span agrees with Wikipedia’s and stays in this note.",
+  "Broods: the 1899 book says a second clutch is sometimes laid while the first young are still in the nest; the article says one brood a year is usual and two are on record. Neither is shown; both are among the candidates or here.",
+  "Wikidata’s only mass is 61 gram, marked “birth weight”; it is not shown. The adult’s weight is Wikipedia’s.",
+  "The map, what is not drawn: the book’s list of the Spanish Peninsula, the Azores, Madeira, the Canaries, Africa, Ascension, the islands of the Indian Ocean and Australia is not filled, because the book says “either a winter-visitor or a wanderer” of the whole list and not which land is which. Spain and Portugal lie inside the filled Europe all the same.",
+  "The northern limit: for one subspecies the article gives 70 degrees north in Norway and 66 in Sweden, the 1899 book 68° N for the coast of Norway and no farther than 57° in Sweden and Russia. Neither is shown; the difference may be a real spread northward since 1899 or only better knowledge, and no source in hand says which.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a Red List status, so nothing stands beside it and status_read is empty.",
+  "Conservation: the article has no part on conservation or threats. The part shows the status, the life span and the one story of protection the article tells (a colony in Estonia). Its sentences on harm to fish farms are left out as too tangled to say plainly.",
+  "The lead: the still hunt is taken as what the bird is known for; the look (grey, with a black crest) stands under Size and look.",
+  "The longest prey: the article’s sentence gives the sizes of prey from fish of 1 cm to carps of 30 cm and eels of 57 cm; the page names the eel as the longest prey, which is what the sentence’s span comes to. Another sentence gives a sea trout of 680 g by weight, not shown.",
+  "The 1899 book’s line on where herons build is read as said of nests: it follows the book’s sentence on their breeding places, and the page cites both passages.",
+  "Food pictures: the build has no picture of a fish, the bird’s chief food by both sources; it is said in the lines. Three pictures stand under words a reader has already held them against.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "The picture: the cut shows no lettering and no maker’s name; the alt text names only what is seen.",
+  "Africa: the 1899 book knows the bird in Africa, down to the Cape, only as a winter visitor or a wanderer; the article calls it native in most of Africa and has it present south of the Sahara. The page follows the article in its lines and fills Africa on the map for the article’s words (clause “part”: the words are “most of”, and the whole continent is filled, the Sahara too). The line under the map says so.",
+  "The map, Europe: the book’s words for the greater part of Europe fill the continent, which in the map’s set holds Iceland. A first draft left Iceland plain (“not here”) for the article’s sentence that calls the bird a vagrant there, as the European Robin’s page does; this page’s second reader doubted that a vagrant is a bird that is missing, so the place was dropped. Iceland stays filled, and the line under the map says that the bird is only a vagrant there. The far north of Europe, where neither source has the bird, stays filled too: whole areas are filled.",
+  "The map, Asia: the book says the bird breeds throughout Asia, from about 60° N. down to Ceylon. A first draft filled the map’s Asia as “Breeds” for those words; the second reader refused it, because the map’s one area for Asia holds Cyprus and islands of the Indian Ocean, and the same sentence of the book has the bird only as a winter visitor or a wanderer in the Mediterranean basin and on those islands. Asia is now filled as “Lives” for the article’s opening sentence (clause “named”), and the book’s words stand among the places not drawn, with the reason.",
+  "The map, Italy and Russia: one stretch of the book’s words names both as lands where many breed in colonies. Russia is drawn as Russia in Europe, filled whole, though the book says Southern Russia and meant the Russia of 1899; the same is done on every page of this half that has a book’s south or north of Russia.",
+  "The map, not added from the article: its lists of lands at the southern edge of one subspecies’ range (ends of a range), the lands of the eastern subspecies (inside the filled Asia), Madagascar and Mauritania (each named for one subspecies; Africa is filled as a whole), and the lands of vagrants.",
+  "Length: 60 statements and about 1,190 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 230 of them, the three rulers and the fixed lines of the status about 150 more. The cuts made for length are among the candidates.",
+  "The line under the map: a first wording named the lines below it by their number; the second reader, who is given only the lines the note speaks of, could not count them, so the note now says “a line below” and “another line”."
+ ]
+}

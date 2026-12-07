@@ -1,0 +1,1200 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eudyptula minor",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the world’s penguins, this species is the smallest.",
+   "key_sha256": "484156b482ae1ffc30d867fca17258bd7b238de3839f1782590147a6b780b423",
+   "note": "The ground says it \"is the smallest […]\"; the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How tall it grows: usually 30–33 cm",
+   "key_sha256": "8e1145a7585b2b2bc9fbadd80c4476b79039b36e84c0de38aa3b031a5b4d9cbc",
+   "note": "The ground gives \"Eudyptula species typically […]\". That is said of the genus, not of this species alone, though \"usually\" keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "beak",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long its beak is: 3 […]",
+   "key_sha256": "83b1c248ee0a4935cf7f57b011185a279a7c49553993a38b61444c25b6145695",
+   "note": "The ground has \"The dark grey […] number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It spends the day diving for food and goes back to a burrow on the shore when dusk falls.",
+   "key_sha256": "fa4fe2cea3cb5f0db06d81cbb521fceee343a9287815b01287f2f0316bb528e8",
+   "note": "The ground has \"dives for food […]\"; the singular \"a burrow\" claims no more.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Victoria, on Phillip Island, the penguins’ “parade” over Summerland Beach each night has drawn tourists since the 1920s.",
+   "key_sha256": "650c3679bdea44f2162848f3b394011fd07edc33329bb57f2abe16ec8f9d50b4",
+   "note": "The ground has \"nightly 'parade' of […] ... since the 1920s\" at Phillip Island […].",
+   "rests_on": [
+    "wp:Victoria/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How heavy, on average: 1.5 kg",
+   "key_sha256": "311a133f43469e16f13d671a61e847b0c08a8cfcc4371d809d0126750e2f81de",
+   "note": "The ground has \"Eudyptula species ... on average weigh […]\". That is said of the genus's species, not plainly of this species alone.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The upper parts and the head are blue. The feathers over the ears are slate-grey and fade to white underneath, from chin to belly.",
+   "key_sha256": "08063c6119ac65861156500036f6454fe771ce6dcb8a92ff28d9ead36e747a1e",
+   "note": "The ground has \"head and upper […]\"; \"feathers over the ears\" is a plain word for ear coverts.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The beak is dark grey-black. The feet are pink on top, with black soles and black webbing.",
+   "key_sha256": "54dad0cfbabbd42d30ee4bca57adc290ced446ff3d5dfc1f90f5e9fee6911967",
+   "note": "The ground has \"dark grey-black beak\" and \"feet pink above […]\".",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book gives its measures in inches: total length 19, extent of flippers 14, length of flipper 5.",
+   "key_sha256": "842c475e0f2516385797fa5ecd5f652bddbe5bd4a3fe6f47d5d11240eb12f927",
+   "note": "Buller's A History of the Birds of New Zealand, 1873, gives \"Total length 19 inches; extent of flippers 14; length of flipper 5\". The source kind and year match.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts small fish, cephalopods and crustaceans. To find them it travels and dives a great deal, even down to the sea floor.",
+   "key_sha256": "bc5369d4543b1c9d1d8db2e0c8c79f010830c3702bcb00ba282388d977073b8a",
+   "note": "The ground has \"hunting small clupeoid […]\"; the line only uses plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "fish",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish in the diet: 76%",
+   "key_sha256": "bec4aa2e8d82749c14f674f66dacedb372905272eb7b7017ad7ed314f5a4a93f",
+   "note": "The sentence gives \"76% fish\" for the diet in Montague's analysis.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "squid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Squid in the diet: 24%",
+   "key_sha256": "235429f3c97bc22dde64ea9d102d48d6b1dcb681e8c2806820de4ed8f238fe69",
+   "note": "The sentence gives \"24% squid\" for the diet in Montague's analysis.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That researcher, Tom Montague, studied the feeding of one population in Victoria for two years. Nineteen kinds of fish were recorded, pilchard and anchovy most of all, and the fish were usually under 10 cm long.",
+   "key_sha256": "aeb9a107a11a2d7edea508c6873c1fd24370fb2b49a4031077ed1e896d3e5826",
+   "note": "Each part matches its ground: \"studied a Victorian […]\", \"Nineteen fish species ... pilchard and anchovy dominating\", and \"usually less than […]\", with the hedge kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has an account of penguins that were cut open: crustaceans, small fish and sea plants were found in their stomachs.",
+   "key_sha256": "f706ed102b09a8a844ad00268cc4d18ba662530a1113d71ea8e4566e1b74c9c0",
+   "note": "Buller's 1873 History of the Birds of New Zealand says \"crustaceans, small fish, and marine vegetables, all of which kinds of food were found in the stomachs of those I dissected\". The kind of source and the year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: up to 36 days",
+   "key_sha256": "cdcad5c1d34b90617a91984f7c3540cd4f79cb1f55b5b29675305f7fc5ab0402",
+   "note": "The sentence says \"Incubation takes up […]\", and the line keeps \"up to\".",
+   "rests_on": [
+    "wp:Timing/p3/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a burrow in sand close to the sea. The birds dig it with their feet, or take one that other animals dug earlier.",
+   "key_sha256": "fd62d8962a0e9a3ae92d4ad842cfa2be2024b077d5d1536f021fab275c853e9b",
+   "note": "The ground says nests are \"established close […]\". The line leaves out \"nests vary\", but the next line gives the other kinds of nest, and the sentence it rests on has no hedge.",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest may also be in a cave, in a crack in the rock or under a log, or in things people made: nest boxes, pipes, wood stacks and buildings.",
+   "key_sha256": "458e34a0167ca1f87710aa7461b0b270866bb6bf56461b1afb1e3ef83705d63e",
+   "note": "The line matches \"Nests may also […]\".",
+   "rests_on": [
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are white or lightly mottled with brown, and one to four days pass between one egg and the next.",
+   "key_sha256": "e7de6738eb8ada0608b83d6220c775c704bb5900bcf7d07680daf5a8704c41ee",
+   "note": "The line matches \"white or lightly […]\". It leaves out the clutch size, which is allowed.",
+   "rests_on": [
+    "wp:Timing/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has the eggs laid in a shallow “artificial burrow”, or in a natural crevice among the rocks, and calls them very rounded.",
+   "key_sha256": "7f95a5f0b924898eca783a4a210324a424d142364d4fef59447f7633a5b98300",
+   "note": "Buller (1873) says the eggs are \"deposited in a shallow artificial burrow, or in a natural crevice among the rocks\" and are \"of a very rounded form\". The kind of source and the year match.",
+   "rests_on": [
+    "nest5",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "dive-half",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Half its dives are no deeper than […]",
+   "key_sha256": "d0dbd52ed755bc7a18d3570397743f1d8f52642af72c0ac52298ae4a40909cd2",
+   "note": "The sentence says \"50% of dives […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "dive-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The deepest dive on record: 66.7 m",
+   "key_sha256": "8764bc0a67b8adf18956cb589b99f419512d292d1431418cf5e1f99d758d130f",
+   "note": "\"The maximum recorded depth ... 66.7 metres\" matches the figure, the unit and the name.",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may hunt at night too, but it never visits its burrow by day: it is the only penguin that is on land strictly at night.",
+   "key_sha256": "300d297ea4f9df2ac460c63e76f01f33380140d53a022604616a2546a81a1ed3",
+   "note": "\"may also forage […]\" is kept, hedge included.",
+   "rests_on": [
+    "wp:Foraging_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it makes a loud croaking noise.",
+   "key_sha256": "1b488d45b0c6aae53d6b9129c10ba0e9e900bdfc2fe046892a66f5b8c0dd77bc",
+   "note": "Buller's 1873 History of the Birds of New Zealand says \"It produces a loud croaking noise.\"",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species’ average life: 6.5 years",
+   "key_sha256": "96e3dc9e7b5800bd9c4556b9dad47d34fea2eaf76a0d2a54bcbcbb66706eed07",
+   "note": "\"The average for […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In captivity one may, very rarely, reach: up to 25 years",
+   "key_sha256": "1c35b7cda556b8530540bbd802d053d197754b705ad7c5866eaa68e0af3c2d5e",
+   "note": "\"in very exceptional […]\": the hedge, the \"up to\" and the captivity are all kept.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole mainland of Australia is filled, though the book speaks of its south coast, and Tasmania whole, though the book speaks of the seas around it. New Zealand is filled for a sentence of Wikipedia’s: the book’s “our coasts” name no land.",
+   "key_sha256": "b9e8a6bfcdf3f1510f83d957029af0ad64a3257b0bc74093c9c8d9c1f2d0ba51",
+   "note": "The note truly says what the map does: it fills Australia (main part) for \"the south coast of Australia generally\", Tasmania for \"the seas surrounding Tasmania\" and New Zealand for Wikipedia's \"endemic to New Zealand\". It also truly lists \"all round our coasts\" as named but not drawn, and it openly states the gaps between the fills and the book's words.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book on New Zealand’s birds says it occurs all round the coasts there, and that large numbers go to the island of Kapiti to breed.",
+   "key_sha256": "67cf8c85479244447ebe57555467267540daa48858f701d7fd00cc0d0aee9926",
+   "note": "\"occurs all round our coasts, and resorts in large numbers to the Island of Kapiti ... to breed\" is carried. The book is Buller's 1873 History of the Birds of New Zealand, and leaving out \"probably to other islands\" is only an omission.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book calls it abundant in the seas round Tasmania, in Bass’s Strait and on Australia’s south coast generally.",
+   "key_sha256": "a34f710f58da713ee91735d65cce19d65596612020b5cbcc90e9e9016621ceca",
+   "note": "\"abundant also in the seas surrounding Tasmania, in Bass's Strait, and on the south coast of Australia generally\" is restated faithfully.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Australian little penguin has its home across the south of Australia; that includes Tasmania, Victoria, New South Wales, the Jervis Bay Territory, South Australia and Western Australia.",
+   "key_sha256": "b3c8db848da3d6d3294b30758d34ad2d6e5caa962f8d9b7033ae11dc0d8a6422",
+   "note": "\"occurs across Southern […]\" names the same places.",
+   "rests_on": [
+    "wp:Australia/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chile has reported sightings of these penguins, and the first sighting on record of a live one on Ichaboe Island, Namibia, was in April 2005.",
+   "key_sha256": "28a02c32e3eb2b4dcfd21ff0f8ee97e06e448c662b98b7cc31e9ceb13bfeae9b",
+   "note": "\"Sightings of Eudyptula […]\" is rendered loosely as \"Chile has reported\", which still says no more than that. \"In April 2005 […]\" is matched.",
+   "rests_on": [
+    "wp:Outside_of_Australasia/p1/s1",
+    "wp:Outside_of_Australasia/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under the Wildlife Act 1953, a law of New Zealand, Eudyptula penguins are classed as “at risk – declining”.",
+   "key_sha256": "ec7d023e9acf09def2e043c690bca0270ccbe3b2396dd878b6fb3ad8cc2d9adb",
+   "note": "The grounds say \"Eudyptula species are […]\". The line keeps the law, the country and the class.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Predatory mammals brought in by people are its greatest danger on land: foxes, cats, dogs, rats, stoats and ferrets among them.",
+   "key_sha256": "c886fbe982129cbc423f44541a505d87ab4e7f7c1b2f9a844a40b0be244fde56",
+   "note": "The grounds read \"Introduced mammalian predators […]\". The line gives the same list, and its \"among them\" keeps the source's \"include\".",
+   "rests_on": [
+    "wp:Introduced_predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Off Warrnambool in Victoria lies Middle Island. Foxes could cross to its penguins by a sand bridge at low tide, and preyed on them heavily. Maremma sheepdogs were then used to guard the colony, which helped it recover.",
+   "key_sha256": "490feab3d8a62ed180626e0277c0e65320ab883cc6ac666f8aa8a8d9bb00c6ba",
+   "note": "The grounds say the Middle Island birds \"suffered heavy predation […] reached the island \"at […]\", and that the Maremma sheepdogs \"helped it recover\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:Foxes/p1/s3",
+    "wp:Foxes/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "pop01",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The colony in 2001: about 600 birds",
+   "key_sha256": "ae73eb180b0fb6f6eac849731cd4d21f12c6f31d331e823155ec811ab7da0ce7",
+   "note": "The grounds say \"reduced from approximately […]\". The line's \"about 600\" keeps the hedge, and the year matches.",
+   "rests_on": [
+    "wp:Foxes/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "pop17",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "By 2017, with sheepdogs on guard: 100 birds",
+   "key_sha256": "8337d281641fdea58516b0bda03f31f41e6225424821ee6d1553b5d2d865c47c",
+   "note": "The grounds say the sheepdogs \"helped it recover […]\". The figure, the year and the reason all match.",
+   "rests_on": [
+    "wp:Foxes/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the rehabilitation centre on Phillip Island, a penguin that comes in oiled is first put into a knitted sweater, which keeps it from trying to preen the oil off by itself.",
+   "key_sha256": "a74eb9a6093bfc1d559da77e36d48fb5e9bbdf86d4890219f7c64e07b5cfded7",
+   "note": "The grounds say that when birds are \"first received […] ... is applied\", and that it \"prevents the bird […]\". The line says the same.",
+   "rests_on": [
+    "wp:Oil_spill_response/p1/s1",
+    "wp:Oil_spill_response/p1/s2",
+    "wp:Oil_spill_response/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The BBC reported in December 2015 that the two dogs then on patrol on Middle Island were called Eudy and Tula, after Eudyptula, the scientific word for this penguin.",
+   "key_sha256": "fc727f94541073151071cc64b70c3be88e8d5a0552878ff11666ed6d97c2e051",
+   "note": "The BBC quote is \"In December 2015 ... The current dogs […]\". The second ground shows that \"fairy penguin\" is a name of this bird.",
+   "rests_on": [
+    "wp:Management_of_introduced_predators/p2/s5",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the only kind of penguin able to produce more than one clutch in a single breeding season, though few populations do.",
+   "key_sha256": "bb107881297f60242efd852585c424cfcd24f7c172d68b3e1162faa8266292ae",
+   "note": "The grounds say \"the only species […]\". The line keeps both the \"only\" and the hedge.",
+   "rests_on": [
+    "wp:Timing/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its slate-blue plumage has earned it the names fairy penguin, blue penguin and little blue penguin. Its Māori name is kororā.",
+   "key_sha256": "c4e6850707b8207f873c922bc38523f9b41b0afad3c1cf537cf61b74c02310fd",
+   "note": "The grounds give \"fairy penguin, little […] the Māori name \"kororā\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Blue Penguin”.",
+   "key_sha256": "ac4cc7a0afc219f98e80bf32fecbaf9c3e121d84e63f8714ed1677a4c8503474",
+   "note": "The grounds show the heading \"EUDYPTULA MINOR. (BLUE PENGUIN.)\" in Buller's book of 1873. The line is right about the kind of source, the year and the heading.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Reinhold Forster, a German naturalist, was the first to describe it, in 1781.",
+   "key_sha256": "16a40a930990d157078871dc3c48a51028d1bdb329913d1f5f8187332b474fd4",
+   "note": "The line matches \"first described by […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2016 a study named the Australian little penguin a species of its own, Eudyptula novaehollandiae; a study of 2019 backed the split. Eudyptula minor then belongs to New Zealand alone, and the other species lives in Australia and in Otago.",
+   "key_sha256": "e5d1e72181d6cafdf9590890e802562b74102bbf1aa794dc38ae7571a2a7d535",
+   "note": "The grounds carry the 2016 study (\"new and separate […]\"), the 2019 study that \"supported the recognition\", and \"E. minor is […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5",
+    "wp:Taxonomy/p2/s6"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book wrote of one species, found all round New Zealand’s coasts and abundant too round Tasmania and on the south coast of Australia.",
+   "key_sha256": "ce3ab912d4cec5c9220422a97c6e7f9e975c558b49c6d8f22a989ad1a8654ef9",
+   "note": "\"This species occurs all round our coasts\" (the coasts of New Zealand, in a History of the Birds of New Zealand, 1873) and \"abundant also in the seas surrounding Tasmania … and on the south coast of Australia generally\" carry the line.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1873 book gives a “total length”; Wikipedia’s figure is how tall the birds grow.",
+   "key_sha256": "ac2be5fdfcffe6940a7626433c37159f7e283ae1505523f202e84bce5aea8ee7",
+   "note": "The book gives \"Total length 19 inches\", and Wikipedia's \"typically grow to […] … tall\" is a height.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "What one researcher’s analysis of a penguin diet found.",
+   "key_sha256": "af350c87cbd873da9bf20a8febdf09679e84b1f41dc0d2c29f6fbcf5a88d4f62",
+   "note": "The note matches \"Montague's analysis revealed […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "An average dive lasts 21 seconds; the longest on record, 90 seconds.",
+   "key_sha256": "34ffe544d01c0a39d51fc9e0db11b1ceba7aebaf3b8d80281960e8ba9b4b62df",
+   "note": "The grounds give \"the mean diving […]\" and a \"maximum recorded … time submerged\" of \"90 seconds\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “all round our coasts”, and the map does not draw it: these words hold no name of a land, so the rule of names fills nothing for them.",
+   "key_sha256": "d3c4a4d13f0012709591d80b6fe5efab169881495e547d72e02224a934307fef",
+   "note": "\"all round our coasts\" names no land; only \"our\" points to one.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Island of Kapiti, in Cook’s Strait”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "d9b8b6bdf9dfca080a7c4c7fa8facfc31903ffb724b6829917f9f647c5fcf121",
+   "note": "\"the Island of Kapiti, in Cook’s Strait\" is a small island; the map's set of names is not given here, but nothing shows an area of that name.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Bass’s Strait”, and the map does not draw it: a strait is a stretch of water, not a land.",
+   "key_sha256": "25ca0105ae9336f17cca8ac597030b3c32aac7893cf06e4c9afe94f6c8674d7b",
+   "note": "\"in Bass’s Strait\" names a strait, which is water, not a land.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tasmania and the Australian mainland are filled from a book of 1873, New Zealand for a sentence of Wikipedia’s. The whole mainland is filled, though a line below has the bird only across the south of Australia. Chile and Namibia, where a line below tells of sightings, are not filled.",
+   "key_sha256": "dae5319015901a076c2ae26acb6980d36e06b2543acaa9b3ce73f9664d939bde",
+   "note": "The map reads \"Lives: Tasmania, Australia (main part), New Zealand\", resting on the book's \"seas surrounding Tasmania\" and \"south coast of Australia generally\" and on Wikipedia's \"endemic to New Zealand\". Wikipedia's \"across Southern Australia\" and the Chile and Namibia sightings, which are not filled, match what the note says.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Taxonomy/p2/s5",
+    "wp:Australia/p1/s1",
+    "wp:Outside_of_Australasia/p1/s1",
+    "wp:Outside_of_Australasia/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2005 fewer than 10 penguins were left.",
+   "key_sha256": "5b280b9a8cd993b33fee844bf3901406e9b2fbec5610605ffcdde0d4364ba171",
+   "note": "The grounds say the colony was reduced \"to less than […]\"; the line keeps the figure, the hedge and the year.",
+   "rests_on": [
+    "wp:Foxes/p1/s4",
+    "wp:Foxes/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Tasmania” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the seas surrounding Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9542c9c16fe0051128b9319790f3db7d8015d2b0c1ef1e19d4b90f52614ee8f1",
+   "note": "The book says the bird is abundant \"in the seas surrounding Tasmania\". These words place it in the waters around the land, not in Tasmania itself, so it is unclear whether they carry a fill of the land area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the south coast of Australia generally”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "802593cb78299f3d55b93fe2c9da9578559a52db4b6d037f7fb84c796d21626a",
+   "note": "The book says the bird is abundant \"on the south coast of Australia generally\", which names the mainland as a place where it is found. That the book means only the south coast is allowed under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c289ec241a828980c061d8cc66c2523603d4e69d141fad88977af3c10640db5a",
+   "note": "\"E. minor is […]\" names New Zealand as where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "97275b517d6e7f52c2ec1b89955b4dc5c561af3446e82a0b8b7edc4f719c1175",
+   "note": "The sentence is about the IUCN's view of the white-flippered penguin's taxonomy and states no Red List status.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a5a696f1dd739bfed5494a0d71710c742709533e13ec66685b3b496e16810718",
+   "note": "The sentence describes how the IUCN assessment treats the two clades; it states no status and no year for one.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "534ed5eea2b2beb103dd3839f7210695269f9fccc245b38738d97d38ccd6ca0c",
+   "note": "\"An endangered population ... at Manly\" speaks of one local population, not a Red List status of the species.",
+   "rests_on": [
+    "wp:New_South_Wales/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7a184032792e6eea06f3e91c200b11931de8a2090605b570a9377679b814cf0d",
+   "note": "The NSW Threatened […] is a state law, not the Red List, and the sentence speaks of one population.",
+   "rests_on": [
+    "wp:New_South_Wales/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8dff48c9a2b1c0342a950311119a6920e936848a0e22e48634a860e320cbfb38",
+   "note": "A possible listing as Vulnerable under […] is a state listing, not a Red List status.",
+   "rests_on": [
+    "wp:South_Australia/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-read-6",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "32335554d05683062d8d7cbc2e2d58f02bb31719642377c449940db7d523badc",
+   "note": "\"As of 2014, ... not listed as […]\" fits least concern and gives no year newer than 2021.",
+   "rests_on": [
+    "wp:South_Australia/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-read-7",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b5016f215111812c3909e33b52eb4314c8e4e996ee69c1e90d3263c52e75fef5",
+   "note": "\"Some colonies have […]\" states no Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-read-8",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "521a7e7405def8d4db77a839ad177fe7012b33c26917241eabeffbe6f5c40057",
+   "note": "\"not considered endangered […]\" is a national standing, not a Red List status, and gives no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-read-9",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e7261dbd4675083a6d1e27596bf49aaa10d8baf75821872edf7e16096af64e5d",
+   "note": "\"listed as an […]\" is a New South Wales listing under a state law, not a Red List status.",
+   "rests_on": [
+    "wp:Conservation/p5/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-read-10",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "168ded0c2aa9cb894ec00bca6af06bff4c8173200e9c78d388174848492c5827",
+   "note": "\"at-risk declining […]\" is a listing under a national or state act, not an IUCN Red List status.",
+   "rests_on": [
+    "wp:Conservation/p5/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-read-11",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f7ea680c0cc659b427f2e0e4a653ea26806185da3c37e75cee589e816f098dcc",
+   "note": "\"These large birds […]\" speaks of another bird, under a regional standing, not of this bird's Red List status.",
+   "rests_on": [
+    "wp:Native_predators/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "status-read-12",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9908becf215604b1993099e6fca5e00d1f548325f2c76e2264d91cf1df9bc8c6",
+   "note": "\"have endangered not […]\" uses the word loosely and states no Red List status or year.",
+   "rests_on": [
+    "wp:Oil_spills/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Total length in an 1873 book",
+   "key_sha256": "d6dfb7d3ee3d6e78075c7f1ad23721780f008e61beb819bccff130e18fb254a9",
+   "note": "\"Total length 19 inches\" is from Buller, A History of the Birds of New Zealand, 1873, a book of that year; 19 in is 48.3 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The smallest penguin",
+   "key_sha256": "b8ec7aec1a536453585c48f0be1e924f527e0ec2ca093662006cdd14e2d22bcb",
+   "note": "\"the smallest species […]\" carries the title, and the lines under it are each grounded.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "number1",
+    "wp:lead/p1/s3",
+    "wp:Victoria/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male",
+   "key_sha256": "fcbca084629ab1dff85e29dd53577057bfa45d1df3dc77084bb9a7916757d4ad",
+   "note": "Wikidata marks the 1.244 kg mass \"sex or gender: male organism\" and \"adult weight\", which is a grown male.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "2072e11d111e5f4f6a4ce25ef695f63c095b9471899317caf6ca992958d240d8",
+   "note": "The figure comes from \"Wikidata's item of the bird (Q203628) says: mass: 1.244 kilogram\", so it is Wikidata's figure.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female",
+   "key_sha256": "8b831570eb02326aa56e724df40846102d5c92daa1dc5c58873c675a43e1ec19",
+   "note": "Wikidata gives mass 1.085 kilogram with 'sex or gender: female organism' and role 'adult weight', which 'A grown female' fairly names.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "e631cfb59d0461a860f64fa9c141ed974e3245d535a2e98f64306d47fee5c3c3",
+   "note": "The figure 1.085 kg is Wikidata's own statement on Q203628, so 'Wikidata’s figure.' is accurate.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f070452cf267798b7da9856eaa7fd974a64ecfb05d4abdb34746231102d50d86",
+   "note": "What stands under the title is weights, heights, colours of head, beak and feet, and Buller's measures, all of which are size or look.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "20cf1c56958eb143c0bb52e7df2c42d577e21ead507557adf7713aad9afad034",
+   "note": "'The one or […]' gives the eggs of one laying, so 'Eggs in a clutch' fits.",
+   "rests_on": [
+    "wp:Timing/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "9c88dc89a9cdaa3704ab56be0d8fb9202826d8e4c97bdfd545206e463c79a5f6",
+   "note": "The quotation 'usually two in number' is from Buller, A History of the Birds of New Zealand, 1873, p. 348, a book of 1873.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the label introduces just that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Where it lives",
+   "key_sha256": "63713faea6f2effc1c078351bc01f260f37cbdf29d6393bc74728be876a90c5f",
+   "note": "Under the title stand the article's 'E. minor is […]' and a line on the Australian little penguin's range, which by that sentence is another species. There are also one-off sightings in Chile and Namibia ('the first recorded sighting'). So 'Where it lives' can be read to claim more for this bird than its grounds carry.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Taxonomy/p2/s5",
+    "range1",
+    "range1",
+    "range2",
+    "range1",
+    "range2",
+    "wp:Taxonomy/p2/s5",
+    "range1",
+    "range2",
+    "wp:Australia/p1/s1",
+    "wp:Outside_of_Australasia/p1/s1",
+    "wp:Outside_of_Australasia/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How tall Eudyptula penguins grow: usually 30–33 cm",
+   "key_sha256": "d3285799c96de8bbfeebb21c425c934907c224d16c63e679671919930fd9a9df",
+   "note": "\"typically grow to […] ... tall\" matches the line; \"usually\" keeps the hedge \"typically\", and the figure is said of Eudyptula species.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How heavy Eudyptula penguins are, on average: 1.5 kg",
+   "key_sha256": "a728402783b79697ca1630133b047317c02af15b46b569d01908bcc07563dcbe",
+   "note": "\"on average weigh […]\" is said of Eudyptula species, as the line says.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1873 book gives its measures in inches: total length 19, extent of flippers 14, length of flipper 5, and the bill 1·75 along the ridge.",
+   "key_sha256": "02c9c8bb941bc25cb91a4fbf6a32a119cda84989c85eff50352404ffb79c3e45",
+   "note": "The 1873 Buller book gives \"Total length 19 inches; extent of flippers 14; length of flipper 5; bill, along the ridge 1·75\". The line leaves out the other measures, which is no fault.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The whole mainland of Australia is filled, though the book speaks of its south coast. Tasmania and New Zealand are filled for sentences of Wikipedia’s: the book speaks of the seas round Tasmania, and its “our coasts” name no land.",
+   "key_sha256": "9dad49c8724a1c8957c246af707e809caf9c9aad78a6bd86f2db23d73c524aae",
+   "note": "The legend fills the Australian mainland from \"the south coast of Australia generally\", and Tasmania and New Zealand from Wikipedia's sentences. The book names \"the seas surrounding Tasmania\" and \"all round our coasts\" without naming a land, as the line says.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "wp:Tasmania/p1/s1",
+    "wp:Feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The 1873 book gives a “total length”; Wikipedia’s figure is how tall the birds grow.",
+   "key_sha256": "11a3742c0ea511a2da2f7c736b2e54d1a9696eba71fcb6eae67d2deb735ad0a8",
+   "note": "The book gives \"Total length 19 inches\", and Wikipedia says \"grow to between […] ... tall\", so the note's contrast holds.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the seas surrounding Tasmania”, and the map does not draw it: the book places the bird in the seas round that land, and a sea is not a land.",
+   "key_sha256": "231b76aa765a3a24ef00bd2a5e30b6506bd255334bb2dbd08317c538132ac454",
+   "note": "The book says \"abundant also in the seas surrounding Tasmania\", which is a sea, and the map lists it as named in the book, not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Australian mainland is filled from a book of 1873, Tasmania and New Zealand for sentences of Wikipedia’s. The whole mainland is filled, though a line below has the bird only across the south of Australia. Chile and Namibia, where a line below tells of sightings, are not filled.",
+   "key_sha256": "51e20280c52124f54eb34ff8fe441b553e9b473a27260b3040cd02da325f3154",
+   "note": "The mainland is filled from the book's \"south coast of Australia generally\", while the line below says \"occurs across Southern Australia\". Chile and Namibia have only \"sightings\" and \"the first recorded sighting\", and the map does not fill them.",
+   "rests_on": [
+    "range2",
+    "wp:Tasmania/p1/s1",
+    "wp:Feeding/p3/s5",
+    "wp:Australia/p1/s1",
+    "wp:Outside_of_Australasia/p1/s1",
+    "wp:Outside_of_Australasia/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tasmania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "66254302da3c498cf6367ac981dbb9d43be5bfb79eeb427e6bbbfa1b230e6f62",
+   "note": "\"Tasmania has Australia's […] ... breeding pairs\" names Tasmania as a place where the bird lives, without a hedge. The sentence says less than 5% are on mainland Tasmania, so most are on the land's islands.",
+   "rests_on": [
+    "wp:Tasmania/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "533951583ea2494335e123813507970c33d5debcb1006eceb7cb0394bb75a327",
+   "note": "\"the species is […]\" states that the bird lives in New Zealand.",
+   "rests_on": [
+    "wp:Feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Eudyptula minor",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "12647dc1de4203e966f9b1bc3f63086f1930b5a3842daca26feb3866190a4a24",
+   "note": "Under the title stand weights, colours of plumage, beak and feet, and the book's measures, all of size or look.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "size2"
+   ]
+  }
+ ]
+}

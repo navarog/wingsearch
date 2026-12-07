@@ -1,0 +1,80 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals (THE MUTE SWAN.); second line in capitals and small capitals with an acute accent over the O of 'ólor', as in the words; small capitals taken as type style.",
+   "words": "THE MUTE SWAN. Cygnus ólor (J. F. Gmelin)."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The print divides 'semi-/domesticated' at a line end, so by the rule it is one word and agrees with 'semidomesticated'. It cannot be told from this cut-out whether the hyphen is only the line-end division or belongs to the word; the same book sets 'semi-domestication' with a hyphen in mid-line on p. 418 (cut-out range2-1).",
+   "words": "The Mute or Tame Swan is said to have been brought to England from Cyprus by Richard I.; but be this as it may, the species is now generally distributed throughout the British Islands in a semidomesticated condition, and of late years it has even been introduced in some of the Outer Hebrides, where it breeds, and the birds fly about as if wild.",
+   "read_again": {
+    "same": true,
+    "note": "The print divides semi-domesticated at the line end (semi- / domesticated), so the hyphen of the words cannot be confirmed from this cut-out as the word's own. 'Richard I. ;' has a space before the semicolon in the print, a matter of spacing only. Everything else agrees.",
+    "words": "The Mute or Tame Swan is said to have been brought to England from Cyprus by Richard I.; but be this as it may, the species is now generally distributed throughout the British Islands in a semi-domesticated condition, and of late years it has even been introduced in some of the Outer Hebrides, where it breeds, and the birds fly about as if wild."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The individuals which are occasionally shot during winter in Britain are often assumed to be some of our home-bred birds which have strayed from their usual haunts; but such is not necessarily the case, for the Mute Swan still breeds in a perfectly wild state at no greater distance from us than Denmark and the south of Sweden, whence it is forced by cold to migrate in winter; while in a free (as well as in a half-protected) condition it is found in many parts of Germany, especially in East Prussia."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Thoroughly wild birds nest"
+  },
+  "nest1-2": {
+   "same": true,
+   "words": "in considerable numbers in Central and Southern Russia, and on the Lower Danube; sparingly on some of the lakes in Greece; more abundantly in the vicinity of the Black and Caspian Seas, and in Turkestan."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "In winter the Mute Swan occurs on the waters of the greater part of Europe, and is a regular visitor to the lakes of Algeria and Egypt; it can also be traced through Asia to Mongolia, and to North-west India."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "According to the late Mr. H. Stevenson, Swans pair for life, and build a fresh nest each season; this is generally on a small island or peninsula, and is a large structure of reeds or coarse herbage."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'some-/times' is divided at a line end in the print; read as one word. Short dashes in 3–5 and 10–12 and a raised point in 2·9, as in the words. Small ink smudges on the u of 'fourth' and the w of 'with' do not hide the letters.",
+   "words": "The females do not lay until their second year—some not till the third or fourth—and commence with 3–5 eggs, but later the clutch sometimes consists of 10–12, which are dull greenish-white, averaging 4 in. by 2·9 in."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'semi-domestication' stands in mid-line with a hyphen, as in the words.",
+   "words": "With wild birds incubation begins in May, but it is earlier in a state of semi-domestication."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists of water-plants (such as Chara), aquatic insects &c., also of grain, and bread."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The note of the wild bird in pairing-time is loud and trumpet-like, but it is fainter in tame individuals."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The quotation marks round 'berry' are curly double marks in the print, as in the words.",
+   "words": "The adult male has the greater part of the bill reddish-orange, nail, nostrils, lores and the basal tubercle or “berry” black; plumage white; legs and feet black."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Length 56–60 in.; wing 27 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 56–60 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 27 in."
+  },
+  "young1-1": {
+   "same": true,
+   "words": "The young are hatched in about 36 days and are carefully tended by their mother, who frequently carries them on her back, to which she sometimes raises them with her foot, at the same time sinking her body low in the water."
+  }
+ }
+}

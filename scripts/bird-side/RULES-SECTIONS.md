@@ -29,6 +29,14 @@ facts, Its names; then the links out and the sources. (G, T)
   it, what the status means, and that it was read from Wikidata alone. Range shows the map. (T)
 - A part with nothing sourced is **left out** (section 6). Two thin parts may stand as one under one of the
   two places in the order.
+- **A bird may come without a page in the first layout, and without a book** (ruled on 6 Dec 2026). Its
+  page is then held to its card as the twenty are to theirs: the spec's bird is the card's scientific name,
+  its name the card's English name, its address the name in small letters with hyphens. A page without a
+  book is made from Wikipedia in this site's own words, from Wikidata and from the card; it shows no
+  picture from a book, and its map is section 10's. (G, T)
+- **A page is not shown thin.** The thinnest of the twenty keeps 26 statements when its book's are taken
+  away. A page with fewer than 26 statements is not built: the generator ends with the words "SET ASIDE",
+  and the bird is listed with its count (`tools/batch_aside.py`), not shown. (G, T)
 
 ## 2. Every line has its own source, in pinned bytes
 
@@ -64,6 +72,13 @@ the five columns of the measure of section 4, `shown_as`, `second_reader`).
   says in words that it was read from Wikidata and not from the Red List. The year is one of three kinds, and
   the line says which: the Red List's edition, the year a source was published, or the year Wikidata looked
   it up. (G, T)
+- **Where the item gives no status with a reference** (ruled on 6 Dec 2026), Conservation says so in the
+  status's place, as a "looked for, and not found" note: "Wikidata gives no status with a reference." and,
+  under it, "Looked for on Wikidata alone; this site has not read the Red List itself." The
+  note has its "i" and its reader like every other; its ground is the item's own statements of a status as
+  the pinned copy has them (none, or one without a reference). The generator refuses the note where the
+  item has a status with a reference, and on such a page refuses a line of ours that states a status from
+  the article: a status is Wikidata's or it is not shown. (G, T) None of the twenty-three pages is one.
 - **When a pinned sentence of the article states another status, or a newer year, both are shown, each with
   its source** (S3): the status tile carries a second line, "Wikipedia's article: …", in our own words, with
   its "i". Nothing is corrected silently. How it is held: the generator finds every sentence of the article
@@ -200,12 +215,18 @@ the block itself carries the mark and the link to the revision; every box behind
 Wikipedia says that the sentence is not copied and that Wikipedia's text is under CC BY-SA 4.0, with the link
 to the revision; and the sources end with one line. On a page with a block: "Words in a box marked “Wikipedia
 · CC BY-SA 4.0” are Wikipedia's own and stay under that licence; so do the few words of Wikipedia's quoted
-behind an “i”, in the map's legend or under a food picture. Words in quotation marks are an old book's own,
+behind an “i”, in the map's legend, under a food picture or as a figure. Words in quotation marks are an old book's own,
 unless the page marks them as Wikipedia's; the books are in the public domain. Every other line is this
 site's own wording of a fact. Wikipedia's sentences are not copied here: an “i” names the place in the
-article and links to it." On a page without a block the line says the same without its first clause. The
+article and links to it." On a page without a block the line begins with the books' words, then says that
+the few words of Wikipedia's quoted in those four places are Wikipedia's own, under CC BY-SA 4.0, and goes on
+as above from "Every other line" (in that order, so that "every other line" leaves out both). The
 sentence on the books' words is new (note 19): a page quotes a book in quotation marks, and "every line is
-this site's own wording" was too round. (T)
+this site's own wording" was too round. "Or as a figure" names the fourth place where a few words of
+Wikipedia's stand (a figure in the article's own words, with "Wikipedia's words." under it). A page that
+rests on no book leaves the sentence on the books' words out: it would speak of quotation marks the page
+does not have. That makes four fixed forms of the line (with a block or without, with a book or without),
+and the generator picks by what the page holds. (G, T)
 
 ## 5. Which source wins
 
@@ -246,7 +267,17 @@ tables and of its box, every caption (`tools/wikipedia_read.py`, `rest`). Where 
 the note may not say "not found". It says **"Not shown:"**, what, and where the article has it ("Wikipedia
 gives it only in a list of measurements, which this page does not cite."). The generator refuses the wrong
 form either way, and the test reads the pinned bytes anew. (G, T) Four of the twenty pages have such a note.
-A note of something that has no fixed words (a threat, a trend) is held by its reader alone.
+
+**The kind of a note is one of a list, never a free word.** The generator holds a note against the article
+by the words of its kind, and it has words for three kinds: a **weight**, a **wingspan**, a **clutch** (the
+number of eggs). A note of any other kind is refused, unless the kind stands in
+`page/sections/reader-only-kinds.json`: the short list of kinds that are the reader's alone, each with the
+reason why no list of words can find it or rule it out. Today it holds one: **threats** (a threat to the
+bird, or whether its numbers rise or fall). A kind in other words ("the weight", "body mass") is refused
+with the list of kinds, so that a note cannot slip past the search by its name. A kind is added to either
+list by the lane that has the generator open, never by a writer. (G, T) The twenty use: weight (five notes),
+wingspan (four), threats (two). Two more kinds are the generator's own and stand where their part is: the
+**map** (section 10) and the **status** (section 2).
 
 Why left out, and not one honest line: a line "nothing on X yet" in the middle of a page reads as a promise
 and as a hole, on every page that has one, and a child reads it as a fact about the bird. In the sources it
@@ -298,7 +329,12 @@ rulers and the map, which code draws from numbers.
 An icon stands under a food word only where a reader, shown the picture **before** the word and asked what
 it shows, then said that it fits the word or is a fair stand-in for it. A stand-in is named in words under
 the pictures ("A shrimp stands for “minute crustaceans” …"). (G, R, T: the record is
-`build/page/sections/icon-readings.json`.) A food whose picture does not fit is said in a line.
+`build/page/sections/icon-readings.json`; a later bird's new pairs are in a file of its own,
+`build/page/sections/icon-readings/<Scientific name>.json`.) A food whose picture does not fit is said in a line.
+
+A bird after the twenty gets a figure only from its own book, where the leaves of its account hold one and its
+ground for the public domain holds; otherwise the page has no picture and opens with its lead (B4). The lines
+that describe or credit the figure are held against it by a reader who sees it (section 15).
 
 **No heading carries a sign** (S5).
 
@@ -335,13 +371,33 @@ may add a fill or take one away** (S1):
 - The credit of the map in the sources says whose words it is drawn from: "from the books' words" where
   the map is the books' alone, "from the books' words and, where the legend says so, from Wikipedia's" where
   a sentence fills or clears a land. (T)
-- **Which named lands are filled** is not yet ruled (the report's DECISION 3). What the twenty pages do: a
-  land the sentence names as a place of the bird is filled whole, singly or in a row of names. A land named
-  as where a range begins or ends is filled when it joins the map's other fills (Alaska, Mexico and
-  Guatemala for the Red-winged Blackbird) and is not when the lands between stay unnamed and it would stand
-  apart (Nicaragua for the Eastern Bluebird). A land named for a cut-off population is not filled. A part
-  of a land ("parts of Colombia", "northern Queensland", "southern Brazil") is filled whole on two pages and
-  not drawn on a third: until the owner rules, a writer says in the line under the map which was done.
+- **Which named lands are filled** (ruled by the owner, 6 Dec 2026): **a land
+  the sentence names as a place of the bird is filled whole; a part of a land fills the land whole, as a
+  book's part does; a land named as an end of the bird's range is filled when it joins the map's other fills
+  and not when it would stand apart; a land named with a hedge, or for a cut-off population, is not
+  filled.** The spec says for each place by which clause it is filled (`rule`: "named", "part" or "end").
+  Where the words before the land's name in its sentence tell a part ("northern", "parts of", "most of"), an
+  end ("south to", "as far as", "from") or a hedge ("reported in", "isolated", "vagrant"), the generator
+  refuses a place that does not say its clause: the writer has to look at the words and choose, or take the
+  fill out. (G, T) Whether the clause said is the right one, the second reader holds: each place's reader
+  is given the clause with the sentence. Among the twenty, ten pages have a place that says its clause (nine
+  where such a word stands near, each "named" where the word is meant of another land, and the Swainson's
+  Hawk's since Brazil); of the 23 pages, twelve. One map of the twenty
+  was changed for the rule: the one fill that the rule asked for there, Brazil on the Swainson's Hawk's map
+  (its sentence says "southern Brazil"; filled whole, clause "part"), was made on the owner's answer of
+  6 Dec 2026 and read by a second reader with the line under the map, which now says so.
+- **A page that rests on no book** has a map only from sentences: each place is a land the map's set has,
+  named in a sentence of the article, marked "Wikipedia". Its box "About this map" begins: "This map draws
+  no borders. A filled area shows where a sentence of Wikipedia’s places the bird, not whose land it is.",
+  and its credit in the sources reads "drawn by this site from Wikipedia’s words, as the legend says". Where
+  no sentence names such a land, **Range has its lines and no map**, and the sources say once: "Looked for,
+  and not found: a land that the map can fill." with what was read; the generator holds that note against
+  the names of the map's areas in the whole article and refuses it where one stands there. (G, T)
+- **A word that a ruling fills.** One kind of word the rule of names fills too far: a part of a continent
+  named by the continent. `map/ruled-words.json` lists such words with the areas a ruling fills for them.
+  Today it holds one: "interior North America" fills Canada and the United States without Alaska and
+  Hawaii, each whole (ruled on 6 Dec 2026, for the Trumpeter Swan). A second reader of such a place is given
+  the ruling and judges by it; the line under the map says which lands are filled for the words. (R, T)
 - Nothing is read from a map of someone else's.
 
 **Under every map one line says what the map is filled from and where it still differs from the lines under
@@ -351,9 +407,9 @@ the lines of the range and the map in words.) Three of the twenty:
 - Peregrine Falcon: "The map is filled from a book of 1903 that calls the bird cosmopolitan. New Zealand is
   left plain for a sentence of Wikipedia's; the other lands the first line below names as missing are not
   taken out."
-- Trumpeter Swan: "North America and Ontario are filled from a 1903 book. Two lands are marked for words of
-  Wikipedia's: Alaska, where the most pairs breed, and Mexico, “not here”, where the bird is counted as
-  gone."
+- Trumpeter Swan: "Canada, the United States without Alaska and Hawaii, and Ontario are filled from a 1903
+  book. Alaska is marked for words of Wikipedia's: the most pairs breed there. Mexico, where the bird is
+  counted as gone, is not filled."
 - Sri Lanka Frogmouth: "The map is filled from a book of 1895 and shows Sri Lanka alone. The Western Ghats of
   India, named in the line below, are not drawn." (No sentence names a land the map has as an area of its
   own: the Western Ghats are a mountain range.)
@@ -408,8 +464,10 @@ measured in the browser on every page at every width from 320 to 1920 px, see `B
   where an old book says otherwise, both are shown.
 - That every sentence of an article which speaks of a status was found. The generator finds them by words
   (section 2); a sentence that states a status in other words is found only by the writer.
-- That a land a sentence names should be drawn. The spec chooses which lands of a sentence the map takes (a
-  whole country or a state the sentence names outright); the reader holds each one chosen, not the choice.
+- That a land a sentence names should be drawn. The rule of section 10 says which; the generator holds it
+  where the words before the name tell (a part, an end, a hedge), and the reader holds each place chosen
+  with its clause. That a land the writer left out should have been filled, no code and no reader sees.
+- That a "threats" note is true: the kind is the reader's alone (section 6).
 
 ## 13. What changed since the three pages
 
@@ -447,3 +505,58 @@ After the second reading of the twenty pages (its findings by number):
 | 8 | two "i" of one running line, one under the other | each "not found" note on a line of its own, 20 px under it (section 6) |
 | 9 | larger text on a narrow phone | the ruler and the large figures go by their own width (section 8) |
 | 11 | a block that was a whole sentence | a block is a part of a sentence (section 4) |
+
+## 14. What changed before the batches (6 Dec 2026)
+
+The generator was opened once more before it is frozen for the batches. What changed on the twenty pages is
+listed in the report of that work, file by file and line by line; the rules it changed:
+
+| | Ruling or note | What the build does now |
+|---|---|---|
+| B1 | a bird without a book | a page from Wikipedia, Wikidata and the card; a map from sentences alone, or Range without a map; not shown thin (sections 1, 10) |
+| B5 | no status with a reference on Wikidata | a note in the status's place (section 2) |
+| N14 | the sheet for translation held a label its page does not show | the sheet is made from what the page shows; a test holds every row against its page |
+| N15 | "in the same sentence" (Lewin's Honeyeater) | "which stands beside it"; and "about half the bird's length" for "smaller than half", which the figures do not carry |
+| N16 | the kind of a "not found" note was a free word | one of a list (section 6) |
+| N17 | "…" after a block where only the full stop follows | dots only where words of the sentence follow |
+| N18 | "In 1978 Canada counted the bird as endangered." | "It was named endangered in Canada in 1978. In December 2017 … declared it no longer at risk." |
+| N19 | the licence line named three places of Wikipedia's quoted words | four: "or as a figure" (section 4) |
+| N20 | a planted fault with a wrong name | named for what it does; the reader's plant added |
+| D3 | which lands a sentence fills | one rule, the owner's since 6 Dec 2026, and the clause in the spec (section 10); the one fill it asked for on the twenty, Brazil for Swainson's Hawk, is made |
+| D5 | stand-in pictures under four food words | the pictures in hand were tried by a reader who saw them first; what changed is in the report |
+| D7 | "interior North America" filled the continent | a word filled by a ruling (section 10) |
+
+## 15. What the first three birds after the twenty added (6 Dec 2026)
+
+Three birds were made with the batch's tools before the build was frozen: one with a heading in a known book
+(European Robin), one whose account was found by reading (Wedge-Tailed Eagle), one without a book (Pacific
+Sea-Eagle). What they showed that no rule held yet, and what holds it now:
+
+| What was met | What the build does now |
+|---|---|
+| The map of a bird after the twenty is filled from its book by its writer; for the twenty the first layout's reader had read each fill, for a new bird nobody had | every fill from a book is an item of the second reading: the area, what it holds, the book's words and the rule of names (section 10); the checker is red while one lacks its "true" |
+| The lines about a figure (its description, its credit, a note) of a new bird were read by no one who saw the figure | a reader of pictures in a fresh context holds each line against the cut, its page and its four quarters (`workshop/picture.py hand`, `merge`); the generator refuses a page whose lines were not agreed to as they stand, and a test holds it (section 9) |
+| A passage of a book could stand on a page without its second reading against the page's picture: the data file said "not read a second time" and nothing refused it | the generator refuses the statement; a test holds every row of the record that rests on a book, and behind it the list of the answers (`tools/in/second-reading/`), part by part, for the words as they are today |
+| An item's statement whose only reference is "imported from Wikimedia project" or a "Wikimedia import URL" | no source of its own (section 2): the value is not shown, and a status so referenced counts as "none with a reference" |
+| A statement whose value is a file (a range map, an image, a sound) | never shown: the file is someone else's, and nothing is read from a map of someone else's (section 10) |
+| The look in the held books found the bird's own heading, and under it a catalogue's entry: older names, plumage, measures, one line of where it is found | no account (section 1): the bird is written without a book, and its data file says which leaves were read and what stands there. A heading set as a numbered line ("3. Haliaetus pelagicus.") is now found by the look |
+| A page with fewer statements than 26 | not built (section 1); `tools/batch_aside.py` lists the bird and moves its spec out of the build |
+| A page that has landed must stay the bytes that landed while batches are added | `tools/batch_landed.py`: one list of hashes a half; the checker holds every landed page against it, and a half proves its own pages (`tools/batch_prove.sh`) |
+| "Two or three clutches" could not stand as a figure | the unit `clutches` |
+| A figure "per bird" whose sentence says "eagles", not "birds" | the unit `birds` is found in the sentence also as the plural of the last word of the bird's own name (`sections.unit_words`) |
+| A bird without a book could be given a picture, or a figure from another bird's account | the generator refuses a `hero` on a page that rests on no book, and a figure that does not stand on a leaf of the bird's own passages (B4) |
+| A statement of a bird without a book that names a passage of a book | refused in plain words (it ended in a traceback) |
+| The reader of the note "Looked for, and not found: a land that the map can fill" was not given the map's set, and the generator's search by the set's exact names misses another spelling ("Hokkaidō"), another name ("Quebec"), a name over two areas ("Korea") and a land's adjective ("Russian rivers") | the reader is given the names of the set's 742 areas with the note, and its instruction says what counts (`workshop/reader-system.txt`); on the planted page the reader doubted the note until those names too were struck from the planted article |
+| The readers of the two status sentences on a page without a status had no instruction | `workshop/reader-system.txt` says what such an item asks |
+| A page without a map made the measure of the maps inside the pages fail, and the checker counted a map among the Range's tiles that was not there | `tools/test_page_maps.py` leaves such a page out and names it (a page that lost the map its list asks for is still red); the checker counts the note that stands in the map's place |
+| The note under the food pictures says "not yet read" until the pictures are read, and changes when they are | one more round of second readings after `workshop/icons.py merge` (the checker is red until then) |
+| Brazil on the Swainson's Hawk's map (section 10) | filled on the owner's answer of 6 Dec 2026; the list of the twenty's hashes was written again with the Hawk's page and map list |
+| A note of "not found" written without one of its keys (`kind` where `what` belongs) ended in a traceback | refused in the generator's own sentence, which names the key and the kinds; the planted faults now count a traceback as no refusal (found by the second reading of the lane) |
+| A book that sets an account's name over its later pages ("TREE-PIPIT." over the page after "THE TREE-PIPIT."): the chooser took that line for the next heading and cut the account after its first page | the chooser goes on under such a line and writes into each passage below it what the line is (`heading_note`), which the proof asks for (found by the second reading of the lane) |
+| The tool that takes a writer's two lines under the map into one (`workshop/integrate.py`) took the second it found, whatever map the page draws, and had no test | it takes the line for the map as the page draws it and refuses what it cannot decide; tested, with planted faults (found by the second reading of the lane) |
+
+What no code holds of these (to section 12): whether a band of a book's page is a figure of this bird and what
+lettering stands on the cut (the builder's eye; the reader of pictures comes after); which passages of an account
+are kept, and whose description a passage is (the builder's reading on the page's picture; the proof and the
+second reading hold the words, not the choice); whether what stands under a heading is an account or a
+catalogue's entry (the builder reads the leaves and says what stands there).

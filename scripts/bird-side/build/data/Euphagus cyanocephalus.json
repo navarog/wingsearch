@@ -1,0 +1,826 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Euphagus cyanocephalus",
+ "common": "Brewer's Blackbird",
+ "card": {
+  "id": 50,
+  "common": "Brewer's Blackbird",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 41,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Brewer was a prominent 19th-century ornithologist and oologist.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 536,
+   "page": "480",
+   "lines": [
+    [
+     536,
+     46
+    ],
+    [
+     536,
+     47
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "480",
+     "text_layer": "S. cyanoce'phaliis. (Gr. Kvavos, kuanos, Lat. c^anMS, blue; (cec^aXij, Jcephale, head.) Blueheaded Grackle. Brewer's Blackbird.",
+     "text": "S. cyanoce'phalus. (Gr. κύανος, kuanos, Lat. cyanus, blue; κεφαλή, kephale, head.) Blue-headed Grackle. Brewer’s Blackbird.",
+     "differences": [
+      {
+       "text_layer": "cyanoce'phaliis",
+       "scan": "cyanoce'phalus"
+      },
+      {
+       "text_layer": "Kvavos",
+       "scan": "κύανος"
+      },
+      {
+       "text_layer": "c^anMS",
+       "scan": "cyanus"
+      },
+      {
+       "text_layer": "(cec^aXij",
+       "scan": "κεφαλή"
+      },
+      {
+       "text_layer": "Jcephale",
+       "scan": "kephale"
+      },
+      {
+       "text_layer": "Blueheaded",
+       "scan": "Blue-headed"
+      },
+      {
+       "text_layer": "Brewer's",
+       "scan": "Brewer’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. cyanocephalus, “Blue-headed Grackle”, “Brewer's Blackbird”: the card's bird under the older genus name Scolecophagus",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 400 %, the mark after “κεφαλή” has a short tail; it is a comma",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "κεφαλή, kephale",
+        "picture_has": "κεφαλή. kephale",
+        "class": "punctuation"
+       }
+      ],
+      "note": "The mark after κεφαλή looks like a full point with no tail, unlike the clear comma after κύανος; a comma whose tail has not printed cannot be excluded, so this place is not read for certain. The stress mark after cyanoce is a short straight stroke (a prime) in the print and a straight apostrophe in the words; not counted. BLUE- / HEADED is divided at a line end, so the print cannot show whether the hyphen belongs to the word. The vernacular names are in capitals and small capitals (type style); the apostrophe of Brewer’s is curly in the print as in the words.",
+      "words": "S. cyanoce'phalus. (Gr. κύανος, kuanos, Lat. cyanus, blue; κεφαλή, kephale, head.) Blue-headed Grackle. Brewer’s Blackbird.",
+      "then": "kept: enlarged to 400 %, the mark after “κεφαλή” has a short tail; it is a comma"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rg",
+   "volume": "coues1903-1",
+   "leaf": 536,
+   "page": "480",
+   "lines": [
+    [
+     536,
+     16
+    ],
+    [
+     536,
+     19
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "480",
+     "text_layer": "S. caroli'nus. (Lat. Carolinus, of or pertaining to Carolus, Charles (whether King Charles II. of England or IX. of France), referring to the present N- or S- Carolina, name of which is found in French as early as 1564; see CouES, Check List, 2d ed. 1882, p. 25.) Rusty Grackle. Thrush Blackbird.",
+     "text": "S. caroli'nus. (Lat. Carolinus, of or pertaining to Carolus, Charles (whether King Charles II. of England or IX. of France), referring to the present N. or S. Carolina, name of which is found in French as early as 1564; see Coues, Check List, 2d ed. 1882, p. 25.) Rusty Grackle. Thrush Blackbird.",
+     "differences": [
+      {
+       "text_layer": "N- or S- Carolina",
+       "scan": "N. or S. Carolina"
+      },
+      {
+       "text_layer": "CouES",
+       "scan": "Coues"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. carolinus, “Rusty Grackle”, “Thrush Blackbird”: the bird whose nesting the book says the card's bird's is substantially the same as",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up",
+   "of": "of the Rusty Grackle (S. carolinus), another bird: the book says Brewer’s Blackbird’s nesting is substantially the same",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 537,
+   "page": "481",
+   "lines": [
+    [
+     537,
+     2
+    ],
+    [
+     537,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 537,
+     "page": "481",
+     "text_layer": "Larger: length averaging 10.00 — 9.75-10.25; extent 16.00 or more; wing 5.00- 5.25; tail 4.00-4.25; hill 0.80, stout at hase, where about 0.40 deep — more like an abbreviated Quiscalus bill than a Thrush's; tarsus 1.25-1.30; middle toe and claw 1.10-1.15.",
+     "text": "Larger: length averaging 10.00 — 9.75–10.25; extent 16.00 or more; wing 5.00–5.25; tail 4.00–4.25; bill 0.80, stout at base, where about 0.40 deep — more like an abbreviated Quiscalus bill than a Thrush’s; tarsus 1.25–1.30; middle toe and claw 1.10–1.15.",
+     "differences": [
+      {
+       "text_layer": "wing 5.00- 5.25",
+       "scan": "wing 5.00–5.25"
+      },
+      {
+       "text_layer": "hill 0.80",
+       "scan": "bill 0.80"
+      },
+      {
+       "text_layer": "at hase",
+       "scan": "at base"
+      },
+      {
+       "text_layer": "Thrush's",
+       "scan": "Thrush’s"
+      },
+      {
+       "text_layer": "9.75-10.25",
+       "scan": "9.75–10.25"
+      },
+      {
+       "text_layer": "4.00-4.25",
+       "scan": "4.00–4.25"
+      },
+      {
+       "text_layer": "1.25-1.30",
+       "scan": "1.25–1.30"
+      },
+      {
+       "text_layer": "1.10-1.15.",
+       "scan": "1.10–1.15."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n534/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n534/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 537,
+   "page": "481",
+   "lines": [
+    [
+     537,
+     11
+    ],
+    [
+     537,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 537,
+     "page": "481",
+     "text_layer": "Western U. S. and British Provinces; E. regularly to eastern edge of the plains, overlapping the migratory range of S. carolinus, occasionally extending to Iowa, Missouri, Wisconsin, and Illinois, casually to Louisiana, and Soutli Carolina; X. to the region of the Saskatchewan; S. in Mexico to Oaxaca; very abundant in most parts of the west, both in prairie and mountain, in large flocks when not mated; then in small colonies.",
+     "text": "Western U. S. and British Provinces; E. regularly to eastern edge of the plains, overlapping the migratory range of S. carolinus, occasionally extending to Iowa, Missouri, Wisconsin, and Illinois, casually to Louisiana, and South Carolina; N. to the region of the Saskatchewan; S. in Mexico to Oaxaca; very abundant in most parts of the west, both in prairie and mountain, in large flocks when not mated; then in small colonies.",
+     "differences": [
+      {
+       "text_layer": "Soutli",
+       "scan": "South"
+      },
+      {
+       "text_layer": "X. to the",
+       "scan": "N. to the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n534/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n534/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 537,
+   "page": "481",
+   "lines": [
+    [
+     537,
+     16
+    ],
+    [
+     537,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 537,
+     "page": "481",
+     "text_layer": "Breeds nearly throughout its range, in suitable places; migratory to and from extremes of its range.",
+     "text": "Breeds nearly throughout its range, in suitable places; migratory to and from extremes of its range.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n534/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n534/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 537,
+   "page": "481",
+   "lines": [
+    [
+     537,
+     17
+    ],
+    [
+     537,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 537,
+     "page": "481",
+     "text_layer": "Nidificatiou substantially the same as that of the Rusty Grackle, but the nest is sometimes built on the ground; eggs 4-8 rarely, usually 5 or 6, ranging from 1.10 X 0.80 to 0.80 X 0.60, but such extremes exceptional, the average 1.00 X 0.70; l)attern of the markings fundamentally, as in S. carolinus, but in the endless diversity of coloration some specimens show tracery.",
+     "text": "Nidification substantially the same as that of the Rusty Grackle, but the nest is sometimes built on the ground; eggs 4–8 rarely, usually 5 or 6, ranging from 1.10 × 0.80 to 0.80 × 0.60, but such extremes exceptional, the average 1.00 × 0.70; pattern of the markings fundamentally, as in S. carolinus, but in the endless diversity of coloration some specimens show tracery.",
+     "differences": [
+      {
+       "text_layer": "Nidificatiou",
+       "scan": "Nidification"
+      },
+      {
+       "text_layer": "1.10 X 0.80",
+       "scan": "1.10 × 0.80"
+      },
+      {
+       "text_layer": "0.80 X 0.60",
+       "scan": "0.80 × 0.60"
+      },
+      {
+       "text_layer": "1.00 X 0.70",
+       "scan": "1.00 × 0.70"
+      },
+      {
+       "text_layer": "l)attern",
+       "scan": "pattern"
+      },
+      {
+       "text_layer": "4-8",
+       "scan": "4–8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n534/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n534/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 536,
+   "page": "480",
+   "lines": [
+    [
+     536,
+     47
+    ],
+    [
+     536,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "480",
+     "text_layer": "Similar to the last, but quite a different bird, type of the subgenus Ei(2)hagi(s (Cass. 1866).",
+     "text": "Similar to the last, but quite a different bird, type of the subgenus Euphagus (Cass. 1866).",
+     "differences": [
+      {
+       "text_layer": "Ei(2)hagi(s",
+       "scan": "Euphagus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 536,
+   "page": "480",
+   "lines": [
+    [
+     536,
+     48
+    ],
+    [
+     536,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "480",
+     "text_layer": "Adult (J, in summer: Very lustrous greenblack, as before, but with purple and violet iridescence, especially on head, where the violet or steel-blue sheen contrasts with the general greenish hue.",
+     "text": "Adult ♂, in summer: Very lustrous green-black, as before, but with purple and violet iridescence, especially on head, where the violet or steel-blue sheen contrasts with the general greenish hue.",
+     "differences": [
+      {
+       "text_layer": "Adult (J, in",
+       "scan": "Adult ♂, in"
+      },
+      {
+       "text_layer": "greenblack",
+       "scan": "green-black"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len1",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 536,
+   "page": "480",
+   "lines": [
+    [
+     536,
+     48
+    ],
+    [
+     537,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "480",
+     "text_layer": "Adult (J, in summer:",
+     "text": "Adult ♂, in summer:",
+     "differences": [
+      {
+       "text_layer": "Adult (J, in",
+       "scan": "Adult ♂, in"
+      }
+     ]
+    },
+    {
+     "leaf": 537,
+     "page": "481",
+     "text_layer": "length averaging 10.00",
+     "text": "length averaging 10.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n534/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "10.00",
+   "unit": "inches",
+   "qualifier": "averaging",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing1",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 536,
+   "page": "480",
+   "lines": [
+    [
+     536,
+     48
+    ],
+    [
+     537,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "480",
+     "text_layer": "Adult (J, in summer:",
+     "text": "Adult ♂, in summer:",
+     "differences": [
+      {
+       "text_layer": "Adult (J, in",
+       "scan": "Adult ♂, in"
+      }
+     ]
+    },
+    {
+     "leaf": 537,
+     "page": "481",
+     "text_layer": "wing 5.00- 5.25",
+     "text": "wing 5.00–5.25",
+     "differences": [
+      {
+       "text_layer": "wing 5.00- 5.25",
+       "scan": "wing 5.00–5.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n534/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "5.00–5.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.7–13.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark stands at a line end (“5.00-” / “5.25”) and joins the two ends of one range, as the marks in “9.75–10.25” and “4.00–4.25” do on the same two lines, which the print sets as short dashes; the page shows the range in one line with the dash the book uses for its ranges (the pick’s `dash`). Looked at on the cut-out: at the line end the mark is short, and whether it is a hyphen or a dash cannot be told; an earlier reader of the same words (size1-1, wing1 before it had two parts) said the same and read them as the same. The figures and the points are the book’s.",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "5.00–5.25 (an en dash between the two numbers)",
+        "picture_has": "5.00-5.25 (a short stroke that looks like a hyphen; it stands at the line end after 5.00, and 5.25 opens the next line)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "The words 'wing', '5.00' and '5.25' and both points (on the foot of the line, full stops) agree with the print. The mark joining the two numbers stands at the end of the first line; it looks as short as the word-division hyphen of 'abbre-' at the end of the next line and as the stroke in '4.00-4.25', and far shorter than the long dash after '10.00'. At the size of the cut-out its length cannot be measured for certain: it may be a hyphen or a very short en dash. I do not read it in favour of the words, which have an en dash.",
+      "words": "wing 5.00–5.25",
+      "then": "kept: the mark stands at a line end (“5.00-” / “5.25”) and joins the two ends of one range, as the marks in “9.75–10.25” and “4.00–4.25” do on the same two lines, which the print sets as short dashes; the page shows the range in one line with the dash the book uses for its ranges (the pick’s `dash`). Looked at on the cut-out: at the line end the mark is short, and whether it is a hyphen or a dash cannot be told; an earlier reader of the same words (size1-1, wing1 before it had two parts) said the same and read them as the same. The figures and the points are the book’s."
+     }
+    ]
+   }
+  },
+  {
+   "id": "rg_nest",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 536,
+   "page": "480",
+   "lines": [
+    [
+     536,
+     36
+    ],
+    [
+     536,
+     38
+    ]
+   ],
+   "heading": "rg",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "480",
+     "text_layer": "Nest in bushes and low trees, of sticks and grasses mixed with moss and mud, lined with fine grasses and rootlets; it is a firm, durable structure, quite bulky, 7 inches or more across outside, and 5 deep, with a cavity about 3.50 X 2.50.",
+     "text": "Nest in bushes and low trees, of sticks and grasses mixed with moss and mud, lined with fine grasses and rootlets; it is a firm, durable structure, quite bulky, 7 inches or more across outside, and 5 deep, with a cavity about 3.50 × 2.50.",
+     "differences": [
+      {
+       "text_layer": "3.50 X 2.50",
+       "scan": "3.50 × 2.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up"
+   ],
+   "of": "of the Rusty Grackle (S. carolinus), another bird: the book says Brewer’s Blackbird’s nesting is substantially the same",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 400 %, the mark after “trees” has a tail; it is a comma",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "low trees, of sticks",
+        "picture_has": "low trees. of sticks",
+        "class": "punctuation"
+       }
+      ],
+      "note": "The mark after trees looks like a full point with no visible tail, unlike the clear commas after mud, firm and bulky; a comma whose tail has not printed cannot be excluded, so this place is not read for certain. out- / side is divided at a line end.",
+      "words": "Nest in bushes and low trees, of sticks and grasses mixed with moss and mud, lined with fine grasses and rootlets; it is a firm, durable structure, quite bulky, 7 inches or more across outside, and 5 deep, with a cavity about 3.50 × 2.50.",
+      "then": "kept: enlarged to 400 %, the mark after “trees” has a tail; it is a comma"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rg_incub",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 536,
+   "page": "480",
+   "lines": [
+    [
+     536,
+     41
+    ],
+    [
+     536,
+     42
+    ]
+   ],
+   "heading": "rg",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "480",
+     "text_layer": "Incubation is said to last 14 days, and the young to leave the nest in 16 days; the nestling plumage is gray.",
+     "text": "Incubation is said to last 14 days, and the young to leave the nest in 16 days; the nestling plumage is gray.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n533/mode/1up"
+   ],
+   "of": "of the Rusty Grackle (S. carolinus), another bird: the book says Brewer’s Blackbird’s nesting is substantially the same",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "habitat1",
+     "range1",
+     "nest1",
+     "name1",
+     "look1",
+     "len1",
+     "wing1",
+     "rg_nest",
+     "rg_incub"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 537,
+   "parts": [
+    [
+     "Smaller; size about",
+     "4.50-4.90, etc."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 537,
+   "parts": [
+    [
+     "The spotting is",
+     "neutral tints."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 537,
+   "parts": [
+    [
+     "In New Latin",
+     "Spanish quisquilla."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 537,
+   "parts": [
+    [
+     "Tail of varyi",
+     "name \"boat-tail.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 537,
+   "parts": [
+    "Feet stout; tarsus about equal to middle toe and claw."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 537,
+   "parts": [
+    [
+     "The ^ J' in species",
+     "nat. size)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 538,
+   "parts": [
+    [
+     "Tail about equal",
+     "{Subgenus Megaquiscalus.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "habitat1",
+  "range1",
+  "nest1",
+  "name1",
+  "look1",
+  "len1",
+  "wing1",
+  "rg_nest",
+  "rg_incub"
+ ]
+}

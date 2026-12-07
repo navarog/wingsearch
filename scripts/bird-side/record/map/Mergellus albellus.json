@@ -1,0 +1,123 @@
+{
+ "bird": "Mergellus albellus",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "winters",
+   "words": "not uncommon in winter along the eastern side of England and Scotland",
+   "fact": "map1"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "winters",
+   "words": "not uncommon in winter along the eastern side of England and Scotland",
+   "fact": "map1"
+  },
+  {
+   "area": "JPN",
+   "kind": "winters",
+   "words": "in cold weather it visits Japan, China, and Northern India",
+   "fact": "map4"
+  },
+  {
+   "area": "CHN",
+   "kind": "winters",
+   "words": "in cold weather it visits Japan, China, and Northern India",
+   "fact": "map4"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "in cold weather it visits Japan, China, and Northern India",
+   "fact": "map4"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "it also nests in Northern Russia",
+   "fact": "map2"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "In summer the Smew is found across Siberia",
+   "fact": "map3"
+  },
+  {
+   "area": "CHE",
+   "kind": "lives",
+   "words": "The extensive lakes of Switzerland",
+   "fact": "map5"
+  },
+  {
+   "area": "DEU",
+   "kind": "winters",
+   "words": "Germany",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NLD",
+   "kind": "winters",
+   "words": "the Low Countries",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BEL",
+   "kind": "winters",
+   "words": "the Low Countries",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LUX",
+   "kind": "winters",
+   "words": "the Low Countries",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Wales",
+   "why": "the book says only that the bird is comparatively scarce along its west coast",
+   "fact": "nd1"
+  },
+  {
+   "words": "To Ireland it is an irregular visitor",
+   "why": "the book calls the bird an irregular visitor there, not a regular one",
+   "fact": "nd2"
+  },
+  {
+   "words": "not known in the Færoes, Iceland or Greenland",
+   "why": "the book says the bird is not known in these three lands",
+   "fact": "nd3"
+  },
+  {
+   "words": "seldom found on the coast of Norway or of that portion of Sweden which lies outside the Baltic",
+   "why": "the book says the bird is seldom found on these coasts, even in winter",
+   "fact": "nd4"
+  },
+  {
+   "words": "skirts the Atlantic sea-board of Europe and reaches Morocco",
+   "why": "a coast that no area of the map’s set names, and the end that its migrations reach",
+   "fact": "nd5"
+  },
+  {
+   "words": "The extensive lakes of Switzerland and Central Europe prove attractive to a tolerable number, and many pass down the Rhone valley to the Mediterranean",
+   "why": "Switzerland is drawn; no area of the map’s set is called Central Europe; the Rhone valley is the valley of a river, and the Mediterranean is a sea",
+   "fact": "nd6"
+  },
+  {
+   "words": "Its western breeding-limit appears to be in Finnish Lapland",
+   "why": "a limit of the range, and the book says it with “appears”",
+   "fact": "nd7"
+  },
+  {
+   "words": "southward along the Ural Mountains; while lines of migration run down to the Ægean, the Black Sea, and the Caspian",
+   "why": "a direction along a range of mountains, and three seas that the lines of migration run down to",
+   "fact": "nd8"
+  }
+ ]
+}

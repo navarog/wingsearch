@@ -1,0 +1,71 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals as the words give it. Second line in capitals and small capitals (FALCO without accent, acute on the U of TINNUNCULUS); Linnæus in upper and lower case with the ligature.",
+   "words": "THE KESTREL. Falco tinnúnculus, Linnæus."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The Kestrel—also familiarly known as the Wind-hover, from its habit of hanging almost motionless in air against the wind—is the most abundant of the British birds of prey; and would be still more numerous than it is, but for its persecution by persons who ought to be aware that it feeds principally upon rodents, and is, therefore, one of the best friends of the agriculturist."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The m of 'more' (before intelligent) is broken at its first stroke (looks like 'ınore'). 'dis-tributed' is divided at a line end.",
+   "words": "It is generally distributed throughout the United Kingdom; but in Scotland, where its harmlessness and utility are now recognized by the more intelligent gamekeepers, it migrates, as a rule, from the northern districts in winter; at which season its numbers in England are further increased by visitors from the Continent, chiefly on passage."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Throughout the rest of Europe, however, it is common, migrating more or less from the northern districts in winter, but residing during the entire year in the south."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "Córdova is printed with the acute on the first o.",
+   "words": "Nowhere is it more abundant than in Spain, and swarms may be seen, especially towards sunset, circling round the lofty church-towers of Córdova and Seville; while above the great plains watered by the Guadalquivir many hundreds are often visible at the same moment, alternately hovering and dropping down on their prey, which there consists principally of beetles."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "The Azores, Madeira, Canaries, and Northern Africa to Abyssinia, are inhabited by a slightly smaller and darker race; while southward, the Kestrel ranges beyond the Equator."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'con-fines' is divided at a line end.",
+   "words": "In Asia it reaches from the Mediterranean to the confines of Eastern Siberia, and down to the Himalayas and Burma in summer; while in winter it pervades the whole Indian Empire."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The W of Wood-Pigeon is worn at its first stroke (looks like '\\Vood'). 'excep-tionally' is divided at a line end.",
+   "words": "The Kestrel either makes use of the former nest of a Crow, Magpie, Wood-Pigeon &c., or else deposits its eggs in cavities in cliffs, chalk-pits, quarries, buildings and hollow trees, and exceptionally on the ground."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "'grass-' stands at a line end with 'hoppers' on the next line, so the print cannot show whether the word is 'grasshoppers' or 'grass-hoppers'; the words give it as one word without hyphen.",
+   "words": "In northern countries the Kestrel preys chiefly on mice, birds being seldom taken; to the southward it feeds largely on beetles, grasshoppers and other insects."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "kee, kee, kee is in italics.",
+   "words": "Its graceful flight, as well as its shrill cry kee, kee, kee, are familiar."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'bluish-' stands at a line end with 'grey' on the next line, so the print cannot show whether the hyphen belongs to the word; the words keep the hyphen.",
+   "words": "The adult male has the head, neck, lower back and tail bluish-grey, the latter broadly banded subterminally with black and tipped with white; back pale chestnut, with small black spots; under parts buff, streaked and spotted with black; cere, legs and feet yellow."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised point in 9·5.",
+   "words": "Length 14 in.; wing 9·5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 14 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 9·5.",
+   "words": "wing 9·5 in."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Phylloscopus trochilus",
+ "files": {
+  "sections/wikipedia/Willow_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Willow_warbler",
+   "fetched": "2026-12-06T15:16:57Z",
+   "bytes": 180341,
+   "sha256": "fa9373337fc4646e98b223b4219f0ed123b68e0da747361ee66f7c8b68484d77",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27239.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27239.json",
+   "fetched": "2026-12-05T05:53:30Z",
+   "bytes": 180052,
+   "sha256": "0b2135df9627b07c937bd34981bc60fc3e35e90342f137f75cda874e4080fd1a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27239.html": {
+   "url": "https://www.wikidata.org/wiki/Q27239",
+   "fetched": "2026-12-06T15:17:08Z",
+   "bytes": 637686,
+   "sha256": "09af16a7f3fe3edebf533fdc5dcef6518d441dd8bdac3363951e8cfb40aa7829",
+   "licence": "CC0 1.0"
+  }
+ }
+}

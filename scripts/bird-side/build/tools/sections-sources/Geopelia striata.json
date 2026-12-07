@@ -1,0 +1,26 @@
+{
+ "bird": "Geopelia striata",
+ "files": {
+  "sections/wikipedia/Zebra_dove.html": {
+   "url": "https://en.wikipedia.org/wiki/Zebra_dove",
+   "fetched": "2026-12-06T16:56:12Z",
+   "bytes": 152097,
+   "sha256": "981b96dc04807ba6ae026b95ca52f943cc53cbd1303d371006b3e0333d15e2ba",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q288485.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q288485.json",
+   "fetched": "2026-12-05T05:29:12Z",
+   "bytes": 144742,
+   "sha256": "f42759b64cd01ef29b4a59dcc0ae77d821461f17fd6a477d3281f55db76decbb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q288485.html": {
+   "url": "https://www.wikidata.org/wiki/Q288485",
+   "fetched": "2026-12-06T16:56:27Z",
+   "bytes": 516251,
+   "sha256": "271091e3b8d0dd265f29fdcfbe14431869d3ddde724608c7e52172aac67ac1ca",
+   "licence": "CC0 1.0"
+  }
+ }
+}

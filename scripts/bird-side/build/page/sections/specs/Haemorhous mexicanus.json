@@ -1,0 +1,820 @@
+{
+ "bird": "Haemorhous mexicanus",
+ "slug": "house-finch",
+ "name": "House Finch",
+ "sources": {
+  "wikipedia": "House_finch",
+  "wikidata": "Q25170208"
+ },
+ "why": [
+  "The lead is the bird’s life beside people: Wikipedia’s article gives towns and suburbs as its breeding ground and has it at feeders the year round, and the 1903 book already found it nesting in streets and gardens. Its English name says as much, and a child can see it at a window.",
+  "Where the sources give numbers they are drawn: Wikipedia’s length and wingspan beside the 1903 book’s two measures, and the rise in numbers as two bars against a hundred. Habitat has no part of its own, for the lead tells it; Range tells how people carried the bird east and to Hawaii. The page has no picture: the packet names no figure of the book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The finch of streets and gardens",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Across North America the House Finch breeds in towns and suburbs. In the west it also breeds in semi-open country of various kinds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book found it nesting in streets and gardens, as familiar as a swallow.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The same book calls it a welcome visitor there, for its bright colours, hearty song and sprightly ways.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It comes to bird feeders often, all through the year, and most of all where sunflower or nyjer seed is on offer.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12.5–15",
+        "unit": "cm",
+        "as": "12.5 to 15 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "20–25",
+        "unit": "cm",
+        "as": "20 to 25 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "16–27",
+        "unit": "g",
+        "as": "16 to 27 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       },
+       "whose": "On average 21 g."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len1"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread"
+       },
+       {
+        "label": "Wings spread, in the 1903 book",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext1"
+        },
+        "other": true
+       }
+      ],
+      "note": "Wikipedia’s article beside a 1903 book. Each of the book’s two figures stands just above the top of Wikipedia’s span."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Most grown males are reddish on head, neck and shoulders, and sometimes on the belly and the back too. A grown female is brown above, streaked below.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book has the grown male crimson on the fore part of the crown, the rump, the throat and the breast, among other parts.",
+      "on": [
+       "male1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "col1",
+      "say": "The berries and fruits a male eats give him his colour, and it grows stronger or weaker with the seasons.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "col1b",
+      "say": "So males range from a pale straw-yellow to a deep, intense red, with bright orange between; yellow and orange are both rare.",
+      "on": [
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "grains"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main foods are grains, seeds and berries. It eats weed seeds greedily, nettle and dandelion for example; aphids and other small insects are incidental.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2b",
+      "say": "It is known to harm fruit in orchards and to eat grain grown for sale, yet people mostly count it a nuisance, not a serious pest.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–6",
+        "unit": "eggs",
+        "as": "2 to 6 eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       },
+       "whose": "Commonest: 4 or 5."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12 to 14 days",
+        "on": [
+         "wp:Breeding/p3/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Days from hatching until the young usually fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "11–19",
+        "unit": "days",
+        "as": "about 11 to 19 days",
+        "on": [
+         "wp:Breeding/p3/s12"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest, and sometimes needs no more than two days. It is a well-made cup of twigs and debris, usually between 1.8 and 2.7 m above the ground.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is set in a cavity: an opening in a building, for example, a hanging plant, or some other cup-shaped decoration out of doors.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: pale bluish-green, and the black spots are few. The shell is smooth and a little glossy.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book finds them smaller and paler than the Purple Finch’s, the bluish tint “more fugitive”, the blackish sprinkling sparser; size 0.68 × 0.60 to 0.75 × 0.54.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lay1",
+      "say": "From February through August the female lays, for two or more broods a year. An egg is usually laid in the morning, one each day.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is typically a string of musical jumbles, high in pitch, that ends on one clear high note: “wheer”.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "Among the flight calls is a “cheet” or “wheat”, softly given; a perched bird draws the call out longer.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court1",
+      "say": "When courting, the male touches bills with the female. He may then offer her choice bits of food; he may feed her if she behaves like a chick that is hungry.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "court1b",
+      "say": "A female typically prefers a male whose head is of the deepest red to one of the occasional males with an orange or yellowish head.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "move1",
+      "say": "House Finches mostly stay put the whole year, all over their range. Some fly south, and grown females go farther than males do.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "U. S., rather southerly",
+       "to": "U. S., rather southerly"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "northern Mexico",
+       "to": "northern Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "from the Rocky Mts.",
+       "to": "Oregon and California"
+      },
+      "why": "the two ends of a stretch (“from … to”): a range of mountains on one side, two states on the other. They are limits, and all lie inside the land already filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "western Texas",
+       "to": "New Mexico"
+      },
+      "why": "these seven states lie inside the United States, which is already filled whole for the book’s “U. S.”; the map marks none of them by itself"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "“U. S.” is drawn as the United States without Alaska and Hawaii, filled whole, though the book says “rather southerly, from the Rocky Mts. to Oregon and California”. Mexico is filled whole for “northern Mexico”.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-AB",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Alberta"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a 1903 book: the United States (without Alaska and Hawaii) and Mexico, each whole, though the book has the bird only “rather southerly” in the one and in the north of the other. Alberta is marked for a sentence of Wikipedia’s. Hawaii and the rest of Canada, named below, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its native home is Mexico and the south-west of the United States. Today it is found all year in most of Mexico and in almost every part of the United States; its breeding grounds run far into Canada, north to northern Alberta.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the 1940s people brought it to the east of North America.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It is naturalized there now. In the eastern U.S., on land that is largely without forest, it has displaced the purple finch, which is native, and even the house sparrow, which is not.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People brought it to Hawaii too, during the 19th century: the first birds were set free on O’ahu some time before 1870.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Rise in numbers over 40 years",
+        "stat": {
+         "id": "rise40",
+         "fig": "82.9",
+         "unit": "%",
+         "as": "82.9%",
+         "on": [
+          "wp:Status/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "The same rise, by the decade",
+        "other": true,
+        "stat": {
+         "id": "rise10",
+         "fig": "16.3",
+         "unit": "%",
+         "as": "16.3%",
+         "on": [
+          "wp:Status/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "For North America, from two counts of its birds: the Christmas Bird Count and the Breeding Bird Survey."
+     }
+    },
+    {
+     "line": {
+      "id": "pop1",
+      "say": "An estimate puts North America’s House Finches at 40 million. Among finches that is the second-highest number, just after the American goldfinch.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "dis1",
+      "say": "Several parasites may infect the House Finch. During the 1990s infection made the numbers in eastern North America crash.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "dis1b",
+      "say": "House Finch numbers, as of 2026, have grown a good deal in the east of the United States, while many western populations have gone down in many areas.",
+      "on": [
+       "wp:Threats/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In New York City, House Finches were on sale against the law as “Hollywood finches”, a name made up to market them.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Sellers and owners then let the birds go, to avoid being prosecuted under the 1918 Migratory Bird Treaty Act.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The nestlings of most birds tend to get animal food, for the protein that growing takes. House Finches are among the few birds whose young get plant food only.",
+      "on": [
+       "wp:Breeding/p3/s14"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "A brood parasite, the brown-headed cowbird, will lay in House Finch nests. But the finches’ food for their young does not do for young cowbirds: they rarely survive.",
+      "on": [
+       "wp:Threats/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "When mites infest the nest, the mother may lay the eggs that hold females first. Mites harm male chicks more, and so the males are exposed to them for less time.",
+      "on": [
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is one of three American rosefinches; Cassin’s finch and the purple finch are the other two. Haemorhous is the genus that holds all three.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book gives it three English names: Crimson-fronted Finch, House Finch and Burion.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Its scientific name in that book ends in mexicanus frontalis. The book explains the Latin: mexicanus, Mexican; frontalis, pertaining to the front.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book placed it in the United States, “rather southerly”, between the Rocky Mountains and Oregon and California, in seven states it names, and in northern Mexico.",
+   "on": [
+    "nest1"
+   ],
+   "why": "cut for length: the map’s legend shows the book’s words, and the two lines at the map say what the book meant"
+  },
+  {
+   "say": "At a feeder, or a place like it, House Finches can be so aggressive that other birds are driven off.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "the page passed 60 statements; the lead already has the bird at feeders"
+  },
+  {
+   "say": "By 1901 it was abundant on every major island of Hawaii but two.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ],
+   "why": "the page passed 60 statements; the two islands’ names hold a letter the fonts lack, so the line could only say “but two”"
+  },
+  {
+   "say": "It usually looks for food on the ground or among plants.",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "a plain line; cut for length"
+  },
+  {
+   "say": "The article also gives the wing chord, the tail, the culmen and the tarsus in centimetres; the 1903 book has a wing of 3.00 and a tail of 2.50 inches.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wing1",
+    "tail1"
+   ],
+   "why": "measures for a bird in the hand, with words a child of ten does not know; the ruler keeps to the length and the spread wings"
+  },
+  {
+   "say": "A 1903 book: the bill is dusky-brown above and paler below, and very turgid; feet and eyes are brown; the tail is scarcely forked.",
+   "on": [
+    "size1",
+    "size2"
+   ],
+   "why": "Size and look is full with four tiles; the book’s colours of the male are shown"
+  },
+  {
+   "say": "Grown birds have a long brown tail with a square tip; the back is brown or dull brown, shading into deep grey on the wing feathers; the flanks are usually streaked.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the page ran long; the look keeps to what tells male from female"
+  },
+  {
+   "say": "Among the seeds the young like best are those of the dandelion.",
+   "on": [
+    "wp:Breeding/p3/s13"
+   ],
+   "why": "the page ran long; the fun fact says that the young get plant food alone"
+  },
+  {
+   "say": "It will gather at hanging sock feeders filled with nyjer.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "a detail of feeders; the lead keeps the two seeds"
+  },
+  {
+   "say": "Old nests of other birds are sometimes used, and a nest may serve again for a later brood or in a later year.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "Nesting is full with four tiles"
+  },
+  {
+   "say": "Hatchlings are pink, their eyes shut, with tufts of down; the mother carries the empty shells away soon after hatching.",
+   "on": [
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s8"
+   ],
+   "why": "Nesting is full with four tiles"
+  },
+  {
+   "say": "For seven or eight days at first the young make no sound; after that they peep when fed.",
+   "on": [
+    "wp:Breeding/p3/s10"
+   ],
+   "why": "Nesting is full; the article’s tenth sentence there holds two sentences in one, and the page takes from it only that the male usually helps to feed"
+  },
+  {
+   "say": "At first the mother carries the droppings out; later she leaves some, and they pile up round the nest’s edge.",
+   "on": [
+    "wp:Breeding/p3/s11"
+   ],
+   "why": "true, and not a thing a page for children needs"
+  },
+  {
+   "say": "Before they can fly, young birds often climb into plants beside the nest.",
+   "on": [
+    "wp:Breeding/p3/s12"
+   ],
+   "why": "Nesting is full; the figure keeps the days"
+  },
+  {
+   "say": "The young are always fed by the female, and the male usually helps; he also feeds the female while she breeds and sits, and is the fledglings’ main feeder. Pin feathers left on the head tell a fledgling from a female.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p3/s9",
+    "wp:Breeding/p3/s10"
+   ],
+   "why": "cut for length; Nesting keeps the building, the eggs and the laying"
+  },
+  {
+   "say": "In California, nest records of more than a hundred years show earlier laying in warmer springs.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "a finding about climate that needs more telling than a line; Nesting is full"
+  },
+  {
+   "say": "Some organizations call the species invasive.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "the sentence names no organization and no land; Range tells where people brought the bird and what it displaced"
+  },
+  {
+   "say": "Escaped or freed cage birds have settled now and then in Europe, in Murcia in Spain in 2020 for one; the birds of central Chiapas may come from escaped cage birds too.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "single cases and a guess; by the map’s rule neither land is filled, and Range is full"
+  },
+  {
+   "say": "A mite is often found on nestlings, more so in nests late in the season; in 2012 birds that carried West Nile virus turned up in a county of California.",
+   "on": [
+    "wp:Threats/p2/s1",
+    "wp:Threats/p4/s1"
+   ],
+   "why": "Conservation is full; the mites stand in a fun fact"
+  },
+  {
+   "say": "Laying females first makes it likelier that both sexes survive in fair numbers.",
+   "on": [
+    "wp:Breeding/p3/s5"
+   ],
+   "why": "the page ran long; the fun fact says what the mother does and why"
+  },
+  {
+   "say": "The article names two of the parasites: Plasmodium relictum is one, Mycoplasma gallisepticum the other.",
+   "on": [
+    "wp:Threats/p1/s1"
+   ],
+   "why": "two hard names; the line says parasites and infection, and does not say which of them caused the crash, for the sentence can be read both ways"
+  },
+  {
+   "say": "A 1903 book says it nests like the Purple Finch in the essentials.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the page tells nothing of the Purple Finch’s nesting; the book’s words on the eggs are shown"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s bird: Coues (1903) writes of the form frontalis, the House Finch of the United States, under an older genus name that the book shortens to “C.”. Its measures, colours and range are told as the book’s; the page does not spell the old genus out, for the passages in hand do not.",
+  "The length: Wikipedia gives 12.5 to 15 cm, the 1903 book about 6.00 inches, which is 15.2 cm and lies just above. The wingspan: Wikipedia 20 to 25 cm, the book “scarcely 10.00” inches, 25.4 cm. Both pairs stand on one ruler; “scarcely” means a little under, so the two sources hardly disagree.",
+  "The weight: the span of 16 to 27 g is the figure; the average of 21 g stands in a small line under it.",
+  "The 40 million: “million” cannot stand as a figure of the generator’s, so the estimate is told in a line. The article gives it twice (the opening and the range section, where a database of Partners in Flight is named); the line rests on the opening.",
+  "The crash of the 1990s: the article’s sentence names two parasites and then says “which caused” the crash; it can be read of the last one named or of the infections together. The line says only that infection made the numbers crash.",
+  "East and west today: the article’s sentence is dated 2026 and says growth in the east and declines in many western areas; its status section speaks of a rise over 40 years for North America as a whole. Both are shown, each as its sentence has it.",
+  "The young bird’s leaving: the sentence has “usually” well before the figure and “about” right before it. The figure keeps “about”; “usually” stands in the name over it.",
+  "The nest’s height (1.8 to 2.7 m as a rule) is told in a line, to keep Nesting’s figures to three.",
+  "The eggs: Wikipedia has them pale bluish-green, sparsely spotted with black; the 1903 book describes them only against the Purple Finch’s (smaller, paler, a more fugitive bluish tint, sparser blackish sprinkling). They agree as far as they go. The book’s egg size stands without a unit, as the book has it (its measures are inches).",
+  "The clutch: only Wikipedia gives one (2 to 6; 4 or 5 are commonest); the book gives none.",
+  "The male’s colours: Wikipedia has reddish head, neck and shoulders; the book crimson on the fore-crown, a line over the eye, rump, throat and breast, sometimes the side of the head. The page shows both, the book’s shortened (“among other parts”).",
+  "The map, the United States: the book’s “U. S., rather southerly” is drawn as the United States without Alaska and Hawaii and filled whole, as the pages of the first layout draw this book’s “U. S.”. The book meant far less land in 1903 (from the Rocky Mountains to Oregon and California, and seven states it names). The whole fill happens to fit the article’s words for today, which have the bird all year in almost every part of the country; the line under the map says what the book meant.",
+  "The map, the book’s other names: “from the Rocky Mts. to Oregon and California” gives the ends of a stretch and is not drawn by itself; the seven states (Texas, Colorado, Utah, Nevada, Arizona, Kansas, New Mexico) lie inside the filled land and are not marked singly. Mexico is filled whole for “northern Mexico”.",
+  "The map, Alberta: added as “Breeds” for the article’s opening, which names northern Alberta as the northern end of the breeding grounds (clause “end”; it joins the filled United States). Canada as a whole is not filled: the same sentence names the province, the smaller land.",
+  "The map, Hawaii: not drawn. Every sentence of the article writes the name with a letter (U+02BB) that no font of the build holds, and a place of the map must show the name as its sentence writes it. A request is written; the lines under the map tell of Hawaii in this site’s own spelling.",
+  "The map, lands not added: Oaxaca (the southern end of the western breeding range; inside the filled Mexico), Chiapas (a population that may come from escaped cage birds: a hedge), Spain (single cases of escaped birds), California and New York (named in passing; both inside the filled land). “All year”, which the article says of both countries, is not drawn: a sentence may not paint over a book’s fill.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same and names no year; its word “Vulnerable” there names the thresholds the bird does not come near.",
+  "Wikidata’s range map image has no source of its own and is a file of someone else’s; it is not used.",
+  "The game card: only its nest type (bowl) is shown. Its wingspan, 25 cm, is the top of Wikipedia’s span.",
+  "The lead: the life beside people is taken as what the bird is known for; the male’s red, which comes from his food, stands under Size and look.",
+  "Length: 56 statements and about 1,180 words on the face, above the guide’s aim. Five statements were cut for it (the feeder fights, where it feeds, who feeds the young, Hawaii’s islands by 1901, the book’s range in a line of its own); each stands among the candidates.",
+  "Habitat has no part: the article’s one sentence on it is the lead’s first line, and the old book’s streets and gardens stand right under it.",
+  "Fix round (7 Dec 2026): the line under the legend now gives both of the book’s limits for “U. S.” (rather southerly, and from the Rocky Mountains to Oregon and California: the west alone), since the east is filled from that word too."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year, and its “Vulnerable” names thresholds the bird does not approach"
+  }
+ ]
+}

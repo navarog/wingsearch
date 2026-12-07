@@ -1,0 +1,26 @@
+{
+ "bird": "Sylvia atricapilla",
+ "files": {
+  "sections/wikipedia/Eurasian_blackcap.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_blackcap",
+   "fetched": "2026-12-06T15:14:32Z",
+   "bytes": 453133,
+   "sha256": "b9bcf211ac4560110ac972c91d512139913a80c5e0f2a0d6f8990d087143de58",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q188446.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q188446.json",
+   "fetched": "2026-12-05T05:44:59Z",
+   "bytes": 190404,
+   "sha256": "200169d1de8afadb48991fd6665645c1ae0cc20d53ff047c60850e9ee40c9287",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q188446.html": {
+   "url": "https://www.wikidata.org/wiki/Q188446",
+   "fetched": "2026-12-06T15:14:42Z",
+   "bytes": 679598,
+   "sha256": "d801410efe494a58153a101a6459274470ea85dc63665aaed4a7722a227856f8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

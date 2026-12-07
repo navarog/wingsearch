@@ -1,0 +1,90 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print reads PURPLE CROW BLACKBIRD. COMMON CROW BLACKBIRD. KEEL-/TAILED GRACKLE. PURPLE GRACKLE. RUSTY HINGE. set in capitals and small capitals (large initial P, C, B, C, C, B, K, G, P, G, R, H; all other letters small capitals, including the t of TAILED), which agrees with the capitals and small letters of the words; all five full stops are there. One place the print cannot settle: KEEL- stands at the end of the first line and TAILED begins the second, so the hyphen of Keel-tailed falls exactly at the line break and the print does not show whether it is a hyphen of the compound or only a line-end division. The cut-out is small; letters are clear, nothing worn.",
+   "words": "Purple Crow Blackbird. Common Crow Blackbird. Keel-tailed Grackle. Purple Grackle. Rusty Hinge."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points are full stops on the line. Length 12.00– ends a line with the range dash and 13.50 begins the next. The dash in 17.00–18.50 looks a little shorter than the dashes in 5.00–6.00 and 4.50–6.00 on the same line; at this size I cannot tell for certain whether it is a short dash or a hyphen.",
+   "words": "Length 12.00–13.50; extent 17.00–18.50; wing 5.00–6.00, averaging 5.60; tail 4.50–6.00, usually under 5.50; bill 1.25, very variable; tarsus 1.25; graduation of tail 1.00–1.50."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Female and male signs as printed; decimal points are full stops on the line.",
+   "words": "Adult ♀: Blackish, quite lustrous; sufficiently similar to ♂; length 11.00–12.00; wing about 5.00; tail about 4.50."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "mi-gratory and breed-ing divided at line ends; steel-blue has its hyphen inside a line.",
+   "words": "Birds of this character, without perfectly brassy back and steel-blue head, are usual in the Atlantic States; abundant and generally distributed, migratory and gregarious, breeding anywhere in their range, but chiefly northerly."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "arti-ficial divided at a line end; Fish-hawk’s with a curly apostrophe.",
+   "words": "Nesting variable, in tree or bush, on bough or in a hollow, at any height; sometimes in an artificial retreat, or a Fish-hawk’s nest."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "in-describable divided at a line end; the figure caption stands to the right on the last line and is not part of the words.",
+   "words": "Nest bulky, of any trash, usually with mud; eggs of the character and with all the indescribable variability of others"
+  },
+  "nest2-2": {
+   "same": true,
+   "note": "Multiplication signs between the figures; 1.25 × ends a line and 0.90 begins the next; decimal points are full stops on the line.",
+   "words": "of the genus; usually bluish or greenish, with purplish veining and clouding, zigzagged and flourished with dark browns or blackish; averaging about 1.15 × 0.85, but ranging from 1.25 × 0.90 to 1.00 × 0.80 in size; 4–6 in number, rarely 7, oftenest 5."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Grackles are absent from their northerly breeding-grounds for only a small part of the year, when they flock southerly, often in immense bands scouring about for food."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "At times they are very injurious to crops, but this is offset by their destruction of noxious insects."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Of medium size, with moderately keeled and graduated tail, shorter than wings."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "Male sign followed by a colon; the line ends with the comma after season.",
+   "words": "Adult ♂: Iridescence very variable with season,"
+  },
+  "look2-2": {
+   "same": true,
+   "note": "decided in italics; love-ardor and steel-blue with hyphens inside a line.",
+   "words": "age, and sexual vigor, as well as on different parts of the body; but always intense in healthy adults, and at its height during the love-ardor; variously purple, green, blue, violet, and bronzy; not the extensive green of the last species, nor usually the decided brassy of the next variety; wings and tail mostly purplish; dark purplish and steel-blue on head, neck, and breast; back more greenish or bronzy."
+  },
+  "look3-1": {
+   "same": true,
+   "words": "Bill and feet ebony black. Iris straw-yellow."
+  },
+  "lenm-1": {
+   "same": true,
+   "note": "Length 12.00– ends a line with the range dash; 13.50 begins the next.",
+   "words": "Length 12.00–13.50"
+  },
+  "extm-1": {
+   "same": true,
+   "note": "The dash in 17.00–18.50 looks a little shorter than the dashes in 5.00–6.00 and 4.50–6.00 on the same line; at this size I cannot tell for certain whether it is a short dash or a hyphen.",
+   "words": "extent 17.00–18.50"
+  },
+  "lenf-1": {
+   "same": true,
+   "words": "length 11.00–12.00"
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "ludi-crous divided at a line end.",
+   "words": "The courtships of the males look very curious to a dispassionate observer, being carried on with the most grotesque actions and ludicrous attitudes, as well as curious vocalization."
+  },
+  "cap323-1": {
+   "same": true,
+   "note": "FIG. in capital and small capitals (type style); a long dash with spaces after 323.; the words variability of others at the left belong to the text column, not to the caption.",
+   "words": "Fig. 323. — Purple Grackle, reduced. (Sheppard del. Nichols sc.)"
+  }
+ }
+}

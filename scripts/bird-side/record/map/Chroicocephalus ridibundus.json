@@ -1,0 +1,114 @@
+{
+ "bird": "Chroicocephalus ridibundus",
+ "fills": [
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "In Scotland they are even more plentiful",
+   "fact": "map1",
+   "why": "“the destruction of many ‘gulleries,’”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "In Ireland this species is very abundant and widely distributed",
+   "fact": "map2"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "inhabits the temperate portions of Siberia",
+   "fact": "map7"
+  },
+  {
+   "area": "NOR",
+   "kind": "breeds",
+   "words": "sparingly in the south of Norway and Sweden, but in Russia it extends to Archangel",
+   "fact": "map3",
+   "why": "“The Black-headed Gull nests”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "sparingly in the south of Norway and Sweden, but in Russia it extends to Archangel",
+   "fact": "map3",
+   "why": "“The Black-headed Gull nests”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "sparingly in the south of Norway and Sweden, but in Russia it extends to Archangel",
+   "fact": "map3",
+   "why": "“The Black-headed Gull nests”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "TUR",
+   "kind": "breeds",
+   "words": "it also nests in Asia Minor",
+   "fact": "map5"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "Northern India",
+   "fact": "map6",
+   "why": "“In winter”",
+   "why_fact": "map6w"
+  },
+  {
+   "area": "JPN",
+   "kind": "winters",
+   "words": "visiting Japan, China, and the Philippines during the cold season",
+   "fact": "map8"
+  },
+  {
+   "area": "CHN",
+   "kind": "winters",
+   "words": "visiting Japan, China, and the Philippines during the cold season",
+   "fact": "map8"
+  },
+  {
+   "area": "PHL",
+   "kind": "winters",
+   "words": "visiting Japan, China, and the Philippines during the cold season",
+   "fact": "map8"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "breeds",
+   "words": "Great Britain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "breeds",
+   "words": "Great Britain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "Iceland",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "abundant and widely distributed over the rest of Europe, down to the Mediterranean, where it breeds as far south as the island of Sardinia",
+   "why": "“the rest of Europe” is a part of the continent, told by a direction (“southward”), and no area of the map’s set has that name; the Mediterranean is a sea, and Sardinia a limit (“as far south as”)",
+   "fact": "nd0"
+  },
+  {
+   "words": "ascends the Nile to Nubia, visits the Red Sea, and ranges from Palestine to the Persian Gulf",
+   "why": "a river with the point the bird goes up to, a sea, and the two ends of a stretch that the book gives with “from … to”",
+   "fact": "nd1"
+  }
+ ]
+}

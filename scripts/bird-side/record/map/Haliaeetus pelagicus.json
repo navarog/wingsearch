@@ -1,0 +1,34 @@
+{
+ "bird": "Haliaeetus pelagicus",
+ "fills": [
+  {
+   "area": "RU-KAM",
+   "kind": "breeds",
+   "words": "Kamchatka Peninsula",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RU-SAK",
+   "kind": "breeds",
+   "words": "northern Sakhalin",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RU-KHA",
+   "kind": "lives",
+   "words": "Khabarovsk region",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-JPK",
+   "kind": "winters",
+   "words": "Hokkaidō",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

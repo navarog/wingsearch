@@ -1,0 +1,25 @@
+{
+ "bird": "Merops apiaster",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf487",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a slim bird perched on a broken branch and seen from the side, with a long, thin, slightly down-curved bill, a dark stripe through the eye and a dark band below its pale throat. Its long tail ends in pointed feathers; far behind it stand a small thatched building, a fence with a gate, and trees.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving of one slim bird standing on a thick bough whose bark is torn away to pale splintered wood under its feet and which runs on into a gnarled, stubby twig; the bird is seen side-on, a little from behind, with a long, thin, gently down-curved bill, a black stripe through the eye, a pale throat and a black band beneath it, and a long tail from which two pointed feathers project. Small and far off below it are a thatched building, a paled fence with a barred gate and trees, so every statement in the line can be seen. It leaves out that the bird faces right with its back and folded wing turned to the viewer, that its forehead is pale, and that two small pale animals (sheep or pigs, too small to tell) are at the gate at the end of a lane.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf487",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 283, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed page number at the top right of the page is 283, beside the running head MEROPIDAE, and the figure sits in the upper part of the page, directly under that head and above the heading THE BEE-EATER and the text. I searched all four quarters, including the hatched bank at the lower left and the grass under the bough at the lower right, and found no name, initials, monogram or title on the figure, only shading and plant scribble, so the statement that no maker's name was read holds. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

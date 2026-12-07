@@ -1,0 +1,794 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gallinula chloropus",
+ "common": "Common Moorhen",
+ "card": {
+  "id": 88,
+  "common": "Common Moorhen",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 53,
+  "egg_limit": 6.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "Moorhens may build nests floating in the water, on the ground, or in a bush.",
+  "power": "Discard 1 [wild] from your supply. If you do, play another bird in your [wetland]. Pay its normal food and egg cost.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 801,
+   "page": "517",
+   "lines": [
+    [
+     801,
+     2
+    ],
+    [
+     801,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 801,
+     "page": "517",
+     "text_layer": "THE MOOR-HEN. Gallinula chloropus (Linnaeus).",
+     "text": "THE MOOR-HEN. Gallínula chlóropus (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Gallinula chloropus (Linnaeus)",
+       "scan": "Gallínula chlóropus (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Moor-hen”, Gallinula chloropus (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n800/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 801,
+   "page": "517",
+   "lines": [
+    [
+     801,
+     4
+    ],
+    [
+     801,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 801,
+     "page": "517",
+     "text_layer": "This familiar species, also known as the Water-hen, is generally distributed throughout the British Islands, and is, as a rule, stationary; though a partial migration takes place in winter from the northern districts where the cold weather is severe and continuous.",
+     "text": "This familiar species, also known as the Water-hen, is generally distributed throughout the British Islands, and is, as a rule, stationary; though a partial migration takes place in winter from the northern districts where the cold weather is severe and continuous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n800/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n800/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 801,
+   "page": "517",
+   "lines": [
+    [
+     801,
+     7
+    ],
+    [
+     801,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 801,
+     "page": "517",
+     "text_layer": "Elsewhere the Moor-hen manages to exist very well during frosts, resorting to running streams when ponds are frozen over, and finding shelter in plantations, hedge-rows and thick bushes.",
+     "text": "Elsewhere the Moor-hen manages to exist very well during frosts, resorting to running streams when ponds are frozen over, and finding shelter in plantations, hedge-rows and thick bushes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n800/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n800/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 801,
+   "page": "517",
+   "lines": [
+    [
+     801,
+     10
+    ],
+    [
+     801,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 801,
+     "page": "517",
+     "text_layer": "Its trivial name had its origin at the time when ' moor ' was equivalent to mire or ' marsh.'",
+     "text": "Its trivial name had its origin at the time when ‘moor’ was equivalent to mire or ‘marsh.’",
+     "differences": [
+      {
+       "text_layer": "' moor '",
+       "scan": "‘moor’"
+      },
+      {
+       "text_layer": "' marsh.'",
+       "scan": "‘marsh.’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n800/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n800/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 801,
+   "page": "517",
+   "lines": [
+    [
+     801,
+     16
+    ],
+    [
+     801,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 801,
+     "page": "517",
+     "text_layer": "Throughout the rest of Europe it is more or less common in suitable localities, and is resident in the Canaries, Madeira and the Azores, as well as in Africa north of the Sahara; its numbers in the last being reinforced by migrants from the north in winter.",
+     "text": "Throughout the rest of Europe it is more or less common in suitable localities, and is resident in the Canaries, Madeira and the Azores, as well as in Africa north of the Sahara; its numbers in the last being reinforced by migrants from the north in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n800/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n800/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 801,
+   "page": "517",
+   "lines": [
+    [
+     801,
+     23
+    ],
+    [
+     801,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 801,
+     "page": "517",
+     "text_layer": "From Ceylon and the Philippines northward our Moor-hen is resident in Asia up to the main island of Japan, and it breeds as far north as Lake Baikal in Siberia.",
+     "text": "From Ceylon and the Philippines northward our Moor-hen is resident in Asia up to the main island of Japan, and it breeds as far north as Lake Baikal in Siberia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n800/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n800/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 802,
+   "page": "518",
+   "lines": [
+    [
+     802,
+     4
+    ],
+    [
+     802,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 802,
+     "page": "518",
+     "text_layer": "The nest is generally built in wet places, among reeds, sedge and other aquatic plants or on the roots of alders: but it is often placed on branches of trees and thorn-bushes over water, even twenty feet or more from the ground.",
+     "text": "The nest is generally built in wet places, among reeds, sedge and other aquatic plants or on the roots of alders; but it is often placed on branches of trees and thorn-bushes over water, even twenty feet or more from the ground.",
+     "differences": [
+      {
+       "text_layer": "alders:",
+       "scan": "alders;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 802,
+   "page": "518",
+   "lines": [
+    [
+     802,
+     7
+    ],
+    [
+     802,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 802,
+     "page": "518",
+     "text_layer": "The materials employed are dry reed-flags {Typha), sedge «S:c., matted together, and the birds have been known to raise the structure when an inundation was threatened.",
+     "text": "The materials employed are dry reed-flags (Typha), sedge &c., matted together, and the birds have been known to raise the structure when an inundation was threatened.",
+     "differences": [
+      {
+       "text_layer": "{Typha)",
+       "scan": "(Typha)"
+      },
+      {
+       "text_layer": "«S:c.",
+       "scan": "&c."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 802,
+   "page": "518",
+   "lines": [
+    [
+     802,
+     9
+    ],
+    [
+     802,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 802,
+     "page": "518",
+     "text_layer": "The eggs, 7-9 in number, are bufifish-white speckled with reddish-brown: measurements I '65 by I '2 in.",
+     "text": "The eggs, 7–9 in number, are buffish-white speckled with reddish-brown: measurements 1·65 by 1·2 in.",
+     "differences": [
+      {
+       "text_layer": "bufifish-white",
+       "scan": "buffish-white"
+      },
+      {
+       "text_layer": "I '65 by I '2",
+       "scan": "1·65 by 1·2"
+      },
+      {
+       "text_layer": "7-9",
+       "scan": "7–9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 802,
+   "page": "518",
+   "lines": [
+    [
+     802,
+     11
+    ],
+    [
+     802,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 802,
+     "page": "518",
+     "text_layer": "Incubation, which lasts three weeks, sometimes begins in March, and two if not three broods are produced in the season; the young from the first nest assisting their parents in building another, and even in taking care of the second brood.",
+     "text": "Incubation, which lasts three weeks, sometimes begins in March, and two if not three broods are produced in the season; the young from the first nest assisting their parents in building another, and even in taking care of the second brood.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 802,
+   "page": "518",
+   "lines": [
+    [
+     802,
+     14
+    ],
+    [
+     802,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 802,
+     "page": "518",
+     "text_layer": "The Moor-hen usually feeds on slugs, worms, grass, grain when procurable, insects and their larvce; but it will also devour the young of other water-fowl, and is very pugnacious towards the latter, as well as to members of its own species.",
+     "text": "The Moor-hen usually feeds on slugs, worms, grass, grain when procurable, insects and their larvæ; but it will also devour the young of other water-fowl, and is very pugnacious towards the latter, as well as to members of its own species.",
+     "differences": [
+      {
+       "text_layer": "larvce",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 802,
+   "page": "518",
+   "lines": [
+    [
+     802,
+     18
+    ],
+    [
+     802,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 802,
+     "page": "518",
+     "text_layer": "The call-note is a loud crek-rekrek, several times repeated, especially towards evening.",
+     "text": "The call-note is a loud crek-rek-rek, several times repeated, especially towards evening.",
+     "differences": [
+      {
+       "text_layer": "crek-rekrek",
+       "scan": "crek-rek-rek"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 802,
+   "page": "518",
+   "lines": [
+    [
+     802,
+     20
+    ],
+    [
+     802,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 802,
+     "page": "518",
+     "text_layer": "The adult has the fore part of the bill yellow, base and frontal plate red; irides reddish-hazel; upper parts chiefly dark olivebrown; head, neck and under parts dark iron-grey, with some white streaks on the flanks; belly and vent greyish; median tail-coverts black, in strong contrast with the conspicuously white lower coverts: legs greenish-yellow, with a red garter above the tarsal joint.",
+     "text": "The adult has the fore part of the bill yellow, base and frontal plate red; irides reddish-hazel; upper parts chiefly dark olive-brown; head, neck and under parts dark iron-grey, with some white streaks on the flanks; belly and vent greyish; median tail-coverts black, in strong contrast with the conspicuously white lower coverts; legs greenish-yellow, with a red garter above the tarsal joint.",
+     "differences": [
+      {
+       "text_layer": "olivebrown",
+       "scan": "olive-brown"
+      },
+      {
+       "text_layer": "coverts:",
+       "scan": "coverts;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 802,
+   "page": "518",
+   "lines": [
+    [
+     802,
+     25
+    ],
+    [
+     802,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 802,
+     "page": "518",
+     "text_layer": "Length 13 in.; wing 675.",
+     "text": "Length 13 in.; wing 6·75.",
+     "differences": [
+      {
+       "text_layer": "675",
+       "scan": "6·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 802,
+   "page": "518",
+   "lines": [
+    [
+     802,
+     25
+    ],
+    [
+     802,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 802,
+     "page": "518",
+     "text_layer": "Length 13 in.",
+     "text": "Length 13 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n801/mode/1up"
+   ],
+   "label": "Length",
+   "value": "13",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "33.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name1",
+     "habitat1",
+     "habitat2",
+     "range1",
+     "habitat3",
+     "size1",
+     "habitat4",
+     "nest2",
+     "nest3",
+     "food1",
+     "voice1",
+     "size2",
+     "size3",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 801,
+   "parts": [
+    [
+     "As a wanderer",
+     "St. Petersburg."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 801,
+   "parts": [
+    [
+     "Southward it can",
+     "Cunha group."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 801,
+   "parts": [
+    "A closely-",
+    {
+     "leaf": 802,
+     "p": [
+      "allied representative, G.",
+      "Australian species."
+     ],
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 802,
+   "parts": [
+    [
+     "The bird from",
+     "at Christchurch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name1",
+  "habitat1",
+  "habitat2",
+  "range1",
+  "habitat3",
+  "size1",
+  "habitat4",
+  "nest2",
+  "nest3",
+  "food1",
+  "voice1",
+  "size2",
+  "size3",
+  "number1"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals 'THE STARLING.'; second line has the Latin name in a capital and small capitals (STÚRNUS VULGÁRIS) with acute accents on the U of Stúrnus and the A of vulgáris, a comma, then 'Linnæus.' with the æ ligature. Small capitals taken as type style.",
+   "words": "THE STARLING. Stúrnus vulgáris, Linnæus."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Starling or Stare, now generally distributed throughout the United Kingdom, has materially increased during the last forty years both as regards numbers and range, in Wales, the west and north of England, and Ireland."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'west-/ward' is divided at the line end; 'winter quarters' is two words without hyphen in the print.",
+   "words": "Large flocks arrive on our east coasts in autumn, at which season there is also a marked migration westward, and localities in the interior of this country which have been frequented during the summer are then almost deserted, while great numbers seek winter quarters in the south and west of Ireland."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'Tromsö' has the two dots over the o; degree sign after 57 is clear; 'exten-/sion' is divided at the line end.",
+   "words": "In Norway the species occurs as high as Tromsö, but eastward we find its northern extension gradually diminishing, until in the Urals and across Siberia it does not exceed 57° N. lat."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "Both long dashes present.",
+   "words": "Throughout Europe our Starling is, with few exceptions, generally distributed, and breeds as far south as the central provinces of Italy; but throughout the greater part of the Mediterranean basin it is a visitor—often in vast numbers—during the cold season, when it reaches the Canaries."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'water-/pipes' is divided at the line end at its hyphen, so this cut-out cannot show whether the compound carries a hyphen mid-line. '&c.,' is printed with the ampersand.",
+   "words": "The nest is usually built in some hole in a tree, cliff, bank, or wall; also (as many persons know to their cost) in chimneys, water-pipes, and under eaves; more often than generally known it is open to the sky in a fir or other tree; while in places where suitable timber is wanting, holes in peat-stacks and even in the turf itself, heaps of stones for mending roads, rabbit-burrows &c., are selected."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The dash in '4–7' is short and set close between the two figures; whether it is an en dash or a hyphen could not be told for certain from the picture. Raised points in 1·2 and ·85 are clear.",
+   "words": "A large untidy mass of dry grass or straw, sometimes with a little moss, wool and a few feathers for lining, forms a receptacle for the 4–7 pale blue eggs, which measure about 1·2 by ·85 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "When successively removed, as many as forty eggs have been obtained from the same nest in the season."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'larvæ' has the æ ligature. The h of 'other' is slightly broken but legible.",
+   "words": "The Starling feeds principally upon worms, slugs, small molluscs, insects and their larvæ; it also eats voles, the young and eggs of other birds, cultivated fruit and wild berries."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'roosting time' is two words without hyphen; 'aerial' without any mark over the e.",
+   "words": "Its song, imitative powers, habit of congregating in large flocks at roosting time, and aerial evolutions have been described at length elsewhere."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "In summer, the adult male has almost the whole plumage glossy black, with rich metallic purple and green reflections; the feathers of the upper parts being tipped with triangular buff-coloured spots; quills and tail-feathers dark brown, with buffish margins; bill lemon-yellow; legs and feet reddish-brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The point in 8·6 stands lower than the one in 5·2, at about the middle height of the figures, but clearly above the line; not a full stop. 'Length' ends one line and '8·6 in.' begins the next.",
+   "words": "Length 8·6 in.; wing 5·2 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 5·2 is clear.",
+   "words": "wing 5·2 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "The point in 8·6 stands at about the middle height of the figures, above the line; not a full stop. 'Length' ends one line and '8·6 in.' begins the next.",
+   "words": "Length 8·6 in."
+  }
+ }
+}

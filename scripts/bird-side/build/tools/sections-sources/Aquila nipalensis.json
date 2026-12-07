@@ -1,0 +1,26 @@
+{
+ "bird": "Aquila nipalensis",
+ "files": {
+  "sections/wikipedia/Steppe_eagle.html": {
+   "url": "https://en.wikipedia.org/wiki/Steppe_eagle",
+   "fetched": "2026-12-06T17:07:54Z",
+   "bytes": 945616,
+   "sha256": "7813a0d0e491bfd139ceb23b56d366bd56aa6da846d65aa90027fbbc4adf904c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q179359.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q179359.json",
+   "fetched": "2026-12-05T05:51:52Z",
+   "bytes": 192784,
+   "sha256": "a7f5abf7b3ec6446358ff077ed519ea9ab45583f2da6fbd31c8c95b18698ce55",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q179359.html": {
+   "url": "https://www.wikidata.org/wiki/Q179359",
+   "fetched": "2026-12-06T17:08:10Z",
+   "bytes": 666968,
+   "sha256": "2ae7b0d988e9a27510303a98354ffa812fed9491ab6c445ca2eca42bb572691b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

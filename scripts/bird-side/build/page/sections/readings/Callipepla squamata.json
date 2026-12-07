@@ -1,0 +1,944 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Callipepla squamata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This quail gets its name from its feathers: on the breast and the back they look like scales.",
+   "key_sha256": "aecc1f332bbdf0b53748c8b51d9ef158279cb5b191932d52a2a5fa633ce3115c",
+   "note": "The grounds say it is \"named for […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is easy to tell by its white crest, which looks like a tuft of cotton, and by the scaly marks.",
+   "key_sha256": "eca52240279a0494423be96ec435209ce58c649a026d6a20e0861a7ef89b6f9e",
+   "note": "The grounds say it is \"easily identified […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the grown male’s crest: soft, blended feathers, brown and ending in pure white.",
+   "key_sha256": "18cc92dd657d663024fa76fd0065ae22892cd187b60d19ace175a704c4197e8f",
+   "note": "The grounds are Coues, Key to North American Birds, 1903, on \"Adult ♂\": \"crest of soft blended feathers brown, ending in pure white\". The source kind and year match.",
+   "rests_on": [
+    "crest"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book explains the scales on the grown male: the feathers all round his neck, and most of those on his under parts, are sharply edged with black. That gives what the book calls a peculiar shell-like appearance.",
+   "key_sha256": "778921ff87a4a26d21b9dfd83640df5fd2ccf5f2e592b393988a91816209f231",
+   "note": "The same 1903 Coues passage says \"feathers of neck all around, and most of those of under parts, sharply edged with black, producing a peculiar shell-like appearance\". The line keeps \"most\" and quotes the book's words.",
+   "rests_on": [
+    "look"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: usually 25.4–30.5 cm",
+   "key_sha256": "7122d89813474e6bc1ed181b3d79c16696428b6e04509c518b4533e97f87b749",
+   "note": "The grounds say \"typically measures 25.4 […] … in length\". \"Usually\" keeps the hedge, and the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, typically: 38 cm",
+   "key_sha256": "cb520e081c879dbe688ef12d7a452e71e37ce0a558f1086e73baa997f58aa5df",
+   "note": "The grounds say \"typically … 38 cm (15 […]\". The figure, unit and hedge match, and it is the wingspan.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, typically: 177–191 g",
+   "key_sha256": "e247d92ab635c377699c43ced39be2c507664ac1d273adecb334eb13203c5802",
+   "note": "The grounds say \"typically … weighs 177–191 g\". The span, unit and hedge match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bluish-grey bird. A 1903 book calls the grown male’s general colour bluish-plumbeous, shading into olive-brown on the back and wings, with a large patch of pale buff on the belly.",
+   "key_sha256": "74af48f43aae4079f2556ec0f33441d81118773c61b5ea469cf9e1cae5b8d2d8",
+   "note": "Wikipedia says \"a bluish gray bird\". Coues 1903 on the adult male says \"bluish-plumbeous, shading into olive-brown on back and wings … with a large abdominal area of pale buff\". The line leaves out the rufous but adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "look"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says the female is little different: her head-markings are the same, and she is rather smaller.",
+   "key_sha256": "95c4649ea8eaec27e753a1c8917d4ac596d2b39b576f1c0c2f3a83ec5000893f",
+   "note": "The book says \"♀ little different; head-markings the same; size rather less\", which the line restates faithfully.",
+   "rests_on": [
+    "female"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is dry and open: canyons, gullies, rocky slopes, foothills, plains and valleys, where bare ground is mixed with low plants and scattered brush.",
+   "key_sha256": "577c9b9b77af7e09e6c9f1fc73a6b3dda156426408f4ff64b8069c8ae934238a",
+   "note": "The grounds say \"dry, open valleys […]\" with \"a mixture of […]\". The line leaves out \"draws\" and uses plainer words, adding nothing.",
+   "rests_on": [
+    "wp:Preferred_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it mainly a bird of the desert, found in the most arid, cactus-ridden regions, often far from water.",
+   "key_sha256": "c8b3c4977a1e4e14fc72ee4873cc96265834cde4d47a77b71b6a037fdc6e7939",
+   "note": "The 1903 book says \"mainly a bird of the desert, found in the most arid, cactus-ridden regions, often far from water\"; the line keeps \"mainly\" and \"often\" and names the right year.",
+   "rests_on": [
+    "desert"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "far",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Mexico: this far from water was not unusual: 16–24 km",
+   "key_sha256": "7eecfa034129f6a5476d279effc6cedfea511e832a8535408a49eeda57c8617c",
+   "note": "The ground has \"In New Mexico […]\"; the span, unit and place match.",
+   "rests_on": [
+    "wp:Preferred_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "near",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Winter: usually no farther from water than: 2.01 km",
+   "key_sha256": "439bd4d36aca64083533c204e318c4e1cc5b7cc571036d01545ee6aaa6782474",
+   "note": "The ground has \"in winter, scaled […]\"; the line keeps \"usually\" and the figure. It drops the attribution to DeGraaf and others, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Preferred_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whether open water is a must for it is not settled; there is some debate about that among writers.",
+   "key_sha256": "2406d88010a3e56d3d08e4940f3890c186f202a3a16698ddd48321330e7a27f0",
+   "note": "The ground has \"An absolute requirement ... for a source […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Preferred_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats what it can get. Seeds are eaten the whole year round.",
+   "key_sha256": "46451bec2731417455593b2ee04b395c61032a5e046df7880b0cbc84f99bd5fa",
+   "note": "The grounds have \"opportunistic eaters\" and \"Seeds are consumed […].\"",
+   "rests_on": [
+    "wp:Food_habits/p1/s1",
+    "wp:Food_habits/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Large seeds matter in its diet: mesquite seeds and snakeweed seeds, for example. It eats more grass seed than other kinds of quail do.",
+   "key_sha256": "8dcacc6f022351e369e1f847324de17c6ee9bb8fc592afb223ea70bc8b2c07af",
+   "note": "The grounds have \"Large seeds (such […]\" and \"consume more grass […].\"",
+   "rests_on": [
+    "wp:Food_habits/p1/s3",
+    "wp:Food_habits/p1/s5"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats leaves, fruits and insects. In summer it eats many green plants and insects, and these give it moisture as well.",
+   "key_sha256": "351958925d1a0007a173d8864fc99d624e26e214fc53633740fdb0e82a82997d",
+   "note": "The grounds have \"leaves, fruits, and insects\" and \"Summer diets are […].\"",
+   "rests_on": [
+    "wp:Food_habits/p1/s6",
+    "wp:Food_habits/p1/s7"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 9–16 eggs",
+   "key_sha256": "b9017fa48582775dd3e389ebf7260771a32d10c81f66559bb057cc598141359b",
+   "note": "The ground has \"lay from 9 […]\"; the span matches.",
+   "rests_on": [
+    "wp:Timing_of_major_life_events/p2/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 21–23 days",
+   "key_sha256": "1cd0e42efd384f23bcdfd816bbea3987aab8329fdc5fe60af78d0f22ed098e13",
+   "note": "The ground has \"Eggs are incubated […]\"; the span matches.",
+   "rests_on": [
+    "wp:Timing_of_major_life_events/p2/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are speckled. A 1903 book has them creamy white or pale buff, finely freckled with a darker buff or with pale brownish spots.",
+   "key_sha256": "f9bffcfefebdec3c47d23a1e4d6d46ca10800ead778de35ba4f043c68eaa11ac",
+   "note": "Wikipedia has \"speckled eggs\". The 1903 book has \"creamy white or pale buff, minutely freckled with buff of a darker shade, or with various pale brownish spots\", which the line renders faithfully.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "eggslook"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most clutches hold 12 to 14 eggs. An egg is 3.09–3.26 cm long and 2.43–2.51 cm wide.",
+   "key_sha256": "ee849e189e5de462a452897c71e0a4ef24161ec8a013863f2f330f69cb70b4c0",
+   "note": "The grounds say \"most clutches are […]\" and give the egg size as \"3.09–3.26 cm … in length and […] … in width\"; the line matches both.",
+   "rests_on": [
+    "wp:Timing_of_major_life_events/p2/s1",
+    "wp:Timing_of_major_life_events/p2/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it typically has a hollow lined with grass. A 1903 book says the nest is placed on the ground.",
+   "key_sha256": "a2ec17b7837c4b0cceae54e4d1cdc1e8582549a3ecc866fa3ab992cd5e1e7f69",
+   "note": "The grounds say \"typically a grass […]\" and, from Coues, Key to North American Birds, 1903, \"the nest is placed on the ground\". The hedge and the source's kind and year are kept.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "nest"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book has the breeding season run from March to September. In Texas and Mexico eggs are laid between March and June; in New Mexico, between April and September.",
+   "key_sha256": "4f9c05edf930752bc8d45cdf77d06d0c9b84100f263827ae2c23f1d8697096d5",
+   "note": "The March–September breeding season is cited to the same Coues 1903 book. The laying months, \"March to June […]\", match the grounds.",
+   "rests_on": [
+    "season",
+    "wp:Timing_of_major_life_events/p1/s5"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs. The young leave the nest soon after they hatch; at least one parent, and usually both, goes with them and shows them the way to find food.",
+   "key_sha256": "2d9e3d501baae2b97f7764fecaf989ac144040c59ae09441d3d93a20a49804e0",
+   "note": "The grounds say \"incubated by the female\", \"leave the nest […]\" and \"at least one […]\"; the hedge is kept.",
+   "rests_on": [
+    "wp:Timing_of_major_life_events/p2/s3",
+    "wp:Timing_of_major_life_events/p3/s1",
+    "wp:Timing_of_major_life_events/p3/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They are as big as adults at 11 to 15 weeks.",
+   "key_sha256": "f8db2ef28852c252c41d3ee276a35bb94fc789c6f6706bc6599e4ea851710bbb",
+   "note": "The grounds say \"are adult size […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Timing_of_major_life_events/p3/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When something disturbs it, it would rather run than fly.",
+   "key_sha256": "f0f2fb022547b051dea98728d96bae0ef13fc02ded5173d9c56611af2a62b917",
+   "note": "The grounds say \"When disturbed, it […]\"; the line says the same.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "covey",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A winter covey, on average: about 30 birds",
+   "key_sha256": "971f2df7d6c147453b4c39da2ba3ed7bd3c909035e3a47da483d0e3e09e940b8",
+   "note": "The grounds say \"average winter covey size … is around 30 birds\"; \"about\" keeps the hedge of \"around\".",
+   "rests_on": [
+    "wp:Timing_of_major_life_events/p5/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "covey-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The biggest coveys reported: up to 150 birds",
+   "key_sha256": "fa8735263be3a4713ebfc3ce323e4b640387efa4c5ee30b0c624bcccc8ea4b49",
+   "note": "The grounds say \"coveys of up […]\"; the name and the figure match.",
+   "rests_on": [
+    "wp:Timing_of_major_life_events/p5/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a fairly settled bird. The groups it forms in winter are called coveys, and a covey’s winter home range varied from 9.7 to 34.0 ha.",
+   "key_sha256": "f6b95214c64b813f476172d487854ea078579a6b224bed1e24215b7f40238c23",
+   "note": "The grounds say \"fairly sedentary\", speak of a \"winter covey\", and say winter home ranges \"varied from 24 […])\"; the metric figures match.",
+   "rests_on": [
+    "wp:Timing_of_major_life_events/p4/s1",
+    "wp:Timing_of_major_life_events/p5/s1",
+    "wp:Timing_of_major_life_events/p4/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After feeding early in the morning a covey rests under cover. The cover overhead gives shade at midday; at the base it is open, which makes it easy to get away from predators.",
+   "key_sha256": "b4138cfe0af52acbeb64f6aae8d27612002e6585d20d6f362d17afda42da520d",
+   "note": "The grounds say coveys \"occupy loafing […]\", and the cover \"provides midday […]\"; the line matches.",
+   "rests_on": [
+    "wp:Cover_requirements/p2/s1",
+    "wp:Cover_requirements/p2/s9"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Texas is filled whole, though the book says only its west. The book’s “and southward” is a direction and is not drawn for it: the book names no land south of the three states.",
+   "key_sha256": "e61c6ed24e3b9f46f491ceaeaa72d48b9df6ca12e3e35ec4c05be4bb1a231f5c",
+   "note": "The book says \"Western Texas, New Mexico, Arizona and southward\". The legend fills Texas whole and lists \"and southward\" as \"Named in the book, not drawn\"; the book names no land beyond those three.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north its range begins in south-central Arizona, the north of New Mexico, the east-centre of Colorado and the south-west of Kansas. From there it runs south, across the west of Oklahoma and the west and centre of Texas, into Mexico.",
+   "key_sha256": "9a97a3ea59f4705881265c8124d1d7a629a5a9a5510883b12ca5f8766fc681ba",
+   "note": "This matches \"from south-central […]\".",
+   "rests_on": [
+    "wp:Distribution_and_taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico it reaches Hidalgo, Queretaro, Guanajuato, the north-east of Jalisco and the west of Tamaulipas.",
+   "key_sha256": "f0f156acee1644fb89aa36234dc71de7ce516e2708491a2873ef88535e1fca72",
+   "note": "This matches \"into Mexico to […]\".",
+   "rests_on": [
+    "wp:Distribution_and_taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its range as western Texas, New Mexico, Arizona and southward. It calls the bird generally dispersed, but far less numerous than the top-knot quails, and more southern.",
+   "key_sha256": "67bebf0e59c38044e020a16066c678db9bcf11c114cf2be1e421241fcef562c1",
+   "note": "The ground is Coues, Key to North American Birds, 1903: \"Western Texas, New Mexico, Arizona and southward; generally dispersed, but far less numerous than the top-knot Quails, and more southern\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have released it elsewhere: on Puerto Rico, in the Dominican Republic, Haiti, Jamaica and Cuba, and in four places of the United States (Hawaii, Nebraska, eastern Nevada and central Washington). It is thought to have taken hold only in the last two.",
+   "key_sha256": "f79044a2b7cd342d60ef4a6287a3861e09072ec9e2dff25150e2d3aca26f5005",
+   "note": "The source says \"introduced to Cuba […]\". That is four US places, and the line's last two are these two.",
+   "rests_on": [
+    "wp:Distribution_and_taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is widespread, and common all over its range.",
+   "key_sha256": "e83b76b73eb3addfddfc77adf997f1245c6e509b42cd9fa251d05554b438fc8c",
+   "note": "This matches \"Widespread and common […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a gamebird, this quail is popular.",
+   "key_sha256": "d9a4c7e408d7acaa101f98ec18fe6bd7a11cfafbe04349d5882e4fdeff5c6597",
+   "note": "This matches \"Scaled quail are […].\"",
+   "rests_on": [
+    "wp:Predators/p2/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most kills of this quail are the work of birds of prey, such as the northern harrier, the red-tailed hawk, the American kestrel, the prairie falcon and the great horned owl.",
+   "key_sha256": "21b429805d89da6d0f388b0002784b7c4eebbbc818408ec852e9c8919c56e58c",
+   "note": "This matches \"Most scaled quail […]\" the five named birds.",
+   "rests_on": [
+    "wp:Predators/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In west Texas one watcher saw a male bring up the first brood of chicks, and the female meanwhile begin a second clutch.",
+   "key_sha256": "2719daa5047a70223d4662ffc4b26086f634e6254bd897e3a22beded8c243652",
+   "note": "This matches \"In west Texas […].\"",
+   "rests_on": [
+    "wp:Timing_of_major_life_events/p2/s5"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two broods in one season are common, says Wikipedia’s article. It also cites one writer who thinks the quail of Oklahoma probably raise a single brood, and others who list the bird as single-brooded.",
+   "key_sha256": "616ed704f8a7b2dc352d4f38b25177b98c5a2f1dd8ec9dc105c56e71e1cc6667",
+   "note": "The grounds say \"Double-brooding ... is common\", and Sutton says Oklahoma birds are \"probably single-brooded\". They also say \"Ehrlich and others […]\".",
+   "rests_on": [
+    "wp:Timing_of_major_life_events/p2/s4",
+    "wp:Timing_of_major_life_events/p2/s6",
+    "wp:Timing_of_major_life_events/p2/s7"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In north-western Texas the birds took small seeds straight from the plant, where stripping them was easy. Fallen ones they left alone, presumably for being too small, or too difficult to find.",
+   "key_sha256": "6dc05f376c0c27380458e9bb9031572643e5492b66951b7a3b43f6ec894e247a",
+   "note": "The grounds say small seeds 'were […]' and were not eaten once fallen, 'presumably because […]'. The line keeps the hedge 'presumably' and adds nothing.",
+   "rests_on": [
+    "wp:Food_habits/p3/s1",
+    "wp:Food_habits/p3/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest may have old machinery for its shelter, or other junk that people made.",
+   "key_sha256": "06e5c9c97802e4fb67ec0a7ae98d6a9b6bda0e286c710d8d2e4d70ab00c34a9a",
+   "note": "The grounds name 'sheltered in old […]' as one of several nest sites. The line's 'may have' keeps that it is one option among several.",
+   "rests_on": [
+    "wp:Cover_requirements/p4/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also commonly call it the blue quail, or the cottontop.",
+   "key_sha256": "45af48f750baa9809811201f8d306f7d4e66406c66e0b23965abc7ffc2ec4a0f",
+   "note": "The grounds say 'also commonly called […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Scaled Partridge or Blue Quail.",
+   "key_sha256": "0efbb71e1134522964ec664eb4914d10907db181e1a9176f7d16ca0edf68b661",
+   "note": "Coues 1903 prints 'Scaled Partridge. Blue Quail.' The kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Callipepla squamata. The 1903 book explains the Latin word squamata as “squamous, scale-like”.",
+   "key_sha256": "177d3b55c28c1a2722c764aed9c7533e3ad7309266cf98c0513147579cc5e9c4",
+   "note": "The grounds give the scientific name 'Callipepla squamata' and Coues 1903 glosses it '(Lat. squamata, squamous, scale-like.)'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book’s two measures are of grown males. Its length lies inside the span Wikipedia gives, and Wikipedia’s 38 cm for the wings lies inside the book’s span.",
+   "key_sha256": "b71747b574a3e6dfc2e0b567c6a55b02286a3c008fd6a2e5f2f6f21258ef0b00",
+   "note": "The book's figures are under 'Adult ♂'. Its length of 10.00–11.00 in (25.4–27.9 cm) lies inside Wikipedia's 25.4–30.5 cm, and Wikipedia's 38 cm wingspan lies inside the book's extent of 14.50–15.50 in (36.8–39.4 cm).",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "len",
+    "wp:Description/p2/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The weight at birth is Wikidata’s; the other is Wikipedia’s.",
+   "key_sha256": "4294a24c9b2c58a5425511e2a29dba0d948b01f8ed4a6de4d350fc0ff770ad26",
+   "note": "The 10.3 g with the role 'birth weight' is Wikidata's (Q786840). The 177–191 g comes from Wikipedia's sentence 'weighs 177–191 g'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and cherries stand for “fruits”. All three words are Wikipedia’s.",
+   "key_sha256": "61f73145fb07b5b388c4f6bccd4c090764b5ffdf692f75b9e14d875961e6f2da",
+   "note": "The flying-beetle and cherry pictures are judged 'stand-in' for 'insects' and 'fruits'. The words seeds, insects and fruits all come from Wikipedia's sentences.",
+   "rests_on": [
+    "wp:Food_habits/p1/s5",
+    "wp:Food_habits/p1/s6",
+    "wp:Food_habits/p1/s6"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “and southward”, and the map does not draw it: a direction: the book names no land south of the three states.",
+   "key_sha256": "ab6f837d2b9f24ecbe4409adaa614951923fdc7b4032d52fdb730e930b50219d",
+   "note": "The book says 'Western Texas, New Mexico, Arizona and southward'. 'And southward' is only a direction and names no land, and the map lists it as named but not drawn.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Texas, New Mexico and Arizona are filled from a book of 1903; Colorado, Kansas, Oklahoma and Mexico for a sentence of Wikipedia’s. Each is filled whole, though the first line below names only parts of the states, and in Mexico the range ends at the states the smaller line names. The places where people released the bird are not drawn.",
+   "key_sha256": "7d1f03cdc5283d83606a6bc1fc7fdf5c61830bdfe70977e8426e5ca9eb45b3e6",
+   "note": "The book's 'Western Texas, New Mexico, Arizona' and Wikipedia's 'south-central Arizona […], southwestern Kansas … western Oklahoma … into Mexico to […]' match the map's fills. The note rightly says that these name only parts of the areas filled whole, and that the introduced places are not drawn.",
+   "rests_on": [
+    "range",
+    "wp:Distribution_and_taxonomy/p1/s1",
+    "wp:Distribution_and_taxonomy/p1/s1",
+    "wp:Distribution_and_taxonomy/p1/s1",
+    "wp:Distribution_and_taxonomy/p1/s1",
+    "wp:Distribution_and_taxonomy/p1/s1",
+    "wp:Distribution_and_taxonomy/p1/s1",
+    "wp:Distribution_and_taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western Texas, New Mexico, Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0bf65f2a8a53ac49b4b7116c648e49be2cefc113dc8b291cf1f6ba7de43f1308",
+   "note": "The book's words \"Western Texas, New Mexico, Arizona and southward\" say the bird is found in western Texas. That is only part of Texas, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western Texas, New Mexico, Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f1b111d4d3689c6a443afc9c1956926deb5e5d9ec96b4bf65a60572c4668c7aa",
+   "note": "The book names \"New Mexico\" among the lands where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western Texas, New Mexico, Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "accdca910675390737e9d91e4dbe2aa01f69bd59e03f9b691e30d210a5b4b2e9",
+   "note": "The book names \"Arizona\" among the lands where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colorado” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colorado”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "aa5a5a68de1b4caaa8730a91120e062b8020305aa7ca241bf5d128843494012b",
+   "note": "\"Scaled quail occur from ... east-central Colorado\" names a part of Colorado where the bird occurs. By the page's clause, a part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kansas” is filled and listed under “Lives”, for these words of Wikipedia’s: “Kansas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8a9d77080b3897dbd79c435795ce08dd866bd98ec95c36b3500c9170948654a6",
+   "note": "\"southwestern Kansas\" is named as a part of the range. By the page's clause, a part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oklahoma” is filled and listed under “Lives”, for these words of Wikipedia’s: “Oklahoma”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7c2468b99b7696b504117426586167fce261f10fe8f02f86b995db1565369084",
+   "note": "\"south through western Oklahoma\" names a part of Oklahoma within the range. By the page's clause, a part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "afeb952314d48d1288e28c26213bcf8622be132f28e7ae08e281285b856a8660",
+   "note": "\"into Mexico to […]...\" says the bird occurs in Mexico, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7d870820c9bc4a0546660645c79b1cfcf189a7a2e364bdf223c0ac4a7e926310",
+   "note": "The sentence says \"evaluated as Least […]\", gives no year, and names no other status.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scales and a cotton top",
+   "key_sha256": "fdfff2ef6d06ae7ded8bf0af82bfde254011245f45073931a15e71847694544b",
+   "note": "The title rests on \"named for the […]\" and \"white crest that […]\". It claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "crest",
+    "look"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "270809e74283ef2f6c1aead43f598709357c633e6e1492573b83bab86b9aa068",
+   "note": "The figure under the label is \"typically measures 25.4 […] ... in length\", so the label names it rightly.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length, 1903 book",
+   "key_sha256": "5b3501cd442da6cc23c00d9d9a4acbf2fee50c1f96338fdac157e0302eeb0323",
+   "note": "Coues 1903 gives 'Adult ♂: … Length 10.00–11.00', which is 25.4–27.9 cm, so the label rightly names the male's length and the 1903 book.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "92e4a065913bd6c9743e324b2d89b744be508a1a56d3727b293bf20818616864",
+   "note": "The sentence gives '38 cm (15 […] 'Its wings, spread' names the wingspan and nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s spread of wings, 1903 book",
+   "key_sha256": "cb1bb8358c866ae85e2534826f44fd85ac9ebc4130f4d705eea7561e893d31d3",
+   "note": "Coues 1903 gives 'Adult ♂: … extent 14.50–15.50', which is 36.8–39.4 cm; 'extent' is the spread of wings, and the label names the male and the 1903 book.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "3cfd37636fdf873c103bf47bba94af8917432196f9ef9f5d76faf1d43ce3f1b0",
+   "note": "The sentence says it 'weighs 177–191 g', which the label names as its weight.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, by Wikidata",
+   "key_sha256": "cfa1bee6cd5229eb3f3499b73a44d0ef45d3b1fa098f5ed8eb0c7a717f496861",
+   "note": "Wikidata gives 'mass: 10.3 gram' with the role 'birth weight', so 'At birth, by Wikidata' fits both the figure and the source.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "74a977cb5e95824a33047d938ef759f9f0ebf08e7b79e5ffc402bda0d6db5760",
+   "note": "Under the title stand length, wingspan, weight, birth weight and the colours of male and female ('bluish gray bird', 'bluish-plumbeous', '♀ little different'), which are all size and look.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "len",
+    "ext",
+    "wd:P2067:1",
+    "wp:lead/p1/s2",
+    "look",
+    "female"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "5c6c269cee0eeedda74a5c75f8f47f8ab6a354b4ee23d7e5ee8d0d76b2a6427e",
+   "note": "The quoted words 'the eggs, 8–10–12–16 in number' are from Coues, Key to North American Birds, 1903, so 'A 1903 book says:' is right.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which the label introduces as what the card says of the nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Callipepla squamata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The same book has the breeding season run from March to September. By Wikipedia’s article, eggs are laid in Texas and Mexico between March and June; in New Mexico, between April and September.",
+   "key_sha256": "570b5aeaa1c861768e60e068e05a9a6e835ca572b54b90029f1825d8b25ea315",
+   "note": "The book's words \"The breeding season extends from March to September\" (Coues, Key to North American Birds, 1903) and the article's \"from March to […]\" carry the line. \"The same book\" refers to an earlier item; these grounds show only that the source is a book, and the line claims no more than that.",
+   "rests_on": [
+    "season",
+    "wp:Timing_of_major_life_events/p1/s5"
+   ]
+  }
+ ]
+}

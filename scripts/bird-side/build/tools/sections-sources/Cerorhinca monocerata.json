@@ -1,0 +1,26 @@
+{
+ "bird": "Cerorhinca monocerata",
+ "files": {
+  "sections/wikipedia/Rhinoceros_auklet.html": {
+   "url": "https://en.wikipedia.org/wiki/Rhinoceros_auklet",
+   "fetched": "2026-12-06T16:55:30Z",
+   "bytes": 150893,
+   "sha256": "d5b38f34d5b63961dfa3ec2f29063ec52e0e51b038fd254ca876c4b815914c9b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q903229.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q903229.json",
+   "fetched": "2026-12-05T05:27:08Z",
+   "bytes": 134347,
+   "sha256": "2429e83ed44f3c27c444e51b71136b4ffac00ac398c2c5083bd5ed13c3d3241f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q903229.html": {
+   "url": "https://www.wikidata.org/wiki/Q903229",
+   "fetched": "2026-12-06T16:55:46Z",
+   "bytes": 488147,
+   "sha256": "14671759f30ee8004dd2e697c87ad78f7ebf187da82b6ea1a9f6d0bbca34e68d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,832 @@
+{
+ "bird": "Aquila audax",
+ "slug": "wedge-tailed-eagle",
+ "name": "Wedge-Tailed Eagle",
+ "sources": {
+  "wikipedia": "Wedge-tailed_eagle",
+  "wikidata": "Q752465"
+ },
+ "why": [
+  "The article opens with its size: no bird of prey in Australia is larger, and the widest wings ever verified on an eagle were this bird’s. So the lead is its size, with the bird measured against its own wings on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The article is very long (584 sentences), so the page is a choice: rulers where it gives numbers (weights, shares of prey, the nest, soaring heights), the 1865 book beside it where its writer saw the bird himself (one killed and measured, the feast at a carcase, the nests), and the map from the book’s words alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The biggest bird of prey in Australia",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No bird of prey in Australia is larger. A grown bird has long, broad wings and an unmistakable tail, shaped like a wedge.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "81–106",
+         "unit": "cm",
+         "as": "between 81 and 106 cm",
+         "on": [
+          "wp:Size/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "182–232",
+         "unit": "cm",
+         "as": "typically is between 182 and 232 cm",
+         "on": [
+          "wp:Size/p1/s6"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "The wings of one female, Tasmania, 1931",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span-max",
+         "fig": "284",
+         "unit": "cm",
+         "as": "284 cm",
+         "on": [
+          "wp:Size/p3/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "record",
+      "say": "The widest wings ever verified on any eagle were this species’.",
+      "on": [
+       "wp:Size/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "span-book",
+      "say": "The writer of an 1865 book killed one that measured six feet eight inches from wing tip to wing tip, and weighed nine pounds.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a female, full-grown",
+        "stat": {
+         "id": "w-f",
+         "fig": "3.0–5.8",
+         "unit": "kg",
+         "as": "between 3.0 and 5.8 kg",
+         "on": [
+          "wp:Size/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Weight of a male",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "2–4",
+         "unit": "kg",
+         "as": "2 to 4 kg",
+         "on": [
+          "wp:Size/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bigger",
+      "say": "The female is the larger bird. On average females are bigger by up to 33%, though a few only by a little.",
+      "on": [
+       "wp:Size/p1/s3",
+       "wp:Size/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird looks black, though it can seem tar-coloured or charcoal brown, depending on the light and on the bird.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in most kinds of country Australia has: desert, plains, mountains and forest, sometimes even tropical rainforest.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1865 book says its nature leads it inland rather than to the sea shore.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It tends to like varied country best: rocky places, some open ground, and stands of native trees such as Eucalyptus.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rabbit",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Mammals/p1/s4",
+        "from": "rabbits"
+       }
+      },
+      {
+       "icon": "delapouite/duck",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Birds/p2/s7",
+        "from": "waterfowl"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:lead/p3/s2",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A snake stands for “reptiles”."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Mammals, of prey counted in nesting time",
+        "stat": {
+         "id": "eat-m",
+         "fig": "61.3",
+         "unit": "%",
+         "as": "61.3%",
+         "on": [
+          "wp:Prey_spectrum/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Birds, of prey counted in nesting time",
+        "stat": {
+         "id": "eat-b",
+         "fig": "21.6",
+         "unit": "%",
+         "as": "21.6%",
+         "on": [
+          "wp:Prey_spectrum/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Reptiles, of prey counted in nesting time",
+        "stat": {
+         "id": "eat-r",
+         "fig": "13.2",
+         "unit": "%",
+         "as": "13.2%",
+         "on": [
+          "wp:Prey_spectrum/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "By number of prey animals, in 21 studies taken together."
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "By and large it hunts mammals. Rabbits, brought to Australia by people, are usually the bulk of its prey in most food studies there.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:lead/p3/s3",
+       "wp:Mammals/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Its main native prey is presumably marsupials, above all kangaroos and their kin.",
+      "on": [
+       "wp:Mammals/p5/s1",
+       "wp:Mammals/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It often eats carrion, most of all while young.",
+      "on": [
+       "wp:lead/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "The writer of an 1865 book saw thirty or forty gathered round one dead bullock.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–4",
+        "unit": "eggs",
+        "as": "one to four eggs",
+        "on": [
+         "wp:lead/p4/s1"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "42–48",
+        "unit": "days",
+        "as": "42–48 days",
+        "on": [
+         "wp:Development_of_young_and_parental_behaviour/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A nest with many additions, across",
+        "stat": {
+         "id": "nest-w",
+         "fig": "2.5",
+         "unit": "m",
+         "as": "up to 2.5 m",
+         "on": [
+          "wp:Nests/p1/s5"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "A nest with many additions, deep",
+        "other": true,
+        "stat": {
+         "id": "nest-d",
+         "fig": "4",
+         "unit": "m",
+         "as": "nearly 4 m",
+         "on": [
+          "wp:Nests/p1/s5"
+         ],
+         "q": "nearly"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a big pile of sticks, usually in a large tree: normally the largest of the stand.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The nests the writer of an 1865 book saw were very large and nearly flat, on the most inaccessible trees.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Typically there are only two eggs, white or buff, often thickly blotched.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:Development_of_young_and_parental_behaviour/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "One egg normally weighs some 120 to 150 g, about what three hen’s eggs weigh.",
+      "on": [
+       "wp:Development_of_young_and_parental_behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "soar",
+      "say": "It can soar for hours on end with no wingbeat, seemingly without effort.",
+      "on": [
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Height it regularly reaches, soaring",
+        "stat": {
+         "id": "soar-h",
+         "fig": "1,800",
+         "unit": "m",
+         "as": "1,800 m",
+         "on": [
+          "wp:Behaviour/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Height where people gliding have met it",
+        "other": true,
+        "stat": {
+         "id": "glide-h",
+         "fig": "3,000",
+         "unit": "m",
+         "as": "more than 3,000 m",
+         "on": [
+          "wp:Description/p5/s12"
+         ],
+         "q": "over"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt",
+      "say": "A large animal may be set upon by a pair or, now and then, by a group that works together.",
+      "on": [
+       "wp:Dietary_biology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hunt-b",
+      "say": "One record tells of 15 eagles after kangaroos: two chased at a time, while the rest circled above and kept taking their place.",
+      "on": [
+       "wp:Dietary_biology/p3/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalizations/p1/s4",
+      "from": "high, rather thin whistles",
+      "to": "see-tya"
+     },
+     "lead_in": "Its commonest calls, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "universally spread over the southern portion of Australia",
+       "to": "universally spread over the southern portion of Australia"
+      }
+     },
+     {
+      "area": "AU-TAS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "as numerous in Tasmania",
+       "to": "as numerous in Tasmania"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "from Swan River on the west to Moreton Bay on the east",
+       "to": "from Swan River on the west to Moreton Bay on the east"
+      },
+      "why": "the two ends of a stretch (“from … to …”), a river and a bay; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "all the larger islands in Bass’s Straits",
+       "to": "all the larger islands in Bass’s Straits"
+      },
+      "why": "islands named only by the strait they lie in; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the book speaks of its southern portion. The river, the bay and the islands of a strait that it also names are not drawn.",
+    "on": [
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1865. Southern New Guinea, named in the first line below, is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found all over Australia, Tasmania included, and in the south of New Guinea as well.",
+      "on": [
+       "wp:Range_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "People once shot and poisoned it heavily, mostly because it was said to prey on sheep. Now it is protected everywhere.",
+      "on": [
+       "wp:lead/p5/s1",
+       "wp:Conservation_status/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "From 1958 to 1967, bounties were paid on 120,000 killed eagles in just two states.",
+      "on": [
+       "wp:Conservation_status/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It proved exceptionally tough: its numbers quickly came back, to about what they were before Europeans settled Australia, or even higher.",
+      "on": [
+       "wp:lead/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "People helped in part, without meaning to: they provided food, such as plenty of roadkill and rabbits.",
+      "on": [
+       "wp:lead/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The eagles of Tasmania are a race of their own. In the 1980s there were an estimated 140 pairs; by the middle of the 1990s, only 60–80. The state lists that race as endangered.",
+      "on": [
+       "wp:Status_in_Tasmania/p1/s1",
+       "wp:Status_in_Tasmania/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "No other bird has a name for often attacking paragliders and hang gliders.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Drones surveying mines in Australia are reported to have been attacked and destroyed by it too.",
+      "on": [
+       "wp:Behaviour/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A good-sized nest can tip the scales at well over 400 kg.",
+      "on": [
+       "wp:Nests/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A regiment of the Australian Army has one of these eagles for its mascot, and calls it Courage.",
+      "on": [
+       "wp:Iconography/p2/s1",
+       "wp:Iconography/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "In 1997 Corporal Courage II flew off in training and was not found for two days. Charged with being absent without leave, he was reduced to trooper.",
+      "on": [
+       "wp:Iconography/p2/s4",
+       "wp:Iconography/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Latham, an English ornithologist, described it first, in 1801. He named it Vultur audax.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word audax is Latin for “bold”. Yet in general the bird is highly wary of people, even timid.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book heads its account “Wedge-tailed Eagle”, and gives “Eagle Hawk” as the name used by the colonists of New South Wales.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_in_Tasmania/p1/s2",
+   "why": "a listing by the state of Tasmania, and of the island’s subspecies alone: not a Red List status of the species, and no year; the last line of the part tells it as the state’s"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On the wing its shape is like no other raptor’s in the world: a head that sticks out, long wings and a long tail shaped like a diamond.",
+   "on": [
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2"
+   ],
+   "why": "the lead already has the wedge of the tail; a fifth tile is more than a part holds"
+  },
+  {
+   "say": "Wikidata has a grown male at 3.13 kg and a grown female at 3.81 kg.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "they lie inside Wikipedia’s spans, which stand on the ruler; the article gives the same two as averages of one sample of 29 and 29 birds, and Wikidata does not say they are averages"
+  },
+  {
+   "say": "Wikidata has a weight of 143 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight at hatching to set beside it, only the egg’s 120 to 150 g"
+  },
+  {
+   "say": "By weight, mammals were just under 90% of the prey in the 13 studies that reckoned it.",
+   "on": [
+    "wp:Prey_spectrum/p1/s6"
+   ],
+   "why": "the ruler of shares by number says the same thing; one ruler is enough"
+  },
+  {
+   "say": "A young bird is darkish brown in the main, and wears full adult plumage only from its seventh or eighth year.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A pair tends to stay together for several years, possibly for life.",
+   "on": [
+    "wp:lead/p3/s5"
+   ],
+   "why": "Behaviour has its four tiles: soaring, the heights, hunting together and the call"
+  },
+  {
+   "say": "Grown birds mostly stay where they live; some young have been recorded 836 to 868 km away.",
+   "on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its sight is some three times as sharp as a person’s, and it may pick out prey more than a kilometre off.",
+   "on": [
+    "wp:Behaviour/p1/s10",
+    "wp:Dietary_biology/p1/s5"
+   ],
+   "why": "left out for length; the soaring heights stand on a ruler instead"
+  },
+  {
+   "say": "Young eagles have been seen at play, even teasing dogs: floating above one until it barks or leaps, then rising and starting again.",
+   "on": [
+    "wp:Behaviour/p4/s4",
+    "wp:Behaviour/p4/s5"
+   ],
+   "why": "a fourth fun fact; the article itself gives “playful” only as one reading of what was seen"
+  },
+  {
+   "say": "In New Guinea its range is highly restricted, mostly the savanna and grasslands of the Trans-Fly.",
+   "on": [
+    "wp:Range_and_habitat/p2/s4"
+   ],
+   "why": "the first line of Range names southern New Guinea; the places are no lands of the map"
+  },
+  {
+   "say": "It is common at any height from the sea to some 2,000 m, and it is thought to avoid strongly land that is closely settled or farmed.",
+   "on": [
+    "wp:Habitat/p3/s3",
+    "wp:Habitat/p3/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "At 11–12 weeks old the young leave the nest; they first breed, typically, at the age of 6 or 7.",
+   "on": [
+    "wp:Development_of_young_and_parental_behaviour/p5/s8",
+    "wp:Development_of_young_and_parental_behaviour/p6/s7"
+   ],
+   "why": "Nesting has its four tiles; the article gives two spans for leaving the nest (11 to 12 weeks, and 67 to 95 days)"
+  },
+  {
+   "say": "“King of Birds” is a nickname people sometimes give it, as they do golden eagles.",
+   "on": [
+    "wp:Dietary_biology/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The Northern Territory has it as an emblem.",
+   "on": [
+    "wp:Iconography/p1/s1"
+   ],
+   "why": "the army’s mascot is the livelier of the emblems"
+  },
+  {
+   "say": "An 1865 book describes something, “clouded with large blotches of pale purple” on a stone-coloured ground, three inches long by two and a half broad.",
+   "on": [
+    "size3"
+   ],
+   "why": "by its measures this is the egg, but the passage as held begins “It is clouded …” and does not name what it speaks of; the page does not say more than the words carry"
+  },
+  {
+   "say": "An 1865 book has it all over the south of Australia, from Swan River in the west to Moreton Bay in the east, and as numerous in Tasmania.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the map’s legend already shows the book’s own words for the mainland and Tasmania, and the line under it tells of the river, the bay and the strait; said a third time it only made the part longer"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map is the book’s alone (Gould, 1865): “the southern portion of Australia” fills the mainland whole (the area “Australia (main part)”, the smallest that holds the name, since the book names Tasmania apart), and “as numerous in Tasmania” fills Tasmania. Wikipedia’s sentences say the same of both lands (throughout Australia, Tasmania included), so no place rests on a sentence.",
+  "New Guinea is not drawn. The article names “southern New Guinea” (no area of the map’s set has that name: the set has Papua New Guinea and the Indonesian province Papua), and one sentence names Indonesia outright for one regency, beside “isolated reports”. Filling the whole of Indonesia for a regency, and for a small population cut off by the sea, would mislead; the line under the map says New Guinea is not drawn.",
+  "The book’s “Eagle Hawk, Colonists of New South Wales” (range1) is a name, not a statement of range, and is used under Its names only; New South Wales lies inside the mainland the map fills.",
+  "The wingspan: Wikipedia has it typically at 182–232 cm and gives 284 cm for one female of 1931; the game card has 207 cm; Wikidata’s 207 cm cites the Handbook of the Birds of the World (a work this site links and never copies) and is not shown; the 1865 book gives one bird of six feet eight inches. The book’s bird stands in a line in the book’s own measure: the passage gives no metric figure.",
+  "The 284 cm: the sentence that gives the figure says only that one female, killed in 1931 in Tasmania, had it; that it is the record rests on the sentence before it and on the opening’s “maximum reported wingspan”. The row of the ruler is named for what its own sentence says, and the line under the ruler says only what the sentence before it says: that the widest wings verified on an eagle were this species’.",
+  "Weights: Wikipedia’s spans (female 3.0 to 5.8 kg, male 2 to 4 kg) stand; the article also gives means from two sources that differ widely (2.5 and 4.7 kg; 3.13 and 3.8 kg), and Wikidata has 3.13 and 3.81 kg. The means are not shown.",
+  "The clutch: the opening says one to four eggs, typically only two; another sentence has it usually at one or two and sometimes as many as 4; Wikidata has 2. The opening’s span is the figure, Wikidata’s 2 stands under it, and the line on the eggs says “typically only two”.",
+  "Wikidata’s 45 days on the eggs cites the Handbook of the Birds of the World and is not shown; Wikipedia’s 42–48 days is.",
+  "The article’s figures for home ranges and densities are written as lengths in km with square miles in brackets after them: the unit is plainly garbled, and none is used.",
+  "Carcases: the 1865 book’s writer saw thirty or forty at one dead bullock; the article says up to 5–12, sometimes 20, and elsewhere up to 40 at once. The page gives the book’s as the book’s.",
+  "S3: one sentence of the article speaks of a listing (the Tasmanian subspecies, listed by the state as endangered). It is a state’s listing of a subspecies: told in a line of Conservation as the state’s, and named in status_read. No sentence names the Red List or the IUCN.",
+  "Food pictures: “rabbits” under the rabbit is a new pair, to be read by the reader of pictures; “waterfowl” under the duck and “reptiles” under the snake (a stand-in) were read before. Lizards, not snakes, are the reptiles the article says it hunts most; the stand-in is named under the pictures.",
+  "Length: 59 statements and 981 words on the face, above the 500 to 800 words aimed at (the fixed lines of five rulers, the status and the legend are counted too). Fifteen further facts were weighed and stand under candidates; a reader may rule that more should go.",
+  "Egg colour: the page says white or buff, often thickly blotched, from Wikipedia’s sentence. The 1865 book’s passage on colour and size (size3) is not used, because the passage as held does not name the egg."
+ ]
+}

@@ -1,0 +1,794 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sylvia atricapilla",
+ "common": "Eurasian Blackcap",
+ "card": {
+  "id": 549,
+  "common": "Eurasian Blackcap",
+  "set": "promoUK",
+  "points": 4.0,
+  "wingspan_cm": 22,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This bird's rich and varied song has been featured in literature, films, and music.",
+  "power": "Lay 1 [egg] on each bird that has [fruit] in its food cost, including this one.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 167,
+   "page": "47",
+   "lines": [
+    [
+     167,
+     2
+    ],
+    [
+     167,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "47",
+     "text_layer": "THE BLACKCAP. Sylvia atricapilla (Linn^us).",
+     "text": "THE BLACKCAP. Sylvia atricapílla (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Sylvia atricapilla (Linn^us)",
+       "scan": "Sylvia atricapílla (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Blackcap”, Sylvia atricapilla (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n166/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 167,
+   "page": "47",
+   "lines": [
+    [
+     167,
+     4
+    ],
+    [
+     167,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "47",
+     "text_layer": "The principal arrival of this songster, hardly inferior to the Nightingale, takes place in England about the middle of April; but occasionally some Blackcaps remain with us through the winter, not only in the mild south-west, but even as far north as Berwick.",
+     "text": "The principal arrival of this songster, hardly inferior to the Nightingale, takes place in England about the middle of April; but occasionally some Blackcaps remain with us through the winter, not only in the mild south-west, but even as far north as Berwick.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 167,
+   "page": "47",
+   "lines": [
+    [
+     167,
+     10
+    ],
+    [
+     167,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "47",
+     "text_layer": "The majority depart for the south in September.",
+     "text": "The majority depart for the south in September.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 167,
+   "page": "47",
+   "lines": [
+    [
+     167,
+     11
+    ],
+    [
+     167,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "47",
+     "text_layer": "Although somewhat local, the Blackcap appears to be of tolerably general distribution throughout England and Wales.",
+     "text": "Although somewhat local, the Blackcap appears to be of tolerably general distribution throughout England and Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 167,
+   "page": "47",
+   "lines": [
+    [
+     167,
+     13
+    ],
+    [
+     167,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "47",
+     "text_layer": "In Scotland it becomes scarce as a breeder beyond the Firths of Clyde and Forth, but its nest has been found as far north as Ross shire; while a pair attempted to establish themselves in a garden in Unst, in the Shetlands, to which group, as well as to the Orkneys, Caithness, Sutherland, and the Outer Hebrides the bird is a visitor, chiefly on the autumn migration.",
+     "text": "In Scotland it becomes scarce as a breeder beyond the Firths of Clyde and Forth, but its nest has been found as far north as Ross shire; while a pair attempted to establish themselves in a garden in Unst, in the Shetlands, to which group, as well as to the Orkneys, Caithness, Sutherland, and the Outer Hebrides the bird is a visitor, chiefly on the autumn migration.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 168,
+   "page": "48",
+   "lines": [
+    [
+     168,
+     3
+    ],
+    [
+     168,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "48",
+     "text_layer": "From Scandinavia below 66° N. lat., the Blackcap is found breeding in every country of Europe, as well as in North Africa and Palestine; in fact, allowing for migration of individuals, the Black cap appears to be a resident species in the basin of the Mediterranean.",
+     "text": "From Scandinavia below 66° N. lat., the Blackcap is found breeding in every country of Europe, as well as in North Africa and Palestine; in fact, allowing for migration of individuals, the Black cap appears to be a resident species in the basin of the Mediterranean.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 168,
+   "page": "48",
+   "lines": [
+    [
+     168,
+     8
+    ],
+    [
+     168,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "48",
+     "text_layer": "In Madeira and the Azores, where it appears to be resident, a variety with much more black on the head and shoulders of the male bird is not unfrequent.",
+     "text": "In Madeira and the Azores, where it appears to be resident, a variety with much more black on the head and shoulders of the male bird is not unfrequent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 168,
+   "page": "48",
+   "lines": [
+    [
+     168,
+     10
+    ],
+    [
+     168,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "48",
+     "text_layer": "Its winter migrations have been traced to the Gambia, Abyssinia, and the Red Sea; Omsk in Siberia being its somewhat doubtful eastern limit.",
+     "text": "Its winter migrations have been traced to the Gambia, Abyssinia, and the Red Sea; Omsk in Siberia being its somewhat doubtful eastern limit.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 168,
+   "page": "48",
+   "lines": [
+    [
+     168,
+     13
+    ],
+    [
+     168,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "48",
+     "text_layer": "The small but tolerably compact nest, built of dry grasses and lined with horsehair, is generally placed a few feet from the ground among bushes; a privet hedge being rather a favourite site.",
+     "text": "The small but tolerably compact nest, built of dry grasses and lined with horsehair, is generally placed a few feet from the ground among bushes; a privet hedge being rather a favourite site.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 168,
+   "page": "48",
+   "lines": [
+    [
+     168,
+     15
+    ],
+    [
+     168,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "48",
+     "text_layer": "The 4-5 eggs, laid from May 9th onwards, are sometimes light yellowishbrown blotched with a darker shade (like those of the Garden- Warbler, though a little smaller; ) in another variety the groundcolour and the blotches are suffused with a beautiful reddish hue: measurements 73 by \"58 in.",
+     "text": "The 4–5 eggs, laid from May 9th onwards, are sometimes light yellowish-brown blotched with a darker shade (like those of the Garden-Warbler, though a little smaller;) in another variety the ground-colour and the blotches are suffused with a beautiful reddish hue: measurements ·73 by ·58 in.",
+     "differences": [
+      {
+       "text_layer": "yellowishbrown",
+       "scan": "yellowish-brown"
+      },
+      {
+       "text_layer": "Garden- Warbler",
+       "scan": "Garden-Warbler"
+      },
+      {
+       "text_layer": "smaller; )",
+       "scan": "smaller;)"
+      },
+      {
+       "text_layer": "groundcolour",
+       "scan": "ground-colour"
+      },
+      {
+       "text_layer": "73 by \"58",
+       "scan": "·73 by ·58"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 168,
+   "page": "48",
+   "lines": [
+    [
+     168,
+     20
+    ],
+    [
+     168,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "48",
+     "text_layer": "Two broods are reared in the season, and the male takes his turn at incubation, chiefly in the daytime.",
+     "text": "Two broods are reared in the season, and the male takes his turn at incubation, chiefly in the daytime.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 168,
+   "page": "48",
+   "lines": [
+    [
+     168,
+     22
+    ],
+    [
+     168,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "48",
+     "text_layer": "The food consists of insects, often taken on the wing; berries of the rowan, elder, &c.; and fruit, especially raspberries and redcurrants, for the sake of which the nest is often placed in or near orchards and gardens.",
+     "text": "The food consists of insects, often taken on the wing; berries of the rowan, elder, &c.; and fruit, especially raspberries and redcurrants, for the sake of which the nest is often placed in or near orchards and gardens.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 168,
+   "page": "48",
+   "lines": [
+    [
+     168,
+     25
+    ],
+    [
+     168,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "48",
+     "text_layer": "In the south the bird also pecks figs and oranges, and eats the berries of the pepper-tree.",
+     "text": "In the south the bird also pecks figs and oranges, and eats the berries of the pepper-tree.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 168,
+   "page": "48",
+   "lines": [
+    [
+     168,
+     27
+    ],
+    [
+     168,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "48",
+     "text_layer": "Adult male: upper part of the head jet-black; nape ash grey; back, wings and tail ash-brown; chin greyish-white; throat, breast and flanks ash grey; belly white; bill horn-brown; legs and feet lead-colour.",
+     "text": "Adult male: upper part of the head jet-black; nape ash-grey; back, wings and tail ash-brown; chin greyish-white; throat, breast and flanks ash-grey; belly white; bill horn-brown; legs and feet lead-colour.",
+     "differences": [
+      {
+       "text_layer": "nape ash grey",
+       "scan": "nape ash-grey"
+      },
+      {
+       "text_layer": "flanks ash grey",
+       "scan": "flanks ash-grey"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 168,
+   "page": "48",
+   "lines": [
+    [
+     168,
+     30
+    ],
+    [
+     168,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 168,
+     "page": "48",
+     "text_layer": "Length 575: wing to the end of the third and longest quill 275 in.",
+     "text": "Length 5·75: wing to the end of the third and longest quill 2·75 in.",
+     "differences": [
+      {
+       "text_layer": "575",
+       "scan": "5·75"
+      },
+      {
+       "text_layer": "275",
+       "scan": "2·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range1",
+     "range2",
+     "nest1",
+     "nest3",
+     "range5",
+     "range6",
+     "size1",
+     "nest4",
+     "nest5",
+     "food1",
+     "food2",
+     "size2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice2",
+   "leaf": 167,
+   "parts": [
+    [
+     "Even after a",
+     "that month."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 167,
+   "parts": [
+    [
+     "In the mild,",
+     "a resident."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 167,
+   "parts": [
+    [
+     "In Ireland it",
+     "Kilkenny, Tipperary,"
+    ],
+    {
+     "leaf": 168,
+     "p": [
+      "and Mayo; while",
+      "the south."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 168,
+   "parts": [
+    [
+     "In the Cape Verd",
+     "the Canaries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 168,
+   "parts": [
+    [
+     "It has been stated",
+     "autumn moult."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 168,
+   "parts": [
+    [
+     "In spring some,",
+     "his experience."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range1",
+  "range2",
+  "nest1",
+  "nest3",
+  "range5",
+  "range6",
+  "size1",
+  "nest4",
+  "nest5",
+  "food1",
+  "food2",
+  "size2",
+  "size3"
+ ]
+}

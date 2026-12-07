@@ -1,0 +1,647 @@
+{
+ "bird": "Cerorhinca monocerata",
+ "slug": "rhinoceros-auklet",
+ "name": "Rhinoceros Auklet",
+ "sources": {
+  "wikipedia": "Rhinoceros_auklet",
+  "wikidata": "Q903229"
+ },
+ "why": [
+  "The lead is the horn: Wikipedia’s article takes the bird’s name from it and has only breeding adults carry it, and the 1903 book describes the horn, the piece under the bill and the shedding of both, for the genus, for the bird in winter and for the young.",
+  "The book’s account is short and the article has 33 sentences, so every passage and every sentence is used. The page has no picture. Numbers are drawn where the sources have them: Wikidata’s two weights on one ruler, and the days on the egg against the days the chick is fed. Habitat was thin and stands with Range under “Where it lives”; the map is filled from one sentence of the article, because the book gives a sea and the ends of the range."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The horn on its bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This seabird takes its name from its beak, which carries an extension shaped like a horn.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "Only breeding adults have the horn, and they shed it every year, as puffins shed the elaborate sheath of their bills.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book says of the genus, which has this one species: a large upright horn stands at the base of the upper mandible, and the under mandible has an extra horny piece.",
+      "on": [
+       "horn",
+       "one"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The horn and that piece are shed, the book says; the base of the upper mandible is then covered with a soft cere.",
+      "on": [
+       "horn"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In winter, a 1903 book says, the plumage is similar and the iris is white, but the bird has no horn and no extra piece under the bill: these have been shed.",
+      "on": [
+       "winter"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A young bird’s bill, the book says, is like a grown bird’s in winter, without a horn, but hardly more than half as large. The first spring the horn grows, the extra piece develops and the plumage clears up.",
+      "on": [
+       "young",
+       "spring"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Wikipedia’s article says these birds rely heavily on bodily features when they choose a mate for life, and calls the prominent horn of breeding birds one evolutionary by-product of that.",
+      "on": [
+       "wp:Biology/p1/s1",
+       "wp:Biology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length, in a 1903 book",
+       "stat": {
+        "id": "len",
+        "number": "len"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure.",
+       "also": {
+        "label": "A 1903 book has:",
+        "stat": {
+         "id": "ext",
+         "number": "ext"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Adult male, on Wikidata",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "Adult female, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s, each marked there as an adult weight."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An auk of medium size, it has a strong, large bill that is orange/brown; the “horn” sticks out of it. A male is slightly larger than a female, with about 10% more mass.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book gives the grown birds’ colours in summer: bill orange, dusky at the base of the upper mandible; feet some yellowish colour, with blackish soles; claws black.",
+      "on": [
+       "summer"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its plumage is dark above and paler underneath. Breeding adults of both sexes have white plumes behind the bill and above each eye.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book has the summer adult dusky on all its upper parts, a clear greyish ash or bluish grey on the sides of head, neck and body and on chin, throat and fore-breast, and pure white below from the breast. The sharp plumes of its head are white, “about 1.00 long”.",
+      "on": [
+       "colors",
+       "plumes"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "title": "Food and diving",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "At sea it feeds on fish, small ones, and also takes some krill and squid.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "While breeding it feeds inshore, in the midwater.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Dives as deep as",
+       "stat": {
+        "id": "dive",
+        "fig": "57",
+        "unit": "m",
+        "as": "57 meters",
+        "on": [
+         "wp:Diet_and_feeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "What nesting birds eat varies with the place of the nest, diet studies show.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "On one island off the coast of Washington they eat anchovy and smelt; on another, near the Salish Sea, mainly sand lance.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "A single egg",
+        "on": [
+         "wp:Reproduction/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "egg"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the egg",
+        "stat": {
+         "id": "incub",
+         "fig": "30–35",
+         "unit": "days",
+         "as": "30–35 days",
+         "on": [
+          "wp:Reproduction/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Days the chick is fed",
+        "other": true,
+        "stat": {
+         "id": "fed",
+         "fig": "35–45",
+         "unit": "days",
+         "as": "35–45 days",
+         "on": [
+          "wp:Reproduction/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a burrow dug into soil, or a natural cave or cavity, 1 to 5 m deep.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It nests in colonies, and breeds in early summer: May to June.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Both parents sit on the egg. A 1903 book calls the egg colourless or nearly so, though more or less obscurely marked, and gives its size as “2.70 × 1.80”.",
+      "on": [
+       "wp:Reproduction/p1/s4",
+       "egglook"
+      ]
+     },
+     "more": {
+      "id": "chick1",
+      "say": "The 1903 book says the nestlings are covered with smoky-brown down, and resemble those of Lunda cirrata in both size and colour.",
+      "on": [
+       "nestlings"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Each night the chick is fed with a beak full of fish, the way puffins do it.",
+      "on": [
+       "wp:Reproduction/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "This night-time behaviour is thought to be an answer to gulls: to their preying and to their stealing of food.",
+      "on": [
+       "wp:Reproduction/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It flies poorly, so it prefers a nesting site on a slight slope, which helps it to take off.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "They are highly social birds, and monogamous: one mate, chosen for life.",
+      "on": [
+       "wp:Biology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Once back at the colony, in the time before laying, the two mates forage in step with each other.",
+      "on": [
+       "wp:Reproduction/p2/s2",
+       "wp:Reproduction/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": []
+   },
+   "which": {
+    "id": "which",
+    "say": "California, Alaska and Sakhalin are filled whole, though the sentence names the Channel Islands, the Aleutian Islands and Sakhalin Island. What the 1903 book names is not drawn.",
+    "on": [
+     "wp:Distribution/p1/s1",
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-CA",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "California (the Channel Islands)"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "the Aleutian Islands in Alaska"
+     }
+    },
+    {
+     "area": [
+      "su-JPK",
+      "su-JPH"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Hokkaidō and Honshū"
+     }
+    },
+    {
+     "area": "RU-SAK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Sakhalin Island"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled only for one sentence of Wikipedia’s, each land whole. In North America it fills the two ends of the stretch that the first line below gives, California and Alaska; no land between them is named, so none is drawn. The Korean Peninsula is not drawn, and of Japan only Hokkaidō and Honshū are. The 1903 book’s words name a sea and the ends of a range; none of them is drawn.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In Asia it breeds on Sakhalin Island, on the Korean Peninsula, and in Japan on Honshū and Hokkaidō. In North America it breeds from the Aleutian Islands of Alaska to the Channel Islands of California.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book gives it both coasts and the islands of the North Pacific, to Lower California and Japan. It calls the bird “not specially Arctic”, and says it has bred as far south as the Farallone Islands.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It spends the winter on waters both near the shore and far out, and shows some migration.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "From October to April a large number migrate over the pelagic waters of California, most of them from colonies that breed north of California. Auks living off the California coast stay in their areas.",
+      "on": [
+       "wp:Distribution/p1/s3",
+       "wp:Distribution/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article gives it a wide range across the North Pacific.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Under ultraviolet light its bill is fluorescent, and the horn most of all.",
+      "on": [
+       "wp:Biology/p1/s3",
+       "wp:Biology/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "This is likely to serve signalling for breeding; several bird species can detect cues in UV light. No difference between the sexes has been shown, but the amount does vary from one auk to another.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Biology/p1/s4",
+       "wp:Biology/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The two mates of a pair migrate separately outside the breeding season, though over similar areas.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A dive after prey can last up to 148 seconds.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The puffins are its close relatives, which is why “rhinoceros puffin” has been put forward as a common name for it.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Other names for it: unicorn puffin, horn-billed puffin and rhino auklet.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus, Cerorhinca, has no other living species.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book names the genus Ceratorhina and gives it one species; it calls the size large for its subfamily.",
+      "on": [
+       "one",
+       "H:g"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book calls the species the Unicorn Auklet or Horn-bill Auklet, and gives the English name “Rhinoceros Auklet” to the genus.",
+      "on": [
+       "H:s",
+       "H:g"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "It explains “monocerata” from Greek: monos, only or single, and keras, horn.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Anatomists call the horn-like extension the rhamphotheca.",
+   "on": [
+    "wp:lead/p2/s2"
+   ],
+   "why": "a hard word that tells a child nothing more about the horn"
+  },
+  {
+   "say": "The chick is semiprecocial.",
+   "on": [
+    "wp:Reproduction/p1/s5"
+   ],
+   "why": "a hard word, and the article does not explain it"
+  },
+  {
+   "say": "The 1903 book’s egg is marked as in Lunda and Fratercula.",
+   "on": [
+    "egglook"
+   ],
+   "why": "two names of genera that the page cannot explain from its sources; the nestlings’ line keeps one such name already"
+  },
+  {
+   "say": "The 1903 book: the tarsi are blackish behind, and the culmen is dusky.",
+   "on": [
+    "summer"
+   ],
+   "why": "two hard words; the line on the summer colours keeps the bill, the feet and the claws"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The genus: the book’s passages on the horn and on the size stand under the heading of its genus Ceratorhina, to which it gives the English name “Rhinoceros Auklet”; the species is its “Unicorn Auklet” or “Horn-bill Auklet”. The page tells what a genus passage says as said of the genus (which the book gives one species), and Its names says whose name is whose. Wikipedia’s genus is Cerorhinca.",
+  "The wingspan: Wikidata has 0.615 metre, the 1903 book an extent of 26.00 inches (66.0 cm), the game card 62. Wikidata’s stands on the face as the newer source with a unit, the book’s right under it; the card’s is not shown. The work Wikidata cites is, by its title, a paper on the flight muscles of the Atlantic puffin; it was not read.",
+  "The length is the 1903 book’s alone (adults in summer); no sentence of the article gives one.",
+  "The weights are Wikidata’s (510 gram male, 456 gram female, both marked adult weight). The article gives no weight, only that males have about 10% more mass; the two figures of Wikidata differ by a little more than that. Both are shown as what they are.",
+  "Two measures of the book stand without a unit in their passages: the plumes “about 1.00 long” and the egg’s size “2.70 × 1.80”. The book’s other measures are inches, but the passages do not say so; the page shows these two in the book’s own figures, in quotation marks, and turns nothing into metric.",
+  "The nest: the article’s sentence can be read to give the depth (1 to 5 m) of the caves and cavities alone, or of the burrows too. The page keeps the sentence’s order and does not choose.",
+  "The mate: the article’s sentence on choosing a mate speaks of features of “the other species”, where one would expect the other bird; who is meant is unclear. The lead says only that the birds rely on bodily features, and names the article as the one that says so.",
+  "The gulls: the article’s sentence does not say on whom the gulls prey, nor in plain words which behaviour by night it means; a second reader would not take it for the feeding of the chick (round 601). The line keeps to the sentence’s own terms and stands under the line on the nightly feeding, which is the sentence before it in the article.",
+  "Conservation has the status and one line (the wide range). The article says nothing of numbers, of people or of a status. No note of a search for threats is written: the gulls’ preying, told under Behaviour, is one.",
+  "The status: no sentence of the article speaks of a status (its box alone names one, the same as Wikidata’s); status_read is empty.",
+  "Food pictures: none. The build has no picture of a fish or a squid, and a shrimp under “krill” alone would set a small part of the food over the main one. The foods are said in lines.",
+  "The dive: the depth stands as a figure whose name carries the sentence’s “as deep as”; the time (148 seconds) is a fun fact in a line, because the build has no unit for seconds.",
+  "The map, the book: its one sentence of range names a sea with its coasts and islands, two lands after “to” (Lower California, which is today’s Baja California, and Japan) and a group of islands after “as far S. as”. All three are read as limits or as names no area has; the book fills nothing, and the map’s fixed words therefore speak of sentences alone.",
+  "The map, the sentences: one sentence of the article fills four places. California (“breeds”, a part: the Channel Islands), Alaska (“breeds”, a part: the Aleutian Islands), Hokkaido and Honshu (“breeds”, named) and Sakhalin (“breeds”, named: the island; the area of the set is the state of that name). California and Alaska are also the two ends of the American stretch, and on the map they stand apart: they are filled by the clause of the part, because the sentence names a part of each as a breeding place, and the line under the map says that only the two ends are drawn. Not filled: the Korean Peninsula (the set has two areas for it, and the sentence’s words do not carry both), Japan whole (its two named islands are filled), any land between California and Alaska (none is named as a place of its own), and Washington, off whose coast the article has two islands where the diet was studied: a second reader took the name for one given in passing (round 601), and the fill was taken out.",
+  "Hokkaidō and Honshū are written as the article writes them; the map’s set writes Hokkaido and Honshu.",
+  "Lunda cirrata, in the line on the nestlings, is the book’s name of another bird; the page gives the name as the book has it and does not say which bird it is, since no source in hand does."
+ ],
+ "status_read": []
+}

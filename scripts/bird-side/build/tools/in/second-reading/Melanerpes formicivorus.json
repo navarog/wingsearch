@@ -1,0 +1,234 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "kg-1": {
+   "same": null,
+   "note": "All Latin letters, punctuation and Greek letters agree (MELANER′PES. (Gr. μελας, melas, black ; ερπης, herpes, a creeper.) TRICOLOR WOODPECKERS.). Two Greek diacritics are too small to decide: (1) the acute on the ε of 'μέλας' is not clearly visible in the picture (may be faint or absent); (2) on 'ἕρπης' a breathing-plus-accent mark stands over the ε but rough vs smooth breathing cannot be told apart at this size. The stress mark in MELANER′PES is a prime-like accent in print; words use a straight apostrophe in the same place.",
+   "then": "the accents of the two Greek words are too small in the scan for the second reading; they are the first reading's and are listed among the differences",
+   "words": "MELANER'PES. (Gr. μέλας, melas, black; ἕρπης, herpes, a creeper.) Tricolor Woodpeckers."
+  },
+  "ks-1": {
+   "same": true,
+   "note": "stress mark in print is a prime-like accent (formici′vorus); words use a straight apostrophe in the same place",
+   "words": "M. formici'vorus. (Lat. formica, an ant; voro, I devour. Fig. 409.) Ant-eating Woodpecker. Arizona Acorn Woodpecker."
+  },
+  "kf-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Baird's Woodpecker.",
+     "picture_has": "BAIRD’S WOODPECKER.",
+     "class": "quotes"
+    }
+   ],
+   "note": "only difference is straight vs typographic (curly) apostrophe; all letters and punctuation otherwise agree",
+   "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Read at 250% and the name at 700%. Print: \"M. f. bairdi. (To S. F. BAIRD.) BAIRD’S WOODPECKER. CALIFORNIAN ACORN WOOD-/PECKER.\" No stress mark is printed in bairdi, and words have none. BAIRD in the bracket is in small capitals (size of capitals only). A speck above the R of PECKER is a blemish, not a mark.",
+    "words": "M. f. bairdi. (To S. F. Baird.) Baird’s Woodpecker. Californian Acorn Woodpecker."
+   },
+   "words": "M. f. bairdi. (To S. F. Baird.) Baird's Woodpecker. Californian Acorn Woodpecker."
+  },
+  "c-1": {
+   "same": true,
+   "words": "THE CALIFORNIAN WOODPECKER."
+  },
+  "b-1": {
+   "same": true,
+   "words": "CALIFORNIA WOODPECKER. (Melanerpes formicivorus bairdi.)"
+  },
+  "bp-1": {
+   "same": true,
+   "words": "Bull. 37, Biological Survey, U. S. Dept. of Agriculture. Plate IV"
+  },
+  "rg-1": {
+   "same": true,
+   "words": "Genus BALANOSPHYRA Ridgway."
+  },
+  "rb-1": {
+   "same": true,
+   "words": "BALANOSPHYRA FORMICIVORA BAIRDI (Ridgway). CALIFORNIA WOODPECKER."
+  },
+  "rp-1": {
+   "same": true,
+   "words": "U. S. NATIONAL MUSEUM BULLETIN NO. 50, PART 6, PL. III"
+  },
+  "c_noisy-1": {
+   "same": true,
+   "words": "This is the noisiest and most abundant of the woodpeckers of California."
+  },
+  "c_holes-1": {
+   "same": true,
+   "words": "In the fall season this species is busily engaged in digging small holes in the bark of the pines and oaks, to receive acorns, one of which is placed in each hole, and is so tightly fitted or driven in, that it is with difficulty extracted."
+  },
+  "c_nails-1": {
+   "same": true,
+   "words": "Thus the bark of a large pine, forty or fifty feet high, will present the appearance of being closely studded with brass nails, the heads only being visible."
+  },
+  "c_stored-1": {
+   "same": true,
+   "words": "These acorns are thus stored in large quantities, and serve not only the woodpecker during the winter season, but are trespassed on by the jays, mice and squirrels."
+  },
+  "c_nest-1": {
+   "same": true,
+   "words": "The nest of this bird is dug out in the body of a tree, and is from six inches to two feet in depth."
+  },
+  "c_eggs-1": {
+   "same": true,
+   "words": "The eggs, four or five in number, are pure white."
+  },
+  "b_dist-1": {
+   "same": true,
+   "words": "The California woodpecker (Pl. IV) is distributed throughout most of the oak-covered mountain and foothill region of California, northern Lower California, and southern Oregon."
+  },
+  "b_oaks-1": {
+   "same": null,
+   "note": "the picture is cut off at the left edge: the second line begins 'er large oaks', so the letters 'ev' of 'wher-/ever' (word divided at the line end) are outside the picture and could not be checked. Everything visible agrees with the words: 'It lives generally wher-' / '[..]er large oaks are abundant, and from these it gets much of its living.'",
+   "then": "the cut-out given to the second reading missed two letters at its left edge; the first reading stands",
+   "words": "It lives generally wherever large oaks are abundant, and from these it gets much of its living."
+  },
+  "b_jays-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "robbing the woodpecker's larder",
+     "picture_has": "robbing the woodpecker’s larder",
+     "class": "quotes"
+    }
+   ],
+   "note": "only difference is straight vs typographic (curly) apostrophe; all letters and punctuation otherwise agree",
+   "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Read at 300%. Words begin in the middle of line 1 (\"But the woodpecker\") and end in the middle of line 5 (\"quarrels.\"). back-/ward is divided at the line end and joined in words; curly apostrophe in woodpecker’s.",
+    "words": "But the woodpecker does not get the benefit of all the acorns it lays up, for the jays have learned where they can easily obtain food in winter, and are not backward about robbing the woodpecker’s larder, thus causing endless quarrels."
+   },
+   "words": "But the woodpecker does not get the benefit of all the acorns it lays up, for the jays have learned where they can easily obtain food in winter, and are not backward about robbing the woodpecker's larder, thus causing endless quarrels."
+  },
+  "b_larvae-1": {
+   "same": true,
+   "words": "No wood-boring larvæ were found. This seems to indicate that this bird uses its wood-pecking powers, not to find insects, but only to make places for storing food."
+  },
+  "b_name-1": {
+   "same": true,
+   "words": "The specific name of this bird, formicivorus, is not well chosen, for it eats fewer ants than most other species of woodpeckers."
+  },
+  "b_84-1": {
+   "same": true,
+   "words": "For the laboratory investigation of the food of the California woodpecker 84 stomachs were available."
+  },
+  "b_animal-1": {
+   "same": true,
+   "words": "The food was found to consist of 22.59 per cent of animal matter to 77.41 per cent of vegetable."
+  },
+  "b_veg-1": {
+   "same": true,
+   "words": "The food was found to consist of 22.59 per cent of animal matter to 77.41 per cent of vegetable."
+  },
+  "b_ants-1": {
+   "same": true,
+   "words": "Ants amount to 8.09 per cent of the food."
+  },
+  "b_fruit-1": {
+   "same": true,
+   "words": "Fruit amounts to a little less than 23 per cent"
+  },
+  "b_acorns-1": {
+   "same": true,
+   "words": "The principal item of the food of the California woodpecker is acorns. This amounts to 53.30 per cent of the food of the year"
+  },
+  "b_cap-1": {
+   "same": true,
+   "words": "California Woodpecker."
+  },
+  "k_crown-1": {
+   "same": true,
+   "words": "forehead squarely white, continuous with a stripe down in front of eyes and thence broadly encircling throat, there becoming yellowish"
+  },
+  "k_eyes-1": {
+   "same": true,
+   "note": "the mark after 'bluish' at the line end is slightly heavy/blotted but reads as a comma",
+   "words": "Bill black; eyes white, often rosy, creamy, yellowish, milky, bluish, or brown."
+  },
+  "k_ext-1": {
+   "same": true,
+   "words": "Length (average of ♂ ♀) 9.50; extent 18.00"
+  },
+  "k_ariz-1": {
+   "same": true,
+   "words": "My measurements of many Arizona specimens in the flesh show no adult under 8.80 long × 17.00 in extent, ranging thence up to ♂ 9.90 × 18.70, with no constant difference between the sexes"
+  },
+  "k_range-1": {
+   "same": true,
+   "words": "Southwestern U. S., from W. Texas through New Mexico and Arizona, to contiguous parts of California E. of the Sierras Nevadas, and S. into Mexico, common resident."
+  },
+  "k_pines-1": {
+   "same": true,
+   "words": "This is not particularly a bird of oak woods; I found it abundant in the pineries about Fort Whipple, where it breeds."
+  },
+  "k_dist-1": {
+   "same": true,
+   "words": "This means that all the U. S. birds combined were wrongly separated from the typical Mexican bird; whereas the distinction is to be made between the latter and the California Coast bird, as follows:"
+  },
+  "k_fext-1": {
+   "same": true,
+   "words": "Length averaging over 9.50 and extent over 18.00"
+  },
+  "k_frange-1": {
+   "same": true,
+   "words": "Pacific Coast region, abundant in California and N. to 44° in Oregon, mostly confined to areas W. of Sierras Nevadas and Cascade Range, but occasionally E. of latter in Oregon; N. Lower Cal."
+  },
+  "k_acorns-1": {
+   "same": true,
+   "note": "the full stop after 'curious manner' is faint in the print but present",
+   "words": "Particularly a bird of the oak belt; acorns are its principal food, and it is noted for the habit of sticking them in little holes that it digs for the purpose, till whole branches are often studded in this curious manner."
+  },
+  "k_fnest-1": {
+   "same": true,
+   "words": "It nests preferably in oaks but also in other trees; eggs 4, 5 or more"
+  },
+  "k_manners-1": {
+   "same": true,
+   "words": "The general manners and bearing of all the forms of this species are most like those of our common Red-headed Woodpecker."
+  },
+  "k_cap-1": {
+   "same": true,
+   "words": "Fig. 409. — Californian Woodpecker, nat. size."
+  },
+  "k_cap-2": {
+   "same": true,
+   "words": "(Ad. nat. del."
+  },
+  "k_cap-3": {
+   "same": true,
+   "words": "E. C. (Bill at a minimum.)"
+  },
+  "r_range-1": {
+   "same": true,
+   "words": "Pacific coast and southwestern border of United States to Colombia."
+  },
+  "r_similar-1": {
+   "same": true,
+   "words": "Similar to B. f. aculeata, but decidedly larger, uniform black of chest still more extended, and lower throat more strongly yellow."
+  },
+  "r_frange-1": {
+   "same": true,
+   "words": "Pacific coast district of United States, from northern Lower California"
+  },
+  "r_frange-2": {
+   "same": true,
+   "note": "'south-central' stands across a line end in print ('south-' / 'central'); words keep the hyphen, which cannot be told from a line-end hyphen",
+   "words": "to northwestern Oregon; straggler to south-central Oregon (Fort Klamath)."
+  },
+  "r_cap-1": {
+   "same": true,
+   "words": "1. BALANOSPHYRA formicivora."
+  },
+  "k_len-1": {
+   "same": true,
+   "note": "Print has a small space before the closing bracket ('♀ )'); not counted. Male sign is the old upright-arrow form.",
+   "words": "Length (average of ♂ ♀) 9.50"
+  }
+ }
+}

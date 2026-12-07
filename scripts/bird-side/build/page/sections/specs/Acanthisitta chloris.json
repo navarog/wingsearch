@@ -1,0 +1,740 @@
+{
+ "bird": "Acanthisitta chloris",
+ "slug": "rifleman",
+ "name": "Rifleman",
+ "sources": {
+  "wikipedia": "Rifleman_(bird)",
+  "wikidata": "Q646366"
+ },
+ "why": [
+  "The lead is how small the bird is: Wikipedia has it as the smallest of the birds found only in New Zealand, the 1873 book as the smallest of the country’s birds. The page has no picture (the packet names no figure of the book), so the lead opens with a ruler: the length of today against the book’s 3 inches, and under it the book’s measures in its own words.",
+  "Where the sources give numbers they are drawn: male against female on a ruler of weight, and the two shares of the male’s feeding of his mate on a ruler that ends at 100. The 1873 book stands in every part but Food’s line of today and the status: its nests, its eggs, its climbing bird, its trick with a leaf. The map is the book’s two islands."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The smallest bird found only in New Zealand",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Of all the birds that live only in New Zealand, the Rifleman is the smallest.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "An 1873 book calls it the smallest of New Zealand’s birds.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown bird’s length",
+        "stat": {
+         "id": "len",
+         "fig": "7–9",
+         "unit": "cm",
+         "as": "around 7 to 9 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A male’s total length in an 1873 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "meas-a",
+      "say": "An 1873 book gives its measures in inches:",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "meas",
+      "quote": "size2",
+      "from": "Total length 3 inches; extent of wings 5·25",
+      "to": "extent of wings 5·25"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight, typically",
+        "stat": {
+         "id": "wm",
+         "fig": "6",
+         "unit": "g",
+         "as": "around 6 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A female’s weight, typically about",
+        "other": true,
+        "stat": {
+         "id": "wf",
+         "fig": "7",
+         "unit": "g",
+         "as": "7 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Typically the female is the heavier."
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "The female’s bill is longer than the male’s too, and so is her hind claw.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is bright green on top, and his rump is a yellowish green. A yellow band crosses the wings, which are black, white and green; the black tail ends in a whitish tip.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The female is a more sombre, brownish bird; flecks of ochre mark her back and head.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female both have white eyebrow stripes, short round wings and a very short tail. The long, thin bill is brownish and turns up slightly, for pushing into cracks.",
+      "on": [
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1873 book: the tail is extremely short and hardly to be seen while the bird is moving.",
+      "on": [
+       "tail1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its true home is forest where the trees stand thinly.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab3",
+      "say": "An 1873 book met with it generally on the sides and tops of wooded ranges, seldom or never in the low gullies.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "North Island riflemen live mainly in tawa forest of the lowlands. South Island riflemen are found in beech forest high up, or in lowlands forested with podocarp.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "terr",
+      "say": "A pair, male and female, defends a territory, and the bird goes over the same ground, or much the same, every day.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "maggots"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is an 1873 book’s word; “maggots” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an insect-eater: it hunts for small insects and maggots over the trunks of trees and in the leaf litter of the forest floor.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In every stomach that the writer of an 1873 book opened there were remains of many tiny insects, sometimes mixed with finely ground plant matter.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, on average",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "two to five eggs",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest6",
+         "from": "from three to five",
+         "to": "from three to five"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "19–21",
+        "unit": "days",
+        "as": "19–21 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the chicks fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "21–27",
+        "unit": "days",
+        "as": "21–27 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female build the nest together. It is a dome or an egg shape, finely woven of down feathers, grass blades and other light things.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The bird gets in by a little tunnel at the side, which is often so tight that it has to struggle through.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Places for the nest: a hole in a tree trunk, a branch, even a hollow in the ground.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "An 1873 book tells of one nest built in a roll of bark that hung in a thicket of climbing convolvulus, and of another in a small hole in the trunk of a black birch.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1873 book says the eggs are very fragile, almost round like a ball, and perfectly white.",
+      "on": [
+       "nest6"
+      ]
+     },
+     "more": {
+      "id": "broods",
+      "say": "Two broods in a year are common. An 1873 book inferred from its facts that the bird has two broods in the season.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "climb1",
+      "say": "It looks for food much as a treecreeper does. Starting at the bottom of a tree, it works its way up and round the trunk in a spiral. Done with one tree, it glides off to a tree close by and starts again from the foot.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "climb1b",
+      "say": "An 1873 book: it is generally seen running up the trunks of the larger trees, often in a spiral, prying into every chink and crevice.",
+      "on": [
+       "climb1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Share of the food he collects that goes to her",
+        "stat": {
+         "id": "court1",
+         "fig": "42",
+         "unit": "%",
+         "as": "up to 42%",
+         "on": [
+          "wp:Breeding/p2/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Share of her food that comes from him, around laying",
+        "other": true,
+        "stat": {
+         "id": "court2",
+         "fig": "35",
+         "unit": "%",
+         "as": "35%",
+         "on": [
+          "wp:Breeding/p2/s1"
+         ]
+        }
+       }
+      ],
+      "note": "A male that feeds his mate: this is called courtship feeding, and it plays an important part when riflemen breed."
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It has several calls, all simple and high-pitched. The one it uses most is a squeaky “zipt”, said over and over.",
+      "on": [
+       "wp:Vocalisations/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "Part of its calling lies in the ultrasonic range. Nobody knows what that is good for, or even whether riflemen can hear such sounds.",
+      "on": [
+       "wp:Vocalisations/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "It flies fast, and its beating wings make a humming sound of their own, like a hummingbird’s.",
+      "on": [
+       "wp:Description/p1/s12"
+      ]
+     },
+     "more": {
+      "id": "fly1b",
+      "say": "An 1873 book found it lively and always on the move, with a low, feeble cheep and wings that quivered all the time. It thought the bird’s flight very feeble: its wings served only for short passages from one tree to another.",
+      "on": [
+       "voice1",
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZ-region-north-island",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "the middle and southern portions of the North Island",
+       "to": "the middle and southern portions of the North Island"
+      }
+     },
+     {
+      "area": "NZ-region-south-island",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "throughout the whole extent of the South Island",
+       "to": "throughout the whole extent of the South Island"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "The North Island is filled whole, though the book names only its middle and southern portions. The South Island is filled whole too: the book has the bird throughout its whole extent.",
+    "on": [
+     "range3"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873: the North Island and the South Island, each whole. A line below says the bird occurs only rarely north of Te Aroha; the map does not show that.",
+    "of": [
+     "map1",
+     "map2",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in New Zealand and nowhere else.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "On New Zealand’s two main islands it is the most widespread bird of its family, yet north of Te Aroha it turns up only rarely.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1873 book found it very generally over the middle and south of the North Island, wherever the place suited it, and through the whole of the South Island.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Once it was a common bird all over New Zealand. Then land development broke the forests into pieces: there is less habitat now, and the populations are more cut off from each other.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Being able to fly only a short way, it is unlikely to cross open ground.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It readily nests in nest boxes, and in a box more of its chicks fledge successfully.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "An 1873 book called it comparatively common, yet said that very little was known then of its natural history.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1873 book says the bird is so excitable that it may be lured into an open hand: twirl a leaf fast, so that it looks like a fluttering bird, and copy its simple call.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Young riflemen from earlier broods may help their parents to feed the chicks.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "New Zealand’s $2 note carried its picture on the back from 1967 to 1991, when that note was phased out.",
+      "on": [
+       "wp:Cultural_references/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Māori it is called titipounamu or tītitipounamu.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It got its name from a regiment of colonial New Zealand: people saw a likeness between its plumage and the army uniform of a rifleman.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Anders Sparrman described it in 1787, from a bird collected at Queen Charlotte Sound, South Island. At first he put it in Sitta, the genus of the nuthatches.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "In 1842 Frédéric de Lafresnaye gave it a genus of its own, Acanthisitta.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It looks like a wren, yet it is related neither to the true wrens nor to Australia’s fairy-wrens. Its own family, the New Zealand wrens, has only two species left alive, and this is one.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "An 1873 book heads its account Acanthisitta chloris and, in brackets, Rifleman.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The difference between male and female may have to do with the two feeding in different places when the chicks need much food.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a guess about causes, hard for a child of ten; the page stands at 60 statements"
+  },
+  {
+   "say": "The chicks need their parents no longer once four to six weeks have passed.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "Nesting has its four tiles; the sentence does not say from which day the weeks are counted"
+  },
+  {
+   "say": "Acanthisitta joins two older genus names, Acanthiza of the thornbills and Sitta.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a name made of two names that a child of ten does not know"
+  },
+  {
+   "say": "The birds of the two islands are two subspecies, A. c. granti in the north and A. c. chloris in the south.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "needs “subspecies” explained; the Habitat line tells the two islands’ birds apart without the word"
+  },
+  {
+   "say": "Underneath it is white from throat to belly, at times with a wash of yellow; the flanks are yellowish.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the look has two lines with four statements already; the article does not say plainly whether this is the male alone"
+  },
+  {
+   "say": "Other birds of New Zealand that are like it live near rocky outcrops.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "said of other species, not of this bird"
+  },
+  {
+   "say": "An 1873 book’s other measures: the folded wing 1·5, the tail ·25, the bill along its ridge ·4.",
+   "on": [
+    "size2"
+   ],
+   "why": "a row of small figures in inches; the lead quotes the length and the spread of the wings and stops there"
+  },
+  {
+   "say": "An 1873 book: it moves about so fast that a collector finds it rather hard to get a shot.",
+   "on": [
+    "climb1"
+   ],
+   "why": "about the collector more than about the bird; the line on its climbing keeps the rest of the passage"
+  },
+  {
+   "say": "The game card prints a wingspan of 15 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "a page shows only the nest of the card, named as the card’s"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "“Smallest”: Wikipedia says the smallest of New Zealand’s endemic birds, the 1873 book the smallest of New Zealand’s birds. The big line keeps Wikipedia’s narrower claim, and the small line under it gives the book’s. The title first followed the book’s wider words; a second reader doubted it in round 601, and it now says what the big line says.",
+  "The length: Wikipedia has about 7 to 9 cm for a grown bird; the 1873 book’s 3 inches are 7.6 cm and lie inside that span. Both stand on one ruler. The proved data names the book’s figure as a male’s. At first the number’s own words did not say so and the row was named for the book alone; since the fix round the number is picked with the book’s “Male.” before it and the row is named a male’s.",
+  "The weight: the article’s sentence sets its two hedges before the male’s figure only. The generator takes none for the female’s 7 g, so both hedges stand in the name of her row.",
+  "The wingspan: Wikipedia’s article and Wikidata give none. The 1873 book’s “extent of wings 5·25” (inches; about 13.3 cm) stands in the lead in the book’s own words, since it is no figure of the proved data. The card prints 15 cm, which a page does not show. No note of “not found” is written: a source in hand has the thing.",
+  "The clutch: Wikipedia has two to five as the average clutch size (the name over the figure keeps “on average”), the 1873 book three to five. Both are shown.",
+  "Flight: the article has the bird fly quickly with a humming wingbeat and, in another place, fly only short distances; the 1873 book calls its powers of flight very feeble. Each is shown as its source’s, side by side under Behaviour and under Conservation.",
+  "Voice: the article’s calls are high-pitched, the commonest a squeaky “zipt”; the 1873 book hears a low feeble cheep. Both are shown.",
+  "Habitat: the article puts the North Island’s birds mainly in lowland forest; the 1873 book met the bird on the sides and tops of wooded ranges and seldom or never in low gullies. Both are shown, the book’s as an old book’s.",
+  "The map is the book’s alone: the North Island and the South Island, both “Lives”. The North Island is filled whole by the rule of names, though the book names its middle and south; the article’s sentence that the bird is rare north of Te Aroha agrees with the book and is told in a line, and the line under the map says the map does not show it. No place is added from a sentence: the country as a whole, named in the article’s opening, would paint over both of the book’s fills and take in the Chatham and outlying islands; the two islands are the book’s already; Queen Charlotte Sound is where the first bird was collected, and no area of the set.",
+  "The status: Wikidata’s Least Concern, of the Red List’s edition 2021.3. The generator found no sentence of the article that speaks of a status, and I found none either; status_read is empty.",
+  "Not used from Wikidata: a mass of 1.34 gram marked “birth weight” (the item does not say what that means for a bird; the adult weights are Wikipedia’s); “endemic to New Zealand”, which names no source (the line rests on the article’s opening sentence); the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Food pictures: the maggot under “maggots” is a new pair of picture and word and waits for the reader of pictures; the beetle under “insects” was read before as a stand-in.",
+  "“Ultrasonic” is kept as the article’s word: the sources in hand do not explain it, and an explanation of my own would have no ground.",
+  "The names: the 1873 book’s heading has the same scientific name and the same English name as the card. The article’s Māori names are given as it writes them.",
+  "The lead: smallness is taken as what the bird is known for; the spiral climb up tree trunks, which both sources tell, stands under Behaviour.",
+  "Length: 60 statements and about 1,280 words on the face, above the guide’s aim; the map with its legend and two lines, three rulers and their names take a good part of them. The cuts made for length are among the candidates.",
+  "Fix round (7 Dec 2026): the book’s length is a male’s (the passage says so); the row’s label now says it."
+ ],
+ "status_read": []
+}

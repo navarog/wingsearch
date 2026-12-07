@@ -1,0 +1,84 @@
+{
+ "bird": "Erithacus rubecula",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "it breeds throughout Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "breeds",
+   "words": "the Canaries, Madeira and the Azores",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "breeds",
+   "words": "the Canaries, Madeira and the Azores",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PAZ",
+   "kind": "breeds",
+   "words": "the Canaries, Madeira and the Azores",
+   "fact": "map3"
+  },
+  {
+   "area": "GBR",
+   "kind": "all-year",
+   "words": "Generally distributed throughout the British Islands",
+   "fact": "map2",
+   "why": "“it is also a resident species”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "DZA",
+   "kind": "lives",
+   "words": "Algeria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in some of the Hebrides",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "sparingly in the Orkneys",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd6"
+  },
+  {
+   "words": "only a migrant in the Shetlands",
+   "why": "the book says it is only a migrant there, and no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "down to the South of Spain",
+   "why": "a limit (“down to”): the book says how far south in Europe it breeds",
+   "fact": "nd3"
+  },
+  {
+   "words": "North-western Africa",
+   "why": "a part of a continent, told by a direction; no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "eastward, across Russia—where it is not abundant—to the Ural Mountains",
+   "why": "a direction and a limit (“eastward … to”), and the limit is a range of mountains",
+   "fact": "nd5"
+  }
+ ],
+ "not_here": [
+  {
+   "area": "ISL",
+   "words": "Iceland",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ]
+}

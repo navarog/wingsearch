@@ -1,0 +1,26 @@
+{
+ "bird": "Apteryx mantelli",
+ "files": {
+  "sections/wikipedia/North_Island_brown_kiwi.html": {
+   "url": "https://en.wikipedia.org/wiki/North_Island_brown_kiwi",
+   "fetched": "2026-12-06T17:02:42Z",
+   "bytes": 369022,
+   "sha256": "98c2cf67ec79d0639c45a5408e207a9b82905283442bbd6e16296c6b558c7e52",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q734829.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q734829.json",
+   "fetched": "2026-12-05T03:04:26Z",
+   "bytes": 128491,
+   "sha256": "97b2e8c8fbba92054462f5b45d65e83bfee7649a840fcaf64c64e1526b6225a7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q734829.html": {
+   "url": "https://www.wikidata.org/wiki/Q734829",
+   "fetched": "2026-12-06T17:02:57Z",
+   "bytes": 465867,
+   "sha256": "ff4ee76829069c657e8e8807171289d83b297924845210fde1450baf8fab4f29",
+   "licence": "CC0 1.0"
+  }
+ }
+}

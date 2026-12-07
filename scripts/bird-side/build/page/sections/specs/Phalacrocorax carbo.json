@@ -1,0 +1,900 @@
+{
+ "bird": "Phalacrocorax carbo",
+ "slug": "great-cormorant",
+ "name": "Great Cormorant",
+ "sources": {
+  "wikipedia": "Great_cormorant",
+  "wikidata": "Q25440"
+ },
+ "why": [
+  "The lead is the fishing: the article has the bird living on fish that it dives for, and both the article and the 1899 book have people who fish with trained cormorants. How deep a dive goes is the lead’s one figure.",
+  "The article gives many weights, so they stand on one ruler: the lightest and the heaviest reported, and males beside females in two places. The build holds no picture of a fish, so Food has lines and no pictures. Behaviour had a voice and a sense of hearing to tell and is titled for them. The map is the 1899 book’s, with Australia and New Zealand added for a sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf589",
+  "alt": "An old black-and-white engraving of two large birds on a rock, with a rough sea behind them. The nearer one stands upright and is seen from the side: it is dark, with scale-like marks on its wing, a long bill hooked at the tip, a white patch on its cheek and throat, another on its thigh, and webbed feet; the bird behind it is paler and faces the other way.",
+  "credit": "From Saunders, 1899, p. 361, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The fishing bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird lives on fish, and it dives to catch them.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How deep it dives",
+       "stat": {
+        "id": "depth",
+        "fig": "9.5",
+        "unit": "m",
+        "as": "up to a maximum of 9.5 metres",
+        "on": [
+         "wp:Food_and_feeding/p2/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It dives by pushing itself along with its feet, and it catches prey with its beak. A dive lasts between 1 and 3 minutes.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1",
+       "wp:Food_and_feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "People fish with cormorants in China, in Japan and in other parts of the world.",
+      "on": [
+       "wp:Relationships_with_humans/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "An 1899 book on the birds of Britain says that fishing with trained cormorants had been a sport in that country since the time of the Stuart sovereigns, and a business in China and Japan from time immemorial.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "70–102",
+        "unit": "cm",
+        "as": "70 to 102 cm",
+        "on": [
+         "wp:Description/p1/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "121–160",
+        "unit": "cm",
+        "as": "121 to 160 cm",
+        "on": [
+         "wp:Description/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Lightest weight reported",
+        "stat": {
+         "id": "wlow",
+         "fig": "1.5",
+         "unit": "kg",
+         "as": "1.5 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Heaviest weight reported",
+        "stat": {
+         "id": "whigh",
+         "fig": "5.3",
+         "unit": "kg",
+         "as": "5.3 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Males in Germany, average",
+        "stat": {
+         "id": "wdem",
+         "fig": "2.28",
+         "unit": "kg",
+         "as": "2.28 kg",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Females in Germany, average",
+        "other": true,
+        "stat": {
+         "id": "wdef",
+         "fig": "1.94",
+         "unit": "kg",
+         "as": "1.94 kg",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Males on Prince Edward Island, average",
+        "stat": {
+         "id": "wpem",
+         "fig": "3.68",
+         "unit": "kg",
+         "as": "3.68 kg",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Females on Prince Edward Island, average",
+        "other": true,
+        "stat": {
+         "id": "wpef",
+         "fig": "2.94",
+         "unit": "kg",
+         "as": "2.94 kg",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "Germany’s averages are the lightest cited, and those of Canada’s Prince Edward Island the heaviest. In both places the males averaged more than the females."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are mostly black. They shine purple on the body, and bronze to greenish on the tail and wings.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Adult birds wear white patches on head, upper neck and thighs in the breeding season. In winter those white feathers are shed.",
+      "on": [
+       "wp:Description/p2/s6",
+       "wp:Description/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its feeding places are rivers and lakes of fresh water, estuaries, and the sea close to the shore.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its colonies stand close to rivers, wetlands, or sheltered water just off the shore.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "At the Chausey Islands the fish they eat are mainly wrasses; flathead, common soles and sand smelt are taken too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In summer it eats every fish of a fitting size that it is able to catch. In winter it clearly picks out larger fish, mostly ones shaped like a torpedo.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "The colder the air and the water, the heavier the average fish it takes.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28–31",
+        "unit": "days",
+        "as": "about 28 to 31 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is made of sticks. It may stand in a tree, on a cliff ledge, or on the ground of a rocky island where there are no predators.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: a large nest of sticks with grass or water-plants, and near the coast with masses of seaweed mixed in.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale blue or green; some have a chalky white layer over them. An average egg measures 63 by 41 millimetres.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "Year after year, a pair breeds again at the nest site it used before.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "pair1b",
+      "say": "An 1899 book says the nestlings are blind for a fortnight (two weeks) or more after they hatch.",
+      "on": [
+       "nest7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Voice and hearing",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is mostly silent, but at its breeding colonies it makes guttural noises of various kinds.",
+      "on": [
+       "wp:Description/p2/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Studies suggest that its hearing has evolved to work under water, which may help it to find fish. The cost: in air it hears less well.",
+      "on": [
+       "wp:Food_and_feeding/p2/s4",
+       "wp:Food_and_feeding/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest3",
+       "from": "it is generally distributed over Europe",
+       "to": "it is generally distributed over Europe"
+      }
+     },
+     {
+      "area": [
+       "FRO",
+       "ISL",
+       "GRL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest3",
+       "from": "found in the Færoes, Iceland, and Greenland",
+       "to": "up to about 70° N. lat."
+      }
+     },
+     {
+      "area": "con-asia",
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "nest4",
+       "from": "It is found all over Asia",
+       "to": "except in the high north"
+      }
+     },
+     {
+      "area": "GBR",
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "nest1",
+       "from": "common and generally distributed along the greater part of the British coast-line",
+       "to": "common and generally distributed along the greater part of the British coast-line"
+      },
+      "why": {
+       "id": "map4w",
+       "quote": "nest2",
+       "from": "Apart from the sea-coast, the Cormorant not infrequently nests inland",
+       "to": "Apart from the sea-coast, the Cormorant not infrequently nests inland"
+      }
+     },
+     {
+      "area": [
+       "IRL",
+       "su-NIR"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map5",
+       "word": "nest2",
+       "from": "on several lakes in Ireland",
+       "to": "in company with Herons on trees"
+      }
+     },
+     {
+      "area": "NLD",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest3",
+       "from": "breeding-colonies are to be found",
+       "to": "the swampy meres of Holland"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "until 1825–27",
+       "to": "Fritton, Suffolk"
+      },
+      "why": "a nesting place of the past (“until 1825–27”), and no area of the map’s set has its name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest2",
+       "from": "the bold rock near Towyn known as Craig-y-deryn",
+       "to": "the bold rock near Towyn known as Craig-y-deryn"
+      },
+      "why": "a rock near a town; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest3",
+       "from": "the inundated forests of the valley of the Danube",
+       "to": "the inundated forests of the valley of the Danube"
+      },
+      "why": "the valley of a river; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest4",
+       "from": "in Australia and New Zealand",
+       "to": "a doubtfully distinct form"
+      },
+      "why": "not filled for the book’s words: the book sets a form with a name of its own there, and says only that it is doubtfully distinct"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "is said to have occurred in South Africa",
+       "to": "the north of that continent"
+      },
+      "why": "South Africa comes with a hedge (“is said to have occurred”); the north of the continent is a part told by a direction, and the book’s words hold no area’s name for it"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range3",
+       "from": "In America it inhabits the Atlantic coast",
+       "to": "on the Pacific"
+      },
+      "why": "a coast between two limits (“from … to”), and a coast where the book says the bird was not yet noticed; “America” by itself is the name of no one area of the map’s set"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Asia and Greenland are each filled whole, though the book leaves out Asia’s high north and sets a limit at about 70° N. for Greenland. Europe is filled as “Lives”, but for the lands drawn as “Breeds”: the United Kingdom (for the British coast-line), Ireland and Northern Ireland (for the book’s Ireland), and the Netherlands (for Holland). Australia and New Zealand are filled for a sentence of Wikipedia’s, not for the book’s words. “About this map” lists the other places the book names that are not drawn.",
+    "on": [
+     "nest1",
+     "nest2",
+     "nest3",
+     "nest4",
+     "range2",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "AUS",
+      "NZL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p2/s3",
+      "from": "Australian and New Zealand waters"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899; Australia and New Zealand are added for a sentence of Wikipedia’s. North America’s Atlantic coast, named in a line below, is not drawn, and no land of Africa is filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "map6",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the Old World (in much of it), in Australasia, and on North America’s Atlantic coast.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Where waters freeze in winter, northern birds move south to any coast or fresh water that is free of ice and has plenty of fish. In warmer areas the birds spread out locally.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The species is widespread and very common.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Europe has about 1.2 million of these birds, going by counts in winter; counts in late summer would give higher numbers.",
+      "on": [
+       "wp:Relationships_with_humans/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Many fishermen see this bird as a rival for fish. For that reason it was once hunted until it was nearly extinct.",
+      "on": [
+       "wp:Relationships_with_humans/p1/s1",
+       "wp:Relationships_with_humans/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Conservation work let its numbers grow, and now that there are more birds, they are in conflict with fisheries once again.",
+      "on": [
+       "wp:Relationships_with_humans/p1/s3",
+       "wp:Relationships_with_humans/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Fishermen who work with cormorants tie a line round the bird’s throat, tight enough that it cannot swallow the larger fish it catches.",
+      "on": [
+       "wp:Relationships_with_humans/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "As a reward the bird was allowed to keep every eighth fish. In time the cormorants knew the pattern and would not dive an eighth time unless the line was untied.",
+      "on": [
+       "wp:Relationships_with_humans/p2/s4",
+       "wp:Relationships_with_humans/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1882, an 1899 book tells, a male in the Zoological Society Gardens opened his big mouth, and his young one went in as far as its outstretched wings would allow, to feed from his crop.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "By tradition, cormorants are seen as half sacred in North Norway. An old legend tells of those who die far out on the sea and are never found: from the island of Utrøst they can visit their homes only as cormorants.",
+      "on": [
+       "wp:Relationships_with_humans/p3/s3",
+       "wp:Relationships_with_humans/p3/s5",
+       "wp:Relationships_with_humans/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Britain it is called just “cormorant”; in New Zealand it is the black shag, or kawau.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book heads its account “The Common Cormorant”. It says the bird is sometimes called the Great, or Black, Cormorant, to tell it from the smaller Green Cormorant, or Shag.",
+      "on": [
+       "H:s",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its scientific name joins Ancient Greek words for “bald” and “raven” (Phalacrocorax) with the Latin for “charcoal” (carbo).",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "About 60% of its dives go down to the bottom zone of the water and about 10% stay in open water; the others end somewhere between.",
+   "on": [
+    "wp:Food_and_feeding/p2/s3"
+   ],
+   "why": "the sentence names the two zones by hard words (benthic, pelagic) and does not explain them; a ruler of the two shares was weighed and left out"
+  },
+  {
+   "say": "Wintering birds were estimated to take as much as 80 kg of fish a year from each hectare of some fresh waters; a river of the Czech Republic is the example given.",
+   "on": [
+    "wp:Food_and_feeding/p1/s6"
+   ],
+   "why": "a figure of fishery science, hard for a child to picture; the conflict with fisheries is told under Conservation"
+  },
+  {
+   "say": "In winter the birds do better by catching bigger fish, not by catching more of them.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "the line on bigger fish in winter says nearly as much"
+  },
+  {
+   "say": "Like many birds that breed in colonies it suffers from outbreaks of bird flu; for the Baltic Sea more than 1,700 dead are given for the years 2021 and 2022.",
+   "on": [
+    "wp:Disease/p1/s1"
+   ],
+   "why": "the page ran long; Conservation keeps to the status, the numbers and the conflict with fisheries"
+  },
+  {
+   "say": "Norway hunts it by tradition as game: about 10,000 are shot a year for the table.",
+   "on": [
+    "wp:Relationships_with_humans/p3/s1",
+    "wp:Relationships_with_humans/p3/s2"
+   ],
+   "why": "the page ran long; the fun facts keep the legend of North Norway"
+  },
+  {
+   "say": "In the UK a set number may be culled each year under licence, to cut the loss of fish; without such a licence, killing one stays against the law.",
+   "on": [
+    "wp:Relationships_with_humans/p1/s7"
+   ],
+   "why": "one country’s rule; Conservation is full"
+  },
+  {
+   "say": "In Britain more and more birds breed away from the coast, which was uncommon once, and fisheries and fish farms there say they lose much to them.",
+   "on": [
+    "wp:Relationships_with_humans/p1/s6"
+   ],
+   "why": "the page ran long; the conflict with fisheries is told in one line. The sentence is also why the United Kingdom could have been marked “Breeds” for Wikipedia; the map takes the book’s words for it"
+  },
+  {
+   "say": "North Norway counts it lucky when cormorants gather close to a village.",
+   "on": [
+    "wp:Relationships_with_humans/p3/s4"
+   ],
+   "why": "the fun fact keeps the legend, which a child would sooner repeat"
+  },
+  {
+   "say": "Other names, at least one of them marked as former: great black cormorant (Northern Hemisphere), black cormorant (Australia), large cormorant (India).",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the sentence can be read with “formerly” over one name or over all three; Its names keeps the names of Britain and New Zealand, which are plain"
+  },
+  {
+   "say": "Linnaeus described it formally in 1758 and called it Pelecanus carbo.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the page ran long; Its names keeps what the scientific name means"
+  },
+  {
+   "say": "Its tail has 14 feathers; the European shag and the double-crested cormorant have 12. The 1899 book counts fourteen too.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s3",
+    "look1"
+   ],
+   "why": "a mark for telling birds apart in the hand, not for a child of ten"
+  },
+  {
+   "say": "Adults have eyes of a deep sea-green; the 1899 book calls the irides emerald-green.",
+   "on": [
+    "wp:Description/p2/s2",
+    "look1"
+   ],
+   "why": "Size and look has its four tiles"
+  },
+  {
+   "say": "Among living cormorants only the flightless cormorant is bigger; this one shares the second place.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "needs another bird to make sense, and the sentence adds a third kind of about the same size"
+  },
+  {
+   "say": "Young birds are pale or whitish below, turn browner in year two and wear adult plumage at 3–4 years.",
+   "on": [
+    "wp:Description/p2/s9"
+   ],
+   "why": "Size and look has its four tiles"
+  },
+  {
+   "say": "Males are typically the larger and heavier sex. An 1899 book: alike in plumage, but the male is larger, brighter in colour and longer in the crest.",
+   "on": [
+    "wp:Description/p1/s3",
+    "look2"
+   ],
+   "why": "the ruler shows males heavier than females in two places; a line of its own would have been a fifth tile"
+  },
+  {
+   "say": "An 1899 book: length about 36 inches (91.4 cm), wing 14·5 inches (36.8 cm).",
+   "on": [
+    "number1",
+    "number2"
+   ],
+   "why": "the book’s length lies inside the article’s span, and its wing is the folded wing, not the spread of the wings"
+  },
+  {
+   "say": "An 1899 book: until 1825–27 some 50 or 60 pairs nested on the trees at Fritton in Suffolk.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a note on one place in the past; it stands under “About this map”"
+  },
+  {
+   "say": "An 1899 book: in Britain the eggs are laid in the latter half of April or in May; they are oblong and rough, pale blue under a chalky-white coating, 3–5 in number.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the article’s line on the eggs says as much, and its clutch is the same three to five"
+  },
+  {
+   "say": "An 1899 book: many birds usually gather at the breeding-places, on high cliffs, low islets, bushes or trees.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the article’s lines have the colonies and where a nest stands"
+  },
+  {
+   "say": "An 1899 book found breeding colonies on ledges of cliffs, in the swampy meres of Holland and in flooded forests of the Danube valley.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the map’s legend quotes these words for the Netherlands; Habitat keeps the article’s two lines"
+  },
+  {
+   "say": "It only rarely crosses a larger body of water; the North Sea is the example given.",
+   "on": [
+    "wp:Distribution/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "One subspecies is found in the waters of New Zealand and Australia.",
+   "on": [
+    "wp:Distribution/p2/s3"
+   ],
+   "why": "the map’s legend carries it, and the first line under the map names Australasia"
+  },
+  {
+   "say": "Six subspecies are accepted; the Japanese cormorant is so near a relative that it may belong inside this species.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s3"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 70 to 102 cm, the 1899 book about 36 inches, which is 91.4 cm and lies inside that span. Wikipedia’s stands on the face; the book’s is among the candidates.",
+  "The wingspan: Wikipedia’s 121 to 160 cm stands alone. Wikidata’s 1.4 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 145.",
+  "The weight: Wikipedia has reports from 1.5 to 5.3 kg and averages for two places. Wikidata gives 2.4 kilogram for the male and 2 kilogram for the female (adult weight, from a paper on avian body sizes); both lie inside Wikipedia’s span and are not shown. The article’s two figures of one span are divided by a figure in pounds, so they stand as two rows of the ruler and not as one figure.",
+  "The clutch: the article and the 1899 book agree on three to five. The article’s stands as the figure; the book’s is among the candidates.",
+  "The dive: the article’s unit for how long a dive lasts is minutes, which the build does not know as a unit of a figure; it is said in a line. A request was written.",
+  "Food pictures: the build holds no picture of a fish, the bird’s one food, so Food has no pictures.",
+  "People who fish with cormorants: the article’s sentences speak of cormorants, in this bird’s own article; the page keeps the word “cormorants” there and does not say which kind is used in which land. The article also says the Japanese cormorant is a very near relative.",
+  "The 1899 book’s “this country” is said on the page as Britain: the book is a manual of British birds, and the line says so.",
+  "The map, Europe and Asia: the book’s words fill each continent whole. For Asia the book leaves out the high north; the legend shows those words and the line under it says so. The first line under the map has the bird breed in the Old World only in part (“much”), not in all of it.",
+  "The map, the northern islands: the Faroes and Iceland lie inside the map’s Europe and are named in the legend all the same, with Greenland, because the book names the three together. Greenland is filled whole, though the book sets a limit at about 70° N.",
+  "The map, the United Kingdom: marked “Breeds” for the book’s words on the British coast-line, with the book’s next passage (it nests inland as well as on the sea-coast) as the ground of the word. The book does not write “breeds on the British coast” in so many words. The article has a sentence on birds breeding inland in Britain, which would carry the same fill.",
+  "The map, Holland: drawn as the area Netherlands, the whole land, as the guide rules where the book names no far parts by themselves; that area holds islands in the Caribbean too. The Ireland of 1899 is the whole island: Ireland and Northern Ireland are both listed.",
+  "The map, Australia and New Zealand: the book has a form there under another name and calls it doubtfully distinct; the page does not fill the two lands for those words. They are filled as “Lives” for the article’s sentence on the subspecies of those waters (clause “named”); the sentence speaks of the waters of the two lands, not of their soil.",
+  "The map, Africa: nothing is filled. The book has the bird common in the north of the continent, a part told by a direction, and only said to have occurred in South Africa; the article’s running text names no land of Africa as a place of the bird (its table of subspecies does, and a page cites no table).",
+  "The map, North America: nothing is filled but Greenland. The book gives a coast between Hudson Bay and New Jersey, the article the Atlantic coast and the north-eastern seaboard: a part of a continent, which is not filled for the whole. Prince Edward Island, an area of the map’s set, is named in the article only in a sentence about weights, as the place where the heaviest birds were weighed; it was taken as named in passing and is not filled.",
+  "The names: the article’s opening sentence sets “formerly” before a row of three names, and it is not plain whether it is meant of the first or of all; the page shows none of the three.",
+  "The scientific name: the page says “bald” and “raven” for the two Greek words and gives no Greek letters; a page shows no letter outside Latin.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s box says the same; no sentence of its running text states a status.",
+  "Hard words kept from the article because the page cannot explain them from its sources: “guttural” (the noises), “estuaries”, “wrasses”.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 59 statements. The words on the face are well above the guide’s aim, because the legend of the map quotes six stretches of the book and the two rulers bring eight rows with their names."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,25 @@
+{
+ "bird": "Passer domesticus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf345",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird standing on the corner of a stone ledge, seen from the side. It has a short thick bill, a dark throat, a pale cheek and a white bar on its wing, and far behind it the towers and spires of a town stand on the skyline.",
+   "agrees": true,
+   "remark": "The figure is an engraving in black ink of a small sparrow-like bird in side view, standing with both feet on the corner of a block of stone; the short thick bill, the dark throat patch, the pale cheek and the white bar on the wing are all plain to see, and a far skyline of towers and spires lies behind it. Nothing the line says is missing from the picture and it names nothing that is not there. It leaves out that the bird faces right with its body level and its tail held out to the left, that a dark band runs back from the eye and the back and wings are heavily marked dark and light, and that the town lies low at the lower left under a shaded sky, so the ledge seems to be high above it.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf345",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 179, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 179 beside the running head FRINGILLINÆ, and on the whole page the figure stands in the upper part, above the heading THE HOUSE-SPARROW and the text. I searched all four enlarged quarters, including the stonework and the lower edges where a signature would usually sit, and found no name, initials or monogram, only engraved shading lines and cracks in the stone. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

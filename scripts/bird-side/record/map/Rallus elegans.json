@@ -1,0 +1,48 @@
+{
+ "bird": "Rallus elegans",
+ "fills": [
+  {
+   "area": "USA",
+   "kind": "lives",
+   "words": "Eastern U. S., rather southerly",
+   "fact": "map1"
+  },
+  {
+   "area": "US-region-south",
+   "kind": "winters",
+   "words": "Winters in the South",
+   "fact": "map2"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "lives",
+   "words": "Ontario",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Texas to the Middle States regularly",
+   "why": "the two ends of a stretch (“Texas to …”), not places of their own; no area of the map’s set is named the Middle States",
+   "fact": "nd1"
+  },
+  {
+   "words": "New England and Ontario casually",
+   "why": "the book has the bird there casually, not regularly: a straggler’s place is not filled for the book; and no area of the map’s set is named New England",
+   "fact": "nd2"
+  },
+  {
+   "words": "in the interior to Missouri, Kansas, Nebraska, Iowa, Wisconsin, and Michigan",
+   "why": "a limit (“to”): how far inland the range goes",
+   "fact": "nd3"
+  }
+ ]
+}

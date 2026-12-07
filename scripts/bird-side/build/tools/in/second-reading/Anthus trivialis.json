@@ -1,0 +1,82 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with hyphen and full stop; second line in small capitals with large initial A only, acute on the A of TRIVIALIS clearly printed, ligature in Linnaeus printed as one sort, round brackets and closing full stop present.",
+   "words": "THE TREE-PIPIT. Anthus triviális (Linnæus)."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The Tree-Pipit generally arrives in the southern portions of England early in April; and, except in the west of Cornwall, it is fairly distributed throughout the country in summer; while in Wales it is very common in the moist, wooded valleys suited to its habits."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Double quotation marks are curly in the print as in the words; comma stands inside the closing mark; 1875 clear.",
+   "words": "In Scotland, where it is often mis-named “Wood-Lark,” it is plentiful in the south-west districts, while it appears to be fairly diffused in other parts of the country, but it is rarer in the north, is very local in Aberdeenshire, has only been detected breeding in Sutherlandshire since 1875, and is merely a wanderer to the Orkneys."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "The majority depart for the south during the month of September, but in the west the late Mr. Cecil Smith observed a flock of about"
+  },
+  "habits2-2": {
+   "same": true,
+   "words": "a score preparing to migrate from the cliffs near Exmouth on the 26th of October."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Two dots over the o of Tromso are printed; no comma after Nubia in the print, as in the words.",
+   "words": "On the Continent this species breeds as far north as Tromsö in Norway, and southward to the Pyrenees, the higher grounds of Northern Italy, and the Crimea; below which it is principally known as a migrant in spring and autumn, or as a resident in winter; as it is also in the northern portion of Africa, from the Canaries and Morocco on the west, to Egypt, Nubia and Abyssinia on the east."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In winter the Tree-Pipit has been found in India, as far south as Belgaum and as far east as Chutia-Nagpur (Oates)."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "About the middle of May the nest, placed on the ground among herbage, is constructed of moss, dry grass and roots, lined with fine bents and a little hair."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Both decimal points are raised points; the dash in 4-6 is a short dash as in the words.",
+   "words": "The 4–6 eggs are subject to much variation; some being greyish-white, mottled with deep brown; others rich reddish-brown; some almost lilac-pink; and again a not uncommon variety resembles the egg of the Reed-Bunting: measurements ·82 by ·6 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Two broods are sometimes reared in the season."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists principally of insects, with small seeds."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The three see-ar are in italics (not counted); both dashes are long dashes.",
+   "words": "The song of the male, see-ar, see-ar, see-ar, is generally begun on the topmost branch of a tree, after which the bird rises and hovers in the air, and descends—still singing—to his perch."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The print divides tail-/feathers at a line end, so the cut-out alone cannot show whether the hyphen belongs to the word; the words give 'tail-feathers'. All semicolons, commas and the opening colon agree.",
+   "words": "Adult male: eye-stripe buff; upper parts clear sandy-brown with distinct dark brown streaks; wing-coverts and secondaries dark brown with paler edges; primaries dull brown; outer pair of tail-feathers white, with a dark brown stripe on part of the inner webs; the second pair merely tipped with white, and otherwise dark brown, like the remaining rectrices; chin dull white; throat buff, with a dark line on each side from the bill to the gorget; sides of the neck, breast and flanks buff, with elongated spots and streaks of dark brown; belly dull white; bill brown above, lighter below; legs and feet pale flesh-colour in life, but yellowish-brown in preserved specimens."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised point in 3.3; semicolon after 'in.' as in the words.",
+   "words": "Length 6 in.; wing 3·3 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 6 in."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'distinguished' is divided distin-/guished at a line end; one word.",
+   "words": "The Tree-Pipit may always be distinguished from the Meadow-Pipit by its somewhat larger size, warmer buff tint, paler legs, and much shorter and more curved hind claw."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 3.3.",
+   "words": "wing 3·3 in."
+  }
+ }
+}

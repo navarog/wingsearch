@@ -1,0 +1,14 @@
+{
+ "bird": "Todiramphus sanctus",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front and a little from above: a wide domed shell, two round eyes, two big claws held in front; no walking legs drawn (could also be: the front end of a lobster or crayfish, or at a quick glance a cap or helmet; crab is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a crab from the front, with a domed shell, two eyes and two big claws, which is the animal the word names.",
+   "round": "701"
+  }
+ ]
+}

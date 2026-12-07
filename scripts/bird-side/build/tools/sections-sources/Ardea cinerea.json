@@ -1,0 +1,26 @@
+{
+ "bird": "Ardea cinerea",
+ "files": {
+  "sections/wikipedia/Grey_heron.html": {
+   "url": "https://en.wikipedia.org/wiki/Grey_heron",
+   "fetched": "2026-12-06T15:12:17Z",
+   "bytes": 324557,
+   "sha256": "591279431953d8ff17f17fc2f0e4f84149d160b6e49c51f3951b70fe928f156e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25273.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25273.json",
+   "fetched": "2026-12-05T02:53:26Z",
+   "bytes": 219736,
+   "sha256": "3f18c59b7ab04ee6e48c2330986689cf52d0078a163566e1255144774994b035",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25273.html": {
+   "url": "https://www.wikidata.org/wiki/Q25273",
+   "fetched": "2026-12-06T15:12:27Z",
+   "bytes": 794009,
+   "sha256": "67470409373dcfa2a8e7666e31507c5bb17f2de0b8e8546c2ae2fffff3cfcc5f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

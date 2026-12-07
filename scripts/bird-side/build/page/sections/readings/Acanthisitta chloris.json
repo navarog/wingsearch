@@ -1,0 +1,946 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the birds that live only in New Zealand, the Rifleman is the smallest.",
+   "key_sha256": "2a1c2d5d672a38646dc2e0711e8a76b982d3aad3891a3bd91e810216373595bd",
+   "note": "The line matches \"New Zealand's smallest […]\" and \"endemic to New Zealand\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls it the smallest of New Zealand’s birds.",
+   "key_sha256": "9a99c6f29ca3f8db995b7142c6acf498a64cb5d5663187f08a37831a34af43bf",
+   "note": "Buller's A History of the Birds of New Zealand, 1873, says \"The Rifleman is the smallest of our New-Zealand birds\". The book and the year match.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s length: about 7–9 cm",
+   "key_sha256": "27e9328cc9cb2ae889222684a719b127a9366a7cf17c85427039a317fd16a89a",
+   "note": "The source says \"fully grown adults […]\". The line keeps the hedge as \"about\" and has the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "meas-a",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book gives its measures in inches:",
+   "key_sha256": "97772a27b90d57dee53bc3b317b3aa12a4e9b02f328a3cd354ffdc574ba9e89d",
+   "note": "Buller 1873, p. 112, gives \"Total length 3 inches; extent of wings 5·25…\", so the measures are in inches and the book and year are right.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "wm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight, typically: about 6 g",
+   "key_sha256": "2fd1a5b5b0825815a8be9212f7fbd9faff23ab7182c1076a4fe7634817c352c5",
+   "note": "The source says \"Male birds typically […]\". The line keeps both hedges and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "wf",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight, typically about: 7 g",
+   "key_sha256": "8fecfcab4831fe37664592aa26379bafd9fca626cf2a866da54dc68e1103c921",
+   "note": "The source gives \"females 7 g\" under \"typically weigh around\". The line keeps both hedges, though the colon is oddly placed.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female’s bill is longer than the male’s too, and so is her hind claw.",
+   "key_sha256": "6cb67a30727145d4ec45360187240a6ee6809f9033defad1224c46fc2f81615c",
+   "note": "The source says \"The bill of […]\", following the weights where the female is heavier.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is bright green on top, and his rump is a yellowish green. A yellow band crosses the wings, which are black, white and green; the black tail ends in a whitish tip.",
+   "key_sha256": "c495c914aa75ff246c96f9c08e1317b0f2c666e53d713eff3e0ebf7c14f897e8",
+   "note": "The line rests on \"bright green above […]\" and \"The tail is […]\". Saying the band crosses the wings is a plainer wording of \"across the flight feathers\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is a more sombre, brownish bird; flecks of ochre mark her back and head.",
+   "key_sha256": "801ffe4bb07a03e969b32f6c298728574a350e18215cbf568c0e8b45f87edf2b",
+   "note": "The source says \"more somber brownish […]\".",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both have white eyebrow stripes, short round wings and a very short tail. The long, thin bill is brownish and turns up slightly, for pushing into cracks.",
+   "key_sha256": "febbd6012eb69234242421ce37676deadf25c4cfdbcf333415f4328d4f06c849",
+   "note": "The line rests on \"Both birds have […]\" and \"short, rounded wings […]\".",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: the tail is extremely short and hardly to be seen while the bird is moving.",
+   "key_sha256": "67ca4a2d8cd9b57499229d46c793b2cfb91e4267538837105c9fb27595cc1297",
+   "note": "Matches 'Its tail is extremely short, and is hardly visible when the bird is in motion' (Buller, 1873).",
+   "rests_on": [
+    "tail1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its true home is forest where the trees stand thinly.",
+   "key_sha256": "9aaf00fa4218ad51ac0b8fb8cfe4ab51613989296b642bcc563ecc98b54c8ec6",
+   "note": "'The true habitat […]' is restated plainly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book met with it generally on the sides and tops of wooded ranges, seldom or never in the low gullies.",
+   "key_sha256": "0b4cc0e580b3dea76e20a1db1178ab53d3b053f238b506a601319e0280761e2e",
+   "note": "Matches 'to be met with generally on the sides and summits of the wooded ranges, seldom or never in the low gullies' (Buller, 1873). The hedges 'generally' and 'seldom or never' are kept.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North Island riflemen live mainly in tawa forest of the lowlands. South Island riflemen are found in beech forest high up, or in lowlands forested with podocarp.",
+   "key_sha256": "af00472bbf80fdb1c0b66f90ded466887b1cfceaa3dd4d232bc9f8028578b629",
+   "note": "'North Island subspecies... occurs mainly in […]' keeps the hedge 'mainly'. 'South Island subspecies... high-altitude beech […]' also matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "terr",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair, male and female, defends a territory, and the bird goes over the same ground, or much the same, every day.",
+   "key_sha256": "6a7562a22befff19531acb8c9facdfc5ba14a2b62caa76c16d24d60476c4c807",
+   "note": "Matches 'covers the same […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an insect-eater: it hunts for small insects and maggots over the trunks of trees and in the leaf litter of the forest floor.",
+   "key_sha256": "05f4ee7fe7f014edfa239b0c27f75a6f9a16ddadcb8850cb10f7c12b552045cc",
+   "note": "Matches 'insectivorous and searches […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In every stomach that the writer of an 1873 book opened there were remains of many tiny insects, sometimes mixed with finely ground plant matter.",
+   "key_sha256": "5cc81cdf80ed81d930356139776eb745ceb5a9b7fa5a0a6a9873bf7a28738f23",
+   "note": "Matches 'The stomachs of all that I have opened contained numerous remains of minute insects, sometimes mixed with finely comminuted vegetable matter' (Buller, 1873).",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, on average: 2–5 eggs",
+   "key_sha256": "d715b41c9c914bc36b1df7138470aa61d032b0eb2c9fc670030d5577c0efd11d",
+   "note": "Matches 'The average clutch […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 19–21 days",
+   "key_sha256": "e8fc5e72ae3e6d93ce528b70350a222a78eda64c7abb5109043447b99fd27a01",
+   "note": "Matches 'incubated for 19 […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the chicks fledge: 21–27 days",
+   "key_sha256": "517e05d5073489cb47039b2b1ecbc01c39ad8cbff6254b49b308ea9f9145955e",
+   "note": "Matches 'Chicks fledge after […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female build the nest together. It is a dome or an egg shape, finely woven of down feathers, grass blades and other light things.",
+   "key_sha256": "38ee58db5f7702c06c1b0563ec36b4773ffb1666fb84714723c2197744b3486f",
+   "note": "The grounds say \"Both sexes are […].\" The line restates this plainly.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird gets in by a little tunnel at the side, which is often so tight that it has to struggle through.",
+   "key_sha256": "211f33833d0f22ab6ba1681cdddaed9487f361fc68a423e4da6637be713a97b7",
+   "note": "The grounds say \"a small tunnel […].\" The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Places for the nest: a hole in a tree trunk, a branch, even a hollow in the ground.",
+   "key_sha256": "752f991ffd8ab9829ed3cca69c2730ec195029825853865f0aaed0a18885b7b9",
+   "note": "The grounds say \"holes in tree […]\". The line keeps \"even\" and adds no place.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book tells of one nest built in a roll of bark that hung in a thicket of climbing convolvulus, and of another in a small hole in the trunk of a black birch.",
+   "key_sha256": "58a168d38f6260270a86d5aff6d7c9c4fe81212c25408e0b553a77285122969e",
+   "note": "Buller's 1873 book reports that Mr. Potts found nests \"in a roll of bark that hung suspended in a thicket of climbing convolvulus\" and \"in a small hole in the trunk of a black birch\". The source kind and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says the eggs are very fragile, almost round like a ball, and perfectly white.",
+   "key_sha256": "f79e1ca9599e5e195c4ef0cac8d86b8d566af75629023a5b1d412e2829fca9ae",
+   "note": "Buller (1873) says \"very fragile, almost spherical, and perfectly white\". The line matches.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "broods",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two broods in a year are common. An 1873 book inferred from its facts that the bird has two broods in the season.",
+   "key_sha256": "f75681657aa7310a384c7f4b4f60697993e77c3bd6679f1be20c4ea1f7b8fddb",
+   "note": "Wikipedia says \"Two broods per […].\" Buller (1873) says \"we may, I think, reasonably infer that this species produces two broods in the season.\" The line presents this as the book's inference, which it is.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "climb1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food much as a treecreeper does. Starting at the bottom of a tree, it works its way up and round the trunk in a spiral. Done with one tree, it glides off to a tree close by and starts again from the foot.",
+   "key_sha256": "cab00d6746ab665d5a969023acc247ec514cfbaaaa227d88a32eddfa14e20e1b",
+   "note": "The grounds say the bird searches \"in a similar […]\", spirals \"up around the trunk\", and \"glides to the […]\". The line says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "climb1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: it is generally seen running up the trunks of the larger trees, often in a spiral, prying into every chink and crevice.",
+   "key_sha256": "65399500bee121ab787ae45f633df4f4db080eea98541bba784bff1aec630263",
+   "note": "Buller (1873) says \"generally to be seen running up the boles of the larger trees, often ascending spirally, prying into every chink and crevice\". The line keeps the hedges \"generally\" and \"often\".",
+   "rests_on": [
+    "climb1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "court1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Share of the food he collects that goes to her: up to 42%",
+   "key_sha256": "b90698ec1676b947596878fae5df6dda4b7be380b8638711f04df370336cbe64",
+   "note": "The grounds say \"the male feeding […]\". The figure, the hedge \"up to\" and the label all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "court2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Share of her food that comes from him, around laying: 35%",
+   "key_sha256": "99d529ed30c4063489bcd2c01ee203835f236e86aa3a7dccd5caca2260923322",
+   "note": "The grounds say \"representing 35% of […]\". The figure and the label match.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has several calls, all simple and high-pitched. The one it uses most is a squeaky “zipt”, said over and over.",
+   "key_sha256": "7e7f8395ab6aa197266abb5d592acbdcb6ce5979f435c3e029e92a5b988d89ea",
+   "note": "The grounds say \"a range of […]\". The line says the same.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Part of its calling lies in the ultrasonic range. Nobody knows what that is good for, or even whether riflemen can hear such sounds.",
+   "key_sha256": "ab95e8fc9c5bb031388696fc6dcd76c550333cb76c20026539c022f246a82919",
+   "note": "The grounds say the calls are \"partly […]\" and \"it is unknown […]\". The line keeps both the \"partly\" and the unknown.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies fast, and its beating wings make a humming sound of their own, like a hummingbird’s.",
+   "key_sha256": "64dd3e9dd5dfc5b439eb03b39f686c56ad3c5af7acaca0b58c5a403f43e62ad5",
+   "note": "The grounds say it \"flies quickly with […]\". \"Of their own\" renders \"characteristic\".",
+   "rests_on": [
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "fly1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book found it lively and always on the move, with a low, feeble cheep and wings that quivered all the time. It thought the bird’s flight very feeble: its wings served only for short passages from one tree to another.",
+   "key_sha256": "963214e6c14a20af38f8b39fda8ec5b4ce3d6c6bbbb965a65d8a3ca7582593aa",
+   "note": "Buller 1873, p. 113, has \"lively and active, being incessantly on the move\", \"a low feeble cheep\", \"constant quivering of the wings\", \"powers of flight are very feeble\" and \"simply uses its wings for short passages from one tree to another\". The book and year are right.",
+   "rests_on": [
+    "voice1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The North Island is filled whole, though the book names only its middle and southern portions. The South Island is filled whole too: the book has the bird throughout its whole extent.",
+   "key_sha256": "f6da44a7b4fc496a3d633988954b47f6dce73ae5dd88ec1d8ad1bd6bf5059d6e",
+   "note": "The book has \"the middle and southern portions of the North Island\" and \"throughout the whole extent of the South Island\". The line rightly says the North Island is filled whole though the book names only part of it, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in New Zealand and nowhere else.",
+   "key_sha256": "1023b4fefc41bc003d457b55616204daa0fa07c330d3d159cc9cd1a766287a47",
+   "note": "The grounds say \"endemic to New Zealand\", which carries \"nowhere else\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On New Zealand’s two main islands it is the most widespread bird of its family, yet north of Te Aroha it turns up only rarely.",
+   "key_sha256": "3f0947c8124b6f05c7291a024e7c144a99150a28be2609d00185d1c205e291d6",
+   "note": "The grounds say it is \"the most […]\". The family is Acanthisittidae.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book found it very generally over the middle and south of the North Island, wherever the place suited it, and through the whole of the South Island.",
+   "key_sha256": "3fc35748015d9dfa27bb63a78450446ab5f1a90a01104f6d76b5094ceb453fb6",
+   "note": "Buller 1873 has \"very generally distributed over the middle and southern portions of the North Island, in all suitable localities, and throughout the whole extent of the South Island\". The line matches.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once it was a common bird all over New Zealand. Then land development broke the forests into pieces: there is less habitat now, and the populations are more cut off from each other.",
+   "key_sha256": "301931247eb2d7cf0e26044126549c37938ddac4fa40d32685d38b9de12940ab",
+   "note": "The grounds say it was \"once common […]\" and that \"fragmentation of forests […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Being able to fly only a short way, it is unlikely to cross open ground.",
+   "key_sha256": "76296c1e75012cdee24da4ba53646b292077198ae4c9ec78f5b9650760c2656e",
+   "note": "The grounds say \"They can only […].\" The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It readily nests in nest boxes, and in a box more of its chicks fledge successfully.",
+   "key_sha256": "7f00782ce5935adef58b52f3917fd6d0280d243007442bc252cc5aea2adf754c",
+   "note": "Matches 'readily takes to […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book called it comparatively common, yet said that very little was known then of its natural history.",
+   "key_sha256": "1fdeef3d3dd24181645a711e90f1981d295f3edc047ac228a5e2efd63e71f9f0",
+   "note": "Buller's 1873 book says 'although comparatively common, very little is at present known of its natural history'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says the bird is so excitable that it may be lured into an open hand: twirl a leaf fast, so that it looks like a fluttering bird, and copy its simple call.",
+   "key_sha256": "b9825a2169c81b136284ef08e02f9beb2ebff78a7e937d04e9cdc43a3e3df5b2",
+   "note": "Follows Buller 1873: 'so excitable a nature that it may be decoyed into the open hand by rapidly twirling a leaf… accompanied by an imitation of its simple note'. The hedge 'may' is kept.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young riflemen from earlier broods may help their parents to feed the chicks.",
+   "key_sha256": "61389fcaad17b4a7fe10e0c15c561509e4cc0e7cee3f0c899cdd60774ed1d044",
+   "note": "Matches 'they may be […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand’s $2 note carried its picture on the back from 1967 to 1991, when that note was phased out.",
+   "key_sha256": "67aa7984b2c39a611aa5af0eb467c4120b4c508e45140fc5a8367bec67dcff52",
+   "note": "Matches 'pictured on the […]'.",
+   "rests_on": [
+    "wp:Cultural_references/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Māori it is called titipounamu or tītitipounamu.",
+   "key_sha256": "e5d2a79cb9d77937b872a1b853144c6e2dd20e386323262515da0408623021a3",
+   "note": "Matches 'Māori: titipounamu or tītitipounamu'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It got its name from a regiment of colonial New Zealand: people saw a likeness between its plumage and the army uniform of a rifleman.",
+   "key_sha256": "45b91a436116a5a4f69c8ded6672de6a5aecbc4b33f60551fbb177949aa736ce",
+   "note": "Matches 'named after a […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Anders Sparrman described it in 1787, from a bird collected at Queen Charlotte Sound, South Island. At first he put it in Sitta, the genus of the nuthatches.",
+   "key_sha256": "9774b6b15c58f4f975bf947be812863c5154129c747df6744d0b7644554f60fb",
+   "note": "Matches 'described by Anders […]… South Island' and 'originally placed it […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1842 Frédéric de Lafresnaye gave it a genus of its own, Acanthisitta.",
+   "key_sha256": "f8252df7f0932ecf2dedab4da33725116d2d844b38adfc3bb44c2d52beb181cb",
+   "note": "'its own monotypic […]' supports 'a genus of its own'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks like a wren, yet it is related neither to the true wrens nor to Australia’s fairy-wrens. Its own family, the New Zealand wrens, has only two species left alive, and this is one.",
+   "key_sha256": "df801613bb888840e209ac2cf2c5b7c10fad4285e9d65f1bd028e6a5328509f2",
+   "note": "Matches 'resembles a wren […]' and 'one of only […]' of the New Zealand wrens.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account Acanthisitta chloris and, in brackets, Rifleman.",
+   "key_sha256": "077e75c140026af76696dce4b87fc33be493efecb7059b057071a9a87b085ab9",
+   "note": "The book's heading reads \"ACANTHISITTA CHLORIS. (RIFLEMAN.)\", cited as Buller 1873, p. 112.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically the female is the heavier.",
+   "key_sha256": "fd4dbf1871988ff43eab5e0c93be9ec46b81ac311cb123b0b1b563b08da40bad",
+   "note": "\"Male birds typically […], females 7 g\" carries that the female is typically the heavier.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is an 1873 book’s word; “maggots” is Wikipedia’s word.",
+   "key_sha256": "392fece4d25e9f5105152cebed87c78db3db8f6d6e71086add4ba61c95b0988a",
+   "note": "\"Insects\" is from Buller 1873 (\"remains of minute insects\") and \"maggots\" from Wikipedia. The flying-beetle picture was judged a stand-in for \"insects\", which the line rightly says.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male that feeds his mate: this is called courtship feeding, and it plays an important part when riflemen breed.",
+   "key_sha256": "2c891f81f0742df366c2fcdf044aad7af8da75fb945aae0dc60a3783c6e7af14",
+   "note": "Wikipedia: \"Courtship feeding is […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873: the North Island and the South Island, each whole. A line below says the bird occurs only rarely north of Te Aroha; the map does not show that.",
+   "key_sha256": "2f3b7d747f3752da94807bcaef169fdf5d2694a6f0ffe68497e0ee0407696257",
+   "note": "The map lists Lives: North Island and South Island, filled from Buller 1873. The page line \"north of Te Aroha it turns up only rarely\" matches Wikipedia, and the whole-island fill does not show it.",
+   "rests_on": [
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Island (New Zealand)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the middle and southern portions of the North Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a9a1315242583e44cdc75e18f0afa196bd11ee5be2a18dc210f8de33b86d6167",
+   "note": "\"Very generally distributed over the middle and southern portions of the North Island\" says the bird is found there. The book means only part of the island, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island (New Zealand)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “throughout the whole extent of the South Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ba5a5c9a2c1ae0cebe94670c50a422a222408ec212cc01967fe1c6855c2c029c",
+   "note": "\"Very generally distributed ... throughout the whole extent of the South Island\" says it is found over the whole island.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Total length in an 1873 book",
+   "key_sha256": "d83803004498d958c69fde5bfd3d0d9dc222edbf5e19ead009173e83942641fb",
+   "note": "Buller 1873 gives \"Total length 3 inches\", and 3 inches is about 7.6 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "New Zealand’s smallest bird",
+   "key_sha256": "5ae2f6a98242b4d197e961f8c90c61cd2707d2cf732369d1fbabb9bb0afe456e",
+   "note": "Wikipedia says only \"New Zealand's smallest […]\", and the page's own first line keeps that limit (\"of all the birds that live only in New Zealand\"). The unqualified title rests only on Buller 1873 (\"the smallest of our New-Zealand birds\") and can be read as more than the current source carries.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "range2",
+    "wp:Description/p1/s1",
+    "number1",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fb9713ecb9d377dcf283341dd60ddaa46a04ed251d1a6bdb4a1f17d3bda5ac30",
+   "note": "The part gives weights, the female's longer bill and hind claw, the plumage of both sexes, wings, tail and bill, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "tail1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "020436b49b1424d265b14c1272bc5ebdd6f1e9140a9c4454e5745420cd5d646a",
+   "note": "The ground cites Walter Lawry Buller, A History of the Birds of New Zealand, 1873, p. 114, so \"An 1873 book\" is the right kind of source and year. The book gives \"from three to five\", as the page does.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is exactly what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "614ffde7ca82951ac619706ff96a4d04ef4bb321b3cfea6db724feb6e1452a9b",
+   "note": "Everything under the title is behaviour or voice: foraging \"similar way to […]\", courtship feeding (\"up to 42%\", \"35%\"), the \"squeaky and repetitive zipt\" calls and flight with a \"humming sound\". The title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4",
+    "climb1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s2",
+    "wp:Description/p1/s12",
+    "voice1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The smallest bird found only in New Zealand",
+   "key_sha256": "574098e59ea49ce9b5fc927a90b32b4fe56b59a24d4b636e27872bcaed45f876",
+   "note": "The title rests on \"The rifleman is […]\" and \"endemic to New Zealand\"; \"smallest bird found only in New Zealand\" is a plain rewording of \"smallest endemic bird\" and adds nothing. The size lines under it carry their own hedge (\"about 7–9 cm\") and match the sources.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "range2",
+    "wp:Description/p1/s1",
+    "number1",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "651",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is an 1873 book’s word; “maggots” is Wikipedia’s word.",
+   "key_sha256": "4272ef5573f2aa91926525d562800365a96e5daaea713e955bb3ef6870fd2867",
+   "note": "Buller's 1873 History of the Birds of New Zealand has \"remains of minute insects\", and the Wikipedia sentence has \"searches for maggots\". The picture under \"insects\" is a scarab beetle shown as a stand-in, so \"a beetle stands for insects\" matches what the grounds say.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "801",
+   "verdict": "false",
+   "line": "A male’s total length in an 1873 book",
+   "key_sha256": "da03cc002b70cdde50f920d448aff9a7585464efb155a424476b9b5b5a55bbd5",
+   "note": "The ground reads only \"Total length 3 inches\" (Buller, 1873). It names no sex, so the label's \"A male's\" claims more than its ground. The year 1873 and 7.6 cm for 3 inches are correct.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "802",
+   "verdict": "true",
+   "line": "A male’s total length in an 1873 book",
+   "key_sha256": "8d70fddb9b42f1728c61c9f20341a1db9cbb59486daea0794a9b6bd6ae9f8998",
+   "note": "Buller's 1873 book gives \"Male. … Total length 3 inches\", and 3 inches is 7.6 cm. The label names a male's total length from an 1873 book, which is what the grounds show.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Acanthisitta chloris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "802",
+   "verdict": "true",
+   "line": "The smallest bird found only in New Zealand",
+   "key_sha256": "b427798b5c6f1c39db26eac9e3e05141f637b173c487ff5cbf693bd542364eb3",
+   "note": "Wikipedia says \"New Zealand's smallest […]\", which carries \"smallest bird found only in New Zealand\". The 1873 line \"smallest of our New-Zealand birds\" is stated under its own heading and does not go against the title.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "range2",
+    "wp:Description/p1/s1",
+    "number1",
+    "size2",
+    "size2"
+   ]
+  }
+ ]
+}

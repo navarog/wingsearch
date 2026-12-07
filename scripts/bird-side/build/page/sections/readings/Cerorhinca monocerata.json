@@ -1,0 +1,1128 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This seabird takes its name from its beak, which carries an extension shaped like a horn.",
+   "key_sha256": "1cfc97b042fede6f278a4bab46fa03bded9e74b892e8acf8fcf68761f4c8bf90",
+   "note": "The grounds say \"Its name is […]\" and call the bird \"a seabird\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only breeding adults have the horn, and they shed it every year, as puffins shed the elaborate sheath of their bills.",
+   "key_sha256": "d9065c1ef31f59e1f8f1e1a5b9b92410c8a01ec81e0dfb0e8fcd76b54e0029fa",
+   "note": "The grounds say \"only present in […]\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of the genus, which has this one species: a large upright horn stands at the base of the upper mandible, the upper half of the bill, and the under mandible has an extra horny piece.",
+   "key_sha256": "1e20b8711088277fc21ed11438a1a6e2c3b992abe88752a8af9f7cd932f02f17",
+   "note": "The grounds say \"base of upper mandible with a large upright horn, and under mandible with an accessory horny piece\" (Coues 1903, of the one-species genus). Glossing the upper mandible as the upper half of the bill adds no claim, and dropping \"between its rami\" only leaves something out.",
+   "rests_on": [
+    "horn"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The horn and that piece are shed, the book says; the base of the upper mandible is then covered with a soft cere.",
+   "key_sha256": "8ec96492176558330edee4950d1c2032b58a30a61912942b1046fa1f6647ac3f",
+   "note": "The grounds say \"this piece and the horn deciduous, when base of upper mandible covered with a soft cere\".",
+   "rests_on": [
+    "horn"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, a 1903 book says, the plumage is similar and the iris is white, but the bird has no horn and no extra piece under the bill: these have been shed.",
+   "key_sha256": "a905fe5f31a06e785d241da6339a763ff1c0250e75034d94b971cea575f5f5c8",
+   "note": "The grounds say \"In winter: Plumage similar; iris white; no horn nor accessory piece under bill, these being shed\" (1903).",
+   "rests_on": [
+    "winter"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird’s bill, the book says, is like a grown bird’s in winter, without a horn, but hardly more than half as large. The first spring the horn grows, the extra piece develops and the plumage clears up.",
+   "key_sha256": "dbc49615d55aa737d02402e52debc38deab7f703954f1accc18635a0fb27a220",
+   "note": "The grounds say \"Bill like that of adults in winter, lacking horn, but hardly more than half as large\" and \"The first spring the horn grows, the accessory piece develops, and the plumage clears up\".",
+   "rests_on": [
+    "young",
+    "spring"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article says these birds rely heavily on bodily features when they choose a mate for life, and calls the prominent horn of breeding birds one evolutionary by-product of that.",
+   "key_sha256": "626b24a6ba6e4b3341c9faf448519b7c8571fe8cbea7ed242023745b4838c8ce",
+   "note": "The grounds say \"depend heavily on […]\" and \"The prominent horn […]\".",
+   "rests_on": [
+    "wp:Biology/p1/s1",
+    "wp:Biology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An auk of medium size, it has a strong, large bill that is orange/brown; the “horn” sticks out of it. A male is slightly larger than a female, with about 10% more mass.",
+   "key_sha256": "708e74a9f45f08ade3f9d952fe2469614a9830581aa83941d692f90a11f1c89a",
+   "note": "The grounds say \"medium-sized auk […])\" and \"Males are slightly […])\"; the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the grown birds’ colours in summer: bill orange, dusky at the base of the upper mandible; feet some yellowish colour, with blackish soles; claws black.",
+   "key_sha256": "adcdf6bf6a1edbafc5463b718e743f92d28937a2ef03ea50601bfc29ee7974f3",
+   "note": "The grounds say \"Adult ♂ ♀, in summer: Bill orange; culmen and base of upper mandible dusky; feet some yellowish color, tarsi behind and soles blackish; claws black\". The line only leaves out the culmen and the backs of the tarsi.",
+   "rests_on": [
+    "summer"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plumage is dark above and paler underneath. Breeding adults of both sexes have white plumes behind the bill and above each eye.",
+   "key_sha256": "82e2d4be62eb01fda1acc3df66c695deb9d23c2666d63303be9d8ca2bf199557",
+   "note": "The grounds say \"dark on top […]\".",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the summer adult dusky on all its upper parts, a clear greyish ash or bluish grey on the sides of head, neck and body and on chin, throat and fore-breast, and pure white below from the breast. The sharp plumes of its head are white, “about 1.00 long”.",
+   "key_sha256": "3c78ee9730f94ce6687a8b3ae3a136a6f8f23bf8cfc462450060d4c30c9f16fc",
+   "note": "The 1903 Coues Key says: \"Entire upper parts dusky\", \"clear grayish-ash, or bluish-gray\" on sides of head, neck, body, chin, throat and fore-breast, and \"under parts from breast pure white\". It also says \"Sharp plumes of head white, about 1.00 long\". The line keeps the hedge and quotes the figure.",
+   "rests_on": [
+    "colors",
+    "plumes"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At sea it feeds on fish, small ones, and also takes some krill and squid.",
+   "key_sha256": "c77894a19eda61e4281b9e80d36af6a0d8f925b5783fdac9cf27b9988ff6b45a",
+   "note": "The grounds say \"feed on fish […]\" and \"feeding on small fish\". The line keeps \"some\" and carries \"small\" from the second ground.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While breeding it feeds inshore, in the midwater.",
+   "key_sha256": "fdf8f373f4d50a4ab7e6a5aadbec9013fbb9077676a0841781d9de351557a4da",
+   "note": "The grounds say \"They feed inshore […].\"",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "dive",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dives as deep as: 57 m",
+   "key_sha256": "e5e1e8d2d819ba61c9c1cb61176a3af754936243953528187ee4982f4e9b78f2",
+   "note": "The grounds say \"dive as deep […]\". The number, unit and the words \"as deep as\" all match.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What nesting birds eat varies with the place of the nest, diet studies show.",
+   "key_sha256": "6e48500b1253dc67846795815162e58c7017696dc96c023dd342a716ccba1cbf",
+   "note": "The grounds say \"Diet studies of […].\"",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On one island off the coast of Washington they eat anchovy and smelt; on another, near the Salish Sea, mainly sand lance.",
+   "key_sha256": "2917fd3b7bbe29ecad6dafb80118449b0855a175ba1000fa6d157de8a8351830",
+   "note": "The grounds name one island \"near the Salish […]\" where birds eat \"mainly sand lance\", and \"a separate island […]\" with \"anchovy and smelt\". The line keeps both islands and the word \"mainly\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "16b82375d8a9934fbe2cfef28c4351952e3e38873026e8af38b513f697961cbf",
+   "note": "The grounds say \"A single egg […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the egg: 30–35 days",
+   "key_sha256": "5b48b7ead3e2d8da316d1efdd7a50fa61462e3074cdcede0876c374f8d0a2281",
+   "note": "The grounds say \"incubated by both […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "fed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the chick is fed: 35–45 days",
+   "key_sha256": "5e087446a2c2a8646722124d2dd2720489b279b5a9eaf7cb154fdc4ca179be7a",
+   "note": "The grounds say the chick \"is then […] ... for 35–45 days\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a burrow dug into soil, or a natural cave or cavity, 1 to 5 m deep.",
+   "key_sha256": "4011c85b372e6c6639dcbe7d1212dae189ba16fbf08638cbec483e7a1aa59267",
+   "note": "The grounds say \"nests in burrows […]\". The line keeps the same order and the same unclear attachment of the depth, so it adds nothing.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in colonies, and breeds in early summer: May to June.",
+   "key_sha256": "d0e60a2b20d5eeeb7b5af3ad1016e162653f963051b5355ceea68ccc173a59ce",
+   "note": "The grounds say \"nesting in colonies\" and \"Breeding occurs in […].\"",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the egg. A 1903 book calls the egg colourless or nearly so, though more or less obscurely marked, and gives its size as “2.70 × 1.80”.",
+   "key_sha256": "2bf710ccbde5d6ec9db7d5f5e4ad1e44efda3923295acac4e941535d57e650f6",
+   "note": "The grounds say \"A single egg […]\". The Coues 1903 book gives \"colorless or nearly so, but more or less obscurely marked; size 2.70 × 1.80\", and the line keeps that figure as printed.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4",
+    "egglook"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book says the nestlings are covered with smoky-brown down, and resemble those of Lunda cirrata in both size and colour.",
+   "key_sha256": "0e8363ec1435c29806fdf6f96d224ba7e4014fde8c3279235cf8bee24e5e58bb",
+   "note": "The line closely follows Coues 1903: \"Nestlings are covered with smoky-brown down resembling those of Lunda cirrata both in size and color.\"",
+   "rests_on": [
+    "nestlings"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each night the chick is fed with a beak full of fish, the way puffins do it.",
+   "key_sha256": "cdbe7b597b6e17e31bd45cb4b0986b8de34df44629454d372e1d2a7025152e78",
+   "note": "The grounds say the chick is \"fed each night […])\". Leaving out the 35–45 days is no fault.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies poorly, so it prefers a nesting site on a slight slope, which helps it to take off.",
+   "key_sha256": "4d4a2c15e9d9dc9dabd1579f9cc2f4e3b259e6b3fbd4ad47252d020e9080bacd",
+   "note": "The grounds say it \"prefers nesting […].\"",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They are highly social birds, and monogamous: one mate, chosen for life.",
+   "key_sha256": "c4fb98edfd7cb7534a90439bf809bee61a4ab1388655377470257646631ad79d",
+   "note": "The grounds say \"monogamous and highly social\" and speak of choosing \"a lifetime mate\".",
+   "rests_on": [
+    "wp:Biology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once back at the colony, in the time before laying, the two mates forage in step with each other.",
+   "key_sha256": "b581334daba9d5d488a064aea405fb46f43fa21f6d98befe39ca994d05d24e82",
+   "note": "The grounds say pair-mates \"synchronize their foraging […]\", which the line restates.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "California, Alaska and Sakhalin are filled whole, though the sentence names the Channel Islands, the Aleutian Islands and Sakhalin Island. Washington is filled whole for islands off its coast. What the 1903 book names is not drawn; “About this map” lists it.",
+   "key_sha256": "2eaf7d9f5eea562e6888b8fc47c10007b23f18f9a7f4774e258ccca0c64753ad",
+   "note": "The line matches the map as its rule describes it: Breeds fills California, Alaska and Sakhalin for \"the Channel Islands\", \"the Aleutian Islands\" and \"Sakhalin Island\", Lives fills Washington for islands \"off of the […]\", and the book's places are listed as not drawn.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p2/s2",
+    "range"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Asia it breeds on Sakhalin Island, on the Korean Peninsula, and in Japan on Honshū and Hokkaidō. In North America it breeds from the Aleutian Islands of Alaska to the Channel Islands of California.",
+   "key_sha256": "0c52894d80d5aa6d6c4a3ec62c189a50ab5908958fc6722e433a444135ba1002",
+   "note": "The line restates the sentence \"breeds from California […].\"",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives it both coasts and the islands of the North Pacific, to Lower California and Japan. It calls the bird “not specially Arctic”, and says it has bred as far south as the Farallone Islands.",
+   "key_sha256": "5b383caaea0e78492ef539654444e0d923381b051d39fd5a704e521dd30e0785",
+   "note": "The line follows Coues 1903: \"Both coasts and islands of North Pacific to Lower California and Japan; not specially Arctic; has bred as far S. as the Farallone Islands.\"",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It spends the winter on waters both near the shore and far out, and shows some migration.",
+   "key_sha256": "dbd04de63062fa143b9cd377e97e27bd5f5489025fa865851ebd89cf64510b9c",
+   "note": "The line matches \"winters both in […]\", and keeps the hedge \"some\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From October to April a large number migrate over the pelagic waters of California, most of them from colonies that breed north of California. Auks living off the California coast stay in their areas.",
+   "key_sha256": "b2170e2cb868118dcf968dce77f351e9fd9702415769152276ad102725163220",
+   "note": "The line follows \"Between October and […]\" and \"Auks that reside […]\" without adding anything.",
+   "rests_on": [
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives it a wide range across the North Pacific.",
+   "key_sha256": "9b4dc104a8853ea479b468bfaf222895814cdd375f57b4110bb99c9561cfc297",
+   "note": "\"It ranges widely […]\" carries the line. The grounds do not show what kind of source this is, so the attribution to Wikipedia's article was not checked beyond that.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The feeding by night is thought to be an answer to gulls: to their preying and to their stealing of food.",
+   "key_sha256": "010ca4a509ad57ca3a82d51317083b474531097672a0e1421029fb468d67cb4b",
+   "note": "The grounds say only \"This nocturnal behaviour […]\", and they do not say which behaviour \"this\" refers to. Reading it as the night feeding of the chick (\"fed each night\") is plausible but not certain.",
+   "rests_on": [
+    "wp:Reproduction/p1/s6",
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under ultraviolet light its bill is fluorescent, and the horn most of all.",
+   "key_sha256": "a664d0fb10cb914760193c96f629d20beef52f51fb896576c228e55edb33b62a",
+   "note": "This matches \"The bill has […]\" and \"this phenomenon is […]\".",
+   "rests_on": [
+    "wp:Biology/p1/s3",
+    "wp:Biology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is likely to serve signalling for breeding; several bird species can detect cues in UV light. No difference between the sexes has been shown, but the amount does vary from one auk to another.",
+   "key_sha256": "dbc5f1c948857cf96189c22555283f54d7273e6e0332a85816430adbcc8b6626",
+   "note": "\"likely involved in […]\" and \"no evidence for […]\" carry the line, and the hedges are kept.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Biology/p1/s4",
+    "wp:Biology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two mates of a pair migrate separately outside the breeding season, though over similar areas.",
+   "key_sha256": "1689150003d9ee6e5901a1d9f8ca79fbdea7641683e0eabd964d878eb25add14",
+   "note": "This matches \"although they migrate […]\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A dive after prey can last up to 148 seconds.",
+   "key_sha256": "9b783d1741ca5a0e0dc4d8da66793266ca14b137374e47bad19e6e5c70999ac7",
+   "note": "\"up to 148 seconds\" matches \"for as long […]\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The puffins are its close relatives, which is why “rhinoceros puffin” has been put forward as a common name for it.",
+   "key_sha256": "de466cecc0f206f355cfb567a29bb10570d448f08fe1897c48a5362f9c0ac220",
+   "note": "This matches \"close relative of […]\" and \"Given its close […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it: unicorn puffin, horn-billed puffin and rhino auklet.",
+   "key_sha256": "a85a90bb1e845911fc1bf857a5a2e5d7fb003a575434d76e595b58fe452726e8",
+   "note": "The ground says \"also known as […]\", and the line names those three.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, Cerorhinca, has no other living species.",
+   "key_sha256": "1850bcfdb3e03341ba3b976dbdd49b61c8b0e270033561c0f8edc294eac6801b",
+   "note": "\"It is the […]\" means the genus has no other living species.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book names the genus Ceratorhina and gives it one species; it calls the size large for its subfamily.",
+   "key_sha256": "ffa219c392546f533d141c4c93d96ca3e083fe5a1725dbd7f8bba08bdf50ae2d",
+   "note": "Coues 1903, p. 1069, under the genus Ceratorhina: \"Size large for this subfamily. One species.\"",
+   "rests_on": [
+    "one",
+    "H:g"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the species the Unicorn Auklet or Horn-bill Auklet, and gives the English name “Rhinoceros Auklet” to the genus.",
+   "key_sha256": "d663c089ec622fe01af938bcead17bbcc6b91e5c9b14a069c7db00aab5c66411",
+   "note": "\"Unicorn Auklet. Horn-bill Auklet\" stand under C. monocerata, and \"Rhinoceros Auklet\" under CERATORHI'NA, which the grounds mark as the genus. The ellipsis hides the full genus entry, but the grounds place the name there.",
+   "rests_on": [
+    "H:s",
+    "H:g"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It explains “monocerata” from Greek: monos, only or single, and keras, horn.",
+   "key_sha256": "0adf71dde34a62707a38b8323c8baf5a5cd615a8fc1ac016ff18f54cd7d5fed8",
+   "note": "\"Gr. μόνος, monos, only, single; κέρας, keras, horn\" is in the same 1903 book.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s, each marked there as an adult weight.",
+   "key_sha256": "5548b653e9f55d43df2f4cad1ded04b18c9c98d12fd5356425a6f0324872f5fc",
+   "note": "Both Wikidata statements, 510 g male and 456 g female, carry \"object of statement has role: adult weight\".",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Both coasts and islands of North Pacific”, and the map does not draw it: a sea with its coasts and islands; no area of the map’s set has that name.",
+   "key_sha256": "bdd3037fff0d502ddc3fad57f8de50b3a7c36bdb8614800196d4eda6a12bafab",
+   "note": "\"Both coasts and islands of North Pacific\" names a sea with its coasts and islands, not an area of a fixed set of lands.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Lower California and Japan”, and the map does not draw it: a limit (“to”): the book gives the two lands as the ends of the range, not as places of their own.",
+   "key_sha256": "39602176b55fb9a86b35686d451dd9ac5b851b8ef2809c9b044578d793cd902d",
+   "note": "\"to Lower California and Japan\" gives the ends of the range after \"to\", a limit.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has bred as far S. as the Farallone Islands”, and the map does not draw it: a limit (“as far S. as”), and no area of the map’s set is named for those islands.",
+   "key_sha256": "b3f350ee5c48e9c8bda4b649de9b97a62856b2f2cf701d4a0a53f6a2d510bf9b",
+   "note": "\"has bred as far S. as the Farallone Islands\" is a southern limit. The set of map areas is not given here, but the map's listing shows no Farallone area.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s, each land whole. The Korean Peninsula, named in the first line below, is not drawn, and of Japan only Hokkaidō and Honshū are. The 1903 book’s words name a sea and the ends of a range; none of them is drawn.",
+   "key_sha256": "fa2e6e16461908e0c18d2b0900ee81a26580a202e80aaae0d4f1a127c90dddf3",
+   "note": "The map's words list Washington, California, Alaska, Hokkaido, Honshu and Sakhalin, all drawn from Wikipedia sentences, with no Korean Peninsula and no other part of Japan. The book's phrases are listed as not drawn; they are a sea and limits of the range, including the Farallone limit.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p2/s2",
+    "wp:Distribution/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Breeds”, for these words of Wikipedia’s: “California (the Channel Islands)”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b55fbdf3ff857f8fbcf82e491610acfce44f73f7f9d0d930c8c18f891d8962ce",
+   "note": "\"breeds from California […]\" puts breeding in a part of California, the Channel Islands. The page's rule lets a part fill the land whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “the Aleutian Islands in Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "27e96b63b38c29148366d400c51b0d025ec4a6228d19daf9f5a090c8e5102793",
+   "note": "The sentence says the bird \"breeds from California … to the Aleutian […]\". Alaska is named as a breeding place, and under the stated clause a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Hokkaido” and “Honshu” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Hokkaidō and Honshū”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9b1364c544ca6e197c6756f8440362291e33545da2f04832f63de4eb39a746b3",
+   "note": "\"breeds … Hokkaidō and Honshū, Japan\" names both areas plainly as breeding places, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sakhalin” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Sakhalin Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cdbedd4c57270cdc229b215d1b7773e7c9456b4754f4af31216a830644383307",
+   "note": "\"breeds … Sakhalin Island in Asia\" names Sakhalin plainly as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Washington” is filled and listed under “Lives”, for these words of Wikipedia’s: “Washington”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a46f7829e30637f75c95165fac09a91a29283df9d67dfd1b108d031d3132b02c",
+   "note": "The sentence names \"the Washington coast\" only to place islands where auklets feed (\"an island … off of the […]\"). It does not plainly say the bird lives in Washington; it speaks of feeding at islands off it, so the name may be only in passing.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The horn on its bill",
+   "key_sha256": "af29a96c774a28fce0e58102f57d5e6a89a1bd4c654026131b6ce99678904684",
+   "note": "\"Its name is […]\" and the 1903 book's \"large upright horn\" at the base of the upper mandible carry the title.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s3",
+    "horn",
+    "horn",
+    "winter",
+    "young",
+    "spring",
+    "wp:Biology/p1/s1",
+    "wp:Biology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, in a 1903 book",
+   "key_sha256": "10e7b60d6d2bc5fa8d3b943df6013717d2f7038c21e06edc5b3c2350d379162e",
+   "note": "Coues 1903 gives \"Length 14.00–15.50\" inches for adults of both sexes in summer, which is 35.6–39.4 cm. The title claims no more than that.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "10b0962050138043351bea9677fe56f440906e88726ae4de7b92eb3beda52065",
+   "note": "Wikidata states \"wingspan: 0.615 metre\", so \"Wings spread\" names the figure rightly. Wikidata's cited source concerns the Atlantic puffin, but the label claims nothing about the source.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "2a5845380a78e5a7ec02c8376da74f350985d37e0ba1ecc52acdd0a91e449191",
+   "note": "The 0.615 m figure is Wikidata's: \"Wikidata's item of the bird (Q903229) says: wingspan: 0.615 metre\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has:",
+   "key_sha256": "1065a60feb40026eaa1d4af6471515c1d2bc10e14465d7a9899da11c583db75f",
+   "note": "Coues 1903 gives \"extent 26.00\" inches, which is 66.0 cm. The line only says the book has it.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult male, on Wikidata",
+   "key_sha256": "f15837fdfc2937a334a9614e60ba1868bb01efcd9f3fe127397159329bdd8d2c",
+   "note": "Wikidata gives \"mass: 510 gram; sex or gender: male organism; role: adult weight\", which matches \"Adult male, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult female, on Wikidata",
+   "key_sha256": "627d55eba1facfb9ac65aa05e8f150711cd248a0fe39f2583359c2fd0a648a46",
+   "note": "Wikidata gives mass 456 gram, marked female organism, with the role adult weight. That matches \"Adult female, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "563e14f592a03bdeaa37d6707a76e9153a461acb6260d9eae8e77f2ed002c43b",
+   "note": "The title stands over the length, wingspan, masses, bill and plumage colours of the bird. All of these are size and look, and the title claims nothing beyond them.",
+   "rests_on": [
+    "len",
+    "wd:P2050",
+    "ext",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s3",
+    "summer",
+    "wp:lead/p3/s2",
+    "colors",
+    "plumes"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food and diving",
+   "key_sha256": "934dfb059d0ef052822de9a7fa2248b964a83ce84d428add2654e5e39335635b",
+   "note": "What stands under it is diet (fish, krill, squid, sand lance, anchovy, smelt) and the dive \"as deep […]\". \"Food and diving\" covers exactly that.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Diet_and_feeding/p1/s2",
+    "wp:Diet_and_feeding/p1/s3",
+    "wp:Diet_and_feeding/p2/s1",
+    "wp:Diet_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "93b98c452b2d5708830201e5194d11d1ac437d10265a44cc6621f38915f82622",
+   "note": "The quotation \"Egg single\" is from Elliott Coues, Key to North American Birds, vol. 2, 1903. A book of 1903 is the right kind of source and year.",
+   "rests_on": [
+    "egg"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "0d1ae7f377d74a91c560832b175b41e07aace7404fe494889aee2200365e18d4",
+   "note": "What stands under the title is the breeding range (California to the Aleutians, Japan, Korean Peninsula, Sakhalin), the birds feeding at islands off the Washington coast, the 1903 range and the wintering. All of these are where the bird lives, and the title claims no more.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range",
+    "range",
+    "range",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p2/s2",
+    "range",
+    "wp:Distribution/p1/s1",
+    "range",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "This night-time behaviour is thought to be an answer to gulls: to their preying and to their stealing of food.",
+   "key_sha256": "753b382f91110784e492b2974c1dff303cae4b0444951547d0d1ae8375beba27",
+   "note": "The grounds say \"believed to be […]\". \"Thought to be an answer\" keeps the hedge, and \"preying and stealing of food\" is a plain rendering of predation and kleptoparasitism.",
+   "rests_on": [
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "California, Alaska and Sakhalin are filled whole, though the sentence names the Channel Islands, the Aleutian Islands and Sakhalin Island. What the 1903 book names is not drawn; “About this map” lists it.",
+   "key_sha256": "5595258c2126ad3f78388b36ec57763017452bb028250758e4a2684879466b85",
+   "note": "The legend maps \"California (the Channel […] California, \"the Aleutian Islands […]\" to Alaska and \"Sakhalin Island\" to Sakhalin. The map's own words list the book's places as \"Named in the book, not drawn\". The grounds do not show that this list is headed \"About this map\", but nothing goes against it.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s, each land whole. In North America it fills the two ends of the stretch that the first line below gives, California and Alaska; no land between them is named, so none is drawn. The Korean Peninsula is not drawn, and of Japan only Hokkaidō and Honshū are. The 1903 book’s words name a sea and the ends of a range; none of them is drawn.",
+   "key_sha256": "ab8a400bc94b1eb42208e44be4d84854559e5812851cc7c7c0304a1caac5a37e",
+   "note": "Only the one sentence's lands are filled: California, Alaska, Hokkaido, Honshu and Sakhalin. California and Alaska are the ends of \"from California … to the Aleutian […]\", and the Korean Peninsula is not on the map. The book's \"North Pacific\" (a sea) and its limits \"to Lower California and Japan\" and \"as far S. as the Farallone Islands\" are listed as not drawn.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "c854e68e495ac552b0a40b88d672c259ee60d231e4ded37302d48ba70a3255e1",
+   "note": "The title stands over breeding places (\"breeds from California … Sakhalin Island\"), wintering (\"winters both in […]\") and residence (\"Auks that reside […]\"). It claims no more than these say.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range",
+    "range",
+    "range",
+    "wp:Distribution/p1/s1",
+    "range",
+    "wp:Distribution/p1/s1",
+    "range",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "which",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "California, Alaska and Sakhalin are filled whole, though the sentence names the Channel Islands, the Aleutian Islands and Sakhalin Island. What the 1903 book names is not drawn.",
+   "key_sha256": "70f953b6999345e42268aa8de5416669948450db88cfb2350cf75a82bfd04f18",
+   "note": "The legend maps “California (the Channel […] California, “the Aleutian Islands […]” to Alaska and “Sakhalin Island” to Sakhalin, so those lands are filled whole. The map lists only lands from the Wikipedia sentence (California, Alaska, Hokkaido, Honshu, Sakhalin), so nothing from Coues 1903 is drawn.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s, each land whole. In North America it fills the two ends of the stretch that the first line below gives, California and Alaska; no land between them is named, so none is drawn. The Korean Peninsula is not drawn, and of Japan only Hokkaidō and Honshū are. The 1903 book’s words name a sea and the ends of a range; none of them is drawn.",
+   "key_sha256": "8a58d33c505d001fc012381fa37eac7bef507dd6e5b02dc412d6e8ab499daa50",
+   "note": "The sentence says “breeds from California […]” and names no land between them. The map fills California, Alaska, Hokkaido, Honshu and Sakhalin, with no Korean Peninsula. The 1903 words name the North Pacific and limits (“to Lower California and Japan”, “as far S. as the Farallone Islands”), none of which the map draws for the book.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "a90c3de26dcefb5e40561a19b38b17f427aa8b2dbc3c6f2800c5bbcb4c74171a",
+   "note": "The title stands over the breeding range (“breeds from California … Sakhalin Island”), the wintering (“winters both in […]”) and the migration lines. “Where it lives” claims nothing beyond these.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range",
+    "wp:Distribution/p1/s1",
+    "range",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "doubt",
+   "line": "A 1903 book says of the genus, which has this one species: a large upright horn stands at the base of the upper mandible, the upper half of the bill, and the under mandible has an extra horny piece.",
+   "key_sha256": "a3e63e14a41954206ac507431cfb3e488fa6dc5b3bba2e13a0b1ea34628987e2",
+   "note": "The grounds carry 'base of upper mandible with a large upright horn' and 'under mandible with an accessory horny piece', said of the genus Ceratorhina with 'One species', 1903. The gloss 'the upper half of the bill' is not in the grounds, which never define the upper mandible.",
+   "rests_on": [
+    "horn",
+    "one"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "The horn on its bill",
+   "key_sha256": "d1a27c7c409fb265d71c9a8d2d4e6112f26deb9ff000eab7be789f20a705575b",
+   "note": "The grounds carry 'a horn-like […] Coues's 'base of upper mandible with a large upright horn'. A title naming the horn on its bill claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s3",
+    "horn",
+    "one",
+    "horn",
+    "winter",
+    "young",
+    "spring",
+    "wp:Biology/p1/s1",
+    "wp:Biology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "632",
+   "verdict": "true",
+   "line": "A 1903 book says of the genus, which has this one species: a large upright horn stands at the base of the upper mandible, and the under mandible has an extra horny piece.",
+   "key_sha256": "c56c38abab9171f1f1494bb552028b80d708bc60e67b2d13516bd9624aa857a9",
+   "note": "Coues's Key, 1903, p. 1069, says \"base of upper mandible with a large upright horn, and under mandible with an accessory horny piece\" and \"One species\" of the genus. \"Extra\" is a plain word for \"accessory\".",
+   "rests_on": [
+    "horn",
+    "one"
+   ]
+  },
+  {
+   "bird": "Cerorhinca monocerata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "632",
+   "verdict": "true",
+   "line": "The horn on its bill",
+   "key_sha256": "3ad7abf3435047c8eb74668d3dff2057f196e12707e96e23045dcd3679225f9a",
+   "note": "The grounds below the title speak throughout of \"a horn-like […]\" and \"the prominent horn […]\". The title claims nothing more than that the bird has a horn on its bill.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s3",
+    "horn",
+    "one",
+    "horn",
+    "winter",
+    "young",
+    "spring",
+    "wp:Biology/p1/s1",
+    "wp:Biology/p1/s2"
+   ]
+  }
+ ]
+}

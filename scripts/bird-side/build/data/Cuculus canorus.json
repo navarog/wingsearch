@@ -1,0 +1,761 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cuculus canorus",
+ "common": "Common Cuckoo",
+ "card": {
+  "id": 81,
+  "common": "Common Cuckoo",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 57,
+  "egg_limit": 0.0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "These brood parasites' eggs can match host species' eggs in color and pattern.",
+  "power": "When another player takes the “lay eggs” action, this bird lays 1 [egg] on another bird with a [bowl] or [ground] nest.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 216,
+   "page": "205",
+   "lines": [
+    [
+     216,
+     28
+    ],
+    [
+     216,
+     28
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "205",
+     "text_layer": "1104. Cuculus canorus. The Cuckoo,",
+     "text": "1104. Cuculus canorus. The Cuckoo.",
+     "differences": [
+      {
+       "text_layer": "The Cuckoo,",
+       "scan": "The Cuckoo."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Cuculus canorus, “The Cuckoo”: the card's bird",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 218,
+   "page": "207",
+   "lines": [
+    [
+     218,
+     5
+    ],
+    [
+     218,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 218,
+     "page": "207",
+     "text_layer": "Length about 13; tail 6*7 to 7*3; wing 8 to 9, and occasionally longer; tarsus # 8; bill from gape 1*25.",
+     "text": "Length about 13; tail 6·7 to 7·3; wing 8 to 9, and occasionally longer; tarsus ·8; bill from gape 1·25.",
+     "differences": [
+      {
+       "text_layer": "6*7",
+       "scan": "6·7"
+      },
+      {
+       "text_layer": "7*3",
+       "scan": "7·3"
+      },
+      {
+       "text_layer": "# 8",
+       "scan": "·8"
+      },
+      {
+       "text_layer": "1*25",
+       "scan": "1·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 218,
+   "page": "207",
+   "lines": [
+    [
+     218,
+     7
+    ],
+    [
+     218,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 218,
+     "page": "207",
+     "text_layer": "A migratory bird found at one season or another throughout the greater part of the Old World and even in Australia.",
+     "text": "A migratory bird found at one season or another throughout the greater part of the Old World and even in Australia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 218,
+   "page": "207",
+   "lines": [
+    [
+     218,
+     9
+    ],
+    [
+     218,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 218,
+     "page": "207",
+     "text_layer": "The Cuckoo, m the months from July to April, may be found in almost any part of India, Ceylon, or Burma, but to the southward is of rare occurrence.",
+     "text": "The Cuckoo, in the months from July to April, may be found in almost any part of India, Ceylon, or Burma, but to the southward is of rare occurrence.",
+     "differences": [
+      {
+       "text_layer": "Cuckoo, m the",
+       "scan": "Cuckoo, in the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 218,
+   "page": "207",
+   "lines": [
+    [
+     218,
+     11
+    ],
+    [
+     218,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 218,
+     "page": "207",
+     "text_layer": "It is common throughout the Himalayas and the hills of Afghanistan and Baluchistan in the breeding-season, May and June, but it has been found at the same period, April, May, and June, by several observers, by myself amongst others, in the forest country between Chutia Nagpur and the Godavari, so that it probably breeds there.",
+     "text": "It is common throughout the Himalayas and the hills of Afghanistan and Baluchistan in the breeding-season, May and June, but it has been found at the same period, April, May, and June, by several observers, by myself amongst others, in the forest country between Chutia Nagpur and the Godávari, so that it probably breeds there.",
+     "differences": [
+      {
+       "text_layer": "Godavari",
+       "scan": "Godávari"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 218,
+   "page": "207",
+   "lines": [
+    [
+     218,
+     19
+    ],
+    [
+     218,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 218,
+     "page": "207",
+     "text_layer": "Wardlaw Bamsay found this species common in Barennee in March, and Oates shot a very young bird in Pegu on August 8th, so it probably breeds in the Burmese hills.",
+     "text": "Wardlaw Ramsay found this species common in Karennee in March, and Oates shot a very young bird in Pegu on August 8th, so it probably breeds in the Burmese hills.",
+     "differences": [
+      {
+       "text_layer": "Bamsay",
+       "scan": "Ramsay"
+      },
+      {
+       "text_layer": "Barennee",
+       "scan": "Karennee"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 218,
+   "page": "207",
+   "lines": [
+    [
+     218,
+     23
+    ],
+    [
+     218,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 218,
+     "page": "207",
+     "text_layer": "The food of the Cuckoo consists of caterpillars, grubs, worms, and soft-bodied insects.",
+     "text": "The food of the Cuckoo consists of caterpillars, grubs, worms, and soft-bodied insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 218,
+   "page": "207",
+   "lines": [
+    [
+     218,
+     24
+    ],
+    [
+     218,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 218,
+     "page": "207",
+     "text_layer": "The flight is switt and singularly like that of a Hawk.",
+     "text": "The flight is swift and singularly like that of a Hawk.",
+     "differences": [
+      {
+       "text_layer": "switt",
+       "scan": "swift"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 218,
+   "page": "207",
+   "lines": [
+    [
+     218,
+     25
+    ],
+    [
+     218,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 218,
+     "page": "207",
+     "text_layer": "The bisyllabic call, from which the bird derives its name in many languages, is only heard in the breeding-season, and is peculiar to the male bird.",
+     "text": "The bisyllabic call, from which the bird derives its name in many languages, is only heard in the breeding-season, and is peculiar to the male bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 218,
+   "page": "207",
+   "lines": [
+    [
+     218,
+     30
+    ],
+    [
+     218,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 218,
+     "page": "207",
+     "text_layer": "The breeding-season, in India, is in May and June, and eggs of this bird have been found in the nests of Pipits ( Oreocorys sylvanus and Anthus similis ), Bush-Chats ( Pratincola cajprata , P. maura , Oretcola ferrea), and the Magpie-Bobin (Cojosychus saularis).",
+     "text": "The breeding-season, in India, is in May and June, and eggs of this bird have been found in the nests of Pipits (Oreocorys sylvanus and Anthus similis), Bush-Chats (Pratincola caprata, P. maura, Oreicola ferrea), and the Magpie-Robin (Copsychus saularis).",
+     "differences": [
+      {
+       "text_layer": "( Oreocorys",
+       "scan": "(Oreocorys"
+      },
+      {
+       "text_layer": "similis )",
+       "scan": "similis)"
+      },
+      {
+       "text_layer": "( Pratincola cajprata ,",
+       "scan": "(Pratincola caprata,"
+      },
+      {
+       "text_layer": "P. maura ,",
+       "scan": "P. maura,"
+      },
+      {
+       "text_layer": "Oretcola",
+       "scan": "Oreicola"
+      },
+      {
+       "text_layer": "Magpie-Bobin",
+       "scan": "Magpie-Robin"
+      },
+      {
+       "text_layer": "Cojosychus",
+       "scan": "Copsychus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 218,
+   "page": "207",
+   "lines": [
+    [
+     218,
+     34
+    ],
+    [
+     218,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 218,
+     "page": "207",
+     "text_layer": "The eggs vary greatly in colour, some are much pmker than others; the ground-colour varies from white to pink, spotted, streaked, and mottled with brownish or yellowish red and pale purple.",
+     "text": "The eggs vary greatly in colour, some are much pinker than others; the ground-colour varies from white to pink, spotted, streaked, and mottled with brownish or yellowish red and pale purple.",
+     "differences": [
+      {
+       "text_layer": "pmker",
+       "scan": "pinker"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n218/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "names",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 216,
+   "page": "205",
+   "lines": [
+    [
+     216,
+     41
+    ],
+    [
+     216,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "205",
+     "text_layer": "The European Cuckoo, Jerdon; Phuphu, H., Dehra Dun; Kupwdh , Kumaun; Kukku, Lepcha; Akku, Bhot.",
+     "text": "The European Cuckoo, Jerdon; Phuphu, H., Dehra Dún; Kupwah, Kumaun; Kukku, Lepcha; Akku, Bhot.",
+     "differences": [
+      {
+       "text_layer": "Dehra Dun",
+       "scan": "Dehra Dún"
+      },
+      {
+       "text_layer": "Kupwdh ,",
+       "scan": "Kupwah,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n216/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n216/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap60",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 217,
+   "page": "206",
+   "lines": [
+    [
+     217,
+     18
+    ],
+    [
+     217,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 217,
+     "page": "206",
+     "text_layer": "Fig. 60.—Head of C. ccmona, ]",
+     "text": "Fig. 60.—Head of C. canorus, ¹⁄₁",
+     "differences": [
+      {
+       "text_layer": "ccmona, ]",
+       "scan": "canorus, ¹⁄₁"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n217/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n217/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "range2",
+     "nest1",
+     "range3",
+     "food2",
+     "voice1",
+     "nest2",
+     "nest3",
+     "nest4",
+     "names",
+     "cap60"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 216,
+   "parts": [
+    [
+     "Nat. l, p. 168;",
+     "322; id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 216,
+   "parts": [
+    "B. xl,pt. 2, p 209; Cock Sf Marsh, 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 216,
+   "parts": [
+    "F. i, p. 351; Adam, ibid. p. 373; Kume, 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 216,
+   "parts": [
+    "F, iv, p. 288; xi, p. 69; id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 216,
+   "parts": [
+    [
+     "Cat. no. 199;",
+     "253; id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 216,
+   "parts": [
+    [
+     "Ibis, 1881, p.",
+     "Shelley, Cat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 218,
+   "parts": [
+    [
+     "At times the",
+     "are exceptional."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "range2",
+  "nest1",
+  "range3",
+  "food2",
+  "voice1",
+  "nest2",
+  "nest3",
+  "nest4",
+  "names",
+  "cap60"
+ ]
+}

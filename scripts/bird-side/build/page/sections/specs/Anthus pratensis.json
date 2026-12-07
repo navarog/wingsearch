@@ -1,0 +1,797 @@
+{
+ "bird": "Anthus pratensis",
+ "slug": "meadow-pipit",
+ "name": "Meadow Pipit",
+ "sources": {
+  "wikipedia": "Meadow_pipit",
+  "wikidata": "Q26956"
+ },
+ "why": [
+  "The lead is the cuckoo: the article counts this bird among the cuckoo’s chief hosts, and the 1899 book tells where the cuckoo’s egg is most often put into its nest. The book’s picture stands beside it.",
+  "The article is short (30 sentences) but gives numbers, and they are drawn: the length against the book’s wing, how closely pairs breed in the north and in the south, and the days to hatching and to fledging. The map is the 1899 book’s, with the winter lands, the lands of the whole year and Greenland from the article’s first two sentences."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf283",
+  "alt": "An old black-and-white engraving of a small bird standing on rough ground, seen from the side and facing left. It has a thin pointed bill, a dark eye, dark streaks on its pale breast and long toes with long claws; tufts of grass grow behind it.",
+  "credit": "From Saunders, 1899, p. 133, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The cuckoo’s host",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The cuckoo uses the meadow pipit’s nest. Of all the cuckoo’s nest hosts, this bird ranks among the most important.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "nest4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book says that in many districts the cuckoo commonly places her egg in this bird’s nest, especially on the moorlands, where other small birds are comparatively scarce.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is important prey as well, for the merlin and for the hen harrier.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14.5–15",
+        "unit": "cm",
+        "as": "14.5–15 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "15–22",
+        "unit": "g",
+        "as": "15–22 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure; that is 26 cm."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its upper side is mainly brown and its underside buff, and most of the plumage carries darker bars. The tail is brown too, with a narrow white edge down each side.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The bill is thin, and the legs are a pale pinkish yellow.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is mainly a bird of open country that is not farmed, or farmed only lightly: heathland, moorland and grassland, for example. Small numbers are found on arable land too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2",
+      "say": "Saltmarshes are used as well in winter, and open woodland sometimes.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "Northward in its range it is abundant; further south it is less common. On the uplands of Britain it is generally the commonest of the birds that breed.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "dens",
+      "say": "On the same measure of land, northern Scandinavia holds 80 breeding pairs, southern grassland 5 to 20, and arable farmland just one.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects” and “seeds” are an 1899 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects and other invertebrates make up most of its food. Mostly these are small things, under 5 mm long.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Seeds of heather, rushes, sedges and grasses are eaten too, as are crowberry berries, in winter especially.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "(usually often three to five) eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "usually 4–6 in number",
+         "to": "usually 4–6 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Broods in a season",
+       "stat": {
+        "id": "broods",
+        "word": "nest3",
+        "from": "Two broods are generally reared",
+        "to": "Two broods are generally reared"
+       },
+       "whose": "An 1899 book’s words."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days to hatching",
+        "stat": {
+         "id": "incub",
+         "fig": "11–15",
+         "unit": "days",
+         "as": "11–15 days",
+         "on": [
+          "wp:Breeding/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Days from hatching until the chicks fledge",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "10–14",
+         "unit": "days",
+         "as": "10–14 days",
+         "on": [
+          "wp:Breeding/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests on the ground and hides the nest in thick plant growth.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book puts the nest in a hollow of level ground or in the side of a bank, often in ling, and has it built of dry grass with a lining of finer stuff.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, an 1899 book says, are greyish-white, sometimes with a green tint and sometimes a pinkish one, and thickly mottled with shades of brown.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It always feeds on the ground. To watch for predators, though, it uses raised perches such as a shrub, a fence line or an electric wire.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1899 book describes it working its way among grass or heather with a slow creeping movement and, now and then, a quick run.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It calls “tsi-tsi”, faintly.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "It sings on a short song flight. The song is simple and repeats itself.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "Near its end the meadow pipit’s song gets faster; a tree pipit’s gets slower.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "The breeding-range extends over the greater part of Europe",
+       "to": "The breeding-range extends over the greater part of Europe"
+      }
+     },
+     {
+      "area": "GBR",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "name1",
+       "from": "most abundant member of the genus throughout the British Islands",
+       "to": "most abundant member of the genus throughout the British Islands"
+      }
+     },
+     {
+      "area": [
+       "FRO",
+       "ISL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat2",
+       "from": "In the Færoes and Iceland the Meadow-Pipit is common in summer",
+       "to": "In the Færoes and Iceland the Meadow-Pipit is common in summer"
+      }
+     },
+     {
+      "area": "TUR",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "it is found in Asia Minor",
+       "to": "it is found in Asia Minor"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "in South Greenland a solitary wanderer was obtained in 1845",
+       "to": "in South Greenland a solitary wanderer was obtained in 1845"
+      },
+      "why": "the book has a single wanderer there, a straggler"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "from the North Cape to the Pyrenees",
+       "to": "on passage or in winter"
+      },
+      "why": "limits (“from … to …”) of the breeding range, the last of them only “perhaps”; then the lands round a sea, a name that no area of the map’s set has"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "Palestine, Western Turkestan, and the valley of the Ob in Siberia",
+       "to": "Palestine, Western Turkestan, and the valley of the Ob in Siberia"
+      },
+      "why": "the Palestine of 1899 may be a wider land than the area “State of Palestine” of the map’s set; Western Turkestan is an old name that no area of the set has; and the valley of a river is not a land (the book names Siberia only to say where that river is)"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "its southern wanderings reach North Africa, from Morocco to Egypt",
+       "to": "its southern wanderings reach North Africa, from Morocco to Egypt"
+      },
+      "why": "the book says how far south its wanderings reach, which is an end of them, bounded by two limits (“from … to”)"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, though the book says “the greater part” of it and knows the bird in the basin of the Mediterranean mainly as a visitor on passage or in winter. Inside Europe the United Kingdom, for the British Islands, and the Faroe Islands and Iceland are drawn as “Lives”; Ireland keeps the fill of Europe. Turkey stands for the book’s Asia Minor. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "nest1",
+     "name1",
+     "habitat2",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "sub-southern-europe",
+      "sub-northern-africa"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "southern Europe, North Africa"
+     }
+    },
+    {
+     "area": "sub-western-europe",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "western Europe"
+     }
+    },
+    {
+     "area": "GRL",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s1",
+      "from": "south-eastern Greenland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for those marked “Wikipedia”: Southern Europe and Northern Africa as winter lands, Western Europe for the whole year, and Greenland, filled whole though the first line below names its south-east. Of south-western Asia only the book’s Turkey is drawn. No area is filled for the Caucasus Mountains.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range runs from Iceland and the south-east of Greenland eastward to just beyond the Ural Mountains of Russia. Southward it reaches Romania and the middle of France.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Further south, in mountains of Italy, Spain and the northern Balkans, a few breeding pairs are on record, cut off from the main range. So is a population in the Caucasus Mountains.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In western Europe it stays all year, though even there many move to the lowlands or to the coast for winter. Across most of its range it is a migrant, and winters in North Africa, the south of Europe and south-western Asia.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book says considerable numbers leave “our shores” altogether in autumn, and that a return migration takes place in spring.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An estimate puts the total at 12 million pairs.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fall in numbers on French farmland",
+       "stat": {
+        "id": "drop",
+        "fig": "68",
+        "unit": "%",
+        "as": "68%",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Wikipedia’s article says its numbers have gone down in general for the last 17 years, most of all on French farmland.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The name “pipit” is a sound put into letters: this very bird’s call note.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book, which also calls it the Titlark, says its scent is very strong, and that dogs “point” it more often than any other ground-bird.",
+      "on": [
+       "habits2",
+       "name1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its hind claw is strikingly long: longer than the hind toe, an 1899 book says, and only slightly curved.",
+      "on": [
+       "wp:Description/p1/s3",
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758. He named it Alauda pratensis.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Anthus was what Latin called some small bird of the grasslands; Pliny the Elder mentions it. Pratensis, from pratum, a meadow, stands for “of a meadow”.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Folk names that are no longer in use: “titling”, “tit lark”, “peet lark” and “chit lark”. They point to how small it is, and to a slight likeness to a lark.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "An 1899 book has it generally known as the Titlark, and locally as Titling, Moss-cheeper or Ling-bird, among other names.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A tree pipit has a shorter hind claw and stronger markings on its face; it is also a little bigger and not so heavily streaked.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the page ran long; the hind claw is among the fun facts"
+  },
+  {
+   "say": "The red-throated pipit is like it too; its bars are heavier, and its throat is orange-red in summer.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a second look-alike; the page ran long"
+  },
+  {
+   "say": "An 1899 book: in summer it is nearly as much at home on high moors as on lowland pastures, but in winter it leaves the bleaker places for more sheltered ones, especially near the sea coast.",
+   "on": [
+    "range1"
+   ],
+   "why": "the page ran long; the second line under the map has the winter move to the lowlands or the coast"
+  },
+  {
+   "say": "An 1899 book lists insects, worms, small snails and molluscs, with seeds in winter.",
+   "on": [
+    "food1"
+   ],
+   "why": "the book’s insects and seeds stand under the two food pictures; the build has no picture for worms or snails"
+  },
+  {
+   "say": "A clutch can be as small as two eggs or as large as seven.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long; the usual clutch stands as the figure"
+  },
+  {
+   "say": "Two broods a year are the usual number.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the 1899 book says the same and its words stand as the figure: the page may show only 37 of Wikipedia’s own words, and the other figures needed them"
+  },
+  {
+   "say": "An 1899 book calls the song rather shrill, and says it is generally given on the wing but sometimes from a stone or a low bush.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page ran long; the article’s song flight is shown"
+  },
+  {
+   "say": "An 1899 book calls its flight jerky and wavering.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1899 book knew of one lone wanderer in South Greenland, obtained in 1845.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran long; it stands among the places the map does not draw, and in the doubts"
+  },
+  {
+   "say": "Thomas Pennant’s use of the name “pipit” in 1768 is the first on record.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "a date and a man’s name; the fun fact keeps to the call"
+  },
+  {
+   "say": "Its genus today is Anthus. Johann Matthäus Bechstein, a German naturalist, introduced that genus in 1805; the meadow pipit is its type species.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "needs “genus” and “type species” explained; not for a child of ten"
+  },
+  {
+   "say": "The place the name is tied to, its type locality, is Sweden.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "needs “type locality” explained"
+  },
+  {
+   "say": "An 1899 book heads its account “The Meadow-Pipit” and calls the bird the smallest of its genus in the British Islands, and the most abundant.",
+   "on": [
+    "H:s",
+    "name1"
+   ],
+   "why": "the page ran long; the book’s words on its abundance stand in the map’s legend"
+  },
+  {
+   "say": "An 1899 book gives the eggs’ measurements as ·78 by ·57 in.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a measure in inches that the proved data holds as words, not as a number; little for a child"
+  },
+  {
+   "say": "An 1899 book describes the grown male: olive-brown above with dark stripes, dull white below with brownish-black streaks, the outer pair of tail feathers partly white.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s shorter description stands under Size and look; the book’s hind claw is a fun fact"
+  },
+  {
+   "say": "Birds that breed in Ireland and in the west of Scotland are a little darker than the rest.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the article names them as a subspecies in one place and says in another that there is none; told in the doubts"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives 14.5–15 cm; the 1899 book’s 5·75 inches is 14.6 cm and lies inside that span. The article’s stands on the face, the book’s behind the “i”.",
+  "The wingspan is Wikidata’s 0.26 metre (its source is a paper on the flight speeds of birds); the article has none. The card prints 23.",
+  "The weight: the article’s 15–22 g stands. Wikidata’s only mass is 2.06 gram, marked “birth weight”; it is not shown.",
+  "The clutch: the article’s sentence gives a span of two to seven and, in brackets, three to five with the two words “usually often” before it; the page shows 3–5 as the usual clutch. The 1899 book says usually 4–6. Both are shown.",
+  "The broods: the article and the 1899 book agree on two (the article “usually”, the book “generally”). The book’s words stand as the figure, because the page was two words over the 37 of Wikipedia’s own that it may show.",
+  "How closely it breeds: the pinned text of the article writes the densities as pairs to the “km”, each with a figure to the square mile in brackets beside it. The stored page of the article has a raised 2 after “km”, which the text cut from it lost: a square kilometre is meant. The three densities are told in a line that names no unit and says only that they are counted on the same measure of land; as rows of a ruler without their unit a second reader doubted them.",
+  "The decline: the article speaks of 17 years and names no year to count them from; the page says “the last 17 years” and names the article as the one that says so.",
+  "Subspecies: the article says under Taxonomy that no subspecies are recognised, and under Description that the darker birds of western Scotland and of Ireland are often set apart as one. The page says neither.",
+  "The look: the article calls the bird “indistinguishable-looking” on the ground and does not say from what; the page leaves the word out.",
+  "The folk names: the article calls them old and no longer used; the 1899 book has the bird generally known as the Titlark in its day. Both are told under Its names, each with its source.",
+  "The lead: the cuckoo is taken as what the bird is known for. Its abundance (the commonest breeding bird of Britain’s uplands, the article says) stands under Habitat, and the name “pipit”, which comes from its call, among the fun facts.",
+  "Greenland: the 1899 book knew one wanderer from South Greenland, taken in 1845, and that is not drawn. The article’s opening sentence has the breeding range begin in the south-east of Greenland; for it Greenland is filled whole as “Breeds”. A first reader doubted the clause “part” (the name stands after “from”, as the western end of the range), so the place now says the clause “end”: only the sea lies between Greenland and the filled Iceland. The two sources are 127 years apart and are not reconciled here.",
+  "The map, Europe: the book’s words for the breeding range fill the continent whole, which in the map’s set reaches the Urals; the book says the greater part, and knows the bird round the Mediterranean mainly on passage or in winter (the line under the legend says so, after a reader called a first wording false). Its limits (the North Cape, the Pyrenees, northern Italy, the Carpathians) are not drawn. Inside Europe the United Kingdom (for the book’s British Islands) and the Faroe Islands and Iceland are drawn as “Lives”, not “Breeds”: of the first the book says only that the bird is most abundant there, of the others that it is common in summer. Ireland was filled with the United Kingdom at first; a second reader would not take “the British Islands” for a name of Ireland, so it keeps the “Breeds” of the filled Europe.",
+  "The map, the winter lands: Southern Europe and Northern Africa are filled as “Winters” for the article’s second sentence (clause “named”), each a subregion of the map’s set; Northern Africa there holds Sudan and Western Sahara too. The book’s North Africa is not drawn from the book: it is named as the reach of the bird’s southern wanderings, between Morocco and Egypt. The book agrees on the Mediterranean: there the bird is known mainly on passage or in winter.",
+  "The map, Western Europe: filled as “All year” for the article’s second sentence (clause “named”). The subregion of the map’s set holds France, the Low Countries, Germany, Switzerland and Austria, and not the United Kingdom or Ireland, which the article may well mean first; the United Kingdom keeps the book’s “Lives”, and Ireland the “Breeds” of the filled Europe.",
+  "The map, Asia: Turkey is filled for the book’s Asia Minor. The book’s Palestine was first drawn as the State of Palestine; a second reader doubted it, since the Palestine of 1899 was a wider land, and it now stands among the places not drawn. The article’s south-western Asia is not filled: the map’s set has Western Asia, a name that may not mean the same lands, and a fill of it would paint over the book’s Turkey. Western Turkestan and the valley of the Ob have no area of their own. The Caucasus, where the article has a cut-off population, is a range of mountains and is not filled.",
+  "Spain and Italy: the article has a few cut-off pairs breeding in their mountains. They are not filled as breeding lands (a hedge, and cut off); both lie inside Southern Europe, which is filled as “Winters”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence on a status, so nothing stands beside it.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The picture: the book’s engraving on p. 133 carries no lettering and no maker’s name that was read; it has no caption.",
+  "Length: the page is above the guide’s aim of 800 words on the face; the map with its legend, which quotes the book, and the lines under it take a large part. The cuts made to stay at 60 statements are among the candidates.",
+  "The book’s measures: the 1899 book’s length and wing are a male’s on the book’s page, but the words of the passages do not name the sex, and a second reader refused a row named for a male. They are not shown; the length on the face is the article’s."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,772 @@
+{
+ "bird": "Fringilla montifringilla",
+ "slug": "brambling",
+ "name": "Brambling",
+ "sources": {
+  "wikipedia": "Brambling",
+  "wikidata": "Q188877"
+ },
+ "why": [
+  "The lead is the winter flock: the article tells of flocks of thousands, even millions, that gather where beech mast is plentiful, and the 1899 book knew the bird as numerous in hard winters near beech woods. A child can picture a million birds in one flock.",
+  "The article is short (37 sentences), so few of its own words may stand; they go to the clutch and to the days in the nest. The measures of the bird rest on the book and on Wikidata, because the article has its own only in a list. The picture and the map are the 1899 book’s; one winter land is added from a sentence."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf353",
+  "alt": "An old black-and-white engraving of a small bird perched on a thin twig, seen from behind with its head turned to the left. It has a short pointed bill, scale-like marks on its head and back, and dark wings with pale bars; a few leaves hang from the twig below it.",
+  "credit": "From Saunders, 1899, p. 185, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The great winter flocks",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In winter the bramblings of Europe gather in big flocks. Sometimes one flock holds thousands of birds, or even millions.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Flocks that large form above all when there is plenty of beech mast, the seed of beech trees.",
+      "on": [
+       "wp:Migration/p1/s2",
+       "wp:Migration/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Beech mast is not something they must have in winter. Still, a winter flock will keep on the move until it has found some.",
+      "on": [
+       "wp:Migration/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book on British birds says that in hard winters it may be very numerous, most of all near beech woods, and that in other years it is not noticed.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length, in an 1899 book",
+        "stat": {
+         "id": "len",
+         "number": "len"
+        }
+       },
+       {
+        "label": "One wing, in that book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "wing"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "heavy",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure, for an adult."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A small bird of the finch family, about the size of a common chaffinch and shaped much like one.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male in breeding plumage is very distinctive: his belly is white, his breast orange, his upper parts dark and his head black.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1899 book calls his head, cheeks, nape and back glossy blue-black, and his throat and breast reddish-fawn.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A female or a younger bird is less distinctive, and looks more like some chaffinches.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For breeding it prefers open woodland of conifers or birch.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "As a rule it breeds higher up than the chaffinch does, says an 1899 book.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In winter it lives mostly on seeds, but in summer on insects.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food2",
+      "quote": "food1"
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–7",
+        "unit": "eggs",
+        "as": "usually contains 5–7 eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "6–7 in number",
+         "to": "6–7 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "11–12",
+        "unit": "days",
+        "as": "11–12 days",
+        "on": [
+         "wp:Breeding/p1/s9"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "incub-wd",
+         "wd": "P7770"
+        }
+       }
+      },
+      {
+       "kicker": "Days till the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "13–14",
+        "unit": "days",
+        "as": "13–14 days",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest, usually high up against the trunk of a tree.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Outside, the nest may hold strips of birch or juniper bark, cobwebs, heather, grass and lichen. Inside is a lining of hair, soft grass and feathers.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "An 1899 book finds the nest usually where a branch meets the stem of a birch or a fir, but sometimes in small juniper bushes, and largely made of birch bark.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are spotted and blotched with pink to rusty red, on a ground that may be anything between light blue and dark olive-brown.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "On average an egg measures 19.4 mm by 14.5 mm.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The brambling is almost wholly a migrant.",
+      "on": [
+       "wp:Migration/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1899 book: every year many reach the north-east coast of England all through October, and by the middle of March almost all have gone back to their breeding grounds in the north.",
+      "on": [
+       "voice1",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1899 book says that several pairs generally breed in company.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "One egg is laid each day. Once the last is laid the female sits on them, and when the young hatch both parents feed and care for them.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s9",
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice",
+      "say": "An 1899 book gives its call note as a harsh “chib”. The male in the breeding season, it says, utters a long “cree”, wearisome and often repeated, much louder than the greenfinch’s.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "JPN",
+       "CHN",
+       "IND",
+       "TUR",
+       "con-europe"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat3",
+       "from": "on migration it occurs in Japan",
+       "to": "the whole of Europe"
+      }
+     },
+     {
+      "area": "su-ENG",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "voice1",
+       "from": "Throughout October many arrive annually on the north-east coast of England",
+       "to": "especially the Humber district"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "nest1",
+       "from": "By the middle of March almost all have returned",
+       "to": "northern breeding-grounds"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat3",
+       "from": "it breeds throughout the sub-Arctic pine and birch forests",
+       "to": "from Norway to Kamchatka"
+      },
+      "why": "the two ends of a stretch (“from … to …”), and forests that no area of the map’s set names"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat3",
+       "from": "it is only in very severe winters",
+       "to": "the African side of the Mediterranean"
+      },
+      "why": "the book has it there only in very severe winters, and a shore named by its sea is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "in Cornwall and Wales its appearance is very uncertain",
+       "to": "in Cornwall and Wales its appearance is very uncertain"
+      },
+      "why": "the book calls its appearance there very uncertain, so neither gets a fill of its own; and Cornwall is no area of the map’s set"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled whole for the book’s “Northern India”, Turkey for its “Asia Minor”, England for its north-east coast. The breeding forests “from Norway to Kamchatka” and the African side of the Mediterranean are not drawn: “About this map” says why.",
+    "on": [
+     "habitat3",
+     "voice1",
+     "nest1",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PAK",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Pakistan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899, but for Pakistan (Wikipedia’s). “Lives” stands for the book’s “on migration”. Nothing is marked “Breeds”: of the breeding forests the book names only the two ends, Norway and Kamchatka. North Africa, in the last line below, is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In the breeding season it is widespread in forests, from northern Europe eastward right across the Palearctic.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1899 book has it breeding in forests from Norway to Kamchatka.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its winter lands: Japan and China, the north of India and of Pakistan, North Africa and southern Europe.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "There are about 100 million to 200 million bramblings in the world, and their number is going down.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its nests can fall prey to the Siberian jay and to the carrion crow.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "The common cuckoo is often a parasite of its nests.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In autumn and winter the black feathers of its head and back have wide reddish-brown edges. In spring the edges are shed, an 1899 book says.",
+      "on": [
+       "habitat4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The book adds that its woodcut shows the bird like this.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The bird has no connection with the common blackberry, or bramble. So where the name “brambling” comes from is uncertain.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Bramblings often stray into Alaska on migration, and scattered records of the bird come from across the north of the United States and the south of Canada.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names it has had: mountain finch, and cock o’ the north.",
+      "on": [
+       "wp:lead/p1/s2",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Linnaeus listed it in 1758 under the scientific name it still has, Fringilla montifringilla.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Montifringilla joins the Latin words for mountain and for finch.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "William Turner, an English naturalist, used the name “bramlyng” in 1544. The spelling of today, “brambling”, came into use later that century.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Moving on until beech mast turns up may be the flocks’ way of not competing with chaffinches: an adaptation.",
+   "on": [
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5"
+   ],
+   "why": "hard for a child of ten, and the article gives it as a “may be”; the lead has the search for beech mast"
+  },
+  {
+   "say": "Except on a breeding male, whose bill is black, a brambling’s bill is yellow; a chaffinch’s is dull pinkish or, on a breeding male, grey.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the page ran long; the 1899 book’s yellow bill with a black tip (autumn and winter) says nearly the same"
+  },
+  {
+   "say": "An 1899 book: in autumn and winter a warm orange-brown covers the wing and tail coverts, the breast and the flanks, and the bill is yellow with a black tip.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "“coverts” needs explaining; the shed feather edges from the same passage are the first fun fact"
+  },
+  {
+   "say": "An 1899 book names the forests it breeds in: sub-Arctic pine and birch.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "the page ran long; the article’s line on open woodland of conifers or birch says nearly the same, and the book’s words stand in the box “About this map”"
+  },
+  {
+   "say": "A brambling first breeds when it is a year old.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "Often a pair raises one brood in a year; in north-west Russia it can be two.",
+   "on": [
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "By calculation an egg weighs 2.14 g.",
+   "on": [
+    "wp:Breeding/p1/s8",
+    "wd:P2067:1"
+   ],
+   "why": "a reckoned figure, not a weighed one; the egg’s measure stands under the line on the eggs. Wikidata has the same 2.14 gram, marked as a birth weight"
+  },
+  {
+   "say": "An 1899 book: the eggs are as a rule rather greener than a chaffinch’s, with more defined markings, but many cannot be told apart; they measure .8 by .6 inch.",
+   "on": [
+    "nest3"
+   ],
+   "why": "it compares with another bird’s egg, which the page does not show; the article’s colours and measure stand"
+  },
+  {
+   "say": "An 1899 book: the eggs are laid late in May or early in June.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1899 book calls the nest bulkier and less compact; by the build of its sentence, than the chaffinch’s.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the passage does not say outright what the nest is compared with"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 5.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count"
+  },
+  {
+   "say": "Wikidata: diel cycle, diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is given only as an item number, and the article has no sentence on when the bird is active"
+  },
+  {
+   "say": "An 1899 book gives the wing as 3.6 inches (9.1 cm).",
+   "on": [
+    "wing"
+   ],
+   "why": "one wing, not the spread of the two; beside Wikidata’s wingspan a reader would take it for the same thing"
+  },
+  {
+   "say": "The article explains the old spelling “bramlyng” in brackets, as “loud” and “lung”.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the very next sentence calls the origin of the name uncertain; the page says only that"
+  },
+  {
+   "say": "An 1899 book heads its account “The Brambling”, with the scientific name still used today, and credits the name to Linnaeus.",
+   "on": [
+    "H:s"
+   ],
+   "why": "it says what the line on Linnaeus says already"
+  },
+  {
+   "say": "The article’s opening calls the bird widespread and says its flocks are often very large.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the lead says it from the fuller sentence on the winter flocks"
+  },
+  {
+   "say": "An 1899 book: further south in England its numbers depend on how hard the weather is on the Continent.",
+   "on": [
+    "voice1"
+   ],
+   "why": "a detail of Britain in the 1890s; the lead keeps the book’s hard winters and beech woods"
+  },
+  {
+   "say": "An 1899 book: exceptionally a few birds have been known to stay behind after the middle of March.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a rare case; the line on the journey keeps the book’s “almost all”"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the book’s figure on its printed page 185, one bird on a twig. Its description holds only what can be seen. The 1899 book says in a passage that its woodcut shows the reddish-brown feather margins of autumn and winter; the page says so in a fun fact that rests on that passage, not in the description. The lettering under the figure is not among the passages, so the picture has no caption.",
+  "Length: the article gives a length only in a list of measurements (16 cm), and a page cites sentences alone. The 1899 book’s 6.1 inches (15.5 cm), by its label a male’s, stands on the face as the book’s.",
+  "Wingspan: Wikidata’s 0.27 metre (its source is a paper on flight speeds) stands, named as Wikidata’s. The article’s list has 25–26 cm and the card prints 26, both a little less. The book’s “wing 3.6 in.” is one wing and is not shown.",
+  "Weight: Wikidata’s 22 gram, marked as an adult’s weight, stands, named as Wikidata’s. The article’s list has 23–29 g, so Wikidata’s figure lies just under the article’s span. No sentence gives a weight of the bird.",
+  "The clutch: the article has it usually at 5–7, the 1899 book at 6–7; both are shown. Wikidata’s “litter size” of 5.9 is no whole number and is not shown.",
+  "Days on the eggs: the article has 11–12, Wikidata 11 (its source: the British Trust for Ornithology); both are shown.",
+  "The egg: the article’s average of 19.4 mm by 14.5 mm stands in a line; the book’s .8 by .6 inch is about 20 by 15 mm and agrees. It is a line and no ruler: the sentence with the measure says “they”, and only the sentences before it show that eggs are meant, so the line cites those too, which a figure cannot do. The article’s 2.14 g is a calculated weight of the egg; Wikidata has the same number marked “birth weight”. Neither is shown.",
+  "Egg colour: the article’s span of ground colours (from a light blue at one end to an olive-brown at the other) and its marks stand; the book only compares the eggs with a chaffinch’s (rather greener). The book’s is among the candidates.",
+  "Beech mast: the lead explains the word as the seed of beech trees. No source in hand says what the word means; it is a gloss of the page’s own, set there because a child of ten does not know the word.",
+  "The map, the book’s fills: “on migration it occurs in …” is drawn as “Lives”, the plainest of the legend’s words; the book says neither that it breeds nor that it winters in those lands. “Asia Minor” fills Turkey (the older name of the greater part of that land), “Northern India” fills India, “the whole of Europe” the continent of the map’s set. England is drawn as “Winters” for the October arrivals on its north-east coast, with the book’s return by the middle of March as the ground of the legend’s word.",
+  "The map, not drawn: the book’s breeding forests are told by the two ends of a stretch, so neither Norway nor Kamchatka is filled as “Breeds”, though the bird breeds in both by the book; Norway keeps the “Lives” of the filled Europe. The article tells the breeding range by directions and names no land of the set outright. The set has subregions called Northern Europe, Southern Europe and Northern Africa; they are not filled for the article’s lower-case north of Europe, south of Europe and its North Africa: the first would mark the United Kingdom, Ireland and Iceland as breeding lands, the last would paint Egypt and Sudan, and the book has the bird on the African side of the Mediterranean only in very severe winters.",
+  "The map, Wikipedia’s place: Pakistan is filled as “Winters” for the article’s north of Pakistan (clause “part”). India, China and Japan keep the book’s “Lives”, though the article names them as winter lands: a sentence does not repaint a book’s fill. Alaska, the United States and Canada are not filled: their sentence speaks of strays and of scattered records.",
+  "The status: Wikidata’s least concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status (its box has the same one). The sentence on the world’s numbers and their downward trend stands as a line of Conservation.",
+  "The lead: the winter flocks are taken as what the bird is known for; the article’s opening and its section on migration both tell of them.",
+  "The name: the article gives a reading of the old spelling in brackets and, in the next sentence, calls the origin of the name uncertain. The page tells the second; the first is among the candidates.",
+  "Voice: only the 1899 book describes it. The article has a sound file with a caption and no sentence on the voice.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The article’s marks that tell a brambling from a chaffinch (the rump, the shoulder feathers, the flanks, the tail) stand in a list, not in sentences, and are not cited.",
+  "Length: 56 statements and 984 words on the face, of which the map with its legend and its two lines takes about 200. One statement (the book’s kinds of forest) was cut when the first build stood at 1000 words; it is among the candidates."
+ ]
+}

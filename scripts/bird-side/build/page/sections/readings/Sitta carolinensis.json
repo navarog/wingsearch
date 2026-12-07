@@ -1,0 +1,868 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food on the trunks and branches of trees. Like every nuthatch it can come down a trunk head first, and hang upside down under a branch or twig.",
+   "key_sha256": "bb0a7f67386d2333d5d24b801640adb5014b4b8f55f37da7f46646c4de20c324",
+   "note": "The grounds say it 'forages along tree […]'. They also say 'All nuthatches... are able to […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It moves in jerky hops on strong legs and feet, without using its tail as a prop.",
+   "key_sha256": "41900de56c07fc5f2bb458ab210cf311bb700ed5203522c77c85ef5d3c6f0e8d",
+   "note": "The grounds say it 'does not use […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists “Devil Downhead” and “Treemouse” among its names.",
+   "key_sha256": "5ba618c9d25d9e3bc78475f48938068072333013d4a753a060298ca6692494f5",
+   "note": "Coues, Key to North American Birds, vol. 1, 1903, p. 277 lists 'Treemouse. Devil Downhead.' among the names.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 15.5 cm",
+   "key_sha256": "16f0944ca9224b8d9810c6da1dc723b268b45a885cb7ac5f6c747add337807a9",
+   "note": "The sentence says 'measuring about 15.5 […]', so the hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 20–27 cm",
+   "key_sha256": "679bedb02ba38c9af54331ac52b93f11b44e3576c1a220df3daa0a05454bc832",
+   "note": "The sentence says 'with a wingspan […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 18–30 g",
+   "key_sha256": "6e8ea1aa3892571d060b97406a6b938b8fd7d3f3d3b0101c266b4680c09d0fac",
+   "note": "The sentence says 'a weight of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "len2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, in another sentence: 13–14 cm",
+   "key_sha256": "22e77db7062917d28e5fe0cb08f2385b7976339248b1c4c6e5d123db0902128a",
+   "note": "This is a different sentence from the 15.5 cm one, and it says 'it is 13 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is light blue-grey above and white on the face and below, with a reddish tinge low on the belly. In males the crown and nape are black.",
+   "key_sha256": "816da86722a96cf145b90323b4b53c554f11445557bec86f0cfda3501777c3fa",
+   "note": "The grounds say 'upperparts are light […]' and 'reddish tinge on […]'. The line leaves out that coloration varies somewhat across the range, which is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "female1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s cap may be grey. Yet many a female wears a black cap, and cannot then be reliably told from a male out of doors.",
+   "key_sha256": "cb72108c0ce7d4654d164ce14f4f3f2a80186800d58fc71333e956ec2098c949",
+   "note": "The ground says 'Her cap may […].' The line keeps the hedges 'may' and 'many'.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mainly it lives on low ground, in woods of deciduous trees (trees that drop their leaves) or of mixed kinds.",
+   "key_sha256": "2aecdd9e727d09a5457f2f3ca2f05f8b3403fb862b521093fb21ecbaf69f5315",
+   "note": "The ground says 'It is mainly […].' The line keeps 'mainly', and 'low ground' is a plain rendering of 'low elevations'.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the east it likes old, open woods best, orchards, parks, cemeteries and suburban gardens among them. Western and Mexican birds live in open mountain woods of pine and oak.",
+   "key_sha256": "e8ae30ab0fb22217285df4e17c227158cc91c49d2dae7c734f1e525d2f43fbef",
+   "note": "Grounds: 'preferred habitat is […]' and 'in the west […]'. The line simplifies these without adding anything.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "h-tn",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height where it breeds in Tennessee: 1,675 m",
+   "key_sha256": "a84876ac46fd5e35b19ef92a0b2d86a6221800fedc0df837eacf08a0f5ec9480",
+   "note": "Ground: 'it breeds at […]'. The figure, unit and what it measures all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "h-west",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting height in Mexico, California and Nevada: up to 3,200 m",
+   "key_sha256": "765eba7d485bf07467efc39cdee901cf3ad4449efa5786bada8aa04efab8186e",
+   "note": "Ground: 'nesting occurs at […]'. The line keeps the 'up to' hedge and names the same places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "seeds70",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How much of its winter food may be seeds: nearly 70%",
+   "key_sha256": "8f368b5e1b0f0fa06d7b6f19c4bb18e6f85234eb0d212387dbd5d594c3047b13",
+   "note": "Ground: 'The diet in […]'. The line keeps both 'may' and 'nearly'.",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both insects and seeds; in summer, mainly insects.",
+   "key_sha256": "bf3e86982c1cc75509d50fbc3c5ee45720830a8930902caa8d553ca7306fd756",
+   "note": "Grounds: 'omnivorous, eating insects […]' and 'in summer it […]'. The line keeps the word 'mainly'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It jams big food, such as an acorn or a hickory nut, into a crack in a tree trunk and hammers it open with its strong bill.",
+   "key_sha256": "b145aa238f72d57f330904441e91ec28ae77b919775f91db7494d29ae1cbacef",
+   "note": "Ground: 'places large food […]'. The line is a faithful rewording.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spare seeds are hidden under loose bark or in cracks of trees.",
+   "key_sha256": "52ebb26e35a463639ca7067cc20d3e38ee0e6d5d390e9a805e6609395b37c9af",
+   "note": "Ground: 'surplus seeds are […]'. 'Spare' and 'hidden' are plainer words for 'surplus' and 'cached'.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 5–9 eggs",
+   "key_sha256": "8b1da706c58aea653851fcf8fb689b7db0523a8919752830f3c91fa5661058b2",
+   "note": "Ground: 'The clutch is […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 13–14 days",
+   "key_sha256": "7e9af238e18bc482e5b9ecb5f789df6362ece7dfa94659083c3bd03e1fff7352",
+   "note": "Ground: 'incubated by the […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is in a tree hole, usually 3 to 12 m up. The hole is usually a natural one in a rotting tree, sometimes a woodpecker’s old nest.",
+   "key_sha256": "8d73e3e0974f4806ccf0a989fb3e7621cf3c37ca97bbb41a64c565400c05029e",
+   "note": "Grounds: 'usually 3–12 m … high in a […]'. Both 'usually' hedges and the 'sometimes' are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the holes are often dug out by the birds themselves, “with infinite labor”. Wikipedia’s article says they seldom dig their own.",
+   "key_sha256": "2d28c8c62ce9150235a5a14a2d242d6e74526f1daa11f8063f8a14d1889cdcc1",
+   "note": "The book says \"often excavated by the birds with infinite labor\". Wikipedia says they \"seldom excavate their […]\". The year 1903 and the book's kind match the citation.",
+   "rests_on": [
+    "nest2",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs, fed by the male. Both parents feed the chicks, which fledge 18 to 26 days after hatching.",
+   "key_sha256": "5ca91c8ed3fae29fe062dacf06523de67f1c8f50ef79cfcad39af287f5237ee2",
+   "note": "The grounds say \"incubated by the female\" and \"the male […]\". They also say \"Both adults feed […]\" and the chicks \"fledge in […]\" after hatching.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a noisy bird. A 1903 book says its curious “quank, quank, quank” may often be heard, and lists “Quank” among its names.",
+   "key_sha256": "b27e976ee7a5fac7569d17e4ebd09761af042939e1e0499a1f546f22dc0fb365",
+   "note": "The grounds say \"a noisy bird\" and \"its curious quank, quank, quank may often be heard\". \"Quank\" is listed among the names in Coues's 1903 Key.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "habitat1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair stays together all year round, until one of the two dies or disappears.",
+   "key_sha256": "009f6268e41904f32d685aee9b824ce1b2dd30d09f552344a18fc40ee49b10fc",
+   "note": "The grounds say \"remain together year […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "flock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it often joins small flocks of mixed kinds of birds; titmice and chickadees lead them.",
+   "key_sha256": "774a0db46d549fe348966dad151d273b27e01686d2f819f531c10b2206432105",
+   "note": "The grounds say \"often travels with […]\" and \"These flocks are […]\".",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s1",
+    "wp:Ecology_and_behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada and the United States (without Alaska and Hawaii) are filled whole, though the book says only “Eastern U. S.”, less one coast region, and “British Provinces”.",
+   "key_sha256": "d42985a82730b37bc31f25fd5dda896e7e1bd6d5bd9225721da97c0d6ef020ba",
+   "note": "The legend fills \"United States (main part), Canada\" as All year. The book's words are \"Eastern U. S. (except S. Atlantic coast region) and British Provinces\", and the line reports both fairly.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in woods across North America, from the south of Canada down to northern Florida and the south of Mexico.",
+   "key_sha256": "34d355e28d1d9d8583a3dc693181fa552481663f0d345e19fa69b8b29b5f6e7c",
+   "note": "The grounds say \"woodland across North […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not breed in the continent’s cooler and drier parts.",
+   "key_sha256": "36dcb5417028d1c48e0176233c10100e8c6cc124406389154841fb10e4d124b2",
+   "note": "The grounds say \"breeds throughout much […].\"",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate. Grown birds normally stay in their own territory the whole year.",
+   "key_sha256": "fbb2f50e18ba991b1f983c13e47959e8f1cea384381890e873cba016cd2d0778",
+   "note": "The grounds say \"non-migratory, and […]\", and the line keeps \"normally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some years more birds may wander. Strays have reached Bermuda, Santa Cruz Island and Vancouver Island.",
+   "key_sha256": "89a9e873d6e715ceb8a71300a58da02d49be843eedf766e0833b107a75af291c",
+   "note": "The grounds say \"There may be […] ... in some years\" and \"occurred as a […]\". The line keeps the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common bird with a large range. Its numbers, an estimated 10 million, show signs of rising overall.",
+   "key_sha256": "fb8daed7ff6fce2543868797827b66c5fb20bf01a4598f68d5e38e3f48807dd0",
+   "note": "The grounds say \"a common species […]\" and \"estimated at 10 […]\" with \"evidence of an […]\". The line keeps the estimate and the hedge.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Taking dead trees out of forests may harm it locally, since it needs holes to nest in.",
+   "key_sha256": "9cc73469a0b9fef67c8289b3edb92f458767abac204d108b4f37d48a95685448",
+   "note": "The grounds say removal of dead trees \"may cause problems locally… because it requires […]\". The hedge \"may\" and \"locally\" are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Alberta its breeding range is spreading, and in the north-east regrown forest is raising its numbers.",
+   "key_sha256": "835bc47b5913db60ad5f57d230010b4b0bf0aedd7a04c5a97960854d021f27e0",
+   "note": "The grounds say \"breeding range is […]\". The line matches.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the estimated average it lives two years. The oldest known reached twelve years, nine months.",
+   "key_sha256": "9de6acd5b7d6f613906d56dac7ed8e46189b0090f1fa2d2e57e64572c9ed1f49",
+   "note": "The grounds say \"estimated average lifespan… is two years […]\". \"Oldest known\" is a fair plain rendering of \"record\".",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Leaving the nest hole, a bird wipes round the entrance with a bit of fur or plant, which makes the nest harder for a hunter to smell out.",
+   "key_sha256": "d2d20832f1d2c41f1fc32ce85e5a6762dbe7987a81fff6971f23a1897a9a6ba1",
+   "note": "The grounds say it \"wipes around […]\", making it \"more difficult […]\". The line matches.",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may smear blister beetles round the entrance too. The bad smell of the crushed insects, it has been suggested, keeps squirrels away.",
+   "key_sha256": "8a56dc485b694e289de6f7182ec07f4ad61998f3fb6ba99240b8aeda5f0a03aa",
+   "note": "The grounds say it \"may also smear […]… deters squirrels\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the morning it clears its own droppings out of the place where it slept: an unusual habit.",
+   "key_sha256": "328a3ea7034762f5833574dae3f9e186418bde8279ae7f9b7b164e3eedd5d8d8",
+   "note": "The grounds say it has \"the unusual […]\". \"The place where it slept\" is a plain rendering of \"roost site\".",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually sleeps alone; in very cold weather, though, a roost of up to 29 has been recorded.",
+   "key_sha256": "98ea2819ae970d253a9600a5cf1ec2df0d1257747fdc8c0f7a9c3576dc832749",
+   "note": "The grounds say it \"usually roosts […]\". The hedges \"usually\" and \"up to\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In October 1963 one of these birds came down on a ship, RMS Queen Mary, when she was six hours’ sailing from New York City, to the east.",
+   "key_sha256": "753ed829c31231238bdb02a83739084b0a5ac5122b486219f1f031e4beb7cfba",
+   "note": "The grounds say one bird \"landed […]\". The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The name “nuthatch” comes from the way some of these birds hack at a seed or big insect wedged in a crack.",
+   "key_sha256": "0447116c16b29b901923b003bfa2035cf18d9be6bd58f4005852ce4795337e93",
+   "note": "The grounds say the genus name comes from \"the tendency […]\". \"Some of these birds\" can be read as some white-breasted nuthatches rather than some species of nuthatch, and the line drops that the birds wedge the food themselves.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Carolina Nuthatch, and also the White-bellied Nuthatch; it explains carolinensis as Latin for “of Carolina”.",
+   "key_sha256": "8cce695abbdcd98a212187d4435ce38a8b28ede55c72c6561ba65d836412ce35",
+   "note": "Coues 1903 gives \"(Lat., of Carolina.) Carolina Nuthatch. White-bellied Nuthatch.\" The year and the kind of source match the line.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives two lengths, which do not agree.",
+   "key_sha256": "2757f8e2e702f545b08a92dd8048c8934ea48bd7ad68495ee3a177e72eae023b",
+   "note": "One sentence says \"about 15.5 cm\" and another says \"13–14 cm\" long. These do not agree.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "len"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "346ac681f740b2d218266842372e313c763a55e1f2576ce4c82bf6ea6c7bf3a0",
+   "note": "The picture under \"insects\" is a scarab beetle and is judged a stand-in for the word. So the beetle stands for \"insects\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “except S. Atlantic coast region”, and the map does not draw it: a region the book leaves out of the bird’s range, and no area of the map’s set has that name.",
+   "key_sha256": "9d50378cc404def50a9b79c728fc2dfc69cffb949a91eb33e4b2c30ae7ce5a72",
+   "note": "The book says \"Eastern U. S. (except S. Atlantic coast region)\", which sets this region out of the range. It is no name of a map area.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1903, but for Mexico, which a sentence of Wikipedia’s adds. The first line below has the bird in less land than the map fills: in Canada only the south, in Florida only the north.",
+   "key_sha256": "515d8d0de368eac882f3be846a0d4247a31ff23d428a63d189560663cecbc3ef",
+   "note": "Mexico does come from the Wikipedia sentence. But the first line below is the book's \"Eastern U. S. ... and British Provinces\", which says nothing of only southern Canada or only northern Florida; those words are in the Wikipedia breeding sentence.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Eastern U. S. (except S. Atlantic coast region) and British Provinces, resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "db46c5d16cbcb4e628612c369e0fbef2a16ab084574156de925f2e04fe012f4d",
+   "note": "\"Eastern U. S. ... resident\" names the US and says the bird stays all year. The book means only the east, without the S. Atlantic coast, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Eastern U. S. (except S. Atlantic coast region) and British Provinces, resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d5b9e01a4d8641612b4fd459b4d1e8d3471133725f0a8f4faecd424cc4155859",
+   "note": "\"British Provinces, resident\" is an older name for Canada and says the bird stays all year. The book likely means only the eastern part, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c676bb47a217662cf6c04ec527ee41c45b44623b7d20e19b56e2dcb251743030",
+   "note": "\"In the west […] ...\" and \"nesting occurs ... in ... Mexico\" name Mexico as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "14373f1eb3e7902ba6c4404164b993fd747d3e57c6b93ee06807f69de894c36b",
+   "note": "\"evaluated as least […]\" gives the same status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bccf3b5bf51cf67f49118bb6c70ed106047181c28f45a7ff19200681268fe46a",
+   "note": "The sentence says the bird does not approach the IUCN Red List criteria but states no status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Down the trunk, head first",
+   "key_sha256": "ba04b1df13f19bf3fb5618a97e558ff1c46fda1f8b5aaae160ddefcff3ed37d9",
+   "note": "The grounds say \"All nuthatches ... are able to […]\", which the title names fairly as something the bird is known for.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, in one sentence",
+   "key_sha256": "b24756c5390f9ffd6b9ee88db7c415a43636aba86bf85bbc97367001b8b07545",
+   "note": "The row stands beside \"about 15.5 cm\", which one sentence gives: \"measuring about 15.5 […]\". Calling it the length in one sentence claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length in a 1903 book",
+   "key_sha256": "b21ba57c344c5cd80995d1d33db6eddf770ca294e673b7426443681d67bf5bdd",
+   "note": "Coues 1903 gives \"♂, adult: … Length 5.50–6.00\". That is a male's length in a 1903 book, and in metric it is 14.0–15.2 cm.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "962d21fdaae7a0df21d35249b2bcdbb02739afc15d8756cca81c399d396df7a8",
+   "note": "Under the title stand length, wingspan, weight and colouring (\"upperparts are light […]\", \"underparts are whitish\", the female's cap). All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "len",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "a9d2ef68362e9167933e672abafe8b1937de4a03bdc257840be504500f3fbfb1",
+   "note": "The quoted \"eggs 5–8\" comes from Elliott Coues, Key to North American Birds, 1903, which is a book of 1903.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s mating song, in Wikipedia’s words",
+   "key_sha256": "167f7b543f641ba1d5ac1d3dfb76f105ddde09c0611689e916b37c456306917f",
+   "note": "Wikipedia says \"The male's mating […]\", and the block quotes it word for word.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voice and ways",
+   "key_sha256": "4f5cbd88383ed9b7172af382b9ac66cfe78642fa4304fc9053a59144a23ead17",
+   "note": "Under the title stand its calls and song (\"noisy bird\", \"quank, quank, quank\", the mating song) and its ways (the pair staying \"together year-round\", the winter mixed flocks). The title covers both.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "habitat1",
+    "H:s",
+    "wp:Voice/p1/s2",
+    "wp:Breeding/p1/s2",
+    "wp:Ecology_and_behavior/p1/s1",
+    "wp:Ecology_and_behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "9c6391d95c91fdb9d40e04d87732232b84d6eff8bc903fa33af2839785d4df85",
+   "note": "Under the title stand the Red List status \"least concern\", the population and threats, and \"The estimated average lifespan ... is two years\". That is conservation and life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p2/s2",
+    "wp:Predators_and_parasites/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The English name “nuthatch” comes from a habit of some nuthatch species: they wedge a seed or big insect into a crack, then hack at it with the bill.",
+   "key_sha256": "241a44c9122d1e550fd940911bf62e2416fd20a2af3d2b3ee850225ccef3d22c",
+   "note": "The source says the name comes \"from the tendency […]\"; the line keeps \"some\" and only uses plainer words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903, but for Mexico, which a sentence of Wikipedia’s adds. Wikipedia’s article, in the line on breeding below, gives the bird less land than the map fills: of Canada only the south, of Florida only the north.",
+   "key_sha256": "28ad31d005f1ddfa72b3d1056834ac07cdc6fac57430b3760c80e365cdce3c5a",
+   "note": "The fills for the United States and Canada rest on Coues 1903 (\"Eastern U. S. ... and British Provinces, resident\"), and the Mexico fill rests on \"In the west […]\". The breeding sentence says \"from southern Canada […]\", so it does give less land than the map's whole-Canada and United States (main part) fills.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "h-tn",
+   "kind": "fig",
+   "round": "631",
+   "verdict": "true",
+   "line": "Height above the sea where it breeds in Tennessee: 1,675 m",
+   "key_sha256": "c29915b63082185f9018a6e967360d4f2390787f41052a7c84b92233d6f845e4",
+   "note": "The ground says \"it breeds at […]\". The figure, the unit and what it measures all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta carolinensis",
+   "fact": "h-west",
+   "kind": "fig",
+   "round": "631",
+   "verdict": "true",
+   "line": "Height above the sea of nests in Mexico, California and Nevada: up to 3,200 m",
+   "key_sha256": "6562fb16607156d9d77a39e82456f43d58b1d2eeed9f412bb434138d5610ec83",
+   "note": "The ground says \"nesting occurs at […]\". The line keeps \"up to\", the figure, the unit and all three places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

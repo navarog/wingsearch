@@ -1,0 +1,32 @@
+{
+ "bird": "Ardea alba",
+ "readings": [
+  {
+   "icon": "lorc/snake",
+   "word": "snakes",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a snake lying in an S-shaped curve, seen from above and the side: thick body tapering to a tail, head at top right with an eye, open mouth and a fang (could also be: a letter S, or an eel or worm; snake is much likelier)",
+   "verdict": "fits",
+   "note": "The picture is plainly a snake in an S-curve with head, open mouth and fang.",
+   "round": "701"
+  },
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top of the head, a wide mouth line, bent hind legs at the sides, front legs between them, webbed feet (could also be: a toad; frog is likelier)",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting frog seen from the front, with bulging eyes and webbed feet.",
+   "round": "701"
+  },
+  {
+   "icon": "delapouite/cricket",
+   "word": "grasshoppers",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a grasshopper seen from the side and facing right: long folded hind leg with a sharp knee, wings laid along the back, head with an eye and feelers, short front legs; drawn with many broken lines (could also be: a cricket or a locust; grasshopper is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a grasshopper from the side with the long folded hind leg, wings and feelers, though it could as well be taken for a cricket or locust.",
+   "round": "701"
+  }
+ ]
+}

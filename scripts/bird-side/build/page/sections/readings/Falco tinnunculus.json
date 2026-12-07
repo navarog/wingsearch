@@ -1,0 +1,1056 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A kestrel’s mark is the way it hunts: it hovers, hanging almost still in the air against the wind while it searches for prey.",
+   "key_sha256": "7fdfefe36092b08b5ef9ab8f61a663a89c835d8cf3440c84a1280ba85c027133",
+   "note": "Wikipedia: 'characteristically hovers ... searching for prey'. Saunders 1899: 'hanging almost motionless in air against the wind'. Together they carry the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "hover",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it hovers: about 10 […]",
+   "key_sha256": "7dc258644abfb0f06178d9faae1446a2e8b5d0907ddd6099f8bb7a7522083fdc",
+   "note": "'hovers about 10 […] ... above the ground': the number, unit and hedge 'about' are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once it sights prey it drops on it in a short, steep dive. A peregrine falcon’s dives are longer and higher, to reach full speed.",
+   "key_sha256": "dd48d929342c70a934a72f45cfc385102c811c0cdf104136f94f86695fd81bf6",
+   "note": "'makes a short […]' matches the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: above the plains of the Guadalquivir in Spain, many hundreds are often in sight at once, hovering and dropping on their prey by turns.",
+   "key_sha256": "a1f6f2fbd8e473305f17d2657f44679e24352c19c6581c1a2e587e9bda6d11cd",
+   "note": "Saunders 1899 says 'above the great plains watered by the Guadalquivir many hundreds are often visible at the same moment, alternately hovering and dropping down on their prey'. The kind of source, the year, the hedge 'often' and the place are all right.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 32–39 cm",
+   "key_sha256": "717b951576fc62143967eaf5e0872d99a2a797249c492bef2bfacb254c085f58",
+   "note": "'measures 32–39 cm ... from head to tail' is a length, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 65–82 cm",
+   "key_sha256": "8a7a41fd6bbeb0b9f775242b8a891281764abcb3fdf6db7deb5a2ec07235b6ff",
+   "note": "'with a wingspan […]' is the spread wings, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "w-male",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult male: 136–252 g",
+   "key_sha256": "9149e844b89c3d37f078a169fc2b4b0a335576b644f04bde80449a8e29dc4992",
+   "note": "'the adult male […]' matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "w-female",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult female: 154–314 g",
+   "key_sha256": "0aa2c1dd97bcdc06f956e9f78a745c99c76ee7531914093b239ac659d7eafa41",
+   "note": "'the adult female […]' matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, it is mostly a light chestnut brown spotted with blackish; below, buff with thin blackish streaks.",
+   "key_sha256": "d497094462e5b0fe153267a8cfcd08bf5f270c967b76408df0190347e6fc7984",
+   "note": "'mainly light chestnut […]': 'mostly' keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlike most birds of prey, the sexes differ in colour: his cap and tail are blue-grey, and he has fewer black spots and fewer streaks.",
+   "key_sha256": "72f9cbf7c7d2e9e7c4bb365126d605dee38e13a2874f6b17c4647840e015d83d",
+   "note": "'Unlike most raptors […].' The line's 'he' plainly means the male.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active by day and prefers open country in the lowlands, such as fields, heaths, marshes and land grown with shrubs.",
+   "key_sha256": "0a7908d37e210bdc156e760177051548156c06ae7690a959d4055ad1a21fbd85",
+   "note": "'a diurnal animal […]' is said in plainer words, and the line keeps 'prefers'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It needs no woods, provided it finds other places to perch and to nest, such as rocks or buildings.",
+   "key_sha256": "d2115e63fa61af7b52b722477d247b2df427f4dab78ec97e136ec64e62b6619b",
+   "note": "'does not require […]' is rendered faithfully.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "alt-hot",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height reached, hottest tropics: up to 4,500 m",
+   "key_sha256": "4bb52cb24d7109fd53d1afe147e27dd4490a9594bac01dbe5d76c05218c2b254",
+   "note": "'reaching elevations up […] number, the unit, 'up to' and the place all match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "alt-him",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height reached, Himalayan foothills: about 1,750 m",
+   "key_sha256": "3c8e702613056be1c893858ca2f2f3b34fee2e6ebce6c6945ba4a35e5a1338f4",
+   "note": "'only to about […]': the figure and the hedge 'about' are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats almost nothing but mammals the size of a mouse. For most kestrels, true mice, shrews and voles together are up to three-quarters of the food by weight, or more.",
+   "key_sha256": "9c55054cc11363652370b8c7b05eb257d0a621d72baed006936d8af9de87f176",
+   "note": "'almost exclusively mouse […]' and 'up to three […]' are matched, with 'most', 'up to' and 'or more' kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A kestrel needs as much food as 4 to 8 voles each day. How many depends on the energy it uses: on how much it hovers, for example.",
+   "key_sha256": "ce40188319a3fdda698b0abb976b4e0639450e9909c4cad41c7a9ff760ee8f44",
+   "note": "'requires the equivalent […] (... amount of hovering, etc.)': hovering is given as an example, as in the source.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in northern countries it preys chiefly on mice and seldom on birds; farther south it feeds largely on beetles, grasshoppers and other insects.",
+   "key_sha256": "786f14fb3e37bb7c3653fd33230ac655738f7aa46a1974ca70f256251e40a0bd",
+   "note": "Saunders 1899: 'In northern countries ... preys chiefly on mice, birds being seldom taken; to the southward it feeds largely on beetles, grasshoppers and other insects'. The source kind and year are right.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge […]",
+   "key_sha256": "a18ada28a08e7be0b7364778bf2ef2e1f1c7ed1e1388358f28faf81644b57073",
+   "note": "'The young fledge […].'",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in holes, best of all in cliffs, buildings or trees. In built-up places it often nests on buildings, and it will reuse old nests of the crow family.",
+   "key_sha256": "c5507808b54d299e088502027f9749a2b78e3363436ac883994695e0be21ede4",
+   "note": "'a cavity nester […]'. 'Corvids' rendered as 'crow family' is fine.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book also has it use the old nest of a magpie or a wood-pigeon, lay in holes in chalk-pits and quarries and, exceptionally, on the ground.",
+   "key_sha256": "5e3372a2251a4c28fb3eb30797d0ed78e00d4947fd054c3abbf33858c486568f",
+   "note": "Saunders 1899: 'former nest of a Crow, Magpie, Wood-Pigeon &c., or else deposits its eggs in cavities in cliffs, chalk-pits, quarries ... and exceptionally on the ground'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The eggs are richly marked with brown: from a thin wash that tints the whole shell buff-white to big blotches that are nearly black.",
+   "key_sha256": "c7ec571bf4edb931bd903e3cd34484a602afbd6ad453edbf0aa23cfca071928d",
+   "note": "The grounds say only \"a wash that […]\". The line's \"thin wash\" adds a quality the grounds do not name; the rest matches \"abundantly patterned with […]\" and \"large almost-black blotches\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "par1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female take turns on the eggs, for four weeks to a month. After hatching both brood and hunt, but the female alone feeds the chicks.",
+   "key_sha256": "bd4e1163033a995d8e0e81e723b08d9545ef4053ac5fa796b86b91f91bdcc784",
+   "note": "This matches \"Incubation lasts from […]\" and \"Only the female […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another favourite way to hunt is less showy: it perches a little above the plants, watches, and pounces when prey moves past.",
+   "key_sha256": "6d8682663f24c07ca993c1256e42e07a7fa8bfb3a4708e74df8b438943846cce",
+   "note": "This matches \"Another favourite (but […]\" and \"When the bird […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s7",
+    "wp:Food_and_feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Roadsides are often its hunting ground: the verges of roads and motorways hold plenty of prey.",
+   "key_sha256": "6bdba07b17192a58542df8047f1c979e2a7fb8e7b2f33804da667981af8862f7",
+   "note": "The grounds say \"can often be […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kestrels usually put up with others nesting close by. Now and then a few dozen pairs can be found nesting as one loose colony.",
+   "key_sha256": "482a8c6c7a07d5625d69b92038dd0947957253bad37957dc341454a77766eb02",
+   "note": "The grounds say \"will usually tolerate […]\". The line keeps both hedges as \"usually\" and \"Now and then\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "voice",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes its shrill cry as “kee, kee, kee”, and calls that cry and its graceful flight familiar.",
+   "key_sha256": "a72d2f2edcab1e945001e7f3060690a24f3fee28a75620816e077bda81eb3bc7",
+   "note": "Saunders' 1899 Manual says \"Its graceful flight, as well as its shrill cry kee, kee, kee, are familiar\". The line names the right kind of source and the right year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and Asia are each filled whole; for Asia the book gives only the ends of the range. Its Indian Empire is drawn as India. “About this map” lists what is not drawn.",
+   "key_sha256": "d3e34d44eb9ae4e6c1d7f2872ccf6a47627518a13904d70b994e36f2fa8538c2",
+   "note": "The legend fills Europe and Asia whole. For Asia the book gives only limits (\"from the Mediterranean to the confines of Eastern Siberia\"), and \"the whole Indian Empire\" is drawn as India; the not-drawn names are listed, so the line describes the map correctly.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found widely in Africa, Asia and Europe. Now and then one reaches North America’s east coast.",
+   "key_sha256": "4c502f4ffff7b4c7ff6a4cb7713807746d6b8ec1e79fdaee66ddaa184a1641eb",
+   "note": "The grounds say \"It is widespread […]\". The line keeps the hedge \"occasionally\" as \"Now and then\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kestrels of cool temperate lands fly south for the winter. The others stay put, though the young may roam in search of a good place of their own.",
+   "key_sha256": "c70df6d5c485518fb327a34468074ede773e9f0b2250526c054860b4198aaead",
+   "note": "The grounds say \"In the cool […]\". The line keeps \"may\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rough estimates put the world’s kestrels at some 1 to 2 million pairs, about 20% of them in Europe. The number swings a good deal but is steady on the whole.",
+   "key_sha256": "35471aacd736922bc42b738d0e08f0f61a8d11731f2a67aa06a510a1920e5290",
+   "note": "The grounds say \"roughly estimated at […]\" and \"fluctuating considerably... but remains generally stable\". The line keeps the hedges.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ireland is one part of Western Europe where its numbers have fallen of late.",
+   "key_sha256": "8ed9989a5d54e7bb34a130ffcd4c4a0255e09ab0a5dd0743f4023e2123bfea98",
+   "note": "The grounds say \"a recent decline […]\". The line says the same.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the middle of the 20th century its numbers suffered from the careless use of pesticides. It can multiply fast in good times, so other birds of prey were hit harder.",
+   "key_sha256": "984cd5d3b293ced83664a22801dea1fbaca190e83a94434baf2ee51838a530d8",
+   "note": "\"Indiscriminate use of […]\" and \"able to multiply […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it one of the farmer’s best friends, for it feeds mainly on rodents; people persecuted it all the same.",
+   "key_sha256": "319591df09dd3ad073854277d9bc89554b61f0e4ae10cae0402c801853d5073e",
+   "note": "Saunders 1899 says \"feeds principally upon rodents, and is, therefore, one of the best friends of the agriculturist\" and speaks of \"its persecution by persons who ought to be aware\". \"Mainly\" keeps the hedge of \"principally\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "life-most",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most die before this age: 2 years",
+   "key_sha256": "44fc76c30fb22436cde866beadbc7a66eebbefbe3feae5a238acf45af992e37c",
+   "note": "The grounds say \"Most common kestrels […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "life-old",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One kestrel on record lived: nearly 24 years",
+   "key_sha256": "8d06a3376a9d5095474b4d791ba577b7ffbb4a3c298a8f1c3831fe68a0848a9b",
+   "note": "The grounds say \"one was recorded […]\". \"Nearly\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A kestrel can see light close to ultraviolet. People once believed this let it find the trails of urine around rodent burrows, which shine in ultraviolet in the sun.",
+   "key_sha256": "03f0f5731dffbea26a55949549b791ef7c696f704f75bdfcac6297554d0ee4b0",
+   "note": "\"Able to see […].\"",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A later study found that unlikely: both the light the urine reflects and the light the bird’s eyes take in are limited.",
+   "key_sha256": "db80311ddd602259fce0f116855438a876ce8f065dabd0a25604ccca59a6d15b",
+   "note": "\"A later study […]\" because the wavelengths reflected by the urine and those absorbed by the retinas are limited. The line puts this in plainer words.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kestrels are known to take several voles one straight after another, hiding some away for a later meal.",
+   "key_sha256": "2269d83df2543291e12da5e2d3e080b274abc223b0be8b1ba7ab7dca85e18da9",
+   "note": "\"Have been known […].\"",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In parts of Arabia kestrels were used to train greyhounds for hunting gazelles. The young dogs chased jerboa-rats, and the kestrel’s dives made the rats twist and turn.",
+   "key_sha256": "9b22778e645d64415e093dba8e4d431e80b4807c00d0e5e435402be39b42334e",
+   "note": "\"Used to train […]\" and \"jerboa-rats ... forced to make […]\" carry the line.",
+   "rests_on": [
+    "wp:In_culture/p8/s3",
+    "wp:In_culture/p8/s4"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One old name for it is “windhover”, from its habit of hovering in the air. An 1899 book gives “Wind-hover” as a familiar name for it.",
+   "key_sha256": "9e8ada53b7a7bb102750446b75477771c01814986a0b83064755811f523cb5e7",
+   "note": "Wikipedia names windhover among the \"archaic names ... due to its […])\". Saunders 1899 says it is \"familiarly known as the Wind-hover\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s9",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Punjab the bird is called the “little hoverer”; the Pathans’ name for it means “wind hover”.",
+   "key_sha256": "41cb98568d0c2fa8301de62c1f9c4cd0152995467817aeac5a9c431be4891e48",
+   "note": "The ground gives the Pathan name Bād Khurak as \"wind hover\" and the Punjab name Larzānak as \"little hoverer\"; the line says only this.",
+   "rests_on": [
+    "wp:In_culture/p8/s1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Kestrel” comes from the French crécerelle, a diminutive of crécelle, a word that also meant a leper’s bell. The English word has been on record since the 15th century.",
+   "key_sha256": "cca2b86202a4090ebe377b395b867ed07f2c46843696da2dcb88c25921caf766",
+   "note": "The grounds say it is \"derived from […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia calls it the common kestrel, with Eurasian kestrel as one of its other names. In the United Kingdom people generally just say “kestrel”: no other kind commonly occurs there.",
+   "key_sha256": "01af20d5225ec1aa7eab1231cea78aa12e5bc2dee96c1fc1d13ead7d3b2905ee",
+   "note": "The grounds say \"The common kestrel … also known as … Eurasian kestrel\" and \"In the United […]'\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy they are. She is noticeably the bigger bird.",
+   "key_sha256": "f45db0a8c943ef7ed90f71219bad965d9e3b9808ac65f20775b6a7344e6edd4a",
+   "note": "The ground says \"The female is […]\", and the weights shown beside the note match the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Heights above sea level. It lives from the sea up into the lower ranges of mountains.",
+   "key_sha256": "0bb760b02b038a358ca8271ba78a372208a471d0396391ca2354096356c91778",
+   "note": "The ground says \"It is found […]\", and the heights shown match the sentence.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “rodents” and a flying beetle for “beetles”. Both words are an 1899 book’s.",
+   "key_sha256": "0ff144a514a6a13e2e1c8a7b6321f1ebae48670ef3c9814f6f0b4b11e7732416",
+   "note": "Both \"rodents\" (p. 355) and \"beetles\" (p. 356) are in Saunders's Illustrated Manual of British Birds, 1899. The rat and flying-beetle pictures are held as stand-ins for those words.",
+   "rests_on": [
+    "food1",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “to Abyssinia”, and the map does not draw it: a limit (“to”): the book says how far the smaller, darker race reaches.",
+   "key_sha256": "0d15bbe7caf5cd8fc198b3f51b710c1fdb6fad5863f309dbec1c93517acb1ec9",
+   "note": "The book says \"a slightly smaller and darker race\", but the line drops \"slightly\" and says \"the smaller, darker race\". Reading \"to Abyssinia\" as a limit is reasonable.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “southward, the Kestrel ranges beyond the Equator”, and the map does not draw it: a direction and a line round the globe; the book names no land there.",
+   "key_sha256": "891bff7c758078476d7622e630ee1e2c790f5904e29981ff54db69e6711ad337",
+   "note": "\"southward, the Kestrel ranges beyond the Equator\" is a direction and a line round the globe, and the book names no land there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to the Himalayas and Burma in summer”, and the map does not draw it: a limit (“down to”): how far south it goes in summer; the first of the two is a range of mountains.",
+   "key_sha256": "bf23f538bdb8df9800a4edf3d2e72f3719c38a550567a605b3e3ce406e310e73",
+   "note": "The book says \"down to the Himalayas and Burma in summer\", which is a limit for the summer. The Himalayas are a range of mountains.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Africa, whole. North America’s east coast, which the first line below has the bird reach now and then, is not drawn.",
+   "key_sha256": "449f4f885ee3a480900b065e8a513a73dfb75f9a5e69991b16f87a4802eae3f9",
+   "note": "The map's fills match the 1899 book's words, and Africa comes from \"It is widespread […]\" is not among the map's fills.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range3",
+    "range4",
+    "range4",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A life that runs its full course, to old age, can last 16 years or more.",
+   "key_sha256": "43e6e174b6fe735c416fad665e6209135a9f8a0a04c8c00f991fac069eef2b94",
+   "note": "The source says \"The biological lifespan […]\". The line keeps the figure and the hedge \"can\".",
+   "rests_on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally distributed throughout the United Kingdom”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e5421257dcbb07ca6d1c4049997687a7087f708691103b7da92f1d093d033e3f",
+   "note": "\"It is generally distributed throughout the United Kingdom\" names the area and says the bird is found there, which carries \"Lives\". The winter movement out of northern Scotland does not undo this.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Throughout the rest of Europe, however, it is common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "516b7772247ce543209d0aa5869d588fecb5427594ff0a53c87c821d84a93fde",
+   "note": "\"Throughout the rest of Europe\" follows the book's account of the United Kingdom and sets the British Isles apart. The area as given holds the United Kingdom (also the Isle of Man, Ireland, Guernsey and Jersey), which these words set apart, so by the rule the whole area cannot rest on them.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Azores” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The Azores, Madeira, Canaries, and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b28f7f5332e4962acdffddbb04bc1f8e75b11b5f318fb471613a69cbd2279360",
+   "note": "\"The Azores ... are inhabited by a slightly smaller and darker race\" names the Azores as a place where the bird lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The Azores, Madeira, Canaries, and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ef5fc7ad651ce98366e63fda4601cc3bed3ca3ecebf8c9305a3a991bc579798f",
+   "note": "\"Madeira ... are inhabited by a slightly smaller and darker race\" names Madeira as a place where the bird lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The Azores, Madeira, Canaries, and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "85da84c9fb147a9f4d1915f2d359afb8f0ca87ab11bc6a4fa855a6210bcbed74",
+   "note": "\"Canaries ... are inhabited\" uses a shorter name for the Canary Islands and says the bird lives there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “The Azores, Madeira, Canaries, and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d2c88fae8855648b17b256bee5a90666bfc9103f754e388875eb3a93b768b382",
+   "note": "\"Northern Africa to Abyssinia, are inhabited\" names the area and says the bird lives there. The book may mean only part of the area (for example not all of Sudan), which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “In Asia it reaches from the Mediterranean to the confines of Eastern Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b698d21ee39cdd8174653765ad56405536a68fe7173a2d22df1c53ccc52c51ed",
+   "note": "\"In Asia it reaches from the Mediterranean to the confines of Eastern Siberia\" names Asia as a place where the bird is found. The book means only part of the continent, not for instance Indonesia or the Philippines, which the rule allows.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter it pervades the whole Indian Empire”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "319be4bf4085a1d9b857b4c8752bc7d83fbc5be8e7782efa309eeae44884d65f",
+   "note": "\"in winter it pervades the whole Indian Empire\" uses an older name that holds India and says the bird winters there, which carries \"Winters\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "32673fa013ebc9884b63684b6c7414b395989f89493a738078824cc510577748",
+   "note": "\"It is widespread […]\" names Africa as a place of the bird with no hedge. The word \"occasionally\" is said only of North America.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8afa703588388cb4ebb71bd13db77151da3787c99816aa94ba97e12fc48204c4",
+   "note": "The sentence only says the species 'is not […]'. It names no other Red List category and no year, so it states nothing newer than Wikidata's least concern of 2021.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hover",
+   "key_sha256": "28961c5eb1efa2fbf72990017314a4a1f04975ebab1b7aed73007d1456370304",
+   "note": "Everything under the title is about hovering: 'characteristically hovers about […]', the dive from the hover, the 'Wind-hover' name, and the many hundreds 'alternately hovering and dropping'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "food1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s3",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "fc9e8e243934fa49c5c2313b8fbc706744bb591a1feaa8a7914a8d8dba3b4750",
+   "note": "The 32–39 cm figure is what the kestrel 'measures … from head to tail', which is its length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "4915a7ca29cdbca134a12597db18db2f55da75614a16b539de14094d640cbc34",
+   "note": "The 65–82 cm figure is given as 'a wingspan of […]', so 'Its wings, spread' names it rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1a2e385225d7f63e9860537555a672573422d013ef399cc756de132ae0b1430f",
+   "note": "What stands under the title is length, wingspan and the weights of male and female, kept apart. It also gives the plumage and the colour differences of the sexes, all from the grounds, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "7c9dda10ed80f6a37f3b9cc105fafe52c11b3c4d3e3f4490ef03d41b04a9d87c",
+   "note": "The figure is 'The clutch is […]', and the hedge 'normally' is kept on the page.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "39cc97ab0d777b7be35b5ceaf243c9fb809e872075621ce1b3e217db6c06c08e",
+   "note": "The ground is Wikidata's 'egg incubation period: 28 day', and the incubation period is the days the eggs are sat on.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "9d61cfa9238f970f450b9219351b06f9a0c716d92759cff96ed9b9d377b25905",
+   "note": "The 28 days comes from Wikidata's item Q26490 ('egg incubation period: 28 day'), so 'Wikidata's figure' is correct.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', which is what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ccb1b09745f0c9c5d5abc6d5b3b3d0cc57b632f48d232c997efb1399a633e119",
+   "note": "Under the title stand hunting from a perch and along roadsides, and tolerance of nearby nesting pairs, which are behaviour. The 1899 book's 'shrill cry kee, kee, kee' covers voice.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s7",
+    "wp:Food_and_feeding/p1/s8",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Breeding/p1/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "9ff01ba7d2fc091c6cc93db1763bbf5b844662607aad304e5ca9c93e75870e1e",
+   "note": "The title claims only a section on conservation and life span. What stands under it is exactly that: the Red List status 'least concern', population and decline, pesticides and persecution, and the 2-year and nearly-24-year lifespan figures.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "food1",
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The eggs are richly marked with brown: from a wash that tints the whole shell buff-white to big blotches that are nearly black.",
+   "key_sha256": "349bafa793355b937ce3c96a58c754b9fc0f37398a213b8e9e261cb1843463ae",
+   "note": "The line closely paraphrases \"abundantly patterned with […]\"; it adds nothing and loses no hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe and Asia are each filled whole; for Asia the book gives only the ends of the range. Its Indian Empire is drawn as India. “About this map” lists what is not drawn.",
+   "key_sha256": "a6eab764425950c5d8441ae38ffbecc6e946b0c215770fa07e359ceb7a4bbcbc",
+   "note": "The legend fills Europe and Asia whole. The book gives Asia as \"from the Mediterranean to the confines of Eastern Siberia\" plus the limit \"down to the Himalayas and Burma\", so it does give only ends. \"The whole Indian Empire\" is drawn as India, and the not-drawn names are listed.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “to Abyssinia”, and the map does not draw it: a limit (“to”): the book says how far the slightly smaller and darker race reaches.",
+   "key_sha256": "4b3234d0702ae8fc74c95f57959b84d200896f6e52aa39f5f1d8006e1b6cc784",
+   "note": "In \"Northern Africa to Abyssinia, are inhabited by a slightly smaller and darker race\", \"to Abyssinia\" is a limit of that race's range, as the note says.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Africa, whole. North America’s east coast, which the first line below has the bird reach now and then, is not drawn.",
+   "key_sha256": "da0d51e34cdb32a0edbe11a77ae8012394b42c82abf431dd2690b64d54187a46",
+   "note": "The fills rest on the 1899 Saunders passages. Africa rests on Wikipedia's \"widespread in Europe […] is \"occasionally\" reached and is not among the drawn areas.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4",
+    "range4",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Throughout the rest of Europe, however, it is common”. The legend’s word rests on: “generally distributed throughout the United Kingdom”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "039df0a4e0bc4d13450efc3a5e26b329c385d1bd99fc4ac7c2edcf2b0aa27d1e",
+   "note": "\"Throughout the rest of Europe, however, it is common\" names Europe and says the bird is found there. The United Kingdom, which \"rest of\" sets apart, is covered by \"generally distributed throughout the United Kingdom\", so \"Lives\" holds for the whole area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco tinnunculus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "632",
+   "verdict": "true",
+   "line": "Age at fledging: 4–5 weeks",
+   "key_sha256": "0a001a4b099a28007a722d8f0a2f7b975cd2199a624f57c9042fcfea30049c5a",
+   "note": "The grounds say \"The young fledge […]\"; the figure, unit and span match, and \"age at fledging\" is what the sentence states.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  }
+ ]
+}

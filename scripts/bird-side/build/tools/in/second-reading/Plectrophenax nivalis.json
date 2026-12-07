@@ -1,0 +1,99 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "THE SNOW-BUNTING. Plectróphenax nivális (Linnæus)."
+  },
+  "visitor-1": {
+   "same": true,
+   "words": "The Snow-Bunting is principally a cold-weather visitor to the British Islands, frequenting the Shetlands from September onward, though seldom reaching the east coast of England until October, and generally returning northwards in March or April."
+  },
+  "north-1": {
+   "same": true,
+   "note": "the minute mark in '82° 33′ N.' is a prime in print; words use a straight apostrophe in the same place",
+   "words": "In the Færoes many Snow-Buntings breed, and in winter they are abundant there, as they are throughout the year in Iceland; while northward, Col. Feilden found them nesting on Grinell Land in 82° 33' N."
+  },
+  "arctic-1": {
+   "same": true,
+   "words": "In Spitsbergen, Franz Josef Land, Novaya Zemlya, Siberia, and the Arctic regions generally, this species is widely distributed in summer; migrating southwards in winter to Georgia"
+  },
+  "arctic-2": {
+   "same": true,
+   "words": "in North America, Japan, Northern China, Turkestan, South Russia, the shores of the Mediterranean, Malta, Northern Africa, and occasionally to the Azores."
+  },
+  "europe-1": {
+   "same": true,
+   "words": "It is of annual occurrence as far as the central portions of Europe, but its visits south of the Alps are exceptional."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "Near the southern extremity of its breeding-range the Snow-Bunting builds in the “screes” or stony sides of mountains, but in the Færoes, Spitsbergen, and the high north, the nest is often but little above sea-level, generally in some crevice behind or under rocks and boulders, or among the piles of drift-wood which fringe the shores of the Arctic Sea, though sometimes fully exposed."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "the 4–6 eggs"
+  },
+  "food-1": {
+   "same": true,
+   "words": "In summer both young and old feed principally on mosquitoes and other insects, but in autumn and winter they live on seeds, and do some damage to newly-sown corn."
+  },
+  "song-1": {
+   "same": true,
+   "words": "While the female is sitting the male utters a low and melodious warble, often hovering in the air; the call-note is a long-drawn tsee."
+  },
+  "runs-1": {
+   "same": true,
+   "words": "On the ground the Snow-Bunting runs with rapidity; it also hops, and has frequently been observed to perch on trees."
+  },
+  "look-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "terminal part of primaries, and the six",
+     "picture_has": "terminal part of primaries. and the six",
+     "class": "punctuation"
+    }
+   ],
+   "note": "In the picture the mark after 'primaries' is a round dot with no visible tail, unlike the clear commas after 'mantle,' and 'secondaries,' nearby. A lower-case 'and' follows, so it may be a comma whose tail failed to print; as seen it reads as a full stop. All other characters agree.",
+   "then": "kept: enlarged to 250 %, the mark after “primaries” has a short tail; it is a comma",
+   "words": "The adult male in breeding-plumage has the mantle, inner secondaries, terminal part of primaries, and the six central tail-feathers, black; the rest of the plumage mostly white"
+  },
+  "figured-1": {
+   "same": true,
+   "words": "In autumn the bird (as figured) has the feathers of the upper parts broadly edged with pale chestnut, and the bill yellow with a black tip"
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 6·65 in."
+  },
+  "wing-1": {
+   "same": true,
+   "words": "wing 4·4 in."
+  },
+  "scotland-1": {
+   "same": true,
+   "note": "the figure 1886 is in old-style figures in the print; clearly legible",
+   "words": "For more than a century, however, pairs had been noticed in summer on several of the higher mountains of the Scottish mainland, where they undoubtedly bred, but it was not until July 1886 that Messrs. Peach and Hinxman discovered the nest and young in Sutherland."
+  },
+  "lining-1": {
+   "same": true,
+   "note": "long (em) dash after 'feathers' in the print, as in the words; the words stop before the semicolon that follows 'Ptarmigan' in the print",
+   "words": "It is formed of dry grass and moss, lined with a few hairs and many feathers—especially those of the Ptarmigan"
+  },
+  "tawny-1": {
+   "same": true,
+   "note": "the print has curly double quotation marks, with the full stop inside the closing mark, as in the words",
+   "words": "in this state it has been called the “Tawny Bunting.”"
+  },
+  "winter-1": {
+   "same": true,
+   "words": "In winter the chestnut margins are abraded and are succeeded by white."
+  },
+  "female-1": {
+   "same": true,
+   "note": "the word 'greyish-black' is divided at the line end in the print ('greyish-' / 'black'); the words have it with the hyphen",
+   "words": "In the female the head and neck are streaked with greyish-black, and the upper parts are dull black, except the secondaries, which are chiefly white."
+  }
+ }
+}

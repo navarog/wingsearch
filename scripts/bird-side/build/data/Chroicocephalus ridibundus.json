@@ -1,0 +1,1034 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Chroicocephalus ridibundus",
+ "common": "Black-Headed Gull",
+ "card": {
+  "id": 38,
+  "common": "Black-Headed Gull",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 102,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This species is an opportunistic feeder that will consume anything from scraps to fish.",
+  "power": "Steal 1 [wild] from another player's supply and add it to your own supply. They gain 1 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 999,
+   "page": "665",
+   "lines": [
+    [
+     999,
+     2
+    ],
+    [
+     999,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 999,
+     "page": "665",
+     "text_layer": "THE BLACK-HEADED GULL. Larus ridibundus, Linnaeus.",
+     "text": "THE BLACK-HEADED GULL. Larus ridibúndus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Larus ridibundus, Linnaeus",
+       "scan": "Larus ridibúndus, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Black-headed Gull”, Larus ridibundus, Linnæus: the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n998/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 999,
+   "page": "665",
+   "lines": [
+    [
+     999,
+     4
+    ],
+    [
+     999,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 999,
+     "page": "665",
+     "text_layer": "This species — which might be more appropriately called the Brown-headed Gull, for the hood is certainly not black — is generally distributed throughout the year on the flat portions of our shores, resorting in spring to marshy situations near the seacoast and even more to inland meres.",
+     "text": "This species—which might be more appropriately called the Brown-headed Gull, for the hood is certainly not black—is generally distributed throughout the year on the flat portions of our shores, resorting in spring to marshy situations near the sea-coast and even more to inland meres.",
+     "differences": [
+      {
+       "text_layer": "species — which",
+       "scan": "species—which"
+      },
+      {
+       "text_layer": "black — is",
+       "scan": "black—is"
+      },
+      {
+       "text_layer": "seacoast",
+       "scan": "sea-coast"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n998/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n998/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "gulleries",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 999,
+   "page": "665",
+   "lines": [
+    [
+     999,
+     8
+    ],
+    [
+     999,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 999,
+     "page": "665",
+     "text_layer": "Drainage, cultivation, commerce (as in the case of Fleetwood) and other causes, have led to the destruction of many ' gulleries,' though the birds have simply betaken themselves to other situations, and are probably as numerous as ever.",
+     "text": "Drainage, cultivation, commerce (as in the case of Fleetwood) and other causes, have led to the destruction of many ‘gulleries,’ though the birds have simply betaken themselves to other situations, and are probably as numerous as ever.",
+     "differences": [
+      {
+       "text_layer": "' gulleries,'",
+       "scan": "‘gulleries,’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n998/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n998/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "london",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 999,
+   "page": "665",
+   "lines": [
+    [
+     999,
+     12
+    ],
+    [
+     999,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 999,
+     "page": "665",
+     "text_layer": "Of late years they have visited the London waters in numbers, for the food supplied in winter.",
+     "text": "Of late years they have visited the London waters in numbers, for the food supplied in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n998/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n998/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "scotland",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 999,
+   "page": "665",
+   "lines": [
+    [
+     999,
+     23
+    ],
+    [
+     1000,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 999,
+     "page": "665",
+     "text_layer": "In Scotland they are even more plentiful, some of the largest being near Wigton and Glasgow, at Inchmoin on Loch Lomond, and in Perthshire, as well as in Moray, while smaller ones are found from",
+     "text": "In Scotland they are even more plentiful, some of the largest being near Wigton and Glasgow, at Inchmoin on Loch Lomond, and in Perthshire, as well as in Moray, while smaller ones are found from",
+     "differences": []
+    },
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "the Borders to the Shetlands; and a stray bird has even been obtained in St. Kilda.",
+     "text": "the Borders to the Shetlands; and a stray bird has even been obtained in St. Kilda.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n998/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n998/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ireland",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     2
+    ],
+    [
+     1000,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "In Ireland this species is very abundant and widely distributed, and there is even a colony on one of the Blasquet Islands, the most western land in Europe to the south of lat. 57°.",
+     "text": "In Ireland this species is very abundant and widely distributed, and there is even a colony on one of the Blasquet Islands, the most western land in Europe to the south of lat. 57°.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nests",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     5
+    ],
+    [
+     1000,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "The Black-headed Gull nests in one locality in the Faeroes, and sparingly in the south of Norway and Sweden, but in Russia it extends to Archangel.",
+     "text": "The Black-headed Gull nests in one locality in the Færoes, and sparingly in the south of Norway and Sweden, but in Russia it extends to Archangel.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "europe",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     7
+    ],
+    [
+     1000,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "Southward it is abundant and widely distributed over the rest of Europe, down to the Mediterranean, where it breeds as far south as the island of Sardinia; and it also nests in Asia Minor.",
+     "text": "Southward it is abundant and widely distributed over the rest of Europe, down to the Mediterranean, where it breeds as far south as the island of Sardinia; and it also nests in Asia Minor.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "winter",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     10
+    ],
+    [
+     1000,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "In winter it ascends the Nile to Nubia, visits the Red Sea, and ranges from Palestine to the Persian Gulf, Northern India, and along the coast as far as the Bay of Bengal.",
+     "text": "In winter it ascends the Nile to Nubia, visits the Red Sea, and ranges from Palestine to the Persian Gulf, Northern India, and along the coast as far as the Bay of Bengal.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "siberia",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     15
+    ],
+    [
+     1000,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "our bird, however, inhabits the temperate portions of Siberia as far as Kamchatka in summer, visiting Japan, China, and the Philippines during the cold season.",
+     "text": "our bird, however, inhabits the temperate portions of Siberia as far as Kamchatka in summer, visiting Japan, China, and the Philippines during the cold season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     18
+    ],
+    [
+     1000,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "The nests, built of sedge, flags &c., are placed on clumps of rushes, grass-tussocks, masses of bog-bean, or on the bare ground;",
+     "text": "The nests, built of sedge, flags &c., are placed on clumps of rushes, grass-tussocks, masses of bog-bean, or on the bare ground;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     20
+    ],
+    [
+     1000,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "the eggs, normally 3 in number, though 4 are sometimes found, vary from olive-brown to pale green, or even blue and pinkish-buff in ground-colour, blotched with black and dark brown: measurements 2 '2 by I '5 in.",
+     "text": "the eggs, normally 3 in number, though 4 are sometimes found, vary from olive-brown to pale green, or even blue and pinkish-buff in ground-colour, blotched with black and dark brown: measurements 2·2 by 1·5 in.",
+     "differences": [
+      {
+       "text_layer": "2 '2 by I '5",
+       "scan": "2·2 by 1·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "laying",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     23
+    ],
+    [
+     1000,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "In ordinary seasons laying begins soon after mid-April, the eggs being systematically collected for eating in many places until some time in May.",
+     "text": "In ordinary seasons laying begins soon after mid-April, the eggs being systematically collected for eating in many places until some time in May.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "incub",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     25
+    ],
+    [
+     1000,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "Incubation lasts fully three weeks (VV. Evans).",
+     "text": "Incubation lasts fully three weeks (W. Evans).",
+     "differences": [
+      {
+       "text_layer": "VV.",
+       "scan": "W."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     26
+    ],
+    [
+     1000,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "To the farmer this Gull is a great benefactor, devouring large numbers of grubs and worms, and capturing cockchafers and moths on the wing; while it eats bread freely in winter, and is, in fact, almost omnivorous.",
+     "text": "To the farmer this Gull is a great benefactor, devouring large numbers of grubs and worms, and capturing cockchafers and moths on the wing; while it eats bread freely in winter, and is, in fact, almost omnivorous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "laugh",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     29
+    ],
+    [
+     1000,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "From its hoarse cackle it is often called the Laughing Gull; also the \"Peewit\" or \"Peewit-Gull.\"",
+     "text": "From its hoarse cackle it is often called the Laughing Gull; also the “Peewit” or “Peewit-Gull.”",
+     "differences": [
+      {
+       "text_layer": "\"Peewit\"",
+       "scan": "“Peewit”"
+      },
+      {
+       "text_layer": "\"Peewit-Gull.\"",
+       "scan": "“Peewit-Gull.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "trees",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     31
+    ],
+    [
+     1000,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "The fact that this species commonly alights on trees and bushes has been known to observant naturalists for the last half-century or longer.",
+     "text": "The fact that this species commonly alights on trees and bushes has been known to observant naturalists for the last half-century or longer.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "male",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     34
+    ],
+    [
+     1000,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "The adult male in spring has a dark brown hood; french-grey mantle; white tail and under-parts, the latter with a pink tinge;",
+     "text": "The adult male in spring has a dark brown hood; french-grey mantle; white tail and under-parts, the latter with a pink tinge;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "moult",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     37
+    ],
+    [
+     1000,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "At the autumn moult the brown hood disappears, but is sometimes reassumed as early as December.",
+     "text": "At the autumn moult the brown hood disappears, but is sometimes reassumed as early as December.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     39
+    ],
+    [
+     1000,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "Length 16 in.",
+     "text": "Length 16 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "label": "Length",
+   "value": "16",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 1000,
+   "page": "666",
+   "lines": [
+    [
+     1000,
+     39
+    ],
+    [
+     1000,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1000,
+     "page": "666",
+     "text_layer": "wing 12 in.",
+     "text": "wing 12 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n999/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "12",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name",
+     "gulleries",
+     "london",
+     "scotland",
+     "ireland",
+     "nests",
+     "europe",
+     "winter",
+     "siberia",
+     "nest",
+     "eggs",
+     "laying",
+     "incub",
+     "food",
+     "laugh",
+     "trees",
+     "male",
+     "moult",
+     "len",
+     "wing"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 999,
+   "parts": [
+    [
+     "In the south",
+     "Scoulton Mere."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: a list of single colonies in English counties"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 999,
+   "parts": [
+    [
+     "One important settlement",
+     "and Northumberland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: a list of single colonies in English counties and Wales"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 1000,
+   "parts": [
+    [
+     "On the elevated",
+     "cold season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as it stood: its first half is of another bird (L. brunneicephalus); the clause on “our bird” is kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 1000,
+   "parts": [
+    "Length 16 in., wing 12 in."
+   ],
+   "why": "proposed by the chooser and not kept: the length and the wing are kept as numbers of their own"
+  }
+ ],
+ "uses": [
+  "name",
+  "gulleries",
+  "london",
+  "scotland",
+  "ireland",
+  "nests",
+  "europe",
+  "winter",
+  "siberia",
+  "nest",
+  "eggs",
+  "laying",
+  "incub",
+  "food",
+  "laugh",
+  "trees",
+  "male",
+  "moult",
+  "len",
+  "wing"
+ ]
+}

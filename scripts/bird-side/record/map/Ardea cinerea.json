@@ -1,0 +1,59 @@
+{
+ "bird": "Ardea cinerea",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "over the greater part of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "ITA",
+   "kind": "breeds",
+   "words": "considerable numbers breed in colonies in the marshes of Northern and Central Italy, the valley of the Danube, and Southern Russia",
+   "fact": "map2"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "considerable numbers breed in colonies in the marshes of Northern and Central Italy, the valley of the Danube, and Southern Russia",
+   "fact": "map2"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "Asia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-africa",
+   "kind": "lives",
+   "words": "most of Africa",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "On the coast of Norway it ranges to 68° N. lat., though it does not reach beyond 57° in Sweden and Russia",
+   "why": "limits: the book says how far north the bird goes in these lands",
+   "fact": "nd1"
+  },
+  {
+   "words": "the valley of the Danube",
+   "why": "the valley of a river; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "To the Spanish Peninsula, the Azores, Madeira, the Canaries, the Mediterranean basin, Africa as far as Cape Colony, Ascension Island, the islands of the Indian Ocean, and Australia, the Heron is either a winter-visitor or a wanderer",
+   "why": "the book does not say in which of these lands the bird spends the winter and in which it only wanders",
+   "fact": "nd3"
+  },
+  {
+   "words": "it breeds throughout Asia, from about 60° N. down to Ceylon",
+   "why": "not filled as “Breeds”: the same sentence has the bird only as a winter visitor or a wanderer in the Mediterranean basin and on the islands of the Indian Ocean, and the map’s one area for Asia holds lands of both; “from … down to” are limits",
+   "fact": "nd4"
+  }
+ ]
+}

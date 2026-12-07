@@ -1,0 +1,36 @@
+{
+ "bird": "Haemorhous mexicanus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "U. S., rather southerly",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "northern Mexico",
+   "fact": "map2"
+  },
+  {
+   "area": "CA-AB",
+   "kind": "breeds",
+   "words": "Alberta",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from the Rocky Mts. to Oregon and California",
+   "why": "the two ends of a stretch (“from … to”): a range of mountains on one side, two states on the other. They are limits, and all lie inside the land already filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "western Texas, Colorado, Utah, Nevada, Arizona, western Kansas, New Mexico",
+   "why": "these seven states lie inside the United States, which is already filled whole for the book’s “U. S.”; the map marks none of them by itself",
+   "fact": "nd2"
+  }
+ ]
+}

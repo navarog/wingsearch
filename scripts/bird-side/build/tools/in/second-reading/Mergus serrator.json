@@ -1,0 +1,93 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line is in capitals as given. Second line is set in capitals and small capitals (MERGUS SERRÁTOR) with the acute on the A, then a comma and Linnæus. with the æ ligature; the small capitals are taken as type style.",
+   "words": "THE RED-BREASTED MERGANSER. Mergus serrátor, Linnæus."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The Red-breasted Merganser is generally distributed during the winter along the shores of England and Wales; but, unlike the Goosander, it is not partial at that season to inland waters, though sometimes observed far up tidal rivers."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In Scotland it is resident, and breeds in considerable numbers on the fresh-water lochs as well as on the coasts of the northern and western districts of the mainland, especially in Ross and Sutherland; while it is abundant in the Hebrides and Orkneys, though less frequent in the Shetlands."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Double curly quotation marks round Sheld-Duck, (comma inside the closing mark) and round Spear-Wigeon, as in the words.",
+   "words": "In Ireland, where it is known as “Sheld-Duck,” and occasionally as “Spear-Wigeon” from the sharp serrated bill, it nests regularly on most of the large loughs, and in many localities along the sea-board; while hundreds may sometimes be seen together in severe weather."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "Færoes has the æ ligature; 'Scandinavia' is divided at a line end (Scandi- / navia); two long dashes round 'sparingly'.",
+   "words": "This species breeds in Greenland, Iceland, the Færoes, Scandinavia, Northern Russia, and—sparingly—on the islands of the Baltic, as well as along its southern shores."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "In winter it visits the lakes and large rivers of the Continent, though less plentiful there than the Goosander; yet on the coasts it is more numerous, and it is by no means rare throughout the Mediterranean, migrating as far as the waters of Algeria and Egypt."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It ranges across Northern"
+  },
+  "voice1-2": {
+   "same": true,
+   "words": "Siberia to the Pacific in summer, and to Japan and China in winter; but in India, where the Goosander is common during the cold season, the Red-breasted Merganser is either exceedingly rare or has been overlooked, for only a single example, obtained off Karachi, is on record."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'districts' is divided at a line end (dis- / tricts). Three letters are thin or broken in the print but read as given: the P of 'Pacific', the c of 'Atlantic', and the i of 'in' after 'south' (its stem is broken, the dot is there).",
+   "words": "In America it inhabits the northern districts from the Pacific to the Atlantic, reaching as far south in summer as about lat. 45° N., while its winter-range extends to the Bermudas."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest is well concealed in heather, brushwood or long grass, and may be at the end of a small tunnel which leads to the middle of a thick growth of briars; sometimes it is in the burrow of a Sheld-Duck, or among broken lava in Iceland; and exceptionally it is almost open to the sky."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Raised points in 2·5 and 1·7; colon before measurements.",
+   "words": "The lining consists of drab-coloured down; the eggs, usually laid in the latter part of May and seldom more than 10 in number, are drab-coloured with a greenish tinge: measurements 2·5 by 1·7 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "After the young are hatched the male may often be seen at no great distance from the female and brood, but if approached he soon departs; the mother, on the contrary, remains with the young, diving and doubling in the water with marvellous rapidity."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It feeds by day, chiefly on small fish, including trout and salmon-fry; its flesh is extremely unpalatable."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised point in 9·5; semicolon after the first 'in.'.",
+   "words": "Length 24 in.; wing 9·5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 24 in."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The female is smaller, with a very distinct black bar across the wing-patch, and has the head and neck of a reddish-brown: like the duck Goosander, which she somewhat resembles, though her back is browner, and her dimensions are much less, the length of her wing being only 9 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 9·5.",
+   "words": "wing 9·5 in."
+  },
+  "number3-1": {
+   "same": true,
+   "words": "the length of her wing being only 9 in."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The Merganser swims very low; on land, according to the late Mr. A. C. Chapman, it sits nearly upright."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The n of 'nape' is a little thin in the print but reads as n.",
+   "words": "The adult male has the bill and irides red; the head, with its long filamentous crest, and the upper neck, dark glossy-green; below this, a white collar, divided on the nape by a narrow black line running to the back, which is also black; near the point of the wing a conspicuous tuft of white feathers broadly edged with black; the long falcated inner scapulars black, and the outer ones chiefly white; wing-patch white, barred with black; rump, flanks, and tail-coverts vermiculated with grey; lower neck pale chestnut-brown, streaked with black; under parts white; legs and toes reddish-orange."
+  }
+ }
+}

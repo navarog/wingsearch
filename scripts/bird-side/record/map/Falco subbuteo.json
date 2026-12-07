@@ -1,0 +1,56 @@
+{
+ "bird": "Falco subbuteo",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "All Europe and Northern and Central Asia",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-central-asia",
+   "kind": "lives",
+   "words": "All Europe and Northern and Central Asia",
+   "fact": "map1"
+  },
+  {
+   "area": "con-africa",
+   "kind": "winters",
+   "words": "migrating to Africa and India in the winter",
+   "fact": "map2"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "migrating to Africa and India in the winter",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Northern and Central Asia",
+   "why": "“Northern Asia” is a part of a continent told by a direction, and no area of the map’s set has that name; Central Asia, named with it, is drawn",
+   "fact": "nd1"
+  },
+  {
+   "words": "probably breeds in the Himalayas, where it is commonly found, and it is a summer visitor to Gilgit",
+   "why": "a range of mountains, under a “probably”, and a place whose name no area of the map’s set has",
+   "fact": "nd2"
+  },
+  {
+   "words": "the most southern reported localities being Jálna (Jerdon), Belgaum (Butler), and Raipur",
+   "why": "a limit: the places farthest south that it was reported from; no area of the map’s set has one of these names",
+   "fact": "nd3"
+  },
+  {
+   "words": "obtained in Cachar (Inglis) and Manipur (Hume)",
+   "why": "the book reports that the bird has been obtained there, under two collectors’ names: finds, and not a statement of where it lives",
+   "fact": "nd4"
+  },
+  {
+   "words": "but not in Burma nor in Ceylon",
+   "why": "the book says the bird had not been obtained there",
+   "fact": "nd5"
+  }
+ ]
+}

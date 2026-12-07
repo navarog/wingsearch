@@ -1,0 +1,25 @@
+{
+ "bird": "Sylvia atricapilla",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf167",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird perched on a gnarled branch, seen from the side and facing left. The top of its head is black, like a cap; its body is grey with darker wings and tail, and behind it stand a tree trunk and a spray of leaves.",
+   "agrees": true,
+   "remark": "The figure is a black-line engraving of a small bird in side view with its head to the left, gripping a knobbly, lichen-crusted branch; the crown is solid black down to the eye, the body is grey (paler below), the folded wing and the tail are darker, and behind it on the right stand a broken tree trunk and a spray of leaves. Everything the line says can be seen, and it says nothing that is not there. It leaves out the round pale-ringed eye and short pointed bill, the slightly raised feathers of the cap, a small white fleck at the bend of the wing, the tufts of grass at lower left, and a faint distant background at lower right that looks like a small gabled building beside a bush; it also does not say the figure is an unframed oval vignette.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf167",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 47, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top right of the page is 47, beside the running head SYLVIINÆ, and the figure stands in the upper part of the page, above the heading THE BLACKCAP, so the page number and the place are right. I searched all four quarters and read no name, initials or monogram; the only letter-like thing is a tiny cluster of marks just right of the tail tip, at the foot of the pale gabled shape in the background, which I take for part of that background (a fence or doorway) and could not resolve into letters at this enlargement. The author Saunders and the year 1899 cannot be seen on these pictures (the page shows only the running head, the heading and the body text), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

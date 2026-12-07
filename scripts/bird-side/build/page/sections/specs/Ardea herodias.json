@@ -1,0 +1,876 @@
+{
+ "bird": "Ardea herodias",
+ "slug": "great-blue-heron",
+ "name": "Great Blue Heron",
+ "sources": {
+  "wikipedia": "Great_blue_heron",
+  "wikidata": "Q333796"
+ },
+ "why": [
+  "The article’s description opens with its size, and the 1903 book begins its account with “Of large size”: so the lead is the largest heron of its continent, measured on one ruler by height, length and spread wings. The page has no picture, because the packet names no figure of the book.",
+  "Where the sources give numbers they are drawn: weights with the two sexes, the prey it can take, the nest when new and after years of use, the nests of a colony. Fish, the main food, are said in a line, since the build holds no picture of a fish. The map is the book’s North America, with Colombia, Venezuela and the Galápagos Islands added from sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "North America’s largest native heron",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In North America no native heron is larger. This large wading bird is common near open water and wetlands.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its height",
+        "stat": {
+         "id": "height",
+         "fig": "115–138",
+         "unit": "cm",
+         "as": "115–138 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "91–137",
+         "unit": "cm",
+         "as": "91–137 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ],
+         "others": [
+          {
+           "id": "len-book",
+           "number": "len"
+          }
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "167–201",
+         "unit": "cm",
+         "as": "167–201 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ],
+         "others": [
+          {
+           "id": "span-book",
+           "number": "ext"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Of all herons alive today only two kinds are bigger: the white-bellied heron and the Goliath heron.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "stat": {
+         "id": "weight",
+         "fig": "1.82–3.6",
+         "unit": "kg",
+         "as": "1.82–3.6 kg",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "British Columbia: grown males, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "2.48",
+         "unit": "kg",
+         "as": "2.48 kg",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "British Columbia: grown females, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "2.11",
+         "unit": "kg",
+         "as": "2.11 kg",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "The male is a little larger than the female; otherwise the two are not easy to tell apart by eye.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its face is nearly white, its neck a rusty gray streaked black and white, its thighs red-brown. The flight feathers are slaty: gray with a little azure blue.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Almost any wetland in its range will do: it can adapt. It may be seen in numbers on shorelines and lake edges, in flooded meadows, mangrove swamps and marshes of fresh or salt water.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It may even be seen where people have built heavily, so long as there is water with fish in it.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fish are its main food. It can catch them small or large, but usually prefers small to medium-sized ones.",
+      "on": [
+       "wp:Diet/p2/s1",
+       "wp:Diet/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Fish it usually prefers",
+        "stat": {
+         "id": "fish-usual",
+         "fig": "10–20",
+         "unit": "cm",
+         "as": "around 10–20 cm",
+         "on": [
+          "wp:Diet/p2/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A large fish it can take",
+        "stat": {
+         "id": "fish-big",
+         "fig": "60",
+         "unit": "cm",
+         "as": "60 cm",
+         "on": [
+          "wp:Diet/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "A water snake it can take",
+        "other": true,
+        "stat": {
+         "id": "snake",
+         "fig": "105",
+         "unit": "cm",
+         "as": "105 cm",
+         "on": [
+          "wp:Diet/p3/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "reptiles"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A frog stands for “amphibians”, a snake for “reptiles” and a rat for “small mammals”. Fish have no picture here."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Besides fish it is known to take many kinds of prey when the chance comes: frogs, lizards, snakes and small turtles, crabs and crayfish, grasshoppers, and small mammals such as shrews and rats.",
+      "on": [
+       "wp:Diet/p3/s1",
+       "wp:Diet/p3/s2",
+       "wp:Diet/p3/s4",
+       "wp:Diet/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "three to six pale-blue eggs",
+        "on": [
+         "wp:Breeding/p6/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "oftenest 3–4",
+         "to": "oftenest 3–4"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "27",
+        "unit": "days",
+        "as": "around 27 days",
+        "on": [
+         "wp:Breeding/p7/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A new nest is usually this wide",
+        "stat": {
+         "id": "nest-new",
+         "fig": "50",
+         "unit": "cm",
+         "as": "usually around 50 cm",
+         "on": [
+          "wp:Breeding/p4/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A much-used nest can grow this wide",
+        "other": true,
+        "stat": {
+         "id": "nest-old",
+         "fig": "120",
+         "unit": "cm",
+         "as": "more than 120 cm",
+         "on": [
+          "wp:Breeding/p4/s4"
+         ],
+         "q": "over"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds a bulky nest of sticks, usually in a tree or a bush by the water’s edge, often on an island.",
+      "on": [
+       "wp:Breeding/p4/s3",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale blue and usually laid two days apart; the chicks hatch over several days.",
+      "on": [
+       "wp:Breeding/p6/s1",
+       "wp:Breeding/p7/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "Most often it hunts like this: slow steps on long legs in shallow water, then a quick stab of its long, sharp bill at a fish or a frog.",
+      "on": [
+       "wp:Diet/p5/s3"
+      ]
+     },
+     "more": {
+      "id": "hunt1b",
+      "say": "It feeds by day and by night, most of all around dawn and dusk, and generally alone.",
+      "on": [
+       "wp:Diet/p5/s2",
+       "wp:Diet/p4/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nests in one colony",
+        "stat": {
+         "id": "col-n",
+         "fig": "5–500",
+         "unit": "nests",
+         "as": "typically contain between five and 500 nests",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "An average colony",
+        "other": true,
+        "stat": {
+         "id": "col-avg",
+         "fig": "160",
+         "unit": "nests",
+         "as": "around 160 nests",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "col1",
+      "say": "Colonies are its usual way to breed; they are called heronries and stand in trees near lakes or other wetlands. Usually only great blue herons nest there, sometimes other herons too.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "col1b",
+      "say": "A 1903 book: the heronries, used year after year, were usually shared with other species of its tribe.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "North America at large",
+       "to": "and West Indies"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "northern South America",
+       "to": "northern South America"
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "N. to Labrador",
+       "to": "Sitka in Alaska"
+      },
+      "why": "limits (“N. to”): the book says how far north the bird goes, not that it fills those places"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole, though the book has the bird north to Labrador, Hudson’s Bay and Sitka. Its northern South America is not drawn.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "COL",
+      "VEN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Colombia",
+      "to": "Venezuela"
+     }
+    },
+    {
+     "area": "su-ECG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Galápagos Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1903, but for the places marked “Wikipedia”. All of North America is filled, though a line below has the bird in most of it, and another has it in Greenland only as a stray.",
+    "of": [
+     "rng1",
+     "vag",
+     "map1",
+     "mapw1",
+     "mapw2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most of North America has it. In summer it is found north to the southern provinces of Canada and to Alaska.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "vag",
+      "say": "On record it has strayed to Hawaii, Greenland, the Azores and England.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter the range reaches on south to the far north-west of South America, where Venezuela and Colombia see it regularly.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Northern birds on the eastern side of the Rocky Mountains migrate. Along the lower Pacific coast, and in the southern United States and south of it, herons stay all year.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A grown heron has few natural enemies and is rarely preyed on: it is big, and its bill is like a dagger.",
+      "on": [
+       "wp:Predation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "At heronries the main cause of disturbance and of failed breeding is what people do: mostly recreation or the destruction of habitat.",
+      "on": [
+       "wp:Predation/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its ways of feeding have included hovering above the water to pick up prey, diving in headfirst, jumping feet first from a perch, and swimming.",
+      "on": [
+       "wp:Diet/p5/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Right by the main entrance and the tennis courts of Stanley Park, in Vancouver, a healthy colony has stood for some years, with up to 183 nests.",
+      "on": [
+       "wp:Breeding/p5/s4",
+       "wp:Breeding/p5/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is sometimes wrongly called a “crane”. In flight the two are easiest to tell apart: a crane holds its neck straight, a heron bends it into an S.",
+      "on": [
+       "wp:Similar_species/p1/s7",
+       "wp:Similar_species/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "All-white birds of the Florida Keys, South Florida and islands of the Caribbean are called great white herons. Whether they are a separate species, a subspecies or a colour form of this heron is debated.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "A 1903 book describes the great blue heron as never white.",
+      "on": [
+       "look"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book also calls it the Red-shouldered Heron, and gives Blue Crane as the people’s name for it; it thinks the form herodias was shaped after a woman’s name in the Bible, and that Linnaeus probably meant it so.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the heading of the book’s account holds Greek letters with breathing marks, which no font of the build holds: the generator refuses a page that cites the heading, so nothing of it can be shown; a request is written"
+  },
+  {
+   "say": "A 1903 book gives the weight as 6 or 8 lbs, and has the female smaller on average.",
+   "on": [
+    "weight",
+    "size1"
+   ],
+   "why": "cut for length; the passage is no number of the data, so it could stand only in a line and in pounds, and it lies inside the article’s span"
+  },
+  {
+   "say": "Young herons make their first flight after about 55 days in Alberta, where the range ends in the north, and 80 days in California, at its southern end.",
+   "on": [
+    "wp:Breeding/p10/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "No age is safe from bald eagles: they are known to attack eggs, young and grown herons alike.",
+   "on": [
+    "wp:Predation/p2/s1"
+   ],
+   "why": "cut for length; Conservation keeps the line on its few enemies and the line on people"
+  },
+  {
+   "say": "Its scientific name comes from two words that both mean “heron”: the Latin ardea and the Ancient Greek erōdios.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "read true in round 601 and then cut for length (the page stood at 1016 words); without the book’s note on the word herodias, which cannot be shown, it says little to a child"
+  },
+  {
+   "say": "Carl Linnaeus first described it, in Systema Naturae, a work of the 18th century.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "left out for length; Its names keeps the crane and the white herons"
+  },
+  {
+   "say": "In one case a golden eagle tried to take a heron, and the heron managed to give the eagle a deadly wound, although it died of injuries from the fight.",
+   "on": [
+    "wp:Predation/p2/s3"
+   ],
+   "why": "a third fun fact, cut for length; the sentence also leaves open which of the two died of its injuries"
+  },
+  {
+   "say": "Its weight is about double a great egret’s, though it stands only a little taller; a large Goliath heron weighs about twice as much again.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the lead names the two bigger herons already; a comparison with two more birds was one too many"
+  },
+  {
+   "say": "Behind each eye two plumes, slate or black, trail back over the head; as the breeding season starts the dull yellowish bill turns orange for a short time.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ],
+   "why": "left out for length; the look has one line"
+  },
+  {
+   "say": "A 1903 book: in the breeding season it wears a crest on the hind head, two feathers of it long and thread-like and later shed.",
+   "on": [
+    "nest1"
+   ],
+   "why": "left out for length; “deciduous” and “filamentous” need explaining"
+  },
+  {
+   "say": "It rarely goes far from water, though now and then one is seen flying over upland country.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "left out for length; Habitat keeps the wetlands and the built-up places"
+  },
+  {
+   "say": "In Nova Scotia flounder made up 98% of its food; in one Idaho study voles were 24 to 40%.",
+   "on": [
+    "wp:Diet/p2/s4",
+    "wp:Diet/p3/s6"
+   ],
+   "why": "two local studies; the ruler of prey sizes was the better picture for Food"
+  },
+  {
+   "say": "It finds its food by eye and mostly swallows it in one piece; some herons have choked on prey that was too big.",
+   "on": [
+    "wp:Diet/p4/s1",
+    "wp:Diet/p4/s2"
+   ],
+   "why": "Food has its four tiles"
+  },
+  {
+   "say": "A 1903 book has the nest usually in trees or bushes, sometimes on the ground, and in the West sometimes on cliffs.",
+   "on": [
+    "nest2"
+   ],
+   "why": "left out for length; the article’s line on the nest says trees and bushes too"
+  },
+  {
+   "say": "Father and mother alike feed the chicks at the nest, bringing up food they have swallowed.",
+   "on": [
+    "wp:Breeding/p8/s2"
+   ],
+   "why": "Nesting has its four tiles; the first flight was the better small line"
+  },
+  {
+   "say": "The male sits on the eggs about 10.5 hours a day, the female usually the rest; in every hour the eggs lie bare for some 6 minutes.",
+   "on": [
+    "wp:Breeding/p8/s1"
+   ],
+   "why": "a further fun fact, cut for length"
+  },
+  {
+   "say": "A young heron of 45 days already weighs 86% as much as an adult.",
+   "on": [
+    "wp:Breeding/p9/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Parents with young chicks to feed eat as much as four times the food they take while laying or sitting.",
+   "on": [
+    "wp:Breeding/p8/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A walking heron’s steps are around 22 cm long and lie almost in one straight line.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "a further fun fact, cut for length"
+  },
+  {
+   "say": "Since 1996 a baseball team, the Delmarva Shorebirds, has built its logos on this heron, coloured orange.",
+   "on": [
+    "wp:In_art_and_logos/p2/s1"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "Some herons stay through cold northern winters, so long as waters with fish stay unfrozen.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "Range has its three lines"
+  },
+  {
+   "say": "A 1903 book: migratory in the north, resident elsewhere.",
+   "on": [
+    "range1"
+   ],
+   "why": "left out for length; it agrees with the article’s line on which birds migrate"
+  },
+  {
+   "say": "When people keep coming into a nesting place, nests often fail: eggs or chicks are abandoned. Egg collectors and hunters are named among the causes too.",
+   "on": [
+    "wp:Breeding/p5/s3",
+    "wp:Predation/p5/s2"
+   ],
+   "why": "left out for length; the line on what people do at heronries stands"
+  },
+  {
+   "say": "A much-used nest can also get 90 cm deep.",
+   "on": [
+    "wp:Breeding/p4/s4"
+   ],
+   "why": "the sentence’s “more than” stands before the width; whether it holds for the depth too is not plain, so the ruler keeps to the two widths"
+  },
+  {
+   "say": "A 1903 book calls the eggs pale dull greenish-blue and ellipsoidal, about 2.50 by 1.50.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the passage names no unit for the egg’s measure; the article’s pale blue stands"
+  },
+  {
+   "say": "It usually feeds in water under 50 cm deep, or right where the water ends.",
+   "on": [
+    "wp:Diet/p5/s2"
+   ],
+   "why": "left out for length; the hunting line says the water is shallow"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book’s heading (H:s) cannot be cited: it holds Greek letters with breathing marks that no font of the build holds, and the generator refuses the page. So the book’s other names for the bird and its note on the word herodias are not shown; they stand among the candidates, and a request is written.",
+  "The length: Wikipedia has 91–137 cm from head to tail; the 1903 book’s 42.00–50.00 inches are 106.7–127.0 cm and lie inside that span. Wikipedia’s stands on the ruler, the book’s behind its “i”.",
+  "The wingspan: Wikipedia has 167–201 cm; the 1903 book’s extent of about 70 inches is about 177.8 cm and lies inside it (behind the “i”). The game card prints 183 cm. Wikidata has 183 too, but the pinned item gives its unit only as an item number, so it is not shown.",
+  "The weight: Wikipedia has 1.82–3.6 kg, and averages of 2.48 kg (males) and 2.11 kg (females) for British Columbia. Wikidata’s two masses are the same two numbers, marked male and female adult weight; the item does not say that they are averages or where they were taken, so the article’s sentence stands on the ruler and Wikidata’s are not shown. The 1903 book’s “6 or 8 lbs” (no number of the data, so it could stand only in a line, in pounds) lies inside the article’s span and was cut for length; it is among the candidates.",
+  "The clutch: Wikipedia says three to six, the 1903 book oftenest 3–4. Both are shown. Wikidata’s 4 names no source and is not shown; neither is its 27 days on the eggs, which agrees with the article’s figure.",
+  "The colonies: the article has most colonies holding this heron alone, with other herons sometimes beside them; the 1903 book has the heronries usually shared with other species of its tribe. Both are shown, each as its source’s.",
+  "White birds: the 1903 book says “never white”; the article tells of an all-white population that may be this species. Both stand under Its names. The passages held do not say what the book made of the white bird.",
+  "The map, the book’s fill: the book’s words from “North America at large” to “West Indies” fill the continent of the map’s set, which holds Central America, the Caribbean, Greenland and Bermuda. The book’s northern limit (Labrador, Hudson’s Bay, Sitka) and its northern South America are listed as not drawn.",
+  "The map, Greenland: it lies inside the filled continent, and the article has the bird there only as a vagrant. A first spec left it plain (“not here”) for that sentence, as the Robin’s map does with Iceland; the second reader said false (a vagrant on record is not a bird that is missing), so the place was dropped. Greenland stays filled, and the line under the map says so, beside the small line on the strays. Bermuda and the far north of Canada are filled too: no sentence names them.",
+  "The map, Colombia and Venezuela: filled as “Winters” for the article’s winter sentence, which calls the bird regular in both (clause “named”; the word for a chance visitor in that sentence is meant of the rest of South America). Colombia joins the filled Panama.",
+  "The map, the Galápagos Islands: filled as “Lives” for the article’s opening sentence, which names them in its list of where the bird is common (clause “named”). They lie far from the other fills; the sentence does not call the birds there a population cut off, so the fill stands, and a reader may rule otherwise.",
+  "Not added to the map: Alaska and Canada as summer lands, Florida and Mexico as winter lands (all inside the filled continent, and the sentences do not say “breeds”); “all year” for the southern United States (named as the start of a stretch); England, Hawaii and the Azores (vagrants).",
+  "The lead’s title: a first title left out “native”; the second reader doubted it, since the article’s sentence has that word. The title now has it too.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article’s running text speaks of a status, so status_read is empty.",
+  "Food pictures: the build holds no picture of a fish, the main food; it is said in the first line of Food, and a request is written. The three pictures shown (frog, snake, rat) are stand-ins that were read before for the same words.",
+  "Length: the first build had 65 statements and 1307 words on the face. Twelve statements were cut, one added (the small line on strays, which the line under the map needs) and several lines shortened; the cuts are among the candidates.",
+  "Not used from Wikidata: the range map image (a file, and no source of its own), “main food source: fish” (no source) and “diel cycle: cathemeral”, whose source is given only as an item number; the article’s sentence on feeding by day and by night stands instead."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,691 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Nycticorax caledonicus",
+ "common": "Rufous Night-Heron",
+ "card": {
+  "id": 336,
+  "common": "Rufous Night-Heron",
+  "set": "oceania",
+  "points": 5.0,
+  "wingspan_cm": 106,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "In addition to invertebrates and fish, night-herons eat eggs and chicks of other wetland birds.",
+  "power": "Look at a [card] from the deck. If it can live in [wetland], tuck it behind this bird. If not, discard it.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 279,
+   "page": "233",
+   "lines": [
+    [
+     279,
+     1
+    ],
+    [
+     279,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 279,
+     "page": "233",
+     "text_layer": "NYCTICORAX CALEDONICUS. (NANKEEN NIGHT-HERON,)",
+     "text": "NYCTICORAX CALEDONICUS. (NANKEEN NIGHT-HERON.)",
+     "differences": [
+      {
+       "text_layer": "NIGHT-HERON,)",
+       "scan": "NIGHT-HERON.)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Nycticorax caledonicus, “Nankeen Night-Heron”: the card's bird",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n278/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 279,
+   "page": "233",
+   "lines": [
+    [
+     279,
+     15
+    ],
+    [
+     279,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 279,
+     "page": "233",
+     "text_layer": "Adult. Crown of the head and the nape glossy black; three occipital plumes, consisting of extremely fine feathers, rolled in the form of a pointed queue, six inches long, pure white, with a narrow shaft-line of brown; sides and hind part of the neck, and the entire upper surface rich cmnamon-brown",
+     "text": "Adult. Crown of the head and the nape glossy black; three occipital plumes, consisting of extremely fine feathers, rolled in the form of a pointed queue, six inches long, pure white, with a narrow shaft-line of brown; sides and hind part of the neck, and the entire upper surface rich cinnamon-brown",
+     "differences": [
+      {
+       "text_layer": "cmnamon-brown",
+       "scan": "cinnamon-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n278/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n278/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 279,
+   "page": "233",
+   "lines": [
+    [
+     279,
+     15
+    ],
+    [
+     279,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 279,
+     "page": "233",
+     "text_layer": "Adult.",
+     "text": "Adult.",
+     "differences": []
+    },
+    {
+     "leaf": 279,
+     "page": "233",
+     "text_layer": "Total length 21 imches; wing, from flexure, 11; tail 4; bill, along the ridge 2:75, along the edge of lower mandible 3:5; bare tibia 1; tarsus 3; middle toe and claw 8°25; hind toe and claw 2°25.",
+     "text": "Total length 21 inches; wing, from flexure, 11; tail 4; bill, along the ridge 2·75, along the edge of lower mandible 3·5; bare tibia 1; tarsus 3; middle toe and claw 3·25; hind toe and claw 2·25.",
+     "differences": [
+      {
+       "text_layer": "imches",
+       "scan": "inches"
+      },
+      {
+       "text_layer": "2:75",
+       "scan": "2·75"
+      },
+      {
+       "text_layer": "3:5",
+       "scan": "3·5"
+      },
+      {
+       "text_layer": "8°25",
+       "scan": "3·25"
+      },
+      {
+       "text_layer": "2°25",
+       "scan": "2·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n278/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n278/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 279,
+   "page": "233",
+   "lines": [
+    [
+     279,
+     15
+    ],
+    [
+     279,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 279,
+     "page": "233",
+     "text_layer": "Adult.",
+     "text": "Adult.",
+     "differences": []
+    },
+    {
+     "leaf": 279,
+     "page": "233",
+     "text_layer": "Total length 21 imches",
+     "text": "Total length 21 inches",
+     "differences": [
+      {
+       "text_layer": "imches",
+       "scan": "inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n278/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n278/mode/1up"
+   ],
+   "label": "Total length, adult",
+   "value": "21",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "53.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 279,
+   "page": "233",
+   "lines": [
+    [
+     279,
+     30
+    ],
+    [
+     279,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 279,
+     "page": "233",
+     "text_layer": "THIS species can only be included in our list as an occasional straggler from Australia, where it is said to be universally dispersed, although less abundant on the western coast than elsewhere.",
+     "text": "This species can only be included in our list as an occasional straggler from Australia, where it is said to be universally dispersed, although less abundant on the western coast than elsewhere.",
+     "differences": [
+      {
+       "text_layer": "THIS species",
+       "scan": "This species"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n278/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n278/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 279,
+   "page": "233",
+   "lines": [
+    [
+     279,
+     32
+    ],
+    [
+     279,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 279,
+     "page": "233",
+     "text_layer": "A specimen, now in my collection in the Colonial Museum, was shot in the Wellington Province sixteen years ago; and several instances haye since been reported of its occurrence in the South Island.",
+     "text": "A specimen, now in my collection in the Colonial Museum, was shot in the Wellington Province sixteen years ago; and several instances have since been reported of its occurrence in the South Island.",
+     "differences": [
+      {
+       "text_layer": "haye",
+       "scan": "have"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n278/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n278/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 280,
+   "page": "234",
+   "lines": [
+    [
+     280,
+     2
+    ],
+    [
+     280,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "234",
+     "text_layer": "In the southern latitudes it is only a summer visitant, arriving in New South Wales and South Australia in August and September, and retiring again in February.",
+     "text": "In the southern latitudes it is only a summer visitant, arriving in New South Wales and South Australia in August and September, and retiring again in February.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up"
+   ],
+   "by": "Gould, as the book quotes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 280,
+   "page": "234",
+   "lines": [
+    [
+     280,
+     3
+    ],
+    [
+     280,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "234",
+     "text_layer": "As its name implies, it is nocturnal in its habits; and from its frequenting swamps, the sedgy banks of rivers, and other secluded situations, it is seldom seen.",
+     "text": "As its name implies, it is nocturnal in its habits; and from its frequenting swamps, the sedgy banks of rivers, and other secluded situations, it is seldom seen.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up"
+   ],
+   "by": "Gould, as the book quotes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 280,
+   "page": "234",
+   "lines": [
+    [
+     280,
+     5
+    ],
+    [
+     280,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "234",
+     "text_layer": "On the approach of morning it retires to the forests and perches among the branches of large trees, where, shrouded from the heat of the sun, it sleeps the whole day, and when once discovered is easily shot; for, if forced to quit its perch, it merely flies a short distance and again alights.",
+     "text": "On the approach of morning it retires to the forests and perches among the branches of large trees, where, shrouded from the heat of the sun, it sleeps the whole day, and when once discovered is easily shot; for, if forced to quit its perch, it merely flies a short distance and again alights.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up"
+   ],
+   "by": "Gould, as the book quotes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 280,
+   "page": "234",
+   "lines": [
+    [
+     280,
+     8
+    ],
+    [
+     280,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "234",
+     "text_layer": "Its flight is slow and flapping; and during its passage through the air the head is drawn back between the shoulders, and the legs are stretched out backwards, after the manner of the true Herons.",
+     "text": "Its flight is slow and flapping; and during its passage through the air the head is drawn back between the shoulders, and the legs are stretched out backwards, after the manner of the true Herons.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up"
+   ],
+   "by": "Gould, as the book quotes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 280,
+   "page": "234",
+   "lines": [
+    [
+     280,
+     12
+    ],
+    [
+     280,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "234",
+     "text_layer": "When impelled to search for a supply of food, it naturally becomes more animated and its actions lively and prying; the varied nature of its food in fact demands some degree of activity—fishes, water-lizards, crabs, frogs, leeches, and insects being all partaken of with equal avidity.",
+     "text": "When impelled to search for a supply of food, it naturally becomes more animated and its actions lively and prying; the varied nature of its food in fact demands some degree of activity—fishes, water-lizards, crabs, frogs, leeches, and insects being all partaken of with equal avidity.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up"
+   ],
+   "by": "Gould, as the book quotes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "breeds",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 280,
+   "page": "234",
+   "lines": [
+    [
+     280,
+     16
+    ],
+    [
+     280,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "234",
+     "text_layer": "Tt breeds in the months of November and December, and generally in companies, like the true Herons, the favourite localities bemg the neighbourhood of swampy districts, where an abundant supply of food is to be procured; the branches of large trees, points of shelving rocks, and caverns are equally chosen as a site for the nest, which is rather large and flat, and generally composed of crooked sticks loosely interwoven.",
+     "text": "It breeds in the months of November and December, and generally in companies, like the true Herons, the favourite localities being the neighbourhood of swampy districts, where an abundant supply of food is to be procured; the branches of large trees, points of shelving rocks, and caverns are equally chosen as a site for the nest, which is rather large and flat, and generally composed of crooked sticks loosely interwoven.",
+     "differences": [
+      {
+       "text_layer": "Tt breeds",
+       "scan": "It breeds"
+      },
+      {
+       "text_layer": "bemg",
+       "scan": "being"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up"
+   ],
+   "by": "Gould, as the book quotes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 280,
+   "page": "234",
+   "lines": [
+    [
+     280,
+     20
+    ],
+    [
+     280,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "234",
+     "text_layer": "The eggs, which are usually three in number, are of a pale green colour, and average two inches and five eighths in length by one inch and a half in breadth.",
+     "text": "The eggs, which are usually three in number, are of a pale green colour, and average two inches and five eighths in length by one inch and a half in breadth.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n279/mode/1up"
+   ],
+   "by": "Gould, as the book quotes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "len",
+     "range2",
+     "range3",
+     "range4",
+     "habitat1",
+     "habitat2",
+     "habits1",
+     "size3",
+     "breeds",
+     "eggs"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 279,
+   "parts": [
+    [
+     "Mr. Gould states",
+     "irides yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 280,
+   "parts": [
+    [
+     "When perched on",
+     "the shoulders."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size2",
+  "len",
+  "range2",
+  "range3",
+  "range4",
+  "habitat1",
+  "habitat2",
+  "habits1",
+  "size3",
+  "breeds",
+  "eggs"
+ ]
+}

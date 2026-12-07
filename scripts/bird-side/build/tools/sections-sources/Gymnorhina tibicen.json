@@ -1,0 +1,26 @@
+{
+ "bird": "Gymnorhina tibicen",
+ "files": {
+  "sections/wikipedia/Australian_magpie.html": {
+   "url": "https://en.wikipedia.org/wiki/Australian_magpie",
+   "fetched": "2026-12-06T15:17:34Z",
+   "bytes": 650284,
+   "sha256": "c4e5ef5dcd2505a71288c8d81e5932b4b5fab8186662b33f97e35abb8e27eafa",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1140949.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1140949.json",
+   "fetched": "2026-12-05T02:59:21Z",
+   "bytes": 157367,
+   "sha256": "045f988f0de41f28ed21a4e2444c0627680c8d675dcab1a87cc9b0f1e1fda60a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1140949.html": {
+   "url": "https://www.wikidata.org/wiki/Q1140949",
+   "fetched": "2026-12-06T15:17:44Z",
+   "bytes": 575494,
+   "sha256": "817b371f69d13af5b49ff17f269d90a00a2972aa596069b512026a77bc4d68cb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

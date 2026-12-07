@@ -1,0 +1,25 @@
+{
+ "bird": "Phalacrocorax carbo",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf589",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two large birds on a rock, with a rough sea behind them. The nearer one stands upright and is seen from the side: it is dark, with scale-like marks on its wing, a long bill hooked at the tip, a white patch on its cheek and throat, another on its thigh, and webbed feet; the bird behind it is paler and faces the other way.",
+   "agrees": true,
+   "remark": "The figure is a black-on-cream wood engraving of two cormorant-like birds on a whitened rock with a wave-broken sea and a streak of cloud behind; the nearer one stands upright in profile, dark, with scale-like wing feathers, a long bill hooked at the tip, white on cheek and throat, a white thigh patch and webbed feet, and the bird behind is paler and faces the opposite way (to the right). Everything the line says can be seen; 'large' cannot be measured in the picture but nothing contradicts it. It leaves out that the nearer bird faces left, has a shaggy tuft of feathers at the back of its head and a long stiff tail hanging down past the rock, and that the paler bird sits low with its bill tilted upward and has no white patches.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf589",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 361, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed page number at the top right of the page is 361, beside the running head PELECANIDAE (printed with the AE ligature), and the figure fills the upper part of the page above the heading THE COMMON CORMORANT, so the page number and the place are right. I searched all four quarters and read no name, initials or monogram; the only letter-like marks are irregular scratches in the foreground at the lower middle of the rock, where the two lower quarters meet, which I take for drawn grass and debris and could not read as any lettering. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

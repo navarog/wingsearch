@@ -1,0 +1,26 @@
+{
+ "bird": "Cuculus canorus",
+ "files": {
+  "sections/wikipedia/Common_cuckoo.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_cuckoo",
+   "fetched": "2026-12-06T15:12:53Z",
+   "bytes": 490675,
+   "sha256": "0570dcab945028447d5a4a1fa66e5cad63b744a73272ca9db8081bf2f8f0bc0d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q18845.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18845.json",
+   "fetched": "2026-12-05T02:50:51Z",
+   "bytes": 280373,
+   "sha256": "c04e2ed4558510b76184590a8b43ee16fd22cf86f23f58551d4ee9365d54036c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q18845.html": {
+   "url": "https://www.wikidata.org/wiki/Q18845",
+   "fetched": "2026-12-06T15:13:04Z",
+   "bytes": 1017697,
+   "sha256": "6ac39ee2c46253d6c3b7adafeb2df3fb76adbcadda59ed6ec0ceb33384f7360a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

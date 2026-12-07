@@ -1,0 +1,26 @@
+{
+ "bird": "Phalacrocorax carbo",
+ "files": {
+  "sections/wikipedia/Great_cormorant.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_cormorant",
+   "fetched": "2026-12-06T15:18:21Z",
+   "bytes": 383938,
+   "sha256": "1da3db4c3f7c80674747856ebb98da9f675a1a5c257f1a27353d314969e50d62",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25440.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25440.json",
+   "fetched": "2026-12-05T05:24:59Z",
+   "bytes": 224027,
+   "sha256": "6f60e3d98c1d42e5675b1bb64b13a807845e53c8571858e6f61e4c11d0022f56",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25440.html": {
+   "url": "https://www.wikidata.org/wiki/Q25440",
+   "fetched": "2026-12-06T15:18:31Z",
+   "bytes": 810039,
+   "sha256": "6a1dec696cb27aedc06af6645ca2da668d1e99edc34284faf53c0797f2eec52d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

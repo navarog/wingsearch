@@ -1,0 +1,26 @@
+{
+ "bird": "Aquila heliaca",
+ "files": {
+  "sections/wikipedia/Eastern_imperial_eagle.html": {
+   "url": "https://en.wikipedia.org/wiki/Eastern_imperial_eagle",
+   "fetched": "2026-12-06T16:53:04Z",
+   "bytes": 658699,
+   "sha256": "554cae08f016365d4b4bc536f2ed3de7a67844ac9932f43c766530ad71067bd0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q168976.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q168976.json",
+   "fetched": "2026-12-05T02:51:43Z",
+   "bytes": 199934,
+   "sha256": "a29e924dd10f4ca16903c8528bd0c6f39ddfc5aa5f0e57a31778f9a8a1f6b7a8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q168976.html": {
+   "url": "https://www.wikidata.org/wiki/Q168976",
+   "fetched": "2026-12-06T16:53:20Z",
+   "bytes": 696217,
+   "sha256": "0f2712cb6649eb7778ddaf943c8a258cc79d098dca22e681f70258fa6b940cf1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

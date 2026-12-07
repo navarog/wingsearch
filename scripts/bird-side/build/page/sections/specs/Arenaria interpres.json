@@ -1,0 +1,1007 @@
+{
+ "bird": "Arenaria interpres",
+ "slug": "ruddy-turnstone",
+ "name": "Ruddy Turnstone",
+ "sources": {
+  "wikipedia": "Ruddy_turnstone",
+  "wikidata": "Q26892"
+ },
+ "why": [
+  "The lead is the habit behind the name: Wikipedia and the 1899 book both have the bird turning stones over to get at its food, and a child can watch for that on any shore. The book’s engraving stands beside it.",
+  "Numbers are drawn where the sources give them: the body against its bill, and an average life against the longest on record. The bird is found almost all over the world, so the map takes more lines than on most pages; what was cut to make room for it is among the candidates."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf853",
+  "alt": "An old black-and-white engraving of two birds on a shore, with waves breaking at the left and a rock rising behind. One bird stands side-on, facing left, with a short pointed bill, bold black and white marks on its head and breast, and a white belly; the second crouches low beside it with its head down and its bill near the ground.",
+  "credit": "From Saunders, 1899, p. 557, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The stone-turner",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird often flips stones and other things over to reach the prey hiding under them. That habit gave it the name “turnstone”.",
+      "on": [
+       "wp:Feeding_and_diet/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book says it may be seen turning over stones or examining seaweed, sometimes in parties, in search of small crustaceans and molluscs.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "22–24",
+        "unit": "cm",
+        "as": "22–24 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "length1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "50–57",
+        "unit": "cm",
+        "as": "50–57 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-wd",
+          "wd": "P2050"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "85–150",
+        "unit": "g",
+        "as": "85–150 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "2–2.5",
+         "unit": "cm",
+         "as": "2–2.5 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "All year round its plumage is mostly a harlequin-like patchwork of black, white and brown.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Breeding birds are reddish-brown above, with black marks. The head is white for the most part, and the breast mostly black.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its nesting grounds usually lie within a few kilometres of the sea. Typically they are open tundra, where water is close at hand.",
+      "on": [
+       "wp:Distribution/p1/s1",
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "When it is not breeding it lives along coasts, above all rocky or stony ones. An 1899 book on British birds adds that it comes at times to the margins of lakes and large rivers.",
+      "on": [
+       "wp:Ecology/p1/s3",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding_and_diet/p1/s2",
+        "from": "Insects"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "small crustaceans",
+        "to": "small crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “Insects”, Wikipedia’s word, and a shrimp for “small crustaceans”, the words of an 1899 book."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Invertebrates are its main food, but its diet is a varied one: fish, eggs, carrion and plant matter are part of it.",
+      "on": [
+       "wp:Feeding_and_diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Insects, larvae included, are especially important to it in the breeding season; at other times it eats worms, molluscs, spiders and crustaceans as well.",
+      "on": [
+       "wp:Feeding_and_diet/p1/s2",
+       "wp:Feeding_and_diet/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "two to five eggs",
+        "on": [
+         "wp:Reproduction/p2/s1"
+        ]
+       },
+       "whose": "Four is the most common number.",
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest6",
+         "from": "4 in number",
+         "to": "4 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "22–24",
+        "unit": "days",
+        "as": "about 22–24 days",
+        "on": [
+         "wp:Reproduction/p2/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A shallow scrape serves as the nest, and leaves often line it. It may be made among plants or on bare ground, stony or rocky.",
+      "on": [
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book puts the nest close to high-water mark, often under the shelter of bushes or on ledges of rock on islets; in Iceland, Kolguev and Novaya Zemlya, it adds, the birds chose fells some way from the sea.",
+      "on": [
+       "place1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour varies. A common kind is pale green-brown, marked in dark brown most thickly at the larger end.",
+      "on": [
+       "wp:Reproduction/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Feeding turnstones take up different postures that show how dominant each bird is. A hunched stance with the tail held low is linked to aggression and chasing, and so to a dominant bird.",
+      "on": [
+       "wp:Aggression_and_territory_defence/p1/s1",
+       "wp:Aggression_and_territory_defence/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a staccato rattle. It also has a chattering alarm call, given mainly in the breeding season.",
+      "on": [
+       "wp:Description/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book calls the note a clear whistle, and says a loud twittering is often uttered on the wing.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fam1",
+      "say": "Soon after hatching the young can leave the nest. They can feed themselves, but the parents protect them, the male in particular.",
+      "on": [
+       "wp:Reproduction/p3/s1",
+       "wp:Reproduction/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "GRL",
+       "ISL"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest2",
+       "from": "It breeds in West Greenland",
+       "to": "Iceland"
+      }
+     },
+     {
+      "area": "DNK",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "Denmark",
+       "to": "Denmark"
+      }
+     },
+     {
+      "area": [
+       "con-europe",
+       "con-north-america"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest4",
+       "from": "On migration the Turnstone is found",
+       "to": "generally distributed in North America"
+      }
+     },
+     {
+      "area": [
+       "su-SCT",
+       "su-ENG"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map4",
+       "word": "range1",
+       "from": "on the east side of Scotland",
+       "to": "many stay throughout the winter"
+      }
+     },
+     {
+      "area": "con-asia",
+      "kind": "winters",
+      "word": {
+       "id": "map5",
+       "word": "range3",
+       "from": "During the cold season it ranges over Asia",
+       "to": "During the cold season it ranges over Asia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest2",
+       "from": "perhaps in the Færoes",
+       "to": "perhaps in the Færoes"
+      },
+      "why": "the book says only “perhaps”"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest2",
+       "from": "the coasts and islands of Scandinavia",
+       "to": "the coasts and islands of Scandinavia"
+      },
+      "why": "a name for several lands together; no area of the map’s set has it"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest2",
+       "from": "the Baltic",
+       "to": "the Baltic"
+      },
+      "why": "a sea, not a land"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "on Kolguev",
+       "to": "Bering Strait"
+      },
+      "why": "islands of the Arctic and a stretch of coast with a limit (“as far as”); none of them is an area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "down to Australia",
+       "to": "the African region"
+      },
+      "why": "ends of its range in the cold season (“down to”), which the map’s rule does not fill"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest4",
+       "from": "the Arctic regions",
+       "to": "the Arctic regions"
+      },
+      "why": "a region of the far north; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book speaks of Europe’s coast line, of North America in general and of Asia in the cold season; each of the three is filled whole. Greenland is filled whole for its west, and Scotland and England for parts of them. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "nest2",
+     "nest4",
+     "range1",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "NOR",
+      "SWE"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "Norway",
+      "to": "Sweden"
+     }
+    },
+    {
+     "area": "RUS",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "northern Russia"
+     }
+    },
+    {
+     "area": "su-USK",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "western Alaska"
+     }
+    },
+    {
+     "area": "con-africa",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p2/s4",
+      "from": "Africa"
+     }
+    },
+    {
+     "area": "con-south-america",
+     "kind": "winters",
+     "rule": "end",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution/p2/s1",
+      "from": "South America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Most of the map is filled from a book of 1899. Norway, Sweden, Russia, Alaska, Africa and South America are filled for sentences of Wikipedia’s; Russia and Alaska whole, though the sentence names only northern Russia and western Alaska. New Zealand, Tasmania and the Pacific islands, named in a line below, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The bird has two subspecies. One breeds in western Alaska, Greenland, Norway, Sweden, Denmark and northern Russia, among other lands. The other occurs in Arctic Canada, east as far as Baffin Island, and in northern Alaska.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Distribution/p1/s3",
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A highly migratory bird, it flies south for the winter, to coasts almost all over the world.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Across the south of Asia it is widespread; its winter range reaches north to Japan and southern China. Southward it gets to New Zealand and Tasmania, and many Pacific islands have it too.",
+      "on": [
+       "wp:Distribution/p2/s5",
+       "wp:Distribution/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "World total, an estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "449,000",
+        "unit": "birds",
+        "as": "ruddy turnstones is 449,000",
+        "on": [
+         "wp:Status_and_conservation/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "According to the IUCN its numbers are very stable at present. Yet surveys by Environment Canada suggest they have fallen since the 1970s, by up to 50% on one estimate.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1",
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Average life span",
+        "stat": {
+         "id": "life",
+         "fig": "9",
+         "unit": "years",
+         "as": "9 years",
+         "on": [
+          "wp:Ecology/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "Longest on record",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "20",
+         "unit": "years",
+         "as": "20 years",
+         "on": [
+          "wp:Ecology/p2/s5"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Turnstones have been seen to prey on other birds’ eggs: those of gulls, terns and ducks, even those of other turnstones. It is uncommon, though.",
+      "on": [
+       "wp:Feeding_and_diet/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Each turnstone’s plumage pattern is its own, and the birds use the patterns to recognise one another and to tell a neighbour from an intruder.",
+      "on": [
+       "wp:Aggression_and_territory_defence/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Put a fake fibreglass turnstone in a bird’s territory, and the owner is less likely to react aggressively to one painted with a neighbour’s plumage pattern.",
+      "on": [
+       "wp:Aggression_and_territory_defence/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "To the place where it winters a turnstone is especially faithful. A study that came out in 2009 looked at turnstones wintering on part of the coast of the Firth of Clyde: of the birds living there when winter ended, 95% were back the next autumn.",
+      "on": [
+       "wp:Ecology/p2/s1",
+       "wp:Ecology/p2/s2",
+       "wp:Ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described the bird in 1758 and named it Tringa interpres. The word interpres means “messenger”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "On a visit to Gotland in 1741 Linnaeus took the Swedish word Tolk, “interpreter”, for this bird’s name. In the dialect there, though, Tolk means “legs” and is a name for the redshank.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Over much of its range no other species of turnstone lives, and it is often known as plain “turnstone”.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book heads its account “The Turnstone”, and says that turning over stones and examining seaweed earned the bird the Norfolk name “Tangle-picker”.",
+      "on": [
+       "H:s",
+       "food1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its dark bill is shaped like a wedge and turns up slightly.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page stood at 60 statements; the bill’s length is drawn on the ruler"
+  },
+  {
+   "say": "Its legs are fairly short, 3.5 cm, and bright orange.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page stood at 60 statements; the map needed the room"
+  },
+  {
+   "say": "Next to the male, the female looks a little duller; her head is browner and more streaked. An 1899 book adds that she is a trifle larger.",
+   "on": [
+    "wp:Description/p2/s7",
+    "female1"
+   ],
+   "why": "a fine point of plumage; cut for length"
+  },
+  {
+   "say": "Adults that are not breeding are duller: dark grey-brown above with black mottling, and little white on a dark head.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "cut for length; the look has two lines already"
+  },
+  {
+   "say": "A young bird’s head is pale brown, and pale edges to the feathers of its back make it look scaly.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "cut for length; the look has two lines already"
+  },
+  {
+   "say": "In flight it shows a white bar on the wing, a white lower back and rump, and dark bands on a white tail.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "a field mark for a birdwatcher more than for a child of ten"
+  },
+  {
+   "say": "An 1899 book describes the adult male in spring: head, neck, upper breast and shoulders variegated with black and white, the mantle streaked with chestnut and black, legs and feet orange-red.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s line on the breeding bird says much the same in plainer words"
+  },
+  {
+   "say": "An 1899 book gives the wing as 6 inches.",
+   "on": [
+    "wing1"
+   ],
+   "why": "by its size the folded wing, which the book does not say; a child would take it for the wingspan, which the article gives"
+  },
+  {
+   "say": "It can survive in many kinds of habitat and climate, from Arctic to tropical.",
+   "on": [
+    "wp:Ecology/p1/s1"
+   ],
+   "why": "cut for length; the map and the lines of Range show how widely it lives"
+  },
+  {
+   "say": "It is often seen on things people have built, such as jetties and breakwaters, and may wander onto open grass near the coast.",
+   "on": [
+    "wp:Ecology/p1/s4",
+    "wp:Ecology/p1/s5"
+   ],
+   "why": "cut for length; Habitat keeps the coast and the nesting grounds"
+  },
+  {
+   "say": "Now and then a few appear on wetlands away from the sea, especially when migrating in spring and autumn.",
+   "on": [
+    "wp:Ecology/p1/s6"
+   ],
+   "why": "the 1899 book’s lakes and large rivers stand in Habitat and say as much"
+  },
+  {
+   "say": "It usually looks for food in flocks.",
+   "on": [
+    "wp:Feeding_and_diet/p1/s5"
+   ],
+   "why": "the lead’s line from the 1899 book has it feeding in parties, with that book’s “sometimes”"
+  },
+  {
+   "say": "The article sorts its ways of finding food into six kinds, and says that which of them a bird uses may go by its own liking, its sex and its rank.",
+   "on": [
+    "wp:Feeding_and_diet/p3/s2",
+    "wp:Feeding_and_diet/p4/s1"
+   ],
+   "why": "the six kinds stand in a list of the article, which a page does not cite; without them the line says little"
+  },
+  {
+   "say": "In one population that was studied, dominant birds tended to do the routing and kept lower-ranked birds from it.",
+   "on": [
+    "wp:Feeding_and_diet/p4/s2"
+   ],
+   "why": "what routing is stands only in the article’s list"
+  },
+  {
+   "say": "In most of the cases seen they typically pick a nest left undefended or unattended, and use their beaks to pierce the shells and reach what is inside.",
+   "on": [
+    "wp:Feeding_and_diet/p2/s2"
+   ],
+   "why": "the fun fact on the eggs was kept to one line"
+  },
+  {
+   "say": "At 19–21 days the young fledge.",
+   "on": [
+    "wp:Reproduction/p3/s4"
+   ],
+   "why": "cut for length; “fledge” would need a line of its own to explain"
+  },
+  {
+   "say": "A nest measures about 11 cm from side to side and is 3 cm deep.",
+   "on": [
+    "wp:Reproduction/p1/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Each egg weighs around 17.9 g and measures about 41 mm by 29 mm; an 1899 book gives 1·6 by 1·1 inches.",
+   "on": [
+    "wp:Reproduction/p2/s2",
+    "nest6"
+   ],
+   "why": "cut for length; the two sources agree"
+  },
+  {
+   "say": "An 1899 book calls the eggs greenish-grey, spotted and streaked somewhat spirally with bluish-ash and brown.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the article’s line on the colour stands; cut for length"
+  },
+  {
+   "say": "Sitting on the eggs is mainly the female’s job; towards the end the male may help. An 1899 book has both sexes share it, about the middle of June, with one brood in a season.",
+   "on": [
+    "wp:Reproduction/p2/s6",
+    "nest7"
+   ],
+   "why": "cut for length; the two sources do not agree on who sits, and the doubts say so"
+  },
+  {
+   "say": "It is monogamous, and a pair may last beyond a single breeding season; a number of pairs may nest near one another.",
+   "on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s5"
+   ],
+   "why": "cut for length; Behaviour keeps the ranks, the voice and the young"
+  },
+  {
+   "say": "Age counts in these contests: juveniles take the lower rank a disproportionate share of the time.",
+   "on": [
+    "wp:Aggression_and_territory_defence/p1/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "In the Americas its winter coasts run from Washington and Massachusetts down to South America’s southern tip, though it is scarce in the south of Chile and Argentina.",
+   "on": [
+    "wp:Distribution/p2/s1"
+   ],
+   "why": "Range has three lines under the map; South America is filled on the map for this sentence"
+  },
+  {
+   "say": "Europe’s wintering birds keep to the west, from Denmark, Norway and Iceland southwards, with only small numbers on Mediterranean coasts; Africa has it commonly, right down to South Africa.",
+   "on": [
+    "wp:Distribution/p2/s2",
+    "wp:Distribution/p2/s3",
+    "wp:Distribution/p2/s4"
+   ],
+   "why": "Range has three lines under the map; Europe and Africa are filled on it"
+  },
+  {
+   "say": "Some birds that do not breed stay the whole year in many a part of the winter range.",
+   "on": [
+    "wp:Distribution/p2/s7"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Germany’s Baltic coast was once a breeding place, and Scotland and the Faroes may have been.",
+   "on": [
+    "wp:Distribution/p1/s4"
+   ],
+   "why": "a former and a doubtful breeding place; neither is drawn"
+  },
+  {
+   "say": "An 1899 book on British birds: some arrive by the latter part of July, but most of the migrants from the north not till August.",
+   "on": [
+    "range1"
+   ],
+   "why": "dates for Britain alone; the same passage’s winter stay in Scotland and England is on the map"
+  },
+  {
+   "say": "An 1899 book: in Iceland, Kolguev and Novaya Zemlya a Rev. H. H. Slater found that fells at some distance from the sea were preferred for the nest.",
+   "on": [
+    "place1"
+   ],
+   "why": "cut for length; the line on the book’s nest keeps to the shore"
+  },
+  {
+   "say": "Environment Canada puts Canada’s own birds at 100,000–500,000 adults; the Canadian Wildlife Service has 235,000 of the world’s birds breeding in North America.",
+   "on": [
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p1/s4"
+   ],
+   "why": "the world total is shown as the one big figure; three counts in a row would not be read"
+  },
+  {
+   "say": "The article calls the bird very common and widespread, and expects its remote breeding grounds and wide winter range to help it stay common.",
+   "on": [
+    "wp:Status_and_conservation/p1/s5",
+    "wp:Status_and_conservation/p1/s6"
+   ],
+   "why": "a hope more than a fact, and it would stand right under a status that says otherwise; told in the doubts"
+  },
+  {
+   "say": "It also faces a variety of threats on migration and in winter.",
+   "on": [
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "the sentence names none of the threats"
+  },
+  {
+   "say": "A study that came out in 2009 confirmed that few kinds of wader live longer: in a year, fewer than 15% of the adults die.",
+   "on": [
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s4"
+   ],
+   "why": "the ruler of the life span says it in two figures, and Conservation has its four tiles"
+  },
+  {
+   "say": "Arenaria, the name of its genus, is made from a Latin word for “inhabiting sand”.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "Its names keeps the story of interpres and the English names"
+  },
+  {
+   "say": "Today it is counted among the sandpipers; in the past it was sometimes put with the plovers.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "families of birds need explaining; not for a child of ten"
+  },
+  {
+   "say": "The second subspecies is marginally smaller, darker above and less streaked on the crown.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "a detail of one subspecies"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 22–24 cm, the 1899 book 9 inches, which is 22.9 cm and lies inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia gives 50–57 cm. Wikidata’s 0.47 metre (its source is a paper on the flight speeds of birds) lies below that span; it is shown behind the “i” as another source. The card prints 55.",
+  "The clutch: Wikipedia has two to five with four the most common, the 1899 book four. Both are shown.",
+  "Who sits on the eggs: Wikipedia has mainly the female, with the male perhaps helping towards the end; the 1899 book has both sexes share the sitting. The page shows neither (cut for length); both are among the candidates.",
+  "The voice: Wikipedia has a call that is staccato and rattling, and an alarm call that chatters; the 1899 book has a clear whistle and a loud twittering on the wing. Both are shown, each as its source’s.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. No sentence of the article states a status; the one that names the IUCN has it call the numbers very stable, and two others call the bird very common and widespread. The article’s box, which is no sentence, says Near Threatened too. The page shows Wikidata’s status and, in the line under the world total, what the article says of the numbers: the IUCN’s “stable” beside Environment Canada’s fall. I could not settle from the sources in hand why a bird called stable is Near Threatened.",
+  "The map, the continents: the book’s coast line of Europe, its general spread in North America and its cold season in Asia each fill a continent whole, by the rule of names, though the bird keeps to coasts in winter; the line under the legend says so. Asia in the map’s set holds the Asian part of Russia; Russia is drawn as “Breeds” for Wikipedia’s sentence.",
+  "The map, after “down to”: the book’s Australia, Tasmania, New Zealand, Polynesia, South America and the African region stand after “down to” and are ends of the range by the guide, so none is filled for the book. Africa is filled for a sentence of Wikipedia’s that names the continent outright (clause “named”), South America for one that names it as the southern end of the American winter coasts (clause “end”; it joins North America). Tasmania and New Zealand, which a sentence names as southern ends, would stand apart from every other fill and are not drawn; no sentence names Australia. The line under the map says what is missing.",
+  "The map, Scandinavia: the book’s word holds several lands and is the name of none, so it is not drawn for the book. Norway and Sweden are filled for Wikipedia’s sentence, whose row of lands also holds Denmark; Denmark is the book’s. Finland and Estonia, in the same sentence, are not filled: the guide asks for about six areas at most, and the page has six.",
+  "The map, Russia and Alaska: each is filled whole for a part the sentence names (clause “part”). The book’s Kolguev, Novaya Zemlya, Franz Josef Land and the north coast of Siberia are no areas of the set. The set has a region called Siberian, a district of today that is not the book’s Siberia; it was not used.",
+  "The map, the Færoes: the book says “perhaps”, the article “possibly”; not drawn as a breeding place. They lie inside the filled Europe (“Lives”), as the map’s set has it.",
+  "The map, Scotland and England: filled as “Winters” for the book’s sheltered places where many stay through the winter. Wales and Northern Ireland are not named by the book and keep the fill of Europe.",
+  "The breeding colours: a first wording gave the white head and the black breast to the breeding bird. A second reader doubted that the two sentences on the head and the breast speak of breeding birds alone (only the sentence before them names them), so the line now says the two without that.",
+  "Subspecies: the sentence that the breeding lands of the first Range line and the fills of Norway, Sweden, Russia and Alaska rest on speaks of one of the two subspecies. The line says so; the map’s legend does not.",
+  "The book is one on British birds and speaks of “our sea-coasts”; the Habitat line names it as a book on British birds.",
+  "Food pictures: the beetle under “Insects” and the shrimp under “small crustaceans” are new pairs that no reader of pictures has held yet; the page builds only with SECTIONS_ICONS_UNREAD=1 until they are read. Molluscs, which the book names as a chief food, have no picture in the build and stand in the lines.",
+  "The picture: its description and its credit are not yet read by a reader of pictures. No lettering was read on the cut, so there is no caption.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s); and “endemic to: Bakkhali”, whose only reference is an address at eBird, a site this page links and never copies, and which no other source in hand bears out for a bird found almost worldwide.",
+  "The card’s own line on the stone-turning is not shown; only the card’s nest is.",
+  "Length: 60 statements and about 1,120 words on the face, above the guide’s 900 to 1,000; Range alone has about 320 with its legend, which keeps two long stretches of the book’s own words.",
+  "Fix round (7 Dec 2026): the legend’s quotation for Europe and North America now begins with the book’s “On migration”, so that the season stands with the fill; the nest’s line now gives the book’s exception (fells away from the sea in three northern places)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "it names the IUCN only for the bird’s numbers being stable; it states no status and no year"
+  }
+ ]
+}

@@ -1,0 +1,935 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sterna forsteri",
+ "common": "Forster's Tern",
+ "card": {
+  "id": 126,
+  "common": "Forster's Tern",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 79,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These birds nest on the ground, on rafts of floating vegetation, or on muskrat lodges.",
+  "power": "Draw 1 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 489,
+   "page": "1009",
+   "lines": [
+    [
+     489,
+     21
+    ],
+    [
+     489,
+     22
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "S. for'steri. (To John Reinhold Forster. Figs. 50, 694.) Forster's Tern. Havell's Tern.",
+     "text": "S. for'steri. (To John Reinhold Forster. Figs. 50, 694.) Forster’s Tern. Havell’s Tern.",
+     "differences": [
+      {
+       "text_layer": "Forster's",
+       "scan": "Forster’s"
+      },
+      {
+       "text_layer": "Havell's",
+       "scan": "Havell’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. forsteri, “Forster's Tern” or “Havell's Tern”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "like",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 489,
+   "page": "1009",
+   "lines": [
+    [
+     489,
+     22
+    ],
+    [
+     489,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "Similar to S. hirundo (see next); larger; bill longer, stouter; wings shorter, tail longer'; feet larger.",
+     "text": "Similar to S. hirundo (see next); larger; bill longer, stouter; wings shorter, tail longer; feet larger.",
+     "differences": [
+      {
+       "text_layer": "longer';",
+       "scan": "longer;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 489,
+   "page": "1009",
+   "lines": [
+    [
+     489,
+     23
+    ],
+    [
+     489,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "Length about 15.00",
+     "text": "Length about 15.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up"
+   ],
+   "label": "Length",
+   "value": "15.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "38.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 489,
+   "page": "1009",
+   "lines": [
+    [
+     489,
+     23
+    ],
+    [
+     489,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "extent 30.00",
+     "text": "extent 30.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "30.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "76.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bill",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 489,
+   "page": "1009",
+   "lines": [
+    [
+     489,
+     27
+    ],
+    [
+     489,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "Adult $ 9 > breeding plumage: Bill orangeyellow, black for nearly its terminal half, the extreme points of both mandibles yellowish;",
+     "text": "Adult ♂ ♀, breeding plumage: Bill orange-yellow, black for nearly its terminal half, the extreme points of both mandibles yellowish;",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9 > breeding plumage:",
+       "scan": "Adult ♂ ♀, breeding plumage:"
+      },
+      {
+       "text_layer": "orangeyellow",
+       "scan": "orange-yellow"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 489,
+   "page": "1009",
+   "lines": [
+    [
+     489,
+     27
+    ],
+    [
+     489,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "Adult $ 9 > breeding plumage:",
+     "text": "Adult ♂ ♀, breeding plumage:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9 > breeding plumage:",
+       "scan": "Adult ♂ ♀, breeding plumage:"
+      }
+     ]
+    },
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "Black cap not extending so far down on sides of head as in hirundo, barely embracing eye (the lower lid of which is white), thus leaving a wider white space between eye and edge of upper mandible.",
+     "text": "Black cap not extending so far down on sides of head as in hirundo, barely embracing eye (the lower lid of which is white), thus leaving a wider white space between eye and edge of upper mandible.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "streamers",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 489,
+   "page": "1009",
+   "lines": [
+    [
+     489,
+     27
+    ],
+    [
+     489,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "Adult $ 9 > breeding plumage:",
+     "text": "Adult ♂ ♀, breeding plumage:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9 > breeding plumage:",
+       "scan": "Adult ♂ ♀, breeding plumage:"
+      }
+     ]
+    },
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "The two streamers are white on the outer web, dusky-gray on the inner. (This being exactly the reverse of hirundo, and a very noti(reable feature, was the first to draw attention to forsteri; and this character being so convenient, writers have perhaps laid too much stress upon it.)",
+     "text": "The two streamers are white on the outer web, dusky-gray on the inner. (This being exactly the reverse of hirundo, and a very noticeable feature, was the first to draw attention to forsteri; and this character being so convenient, writers have perhaps laid too much stress upon it.)",
+     "differences": [
+      {
+       "text_layer": "noti(reable",
+       "scan": "noticeable"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wintercap",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 489,
+   "page": "1009",
+   "lines": [
+    [
+     489,
+     50
+    ],
+    [
+     490,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "Adult, winter plumage:",
+     "text": "Adult, winter plumage:",
+     "differences": []
+    },
+    {
+     "leaf": 490,
+     "page": "1010",
+     "text_layer": "The black cap more or less variegated with white; but tliere is always considerable black on the nape, and a distinct black bar extends along sides of head, embracing eyes.",
+     "text": "The black cap more or less variegated with white; but there is always considerable black on the nape, and a distinct black bar extends along sides of head, embracing eyes.",
+     "differences": [
+      {
+       "text_layer": "tliere",
+       "scan": "there"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "havelli",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 489,
+   "page": "1009",
+   "lines": [
+    [
+     489,
+     50
+    ],
+    [
+     490,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "Adult, winter plumage:",
+     "text": "Adult, winter plumage:",
+     "differences": []
+    },
+    {
+     "leaf": 490,
+     "page": "1010",
+     "text_layer": "(In this plumage the bird is S. havelli AuD.)",
+     "text": "(In this plumage the bird is S. havelli Aud.)",
+     "differences": [
+      {
+       "text_layer": "AuD.",
+       "scan": "Aud."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nestlings",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 490,
+   "page": "1010",
+   "lines": [
+    [
+     490,
+     20
+    ],
+    [
+     490,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 490,
+     "page": "1010",
+     "text_layer": "Nestlings bufi'y-brown, whitening on the belly, blotched with black on the upi)er parts.",
+     "text": "Nestlings buffy-brown, whitening on the belly, blotched with black on the upper parts.",
+     "differences": [
+      {
+       "text_layer": "bufi'y",
+       "scan": "buffy"
+      },
+      {
+       "text_layer": "upi)er",
+       "scan": "upper"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 490,
+   "page": "1010",
+   "lines": [
+    [
+     490,
+     21
+    ],
+    [
+     490,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 490,
+     "page": "1010",
+     "text_layer": "North America at large, common; breeds locally from Texas to the Fur countries, both coastwise and inland; winters as far as Guatemala and even Brazil.",
+     "text": "North America at large, common; breeds locally from Texas to the Fur countries, both coastwise and inland; winters as far as Guatemala and even Brazil.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 490,
+   "page": "1010",
+   "lines": [
+    [
+     490,
+     22
+    ],
+    [
+     490,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 490,
+     "page": "1010",
+     "text_layer": "Nest commonly in marshes;",
+     "text": "Nest commonly in marshes;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 490,
+   "page": "1010",
+   "lines": [
+    [
+     490,
+     23
+    ],
+    [
+     490,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 490,
+     "page": "1010",
+     "text_layer": "eggs 2-3,",
+     "text": "eggs 2–3,",
+     "differences": [
+      {
+       "text_layer": "2-3",
+       "scan": "2–3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggslook",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 490,
+   "page": "1010",
+   "lines": [
+    [
+     490,
+     23
+    ],
+    [
+     490,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 490,
+     "page": "1010",
+     "text_layer": "1.75-1.85 X 1-25-1.35, of variable tone from butfy or pale brownish to olivaceous, freely but irregularly spotted and dashed with different shades of brown and blackish;",
+     "text": "1.75–1.85 × 1.25–1.35, of variable tone from buffy or pale brownish to olivaceous, freely but irregularly spotted and dashed with different shades of brown and blackish;",
+     "differences": [
+      {
+       "text_layer": "1.75-1.85 X 1-25-1.35",
+       "scan": "1.75–1.85 × 1.25–1.35"
+      },
+      {
+       "text_layer": "butfy",
+       "scan": "buffy"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "laid",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 490,
+   "page": "1010",
+   "lines": [
+    [
+     490,
+     25
+    ],
+    [
+     490,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 490,
+     "page": "1010",
+     "text_layer": "commonly laid on grass or seaweed.",
+     "text": "commonly laid on grass or seaweed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n489/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap694",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 489,
+   "page": "1009",
+   "lines": [
+    [
+     489,
+     52
+    ],
+    [
+     489,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "Fio. C04. — Tail of Forster's Teni,",
+     "text": "Fig. 694. — Tail of Forster’s Tern,",
+     "differences": [
+      {
+       "text_layer": "Fio. C04.",
+       "scan": "Fig. 694."
+      },
+      {
+       "text_layer": "Teni,",
+       "scan": "Tern,"
+      },
+      {
+       "text_layer": "Forster's",
+       "scan": "Forster’s"
+      }
+     ]
+    },
+    {
+     "leaf": 489,
+     "page": "1009",
+     "text_layer": "(From EUiot.)",
+     "text": "(From Elliot.)",
+     "differences": [
+      {
+       "text_layer": "EUiot",
+       "scan": "Elliot"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n488/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account; the words between its two parts give the figure's size as a fraction of the natural size",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "like",
+     "len",
+     "ext",
+     "bill",
+     "cap",
+     "streamers",
+     "wintercap",
+     "havelli",
+     "nestlings",
+     "range",
+     "nest",
+     "eggs",
+     "eggslook",
+     "laid",
+     "cap694"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 489,
+   "parts": [
+    [
+     "Length about 15.00;",
+     "averaging 2.00."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept whole: the length and the extent are kept as numbers of their own; the measures of the wing, the tail, the bill and the foot are left out"
+  },
+  {
+   "item": "nest1",
+   "leaf": 489,
+   "parts": [
+    [
+     "Adult $ 9 > breeding",
+     "S. hirundo."
+    ]
+   ],
+   "why": "proposed by the chooser and kept shorter (as “bill”): the colours of the bill; its measure against another tern's is left out"
+  },
+  {
+   "item": "size3",
+   "leaf": 489,
+   "parts": [
+    [
+     "Feet bright orange,",
+     "in hirundo."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the feet measured against another tern's"
+  },
+  {
+   "item": "range1",
+   "leaf": 489,
+   "parts": [
+    "Adult, winter plumage: Bill til Fio."
+   ],
+   "why": "proposed by the chooser and not kept: the first words of a sentence that runs over the page break, with the sheet's mark and the first word of the figure's caption in the text layer"
+  },
+  {
+   "item": "size4",
+   "leaf": 490,
+   "parts": [
+    [
+     "5 VS TEMA TI",
+     "dusky yellowish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it begins at the running head of the page; the winter bird's black cap is the passage kept of that plumage"
+  },
+  {
+   "item": "nest2",
+   "leaf": 490,
+   "parts": [
+    [
+     "Lateral tail-feathers not",
+     "the tip."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the winter tail held against another tern's, more than a page needs"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 490,
+   "parts": [
+    [
+     "At the moult",
+     "and paradisea."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the quills at the moult, of no use to a page"
+  },
+  {
+   "item": "nest3",
+   "leaf": 490,
+   "parts": [
+    [
+     "Nest commonly in",
+     "or seaweed."
+    ]
+   ],
+   "why": "proposed by the chooser and kept as four passages: the nest's place, the number of the eggs, their size and look, what they are laid on"
+  }
+ ],
+ "uses": [
+  "like",
+  "len",
+  "ext",
+  "bill",
+  "cap",
+  "streamers",
+  "wintercap",
+  "havelli",
+  "nestlings",
+  "range",
+  "nest",
+  "eggs",
+  "eggslook",
+  "laid",
+  "cap694"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "bird": "Coracias garrulus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "passing the summer and breeding in Europe and Central Asia (Persia, Turkestan)",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-central-asia",
+   "kind": "breeds",
+   "words": "passing the summer and breeding in Europe and Central Asia (Persia, Turkestan)",
+   "fact": "map1"
+  },
+  {
+   "area": "IRN",
+   "kind": "breeds",
+   "words": "passing the summer and breeding in Europe and Central Asia (Persia, Turkestan)",
+   "fact": "map1"
+  },
+  {
+   "area": "con-africa",
+   "kind": "winters",
+   "words": "wintering in Africa",
+   "fact": "map2"
+  },
+  {
+   "area": "IN-JK",
+   "kind": "breeds",
+   "words": "breeds commonly in Kashmir",
+   "fact": "map3"
+  },
+  {
+   "area": "IN-PB",
+   "kind": "lives",
+   "words": "found during migration in Sind and throughout the Punjab",
+   "fact": "map4"
+  },
+  {
+   "area": "MAR",
+   "kind": "breeds",
+   "words": "Morocco to Tunisia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUN",
+   "kind": "breeds",
+   "words": "Morocco to Tunisia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Turkestan",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Peshawur Valley, and is found during migration in Sind",
+   "why": "no area of the map’s set is named Peshawur or Sind; the set does have a Punjab, which is filled for the words that follow",
+   "fact": "nd2"
+  },
+  {
+   "words": "as far east as Dhulia",
+   "why": "a limit (“as far east as”): the book says how far east specimens have been collected; no area of the map’s set has the name Dhulia",
+   "fact": "nd3"
+  },
+  {
+   "words": "Khandesh, Ahmedabad, the Satpura hills, Ajmere, Mussooree, and Garhwál",
+   "why": "a list of places and hills; no area of the map’s set has any of these names",
+   "fact": "nd4"
+  }
+ ]
+}

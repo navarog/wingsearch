@@ -1,0 +1,742 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Garrulus glandarius",
+ "common": "Eurasian Jay",
+ "card": {
+  "id": 112,
+  "common": "Eurasian Jay",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 56,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "These birds plan for future needs by hoarding acorns for winter.",
+  "power": "Steal 1 [seed] from another player's supply and cache it on this bird. They gain 1 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 423,
+   "page": "235",
+   "lines": [
+    [
+     423,
+     2
+    ],
+    [
+     423,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 423,
+     "page": "235",
+     "text_layer": "THE JAY. Garrulus glandarius (Linneeus).",
+     "text": "THE JAY. Gárrulus glandárius (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Garrulus glandarius (Linneeus)",
+       "scan": "Gárrulus glandárius (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Jay”, Garrulus glandarius (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n422/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 423,
+   "page": "235",
+   "lines": [
+    [
+     423,
+     4
+    ],
+    [
+     423,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 423,
+     "page": "235",
+     "text_layer": "The Jay is less abundant than formerly, owing chiefly to the dislike entertained for it on account of its egg-stealing proclivities, but partly to the esteem in which its blue wing-feathers are held for making artificial flies.",
+     "text": "The Jay is less abundant than formerly, owing chiefly to the dislike entertained for it on account of its egg-stealing proclivities, but partly to the esteem in which its blue wing-feathers are held for making artificial flies.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n422/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n422/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 423,
+   "page": "235",
+   "lines": [
+    [
+     423,
+     7
+    ],
+    [
+     423,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 423,
+     "page": "235",
+     "text_layer": "Being, however, an inhabitant of woodlands, and a wary as well as a wandering bird, it manages to hold its own, and is still tolerably common throughout England and Wales.",
+     "text": "Being, however, an inhabitant of woodlands, and a wary as well as a wandering bird, it manages to hold its own, and is still tolerably common throughout England and Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n422/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n422/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 423,
+   "page": "235",
+   "lines": [
+    [
+     423,
+     11
+    ],
+    [
+     423,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 423,
+     "page": "235",
+     "text_layer": "In Scotland the Jay is very local, and its numbers have decreased, though its range has extended northward with the spread of plantations, and now reaches to Glengarry, Inverness-shire.",
+     "text": "In Scotland the Jay is very local, and its numbers have decreased, though its range has extended northward with the spread of plantations, and now reaches to Glengarry, Inverness-shire.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n422/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n422/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 423,
+   "page": "235",
+   "lines": [
+    [
+     423,
+     17
+    ],
+    [
+     423,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 423,
+     "page": "235",
+     "text_layer": "In Ireland it is very local, and almost confined to the eastern and southern districts.",
+     "text": "In Ireland it is very local, and almost confined to the eastern and southern districts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n422/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n422/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 423,
+   "page": "235",
+   "lines": [
+    [
+     423,
+     19
+    ],
+    [
+     424,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 423,
+     "page": "235",
+     "text_layer": "South of the Arctic circle in Scandinavia, and of about 63° N. lat. in Russia as far east as the valley of the Volga, the Jay is found through-",
+     "text": "South of the Arctic circle in Scandinavia, and of about 63° N. lat. in Russia as far east as the valley of the Volga, the Jay is found through",
+     "differences": [
+      {
+       "text_layer": "found through-",
+       "scan": "found through"
+      }
+     ]
+    },
+    {
+     "leaf": 424,
+     "page": "236",
+     "text_layer": "out the suitable wooded portions of Europe, down to the Mediterranean and Black Seas.",
+     "text": "out the suitable wooded portions of Europe, down to the Mediterranean and Black Seas.",
+     "differences": [],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n422/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n422/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 424,
+   "page": "236",
+   "lines": [
+    [
+     424,
+     11
+    ],
+    [
+     424,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "236",
+     "text_layer": "The nest, often commenced early in April, and fairly well concealed, is an open, cup-shaped structure of short twigs, neatly lined with fine roots and grasses; it is usually not more than twenty feet above the ground, in the branches or the outgrowth of the side of a tree, or in some high bush.",
+     "text": "The nest, often commenced early in April, and fairly well concealed, is an open, cup-shaped structure of short twigs, neatly lined with fine roots and grasses; it is usually not more than twenty feet above the ground, in the branches or the outgrowth of the side of a tree, or in some high bush.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 424,
+   "page": "236",
+   "lines": [
+    [
+     424,
+     15
+    ],
+    [
+     424,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "236",
+     "text_layer": "The 5-6 eggs are greenish-grey",
+     "text": "The 5–6 eggs are greenish-grey",
+     "differences": [
+      {
+       "text_layer": "5-6",
+       "scan": "5–6"
+      }
+     ]
+    },
+    {
+     "leaf": 424,
+     "page": "236",
+     "text_layer": "measurement I '2 by \"9 in.",
+     "text": "measurement 1·2 by ·9 in.",
+     "differences": [
+      {
+       "text_layer": "I '2 by \"9",
+       "scan": "1·2 by ·9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 424,
+   "page": "236",
+   "lines": [
+    [
+     424,
+     24
+    ],
+    [
+     424,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "236",
+     "text_layer": "The food of the Jay consists chiefly of worms, insects, berries, nuts, beechmast, acorns and fruit, but also to some extent of the eggs and young of other birds.",
+     "text": "The food of the Jay consists chiefly of worms, insects, berries, nuts, beechmast, acorns and fruit, but also to some extent of the eggs and young of other birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 424,
+   "page": "236",
+   "lines": [
+    [
+     424,
+     26
+    ],
+    [
+     424,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "236",
+     "text_layer": "The natural note is a harsh screech, but, as is well known, the bird possesses considerable imitative powers.",
+     "text": "The natural note is a harsh screech, but, as is well known, the bird possesses considerable imitative powers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 424,
+   "page": "236",
+   "lines": [
+    [
+     424,
+     29
+    ],
+    [
+     424,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "236",
+     "text_layer": "The adult male has the head covered with a whitish crest, each feather tipped or striped with black; ear-coverts, nape and back light vinous-brown; rump white; tail-feathers black, the exterior pair brownish; primaries dull black with white margins to the outer webs; secondaries deep black with long white basal patches, the innermost rich chestnut tipped with black; wing-coverts barred alternately with black, white and pale blue; chin pale buff; from the base of the bill backwards a black streak; under parts buffish-white, turning to rufous on the flanks; bill dark horn-colour; iris bluish-madder; legs and feet pale brown.",
+     "text": "The adult male has the head covered with a whitish crest, each feather tipped or striped with black; ear-coverts, nape and back light vinous-brown; rump white; tail-feathers black, the exterior pair brownish; primaries dull black with white margins to the outer webs; secondaries deep black with long white basal patches, the innermost rich chestnut tipped with black; wing-coverts barred alternately with black, white and pale blue; chin pale buff; from the base of the bill backwards a black streak; under parts buffish-white, turning to rufous on the flanks; bill dark horn-colour; iris bluish-madder; legs and feet pale brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 424,
+   "page": "236",
+   "lines": [
+    [
+     424,
+     38
+    ],
+    [
+     424,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "236",
+     "text_layer": "Length about 14-25 in.; wing 7-25 in.",
+     "text": "Length about 14·25 in.; wing 7·25 in.",
+     "differences": [
+      {
+       "text_layer": "14-25",
+       "scan": "14·25"
+      },
+      {
+       "text_layer": "7-25",
+       "scan": "7·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 424,
+   "page": "236",
+   "lines": [
+    [
+     424,
+     38
+    ],
+    [
+     424,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "236",
+     "text_layer": "Length about 14-25 in.",
+     "text": "Length about 14·25 in.",
+     "differences": [
+      {
+       "text_layer": "14-25",
+       "scan": "14·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up"
+   ],
+   "label": "Length",
+   "value": "14·25",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "36.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 424,
+   "page": "236",
+   "lines": [
+    [
+     424,
+     39
+    ],
+    [
+     424,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "236",
+     "text_layer": "wing 7-25 in.",
+     "text": "wing 7·25 in.",
+     "differences": [
+      {
+       "text_layer": "7-25",
+       "scan": "7·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n423/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "7·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "18.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "habitat1",
+     "range1",
+     "range2",
+     "habitat2",
+     "size1",
+     "nest2",
+     "food1",
+     "voice1",
+     "size2",
+     "size3",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 423,
+   "parts": [
+    [
+     "Flocks from the",
+     "in autumn."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 424,
+   "parts": [
+    [
+     "In North Africa",
+     "of Japan."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 424,
+   "parts": [
+    [
+     "The race inhabiting",
+     "the lores."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 424,
+   "parts": [
+    [
+     "Thus in the autumn",
+     "consecutive days."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "habitat1",
+  "range1",
+  "range2",
+  "habitat2",
+  "size1",
+  "nest2",
+  "food1",
+  "voice1",
+  "size2",
+  "size3",
+  "number1",
+  "number2"
+ ]
+}

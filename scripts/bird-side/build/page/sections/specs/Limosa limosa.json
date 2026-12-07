@@ -1,0 +1,836 @@
+{
+ "bird": "Limosa limosa",
+ "slug": "black-tailed-godwit",
+ "name": "Black-Tailed Godwit",
+ "sources": {
+  "wikipedia": "Black-tailed_godwit",
+  "wikidata": "Q18841"
+ },
+ "why": [
+  "The lead is the long bill and what the bird does with it: the article opens with the long legs and the long bill, gives the bill’s length and tells how the bird probes in water and in soft ground, and its scientific name means “muddy”. Bill, body and spread wings stand on one ruler, beside the 1899 book’s picture of two birds.",
+  "Where the sources give numbers they are shown: the clutch and the days on the eggs as figures, and two counts of the world’s birds side by side (a ruler that runs to a million is refused). The weights of male and female stand in a line, because the article’s hedge stands once for both. The 1899 book stands where it knows more: its picture, the call as it wrote it, the breeding places England had lost, and the fills of the map; lands that only the article names are marked as Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf943",
+  "alt": "An old black-and-white engraving of two long-billed wading birds among grass and other plants. One stands behind on long thin legs, its bill pointing down to the left; the other rests low on the ground in front of it, with dark scale-like marks on its back and bars along its side.",
+  "credit": "From Saunders, 1899, p. 625, in the upper part of the page. No maker’s name was read on the picture; a small mark like “A.” stands among the ground strokes at its lower left."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This large wading bird has long legs and a long bill. In water its most common way to feed is to probe hard with that bill, often with its whole head under water.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its bill",
+        "stat": {
+         "id": "bill",
+         "fig": "7.5–12",
+         "unit": "cm",
+         "as": "7.5 to 12 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "From bill to tail",
+        "other": true,
+        "stat": {
+         "id": "len",
+         "fig": "42",
+         "unit": "cm",
+         "as": "42 cm",
+         "on": [
+          "wp:Description/p3/s1"
+         ],
+         "others": [
+          {
+           "id": "len-book",
+           "number": "number1"
+          }
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "70–82",
+         "unit": "cm",
+         "as": "70–82 cm",
+         "on": [
+          "wp:Description/p3/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In water it can probe up to 36 times in a minute. On land it probes soft ground, and it also picks prey off the surface.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4",
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "weights",
+      "say": "A male weighs around 280 g and a female 340 g.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bigger",
+      "say": "Females are the bigger birds, by around 5%, and their bills are 12–15% longer than the males’.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In breeding plumage its head, neck and chest are orange; its winter colour is a dull grey-brown. The wing shows a black and white bar at all times.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1899 book says the bird in the front of its picture is a grown male in summer, and gives him a head, neck and breast of reddish-fawn.",
+      "on": [
+       "look"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in bogs, fens, moorland and damp meadows, and at the edges of lakes.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the northern winter it uses swamps, estuaries and flooded ground. Inland and on fresh water it is a likelier find than its look-alike, the bar-tailed godwit.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats invertebrates: small animals without a backbone. On migration and in winter it eats water plants too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the breeding season, dragonflies, mayflies, grasshoppers, molluscs and worms are among its prey. Now and then it eats tadpoles, frogspawn or fish eggs.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "three to six eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "4 in number",
+         "to": "4 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "22–24",
+        "unit": "days",
+        "as": "22–24 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest lies on the ground: a shallow scrape, usually among short plants.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book calls it a slightly-lined hollow among coarse herbage.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are between olive-green and dark brown; each measures 55 mm by 37 mm and weighs 39 g. The parent sitting on them may hide them with plants.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its call",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p4/s1",
+      "from": "a strident weeka weeka weeka"
+     },
+     "lead_in": "Its commonest call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "call-book",
+      "say": "An 1899 book writes its usual note as “tŭ-ĕe-toōō”.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "ISL",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest2",
+       "from": "does so annually in the south-east of Iceland",
+       "to": "does so annually in the south-east of Iceland"
+      }
+     },
+     {
+      "area": [
+       "POL",
+       "DEU",
+       "DNK",
+       "su-NLD",
+       "BEL"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "on the Continent it breeds",
+       "to": "Holland and Belgium"
+      }
+     },
+     {
+      "area": [
+       "su-ESC",
+       "su-PMD"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "it visits the Canaries and Madeira",
+       "to": "it visits the Canaries and Madeira"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "used to breed in the south of Yorkshire",
+       "to": "in Norfolk as recently as 1847"
+      },
+      "why": "the book says the bird used to breed in these places and did so no longer"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest2",
+       "from": "has been known to nest in the Færoes",
+       "to": "has been known to nest in the Færoes"
+      },
+      "why": "the book says only that the bird has been known to nest there; of Iceland alone it says that it does so every year"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest2",
+       "from": "as far north as lat. 64°–65° in Scandinavia and Russia",
+       "to": "as far north as lat. 64°–65° in Scandinavia and Russia"
+      },
+      "why": "a limit (“as far north as”): the book says how far north it breeds in these lands; and no area of the map’s set is called Scandinavia"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest2",
+       "from": "sparingly in Silesia",
+       "to": "sparingly in Silesia"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "its winter-quarters commencing",
+       "to": "extending to Abyssinia"
+      },
+      "why": "the two ends of a stretch (“commencing in … extending to”); the basin of a sea is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range4"
+      },
+      "why": "the book names Asia only to head the regions that follow, and tells those by their limits (“south of”, “as far east as”, “to the Altai”, “to Ceylon”); no area of the map’s set is called Western Siberia, Turkestan or the Indian region"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Iceland and Germany are filled whole, though the book means the south-east of Iceland and Northern Germany. The Netherlands stand for its Holland. The Færoes, Scandinavia and Silesia are not drawn, and Russia is filled for Wikipedia’s words, not the book’s: “About this map” says why.",
+    "on": [
+     "nest2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "GBR",
+      "IRL"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "United Kingdom, Ireland"
+     }
+    },
+    {
+     "area": [
+      "SEN",
+      "GNB"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "Senegal and Guinea-Bissau"
+     }
+    },
+    {
+     "area": "AUS",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p3/s5",
+      "from": "Australia"
+     }
+    },
+    {
+     "area": "RUS",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Russia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899, but for the places marked “Wikipedia”. All of Russia is filled for Russia’s far east, in the first line below. The United Kingdom and Ireland are marked for winter, though the last line has godwits there all year. Central Asia, the Indian subcontinent and New Zealand are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range has gaps. It reaches from Iceland, across Europe and parts of central Asia, as far as Russia’s far east.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates in flocks. Its lands for the northern winter are as varied as west Africa, western Europe, the Indian subcontinent, Australia and New Zealand.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Great Britain and Ireland have godwits all year round, but not the same ones: the breeding birds leave in autumn, and smaller birds of the Icelandic race replace them in winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s3",
+       "wp:Distribution_and_habitat/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Since 2006 the IUCN has had it as Near Threatened, because its numbers keep falling: by roughly 25% over the last three generations. In 2024 an Australian law, the EPBC Act, listed it as Endangered.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds in the world, estimated",
+       "stat": {
+        "id": "pop",
+        "fig": "634,000–805,000",
+        "unit": "birds",
+        "as": "634,000 to 805,000 birds",
+        "on": [
+         "wp:lead/p2/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Mature birds, 2025 estimate",
+       "stat": {
+        "id": "pop-mature",
+        "fig": "450,000–585,000",
+        "unit": "birds",
+        "as": "between 450,000 and 585,000 mature individuals",
+        "on": [
+         "wp:Status/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hunt",
+      "say": "In Europe it is hunted in France alone, where an estimated 6,000 to 8,000 are killed each year.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con-book",
+      "say": "An 1899 book: it once bred in the south of Yorkshire and in the fens of Lincolnshire and Cambridgeshire, and eggs were taken in Norfolk as late as 1847. In the book’s day it was seen only on migration in spring and autumn, and occasionally in winter.",
+      "on": [
+       "nest1",
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A study of Iceland’s godwits showed that the two birds of a pair, though they spend the winter apart, return to their breeding grounds within three days of one another, on average.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "When one partner fails to arrive on time, there is a ‘divorce’.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In England this bird used to be highly valued as food.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Godwits were counted England’s daintiest dish, said Sir Thomas Browne, who lived from 1605 to 1682.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The English word “godwit” is on record from about 1416–17. It is thought to copy the sound of the bird’s call.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The Limosa in its scientific name means “muddy” in Latin: limus is “mud”.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Old names for it included Barker, Shrieker, Whelp, Yarwhelp, Blackwit and Jadreka Snipe. In Icelandic it is called Jaðrakan.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s5",
+       "wp:Relationship_to_humans/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s4",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A male without a mate holds a territory for a time and flies in display to win one.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long; the part keeps to the call, which two sources write out"
+  },
+  {
+   "say": "In Germany and the Netherlands it can also breed in fields of rye, potatoes and sugar beet.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the page ran long; Habitat keeps the wild places"
+  },
+  {
+   "say": "Carl Linnaeus first described it, in 1758, as Scolopax limosa. An 1899 book prints its scientific name as “Limósa bélgica”.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "H:s"
+   ],
+   "why": "the page ran long; Its names keeps the English word, the Latin one and the old folk names"
+  },
+  {
+   "say": "An 1899 book calls the female decidedly larger, though single birds differ greatly, and her colours duller.",
+   "on": [
+    "female"
+   ],
+   "why": "the article’s figures say how much larger she is; the page ran long"
+  },
+  {
+   "say": "Wikidata has a grown male at 264 g and a grown female at 315 g.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "a little under the article’s round figures, which stand in a line of Size and look; Wikidata does not say what kind of figure each is"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 76 cm, a clutch of 4 and 23 days on the eggs.",
+   "on": [
+    "wd:P2050",
+    "wd:P7725",
+    "wd:P7770"
+   ],
+   "why": "each lies inside the article’s span, which stands on the face; the card prints 76 cm too"
+  },
+  {
+   "say": "Both parents sit on the eggs. The downy chicks leave the nest with them after hatching and fledge at 25–30 days.",
+   "on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch, the days on the eggs, the nest and the eggs"
+  },
+  {
+   "say": "Nests stand in loose colonies; with eggs laid, a space of 30–50 m about each nest is guarded.",
+   "on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "the article gives an area as a length, which the page could neither draw nor explain"
+  },
+  {
+   "say": "Pairs are mostly faithful to one mate, yet one study thought bigamy probably frequent without recording any.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the sentence pulls two ways; hard to say plainly for a child"
+  },
+  {
+   "say": "A Dutch study found that 37.6% die in their first year, 32% in the second and 36.9% after that.",
+   "on": [
+    "wp:Description/p5/s1"
+   ],
+   "why": "the last figure names no span of time, so the three cannot stand on one ruler truthfully"
+  },
+  {
+   "say": "The oldest on record, as of November 2025, was 29 years and 2 months old: ringed as a young bird in England in 1996 and seen 91 times since.",
+   "on": [
+    "wp:Description/p5/s2"
+   ],
+   "why": "a record by itself is no fun fact by the rules, and the page ran long"
+  },
+  {
+   "say": "Young birds of Europe stay on in Africa once their first winter is over, and come back when two years old.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "a third fun fact; the page ran long"
+  },
+  {
+   "say": "Iceland’s birds winter mainly in Ireland, the United Kingdom, the Netherlands and France; eastern Europe’s go by Tunisia and Algeria to Mali or Chad; Asian birds winter in Taiwan, the Philippines, Indonesia, Papua New Guinea and Australia.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s5"
+   ],
+   "why": "a list of lands; the map marks some of them, and Range has its three lines"
+  },
+  {
+   "say": "Now and then one reaches the Aleutian Islands; rarely, one reaches North America’s Atlantic coast.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ],
+   "why": "stray birds; no place of the range"
+  },
+  {
+   "say": "A good share of Europe’s birds now use other ground: low wet grassland, grazing marsh by the coast, pasture, and wet places by fishponds or sewage works.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page ran long, and the article’s term for such ground needs explaining"
+  },
+  {
+   "say": "The bill’s base is yellowish or orange-pink while breeding and pink in winter, its tip dark; the legs may be black, brown or dark grey.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ],
+   "why": "detail for telling birds apart; the look has its line"
+  },
+  {
+   "say": "An 1899 book: four pear-shaped eggs, pale olive with brown spots, 2·2 by 1·5 inches; food of insects and their larvae, worms and the like; a male’s wing 8 inches.",
+   "on": [
+    "nest3",
+    "food1",
+    "number2"
+   ],
+   "why": "the article gives the same or newer for each; the book’s clutch and its nest are shown"
+  },
+  {
+   "say": "An 1899 book describes the tail feathers as white at the base with a broad black band near the end.",
+   "on": [
+    "look"
+   ],
+   "why": "the page ran long; it would explain the bird’s English name, but the book does not say so"
+  },
+  {
+   "say": "A management plan of the European Commission covers the species; the hunting in France adds to the pressure on western Europe’s birds.",
+   "on": [
+    "wp:Relationship_to_humans/p1/s2"
+   ],
+   "why": "the page ran long; the line on hunting keeps the numbers"
+  },
+  {
+   "say": "More young are raised in warmer springs; an extreme event, a volcanic eruption for one, can make breeding fail altogether.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the book’s figure of two birds on its printed page 625. The book says the bird in the foreground is the adult male in summer; the page says so in a line that rests on the book, and the picture’s description holds only what can be seen. The book’s lettering under the figure is not among the passages, so the picture has no caption.",
+  "Length: Wikipedia has 42 cm from bill to tail; the 1899 book 16 inches (40.6 cm), by its label a male’s. Wikipedia’s stands on the ruler, the book’s behind its “i”. The book’s bill of 3·7, in the same line as the inches, lies inside Wikipedia’s span for the bill and is not shown: the passage gives it no unit of its own.",
+  "Wingspan: Wikipedia’s 70–82 cm stands. Wikidata’s 76 cm (its source is a page of the British Trust for Ornithology) and the card’s 76 lie inside it and are not shown.",
+  "Weights: Wikipedia has males at around 280 g and females at 340 g. The word “around” stands once, before the male’s figure. A first form set the two on a ruler, the female’s row without a hedge (the generator takes a hedge only from the figure’s own words); a second reader doubted it, taking the hedge for both. So the two weights stand in one line that keeps the sentence’s own build, and there is no ruler of weights. Wikidata has 264 g and 315 g (adult male, adult female), a little lower; they are among the candidates, not on the face.",
+  "The clutch: Wikipedia has three to six, the 1899 book 4, Wikidata 4 (from a paper on clutch sizes). Wikipedia’s span is the figure and the book’s words stand under it; Wikidata’s is not shown.",
+  "Days on the eggs: Wikipedia 22–24, Wikidata 23 (its source: the British Trust for Ornithology), inside the span and not shown. Wikidata’s 39 g, marked as a birth weight, equals what the article gives for one egg; the page shows the egg’s weight from the article.",
+  "The eggs’ colour: the article has them olive-green or as dark as dark brown, the 1899 book pale olive with brown spots. The article’s stands; the book’s is among the candidates.",
+  "Two counts of the world’s birds: the article’s opening has 634,000 to 805,000 birds, its Status section 450,000 to 585,000 mature ones as of 2025. They count different things and stand side by side, each named for what its sentence says. A ruler of the two was refused (its axis would run to a million); a request is written.",
+  "The status: Wikidata’s near threatened is of the Red List’s edition 2021.3. The article states the same status and adds the year 2006 and a fall of about a quarter in three generations: shown beside Wikidata’s. The Australian listing of 2024 is a country’s own and stands in the same line. The opening’s sentence (same status, no year) is in status_read.",
+  "Britain: the 1899 book says the bird bred there no longer and was seen on passage and occasionally in winter; the article has godwits in Great Britain and Ireland the whole year, with breeding birds that leave in autumn. Both are shown: the book’s under Conservation as the book’s, the article’s under the map.",
+  "The call: the article writes it out one way (shown as a marked block of Wikipedia’s words), the 1899 book another, “tŭ-ĕe-toōō”, as the proved passage has it after the reading of the scan. The two stand one after the other and are not reconciled.",
+  "The map, breeding: one sentence of the book fills Iceland and, for the Continent, Poland, Germany, Denmark, the Netherlands (main part) and Belgium. The Netherlands are taken as the main part, since the whole country in the map’s set holds islands in the Caribbean. The Færoes are left plain: “has been known to nest” was read as less than a place where it breeds. Scandinavia and Russia, which the book gives with a limit of latitude, are not filled for the book’s words: a first form filled Russia in Europe for them, and a second reader doubted that words written as a northern limit carry a fill, the more so as the same words were not drawn for Scandinavia.",
+  "The map, migration: the Canaries and Madeira are filled as “Lives” for the book’s “visits” on migration. The winter quarters that the book gives by two ends (the basin of the Mediterranean, Abyssinia) and its Asian regions (Western Siberia, Turkestan, the Indian region to Ceylon) are not drawn; the continent Asia is not filled for the words “In Asia it is found in”, which head a list of parts.",
+  "The map, Wikipedia’s places (six areas): the United Kingdom and Ireland as winter lands of Iceland’s birds; Senegal and Guinea-Bissau as “Lives” (the sentence has birds of western Europe fly there and does not say “winter”); Australia as a winter land of Asian birds; Russia, whole, as “Breeds”, for Russia’s far east as the end of the breeding range (clause “end”: on the map it joins Poland, which the book fills). Not added, to keep to about six areas: France and the Netherlands (named with the United Kingdom; the Netherlands are a breeding land on the book’s map), the four other lands named with Australia (Papua New Guinea, Indonesia, Taiwan, the Philippines), New Zealand and India. Not added for a hedge or as stations on the way: Spain, Portugal, Morocco, Tunisia, Algeria, Mali, Chad.",
+  "The lead: the long bill and the probing are taken as what the bird is known for; the article’s first sentence has the long legs and the long bill. “Wading bird” stands for the article’s “wader” and “shorebird”.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The card’s own fact line (on protection from hunting in Europe) is not shown: a page shows the card’s nest only. The article has it hunted in France alone within Europe.",
+  "The first round of second readings doubted four lines. The lead said “mostly feeds by” where the article has the commonest way of feeding: reworded. The first fun fact said by itself that a pair winters apart, which the article says only inside the Icelandic study: reworded into one sentence about the study. The female’s weight and Russia on the book’s map are told above.",
+  "Probes in a minute (up to 36) stand in a line: the build has no unit word for them.",
+  "Length: 56 statements and 999 words on the face; the map with its legend and its lines takes some 290 of them. What was cut for length is among the candidates."
+ ]
+}

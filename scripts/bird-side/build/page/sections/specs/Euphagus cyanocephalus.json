@@ -1,0 +1,782 @@
+{
+ "bird": "Euphagus cyanocephalus",
+ "slug": "brewers-blackbird",
+ "name": "Brewer's Blackbird",
+ "sources": {
+  "wikipedia": "Brewer%27s_blackbird",
+  "wikidata": "Q339139"
+ },
+ "why": [
+  "The lead is the male’s shine: the article and the 1903 book both open their description with it, the book’s first English name for the bird is the Blue-headed Grackle, and the book reads its scientific name as blue head. A child can look for it on the next blackbird in a car park.",
+  "No sentence of the article measures the bird, so Size rests on the 1903 book (length and wing, on one ruler) and on Wikidata (a male’s and a female’s weight, on another). The map is the book’s alone: no sentence of the article names a land that would change it. Conservation has numbers, a fall and a forecast, and they are drawn."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s shining head",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male is black, but he shines: purple on the head and neck, bluish green on the rest of his body.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book calls the grown male in summer a very lustrous green-black, with a violet or steel-blue sheen on the head.",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The same book’s first English name for it is Blue-headed Grackle, and it explains the name cyanocephalus from old words: Greek kuanos (Latin cyanus), blue, and Greek kephale, head.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Females are brownish grey and show slight hints of that shine. Their eyes are dark brown; a male’s are bright yellow.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len1"
+        }
+       },
+       {
+        "label": "A male’s wing in the 1903 book",
+        "stat": {
+         "id": "wing-book",
+         "number": "wing1"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy, a male",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "How heavy, a female",
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        },
+        "other": true
+       }
+      ],
+      "note": "Wikidata’s weights of a grown male and a grown female."
+     }
+    },
+    {
+     "line": {
+      "id": "meas-a",
+      "say": "The same book goes on to measure its “extent”, its tail and its bill:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "meas",
+      "quote": "size1",
+      "from": "extent 16.00 or more",
+      "to": "stout at base"
+     }
+    },
+    {
+     "line": {
+      "id": "alike1",
+      "say": "People often mistake it for the common grackle, whose tail is longer. It also looks like the rusty blackbird, the eastern bird of its genus, but its bill is shorter.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in open and half-open country, often near water.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A 1903 book found it very abundant in most parts of the west, on prairie and mountain alike.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Around schools and in parking lots it is very common too, and it gets used to people easily.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It can live low down and high up: in Southern California even lower than sea level, and at heights of up to 8,000 feet.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds and insects are its main food, with some berries. It looks for them in fields or in shallow water.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Sometimes it catches an insect in the air. Where the ground is marshy it is known to go after insects by wading in shallow water and by standing on water plants.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Some are even known to have eaten other birds’ nestlings, amphibians and smaller mammals.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Reproduction/p1/s5",
+        "from": "usually between 3–7"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 4–8 rarely, usually 5 or 6",
+         "to": "eggs 4–8 rarely, usually 5 or 6"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12–14 days",
+        "on": [
+         "wp:Reproduction/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks in the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "only 2 weeks",
+        "on": [
+         "wp:Reproduction/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest in the shape of a cup. She uses what lies near, hair, sticks and reeds for example, and binds it with mud or something like it.",
+      "on": [
+       "wp:Reproduction/p2/s4",
+       "wp:Reproduction/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book says it nests much as the Rusty Grackle does, in bushes and low trees, but sometimes builds on the ground.",
+      "on": [
+       "nest1",
+       "rg_nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are usually tan, and darker speckles all over them help to hide them.",
+      "on": [
+       "wp:Reproduction/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book speaks of an endless diversity in their colouring, and gives their average size as 1.00 × 0.70.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "site1",
+      "say": "Pairs like best to nest in treetops. A colony living close to water may nest among reeds or other plants of fresh water as well.",
+      "on": [
+       "wp:Reproduction/p2/s2",
+       "wp:Reproduction/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It often walks about on the ground, and its head can be seen moving in jerks.",
+      "on": [
+       "wp:Behavior/p2/s1",
+       "wp:Behavior/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1",
+      "say": "It calls with a sharp “check”.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Pairs in one colony",
+       "stat": {
+        "id": "colony",
+        "fig": "30",
+        "unit": "pairs",
+        "as": "up to 30 pairs",
+        "on": [
+         "wp:Reproduction/p2/s1"
+        ],
+        "q": "up to"
+       },
+       "whose": "The birds nest in colonies, not each pair by itself."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When the months turn cold they tend to gather in flocks and look for food together; other kinds of blackbird sometimes join in.",
+      "on": [
+       "wp:Behavior/p2/s3",
+       "wp:Behavior/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "A pair does not keep together the whole year, but the same two tend to join up again when the mating season comes. Both parents take part in the feeding.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "pair1b",
+      "say": "At mating time a male makes himself look as large as he can: he puffs up his feathers, spreads out tail and wings, and points his beak forward.",
+      "on": [
+       "wp:Reproduction/p1/s3",
+       "wp:Reproduction/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Western U. S. and British Provinces",
+       "to": "Western U. S. and British Provinces"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "S. in Mexico",
+       "to": "S. in Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "E. regularly to eastern edge of the plains",
+       "to": "E. regularly to eastern edge of the plains"
+      },
+      "why": "a limit (“E. … to”) told by the edge of the plains, which is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "occasionally extending to Iowa",
+       "to": "South Carolina"
+      },
+      "why": "the book has the bird reaching these six states only occasionally or casually; the map marks none of them by itself, and all six lie inside the United States, which is filled whole for “Western U. S.”"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "N. to the region of the Saskatchewan",
+       "to": "N. to the region of the Saskatchewan"
+      },
+      "why": "a limit (“N. to”): the book says how far north the range goes, not that the bird lives all through that region"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "to Oaxaca",
+       "to": "to Oaxaca"
+      },
+      "why": "a limit (“to”): the book says how far south in Mexico the bird goes; Oaxaca lies inside Mexico, which is filled whole"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States is filled whole, without Alaska and Hawaii, though the book says “Western U. S.”. “British Provinces” is drawn as Canada, filled whole: the site’s own match of an old name. Mexico is filled whole for “S. in Mexico”, though the book takes the bird only as far as Oaxaca.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1903: the main part of the United States, Canada and Mexico, each whole. That is more land than the book’s words cover, and more than the first line below, which has only the middle and the west of North America.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across the middle and the west of North America.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the west it often stays the whole year. Others are migrants: Mexico and the Southeastern United States are where they travel to.",
+      "on": [
+       "wp:Habitat/p2/s1",
+       "wp:Habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Around the Great Lakes its range has been spreading east. It was still widening its habitat in the 20th century.",
+      "on": [
+       "wp:Habitat/p2/s3",
+       "wp:Habitat/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In a 1903 book it reached Iowa, Missouri, Wisconsin and Illinois only occasionally.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Fall in numbers, 1966 to 2019",
+        "stat": {
+         "id": "fall",
+         "fig": "57",
+         "unit": "%",
+         "as": "57%",
+         "on": [
+          "wp:Protected_status/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Range it could lose if it gets 3 °C warmer",
+        "stat": {
+         "id": "lose",
+         "fig": "30",
+         "unit": "%",
+         "as": "30%",
+         "on": [
+          "wp:Protected_status/p1/s4"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "The first bar is a fall that has happened. The second is a loss that could come."
+     }
+    },
+    {
+     "line": {
+      "id": "pop1",
+      "say": "An estimate puts the number now living wild at 23 million.",
+      "on": [
+       "wp:Protected_status/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "Climate change is a moderate threat to it. Heat and wildfires are a particular danger.",
+      "on": [
+       "wp:Protected_status/p1/s2",
+       "wp:Protected_status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "law1",
+      "say": "A United States law of 1918 protects it in that country, though exceptions are allowed, for one where the birds harm crops or gather in numbers that become a nuisance. Its name: Migratory Bird Treaty Act.",
+      "on": [
+       "wp:Protected_status/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A vehicle ploughing a field churns up insects, and these birds have been seen following behind to eat them.",
+      "on": [
+       "wp:Behavior/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When they make out a danger, a hawk or even a human, they dive towards it and give an alarm call. Sometimes, when the threat is great, they use force on a predator.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A nest usually matches both its eggs and its surroundings in colour, which is crucial for staying alive.",
+      "on": [
+       "wp:Reproduction/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It bears the name of Thomas Mayo Brewer, an ornithologist.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is one of the New World blackbirds, of medium size. The Eurasian blackbird belongs to another family.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A chick hatches without feathers and does not open its eyes straight away.",
+   "on": [
+    "wp:Reproduction/p2/s7"
+   ],
+   "why": "true of most songbirds’ chicks; the three fun facts are things this bird does"
+  },
+  {
+   "say": "The treetop sites that pairs prefer are given a height, around 20 to 40.",
+   "on": [
+    "wp:Reproduction/p2/s2"
+   ],
+   "why": "the article writes the unit as a bare stroke after the figure; the page says “treetops” and gives no number"
+  },
+  {
+   "say": "A 1903 book: the eggs range from 1.10 × 0.80 to 0.80 × 0.60, but such extremes are exceptional.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the average size is shown; the extremes add little for a child"
+  },
+  {
+   "say": "A 1903 book, of the Rusty Grackle: incubation is said to last 14 days, and the young to leave the nest in 16 days.",
+   "on": [
+    "rg_incub"
+   ],
+   "why": "said of another bird; the book says only that this bird’s nesting is substantially the same, so the figures are not shown as its own"
+  },
+  {
+   "say": "A 1903 book, of the Rusty Grackle: the nest is of sticks and grasses mixed with moss and mud, a firm, bulky structure 7 inches or more across.",
+   "on": [
+    "rg_nest"
+   ],
+   "why": "said of another bird; the page takes from it only where the nest is placed, and says whose nest the book describes"
+  },
+  {
+   "say": "A 1903 book calls it similar to the bird before it in the book, but quite a different bird, and the type of the subgenus Euphagus.",
+   "on": [
+    "name1"
+   ],
+   "why": "“subgenus” and “type” are no words for a child of ten"
+  },
+  {
+   "say": "A 1903 book: tarsus 1.25–1.30; middle toe and claw 1.10–1.15; the bill about 0.40 deep at the base.",
+   "on": [
+    "size1"
+   ],
+   "why": "measures of small parts; the page quotes the extent, the wing, the tail and the bill"
+  },
+  {
+   "say": "The threat from a changing climate could grow if temperatures go on rising.",
+   "on": [
+    "wp:Protected_status/p1/s3"
+   ],
+   "why": "the forecast on the ruler says as much with a number"
+  },
+  {
+   "say": "Outside the breeding season they feed in flocks, sometimes with other blackbirds.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "Behaviour says the same from two other sentences"
+  },
+  {
+   "say": "Its legs and feet are black.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; the lead keeps to the shine and the eyes"
+  },
+  {
+   "say": "Marshland and forest are among the many kinds of country it can survive in.",
+   "on": [
+    "wp:Habitat/p1/s4"
+   ],
+   "why": "the page ran long; Habitat keeps three lines and the book’s"
+  },
+  {
+   "say": "In the nesting season each bird forages more on its own.",
+   "on": [
+    "wp:Behavior/p2/s5"
+   ],
+   "why": "the page ran long; the line on the flocks of the cold months stands"
+  },
+  {
+   "say": "A 1903 book says it breeds nearly throughout its range, wherever the place suits, and migrates to and from the far ends of that range.",
+   "on": [
+    "range1"
+   ],
+   "why": "the page ran long; the article’s line on who stays and who migrates stands, and the book names no land with these words"
+  },
+  {
+   "say": "The law has exceptions, for example when the birds damage farm crops or are about to, or gather in such numbers that they become a hazard to health.",
+   "on": [
+    "wp:Protected_status/p1/s1"
+   ],
+   "why": "the page ran long, and the rule is one of law, not of the bird"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "Wikipedia’s wingspan. The article gives it only in a table of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Brewer's blackbird”, the revision of 15 November 2026: a table under the heading “Standard Measurements”, in its section Description, has a row for the wingspan; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q339139: no wingspan. Coues, 1903, vol. 1, p. 481: “extent 16.00 or more”, which the page quotes under Size and look in the book’s own words.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: no sentence of the article gives one; its table of measurements (not cited) has 200–260 mm. The 1903 book’s average of 10.00 inches, 25.4 cm, lies inside that span and stands on the face as the book’s.",
+  "The weight: the article’s table has 63 g. Wikidata has 67.2 g for a grown male and 58.1 g for a grown female, from a paper on avian body sizes; these stand on the face, named as Wikidata’s. The table’s figure lies between the two.",
+  "The wingspan: the article’s table has 15.5 inches (390 mm), the 1903 book an “extent” of 16.00 or more, the card 41 cm. The page quotes the book’s words and says in the sources that Wikipedia’s figure is not shown. The passage does not say that “extent” is the spread of the wings or that the book reckons in inches, so the page does not say it either.",
+  "The clutch: the article has usually 3 to 7, the 1903 book 4 to 8 rarely and usually 5 or 6. Both are shown, each in its own words. The article’s sentence names no unit, so its figure stands as Wikipedia’s words and not as a drawn figure.",
+  "The 1903 book describes the nest under the Rusty Grackle and says of this bird only that its nesting is substantially the same, but sometimes on the ground. The page takes from the Rusty Grackle’s passage only where the nest is placed, and names the Rusty Grackle. The book’s 14 days on the eggs (of the Rusty Grackle) agree with the article’s 12–14 and are not shown.",
+  "The colour of the head: the article says purple, the 1903 book violet or steel-blue, and the book’s English and scientific names say blue. Each is told as its source’s.",
+  "The status: Wikidata holds two statements. The preferred one, Near Threatened, is of the Red List’s edition 2025.2 and is the one shown; the other, Least Concern, is of edition 2021.3. The article’s box says Near Threatened too. No sentence of the article names a Red List status; the one that says climate change threatens the bird moderately is named in status_read and stands as a line of Conservation.",
+  "Migration: the article’s sentence sends the other birds to Mexico and to the south-east of the United States, and adds a season, spring, which reads oddly for a journey south. The page leaves the season out.",
+  "The map, the United States: “Western U. S.” fills the main part of the United States whole. The set’s group of states called West was not taken: it holds Alaska and Hawaii and leaves out the plains, to whose eastern edge the book takes the bird. So the eastern states are coloured too, among them the six the book says it reaches only occasionally or casually.",
+  "The map, Canada: “British Provinces” is read as an old name for Canada and Canada is filled whole, as the pages of the first twenty draw “British America”. The book’s northern limit, the region of the Saskatchewan, is not drawn.",
+  "The map, Mexico: filled whole for “S. in Mexico”, though the book takes the bird only to Oaxaca.",
+  "The map’s kind is “Lives” everywhere. The book says the bird breeds nearly throughout its range, but names no land with it; that line is among the candidates.",
+  "No place of the map rests on Wikipedia. The article names North America by its middle and west (a part of a continent), Southern California (inside the land already filled), Mexico and the south-east of the United States (both already filled) and the Great Lakes region (no area of the set).",
+  "The book’s heading abbreviates the genus to “S.”; in the book Euphagus is a subgenus. The page gives the book’s reading of cyanocephalus and leaves the genus alone.",
+  "Not shown from the card: its wingspan and its foods. Only the nest type is the card’s on a page.",
+  "Fix round (7 Dec 2026): the book’s length and wing are a male’s and the two labels now say it; the line on the law of 1918 now tells that its sentence goes on to exceptions."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Protected_status/p1/s2",
+   "why": "it speaks of a threat from climate change, in an everyday sense of the word; it names no Red List category and no year"
+  }
+ ]
+}

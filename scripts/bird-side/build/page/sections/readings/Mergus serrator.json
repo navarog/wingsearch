@@ -1,0 +1,1106 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mergus serrator",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long, thin, red bill has edges like a saw.",
+   "key_sha256": "15f40f39873a1d3b864f70a70f6ce6b8cb23460c2b2a5258b8926ff78bb2ef9a",
+   "note": "The grounds say 'long thin red […]'; 'edges like a saw' is a plainer way of saying the same.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These saw-like points let it keep hold of slippery fish, the prey it takes most often.",
+   "key_sha256": "1de630e4f76d3a412263c6364cb6dc557ffa1e595913a4b369b909156c45e83e",
+   "note": "The grounds say the 'saw-like projections... enable it to […]'.",
+   "rests_on": [
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts under water: it dives from the surface and chases the animals that live there.",
+   "key_sha256": "8a1e77b099791c738a0cdb59e2b2557b0fd8288cb34882b40fdea3109f20d48e",
+   "note": "The grounds say it feeds 'by diving from […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The serrator in its scientific name, Mergus serrator, is Latin for a sawyer; the word comes in the end from serra, a saw. It is meant for the bill.",
+   "key_sha256": "752aeb6205ccebbc7a83e10b8d4510c2047d61300937ba0cf84c2acd0d232d8d",
+   "note": "The grounds say 'serrator is Latin […]', and 'It refers to […]'.",
+   "rests_on": [
+    "wp:Etymology/p1/s2",
+    "wp:Etymology/p1/s3",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 51–64 cm",
+   "key_sha256": "2219e5f520fe830441a05bb5b9a4c5d090d9908a9d809810d7004ae4d6588f2b",
+   "note": "The grounds say the adult 'is 51–64 […]'; the line has the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 66–74 cm",
+   "key_sha256": "2b24042900835bcf4619e56b47ebd34f447bb9a6868ac60c4ad7db08c7c9f48d",
+   "note": "The grounds say it 'has a wingspan […]'; the line gives the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 950–1,350 g",
+   "key_sha256": "195428b6fc67d3be198123c301d230b7e1466ca4e335be5370e7a8e6fddc63a8",
+   "note": "The grounds say 'Males... weighing 950–1,350 g'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 800–1,100 g",
+   "key_sha256": "5d2283592f65ea2e57065cc85836dbff6910a0a655951539721cda2d5f44696e",
+   "note": "The grounds say 'female weight of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It wears a spiky crest. A male’s head is dark and shines green; his neck is white, his breast rusty, his back black and his underside white.",
+   "key_sha256": "5fbc800353efc829b30f82591e5d8390abd98c71e100186dad3fce1aecfd7e24",
+   "note": "The grounds say 'spiky crest' and that the male has […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female is greyish brown, with a rusty head. Young birds look like females, but with a shorter crest and slightly smaller white patches on the wings.",
+   "key_sha256": "809d9a3fc1c7febea5dd10e6b200fade8b8cdb60f1e0d0e9f171bf088f164731",
+   "note": "The grounds say 'Adult females have […]', and juveniles have 'a shorter […]'.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on freshwater lakes and rivers. Each year it migrates from there to winter quarters that are mostly on the coast.",
+   "key_sha256": "91be5f4192d822cbe22fbe531edd5c42efd4b9d0d093f66e819b8879fec5ac4e",
+   "note": "The grounds say 'breeding habitat is […]' and 'migrate each year […]'. The line keeps the hedge 'mostly'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers salt water. The common merganser, which is similar and closely related, prefers fresh water, but the two often overlap.",
+   "key_sha256": "5c7770a3b55cdf19474b6016c2d8877db89be594e1cf283d9925d243134c5ce1",
+   "note": "The grounds say 'red-breasted prefers […]' and call the two species 'similar and closely related'. 'Often overlap' matches 'overlap is frequent'.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly small fish, and also worms, crustaceans, amphibians and insects that live in water.",
+   "key_sha256": "6b43d39225e756ed9098d6451b541eb92a971f8dd99620ab835943ffa0135d0b",
+   "note": "The grounds say 'mainly eats small […]'. The line keeps 'mainly' and lists the same foods.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it feeds by day, chiefly on small fish, trout and young salmon among them.",
+   "key_sha256": "b3077e81a2acaebeeba9a7904ddae00d56f052708a911d70778847021e8aea5f",
+   "note": "Saunders, 1899: 'feeds by day, chiefly on small fish, including trout and salmon-fry'. 'Young salmon' is a plainer word for salmon-fry, and the source kind and year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 28–35 days",
+   "key_sha256": "d0fc2bed11c6419b504843a020ba4940d112db7b3bdd8bbe878919f90e67ff29",
+   "note": "The grounds say 'Incubation takes 28 […]', and the line gives the same span.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "egg-l",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long an egg is: 5.8–6.8 cm",
+   "key_sha256": "638ead6360e3e0d15900f07c311c88680e8239dbb0308ce063fa96f8e9e33fc8",
+   "note": "The grounds say 'The eggs measure […] ... in length', so the figure is the length, with the right number and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once hatched, the young are out of the nest within […]",
+   "key_sha256": "87c3664259d180ba80d5e8506ac3e76b6bb3694e3a3f8b8aa2152dd0765e48c2",
+   "note": "The grounds say 'After hatching, young […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests on the ground, in a sheltered place near water. Often that is close to a sea coast or an estuary, but far from always.",
+   "key_sha256": "ac92e3c1814cb10126fe93a1d6207693dba1525b524cbd7b9abde4313b49bad0",
+   "note": "The grounds say 'nests in sheltered […]'. The line keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book found the nest well hidden in heather, brushwood or long grass, and lined with drab-coloured down.",
+   "key_sha256": "42764097e792a27118140bba2935c9adc98d5b1e329b49a9033c1bd32755712f",
+   "note": "Saunders, 1899: 'The nest is well concealed in heather, brushwood or long grass' and 'The lining consists of drab-coloured down'. The line leaves out the tunnel and burrow cases, which is allowed.",
+   "rests_on": [
+    "nest2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the eggs are drab with a greenish tinge, and are usually laid in the later part of May.",
+   "key_sha256": "fa1436b1d110778297e11ed871a806532532cb6147c81d2dbbe1c087f4364349",
+   "note": "Saunders, 1899: 'the eggs, usually laid in the latter part of May ... are drab-coloured with a greenish tinge'. The line keeps 'usually'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This duck is noted for how fast it flies.",
+   "key_sha256": "d5efb99858145edf0a27476b9b18a8e32ecb4dfff09b5162676d69e4c67cc884",
+   "note": "The ground says it \"has been noted […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "sp-air",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s airspeed: 130 km/h",
+   "key_sha256": "fe316574f5eefdaf57273a8f01bd69736518bf8368c1a6206b1121a494d2094b",
+   "note": "The ground says \"a male was […]\". The figure, unit and the male all match; leaving out the airplane flush is an omission, not a fault.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "sp-land",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same male, over land: 160 km/h",
+   "key_sha256": "2834a89a16b698e2d2fa12b1828718135aec88f58c4161c8cedee4a202a35f7a",
+   "note": "The ground says of the same clocked male \"100 mph (160 […]\". Number, unit and subject match.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "disp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courting males stretch, bend and pull in their necks to a steady beat, often several in time together, showing their crests now fanned, now straight.",
+   "key_sha256": "5eac54fce3df112002e6927051c076bdff3a278f17c8ba2250c0604800bcd647",
+   "note": "The ground has \"stretch, bend and […]\". \"Metronomic\" is fairly put as \"to a steady beat\", and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Display/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "disp1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females watch from close by to choose a mate. Often they chase the males, or even attack them.",
+   "key_sha256": "76c389ae1b81912b999840dbfa16af0095b1a77fccd91d93aa370b4067fdab12",
+   "note": "The ground has \"females watch from […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Display/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A courting male’s call is like a cat’s meow; the female’s is a rasping “prrak prrak”. In flight the female gives a harsh “gruk”. At other times the bird is largely silent.",
+   "key_sha256": "8c4cddcf11eea4e2f40498b0e170b045da51bbfa547118ae265a0ef7013e13c0",
+   "note": "The grounds give \"During courtship ... the male gives […]\", the female's \"rasping prrak prrak\", \"In flight, the […]\" and \"At other times […]\". All are carried, and \"largely\" is kept.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "England, Wales and the two parts of Russia are each filled whole, though the book names only their shores or their north. For its Ireland, Ireland and Northern Ireland are both filled. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "3486169aa395adee9fdb0359f2ddc6778ecbb8084e96533fa8bd10548312d964",
+   "note": "The legend fills England and Wales for \"shores of England and Wales\", Russia (in Europe) for \"Northern Russia\" and Russia (in Asia) for \"Northern Siberia\". It fills both Ireland and Northern Ireland for \"In Ireland\", and the map lists \"Named in the book, not drawn\", so each part of the line matches what the grounds show.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "habitat2",
+    "voice1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Much of the Northern Hemisphere is its home, from temperate lands to the subarctic. Its breeding places lie in Greenland, Europe, the north of North America and the Palearctic.",
+   "key_sha256": "0db821b8244e5bc0c4fd01eedebb10658799dce9602c67acbecb799dad239435",
+   "note": "The grounds give \"native to much […]\" and breeding \"across northern North […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly a migrant: birds that breed in the north winter further south, on coastal waters.",
+   "key_sha256": "1d5e63a00d23e55e0b61a9c026d2521412aef14d05d0f26d945d01c3b86a654d",
+   "note": "The ground has \"It is mostly […]\", and the hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In parts of north-western Europe with an oceanic climate its birds largely stay all year or move only short distances: Britain, Ireland, Iceland, Norway and islands of the Baltic Sea.",
+   "key_sha256": "6fb3e064249360f1eee4f15cb6cb4b694f797b7be857b3263b344ef8362ab87c",
+   "note": "The ground has \"Populations in parts […]\". The hedge \"largely\" and the same lands are kept.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has it migrate in winter as far as the waters of Algeria and Egypt, and range in winter to Japan and China.",
+   "key_sha256": "607574d355a68247dce66c907a574b41f90dac3e7983e400f3657401d73688e1",
+   "note": "Saunders 1899 says that in winter it is not rare in the Mediterranean, \"migrating as far as the waters of Algeria and Egypt\". He also says it ranges \"to Japan and China in winter\".",
+   "rests_on": [
+    "habitat3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is widespread and common, and its numbers worldwide are stable. In some areas, though, they may be going down.",
+   "key_sha256": "ac111e4ce7f8009b42168b61b29aeabea5fcba2f58cd6cb37b5b28940686d02e",
+   "note": "The grounds give \"widespread and common enough\" and \"worldwide population of […]\". The hedge survives in \"populations in some […]\".",
+   "rests_on": [
+    "wp:Conservation/p2/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the threats: wetlands are destroyed, so it loses habitat; it is exposed to toxins such as lead and pesticides; and it gets caught as bycatch in commercial fishing.",
+   "key_sha256": "b4f2442b234b9cdd36c2e412504e4f2a2901db42e655742cd2ff82d46d096643",
+   "note": "The grounds read \"habitat loss through […]\".",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Anglers and fish farmers, who see it as a competitor, have persecuted it too; in Britain, Scotland above all, illegal persecution is significant.",
+   "key_sha256": "1189e497de1746fa34eb4a76c8813bba352f7118e473fface2a3117f40432be2",
+   "note": "The grounds read \"Anglers and fish […]\" and \"illegal persecution by […]\". The line leaves some things out but adds nothing.",
+   "rests_on": [
+    "wp:Conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A treaty on migratory birds between Canada and the United States counts it as a game bird. So it has some protection, yet in North America it may be hunted in some seasons and places.",
+   "key_sha256": "9bd8ac05c198044d9efe48ae8810ef4712c1b82b229b8a874177f9acd8fdae3d",
+   "note": "The grounds say it is \"considered a game […]\", that it \"gets some protection\", and that hunting is legal \"in certain seasons […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only males show the red breast of the bird’s name, and only while they wear breeding plumage.",
+   "key_sha256": "fc1238da078303292700a4cebb7c65bde598c76e5a11fb852fac553f531021ab",
+   "note": "The grounds read \"The red breast […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls its flesh extremely unpalatable: very bad to eat.",
+   "key_sha256": "58ee78f6ea12d9bd5367f3e7f5d6578154b34cf5e848ca5975f9188866982780",
+   "note": "Saunders 1899 says \"its flesh is extremely unpalatable\". \"Very bad to eat\" is a plain gloss of those words.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When someone comes near a family, an 1899 book says, the father soon leaves. The mother stays with her young, diving and doubling in the water “with marvellous rapidity”.",
+   "key_sha256": "0387fdd88ad154abbfd94dc5266a14c66504b617cfdb2d6ca0692a75b9bb1da9",
+   "note": "Saunders 1899 says \"if approached he soon departs; the mother, on the contrary, remains with the young, diving and doubling in the water with marvellous rapidity\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mergus, the first word of its scientific name, is Latin. Pliny and other Roman writers used the word for a water bird; which one is not specified.",
+   "key_sha256": "ba0534400b7c79233f7468979d7b0d17e4099415d9c57af3f49379e447371f53",
+   "note": "The grounds read \"Mergus is a […].\"",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758, under the name it still has: Mergus serrator.",
+   "key_sha256": "0238f45f53813f9957f80819da19f1fa128b9b9f95593ffd5f31ca8e7bfed885",
+   "note": "The grounds read \"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In Ireland, an 1899 book says, it was known as “Sheld-Duck”, and occasionally as “Spear-Wigeon”, for its sharp serrated bill.",
+   "key_sha256": "ed01eac8a12c03350df7c243024f2f4184ce4dd33bdc8e44a30337478efbe6ff",
+   "note": "The book gives the bill as the reason only for “Spear-Wigeon” (“from the sharp serrated bill”). The line's commas let “for its sharp serrated bill” be read as the reason for both names.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average the males are slightly larger.",
+   "key_sha256": "ca30cf208db67859aacff2c501d2b3aa791bebf8e3f12d9b10d3e8035f59b870",
+   "note": "“Males average slightly larger” matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both speeds are of one male, clocked when an aeroplane flushed a group of the birds.",
+   "key_sha256": "bc4e4a5489b44604c6747b82e9633bc7fc6517b83f20b163f8f02eacc9ae1467",
+   "note": "“In a flush […]” gives both speeds for the same male.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “abundant in the Hebrides and Orkneys, though less frequent in the Shetlands”, and the map does not draw it: three groups of islands; no area of the map’s set has these names.",
+   "key_sha256": "6c633ee330e992395e1d7d60cfec0c76b052d1a00f5f17c580e436b9d2c3808e",
+   "note": "The Hebrides, Orkneys and Shetlands are groups of islands, and the book's words are quoted rightly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Scandinavia”, and the map does not draw it: the book writes only “Scandinavia” here and names no country of it.",
+   "key_sha256": "2f75592345988864f1eeb831104a7089a5283759644a88a17538f7e499bac5d2",
+   "note": "The book writes only “Scandinavia” in its list of breeding lands and names no single country of it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the islands of the Baltic, as well as along its southern shores”, and the map does not draw it: islands and shores of a sea, where the book has it breed only sparingly; no area of the map’s set has that name.",
+   "key_sha256": "78ef68847287a3160a079eb736846d8736e3f51957b10586c5a8ebf108bcf461",
+   "note": "“and—sparingly—on the islands of the Baltic, as well as along its southern shores” names a sea's islands and shores, with the hedge “sparingly”, as the line says.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the lakes and large rivers of the Continent, though less plentiful there than the Goosander; yet on the coasts it is more numerous, and it is by no means rare throughout the Mediterranean, migrating as far as the waters of Algeria and Egypt”, and the map does not draw it: the book writes only “the Continent” and names no land of it; the Mediterranean is a sea; and “as far as the waters of Algeria and Egypt” is a limit.",
+   "key_sha256": "d23eeb08556d0c9c76b937890b2ccfdc670b6f088e0e26e0531f968a5b33f9b1",
+   "note": "The book writes “the Continent” without naming a land, the Mediterranean is a sea, and “migrating as far as the waters of Algeria and Egypt” is a limit.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “to the Pacific in summer, and to Japan and China in winter”, and the map does not draw it: ends of the range (“to”), not places of their own; the first is an ocean.",
+   "key_sha256": "d64dda736a6d8c299a24818e13d024ad31e0742c1f278eb641be480f11f3c644",
+   "note": "“It ranges across Northern Siberia ... to Japan and China in winter” can be read as saying the bird reaches and winters in Japan and China, not only as an end of the range. The Pacific is rightly called an ocean.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “only a single example, obtained off Karachi, is on record”, and the map does not draw it: one bird on record: the book calls it exceedingly rare in India, or overlooked there.",
+   "key_sha256": "3b36c8d7ff67d184ce33f5eef9d9a7c0a5ad3b6ee810784632dba4d899ba42e9",
+   "note": "“either exceedingly rare or has been overlooked, for only a single example, obtained off Karachi, is on record” matches the line.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In America it inhabits the northern districts from the Pacific to the Atlantic, reaching as far south in summer as about lat. 45° N., while its winter-range extends to the Bermudas”, and the map does not draw it: the northern districts of a continent, told by a direction and a line of latitude, and a limit (“extends to”) for the winter range; the map draws whole areas and no such line.",
+   "key_sha256": "e3548e2b1d9c89eb3cd25890a30e30790617c4a6b25d2507a74277c6ff6b8611",
+   "note": "“the northern districts”, “as far south in summer as about lat. 45° N.” and “winter-range extends to the Bermudas” are a direction, a line of latitude and a limit, as the line says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Norway and Northern America. That area is filled whole, though the first line below gives only the north of North America; of Europe, only the lands in the legend are drawn.",
+   "key_sha256": "fd4363fcae46217c6e0f652c2202b74fc3c60130389fe61e7460eed08555d7cd",
+   "note": "The map's fills come from the 1899 Saunders manual, except Norway (\"largely resident\") and Northern America (\"across northern North America\"), which come from Wikipedia's sentences. The note itself admits that Northern America is filled whole although the sentence names only its north.",
+   "rests_on": [
+    "habitat1",
+    "range1",
+    "nest1",
+    "habitat2",
+    "voice1",
+    "wp:Breeding/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “during the winter along the shores of England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ab21d498179cf43674faead102711b05fc4584da3896a2b267efbd4661747495",
+   "note": "The book says \"generally distributed during the winter along the shores of England and Wales\", which names England as a wintering place. That it means only the shores is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “during the winter along the shores of England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "94d5a248ce8b1b2b831236171c9cd79810750d09d1ba503bf89331192c93d2cd",
+   "note": "The book says \"during the winter along the shores of England and Wales\", which names Wales as a wintering place. Only the shores are meant, and the rule allows that.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “In Scotland it is resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "138f2f9e9db1f40be9d1ad070d3da940ac79e8622864fdf3b731e0a1cec9c4e8",
+   "note": "The book says \"In Scotland it is resident\", which carries All year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Ireland”. The legend’s word rests on: “it nests regularly on most of the large loughs”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b5e2fddef1d6ea95b28df5082c104118237e9f4ed6348dfec2fd8776016ad91b",
+   "note": "The book says \"In Ireland ... it nests regularly on most of the large loughs\", which carries Breeds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Ireland”. The legend’s word rests on: “it nests regularly on most of the large loughs”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5dab2cd7be81df989d55268ed9c7db8ff27bccd445ac34b5379a7c0ace7b7be6",
+   "note": "In 1899 \"Ireland\" means the whole island, so it covers Northern Ireland. The book says \"it nests regularly on most of the large loughs\", which carries Breeds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “This species breeds in Greenland, Iceland, the Færoes, Scandinavia, Northern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d521330aa3562f97bf13351e70e276c99c4a3c1ba4633648a5ee1afb6c04e407",
+   "note": "The book says \"This species breeds in Greenland\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “This species breeds in Greenland, Iceland, the Færoes, Scandinavia, Northern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e899d68cf1fbc53f2b81bc6973c5d86bdd009ae1f1db234d8761b64157a397f6",
+   "note": "The book says \"This species breeds in ... Iceland\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “This species breeds in Greenland, Iceland, the Færoes, Scandinavia, Northern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9e94db92822a5695e15c641a365754cb764172f7bbebb4e630cfcfe706737bde",
+   "note": "The book says \"breeds in ... the Færoes\", an older spelling of the Faroe Islands.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “This species breeds in Greenland, Iceland, the Færoes, Scandinavia, Northern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7d0e9c672ff9fd8c5792fe78324477a400db87299c8867b44f8b1e9cc3cc55c2",
+   "note": "The book says \"breeds in ... Northern Russia\". It means only the north of the area, which is no fault under the rule.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It ranges across Northern Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "868ea55d9a8d9d9a669dcca450487bd7a624830cf8c18561736a6639f3ac20fa",
+   "note": "The book says \"It ranges across Northern Siberia to the Pacific in summer\", so the bird is found there. Siberia is only part of Russia (in Asia), which the rule allows.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern America” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern North America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "423f0359b0b72536147cc23f90904169bf4205e427172d4dd330c78c198a2656",
+   "note": "The sentence names \"northern North America\" as breeding habitat, only part of the map's \"Northern America\" area (which includes the whole US). It does not clearly carry breeding across the whole filled area.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway” is filled and listed under “Lives”, for these words of Wikipedia’s: “Norway”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1707cd7ef756f99fa1f73f6e527b066066395683f7b7bd80f6ed477fa48f1129",
+   "note": "The sentence says \"Populations in parts […] ... (Iceland, Ireland, Britain, Norway ...) are largely resident\". So birds live in Norway; \"largely\" hedges only their residency, not their presence.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5f6c6dbce60174c8a6e5dc95d4ec8505a5a6b21c10789ffe90032c8c542bd2cb",
+   "note": "The sentence states \"conservation status of […]\", with no other status and no year.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The saw bill",
+   "key_sha256": "9ac51659e8402c68f95effe581e322f24d738885a60457badd7e6ac360456a9b",
+   "note": "The grounds say the bill has \"serrated edges\" and \"saw-like projections\", and that serrator comes from \"serra, meaning saw\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Etymology/p1/s3",
+    "wp:Etymology/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Etymology/p1/s2",
+    "wp:Etymology/p1/s3",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, on Wikidata",
+   "key_sha256": "af46e36daf6a4f44f8aea3b9ba6dd4daead303ba76c478d8f6e227537bfcbd63",
+   "note": "Wikidata says \"wingspan: 0.87 metre\", and the label names it as the wingspan from Wikidata.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure; that is 87 cm.",
+   "key_sha256": "68674a6c7e9555c2e6cfd2e5d3cda97638a13c6e00d6e8622fa7998abd745cab",
+   "note": "Wikidata gives \"wingspan: 0.87 metre\", which is 87 cm.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "1808a529f99d94376bf6493189d200f527a26cd00d5e4ecf8bee959aa2bffab2",
+   "note": "The sentence says the bird \"is 51–64 cm ... long\", matching the row named \"Its length\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "3a996ec7833268d6382bfcc7a145c2103f73c63e1c2c4b730ad369b12a7bc76f",
+   "note": "The sentence says it \"has a wingspan […]\", matching the row named \"Its wings, spread\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5934891858a6b744973e676a1924a44cb0b4e640947a9f1b26cd8ce662d1f6b6",
+   "note": "The part holds the length, wingspan and weight figures and the plumage descriptions (crest, male head, female rusty head, juveniles), all of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "75d9fa18119a8558161ac534b646c4e58a644e1dbcbe55be5b6fbd5e1135b7a6",
+   "note": "The book speaks of the eggs laid in one nest, \"seldom more than 10 in number\", which is what \"Eggs in a clutch\" names.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "27c7698df3afd9ce15e044a3d13ec1306355412850324261f98b6d56c2fc391f",
+   "note": "The grounds are a book of 1899, Saunders, \"An Illustrated Manual of British Birds, 1899\", and the page quotes its words.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "66c0b6ba1e69e9c0be6230af87a37b773f946058289ea815f20f5d3e8e120cd8",
+   "note": "What stands under the title is flight speed, the courtship display and the calls (\"prrak prrak\", \"catlike meow\", \"gruk\", \"largely silent\"). That is behaviour and voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Display/p1/s1",
+    "wp:Display/p1/s1",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Ireland, an 1899 book says, it was known as “Sheld-Duck”, and occasionally, from its sharp serrated bill, as “Spear-Wigeon”.",
+   "key_sha256": "ed7df5409d31fd0ec176c0620b6ee6cbfd658d2a2ca6dd255133fc8f50be37d8",
+   "note": "The 1899 book says that in Ireland it \"is known as 'Sheld-Duck,' and occasionally as 'Spear-Wigeon' from the sharp serrated bill\". The line keeps \"occasionally\", the reason and the year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “to the Pacific in summer, and to Japan and China in winter”, and the map does not draw it: limits (“to”): the book says how far it ranges in summer and in winter, not that it is found all through Japan or China; the first is an ocean.",
+   "key_sha256": "2146c5844c26e2a722f8c52d9d0aa5e62e76514e38132452e3d3d2b79b17bdbf",
+   "note": "The book's words \"ranges ... to the Pacific in summer, and to Japan and China in winter\" give how far it ranges, not that it is found all through those lands. The Pacific is an ocean, so leaving these words off the map is right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Northern America” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern North America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8bb174d530b405d1556066fd21942cb2796321bed81f7f5620abeb44f08d3bd1",
+   "note": "The sentence says \"Its breeding habitat is ... across northern North America\", so it breeds there. It names only the northern part, but the page's named rule lets a part fill the land whole.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "England, Wales and the two parts of Russia are each filled whole, though the book names only their shores or their north. For its Ireland, Ireland and Northern Ireland are both filled. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "dd004a4e6ebc9110d93b8cf3dc7f08382d4aedcb4a84ba1a4c38faccb272bca4",
+   "note": "The legend fills England and Wales for \"along the shores of England and Wales\", Russia (in Europe) for \"Northern Russia\" and Russia (in Asia) for \"Northern Siberia\". It fills Ireland and Northern Ireland for \"In Ireland\", and the map text has a \"Named in the book, not drawn\" list, so the line matches what the grounds show.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "habitat2",
+    "voice1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Norway and Northern America. That area is filled whole, though the first line below gives only the north of North America; of Europe, only the lands in the legend are drawn.",
+   "key_sha256": "10be66cad69c087da0952ef72b9db2f70220042c395a11f929fbd775659eb37f",
+   "note": "The book fills are Saunders 1899. Wikipedia's \"northern North America\" and \"Norway\" add the remaining two areas, and the page line reads \"the north of North America\". Wikipedia's \"Europe\" is not drawn whole, only the legend lands, which is what the line says.",
+   "rests_on": [
+    "habitat1",
+    "range1",
+    "nest1",
+    "habitat2",
+    "voice1",
+    "wp:Breeding/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Norway”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a2aeb95456b567f078972f16a833774c116e84d2f75072eb6bc194b5ab65f4e3",
+   "note": "The sentence names Norway among places where populations \"are largely resident\". \"Largely\" hedges how resident the birds are, not whether they are there, so it carries the plain \"Lives\" fill.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "flav'iceps (a straight upright apostrophe after flav)",
+     "picture_has": "flav′iceps (a short slanting stress stroke, like a prime, after flav)",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark stands at the same place in both, after 'flav'; only its form differs: the print has a short slanting stroke, thicker at the top and not comma-shaped, where the words show a straight apostrophe. At this size the exact shape of the stroke cannot be read for certain. All letters, stops, brackets and hyphens otherwise agree; the common names are set in capitals and small capitals (GOLD-TIT. VERDIN. YELLOW-HEADED TITMOUSE.), the Latin flaviceps in italics.",
+   "words": "A. flav'iceps. (Lat. flaviceps, yellow-head.) Gold-tit. Verdin. Yellow-headed Titmouse.",
+   "then": "kept: the mark after “flav” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in the build, and the readings of the other such headings did not count it as a difference"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points are full stops on the line, as in the words. The stroke between 4.00 and 4.25 is short; it is read as an en dash, but whether it is an en dash or a hyphen cannot be told for certain from the cut-out.",
+   "words": "Length 4.00–4.25; wing 2.00; tail 2.25."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Decimal points on the line and a multiplication sign between 0.60 and 0.45, as in the words. The stroke in 'eggs 4-6' looks a little longer than the hyphen of purse-like and is read as an en dash, not for certain.",
+   "words": "Valleys of the Rio Grande and Colorado, N. to S. Nevada and S. W. Utah, S. extensively in Mexico; resident in most of its range; abundant in chaparral, building in bushes a great globular or purse-like nest of twigs, lined with down and feathers; eggs 4–6, 0.60 × 0.45, pale bluish speckled with brown."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Upper parts ashy; under parts whitish; wings and tail dusky, with hoary edging. Whole head rich yellow. Lesser wing-coverts chestnut-red."
+  },
+  "len1-1": {
+   "same": true,
+   "note": "The stroke between 4.00 and 4.25 is short; read as an en dash, but en dash or hyphen cannot be told for certain.",
+   "words": "Length 4.00–4.25"
+  },
+  "wing1-1": {
+   "same": true,
+   "words": "wing 2.00"
+  },
+  "tail1-1": {
+   "same": true,
+   "words": "wing 2.00; tail 2.25"
+  }
+ }
+}

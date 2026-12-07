@@ -1024,6 +1024,20 @@
    "line": "Looked for, and not found: a wingspan of the wild bird. Read for it: Wikipedia, “Red junglefowl”, the revision of 18 November 2026: no sentence gives one. McGregor, 1909, pp. 14–16: the length of one wing only (“wing, flat on rule, 235”). Wikidata, item Q184774, as it stood on 23 November 2026: one wingspan, 704, whose unit the item page does not put in words; its reference names a report, “Determination of body density for twelve bird species”, and nothing read says whether wild birds or farm fowls were measured. So this page does not show it.",
    "key_sha256": "8f2217d0739631b0b1b489f3387a274cb45b04b21609f5c88df20eb83127ec9d",
    "note": "No sentence, list, table, caption or box in the article gives a wingspan; the only overall size is length (\"may be as […]\"). McGregor gives only \"wing, flat on rule, 235\" (p. 15, within pp. 14–16), and Wikidata P2050 reads \"wingspan: 704 Q174789\" with its unit as a bare item id, stated in \"Determination of body density for twelve bird species\" and nothing about wild or domestic birds. The dates match the file headers."
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Cherries stand for “fruits”.",
+   "key_sha256": "95bb484466b4171d687938957deb31093191ea65a45103247b7026050e9b63e8",
+   "note": "The picture under “fruits” shows cherries and is judged a “stand-in”; the sentence says only “fallen fruits” and “hanging fruit”. The note presents the cherries as standing for fruits in general, not as a food the sources name, so it claims nothing more than its grounds.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
   }
  ]
 }

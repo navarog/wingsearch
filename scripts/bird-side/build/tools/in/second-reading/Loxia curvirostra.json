@@ -1,0 +1,116 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "stress marks in print are prime-like accents (curviros′tra mi′nor); words use a straight apostrophe in the same places",
+   "words": "L. curviros'tra mi'nor. (Lat. curvirostris, curve-billed; minor, lesser, smaller. Figs. 245, 246.) American Red Crossbill."
+  },
+  "f-1": {
+   "same": true,
+   "note": "stress mark in print is a prime-like accent (strick′landi); words use a straight apostrophe in the same place",
+   "words": "L. c. strick'landi. (To H. E. Strickland. Fig. 247.) Mexican Crossbill."
+  },
+  "flocks-1": {
+   "same": true,
+   "words": "abundant irregularly, in unwary but timid flocks, usually including some individuals of the other species, fluttering and creeping about in the foliage of coniferous trees."
+  },
+  "red-1": {
+   "same": true,
+   "note": "Sign in print is the male sign, spaced colon; 'markings.' is on the next line, right-hand column beside a figure.",
+   "words": "Adult ♂: Red; wings and tail blackish, without white markings."
+  },
+  "red-2": {
+   "same": true,
+   "note": "Text is in the narrow right-hand column beside a figure, last line full width. 'vermilion' has one l in print.",
+   "words": "It is usually tile-red or cinnabar, heightening in some cases to vermilion, in others shading to brownish-red, and often mixed not only with gray, but with olivaceous or saffron-yellowish tints."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length about 6.00"
+  },
+  "wing-1": {
+   "same": true,
+   "words": "wing 3.50"
+  },
+  "range-1": {
+   "same": true,
+   "words": "N. Am., alpine and northerly; S. in most of the U. S. in winter, sometimes even to South"
+  },
+  "range-2": {
+   "same": true,
+   "words": "Carolina and Louisiana; resident in Maine,"
+  },
+  "range-3": {
+   "same": true,
+   "words": "etc., mountains S. to Georgia, and in the Rocky and other mountains of the West"
+  },
+  "nest-1": {
+   "same": true,
+   "words": "Nesting often in winter or early spring when snow still covers the ground; nest in forks or among twigs of a tree, founded on a mass of twigs and bark-strips, the inside felted of finer materials, including small twigs, rootlets, grasses, hair, feathers, etc."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs 3–4"
+  },
+  "which-1": {
+   "same": true,
+   "words": "Our bird is recognizable as a subspecies distinct from L. curvirostra of Europe"
+  },
+  "frange-1": {
+   "same": true,
+   "words": "Southern Rocky Mts.; westward to the Sierras Nevadas, and southward on the table lands of Mexico to Guatemala."
+  },
+  "cap245-1": {
+   "same": true,
+   "words": "Fig. 245. — Common Crossbill, ♂ ♀, reduced. (Sheppard del. Nichols sc.)"
+  },
+  "cap246-1": {
+   "same": null,
+   "note": "the picture is cut off at the left: it shows only '— American Red Crossbill. (L. A. Fuertes.)', which agrees with the words; the leading 'Fig. 246.' is not in the picture, so that part could not be checked",
+   "then": "the cut-out given to the second reading missed the first words; the first reading of the whole caption stands",
+   "words": "Fig. 246. — American Red Crossbill. (L. A. Fuertes.)"
+  },
+  "g-1": {
+   "same": true,
+   "note": "Looked twice at the Greek under enlargement: lambda, omicron, xi, omicron with acute accent, final sigma, as given. Stress stroke after LOX and small capitals of CROSSBILLS are as the writing rules allow.",
+   "words": "LOX'IA. (Gr. λοξός, loxos, crooked.) Crossbills."
+  },
+  "crossed-1": {
+   "same": true,
+   "words": "Bill metagnathous; both mandibles falcate, deflected to opposite sides, their points crossed (unique among birds)."
+  },
+  "sexes-1": {
+   "same": true,
+   "words": "Sexes dissimilar in color. ♂ red, ♀ brown with olive or yellowish tinge."
+  },
+  "nestlings-1": {
+   "same": true,
+   "words": "The conformation is only completed at maturity, for in nestlings the points of the bill are not crossed."
+  },
+  "tool-1": {
+   "same": true,
+   "note": "Both dashes are long dashes following a comma, as given; 'pine-cone' is hyphenated inside the line.",
+   "words": "The structures concerned in what would appear at first sight to be a deformity constitute a handy tool for cracking nuts of some kinds and shelling out their kernels; it acts like a pair of cutting pliers, — pincers and scissors in one, — and the tongue comes into play at the same time as a scoop to secure the seed or pip thus exposed in a pine-cone or fleshy fruit."
+  },
+  "winterbreed-1": {
+   "same": true,
+   "words": "Our two species inhabit the northern parts of America, coming southward in flocks in the fall; but they are also resident in northern and mountainous parts of the U. S., where they sometimes breed in winter."
+  },
+  "gfood-1": {
+   "same": true,
+   "note": "'food-supply' hyphenated inside the line; 'skilfully' with single l, as given.",
+   "words": "They are irregularly migratory according to exigencies of weather and food-supply; are eminently gregarious, and feed principally upon pine seeds, which they skilfully husk out of the cones with their curious bills."
+  },
+  "captive-1": {
+   "same": true,
+   "note": "Two male signs in the print, as given; 'na-/ture' is divided at the line end.",
+   "words": "Orange, chrome, or gamboge ♂ ♂ are sometimes seen, and in captivity the European species of which ours is a variety is well known to lose the red tints; the same is doubtless true under some circumstances of all the members of this genus, in a state of nature."
+  },
+  "female-1": {
+   "same": true,
+   "note": "The third line ('on head and rump') is set in beside a figure; the words run on without a gap.",
+   "words": "♀ and young: Dull greenish-olive, much mixed with gray or dusky, brighter and more yellowish on head and rump"
+  }
+ }
+}

@@ -1,0 +1,884 @@
+{
+ "bird": "Chroicocephalus ridibundus",
+ "slug": "black-headed-gull",
+ "name": "Black-Headed Gull",
+ "sources": {
+  "wikipedia": "Black-headed_gull",
+  "wikidata": "Q25634"
+ },
+ "why": [
+  "The lead is the hood: the English name says black, Wikipedia and the 1899 book both say brown, and in winter the hood is gone. It is the first thing a child can check on a town pond.",
+  "The packet names no figure, so the page opens with the lead and, right under it, two rulers: length against wingspan, and males against females. The 1899 book speaks from Britain; its “our shores” is kept as its own words. The map is the book’s, with two places added from sentences of Wikipedia’s where the book’s words name no area: England with Wales, and Iceland."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The black head that is brown",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "For all its name, this gull’s head is not black. In summer a grown bird’s head is chocolate brown, though from a distance it does look black.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "An 1899 book says it might more fitly be called the Brown-headed Gull, for the hood is certainly not black.",
+      "on": [
+       "name"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In winter the hood is gone. All that is left is a pair of dark spots, above and to the back of the eye.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Summer plumage is worn from March to July. An 1899 book says the brown hood goes at the autumn moult and is sometimes back as early as December.",
+      "on": [
+       "wp:Description/p2/s4",
+       "moult"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A one-year-old, in its first summer, grows only part of a brown hood. How much differs greatly from bird to bird: some heads show hardly any brown, others a hood as complete as a grown bird’s.",
+      "on": [
+       "wp:Description/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length",
+       "stat": {
+        "id": "len",
+        "fig": "34–39",
+        "unit": "cm",
+        "as": "34–39 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wingspan",
+       "stat": {
+        "id": "span",
+        "fig": "100–110",
+        "unit": "cm",
+        "as": "100–110 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-wd",
+          "wd": "P2050"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Length, in Wikipedia"
+       },
+       {
+        "label": "Length, in a book of 1899",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "Wingspan, in Wikipedia",
+        "kind": "span"
+       }
+      ],
+      "note": "The length in the book of 1899 is slightly more than the longest that Wikipedia gives."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males",
+        "stat": {
+         "id": "w-m",
+         "fig": "186–400",
+         "unit": "g",
+         "as": "186–400 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Females",
+        "stat": {
+         "id": "w-f",
+         "fig": "166–350",
+         "unit": "g",
+         "as": "166–350 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "On average males are the heavier, but the two overlap a good deal."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Hood aside, a grown bird in summer is white on the neck, underparts and tail, and pale grey on the back and wings. Its primary wing feathers are tipped with black; bill and legs are red. An 1899 book, describing the grown male in spring, gives the white under-parts a pink tinge. By Wikipedia, male and female have the same plumage.",
+      "on": [
+       "wp:Description/p2/s2",
+       "male",
+       "wp:Description/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "An 1899 book of British birds says it is generally spread, all through the year, along the flat parts of “our shores”. In spring it resorts to marshy places near the sea-coast and, even more, to inland meres.",
+      "on": [
+       "name"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book says that of late years the gulls had visited the London waters in numbers, for the food supplied in winter.",
+      "on": [
+       "london"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It is no bird of the open sea: out at sea, far from a coast, it is rarely seen.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat3",
+        "word": "food",
+        "from": "grubs",
+        "to": "grubs"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects” and “seeds” are Wikipedia’s words; “grubs” is the word of a book of 1899."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a bold feeder that takes what it can find. In towns it eats scraps, carrion, worms, seeds, fish and insects; on ploughed fields it eats invertebrates with equal ease.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book calls this gull a great benefactor to the farmer: it devours large numbers of grubs and worms, and catches cockchafers and moths on the wing. In winter, the book adds, it eats bread freely; it is almost omnivorous.",
+      "on": [
+       "food"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3",
+        "unit": "eggs",
+        "as": "usually lay three egg clutches",
+        "on": [
+         "wp:Conspecific_brood_parasitism/p1/s3"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "In a book of 1899:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "normally 3 in number, though 4 are sometimes found",
+         "to": "normally 3 in number, though 4 are sometimes found"
+        }
+       }
+      },
+      {
+       "kicker": "Time on the eggs, in a book of 1899",
+       "stat": {
+        "id": "incub",
+        "word": "incub",
+        "from": "fully three weeks",
+        "to": "fully three weeks"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests on the ground, in colonies: on islands in lakes, in marshes or in large reed beds. A colony may hold a few pairs, even a single pair, or as many as several thousand; exceptionally over 10,000.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "An 1899 book: the nest is built of sedge, flags and the like, and placed on a clump of rushes, a grass-tussock, a mass of bog-bean or the bare ground.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book: in ordinary seasons laying begins soon after mid-April. The eggs vary in ground-colour from olive-brown to pale green, or even blue and pinkish-buff, and are blotched with black and dark brown.",
+      "on": [
+       "laying",
+       "eggs"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a noisy bird, most of all in its colonies. Its familiar call is written “kree-ar”.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It commonly alights on trees and bushes. An 1899 book says observant naturalists had known this for the last half-century or longer.",
+      "on": [
+       "trees"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Parents feed their young by bringing food back up onto the ground, not by giving it to the chicks one by one. Chicks that are siblings begin to beg in time with one another.",
+      "on": [
+       "wp:Begging_coordination_between_siblings/p1/s1",
+       "wp:Begging_coordination_between_siblings/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-SCT",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "scotland",
+       "from": "In Scotland they are even more plentiful",
+       "to": "In Scotland they are even more plentiful"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "gulleries",
+       "from": "the destruction of many ‘gulleries,’",
+       "to": "the destruction of many ‘gulleries,’"
+      }
+     },
+     {
+      "area": "IRL",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "ireland",
+       "from": "In Ireland this species is very abundant and widely distributed",
+       "to": "In Ireland this species is very abundant and widely distributed"
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "word": {
+       "id": "map7",
+       "word": "siberia",
+       "from": "inhabits the temperate portions of Siberia",
+       "to": "inhabits the temperate portions of Siberia"
+      }
+     },
+     {
+      "area": [
+       "NOR",
+       "SWE",
+       "su-RUE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nests",
+       "from": "sparingly in the south of Norway and Sweden, but in Russia it extends to Archangel",
+       "to": "sparingly in the south of Norway and Sweden, but in Russia it extends to Archangel"
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "nests",
+       "from": "The Black-headed Gull nests",
+       "to": "The Black-headed Gull nests"
+      }
+     },
+     {
+      "area": "TUR",
+      "kind": "breeds",
+      "word": {
+       "id": "map5",
+       "word": "europe",
+       "from": "it also nests in Asia Minor",
+       "to": "it also nests in Asia Minor"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "winters",
+      "word": {
+       "id": "map6",
+       "word": "winter",
+       "from": "Northern India",
+       "to": "Northern India"
+      },
+      "why": {
+       "id": "map6w",
+       "quote": "winter",
+       "from": "In winter",
+       "to": "In winter"
+      }
+     },
+     {
+      "area": [
+       "JPN",
+       "CHN",
+       "PHL"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map8",
+       "word": "siberia",
+       "from": "visiting Japan, China, and the Philippines during the cold season",
+       "to": "visiting Japan, China, and the Philippines during the cold season"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd0",
+       "word": "europe",
+       "from": "abundant and widely distributed over the rest of Europe, down to the Mediterranean, where it breeds as far south as the island of Sardinia",
+       "to": "abundant and widely distributed over the rest of Europe, down to the Mediterranean, where it breeds as far south as the island of Sardinia"
+      },
+      "why": "“the rest of Europe” is a part of the continent, told by a direction (“southward”), and no area of the map’s set has that name; the Mediterranean is a sea, and Sardinia a limit (“as far south as”)"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "winter",
+       "from": "ascends the Nile to Nubia, visits the Red Sea, and ranges from Palestine to the Persian Gulf",
+       "to": "ascends the Nile to Nubia, visits the Red Sea, and ranges from Palestine to the Persian Gulf"
+      },
+      "why": "a river with the point the bird goes up to, a sea, and the two ends of a stretch that the book gives with “from … to”"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each land is filled whole, though the book speaks of the south of Norway and Sweden, of Northern India and of the temperate portions of Siberia. Siberia is drawn as Russia in Asia, Asia Minor as Turkey. The Færoes, where the book knows one nesting place, are not filled; “About this map” lists more that the book names and the map leaves out, the “rest of Europe” among it.",
+    "on": [
+     "nests",
+     "europe",
+     "winter",
+     "siberia"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-ENG",
+      "su-WLS"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s5",
+      "from": "Great Britain"
+     }
+    },
+    {
+     "area": "ISL",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Iceland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for England, Wales and Iceland, which sentences of Wikipedia’s add. The book’s “rest of Europe” is not drawn, so the map shows less of Europe than the first line below, by which the bird breeds over much of it. Greenland, Newfoundland, northern Africa and the north-east of North America, named in the lines below, are not drawn either.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map5",
+     "map6",
+     "map7",
+     "map8",
+     "mapw1",
+     "mapw2",
+     "nd0",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds over much of northern Asia and much of Europe. Ireland and Iceland are the western end of that range; eastern China and Japan are the eastern end.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Birds of regions that freeze hard in winter migrate away to the south and west. They get to southern Asia and northern Africa, and small numbers as far south as the Equator. Many others stay in the milder parts of north-western Europe.",
+      "on": [
+       "wp:Distribution/p1/s4",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The range is slowly growing westwards: the bird first settled in Iceland in 1911, reached Greenland in 1969, and in 1977 Newfoundland, a part of Canada. Small numbers spend the winter in the north-east of North America, often among flocks of the look-alike Bonaparte’s gull; Virginia is as far south as they go.",
+      "on": [
+       "wp:Distribution/p1/s3",
+       "wp:Distribution/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and numbers",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The world holds 2 to 3 million pairs of this abundant gull, and Europe has the most. The largest concentrations are Great Britain’s, of up to 300,000 pairs, and Poland’s, of 250,000.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An 1899 book: drainage, cultivation, commerce and other causes had destroyed many “gulleries”, yet the birds had simply moved to other places and were probably as numerous as ever.",
+      "on": [
+       "gulleries"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "It was among the birds hit hardest by the bird flu outbreak of 2023. By early May more than 4,000 had been killed in Great Britain.",
+      "on": [
+       "wp:Disease/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "After the chicks hatch, the parents remove the eggshells from the nest. Father and mother both do it, and it normally takes a few seconds.",
+      "on": [
+       "wp:Behaviour/p2/s2",
+       "wp:Eggshell_removal/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It works as camouflage, so that predators do not see the nest: the farther off the shells lie, the lower the risk from predators.",
+      "on": [
+       "wp:Eggshell_removal/p1/s2",
+       "wp:Eggshell_removal/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Tokyo, in Japan, counts it as the city’s official bird, and the Yurikamome, an automated transit line at Tokyo Bay, takes its name from the gull.",
+      "on": [
+       "wp:In_popular_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its eggs have been food for people: an 1899 book says they were systematically collected for eating in many places, until some time in May.",
+      "on": [
+       "laying"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "In the United Kingdom the government regulates the collecting heavily. Only people with a licence, a small number of them, may take eggs: at six sites, and only from 1 April to 15 May of each year, and no more than one egg from a nest.",
+      "on": [
+       "wp:Uses/p1/s2",
+       "wp:Uses/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Latin, ridibundus, the species word of its scientific name, means “laughing”. An 1899 book says that from its hoarse cackle it is often called the Laughing Gull, and also the “Peewit” or “Peewit-Gull”.",
+      "on": [
+       "wp:lead/p2/s2",
+       "laugh"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus described it in 1766. He put it in Larus, the genus that held his other gulls, and named it Larus ridibundus. An 1899 book has it under that name.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Now its genus is Chroicocephalus, which it shares with nine other species. The name is put together from Ancient Greek words that mean “to colour” and “head”.",
+      "on": [
+       "wp:Taxonomy/p2/s2",
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In winter it is highly sociable, like most gulls: the birds feed in company and roost in company in the evening.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "said of most gulls; taken out to keep the page at sixty statements when the map gained two places from Wikipedia"
+  },
+  {
+   "say": "In Richard Adams’s novel Watership Down, of 1972, a black-headed gull called Kehaar is a friend and ally of the rabbits.",
+   "on": [
+    "wp:In_popular_culture/p2/s1",
+    "wp:In_popular_culture/p2/s3"
+   ],
+   "why": "a story about a made-up gull, not a fact about the bird; three fun facts stand"
+  },
+  {
+   "say": "The oldest wild bird on record reached at least 32.9 years.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "a record by itself; the page is at its sixty statements"
+  },
+  {
+   "say": "Wading through water in search of food it bobs its head as it walks; waiting for food on flat ground it walks without the bob.",
+   "on": [
+    "wp:Walking_displays/p1/s4",
+    "wp:Walking_displays/p1/s5"
+   ],
+   "why": "the terms of one study; Behaviour has its four tiles"
+  },
+  {
+   "say": "Pairs in the middle of a colony can lay earlier and tend to lay bigger eggs, which hatch more often, than pairs at the edge.",
+   "on": [
+    "wp:Central–periphery_gradient_within_colonies/p1/s1"
+   ],
+   "why": "the page is at its sixty statements; Nesting keeps the book’s nest and eggs"
+  },
+  {
+   "say": "A male chick is less likely to survive than a female chick.",
+   "on": [
+    "wp:Sex_differences/p1/s1"
+   ],
+   "why": "one sentence of a study, and hard to say plainly why"
+  },
+  {
+   "say": "Some females lay eggs in the nest of another black-headed gull.",
+   "on": [
+    "wp:Behaviour/p2/s2",
+    "wp:Conspecific_brood_parasitism/p1/s1"
+   ],
+   "why": "the article defines the habit for birds in general and names it for this gull only in a list"
+  },
+  {
+   "say": "A bird keeps watch in time with the gulls next to it.",
+   "on": [
+    "wp:Synchronisation/p1/s1"
+   ],
+   "why": "one sentence of a study; Behaviour has its four tiles"
+  },
+  {
+   "say": "Some authorities count two subspecies, the eastern one slightly larger and longer in the wing.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "In flight the outer wing shows a white front edge, a good mark to know the bird by.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a field mark for birdwatchers; Size and look has its four tiles"
+  },
+  {
+   "say": "A young bird just out of the nest is mottled with brown spots and has a black band on its tail; it takes two years to mature.",
+   "on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s5"
+   ],
+   "why": "the lead keeps to the hood, and tells of the one-year-old"
+  },
+  {
+   "say": "An 1899 book gives the wing as 12 inches (30.5 cm).",
+   "on": [
+    "wing"
+   ],
+   "why": "the folded wing, easily taken for the wingspan on a ruler"
+  },
+  {
+   "say": "An 1899 book gives the eggs’ measurements as 2·2 by 1·5 in.",
+   "on": [
+    "eggs"
+   ],
+   "why": "in inches, and only as a line of the book’s own words; it adds little for a child"
+  },
+  {
+   "say": "An 1899 book knows a colony on one of the Blasquet Islands, which it calls the most western land in Europe to the south of lat. 57°.",
+   "on": [
+    "ireland"
+   ],
+   "why": "one colony of 1899; Range has its three lines"
+  },
+  {
+   "say": "An 1899 book: some of the largest Scottish colonies are near Wigton and Glasgow, on Loch Lomond, in Perthshire and in Moray.",
+   "on": [
+    "scotland"
+   ],
+   "why": "a list of places of 1899"
+  },
+  {
+   "say": "Wikidata gives an adult male 294 g and an adult female 267 g.",
+   "on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ],
+   "why": "both lie inside the spans of Wikipedia’s that the ruler shows"
+  },
+  {
+   "say": "Great Britain takes in many migrants from colder lands in winter, and about 3 million of the gulls winter there.",
+   "on": [
+    "wp:Distribution/p1/s5"
+   ],
+   "why": "the build has no unit for millions of birds; Range says that many stay in milder north-western Europe"
+  },
+  {
+   "say": "Late in the 20th century about 20 pairs bred in north-eastern Canada.",
+   "on": [
+    "wp:Distribution/p1/s3"
+   ],
+   "why": "Range names Newfoundland already"
+  },
+  {
+   "say": "Stray birds have reached the Carolinas, Mexico, some Caribbean islands, Australia and South Africa.",
+   "on": [
+    "wp:Vagrancy/p1/s1",
+    "wp:Vagrancy/p1/s2",
+    "wp:Vagrancy/p1/s3"
+   ],
+   "why": "stray birds, not part of the range"
+  },
+  {
+   "say": "It tells an eggshell from an egg by the shell’s thin, jagged, white edge, not by weight.",
+   "on": [
+    "wp:Eggshell_removal/p3/s1"
+   ],
+   "why": "the eggshell fact has its two lines"
+  },
+  {
+   "say": "In Britain the eggs can be bought for only 3 or 4 weeks of the year.",
+   "on": [
+    "wp:Uses/p1/s5"
+   ],
+   "why": "a detail of the trade; the fun fact keeps to who may take the eggs"
+  },
+  {
+   "say": "Winter plumage begins in late July and lasts to March or April; rarely the summer plumage shows as early as late January or lasts into August.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the small line in the lead gives the summer months and the book’s December"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 34–39 cm, the 1899 book 16 inches, which is 40.6 cm and lies above Wikipedia’s span. Both stand on the ruler, each named.",
+  "The wingspan: Wikipedia gives 100–110 cm; Wikidata has 0.97 metre (its source is a paper on flight speeds), a little under that span. Wikipedia’s stands on the face, Wikidata’s behind the “i” as another source. The card prints 102.",
+  "The weight: Wikipedia’s spans for males and females stand on a ruler; its span for both sexes together (166–400 g) is the two rows taken together and is not shown a third time. Wikidata’s 294 g (male) and 267 g (female) lie inside the spans and are not shown.",
+  "The clutch: Wikipedia says usually three, the 1899 book normally 3 with 4 sometimes found. Both are shown.",
+  "Time on the eggs: the article gives none. The book’s “fully three weeks” (it names W. Evans for it) stands as the book’s own words.",
+  "The book’s “wing 12 in.” is the folded wing and is not shown; its egg measurements (“2·2 by 1·5 in.”) are in inches, the book does not say which is the length, and they are not shown.",
+  "The winter head: the article’s sentence puts the two dark spots both above the eye and behind it. Whether one spot is above and one behind, or both lie up and back from the eye, the sentence does not settle; the line keeps its wording open.",
+  "The book speaks from Britain. Its “our shores” is kept in quotation marks, and the line calls the book one of British birds, as its title says. The article’s “pelagic” is said as “of the open sea”, and “opportunistic” as “takes what it can find”.",
+  "The map, Scotland: the passage says that “they” are even more plentiful in Scotland; “they” are the gulleries of the passage before it, the gulls’ breeding colonies. The legend says “Breeds” and shows the word “gulleries” as its ground; a second reader passed it.",
+  "The map, Europe: a first form filled the continent of the map’s set for the book’s “the rest of Europe”. A second reader doubted it: the continent holds Iceland, which those words do not cover. So the words stand under “Named in the book, not drawn”, with the Mediterranean and Sardinia (a sea, and a limit), and most of western and southern Europe is left plain though the book calls the bird abundant there; the line under the map says so. The Færoes, where the book knows one nesting place, are not filled either (a land named for one locality); the line under the legend says it.",
+  "The map, Russia: the book names Siberia by itself, so its “Russia” is drawn as Russia in Europe and its “Siberia” as Russia in Asia, each whole. Archangel and Kamchatka are limits inside those fills, and the Bay of Bengal is a limit on the coast of the filled India; none is listed as not drawn. Nor are the places inside Scotland and Ireland that the book names (Wigton, Glasgow, Loch Lomond, Perthshire, Moray, the Borders, the Shetlands, the Blasquet Islands), or St. Kilda, where it knows one stray bird.",
+  "The map, Asia Minor: drawn as Turkey, the land that holds it today.",
+  "The map, India: “Northern India” stands in a list that begins “from Palestine to”. The page reads it as a land of the winter range and fills India whole; Palestine and the Persian Gulf are read as the two ends of a stretch and are not drawn.",
+  "The map, Japan and China: the 1899 book knows the bird there in the cold season only; the article has it breeding as far east as eastern China and Japan. The map keeps the book’s “Winters” (a fill from a sentence may not paint over the whole of a book’s fill), and the first line under the map tells the article’s range.",
+  "The map, places from Wikipedia: England and Wales are filled as “Breeds” for the words “Great Britain” in the sentence that sets Great Britain inside the breeding range (clause “named”); Scotland, the third land of Great Britain, is the book’s. Iceland is filled as “Breeds” for the sentence that names it as the western end of the breeding range (clause “end”; only the sea lies between it and the filled Scotland). Not added: Poland and the Baltic States (to keep the page at sixty statements; the map note says that less of Europe is drawn than the range), Greenland and Newfoundland (small outposts far from the other fills), Ireland as a breeding land (the book’s “Lives” stands there, and a sentence may not paint over the whole of a book’s fill), Germany, Italy, France and the Netherlands (named only for deaths in a disease outbreak), Virginia (the end of a thin winter range, apart from all fills). Southern Asia and northern Africa are no areas of the map’s set.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2023.1. No sentence of the article speaks of a status.",
+  "The numbers: one sentence gives up to 300,000 pairs for Great Britain and 250,000 for Poland; whether its “up to” is meant of Poland too is not clear, and the line keeps the sentence’s order. A ruler of the two is not drawn: the build’s rulers do not take numbers of six figures.",
+  "The eggshells: the first sentences of the article’s section speak of birds in general. The fun fact rests on the sentence that lists the habit among this gull’s own, on the one that says both parents do it, and on the two that give the reason.",
+  "The call is given as the article writes it, “kree-ar”, inside a line of the page’s own.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The second readings: round 601 doubted four items. The line on the look set the book’s pink tinge of the male beside “the same plumage” (now told apart, each with its source); the breeding range said “across northern Asia” where the sentence has “much of” (now “much of” both); the note under the food pictures named the picture that is not yet read (the clause is gone); and the fill of Europe (above).",
+  "Length: 60 statements and about 1,450 words on the face; the map’s legend, with nine places in the sources’ own words, makes Range the longest part. To stay at sixty, the line on winter flocks went to the candidates when the map gained its two places from Wikipedia."
+ ],
+ "status_read": []
+}

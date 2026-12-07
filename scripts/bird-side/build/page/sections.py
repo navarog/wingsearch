@@ -9,6 +9,13 @@ make.py is not changed and still makes the twenty pages of the first layout. Thi
 sections for every bird that has a spec in sections/specs/, with make.py's own pieces: its statements and
 their boxes, its bars and rulers, its pictures, its map block (make.Bird.part_lives, as it is) and its fonts.
 
+A bird needs no page in the first layout and no book. One of the twenty takes its books and the lines of its
+map from its first page's spec (page/specs/); a bird after them has none, and brings one file of each kind
+beside the twenty's lists: its data (data/<scientific name>.json: the proved passages of its book, or the card
+alone), its pinned files (tools/sections-sources/), its links out (sections/links/), its readings
+(sections/readings/, sections/icon-readings/). Without a book the map is filled only for sentences of the
+article that name a land of the map's set; where none does, the Range has lines and no map, and a note says so.
+
 A page in sections rests on four kinds of source, and every line or tile names its own:
 
     a book          an entry of the proved data, as on the first pages (say, quote, word, number)
@@ -67,9 +74,40 @@ import wikipedia_read  # noqa: E402
 
 E = html.escape
 map_rule = make.map_rule
-SOURCES = make.read_json(os.path.join(TOOLS, 'sections-sources.json'))['files']
+
+
+def per_bird(folder):
+    """The files of a folder that holds one file a bird (<scientific name>.json), in the order of their names:
+    [(the scientific name, what the file holds)]. The twenty pages built first stand in lists that are one file for
+    all of them, and those lists are closed; every bird after them brings a file of its own, so that two builders
+    never write the same file and what they made joins by putting the files side by side."""
+    if not os.path.isdir(folder):
+        return []
+    out = []
+    for f in sorted(os.listdir(folder)):
+        if f.endswith('.json'):
+            doc = make.read_json(os.path.join(folder, f))
+            if doc.get('bird') != f[:-5]:
+                raise SystemExit('%s: the file names the bird “%s”, its own name says “%s”' % (os.path.join(folder, f), doc.get('bird'), f[:-5]))
+            out.append((f[:-5], doc))
+    return out
+
+
+# the pinned files besides the books: the twenty's list, and one file a bird after them (tools/sections-sources/<scientific name>.json)
+SOURCES = dict(make.read_json(os.path.join(TOOLS, 'sections-sources.json'))['files'])
+for _name, _doc in per_bird(os.path.join(TOOLS, 'sections-sources')):
+    for _k, _v in _doc['files'].items():
+        if _k in SOURCES:
+            raise SystemExit('tools/sections-sources/%s.json lists %s, which another list holds already' % (_name, _k))
+        SOURCES[_k] = _v
 SOURCES_DIR = os.environ.get('BIRD_SIDE_SOURCES') or os.path.join(WS, 'sources')
+# the links out: the twenty's list, and one file a bird after them (page/sections/links/<scientific name>.json)
 LINKS = make.read_json(os.path.join(HERE, 'sections', 'links.json'))
+LINKS['birds'] = dict(LINKS['birds'])
+for _name, _doc in per_bird(os.path.join(HERE, 'sections', 'links')):
+    if _name in LINKS['birds']:
+        raise SystemExit('page/sections/links/%s.json: the bird stands in page/sections/links.json already' % _name)
+    LINKS['birds'][_name] = {k: _doc[k] for k in ('e', 'a', 'w') if _doc.get(k)}
 READINGS = make.read_json(os.path.join(HERE, 'sections', 'readings.json'))['readings']
 # the readings of the birds that came after the first three: one file per bird (page/sections/readings/<scientific name>.json)
 _per_bird = os.path.join(HERE, 'sections', 'readings')
@@ -90,6 +128,14 @@ MORE_LETTERS = [('sections/fonts/jost-latin-ext-wght-normal.woff2', 'normal'), (
 FONTS_PLACE = '/*the fonts*/'
 # a picture held against its word by a reader who saw the picture first: (icon, word) -> the reading
 ICON_READINGS = {(r['icon'], r['word']): r for r in make.read_json(os.path.join(HERE, 'sections', 'icon-readings.json'))['readings']}
+# and, for a bird after the twenty, the pairs read for its page that the list above does not hold (page/sections/icon-readings/<scientific name>.json).
+# A page takes a reading from the list above or from its own bird's file, never from another bird's: its bytes do not hang on a file of another builder's.
+ICON_READINGS_OF = {}
+for _name, _doc in per_bird(os.path.join(HERE, 'sections', 'icon-readings')):
+    for _r in _doc['readings']:
+        if (_r['icon'], _r['word']) in ICON_READINGS:
+            raise SystemExit('page/sections/icon-readings/%s.json reads %s under “%s” again; page/sections/icon-readings.json holds that pair' % (_name, _r['icon'], _r['word']))
+        ICON_READINGS_OF.setdefault(_name, {})[(_r['icon'], _r['word'])] = _r
 
 # The parts, in the one order every page keeps, each with its usual title and the sign beside its heading: an
 # icon the build already holds (page/icons.json), or none. No heading has a sign today: of the nine signs tried
@@ -129,14 +175,27 @@ STATUS_READ_NOTE = 'The status is read from Wikidata alone; this site has not re
 # Both end with the sentence on a book's own words: a page quotes an old book in quotation marks here and there (“three in
 # number”, a caption, a place on the map), and those words are the book's, not this site's wording.
 BOOKS_OWN_WORDS = 'Words in quotation marks are an old book’s own, unless the page marks them as Wikipedia’s; the books are in the public domain.'
+# Wikipedia's quoted words stand in four places: behind an “i” (how a figure is written), in the map's legend, under a food picture,
+# and as a figure that the article writes in words (note 19 of the second reading of the seventeen).
 LICENCE_NOTE = {
     True: ('Words in a box marked “Wikipedia · CC BY-SA 4.0” are Wikipedia’s own and stay under that licence; so do the few words of '
-           'Wikipedia’s quoted behind an “i”, in the map’s legend or under a food picture. ' + BOOKS_OWN_WORDS + ' Every other line is '
+           'Wikipedia’s quoted behind an “i”, in the map’s legend, under a food picture or as a figure. ' + BOOKS_OWN_WORDS + ' Every other line is '
            'this site’s own wording of a fact. Wikipedia’s sentences are not copied here: an “i” names the place in the article and links to it.'),
-    False: (BOOKS_OWN_WORDS + ' Every other line of this page is this site’s own wording of a fact. Wikipedia’s sentences are not copied here: '
-            'an “i” names the place in the article and links to it. The few words of Wikipedia’s quoted behind an “i”, in the map’s legend '
-            'or under a food picture are Wikipedia’s own, under CC BY-SA 4.0.'),
+    False: (BOOKS_OWN_WORDS + ' The few words of Wikipedia’s quoted behind an “i”, in the map’s legend, under a food picture or as a figure '
+            'are Wikipedia’s own, under CC BY-SA 4.0. Every other line of this page is this site’s own wording of a fact. '
+            'Wikipedia’s sentences are not copied here: an “i” names the place in the article and links to it.'),
 }
+# the same line on a page that rests on no book (B1): it says nothing of a book's words
+LICENCE_NOTE_NO_BOOK = {
+    True: ('Words in a box marked “Wikipedia · CC BY-SA 4.0” are Wikipedia’s own and stay under that licence; so do the few words of '
+           'Wikipedia’s quoted behind an “i”, in the map’s legend, under a food picture or as a figure. Every other line is '
+           'this site’s own wording of a fact. Wikipedia’s sentences are not copied here: an “i” names the place in the article and links to it.'),
+    False: ('The few words of Wikipedia’s quoted behind an “i”, in the map’s legend, under a food picture or as a figure '
+            'are Wikipedia’s own, under CC BY-SA 4.0. Every other line of this page is this site’s own wording of a fact. '
+            'Wikipedia’s sentences are not copied here: an “i” names the place in the article and links to it.'),
+}
+# what the data file says of a passage of a book that a second reader has compared with the cut-out of its page's picture (tools/build_data.py)
+READ_TWICE = 'read against the picture a second time'
 # under the place of a sentence, in every box that rests on Wikipedia
 WP_NOT_COPIED = 'The sentence is not copied here. Wikipedia’s text is under CC BY-SA 4.0.'
 MOST_WORDS_OF_A_FIGURE = 8                       # how a figure is written in its sentence: the number, its unit, its hedge, and no more
@@ -144,6 +203,7 @@ SITE_LINE = 'Bars and rulers are drawn by code from the numbers above.'
 # The Cornell Lab's sites, and the printed forerunner of one of them: linked, never copied. A statement of Wikidata's that names one of
 # them as its own source is not shown (RULES-SECTIONS.md, DECISION S6).
 LINK_ONLY = ('Birds of the World', 'All About Birds', 'eBird', 'Cornell Lab', 'Macaulay Library')
+WD_FILES = ('P181', 'P18', 'P51', 'P10')      # statements whose value is a file: a range map, a picture, a recording, a film. A page shows none.
 # “fainter”, not “pale”: in the dark theme the end of a bar that shows the larger figure is the dimmer one, and “fainter” is true of both themes
 RULER_TWO_ENDS = 'Where a source gives two figures, the fainter end of a bar or a line shows the larger.'
 STATUS_WHEN = {'edition': 'From the Red List’s edition of %d.', 'published': 'From a source published in %d.', 'retrieved': 'As Wikidata looked it up in %d.'}
@@ -153,10 +213,84 @@ STATUS_FROM = 'Read from Wikidata alone, not from the Red List itself.'
 MOST_WORDS_OF_A_PLACE = 6     # of Wikipedia's words for one land of the map: its name as the sentence writes it
 MOST_WORDS_OF_PLACES = 20     # and for a row of lands that one sentence names one after the other
 MAP_KIND_NOT_HERE = 'not-here'
+# Which lands a sentence fills (DECISION 3 of the seventeen pages, rule (a), in force since 6 Dec 2026; RULES-SECTIONS.md, section 10):
+# a land that the sentence names as a place of the bird is filled whole, also where the sentence means a part of it; a land named as an
+# end of a range is filled only where it joins the map's other fills; a land named for a cut-off population, or with a hedge, is not
+# filled. Where the words before the land's name can tell that it is a part, an end or hedged, the generator refuses the fill unless the
+# spec says by which clause it is filled ("rule"), and the place's second reader is then told the clause.
+MAP_RULES = {
+    'named': 'the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it',
+    'part': 'the sentence names a part of the land; a part fills the land whole, as a book’s part does',
+    'end': 'the sentence names the land as an end of the bird’s range, and on the map it joins the other fills',
+}
+MAP_PART_WORDS = re.compile(r'(?:\b(?:north|south|east|west|centr|interior|coast|inland)\w*(?:[- ](?:north|south|east|west|centr)\w*)?|\bparts?|\bmuch|\bmost|\bhalf|\bportions?'
+                            r'|\bcorner|\btip|\bedges?|\bextreme|\bfar|\bupper|\blower|\bregions?|\bareas?)(?:\s+(?:and|or|to)\s+[\w-]+)?(?:\s+of)?(?:\s+the)?\s*$', re.I)
+MAP_END_WORDS = re.compile(r'\b(?:north|south|east|west)(?:ward)?s?\s+(?:to|as far as|through)\b|\bas far(?:\s+\w+)?\s+as\b|\bfrom\b|\bdown to\b|\bup to\b', re.I)
+MAP_HEDGE_WORDS = re.compile(r'\b(?:isolated|disjunct|separated?|cut[- ]off|relict|vagrants?|accidental|reported|possibl[ey]|perhaps|probabl[ey]|may|might|occasional(?:ly)?'
+                             r'|rare(?:ly)?|sometimes|casual(?:ly)?|strays?|stragglers?|formerly|once|extinct|extirpated|introduced)\b', re.I)
+
+
+def map_rule_words(text, name):
+    """What the words of a sentence around a land's name tell of how it is named: a set of 'part', 'end', 'hedge' (empty where
+    the words tell nothing), and the few words judged by."""
+    at = text.find(name)
+    first = re.search(r'[A-Z]', name)                # the shown words may begin before the name itself (“parts of Colombia”, “the Philippines”)
+    at += first.start() if first and at > 0 else 0
+    before = text[:at]
+    window = ' '.join(before.split()[-5:])
+    wide = ' '.join(before.split()[-12:]) + ' ' + ' '.join(text[at + len(name):].split()[:4])
+    out = set()
+    if MAP_PART_WORDS.search(before.rstrip()):
+        out.add('part')
+    if MAP_END_WORDS.search(window) or (re.search(r'\bto\b', window, re.I) and re.search(r'\bfrom\b', before, re.I)):
+        out.add('end')
+    if MAP_HEDGE_WORDS.search(wide):
+        out.add('hedge')
+    return out, window
+
+
+# What the reader of a place that a book fills is told of the rule (the first layout's rule of names, map/RULE.md), for a bird after
+# the twenty; and what of a place that a ruling fills (map/ruled-words.json).
+MAP_BOOK_RULE = ('The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or '
+                 'shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, '
+                 'a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.')
+MAP_BOOK_RULING = 'This place is filled by a ruling and not by a name: %s Judge by the ruling.'
+_ruled = os.path.join(map_rule.map_dir(), 'ruled-words.json')
+MAP_RULED = make.read_json(_ruled)['words'] if os.path.exists(_ruled) else {}
 MAP_NOT_HERE = 'Not here'
 MAP_WIKIPEDIAS = 'Wikipedia'
 MAP_WIKIPEDIA_NOTE = ('A place marked “Wikipedia” in the list beside the map is filled, or left unfilled, for a sentence of Wikipedia’s that names it; '
                       'every other place is filled for an old book’s words. Not here: the sentence says the bird is missing from that land, and the map leaves it plain.')
+# B1 (ruled 6 Dec 2026): a bird without a book, or whose book names no land the map has: its map is filled only for sentences of
+# Wikipedia's that name a land of the map's set, each marked as Wikipedia's. The fixed words of the map then speak of the sentence
+# where make.py's speak of the book (the key is make.py's text, the value what such a page shows in its place).
+MAP_LIVES_WORDS = ('Lives: the book says it is found there. Breeds: it nests and raises its young there. '
+                   'Winters: it spends the winter there. All year: it stays there the whole year.')
+MAP_WITHOUT_A_BOOK = {
+    make.MAP_DRAWS_NO_BORDERS: 'This map draws no borders. A filled area shows where a sentence of Wikipedia’s places the bird, not whose land it is.',
+    MAP_LIVES_WORDS: ('Lives: the sentence says it is found there. Breeds: it nests and raises its young there. '
+                      'Winters: it spends the winter there. All year: it stays there the whole year.'),
+    make.HOW_THE_MAP_IS_MADE: (
+        'One map of the world serves every bird. On this page a place is drawn when a sentence of Wikipedia’s says the bird is there and names an '
+        'area of a fixed set. The whole area is then filled, also where the sentence means a part of it; the legend keeps the sentence’s own words '
+        'for the place. A direction, a river, a range of mountains, or a place whose name is no area’s name is not drawn, even where it lies inside '
+        'an area. The picture is cut to a frame of a fixed list: the one made for what is filled, or else the smallest that holds it. Two birds '
+        'found in the same stretch of the world get the same frame.'),
+    MAP_WIKIPEDIA_NOTE: ('Every place in the list beside the map is filled for a sentence of Wikipedia’s that names it, and is marked “Wikipedia”; '
+                         'no place is filled for an old book’s words.'),
+}
+MAP_LINE_WIKIPEDIA_ALONE = 'Map: shapes from Natural Earth, public domain; drawn by this site from Wikipedia’s words, as the legend says.'
+# B5 (ruled 6 Dec 2026): a bird whose item has no status with a reference. The Conservation part says so, as a thing looked for and
+# not found; the generator reads it in the pinned item itself, and the page then states no status at all.
+NO_STATUS = 'Wikidata gives no status with a reference.'
+NO_STATUS_FROM = 'Looked for on Wikidata alone; this site has not read the Red List itself.'
+NO_STATUS_LOOKED = {'none': 'Wikidata, item %s, as it stood on %s: it has no statement “IUCN conservation status”.',
+                    'bare': 'Wikidata, item %s, as it stood on %s: its statement “IUCN conservation status” names no source.'}
+# what a second reader is asked of a sentence that speaks of a status, on a page that shows none
+STATUS_NONE_SHOWN = ('Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the '
+                     'ground speaks of a status or a listing; the page does not state one from it.')
+# B1: a page with fewer statements than the thinnest of the twenty keeps without its book is no page: the bird is set aside and listed.
+FEWEST_STATEMENTS = 26
 # S3 (ruled 5 Dec 2026): Wikidata's status with its year, always; when a sentence of the pinned article states another status or a
 # newer year, both are shown, each with its source. The words a sentence that speaks of a status is known by (the writer of a page
 # must show such a sentence beside Wikidata's status, or say in the spec why not: "status_read").
@@ -181,8 +315,33 @@ STATUS_ALSO = 'Wikipedia’s article:'
 # "not found". Every such note is read by a second reader against that whole text too (grounds_of).
 NOT_FOUND = 'Looked for, and not found:'
 NOT_SHOWN = 'Not shown:'
+READ_NOT_FOUND = 'Read for it, and not found'        # the small title of such a note's box (make.py's), and what stands in its place
+READ_NOT_SHOWN = 'Read for it, and not shown'        # where the article has the thing
 NOT_FOUND_WORDS = {'weight': r'\bweigh(?:s|t|ts|ed|ing)?\b|\bmass\b|\bgrams?\b|\bounces?\b|\d\s?(?:g|kg|oz|lb)\b',
-                   'wingspan': r'\bwing[\s-]?span\b|\bwing[\s-]?spread\b'}
+                   'wingspan': r'\bwing[\s-]?span\b|\bwing[\s-]?spread\b',
+                   # how many eggs: the word “clutch”, or a number that stands before “egg” or “eggs” (“two white eggs”, “2–4 eggs”, “a single egg”)
+                   'clutch': r'\bclutch(?:es)?\b|\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|single)\b(?:\s*(?:[–-]|to|or|and)\s*\w+)?(?:\s+[a-z-]+){0,3}\s+eggs?\b'}
+# The kind of a note is one of those above (the generator searches the whole article by its words), “map” (below), or one of the kinds
+# that are the reader's alone: a thing no list of words finds or rules out. Those stand in one file, each with its reason, and a note of
+# any other kind is refused (note 16 of the second reading of the seventeen: before, a kind was a free word, and a weight named
+# “the weight” was held by nothing but its reader).
+READER_ONLY_KINDS = make.read_json(os.path.join(HERE, 'sections', 'reader-only-kinds.json'))['kinds']
+# B1: “no land for the map”. The kind “map” is held against the names of the areas of the map's set, as they are written (map_words):
+# where the article has one, the note says where it stands and why the map does not show it, and a second reader holds that.
+NOT_FOUND_MAP = 'map'
+
+
+def map_names():
+    """The names of the areas of the map's set (the world as a whole aside), in the order of the alphabet."""
+    return sorted({a['name'] for a in map_rule.areas().values() if a['level'] != 'world'})
+
+
+def map_words():
+    """The names of the areas of the map's set as one pattern, the longest first; a name is a name only with its capitals."""
+    names = sorted(map_names(), key=lambda n: (-len(n), n))
+    return r'(?<![\w-])(?:%s)(?![\w-])' % '|'.join(re.escape(n) for n in names)
+
+
 REST_KIND = {'list': 'a list', 'table': 'a table', 'box': 'the box of the species', 'caption': 'a caption'}
 # The credit of the map in the sources: the first layout's line, or this one where a sentence of Wikipedia's fills or clears a land
 MAP_LINE_WITH_WIKIPEDIA = 'Map: shapes from Natural Earth, public domain; drawn by this site from the books’ words and, where the legend says so, from Wikipedia’s.'
@@ -200,6 +359,7 @@ NUMBER_WORDS = {'a single': 1, 'single': 1, 'one': 1, 'two': 2, 'three': 3, 'fou
 UNIT_WORDS = {'cm': ['cm', 'centimetres', 'centimetre', 'centimeters', 'centimeter'], 'g': ['g', 'grams', 'gram'], 'kg': ['kg', 'kilograms', 'kilogram'],
               'km/h': ['km/h'], 'days': ['days', 'day'], '°': ['degrees'],
               'eggs': ['eggs', 'egg'], 'egg': ['egg', 'eggs'], 'birds': ['individuals', 'birds'], '%': ['%', 'percent'],
+              'clutches': ['clutches', 'clutch'],
               'm': ['m', 'metre', 'metres', 'meter', 'meters'], 'years': ['years', 'year'],
               'mm': ['mm', 'millimetres', 'millimeters'], 'km': ['km', 'kilometres', 'kilometers'], 'pairs': ['pairs', 'pair'], 'weeks': ['weeks', 'week'],
               'months': ['months', 'month'], 'hours': ['hours', 'hour'], 'broods': ['broods', 'brood'], 'ha': ['ha', 'hectares', 'hectare'],
@@ -207,6 +367,27 @@ UNIT_WORDS = {'cm': ['cm', 'centimetres', 'centimetre', 'centimeters', 'centimet
               'acorns': ['acorns'], 'holes': ['holes'], 'trees': ['trees', 'tree'], 'types': ['types', 'type'], 'nests': ['nests', 'nest'],
               'males': ['males'], 'females': ['females'], 'kHz': ['kHz'], 'songs': ['songs', 'song'], 'notes': ['notes', 'note']}
 WD_UNITS = {'metre': 'm', 'centimetre': 'cm', 'gram': 'g', 'kilogram': 'kg', 'day': 'days'}
+
+
+def plural(word):
+    """The plain English plural of a bird's kind: eagle, eagles; finch, finches; canary, canaries. (No irregular one: “geese” is not found.)"""
+    if re.search(r'(s|x|z|ch|sh)$', word):
+        return word + 'es'
+    if re.search(r'[^aeiou]y$', word):
+        return word[:-1] + 'ies'
+    return word + 's'
+
+
+def unit_words(unit, bird=None):
+    """The words by which a sentence may name a figure's unit (UNIT_WORDS). Birds are counted by their own kind's name too
+    (“as many as 700 eagles”): the last word of the bird's English name on the card and of the title of its article, in the plural."""
+    words = list(UNIT_WORDS.get(unit, []))
+    if unit == 'birds' and bird is not None:
+        for name in (bird.spec.get('name', ''), bird.wp.get('title', '')):
+            last = re.findall(r'[A-Za-z]+', name)[-1:]
+            if last and plural(last[0].lower()) not in words:
+                words.append(plural(last[0].lower()))
+    return words
 
 
 def span_set(spans):
@@ -277,6 +458,16 @@ def label_measure(text, sentences):
     return m
 
 
+def slug_of(common):
+    """The name of a page's file, made of the bird's name on its card: “Lewin's Honeyeater” -> “lewins-honeyeater”."""
+    return re.sub(r'[^a-z0-9]+', '-', re.sub(r'[’\']', '', common.lower())).strip('-')
+
+
+def has_map(p):
+    """Does the Range of a spec have a map: a place filled for a book's words, or for a sentence of Wikipedia's?"""
+    return bool(p.get('map') or p.get('map_wikipedia'))
+
+
 def reading_key(line, grounds):
     """What a second reader was given for a plain sentence: the line and the words it rests on, as one string."""
     return line + ' ⟵ ' + ' ¦ '.join(grounds)
@@ -284,11 +475,28 @@ def reading_key(line, grounds):
 
 class SBird(make.Bird):
     def __init__(self, name):
-        super().__init__(name)                       # the data, and the spec of the first layout (its sheet, its works)
-        first = self.spec
+        # One of the twenty has a page in the first layout and takes its books and the lines of its map from that page's
+        # spec. A bird after them has no such page: what make.Bird sets from it is set here from the bird's own files.
+        self.first = os.path.isfile(os.path.join(HERE, 'specs', name + '.json'))
+        if self.first:
+            super().__init__(name)                   # the data, and the spec of the first layout (its sheet, its works)
+            first = self.spec
+        else:
+            first = self.without_first_layout(name)
         self.first_lives = first.get('lives')        # the first layout's map and the line under its legend
         self.spec = make.read_json(os.path.join(SPECS, name + '.json'))
+        for n in self.spec.get('not_found', []):
+            lacks = [k for k in ('id', 'what', 'none', 'looked') if not (isinstance(n, dict) and n.get(k))]
+            if lacks:
+                raise SystemExit('%s: a note of not_found lacks %s%s. A note is {"id", "what", "none", "looked"}; "what" is the kind of thing looked for: %s'
+                                 % (name, ' and '.join('“%s”' % k for k in lacks), (' (%s)' % n['id']) if isinstance(n, dict) and n.get('id') else '',
+                                    ', '.join(sorted(NOT_FOUND_WORDS) + [NOT_FOUND_MAP] + sorted(READER_ONLY_KINDS))))
+        if not self.first:
+            self.held_to_its_card()
         self.slug = self.spec['slug']
+        self.relabel = {}            # a fixed text of make.py's -> the text this page shows in its place (the map of a page without a book's fill)
+        self.bm = self.frame = None  # the map's list and its frame; none where the Range has no map
+        self.map_books = True        # the map has a fill that rests on a book
         self.spec.setdefault('works', first['works'])
         if first.get('cite_every_page'):
             self.spec.setdefault('cite_every_page', True)
@@ -312,11 +520,59 @@ class SBird(make.Bird):
         self.more_letters = False    # whether the page has a letter the first layout's fonts do not hold (“ā”)
         self.part = ''
         self.icons_wanted = []       # pictures no reader has held against their word yet (only with SECTIONS_ICONS_UNREAD)
+        self.picture_unread = []     # the lines about the page's picture that no reader of pictures has agreed with (only with SECTIONS_ICONS_UNREAD)
         self.map_wiki = []           # the fills and the missing lands that rest on a sentence of Wikipedia's (S1)
         self.status_reads = []       # the sentences that speak of a status and are not shown beside Wikidata's, as a second reader is asked of each (S3)
         self.map_reads = []          # each of them as a second reader is given it: the land, what the map does with it, the words, the sentence
         self.in_legend = False       # the statement being written stands in the map's legend
         self.measured = []           # every title, name and note with its measure against Wikipedia's sentences (note 17 of the second reading)
+
+    def without_first_layout(self, name):
+        """What make.Bird.__init__ sets, for a bird that has no page in the first layout (the test holds the two side by
+        side). The data file is the bird's own: the proved passages of its book (tools/build_data.py), or the card alone
+        where no book is held (tools/batch_card.py). Its books are those its statements rest on, and every citation names
+        the page the shown words stand on."""
+        path = os.path.join(WS, 'data', name + '.json')
+        if not os.path.isfile(path):
+            raise SystemExit('%s: no data file (data/%s.json): tools/build_data.py writes it for a bird with a book, tools/batch_card.py for a bird without one' % (name, name))
+        self.name = name
+        self.data = make.read_json(path)
+        self.spec = {}
+        self.items = {i['id']: i for i in self.data['items']}
+        self.headings = {h['id']: h for h in self.data['headings']}
+        self.facts = []
+        self.ids = set()
+        self.pops = []
+        self.labels = set()
+        self.section = ''
+        self.blocks = []
+        self.sentences = []
+        self.texts = []
+        self.sheet = None
+        self.extra = False
+        self.lines = False
+        self.wd_read = make.wikidata_of(name)
+        self.fitted = None
+        self.fits = False
+        return {'works': [], 'cite_every_page': True}
+
+    def held_to_its_card(self):
+        """A bird after the twenty: the names its spec gives are the card's, and its slug is made of the card's name."""
+        sp, d = self.spec, self.data
+        if sp.get('bird') != self.name or d.get('scientific') != self.name:
+            raise SystemExit('%s: the spec names the bird “%s”, the data “%s”' % (self.name, sp.get('bird'), d.get('scientific')))
+        if (sp.get('name') or '').lower() != d['common'].lower():      # the card's name, a capital after a hyphen aside (“Red-winged”, “Red-Winged”)
+            raise SystemExit('%s: the spec calls the bird “%s”, its card “%s”' % (self.name, sp.get('name'), d.get('common')))
+        if sp.get('slug') != slug_of(d['common']):
+            raise SystemExit('%s: the slug is “%s”; made of the card’s name it is “%s”' % (self.name, sp.get('slug'), slug_of(d['common'])))
+        if 'works' in sp or 'cite_every_page' in sp:
+            raise SystemExit('%s: the spec names no books (works, cite_every_page): the books of a page are those its statements rest on' % self.name)
+
+    def L(self, text, tag='span', cls=''):
+        return super().L(self.relabel.get(text, text), tag, cls)
+
+    def T(self, mark, key, text, made_from, tag='span', cls='', inner=None, more=''):
+        return super().T(mark, key, self.relabel.get(text, text), made_from, tag, cls, inner, more)
 
     # ---- the fonts ----
     def letters(self, text):
@@ -371,7 +627,13 @@ class SBird(make.Bird):
             if ref[5:] not in self.data['card']:
                 raise SystemExit('%s: the card data has no “%s”' % (self.name, ref[5:]))
             return {'ref': ref, 'kind': 'card', 'key': ref[5:], 'value': self.data['card'][ref[5:]]}
-        return super().entry(ref)
+        try:
+            return super().entry(ref)
+        except KeyError:
+            if not self.data['items'] and not self.data['headings']:
+                raise SystemExit('%s: “%s” names a passage of a book, and this bird has no book (its data file holds the card alone): a line of its '
+                                 'page rests on a sentence of the article (wp:…), a statement of the item (wd:…) or the card' % (self.name, ref))
+            raise SystemExit('%s: “%s” is no passage of its book: the packet lists the passages by their ids (data/%s.json)' % (self.name, ref, self.name))
 
     def ground(self, ref):
         """The words a reference stands for, as a second reader is given them."""
@@ -395,6 +657,8 @@ class SBird(make.Bird):
         return 'Wikidata’s item of the bird (%s) says: %s: %s%s.' % (self.wdr['item'], st['property'], st['value'], marks)
 
     def wd_ref_line(self, st):
+        if st.get('imported_only'):
+            return 'Wikidata names no source of its own for it, only the Wikimedia project the value was imported from.'
         if not st['referenced']:
             return 'Wikidata names no source for it.'
         return 'Wikidata names its source: %s.' % wikidata_entity.reference_words(st)
@@ -454,7 +718,10 @@ class SBird(make.Bird):
             elif new == 'wd':
                 st = wikidata_entity.statement(self.wdr, s['wd'])
                 if not st['referenced']:
-                    raise SystemExit('%s: %s rests on a statement of Wikidata’s that names no source (%s); a page may not show it' % (self.name, fid, s['wd']))
+                    raise SystemExit('%s: %s rests on a statement of Wikidata’s that names no source%s (%s); a page may not show it'
+                                     % (self.name, fid, ' of its own, only the Wikimedia project it was imported from' if st.get('imported_only') else '', s['wd']))
+                if st['property_id'] in WD_FILES:
+                    raise SystemExit('%s: %s: the value of %s is a file of someone else’s (a picture, a map); a page shows none and reads nothing from one' % (self.name, fid, s['wd']))
                 if not st['labelled']:
                     raise SystemExit('%s: %s: the item page has no words for the value of %s; a page may not show it' % (self.name, fid, s['wd']))
                 cited = wikidata_entity.reference_words(st)
@@ -483,7 +750,8 @@ class SBird(make.Bird):
                 fact.update(shown=shown, refs=[ref])
                 inner = E(shown)
                 if new == 'wpq':
-                    before, after = '“' + ('… ' if i > 0 else ''), (' …' if j < len(text) else '') + '”'
+                    # “…” after the block only where words of the sentence follow it: its last full stop is no word (note 17)
+                    before, after = '“' + ('… ' if i > 0 else ''), (' …' if re.search(r'\w', text[j:]) else '') + '”'
                     cls += ' q'
                 elif marks:                        # a word or two of Wikipedia's in a line of the page's own (the map's legend): in quotation marks, as a book's
                     before, after = '“', '”'
@@ -525,7 +793,7 @@ class SBird(make.Bird):
             raise SystemExit('%s: “%s” does not stand in its sentence (%s, which begins “%s”)' % (who, few(f['stands'], MOST_WORDS_OF_A_FIGURE), f['refs'][0], few(text)))
         if numbers_in(f['stands']) != figures_of(f['fig']):
             raise SystemExit('%s: the numbers of “%s” are %s, the figure’s %s' % (who, few(f['stands'], MOST_WORDS_OF_A_FIGURE), numbers_in(f['stands']), figures_of(f['fig'])))
-        if not any(re.search(r'(?<![A-Za-z])%s(?![A-Za-z])' % re.escape(u), f['stands']) for u in UNIT_WORDS.get(f['unit'], [])):
+        if not any(re.search(r'(?<![A-Za-z])%s(?![A-Za-z])' % re.escape(u), f['stands']) for u in unit_words(f['unit'], self)):
             raise SystemExit('%s: “%s” does not name the unit %s (UNIT_WORDS)' % (who, few(f['stands'], MOST_WORDS_OF_A_FIGURE), f['unit']))
         hedges = [k for k, ws in HEDGES.items() if any(re.search(r'\b%s\b' % re.escape(w), f['stands'], re.I) for w in ws)]
         if f['q'] and f['q'] not in hedges:
@@ -539,12 +807,17 @@ class SBird(make.Bird):
             raise SystemExit('%s: the sentence says “%s” before the figure, the page does not (take the hedge into “as” and set q)' % (who, ', '.join(lost)))
 
     def info(self, fact):
-        out = super().info(fact)
-        if fact['kind'] == 'none' and getattr(self, '_stands', False):     # the box of a thing the article has and the page does not show
-            was = self.L('Read for it, and not found', 'p', 'kicker')
-            if was not in self.pops[-1]:
+        if fact['kind'] == 'none' and getattr(self, '_stands', False):     # the box of a thing the article has and the page does not show:
+            was = dict(self.relabel)                                       # its small title is written as “not shown” in the first place, so that the
+            self.relabel[READ_NOT_FOUND] = READ_NOT_SHOWN                  # page's list of labels holds only what the page shows (note 14)
+            try:
+                out = super().info(fact)
+            finally:
+                self.relabel = was
+            if E(READ_NOT_SHOWN) not in self.pops[-1]:
                 raise SystemExit('%s: make.py’s box of a “not found” note is not built as this file expects' % self.name)
-            self.pops[-1] = self.pops[-1].replace(was, self.L('Read for it, and not shown', 'p', 'kicker'))
+        else:
+            out = super().info(fact)
         extra = []
         if fact['kind'] == 'fig':
             if len(overlap.words(fact['stands'])) > MOST_WORDS_OF_A_FIGURE:
@@ -595,7 +868,7 @@ class SBird(make.Bird):
     def picture_read(self, icon, word):
         """The reading of a picture against its word. A page shows a picture only where a reader, shown the picture before
         the word, said that it fits or that it is a fair stand-in."""
-        r = ICON_READINGS.get((icon, word))
+        r = ICON_READINGS.get((icon, word)) or ICON_READINGS_OF.get(self.name, {}).get((icon, word))
         if not r and os.environ.get('SECTIONS_ICONS_UNREAD'):      # a page under way: the pair is noted for the reader of pictures, and the page is no page to hand over
             self.icons_wanted.append({'icon': icon, 'word': word})
             return {'verdict': 'unread', 'seen_before_the_word': '', 'note': ''}
@@ -675,6 +948,8 @@ class SBird(make.Bird):
             return '<div class="sx-tile"><blockquote class="sx-wp" data-cc="CC BY-SA 4.0">%s<p>%s</p>%s</blockquote></div>' % (lead_in, block, mark)
         if 'status' in t:
             return self.status(t)
+        if 'no_status' in t:
+            return self.no_status(t)
         if 'card' in t:
             out = '<p class="sx-card">%s <b>%s</b></p>' % (self.L(t['label']), self.S(t['card'], cls=''))
             self.says('the words before what the game card prints', t['label'], [t['card']['id']])
@@ -740,6 +1015,27 @@ class SBird(make.Bird):
         return ('<div class="r-row r-axis" aria-hidden="true"><span class="r-name"></span><span class="r-track">%s</span>'
                 '<span class="r-val" data-label>%s</span></div>' % (ticks, E(self._label(unit))))
 
+    def wd_status(self):
+        """The item's statement of a status that a page may show: the one of the best rank, when it has a reference. Else None,
+        and which of the two it is: 'none' (no statement) or 'bare' (it names no source)."""
+        sts = self.wdr['statements'].get('P141', [])
+        if not sts:
+            return None, 'none'
+        st = wikidata_entity.statement(self.wdr, 'P141')
+        return (st, '') if st['referenced'] else (None, 'bare')
+
+    def no_status(self, t):
+        """B5: the Conservation part of a bird whose item has no status with a reference. A thing looked for and not found:
+        the tile says so in fixed words, and its box says what was read. Read in the pinned item here, not typed."""
+        st, how = self.wd_status()
+        if st is not None:
+            raise SystemExit('%s: the page says Wikidata gives no status with a reference, and the pinned item has one (“%s”): show it (a status tile)' % (self.name, st['value']))
+        note = self.S({'id': t['no_status']['id'], 'none': NO_STATUS, 'looked': NO_STATUS_LOOKED[how] % (self.wdr['item'], self.wd_day())})
+        self.facts[-1].update(what='status', stands=False, in_the_item=True)
+        self.status_none = True
+        return ('<div class="sx-tile sx-status" data-status="none">%s<p class="sx-means">%s</p><p class="whose">%s <a href="%s" data-label>%s</a></p></div>' % (
+            self.L('Red List status', 'p', 'kicker'), note, self.L(NO_STATUS_FROM), E(self.wdr['permalink']), E(self._label('See the item on Wikidata'))))
+
     def status(self, t):
         s = t['status']
         st = wikidata_entity.statement(self.wdr, s['wd'])
@@ -784,14 +1080,24 @@ class SBird(make.Bird):
         is asked whether the sentence states no other Red List status and no newer year (self.status_reads)."""
         shown = {r for f in self.facts if f.get('status_also') for r in f['refs']}
         given = {x['on']: x.get('why', '') for x in self.spec.get('status_read', [])}
-        st = wikidata_entity.statement(self.wdr, 'P141')
-        year, how = wikidata_entity.reference_year(st)
+        if getattr(self, 'status_none', False):
+            # B5: the page shows no status. No line of its own may then state one (the status is Wikidata's alone), and every
+            # sentence of the article that speaks of one is named in the spec and given to a second reader.
+            for f in self.facts:
+                if f['kind'] == 'say' and STATUS_SENTENCE.search(f['shown']):
+                    raise SystemExit('%s: %s speaks of a status (“%s …”), and Wikidata gives this bird none with a reference: a page states no status but Wikidata’s'
+                                     % (self.name, f['id'], few(f['shown'])))
+            st = None
+        else:
+            st = wikidata_entity.statement(self.wdr, 'P141')
+            year, how = wikidata_entity.reference_year(st)
         self.status_reads = []
         for ref in given:
             if ref[3:] not in self.wp_sentences:
                 raise SystemExit('%s: status_read names %s, which is no sentence of the pinned revision' % (self.name, ref))
             if ref not in shown:
-                self.status_reads.append({'on': ref, 'text': STATUS_NOT_SHOWN % (st['value'], (lambda w: w[0].lower() + w[1:].rstrip('.'))(STATUS_WHEN[how] % year))})
+                self.status_reads.append({'on': ref, 'text': STATUS_NONE_SHOWN if st is None else
+                                          STATUS_NOT_SHOWN % (st['value'], (lambda w: w[0].lower() + w[1:].rstrip('.'))(STATUS_WHEN[how] % year))})
         for ref in self.status_sentences():
             if ref not in shown and not given.get(ref):
                 raise SystemExit('%s: the article’s sentence %s speaks of a status (“%s …”); show what it says beside Wikidata’s status (the status tile’s “also”, when it '
@@ -819,12 +1125,36 @@ class SBird(make.Bird):
         if key == 'lead':
             body = [self.L(p.get('kicker', 'What it is known for'), 'p', 'kicker'), self.L(title, 'h2')] + [self.tile(t) for t in p['tiles']]
             if self.spec.get('hero'):
+                h = self.spec['hero']
+                # every line that describes or credits the picture was held against the picture by a reader who saw it (the twenty's in
+                # the first layout; a later bird's by workshop/picture.py). Words that no reader has agreed with as they stand are not shown.
+                if not self.first:
+                    # B4: a bird after the twenty shows a figure only from its own book, cut from a leaf of its own account
+                    leaves = {(e.get('volume'), p.get('leaf')) for e in self.data['headings'] + self.data['items'] for p in e.get('parts', [])}
+                    fig = make.FIGURES.get(h['figure'])
+                    if not leaves:
+                        raise SystemExit('%s: the spec sets a picture (hero) over a page that rests on no book: a page shows a figure only from the bird’s own book' % self.name)
+                    if fig is None or (fig.get('volume'), fig.get('leaf')) not in leaves:
+                        raise SystemExit('%s: the figure %s does not stand on a leaf of this bird’s own account: a page shows a figure only from the bird’s own book '
+                                         '(workshop/picture.py look names the places)' % (self.name, h['figure']))
+                unread = [k for k in ('alt', 'credit', 'note') if h.get(k) and not make.picture_agrees(h['figure'], h[k])]
+                if unread and not os.environ.get('SECTIONS_ICONS_UNREAD'):
+                    raise SystemExit('%s: the picture’s %s: no reader of pictures has agreed with the words as they stand (workshop/picture.py hand, merge)'
+                                     % (self.name, ' and '.join({'alt': 'description', 'credit': 'credit', 'note': 'note'}[k] for k in unread)))
+                self.picture_unread = unread
                 out.append('<div class="sx-leadrow"><div class="sx-leadtext">%s</div>%s</div>' % (''.join(body), self.figure(self.spec['hero'], 'hero')))
             else:
                 out.append('<div class="sx-leadtext">%s</div>' % ''.join(body))
         elif key == 'range':
             out.append(self.heading(key, title))
-            out.append(self.map_block(p))
+            if has_map(p):
+                out.append(self.map_block(p))
+            else:                                  # B1: no sentence names a land the map has: lines and no map (a note in the sources says so: not_found)
+                for k in ('which', 'map_note'):
+                    if p.get(k):
+                        raise SystemExit('%s: the Range has no map, and yet a line that belongs to one (%s)' % (self.name, k))
+                self.map_wiki = []
+                out.append(self.no_map())
             out += [self.tile(t) for t in p.get('tiles', [])]
         elif key == 'fun':
             out.append(self.heading(key, title))
@@ -866,6 +1196,25 @@ class SBird(make.Bird):
         areas = map_rule.areas()
         book_fills = [f for f in sp['fills'] if 'wpw' not in f['word']]
         books = {leaf: kind for leaf, (kind, lv, own) in map_rule.paint_plan(list(bm['fills'])).items()}     # what the book's fills paint, path by path
+        if not self.first:
+            # A bird after the twenty: no reader of a first layout was given the places its book fills. Each is an item of this
+            # page's readings, as the first layout's readers were given theirs: the book's words, the area and what it holds, the
+            # legend's word and its ground, the rule of names, and the passage (and the ruling, for a word that a ruling fills).
+            for f in book_fills:
+                for area in (f['area'] if isinstance(f['area'], list) else [f['area']]):
+                    if area not in areas:
+                        raise SystemExit('%s: the map has no area %s' % (self.name, area))
+                    a = areas[area]
+                    held = ('; it holds: ' + ', '.join(areas[m]['name'] for m in a['members'])) if a.get('members') else ''
+                    words = self.stretch(f['word']['word'], f['word'].get('from'), f['word'].get('to'))[0]
+                    y = f.get('why')
+                    why = '' if not y else (' The legend’s word rests on: %s.' % (y['say'] if 'say' in y else '“%s”' % self.stretch(y['quote'], y.get('from'), y.get('to'))[0]))
+                    ruled = MAP_RULED.get(words)
+                    self.map_reads.append({'fact': f['word']['id'], 'area': area, 'on': f['word']['word'],
+                                           'more': [self.ground(y['quote'])] if y and 'quote' in y and y['quote'] != f['word']['word'] else [],
+                                           'text': 'On the map the area “%s” (a %s of the map’s set%s) is filled whole and listed under “%s”, for these words of the book: “%s”.%s %s'
+                                                   % (a['name'], a['level'], held, map_rule.KIND_WORD[f['kind']], words, why,
+                                                      (MAP_BOOK_RULING % ruled['says']) if ruled and area in ruled['fills'] else MAP_BOOK_RULE)})
         for w in self.map_wiki:
             words = self.wp_words(w['word'])
             lands = w['area'] if isinstance(w['area'], list) else [w['area']]
@@ -903,7 +1252,8 @@ class SBird(make.Bird):
                                    'text': 'On the map the %s %s %s, for these words of Wikipedia’s: “%s”.' % (
                                        'area' if len(lands) == 1 else 'areas', names[0] if len(lands) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1],
                                        ('is' if len(lands) == 1 else 'are') + (' left unfilled and listed under “Not here” (the bird is missing there)' if w['kind'] == MAP_KIND_NOT_HERE
-                                                                               else ' filled and listed under “%s”' % map_rule.KIND_WORD[w['kind']]), words)})
+                                                                               else ' filled and listed under “%s”' % map_rule.KIND_WORD[w['kind']]), words)
+                                           + ((' The page fills it by this clause of its rule: %s.' % MAP_RULES[w['rule']]) if w.get('rule') and not self.first else '')})
         return bm
 
     def legend_in_words(self):
@@ -926,8 +1276,30 @@ class SBird(make.Bird):
         for w in self.map_wiki:
             if set(w['word']) - {'id', 'wpw', 'from', 'to'} or 'wpw' not in w['word']:
                 raise SystemExit('%s: a place of the map that rests on Wikipedia names the sentence and the land’s name in it (word: id, wpw, from)' % self.name)
+            if w.get('rule') is not None and (w['rule'] not in MAP_RULES or w['kind'] == MAP_KIND_NOT_HERE):
+                raise SystemExit('%s: %s: "rule" is one of %s, on a place that is filled' % (self.name, w['word']['id'], ', '.join(sorted(MAP_RULES))))
+            if w['kind'] != MAP_KIND_NOT_HERE and not w.get('rule'):
+                tells, window = map_rule_words(self.entry(w['word']['wpw'])['text'], w['word']['from'])
+                if tells:
+                    raise SystemExit('%s: %s: the land’s name stands after words that tell of %s (“… %s”). A named land is filled whole; an end of a range only where it '
+                                     'joins the map’s other fills; a land named for a cut-off population or with a hedge is not filled (RULES-SECTIONS.md, section 10). '
+                                     'Say by which clause this land is filled ("rule": "named", "part" or "end"), or take the fill out'
+                                     % (self.name, w['word']['id'], ' and '.join({'part': 'a part of the land', 'end': 'an end of a range', 'hedge': 'a hedge or a cut-off population'}[t]
+                                                                                 for t in sorted(tells)), few(window, 5)))
         # the legend lists the book's places and, after them, Wikipedia's of the same kind; a land that is “not here” has a line of its own under them
-        self.spec['lives'] = {'map': dict(p['map'], fills=p['map']['fills'] + [w for w in self.map_wiki if w['kind'] != MAP_KIND_NOT_HERE]), 'which': p['which']}
+        pm = p.get('map') or {'fills': []}
+        new = not self.first
+        self.map_books = bool(pm['fills'])
+        if not self.map_books and not [w for w in self.map_wiki if w['kind'] != MAP_KIND_NOT_HERE]:
+            raise SystemExit('%s: a map with nothing filled. Where neither the book nor a sentence of the article names a land of the map’s set, the Range has '
+                             'lines and no map (leave out map, map_wikipedia, which and map_note, and say so in not_found: what “map”)' % self.name)
+        if not p.get('which'):
+            raise SystemExit('%s: the map has no line under its legend (which)' % self.name)
+        if any(n['what'] == NOT_FOUND_MAP for n in self.spec.get('not_found', [])):
+            raise SystemExit('%s: the Range has a map, and a note says no land was found for one (not_found: "what": "%s")' % (self.name, NOT_FOUND_MAP))
+        self.relabel = {} if self.map_books else dict(MAP_WITHOUT_A_BOOK)    # B1: no fill of a book's: the map's fixed words speak of the sentence
+        first_sentence = self.relabel.get(MAP_DRAWS_NO_BORDERS, MAP_DRAWS_NO_BORDERS)
+        self.spec['lives'] = {'map': dict(pm, fills=pm['fills'] + [w for w in self.map_wiki if w['kind'] != MAP_KIND_NOT_HERE]), 'which': p['which']}
         # The line under the legend is the first layout's, read there. Where a sentence of Wikipedia's changes the map, that line may
         # no longer be true of it (“and no other land”): then the spec words it anew, and it is read here like any line of the page.
         which_anew = bool(self.first_lives) and p['which'] != self.first_lives.get('which')
@@ -941,10 +1313,18 @@ class SBird(make.Bird):
         block = self.part_lives()
         self.in_legend = False
         for f in self.facts[before:]:                # the map's own statements are the first layout's, word for word, and were read there
-            if which_anew and f['id'] == p['which']['id']:
+            if (which_anew or new) and f['id'] == p['which']['id']:
                 f['of_the_map'] = True               # worded anew: read here, and its reader is given the map in words beside the book's passage
-            elif f['kind'] != 'wpw':                 # (a place that rests on Wikipedia is read here, by a second reader of its own)
+            elif f['kind'] != 'wpw' and not new:     # (a place that rests on Wikipedia is read here, by a second reader of its own)
                 f['first_layout'] = True
+        if new:                                      # a bird after the twenty: no line of its map was read in a first layout. Its lines are read here like
+            for n in pm.get('not_drawn', []):        # any line (read_as), and so is each reason why a place the book names is not drawn
+                m = label_measure(n['why'], self.wp_sentences)
+                self.measured.append(dict(m, part=self.part, what='why a place the book names is not drawn', text=n['why']))
+                if m['close'] and not os.environ.get('SECTIONS_LET_CLOSE'):
+                    raise SystemExit('%s: why “%s” is not drawn is close to Wikipedia’s words (a shared run of %d words). Write it again.' % (self.name, few(n['why']), m['run']))
+                self.notes.append({'part': self.part, 'of': [n['word']['id']],
+                                   'text': 'The book names “%s”, and the map does not draw it: %s.' % (self.fact(n['word']['id'])['shown'], n['why'])})
         if not had:
             self.labels.discard('Where it lives')
         a, b = block.index('</h2>') + len('</h2>'), block.rindex('<div class="blocks"></div></section>')
@@ -957,7 +1337,7 @@ class SBird(make.Bird):
         if len(box) != 1:
             raise SystemExit('%s: make.py’s map block made %d boxes “About this map”, not one' % (self.name, len(box)))
         if not re.match(r'<div popover id="p-%s-map"[^>]*><button\b[^>]*>[^<]*</button><p class="mapnote" data-source="site">%s</p>'
-                        % (re.escape(self.slug), re.escape(E(MAP_DRAWS_NO_BORDERS))), box[0]):
+                        % (re.escape(self.slug), re.escape(E(first_sentence))), box[0]):
             raise SystemExit('%s: the box “About this map” does not begin with the sentence that the map draws no borders' % self.name)
         # One line under the map says what the map is filled from and where it differs from the lines under it: the fills are
         # the books', the lines may be Wikipedia's, and a reader must not find the two at odds without a word (RULES-SECTIONS.md, section 10).
@@ -979,8 +1359,12 @@ class SBird(make.Bird):
                 at = inner.index('</ul><p class="which">')
                 inner = inner[:at] + '<li><span class="kind"><span class="sw not-here"></span>%s</span><ul class="places">%s</ul></li>' % (self.L(MAP_NOT_HERE), places) + inner[at:]
             k = self.pops.index(box[0])              # the box “About this map” says what a place marked “Wikipedia” is, right after its first sentence
-            first = '<p class="mapnote" data-source="site">%s</p>' % E(MAP_DRAWS_NO_BORDERS)
+            first = '<p class="mapnote" data-source="site">%s</p>' % E(first_sentence)
             self.pops[k] = self.pops[k].replace(first, first + self.L(MAP_WIKIPEDIA_NOTE, 'p', 'mapnote'), 1)
+        missing = [v for v in self.relabel.values() if v not in self.labels and not any(t['text'] == v for t in self.texts)]
+        self.relabel = {}
+        if missing:
+            raise SystemExit('%s: make.py’s map block is not built as this file expects: it did not write “%s”' % (self.name, few(missing[0])))
         return '<div class="sx-map">%s%s</div>' % (inner, self.L(note['text'], 'p', 'note sx-mapnote'))
 
     def pages_of(self, work):
@@ -1001,34 +1385,52 @@ class SBird(make.Bird):
             self._whole = (rest, '\n'.join(lines) + '\n')
         return self._whole
 
-    def article_has(self, pattern):
+    def article_has(self, pattern, flags=re.I):
         """Where the whole pinned article has words of this pattern: in which sentences, and in what outside the running text."""
         rest = self.whole_article()[0]
-        return (['the sentence %s' % k for k, v in self.wp_sentences.items() if re.search(pattern, v, re.I)]
-                + ['%s under “%s”' % (REST_KIND[u['kind']], u['heading'] or 'the lead') for u in rest if re.search(pattern, u['text'], re.I)])
+        return (['the sentence %s' % k for k, v in self.wp_sentences.items() if re.search(pattern, v, flags)]
+                + ['%s under “%s”' % (REST_KIND[u['kind']], u['heading'] or 'the lead') for u in rest if re.search(pattern, u['text'], flags)])
 
     def not_found(self):
         """What was looked for and not found, or stands in the article and is not shown: one line each, said once, in the
         sources, never as a part of its own. Which of the two a note of a weight or a wingspan says is not the writer's to
         choose: the whole pinned article has the thing or has it not."""
-        out = []
-        for n in self.spec.get('not_found', []):
-            stands = bool(n.get('stands'))
+        return [self.not_found_note(n) for n in self.spec.get('not_found', []) if n['what'] != NOT_FOUND_MAP]
+
+    def not_found_note(self, n):
+        """One note: (whether the article has the thing, the note as HTML)."""
+        stands = bool(n.get('stands'))
+        if n['what'] == NOT_FOUND_MAP:
+            pattern, where = True, self.article_has(map_words(), 0)
+        else:
             pattern = NOT_FOUND_WORDS.get(n['what'])
+            if not pattern and n['what'] not in READER_ONLY_KINDS:
+                raise SystemExit('%s: %s is a note of the kind “%s”. The generator has words to search the article by for: %s; the kinds that are the reader’s '
+                                 'alone are: %s (page/sections/reader-only-kinds.json). Name the kind as one of these, or take the note out'
+                                 % (self.name, n['id'], n['what'], ', '.join(sorted(NOT_FOUND_WORDS) + [NOT_FOUND_MAP]), ', '.join(sorted(READER_ONLY_KINDS))))
             where = self.article_has(pattern) if pattern else []
-            if where and not stands:
-                raise SystemExit('%s: %s says “not found”, and the pinned article has it: %s. Say where it stands and that the page does not show it '
-                                 '("stands": true), or take the note out' % (self.name, n['id'], '; '.join(sorted(set(where))[:3])))
-            if stands and pattern and not where:
-                raise SystemExit('%s: %s says the article has it and the page does not show it; nothing of the kind stands in the pinned article' % (self.name, n['id']))
-            self._stands = stands
-            try:
-                html_of = self.S({'id': n['id'], 'none': n['none'], 'looked': n['looked']})
-            finally:
-                self._stands = False
-            self.facts[-1].update(what=n['what'], stands=stands)
-            out.append((stands, html_of))
-        return out
+        if where and not stands:
+            raise SystemExit('%s: %s says “not found”, and the pinned article has it: %s. Say where it stands and that the page does not show it '
+                             '("stands": true), or take the note out' % (self.name, n['id'], '; '.join(sorted(set(where))[:3])))
+        if stands and pattern and not where:
+            raise SystemExit('%s: %s says the article has it and the page does not show it; nothing of the kind stands in the pinned article' % (self.name, n['id']))
+        self._stands = stands
+        try:
+            html_of = self.S({'id': n['id'], 'none': n['none'], 'looked': n['looked']})
+        finally:
+            self._stands = False
+        self.facts[-1].update(what=n['what'], stands=stands)
+        return stands, html_of
+
+    def no_map(self):
+        """B1: the Range of a page where no sentence names a land the map has: one note, in the part itself, where the map
+        would stand. It is held like every “not found” note: against the whole pinned article, here for the names of the
+        areas of the map's set."""
+        notes = [n for n in self.spec.get('not_found', []) if n['what'] == NOT_FOUND_MAP]
+        if len(notes) != 1:
+            raise SystemExit('%s: the Range has no map; one note says that no land was found for one (not_found: "what": "%s"), there are %d' % (self.name, NOT_FOUND_MAP, len(notes)))
+        stands, note = self.not_found_note(notes[0])
+        return '<div class="sx-tile sx-l"><p class="sx-more">%s %s</p></div>' % (self.L(NOT_SHOWN if stands else NOT_FOUND), note)
 
     def part_sources(self):
         self.section, self.part = 'Sources', 'sources'
@@ -1052,7 +1454,10 @@ class SBird(make.Bird):
                 volume_of.setdefault(make.work_of(v), v)
                 if make.work_of(v) not in works:
                     works.append(make.work_of(v))
-        for w in [x for x in self.spec['works'] if x in works] + [x for x in works if x not in self.spec['works']]:
+        ordered = [x for x in self.spec['works'] if x in works] + [x for x in works if x not in self.spec['works']]
+        if not self.first:
+            self.spec['works'] = ordered           # a bird after the twenty: its books are those its statements rest on, in their order
+        for w in ordered:
             work = make.WORKS[w]
             when = '%s, %s' % (work['place'], work['year'])
             if str(work['published']) not in work['year']:
@@ -1078,13 +1483,17 @@ class SBird(make.Bird):
             authors = sorted({make.ICONS[i]['author'] for i in icons})
             out.append(self.T('data-source', 'icons', 'Icons by %s, from game-icons.net, licence CC BY 3.0; shown in the page’s ink.' % ' and '.join(authors),
                               'list: the makers of the icons this page shows (page/icons.json)', 'li'))
-        if getattr(self, 'map_wiki', None):
+        if self.bm is None:                        # no map, no credit of one
+            pass
+        elif not self.map_books:
+            out.append(self.T('data-source', 'naturalearth', MAP_LINE_WIKIPEDIA_ALONE, 'fixed: the line of a page whose map is filled for sentences of Wikipedia’s alone (sections.py)', 'li'))
+        elif getattr(self, 'map_wiki', None):
             out.append(self.T('data-source', 'naturalearth', MAP_LINE_WITH_WIKIPEDIA, 'fixed: the line of a page whose map a sentence of Wikipedia’s changes (sections.py)', 'li'))
         else:
             out.append(self.T('data-source', 'naturalearth', make.MAP_LINE, 'fixed: the same line on every page whose map is the books’ alone (make.py)', 'li'))
         for stands, note in self.not_found():        # each on a line of its own: two “i” in one running line can come to stand one under the other
             out.append('<li class="nf">%s %s</li>' % (self.L(NOT_SHOWN if stands else NOT_FOUND), note))
-        out.append(self.L(LICENCE_NOTE[self.cc_blocks > 0], 'li'))
+        out.append(self.L((LICENCE_NOTE if works else LICENCE_NOTE_NO_BOOK)[self.cc_blocks > 0], 'li'))
         out.append(self.T('data-source', 'site', SITE_LINE, 'fixed: the same line on every page (sections.py)', 'li'))
         out.append('</ul></section>')
         return ''.join(out)
@@ -1112,7 +1521,7 @@ class SBird(make.Bird):
         keys = [p['part'] for p in parts]
         if keys[0] != 'lead' or keys != [k for k in ORDER if k in keys] or len(set(keys)) != len(keys):
             raise SystemExit('%s: the parts must begin with the lead and keep the order %s; they are %s' % (self.name, ', '.join(ORDER), ', '.join(keys)))
-        for p in parts:                            # short parts: two to four tiles (the map is one; the card's line stands beside them), two or three fun facts
+        for p in parts:                            # short parts: two to four tiles (the map is one, or the note that stands in its place; the card's line stands beside them), two or three fun facts
             n = len(p['facts']) if p['part'] == 'fun' else len([t for t in p.get('tiles', []) if 'card' not in t]) + (1 if p['part'] == 'range' else 0)
             if not (2 <= n <= (3 if p['part'] == 'fun' else 4)):
                 raise SystemExit('%s: the part “%s” has %d tiles; a part has two to four (fun facts: two or three)' % (self.name, p['part'], n))
@@ -1133,6 +1542,9 @@ class SBird(make.Bird):
         self.status_gate()
         self.count_gate()
         sources = self.part_sources()
+        if len(self.facts) < FEWEST_STATEMENTS:    # B1: not shown thin. The bird is set aside and listed (tools/batch_aside.py)
+            raise SystemExit('%s: SET ASIDE: the page has %d statements; a page has %d or more (the thinnest of the twenty keeps that many without its book). '
+                             'The bird is set aside and listed, not shown thin' % (self.name, len(self.facts), FEWEST_STATEMENTS))
         self.section, self.part = 'The bird', 'top'
         srcs = ['Wikipedia', 'Wikidata'] + ['%s, %s' % (make.WORKS[w]['cite'], make.WORKS[w]['year']) for w in self.spec['works']]
         top = [self.L('The bird', 'p', 'kicker'),
@@ -1202,9 +1614,15 @@ def read_as(bird, fact):
 
 def grounds_of(bird, fact):
     out = [bird.ground(r) for r in fact['refs']]
-    if fact['kind'] == 'none':                       # read against the whole pinned article, lists, tables, captions and box included: the reading is held to that text
+    if fact['kind'] == 'none' and fact.get('in_the_item'):     # a status not found (B5): read against the pinned item's own statements of a status
+        sts = bird.wdr['statements'].get('P141', [])
+        out.append('Wikidata’s item of the bird (%s), revision %s, its statements “IUCN conservation status” (P141): %s' % (
+            bird.wdr['item'], bird.wdr['revision'], ' '.join(bird.wd_line(st) + ' ' + bird.wd_ref_line(st) for st in sts) or 'none.'))
+    elif fact['kind'] == 'none':                     # read against the whole pinned article, lists, tables, captions and box included: the reading is held to that text
         out.append('The pinned article, whole: its sentences, and what stands in its lists, tables, captions and box (given after the items). SHA-256 of that text: %s'
                    % hashlib.sha256(bird.whole_article()[1].encode('utf-8')).hexdigest())
+        if fact.get('what') == NOT_FOUND_MAP:        # “no land that the map can fill”: its reader is given the names the map's set has
+            out.append('The areas that the map can fill, by the names of the map’s set: %s.' % '; '.join(map_names()))
     if fact.get('of_the_map'):                       # a line that speaks of the map: its reader is given the legend and the map in words too
         out.append(bird.legend_in_words())
         out.append('The map, in the words its rule makes of it: ' + map_rule.text_alternative(bird.bm))
@@ -1290,6 +1708,10 @@ def facts_rows(bird):
                 vol = make.BOOKS[e['volume']]
                 pics = sorted({vol['scans'][str(p['leaf'])] for p in e['parts'] if str(p['leaf']) in vol.get('scans', {})})
                 checks = e.get('checks', {})
+                if not checks.get('words_second_reading', '').startswith(READ_TWICE):
+                    raise SystemExit('%s: %s rests on the passage “%s” of its book, and the data file does not say that the passage was read a second time against the '
+                                     'picture of its page (it says: %s). Cut it out and have it read (tools/second.py, tools/second_merge.py), then make the data file '
+                                     'again (tools/build_data.py)' % (bird.name, f['id'], e['id'], checks.get('words_second_reading') or 'nothing'))
                 note = {'say': 'a short plain sentence; to be judged against the passage: does it say anything the passage does not?',
                         'quote': 'the shown words stand in the passage exactly', 'word': 'the shown words stand in the passage exactly'}.get(f['kind'], '')
                 if f['kind'] == 'number':
@@ -1348,7 +1770,7 @@ def measures_of(bird, page):
     return {'page': 'sections/%s.html' % bird.slug, 'bytes': len(page.encode('utf-8')), 'statements': len(bird.facts), 'by_kind': kinds,
             'statements_by_source': by_source, 'boxes': boxes, 'cc_by_sa_blocks': bird.cc_blocks, 'wikipedias_words': wikipedias_words(bird),
             'parts': [p['part'] for p in bird.spec['parts']], 'words_per_part': per, 'words_on_the_face': sum(v for k, v in per.items() if k != 'sources'),
-            'words_in_sources': per.get('sources', 0), 'frame': bird.frame['id'], 'not_found': [n['what'] for n in bird.spec.get('not_found', [])]}
+            'words_in_sources': per.get('sources', 0), 'frame': bird.frame['id'] if bird.frame else None, 'not_found': [n['what'] for n in bird.spec.get('not_found', [])]}
 
 
 def wikipedias_words(bird):
@@ -1391,7 +1813,7 @@ def main_only(names):
             json.dump(b.icons_wanted, f, indent=1, ensure_ascii=False)
             f.write('\n')
         print('%-26s %7d bytes, %3d statements %s, words on the face %d, blocks under CC BY-SA %d; frame %s'
-              % (b.slug + '.html', m['bytes'], m['statements'], m['statements_by_source'], m['words_on_the_face'], m['cc_by_sa_blocks'], m['frame']))
+              % (b.slug + '.html', m['bytes'], m['statements'], m['statements_by_source'], m['words_on_the_face'], m['cc_by_sa_blocks'], m['frame'] or 'no map'))
         w = m['wikipedias_words']
         if w['in_all'] > 80 or w['in_all'] > 0.05 * w['the_article']['words']:      # the checker holds this; a writer hears it here
             print('  TOO MANY of Wikipedia’s own words: %d, the most this page may show is %d (80, and 5%% of the article’s %d)'
@@ -1410,16 +1832,17 @@ def main():
         with open(os.path.join(out, 'sections', b.slug + '.html'), 'w', encoding='utf-8') as f:
             f.write(page)
         os.makedirs(os.path.join(out, 'sections', 'map'), exist_ok=True)
-        with open(os.path.join(out, 'sections', 'map', b.name + '.json'), 'w', encoding='utf-8') as f:
-            json.dump(b.bm, f, indent=1, ensure_ascii=False)
-            f.write('\n')
+        if b.bm is not None:                       # a page whose Range has no map has no list for the map rule
+            with open(os.path.join(out, 'sections', 'map', b.name + '.json'), 'w', encoding='utf-8') as f:
+                json.dump(b.bm, f, indent=1, ensure_ascii=False)
+                f.write('\n')
         rows += facts_rows(b)
         texts += [dict(t, page='sections/%s.html' % b.slug) for t in b.texts]
         labels |= b.labels
         measures[b.name] = measures_of(b, page)
         m = measures[b.name]
         print('%-26s %7d bytes, %3d statements %s, words on the face %d, blocks under CC BY-SA %d; frame %s'
-              % (b.slug + '.html', m['bytes'], m['statements'], m['statements_by_source'], m['words_on_the_face'], m['cc_by_sa_blocks'], m['frame']))
+              % (b.slug + '.html', m['bytes'], m['statements'], m['statements_by_source'], m['words_on_the_face'], m['cc_by_sa_blocks'], m['frame'] or 'no map'))
     write_tsv(os.path.join(out, 'FACTS.tsv'), COLUMNS, rows)
     write_tsv(os.path.join(out, 'PAGE-TEXTS.tsv'), make.TEXT_COLUMNS, texts)
     with open(os.path.join(out, 'sections', 'measures.json'), 'w', encoding='utf-8') as f:

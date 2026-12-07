@@ -1,0 +1,99 @@
+{
+ "bird": "Alectoris rufa",
+ "fills": [
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "In the centre, east, and south of France it is generally distributed",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "indigenous to the Spanish Peninsula",
+   "fact": "map2"
+  },
+  {
+   "area": "su-PAZ",
+   "kind": "lives",
+   "words": "also found in the Azores, Madeira",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "lives",
+   "words": "also found in the Azores, Madeira",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ESI",
+   "kind": "lives",
+   "words": "the Balearic Islands, Elba, Corsica, and part of North-western Italy are left to the ‘French’ bird",
+   "fact": "map4"
+  },
+  {
+   "area": "su-FXC",
+   "kind": "lives",
+   "words": "the Balearic Islands, Elba, Corsica, and part of North-western Italy are left to the ‘French’ bird",
+   "fact": "map4"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "the Balearic Islands, Elba, Corsica, and part of North-western Italy are left to the ‘French’ bird",
+   "fact": "map4"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "successfully acclimatized in England",
+   "fact": "map5"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "Wales",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-PRX",
+   "kind": "lives",
+   "words": "Portugal",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "on the island of Gran Canaria",
+   "why": "a single island, which the book names by itself",
+   "fact": "nd1"
+  },
+  {
+   "words": "Elba",
+   "why": "an island; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "which also occupies Sicily",
+   "why": "the book names the island as another bird’s (C. saxatilis), not as a place of this partridge",
+   "fact": "nd3"
+  },
+  {
+   "words": "Sardinia is held by the Barbary Partridge",
+   "why": "the book names the island as the Barbary Partridge’s, not as a place of this bird",
+   "fact": "nd4"
+  },
+  {
+   "words": "In the Alps and the Apennines",
+   "why": "two ranges of mountains, where the book says its progress eastward is barred",
+   "fact": "nd5"
+  },
+  {
+   "words": "not only in the above county, but also in Norfolk, Lincolnshire, Cambridgeshire, Essex, some of the Midlands, and on dry ground along both sides of the Thames valley",
+   "why": "counties, a district and a river’s valley inside England; no area of the map’s set has these names, and England, which holds them, is drawn",
+   "fact": "nd6"
+  }
+ ]
+}

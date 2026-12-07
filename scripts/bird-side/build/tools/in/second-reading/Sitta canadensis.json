@@ -1,0 +1,56 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures and punctuation agree. The stress mark after 'canaden' is printed as a thin slanted prime-like stroke (′); the words give it as a straight apostrophe ('). The English names are in capitals and small capitals (RED-BELLIED NUTHATCH. CANADA NUTHATCH.), taken as type style; the B of BELLIED is a small capital, as the small b in the words.",
+   "words": "S. canaden'sis. (Lat., of Canada; an Iroquois word. Fig. 138.) Red-bellied Nuthatch. Canada Nuthatch."
+  },
+  "look-1": {
+   "same": true,
+   "words": "♂, adult:"
+  },
+  "look-2": {
+   "same": true,
+   "words": "Entire under parts rusty-brown, very variable in shade, from rich fulvous to brownish-white, usually palest on throat, deepest on sides and crissum"
+  },
+  "size2-1": {
+   "same": true,
+   "words": "♂, adult:"
+  },
+  "size2-2": {
+   "same": true,
+   "words": "Length 4.50–4.75; extent 8.00–8.50; wing 2.60; tail 1.50; bill 0.50."
+  },
+  "female-1": {
+   "same": true,
+   "words": "♀: Crown like back; lateral stripe on head merely blackish."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'caroli-' / 'nensis' and 'moun-' / 'tainous' are divided at line ends and are one word each in the words.",
+   "words": "Temperate N. Am., range on the whole more northerly than that of carolinensis, breeding from the northern tier of States northward, and further south only in mountainous regions; winters S. through the S. States; common in woodland; habits like those of the Carolina Nuthatch; eggs similar, smaller, 0.65 × 0.54 down to 0.60 × 0.45."
+  },
+  "cap138-1": {
+   "same": true,
+   "note": "FIG. is printed with a capital F and small capitals IG, taken as type style; the dash is a long dash set with spaces.",
+   "words": "Fig. 138. — Canada Nuthatch, nat. size. (Ad. nat. del. E. C.)"
+  },
+  "len-1": {
+   "same": true,
+   "words": "♂, adult:"
+  },
+  "len-2": {
+   "same": true,
+   "words": "Length 4.50–4.75"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "♂, adult:"
+  },
+  "ext-2": {
+   "same": true,
+   "words": "extent 8.00–8.50"
+  }
+ }
+}

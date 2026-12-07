@@ -1,0 +1,914 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across North America the House Finch breeds in towns and suburbs. In the west it also breeds in semi-open country of various kinds.",
+   "key_sha256": "fff5f89bf77d7d87ae63ef06d27067c954b03b2384e8b16de2f71fe369f0e286",
+   "note": "The grounds say \"urban and suburban […]\". The line leaves out the span from Canada to Oaxaca and the Chiapas note, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book found it nesting in streets and gardens, as familiar as a swallow.",
+   "key_sha256": "d2aeb25d8f88a0eec1f66689e61794fa48c1e0e92613ac46b15512decedc194b",
+   "note": "The grounds say \"familiar as a Swallow or Chip-bird, nesting in streets and gardens\" in Coues, Key to North American Birds, 1903, so the year and kind of source are right. The book speaks of the form frontalis, which the line calls simply \"it\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book calls it a welcome visitor there, for its bright colours, hearty song and sprightly ways.",
+   "key_sha256": "45ffd60b46b1fd6b1db9b1534326a9405b7f06fe11fa3134195380595c70c0c7",
+   "note": "The grounds say \"where its bright colors, hearty song, and sprightly ways make it a welcome visitor\", which the line matches.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It comes to bird feeders often, all through the year, and most of all where sunflower or nyjer seed is on offer.",
+   "key_sha256": "d3e98fa219086f945a92efa520cda68cc5bac64e170dfcad22a536ab8cb868b8",
+   "note": "The grounds say \"frequent visitors to […]\". \"Often\" and \"most of all\" render \"frequent\" and \"particularly\" fairly.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12.5–15 cm",
+   "key_sha256": "81b1138bcd586ad1f786131e8a8be7ec77a25241ca9225de8b12f262e6c29b07",
+   "note": "The grounds say \"12.5 to 15 cm ... long\"; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 20–25 cm",
+   "key_sha256": "5a39b22d15f8cda1aba6c5de657cb39f135b06397a38ca63b43b67fb1242a7f3",
+   "note": "The grounds say \"wingspan of 20 […]\"; the figure is the wingspan, as the line names it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 16–27 g",
+   "key_sha256": "deab98b6696ad3595b7a3996b1d4d7e622d4083e70d7383584cca814d54672dc",
+   "note": "The grounds say \"Body mass can […]\"; the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most grown males are reddish on head, neck and shoulders, and sometimes on the belly and the back too. A grown female is brown above, streaked below.",
+   "key_sha256": "e7ac633ba9b0aee7e0443d78a7e14c67569b492b1bbf3b4ea43c5e13bbd1d45b",
+   "note": "\"Most\" keeps \"In most cases\" and \"sometimes\" is kept for belly and back. The line matches \"Adult females have […].\"",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the grown male crimson on the fore part of the crown, the rump, the throat and the breast, among other parts.",
+   "key_sha256": "0c546bd6d2171e4cefa14d76218eee433890a72211c7f4291e7f4c8ae6782805",
+   "note": "The grounds say \"Fore part of crown, superciliary line, rump, throat, breast, and sometimes side of head, crimson\". \"Among other parts\" covers the rest without adding any. The book speaks of the form frontalis.",
+   "rests_on": [
+    "male1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "col1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The berries and fruits a male eats give him his colour, and it grows stronger or weaker with the seasons.",
+   "key_sha256": "aab38dcb57db3c1f55ef685007b2389fa081ff5570fe34e8a81fd351fe4d71a1",
+   "note": "The grounds say \"Male coloration varies […].\"",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "col1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So males range from a pale straw-yellow to a deep, intense red, with bright orange between; yellow and orange are both rare.",
+   "key_sha256": "7dd71fe3d04d726b451648dd2f5dd9f32d9b5a3902bdb116d46eadcb7f65c975",
+   "note": "Matches \"colors range from […]\". The ground does make this about males (\"Male coloration varies\"), and \"So\" carries \"As a result\".",
+   "rests_on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main foods are grains, seeds and berries. It eats weed seeds greedily, nettle and dandelion for example; aphids and other small insects are incidental.",
+   "key_sha256": "ecb7d2563568663aac6471e7d38167b971d51417c5260093cf4500f2f2f28dca",
+   "note": "\"primarily eat grains […]\" is rendered faithfully, with \"for example\" keeping \"such as\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known to harm fruit in orchards and to eat grain grown for sale, yet people mostly count it a nuisance, not a serious pest.",
+   "key_sha256": "0869556cc49877b7a855bfbf49bed426fbfea458cf7171eaf4f46e00df5d9576",
+   "note": "\"known to damage […]\". The line's \"mostly\" keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–6 eggs",
+   "key_sha256": "d111f916dbc89aec55efc3e697683f8911b86bf3ef3212d57f82d7a33e1054b4",
+   "note": "\"2 to 6 […]\" matches the figure, and the sentence calls these broods \"clutches of eggs\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–14 days",
+   "key_sha256": "ec16dedb1bf5e98b8df211d225b298a454606e331a50ea903ed24a4f628bce49",
+   "note": "\"The female incubates […].\"",
+   "rests_on": [
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching until the young usually fledge: about 11–19 days",
+   "key_sha256": "9ed3e77ab83fa3278f0b7b0a92241cf3357d85a025ccf4096f0a8a5287c9b6ac",
+   "note": "\"usually fledge at […]\". The line keeps both \"usually\" and \"about\".",
+   "rests_on": [
+    "wp:Breeding/p3/s12"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest, and sometimes needs no more than two days. It is a well-made cup of twigs and debris, usually between 1.8 and 2.7 m above the ground.",
+   "key_sha256": "8554c371413018e478c60546bee462d676b16ca87b15ce045ea432371f3b88a0",
+   "note": "\"built by the […]\" and \"well made of […] ... above the ground\" are kept, with both hedges.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is set in a cavity: an opening in a building, for example, a hanging plant, or some other cup-shaped decoration out of doors.",
+   "key_sha256": "ac914e02b08246cf5873b43099ea26c79470d875f46e0d250b0b876f22f6102b",
+   "note": "\"Nests are made […]\". The line's \"for example\" keeps \"including\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: pale bluish-green, and the black spots are few. The shell is smooth and a little glossy.",
+   "key_sha256": "c771013c5298bebd6784a98b7d295da000ed6b9b550c63225273b13ba6201552",
+   "note": "\"pale bluish-green […]\". \"A little glossy\" keeps \"somewhat\".",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds them smaller and paler than the Purple Finch’s, the bluish tint “more fugitive”, the blackish sprinkling sparser; size 0.68 × 0.60 to 0.75 × 0.54.",
+   "key_sha256": "b9bad9facc0af56becb4ae7274b9021090ac2264a15cac4adc23b327eb340122",
+   "note": "Coues, Key to North American Birds, 1903, is a book of the right year. The line keeps \"eggs smaller, paler, and of more fugitive bluish tint, with the blackish sprinkling sparser; size 0.68 × 0.60 to 0.75 × 0.54\" with no unit added. The book speaks of the form frontalis.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "lay1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From February through August the female lays, for two or more broods a year. An egg is usually laid in the morning, one each day.",
+   "key_sha256": "872b47c38ef92e6aeeb738580b4de87e2babc91194976c30bc10b6eca2a0b7de",
+   "note": "Grounds: \"lays clutches of […]\" and \"usually takes place […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is typically a string of musical jumbles, high in pitch, that ends on one clear high note: “wheer”.",
+   "key_sha256": "b06f14dbcb00441cf414b6be2141ffbd014022f1f85f5099556655a7d10ec670",
+   "note": "Grounds: \"typically consist of […]\". \"Typically\" is kept, and \"one clear high note\" is a fair plain rendering of \"a distinct high note\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the flight calls is a “cheet” or “wheat”, softly given; a perched bird draws the call out longer.",
+   "key_sha256": "51c937d68a6f10dfa2bc2b3d34486c75a5c33648834c24f37ee52dcc72198ef8",
+   "note": "Grounds: \"Calls from flight […].\" \"Among the flight calls\" keeps the sense of \"include\".",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "court1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When courting, the male touches bills with the female. He may then offer her choice bits of food; he may feed her if she behaves like a chick that is hungry.",
+   "key_sha256": "3509582ee26389d79a043a3ac7cdb662b4b26d84f9d39bc19538fdeb6a5115e7",
+   "note": "Grounds: \"the male will […]\" and \"He may then present … choice bits of […].\" Both uses of \"may\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "court1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female typically prefers a male whose head is of the deepest red to one of the occasional males with an orange or yellowish head.",
+   "key_sha256": "7fb6d24278be58da5302d4b5674f3977d197fb62bb21e9b8e7e6982a31f47015",
+   "note": "Grounds: \"Females are typically […]\". \"Typically\" and \"occasional\" are both kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "move1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "House Finches mostly stay put the whole year, all over their range. Some fly south, and grown females go farther than males do.",
+   "key_sha256": "9b5de3600cdf0e4e8ef3316295a780ad7d7f9cc173fc518509f49f7dccbd29e4",
+   "note": "Grounds: \"mainly permanent residents […]\". \"Mostly\" keeps \"mainly\", and \"grown females\" renders \"adult females\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“U. S.” is drawn as the United States without Alaska and Hawaii, filled whole, though the book says “rather southerly”. Mexico is filled whole for “northern Mexico”.",
+   "key_sha256": "d48537d77291df06940b9633394b798ebb6c31f4c5c6e461a9dcc555e1fb6aa3",
+   "note": "The legend shows \"U. S., rather southerly\" drawn as \"United States (main part)\" and \"northern Mexico\" drawn as \"Mexico\". The line reports this and notes the book's narrower words. \"Without Alaska and Hawaii\" is read as the meaning of \"main part\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its native home is Mexico and the south-west of the United States. Today it is found all year in most of Mexico and in almost every part of the United States; its breeding grounds run far into Canada, north to northern Alberta.",
+   "key_sha256": "2fd37d9a9353fb54c770ba19644de51e96b89b45facba64641ba23b7c11f7d24",
+   "note": "Grounds: \"native to Mexico […]\". The hedges \"almost all\" and \"most\" are kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1940s people brought it to the east of North America.",
+   "key_sha256": "46bc8a496f656aca22f09c37610a8a6521dabe7dfe04d1b5e530562c64d5ec2f",
+   "note": "Grounds: \"house finches were […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is naturalized there now. In the eastern U.S., on land that is largely without forest, it has displaced the purple finch, which is native, and even the house sparrow, which is not.",
+   "key_sha256": "d99d9b5103de37a1efaa2b17eb019da718757399e1f0f6053fa8bee956599c66",
+   "note": "Grounds: \"They have since […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People brought it to Hawaii too, during the 19th century: the first birds were set free on O’ahu some time before 1870.",
+   "key_sha256": "f031a6f8a24b1c6ee966699416cda9293182334363200a22a0800b35158b38be",
+   "note": "The grounds say 'In the 19 […].' The line keeps the century, the island and 'some time before 1870'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "rise40",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rise in numbers over 40 years: 82.9%",
+   "key_sha256": "1d88c66e73c6853130386041e09ede0dd28d080245299854bc422290527c2d0a",
+   "note": "The grounds give 'population increase (82.9 […]…)'. The figure, the unit and the span match, and the name describes what the figure is.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "rise10",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same rise, by the decade: 16.3%",
+   "key_sha256": "802f50258bb0a8033f0822349c3e5c118d165a8b9c5de1961cb08b8bdb5ee5b0",
+   "note": "The grounds give '…or 16.3% per decade', the same increase expressed per decade. That matches the name and the figure.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "pop1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate puts North America’s House Finches at 40 million. Among finches that is the second-highest number, just after the American goldfinch.",
+   "key_sha256": "3a976913c63fc773e2c17ffc67e7ddb18adfc7c3051d0d2c805b156cad5582b8",
+   "note": "The grounds say 'estimated to be […].' The line keeps the hedge as 'An estimate puts'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "dis1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several parasites may infect the House Finch. During the 1990s infection made the numbers in eastern North America crash.",
+   "key_sha256": "eb95a276579f3648fbde09edd07989e4b52460f44e3fa443725a864f8052ca51",
+   "note": "The grounds say 'may be infected […].' The line keeps 'may' and leaves out the parasite names, which is allowed.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "dis1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "House Finch numbers, as of 2026, have grown a good deal in the east of the United States, while many western populations have gone down in many areas.",
+   "key_sha256": "e7460176f32cf582f4770636ee48050c5a21ea608447070dd507a90120cb5699",
+   "note": "The grounds say 'As of 2026… eastern United States […].' The line follows them closely.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New York City, House Finches were on sale against the law as “Hollywood finches”, a name made up to market them.",
+   "key_sha256": "1fd263c20f9c40e62d96be6416f4956d2f8991f085ef710ef9752fdbc5e132f1",
+   "note": "The grounds say 'sold illegally in […].' The line rephrases this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sellers and owners then let the birds go, to avoid being prosecuted under the 1918 Migratory Bird Treaty Act.",
+   "key_sha256": "a9cb26b7fb9165519b0ddf6c7db6a72e6b654345e83834f7668efbd41988f5bb",
+   "note": "The grounds say 'To avoid prosecution […].' The line has the same reason, act and year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nestlings of most birds tend to get animal food, for the protein that growing takes. House Finches are among the few birds whose young get plant food only.",
+   "key_sha256": "158c9638057ce18c4a71c8ff5a74bc74749854e4c1c2e192c046fbe795ce9756",
+   "note": "The grounds say 'most birds… tend to feed […].' The line keeps 'tend to' and 'among the few'.",
+   "rests_on": [
+    "wp:Breeding/p3/s14"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A brood parasite, the brown-headed cowbird, will lay in House Finch nests. But the finches’ food for their young does not do for young cowbirds: they rarely survive.",
+   "key_sha256": "8766d6dd86b56687bd46bfd5f31136ae06c2ebe05ec6b26a74c34df1560179ed",
+   "note": "The grounds say 'The brown-headed […]… diet… inadequate for the […].' The line matches.",
+   "rests_on": [
+    "wp:Threats/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When mites infest the nest, the mother may lay the eggs that hold females first. Mites harm male chicks more, and so the males are exposed to them for less time.",
+   "key_sha256": "158c066dea51559c59375d6494e73cabe47655a492ac30d20d1c3bb03e5851b7",
+   "note": "The grounds say the mother \"may lay eggs […]\" and mites have \"a more deleterious […]\". The line keeps the \"may\", and its shorter exposure for males follows from that purpose, \"to reduce the […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of three American rosefinches; Cassin’s finch and the purple finch are the other two. Haemorhous is the genus that holds all three.",
+   "key_sha256": "ba6652d3fc9a335a159a8f6a77a0c4d95dab934fed4c0c67e80f966d560220b5",
+   "note": "The grounds read \"The house finch […].\" The line says just that.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives it three English names: Crimson-fronted Finch, House Finch and Burion.",
+   "key_sha256": "c24afa9df262b0d3318453e53ae301792f6e57e2878322922b9557db874ad61e",
+   "note": "Coues, Key to North American Birds, 1903, lists \"Crimson-fronted Finch. House Finch. Burion.\" The book gives these for the form frontalis.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name in that book ends in mexicanus frontalis. The book explains the Latin: mexicanus, Mexican; frontalis, pertaining to the front.",
+   "key_sha256": "8501f4473bbbc457b54b3ce0634c28037cc248a436a56cdde3a45f03be46d9a7",
+   "note": "The book has \"C. mexica'nus fronta'lis\" and glosses \"Lat. mexicanus, Mexican; frontalis, pertaining to the front.\" The line matches both.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article beside a 1903 book. Each of the book’s two figures stands just above the top of Wikipedia’s span.",
+   "key_sha256": "493e905c7666fdafd66f80918b7d82128bce1b1d8e5295586a943b2bfe99bca9",
+   "note": "The book gives \"Length about 6.00\" (15.2 cm) against Wikipedia's 12.5 to 15 cm, and \"extent scarcely 10.00\" (25.4 cm) against a wingspan of […]. As stated, each book figure is just above the top of Wikipedia's span, though the book's own \"about\" and \"scarcely\" leave a little room.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len1",
+    "wp:Description/p1/s1",
+    "ext1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the Rocky Mts. to Oregon and California”, and the map does not draw it: the two ends of a stretch (“from … to”): a range of mountains on one side, two states on the other. They are limits, and all lie inside the land already filled.",
+   "key_sha256": "54b17fc784f43969b891b2d5d6230b39df5e88fef19bf21a708e18df233682e2",
+   "note": "\"from the Rocky Mts. to Oregon and California\" is a from–to stretch, with a mountain range at one end and two states at the other. Its places lie within the filled \"United States (main part)\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “western Texas, Colorado, Utah, Nevada, Arizona, western Kansas, New Mexico”, and the map does not draw it: these seven states lie inside the United States, which is already filled whole for the book’s “U. S.”; the map marks none of them by itself.",
+   "key_sha256": "51f45a2763da38c41c38f34c29b3b57d12ee2fcd1c881018756451c17345b799",
+   "note": "\"western Texas, Colorado, Utah, Nevada, Arizona, western Kansas, New Mexico\" names seven states, all inside the U.S. The map fills the U.S. whole for the book's \"U. S.\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a 1903 book: the United States (without Alaska and Hawaii) and Mexico, each whole, though the book has the bird only “rather southerly” in the one and in the north of the other. Alberta is marked for a sentence of Wikipedia’s. Hawaii and the rest of Canada, named below, are not drawn.",
+   "key_sha256": "dba35d9a296f99d20a708cc659cd330b14836a07a20660e941ff803db39e1108",
+   "note": "The map is described as \"Lives: United States (main part), Mexico. Breeds: Alberta\". The book says \"U. S., rather southerly\" and \"northern Mexico\", and Alberta comes from Wikipedia's \"breeding grounds well […]\". The rest of Canada and Hawaii are not drawn.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "For North America, from two counts of its birds: the Christmas Bird Count and the Breeding Bird Survey.",
+   "key_sha256": "1bb72a5f9f3564400ab5a1efd21402a5bfba26cb1b804debf4d770359bcdd1f1",
+   "note": "The grounds say \"North American data… based on Breeding […].\"",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “U. S., rather southerly”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3c47e70a828fae95eadca641a913d8ff6417a5f9862ff64b19a6360f9ca78c3d",
+   "note": "The book's \"U. S., rather southerly\" says the bird is found in the U.S., which suits \"Lives\". Under the rule, meaning only a southerly part is no fault, and \"rather southerly\" sets Alaska apart from the main part.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “northern Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7c82cf4792adac5c8c27f39da88a652eb9ee615e0d60199f736d6d0263391541",
+   "note": "Coues's 1903 range list names \"northern Mexico\" among the places where the form frontalis is found, so \"Lives\" fits. The book means only the north of Mexico, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alberta” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alberta”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "fe7650e52d0462071f2d4ca71b9304282359d1658b82b05f76028e4ed59d38b7",
+   "note": "\"with breeding grounds […]\" says the breeding grounds reach into Alberta, so \"Breeds\" is carried. It is given as the northern end of the range.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e3ea1a815cf07613b085adb5b9da328615da010d27489463596b1906f7f48f92",
+   "note": "The sentence gives only \"Least Concern\" on […] and no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The finch of streets and gardens",
+   "key_sha256": "b80836b9803d4ccd4e6ec9b6983c8d4f45de7b914a455c082477554744d73757",
+   "note": "The 1903 book says \"nesting in streets and gardens\" and \"familiar as a Swallow\", and Wikipedia gives urban and suburban breeding habitat. Together they carry the title.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "nest1",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average 21 g.",
+   "key_sha256": "57d2aa65a8612c0aeedb34a500f7949e5aa05314253744a9e93478f30fdebf36",
+   "note": "The ground says \"with an average […]\", the same figure and unit as the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "b6318b18971ebe2adf9e9ead062ef4bbc9f0f041fc7000129b147111b64a3c4b",
+   "note": "The ground says \"12.5 to 15 […]\", which is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in a 1903 book",
+   "key_sha256": "bce16d68a54f025031e3ae14123fd0822ec0b216227d0e3cfcc87367921d0e85",
+   "note": "Coues 1903 gives \"Length about 6.00\" (inches), which is about 15.2 cm. The row name is right, though the book speaks of the form frontalis.",
+   "rests_on": [
+    "len1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "4268d30ced0cc09c46551ab24392e29dbebaae8764e30d2f930bd939c457913a",
+   "note": "The ground says \"with a wingspan […]\", so the row is the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, in the 1903 book",
+   "key_sha256": "a0e2fabaa0019c98f01221f84359898f13dca923d61e1761898f8040a8a0731f",
+   "note": "Coues 1903 gives \"extent scarcely 10.00\" (inches), the spread of the wings, which is 25.4 cm.",
+   "rests_on": [
+    "ext1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "44b976f2aa23186318dc500c565aa46314d064b2b62569d8c935a386ed4cc52e",
+   "note": "Everything under the title gives measures and plumage colour (length, wingspan, mass, males reddish, females brown and streaked), which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "len1",
+    "ext1",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s7",
+    "male1",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Commonest: 4 or 5.",
+   "key_sha256": "57af4de5f12bac631923ad5d2471c71020bf0115b83835033ef2ce57ea1137cc",
+   "note": "The source says \"2 to 6 […]\", so \"Commonest: 4 or 5\" keeps the hedge and the figures.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "0297c8985949e23fc9abf0ecc57a1de336992a6baafe20584ceaf732e59d5fed",
+   "note": "The items under this title are songs and calls (\"wheer\", \"cheet or wheat\"), courtship, female choice, and residency or migration (\"mainly permanent residents… some birds migrate\"). All of these fit \"Behaviour and voice\", and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "9b43940e0174c62ca53ad3d69caec9d4498def1f952886710a6f915298f72b91",
+   "note": "Everything under this title concerns range: Coues 1903 (\"U. S., rather southerly… northern Mexico\"), Wikipedia's native, year-round and breeding range (\"as far north […]\"), and the introductions to eastern North America and […]. \"Where it lives\" claims nothing beyond these.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "“U. S.” is drawn as the United States without Alaska and Hawaii, filled whole, though the book says “rather southerly, from the Rocky Mts. to Oregon and California”. Mexico is filled whole for “northern Mexico”.",
+   "key_sha256": "e0d4ddedfe92f84fc32323586163f7207fa2b18f168cf0e524ff2a9a256cc22c",
+   "note": "The legend gives Lives: “U. S., rather southerly” on the map as United States (main part), and “northern Mexico” on the map as Mexico. The line truthfully says both are filled whole although the book's words are narrower (“rather southerly, from the Rocky Mts. to Oregon and California”; “northern Mexico”).",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haemorhous mexicanus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "7e3983585e4313807c5d45ecb3d45a6e3b0138f712ea657adb093de4f8169719",
+   "note": "Everything under the title is about where the bird is found, breeds or was introduced: the book's range, “found year-round … breeding grounds … northern Alberta”, “introduced to eastern […]”, “introduced to Hawaiʻi”. “Where it lives” claims nothing beyond these; the book's words are of the form frontalis, which the title does not contradict.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  }
+ ]
+}

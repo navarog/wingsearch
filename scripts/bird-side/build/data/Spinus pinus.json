@@ -1,0 +1,747 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Spinus pinus",
+ "common": "Pine Siskin",
+ "card": {
+  "id": 189,
+  "common": "Pine Siskin",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 23,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Pine siskins are gregarious, traveling in flocks to look for food.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [seed] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 447,
+   "page": "391",
+   "lines": [
+    [
+     447,
+     44
+    ],
+    [
+     447,
+     45
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 447,
+     "page": "391",
+     "text_layer": "S. pi'nus. (Lat. pinits, a pine. Fig. 2.56.) Pine Linnet. Pine Finch. Pine Siskin. American Siskin.",
+     "text": "S. pi'nus. (Lat. pinus, a pine. Fig. 256.) Pine Linnet. Pine Finch. Pine Siskin. American Siskin.",
+     "differences": [
+      {
+       "text_layer": "pinits",
+       "scan": "pinus"
+      },
+      {
+       "text_layer": "Fig. 2.56.)",
+       "scan": "Fig. 256.)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. pinus, “Pine Linnet”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "coues1903-1",
+   "leaf": 447,
+   "page": "391",
+   "lines": [
+    [
+     447,
+     35
+    ],
+    [
+     447,
+     36
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 447,
+     "page": "391",
+     "text_layer": "SPI'XUS. (Gr. anluoi, ftpinos; Lat. sjnnus, a linnet, siskin, or some other related bird.) Linnets. Siskins.",
+     "text": "SPI'NUS. (Gr. σπίνος, spinos; Lat. spinus, a linnet, siskin, or some other related bird.) Linnets. Siskins.",
+     "differences": [
+      {
+       "text_layer": "SPI'XUS",
+       "scan": "SPI'NUS"
+      },
+      {
+       "text_layer": "anluoi",
+       "scan": "σπίνος"
+      },
+      {
+       "text_layer": "ftpinos",
+       "scan": "spinos"
+      },
+      {
+       "text_layer": "sjnnus",
+       "scan": "spinus"
+      }
+     ]
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Spinus, “Linnets. Siskins.”: the genus of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up",
+   "of": "of the genus Spinus (the book’s “Linnets. Siskins.”), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 447,
+   "page": "391",
+   "lines": [
+    [
+     447,
+     45
+    ],
+    [
+     447,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 447,
+     "page": "391",
+     "text_layer": "Adult ^ 9: Continuously streaked, above with dusky or dark olivaceousbrown and flaxen or whitish, below with dusky and whitish, the whole body usually suffused with yellowish, most evident on rumj).",
+     "text": "Adult ♂ ♀: Continuously streaked, above with dusky or dark olivaceous-brown and flaxen or whitish, below with dusky and whitish, the whole body usually suffused with yellowish, most evident on rump.",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9:",
+       "scan": "Adult ♂ ♀:"
+      },
+      {
+       "text_layer": "olivaceousbrown",
+       "scan": "olivaceous-brown"
+      },
+      {
+       "text_layer": "rumj).",
+       "scan": "rump."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 447,
+   "page": "391",
+   "lines": [
+    [
+     447,
+     45
+    ],
+    [
+     448,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 447,
+     "page": "391",
+     "text_layer": "Adult ^ 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 448,
+     "page": "392",
+     "text_layer": "Leugth about 4.75; extent 8.75; wiug 2.75; tail 1.75.",
+     "text": "Length about 4.75; extent 8.75; wing 2.75; tail 1.75.",
+     "differences": [
+      {
+       "text_layer": "Leugth",
+       "scan": "Length"
+      },
+      {
+       "text_layer": "wiug",
+       "scan": "wing"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 447,
+   "page": "391",
+   "lines": [
+    [
+     447,
+     45
+    ],
+    [
+     448,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 447,
+     "page": "391",
+     "text_layer": "Adult ^ 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 448,
+     "page": "392",
+     "text_layer": "Very variable in yellowness of tone, sometimes quite bright, again plain streaky, dusky and whitish or flaxen; but the yellow coloration of the wings and tail is distinctive.",
+     "text": "Very variable in yellowness of tone, sometimes quite bright, again plain streaky, dusky and whitish or flaxen; but the yellow coloration of the wings and tail is distinctive.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 448,
+   "page": "392",
+   "lines": [
+    [
+     448,
+     9
+    ],
+    [
+     448,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 448,
+     "page": "392",
+     "text_layer": "N. Am. at large, breeding northerly and in alpine regions southerly (to Rocky Mts. of New Mexico and Arizona, aud Sierra Xevadas of California); X. New England, etc.; in winter through most of U. 8. into Lower California aud Mexico; abundant.",
+     "text": "N. Am. at large, breeding northerly and in alpine regions southerly (to Rocky Mts. of New Mexico and Arizona, and Sierra Nevadas of California); N. New England, etc.; in winter through most of U. S. into Lower California and Mexico; abundant.",
+     "differences": [
+      {
+       "text_layer": "Arizona, aud Sierra Xevadas",
+       "scan": "Arizona, and Sierra Nevadas"
+      },
+      {
+       "text_layer": "X. New England",
+       "scan": "N. New England"
+      },
+      {
+       "text_layer": "U. 8.",
+       "scan": "U. S."
+      },
+      {
+       "text_layer": "California aud Mexico",
+       "scan": "California and Mexico"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 448,
+   "page": "392",
+   "lines": [
+    [
+     448,
+     14
+    ],
+    [
+     448,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 448,
+     "page": "392",
+     "text_layer": "Nest in trees, preferably conifers; a well-concealed, flattish structure, compactly built of small twigs, rootlets, plant fibres, and hair; eggs 3-4, pale greenish, speckled with reddish-brown, aud blackish chiefly about the larger end, about 0.70 X 0.50.",
+     "text": "Nest in trees, preferably conifers; a well-concealed, flattish structure, compactly built of small twigs, rootlets, plant fibres, and hair; eggs 3–4, pale greenish, speckled with reddish-brown, and blackish chiefly about the larger end, about 0.70 × 0.50.",
+     "differences": [
+      {
+       "text_layer": "reddish-brown, aud blackish",
+       "scan": "reddish-brown, and blackish"
+      },
+      {
+       "text_layer": "0.70 X 0.50",
+       "scan": "0.70 × 0.50"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 448,
+   "page": "392",
+   "lines": [
+    [
+     448,
+     19
+    ],
+    [
+     448,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 448,
+     "page": "392",
+     "text_layer": "Flight undulatory; voice querulous.",
+     "text": "Flight undulatory; voice querulous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "kin",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 448,
+   "page": "392",
+   "lines": [
+    [
+     448,
+     20
+    ],
+    [
+     448,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 448,
+     "page": "392",
+     "text_layer": "This bird closely resembles no other of our coiintry, bnt is the exact representative in America of the European Siskin, Tarin, or Aberdevine, S. spinus.",
+     "text": "This bird closely resembles no other of our country, but is the exact representative in America of the European Siskin, Tarin, or Aberdevine, S. spinus.",
+     "differences": [
+      {
+       "text_layer": "coiintry, bnt",
+       "scan": "country, but"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap256",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 448,
+   "page": "392",
+   "lines": [
+    [
+     448,
+     2
+    ],
+    [
+     448,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 448,
+     "page": "392",
+     "text_layer": "Fig. 25G. — Pine Finch, reduced. (Sheppard del. Nichols sc.)",
+     "text": "Fig. 256. — Pine Finch, reduced. (Sheppard del. Nichols sc.)",
+     "differences": [
+      {
+       "text_layer": "25G",
+       "scan": "256"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_habit",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 447,
+   "page": "391",
+   "lines": [
+    [
+     447,
+     42
+    ],
+    [
+     447,
+     43
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 447,
+     "page": "391",
+     "text_layer": "Sexes alike. Habit gregarious. Xe.st in trees. Eggs speckled.",
+     "text": "Sexes alike. Habit gregarious. Nest in trees. Eggs speckled.",
+     "differences": [
+      {
+       "text_layer": "Xe.st",
+       "scan": "Nest"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up"
+   ],
+   "of": "of the genus Spinus (the book’s “Linnets. Siskins.”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 447,
+   "page": "391",
+   "lines": [
+    [
+     447,
+     45
+    ],
+    [
+     448,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 447,
+     "page": "391",
+     "text_layer": "Adult ^ 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 448,
+     "page": "392",
+     "text_layer": "Leugth about 4.75",
+     "text": "Length about 4.75",
+     "differences": [
+      {
+       "text_layer": "Leugth",
+       "scan": "Length"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up"
+   ],
+   "label": "Length",
+   "value": "4.75",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 447,
+   "page": "391",
+   "lines": [
+    [
+     447,
+     45
+    ],
+    [
+     448,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 447,
+     "page": "391",
+     "text_layer": "Adult ^ 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 448,
+     "page": "392",
+     "text_layer": "extent 8.75",
+     "text": "extent 8.75",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n444/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n445/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "8.75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "22.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "size1",
+     "habitat2",
+     "nest1",
+     "nest2",
+     "voice1",
+     "kin",
+     "cap256",
+     "g_habit",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 448,
+   "parts": [
+    "Fig. 25G. — Pine Finch, reduced."
+   ],
+   "why": "proposed by the chooser; set down by hand as the caption `cap256`"
+  }
+ ],
+ "uses": [
+  "look",
+  "size1",
+  "habitat2",
+  "nest1",
+  "nest2",
+  "voice1",
+  "kin",
+  "cap256",
+  "g_habit",
+  "len",
+  "ext"
+ ]
+}

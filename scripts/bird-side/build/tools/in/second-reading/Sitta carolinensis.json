@@ -1,0 +1,88 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures and punctuation agree. The stress mark after 'carolinen' is printed as a thin slanted prime-like stroke (′); the words give it as a straight apostrophe (').",
+   "words": "S. carolinen'sis. (Lat., of Carolina. Figs. 136, 137.)"
+  },
+  "s-2": {
+   "same": true,
+   "note": "Printed in capitals and small capitals (CAROLINA NUTHATCH. WHITE-), taken as type style; the hyphen stands at the line end.",
+   "words": "Carolina Nuthatch. White-"
+  },
+  "s-3": {
+   "same": true,
+   "note": "Printed in capitals and small capitals; BELLIED has no large initial, as the small b in the words.",
+   "words": "bellied Nuthatch. Treemouse. Devil Downhead."
+  },
+  "s-4": {
+   "same": true,
+   "note": "Printed QUANK. in capital and small capitals, taken as type style.",
+   "words": "Quank."
+  },
+  "look-1": {
+   "same": true,
+   "words": "♂, adult: Upper parts,"
+  },
+  "look-2": {
+   "same": true,
+   "words": "central tail-feathers, and much edging of wings, clear ashy-blue; whole crown, nape, and back of neck glossy black. Under parts, including sides of neck and head to above eyes, dull white, more or less marked on flanks and crissum with rusty-brown."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "♂, adult:"
+  },
+  "size1-2": {
+   "same": true,
+   "words": "Length 5.50–6.00; extent 10.50–11.00; wing 3.50; tail 1.75; bill about 0.66 long, 0.18–0.20 deep at base."
+  },
+  "female-1": {
+   "same": true,
+   "words": "♀: Similar; black of head imperfect, mixed or overlaid with color of back, or altogether restricted to nape."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Eastern U. S. (except S. Atlantic coast region) and British Provinces, resident, abundant in woodland, where its curious quank, quank, quank may often be heard as the nimble bird hops up and down the tree-trunks."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'ex-' / 'cavated' is divided at a line end; '0.80 ×' / '0.60' is divided at a line end after the multiplication sign.",
+   "words": "Nest in holes, often excavated by the birds with infinite labor, lined with fur, feathers, grasses, etc.; eggs 5–8, 0.80 × 0.60, white, profusely speckled with reddish and lilac."
+  },
+  "cap136-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Fig. 136. —",
+     "picture_has": "not in the cut-out; the first line begins at 'Carolina'",
+     "class": "missing from the picture"
+    },
+    {
+     "words_have": "size. (Ad. nat. del.",
+     "picture_has": "not in the cut-out; the second line shows only 'E. C.)' with the E cut through at the left edge",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The cut-out shows 'Carolina Nuthatch, nat.' on the first line and the end of the second line, 'E. C.)', the E only in part. What is there agrees with the words; 'Fig. 136. —' and 'size. (Ad. nat. del.' could not be compared.",
+   "words": "Fig. 136. — Carolina Nuthatch, nat. size. (Ad. nat. del. E. C.)",
+   "then": "NOT YET LOOKED AT"
+  },
+  "len-1": {
+   "same": true,
+   "words": "♂, adult:"
+  },
+  "len-2": {
+   "same": true,
+   "words": "Length 5.50–6.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "♂, adult:"
+  },
+  "ext-2": {
+   "same": true,
+   "words": "extent 10.50–11.00"
+  }
+ }
+}

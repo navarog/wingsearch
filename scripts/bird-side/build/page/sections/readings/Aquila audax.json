@@ -1,0 +1,961 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aquila audax",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No bird of prey in Australia is larger. A grown bird has long, broad wings and an unmistakable tail, shaped like a wedge.",
+   "key_sha256": "e6ae6b0fd1c39d70a851b63f64d7f2a23e89ae49bda2124e61bdf446b50ba4e0",
+   "note": "The grounds say it is 'the largest […]' and that adults have 'long, broad wings' and 'an unmistakable, wedge […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 81–106 cm",
+   "key_sha256": "769f3ee7b215c421ec4f2f382cfc5779c6d4ad6b4caf34a4805e92c4b6bbb603",
+   "note": "'Total length varies […]' matches the figure, its unit and its span.",
+   "rests_on": [
+    "wp:Size/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: usually 182–232 cm",
+   "key_sha256": "0adc7a2df4d6b370cffa89b799df0c0aa614234cad2ad6b9c9ec2344532c6ff5",
+   "note": "'the wingspan typically […]'; the line keeps the hedge 'typically' as 'usually'.",
+   "rests_on": [
+    "wp:Size/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "span-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wings of one female, Tasmania, 1931: 284 cm",
+   "key_sha256": "4f681bc3a4d408b1361c86ac659afb90d1b27130f46de66669b31b7ab3acec5a",
+   "note": "'A female killed […]' matches the line.",
+   "rests_on": [
+    "wp:Size/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "record",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The widest wings ever verified on any eagle were this species’.",
+   "key_sha256": "23629fe6ebe59e866d82b5b36ffbd7a63c61f679752b9e037aa9d34add37cdb8",
+   "note": "'The largest wingspan […].'",
+   "rests_on": [
+    "wp:Size/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "span-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book killed one that measured six feet eight inches from wing tip to wing tip, and weighed nine pounds.",
+   "key_sha256": "727f5a8909b43bf13bc6485e212585c9ddf11003c425a9d51f976bf4e1bc6799",
+   "note": "Gould's Handbook of 1865 says 'one of those I killed weighed nine pounds, and measured six feet eight inches from tip to tip of the opposite pinions'. The book and the year match the grounds.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a female, full-grown: 3.0–5.8 kg",
+   "key_sha256": "91971da6be894689feff1c939753599318a79e5303f79467ec0160459a732465",
+   "note": "'A full-grown […]' matches the figure and its name.",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a male: 2–4 kg",
+   "key_sha256": "40da28febe9141cf3fd76db54156d3f80c56a81224853d27ff135abc75754f97",
+   "note": "'the smaller males […]' matches the figure.",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "bigger",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is the larger bird. On average females are bigger by up to 33%, though a few only by a little.",
+   "key_sha256": "be95c4dfd83b93ae22ca10f4e83fa37ff42e0f66f46789144c32fa405da54b5b",
+   "note": "'the female is […]' and 'a few individual […]'; the line keeps 'up to'.",
+   "rests_on": [
+    "wp:Size/p1/s3",
+    "wp:Size/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird looks black, though it can seem tar-coloured or charcoal brown, depending on the light and on the bird.",
+   "key_sha256": "4bcdddc3d82d3aeae0cf2da31f7841349393527e1a17afe99a44a3e3abe45fa7",
+   "note": "'characteristically black appearance […]' matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in most kinds of country Australia has: desert, plains, mountains and forest, sometimes even tropical rainforest.",
+   "key_sha256": "b9c049e45b845e05d080da680a03bad9c1319d3f2c41572570d8f3df8ab27279",
+   "note": "The grounds say \"most habitats present […]\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says its nature leads it inland rather than to the sea shore.",
+   "key_sha256": "5f845cfc90cd88b09cfc5f8697a77e785fc4b84e577b4ef3e76aa4357a3812e4",
+   "note": "Gould's Handbook, 1865, says its \"natural disposition … leads it to frequent the interior portion of the country rather than the shores or the neighbourhood of the sea\". The line matches the source kind, year and sense.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to like varied country best: rocky places, some open ground, and stands of native trees such as Eucalyptus.",
+   "key_sha256": "561d7f9e3c1f7e1da86e5813604a3c64fdfb493c4b50521fb96560b19d3db6ed",
+   "note": "The grounds say \"Their preferred habitats … tend towards those […]\". The line keeps the hedge \"tends\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "eat-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Prey that were mammals: 61.3%",
+   "key_sha256": "f6a32fe078f1f737ed9e9d357b96ab4509f2c48722e5ca62250ca41e65bcfa71",
+   "note": "The number 61.3% is right, but the sentence gives it as the share \"of prey items […]\" across \"21 accrued dietary studies\". The name \"Prey that were mammals\" drops the nesting-season limit and can be read as the whole diet.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "eat-b",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Prey that were birds: 21.6%",
+   "key_sha256": "2a208e34083211708bd337ff8872f9bec35acf3e34c653a09049b398d9f98bf8",
+   "note": "The number 21.6% matches \"21.6% were birds\", but that figure is of prey items […] \"during nesting efforts\". The bare name can be read as the whole year's diet.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "eat-r",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Prey that were reptiles: 13.2%",
+   "key_sha256": "8fa4aaaab4adff6bf2e29f8b82680ac89fa1cb689ef7c5e1f89755abacf9f43f",
+   "note": "The number 13.2% matches \"13.2% were reptiles\", but that figure is of prey by number \"during nesting efforts\" in 21 studies. The bare name can be read as the whole diet.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By and large it hunts mammals. Rabbits, brought to Australia by people, are usually the bulk of its prey in most food studies there.",
+   "key_sha256": "842ddb11d95ae5d1f3cc311a8b334f5e6ffdc0ba6e1057006df10b35c71abc6d",
+   "note": "The grounds say \"by and large […]\" and \"The introduction of […]\". They also say rabbits \"usually constitute the […]\", so the hedges \"usually\" and \"most\" are kept.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:lead/p3/s3",
+    "wp:Mammals/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main native prey is presumably marsupials, above all kangaroos and their kin.",
+   "key_sha256": "135c899d9b0f682675a59680bdb17ea398daa69212419b10fa019e3e16602a5d",
+   "note": "The grounds say \"Presumably, the primary […]\". The second ground names \"wallabies, kangaroos, and […]\", which carries \"kangaroos and their kin\", and the hedge \"presumably\" is kept.",
+   "rests_on": [
+    "wp:Mammals/p5/s1",
+    "wp:Mammals/p5/s2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often eats carrion, most of all while young.",
+   "key_sha256": "eb4268e9353566c5ce5abc880ad0d54ff3452a18507d07d7811cbfe1a871b528",
+   "note": "The grounds say \"often eats carrion […]\". The line keeps \"often\", and \"most of all\" is a plain rendering of \"especially\".",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book saw thirty or forty gathered round one dead bullock.",
+   "key_sha256": "663f0aa68f8d7d50946020e00090d2d2635b167905e55349fb645b6540553dcf",
+   "note": "Gould, writing in his 1865 Handbook, says \"I saw no less than thirty or forty assembled together around the carcase of a dead bullock\". The line matches the writer, year and count.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–4 eggs",
+   "key_sha256": "aab88d64521d9433ce2cef9bb4661fc17ec163a152659f681031707d2924b6e3",
+   "note": "The grounds say \"lay one to […]\", which matches 1–4 eggs; leaving out \"typically only two\" is not a fault.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 42–48 days",
+   "key_sha256": "826182cd631737d5b24357fabd35d84ac477e2617cef5248d8ec5567fedab060",
+   "note": "The grounds say \"The incubation stage […].\"",
+   "rests_on": [
+    "wp:Development_of_young_and_parental_behaviour/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest with many additions, across: up to 2.5 m",
+   "key_sha256": "df6c92d3ca4bc788f05f394affad94599040aa12c6e06453abd4bb87f487784a",
+   "note": "The grounds say \"with repeated additions […]\"; the line keeps both the hedge and the figure.",
+   "rests_on": [
+    "wp:Nests/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "nest-d",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest with many additions, deep: nearly 4 m",
+   "key_sha256": "587b83d65629905d1c1fe4b948f348ae54fef830bd12c5d6f9aca6e96e568b38",
+   "note": "The grounds say \"with repeated additions ... nearly 4 m […]\"; the line keeps the hedge \"nearly\".",
+   "rests_on": [
+    "wp:Nests/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a big pile of sticks, usually in a large tree: normally the largest of the stand.",
+   "key_sha256": "2f7f28c07e03cfdeda8a3a59ca2f6477447179dd18e430531220d2f12bb86e1a",
+   "note": "The grounds say \"usually construct a […]\"; the line keeps both hedges in plainer words.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nests the writer of an 1865 book saw were very large and nearly flat, on the most inaccessible trees.",
+   "key_sha256": "0d95e7b32ca3748ba3183dd2b6b4f3827ce43dd10f1ad2f57e40f6d163334925",
+   "note": "Gould's Handbook of 1865 says \"Those nests that I had opportunities of observing were placed on the most inaccessible trees, and were of a very large size, nearly flat\"; the source kind and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically there are only two eggs, white or buff, often thickly blotched.",
+   "key_sha256": "88698c87f5d7cd93b3c1218c0c271a2b7d01087936eb1e84b7b3bd914fff0f4d",
+   "note": "The grounds say \"typically only two\", \"buff or white […]\" and \"often appearing heavily blotched\"; leaving out the sparsely spotted eggs is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:Development_of_young_and_parental_behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One egg normally weighs some 120 to 150 g, about what three hen’s eggs weigh.",
+   "key_sha256": "6578c59905cf8047ceff76873bc1c3e93a115709cb3c873e5ac653ea39b6c0f5",
+   "note": "The grounds say \"normally weighs about […]\"; the hedges are kept as \"some\" and \"about\".",
+   "rests_on": [
+    "wp:Development_of_young_and_parental_behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "soar",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It soars for hours and never beats a wing, seemingly without effort.",
+   "key_sha256": "ff22158f1f49cdabb690d2451147ad220a79503ec92dbec7e3c565bdfa068b52",
+   "note": "The grounds say \"soaring for hours […]\", which is said of soaring only. \"never beats a wing\" can be read as saying the bird never flaps at all, which is more than the grounds say.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "soar-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height it regularly reaches, soaring: 1,800 m",
+   "key_sha256": "70ad82e32b3c4d8967432c1a02b4ea3806193c540e2b7c77baf3df7d3ff10c5f",
+   "note": "The grounds say \"regularly reaching 1,800 […])\" while soaring; the figure, unit and hedge match.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "glide-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height where people gliding have met it: over 3,000 m",
+   "key_sha256": "ca93ae15c3b97ef7c4db3f7c000d984e3808236ffea15d97836df5d1a2059f61",
+   "note": "The grounds say \"at more than […])\". The line's \"over 3,000 m\" keeps the figure, the unit and the hedge.",
+   "rests_on": [
+    "wp:Description/p5/s12"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "hunt",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large animal may be set upon by a pair or, now and then, by a group that works together.",
+   "key_sha256": "19dd4c7223f8374661e83ad24fc19f049b97aae2ba29bce604b7aeba6453468d",
+   "note": "The grounds say \"may be attacked […]\". The line keeps both \"may\" and \"occasionally\" (\"now and then\").",
+   "rests_on": [
+    "wp:Dietary_biology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "hunt-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One record tells of 15 eagles after kangaroos: two chased at a time, while the rest circled above and kept taking their place.",
+   "key_sha256": "13c62a0fe1dbb255e70d0ba5eef265979567c9488f63285f8ef7cb4a9c9afc5d",
+   "note": "The grounds say \"15 wedge-tailed […]\". The line says the same.",
+   "rests_on": [
+    "wp:Dietary_biology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book speaks of its southern portion. The river, the bay and the islands of a strait that it also names are not drawn.",
+   "key_sha256": "d7eae9fbc078677998a9de20f7c64baf9140c99793c0dd47123dfd94d1533303",
+   "note": "The book says \"southern portion of Australia\" and \"as numerous in Tasmania\". Under the rule, filling the whole mainland for a part is no fault. The line rightly says that Swan River, Moreton Bay and the larger islands in Bass's Straits are named in the book but not drawn.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found all over Australia, Tasmania included, and in the south of New Guinea as well.",
+   "key_sha256": "c3fa36473b13acddd817c9291464ecddc074d639e53de4041d3c1d6f8ada82f3",
+   "note": "The grounds say \"found throughout Australia […]\". The line leaves out the habitat details, which is allowed.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has it all over the south of Australia, from Swan River in the west to Moreton Bay in the east, and as numerous in Tasmania.",
+   "key_sha256": "973941557c4f1afcbc7e5fb079bdd0ab26a35342d5596f646ed3d29f491dd300",
+   "note": "The grounds give Gould's Handbook, 1865, with \"universally spread over the southern portion of Australia\", \"from Swan River on the west to Moreton Bay on the east\" and \"as numerous in Tasmania\". The line matches the kind of source, the year and the words.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People once shot and poisoned it heavily, mostly because it was said to prey on sheep. Now it is protected everywhere.",
+   "key_sha256": "9e9bc345c0bc75066e2696eeb7ef200e85d4f195cf2dc569591fad86d58f08c1",
+   "note": "The grounds say \"heavily persecuted by […]\" and \"now it is protected ... throughout\". The line's \"mostly\" and \"said to\" keep the hedges.",
+   "rests_on": [
+    "wp:lead/p5/s1",
+    "wp:Conservation_status/p2/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 1958 to 1967, bounties were paid on 120,000 killed eagles in just two states.",
+   "key_sha256": "3b26a15b674ac1f103e82bdfab7167ce5291f3d0c664176a2348ea255697280b",
+   "note": "The grounds say \"Between the years […]\". The line's \"just two states\" matches.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It proved exceptionally tough: its numbers quickly came back, to about what they were before Europeans settled Australia, or even higher.",
+   "key_sha256": "a23da01c44d068f980037f291a452568b3f9ad3689a5f4d52dc850be0e981df1",
+   "note": "The grounds say \"exceptionally resilient\" and \"quickly rebounded to […]\". The line's \"about what they were ... or even higher\" matches.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "People helped in part, without meaning to, with new food: rabbits and a great deal of roadkill.",
+   "key_sha256": "3c401d8e5a8702d37e998123b21e7ed699fb82cc5a83b323c258c4cb42991ed7",
+   "note": "The grounds say \"due in part […]\". The line adds \"new\" food, which the grounds do not say, and it drops \"such as\", so the two items can read as the whole list.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eagles of Tasmania are a race of their own. In the 1980s there were an estimated 140 pairs; by the middle of the 1990s, only 60–80. The state lists that race as endangered.",
+   "key_sha256": "104fd8f17480a6350f57bf7ef3c857c873ab962ec0f99b41ec7fcb37f83df593",
+   "note": "The grounds say \"estimated numbers having […]\" and \"the subspecies is […]\". The line's \"an estimated\" reads as covering both figures.",
+   "rests_on": [
+    "wp:Status_in_Tasmania/p1/s1",
+    "wp:Status_in_Tasmania/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Hang gliders and paragliders know it well: no other bird has a name for attacking them often.",
+   "key_sha256": "6b3ecab01f5dba93103b033102675e5f4d287ef40fb0c0b9fbafc361511ff9df",
+   "note": "\"the only bird […]\" carries the second half. The opening \"Hang gliders and paragliders know it well\" claims something about pilots' familiarity that the grounds do not say.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Drones surveying mines in Australia are reported to have been attacked and destroyed by it too.",
+   "key_sha256": "0a867044125f9dd54dc3b8921a852c32fcc1f1fb2aea46c58bce1df8f31d0c1c",
+   "note": "The ground says \"reported to attack […]\", and the line keeps \"reported\".",
+   "rests_on": [
+    "wp:Behaviour/p3/s4"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A good-sized nest can tip the scales at well over 400 kg.",
+   "key_sha256": "f771111c7192a9d45e071bde433e5d575ed9ea4062f68083f47b44e15f0ea008",
+   "note": "The ground says \"Good sized nests […]\", and the line keeps both the figure and the hedge.",
+   "rests_on": [
+    "wp:Nests/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A regiment of the Australian Army has one of these eagles for its mascot, and calls it Courage.",
+   "key_sha256": "b40ebcabf67ee1f1e8632ed0d1579b3c91f45eeb3a7d4d6cc296bf6e05d77c4e",
+   "note": "The ground says \"The regiment's mascot […]'\", and the other ground names the 2nd Cavalry Regiment of the Australian Army.",
+   "rests_on": [
+    "wp:Iconography/p2/s1",
+    "wp:Iconography/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1997 Corporal Courage II flew off in training and was not found for two days. Charged with being absent without leave, he was reduced to trooper.",
+   "key_sha256": "f11e5081d1c44a9e73e3b5e1f5cdbc8f7427f69fa0e206bb221b096c5a68c477",
+   "note": "The grounds say \"In 1997, while […]\" and \"charged with being […]\".",
+   "rests_on": [
+    "wp:Iconography/p2/s4",
+    "wp:Iconography/p2/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English ornithologist, described it first, in 1801. He named it Vultur audax.",
+   "key_sha256": "4b955f77eace84904e5155439f4962f4fb738bfbd95b1f9c2e513ce35a72ea23",
+   "note": "The ground says \"first described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word audax is Latin for “bold”. Yet in general the bird is highly wary of people, even timid.",
+   "key_sha256": "5da58a0474486948977fd443c4a4e9912e76752add9f4f2b9862a6108da9d305",
+   "note": "The ground says \"Latin audax, meaning 'bold'\" and \"in general, highly […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Wedge-tailed Eagle”, and gives “Eagle Hawk” as the name used by the colonists of New South Wales.",
+   "key_sha256": "0e5cf82250f4168898f74d09b97ce57f98cb1d893ea02b0694215c5ac820b562",
+   "note": "Gould's Handbook, 1865, p. 8 gives the heading \"AQUILA AUDAX. Wedge-tailed Eagle.\" and \"Eagle Hawk, Colonists of New South […] kind of source and the year match.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A snake stands for “reptiles”.",
+   "key_sha256": "4352d908135cf056a6315d6894421a1d98aa4f279b97ed41e4aebfe5797b7a1a",
+   "note": "The picture under \"reptiles\" is a snake, judged a \"stand-in\" against the word, so saying the snake stands for reptiles is accurate.",
+   "rests_on": [
+    "wp:Mammals/p1/s4",
+    "wp:Birds/p2/s7",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "By number of prey animals at nesting time, over 21 studies together.",
+   "key_sha256": "9d002fb361786a7afc1abf6e87bc8db9248213a58a2098e8793da5c483526810",
+   "note": "The grounds say \"Out of 21 […]\" and \"prey items by […]\". The note says just that.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s5",
+    "wp:Prey_spectrum/p1/s5",
+    "wp:Prey_spectrum/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Swan River on the west to Moreton Bay on the east”, and the map does not draw it: the two ends of a stretch (“from … to …”), a river and a bay; no area of the map’s set has either name.",
+   "key_sha256": "1c57510cabd6bfefa2da6a2039ec9c266f137baa83f1ad76bd4c6c5b497dde4b",
+   "note": "\"from Swan River on the west to Moreton Bay on the east\" is a from-to stretch between a river and a bay. The map's set lists no area by either name.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “all the larger islands in Bass’s Straits”, and the map does not draw it: islands named only by the strait they lie in; no area of the map’s set has that name.",
+   "key_sha256": "19c548545428ccbe584f807fd30d4c6d57b480be5be73e7bc8211a0ea077153d",
+   "note": "\"all the larger islands in Bass's Straits\" names islands only by their strait. No map area carries that name.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865. Southern New Guinea, named in the first line below, is not drawn.",
+   "key_sha256": "d8efde0e63c6e553cf4d7c50bea6bf4f4fe46c08fcd860ea7598b98cf8d3a044",
+   "note": "The book is Gould's of 1865, and the map lists only \"Australia (main part), Tasmania\" under Lives. The line above names \"southern New Guinea\", which is not filled.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “universally spread over the southern portion of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "71c0363c3cc3929a641def2d7856d0bc5690bf1e9c2b579e2ad10ccbb135dc3a",
+   "note": "\"universally spread over the southern portion of Australia\" says the bird is found in Australia. The book means only the southern part, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “as numerous in Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aa6b568c93a34c10dbea08daa1fda27d2ebaa67d8a81cf0a23cdecd0d7ec8a70",
+   "note": "\"it is also as numerous in Tasmania\" names Tasmania and says the bird is found there, which fits Lives.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "17602af324dea9708f4511964ab303144c3e18d576838ec7a69e5b5779c438da",
+   "note": "The sentence gives only \"the subspecies is […]\". That is a state listing of a subspecies, not a Red List status of the bird.",
+   "rests_on": [
+    "wp:Status_in_Tasmania/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The biggest bird of prey in Australia",
+   "key_sha256": "469bdce496eef13f07c511e7f6218f79c17669427811b3b331bb07d845134136",
+   "note": "The grounds say \"the largest bird […]\", and the title says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Size/p1/s6",
+    "wp:Size/p1/s6",
+    "wp:Size/p3/s2",
+    "wp:Size/p3/s1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3f29bf50d918d2be34a9b2cafeeaf98c0fc18a1d213bb91fd3c793e06109e6a9",
+   "note": "The lines under the title give weights, the size difference between the sexes and the colour (\"black appearance\"). These are size and look.",
+   "rests_on": [
+    "wp:Size/p1/s5",
+    "wp:Size/p1/s5",
+    "wp:Size/p1/s3",
+    "wp:Size/p1/s4",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "821f5183b0fb6db97b32031682a9ce32e914e681d43def7fd75311176bd4c61b",
+   "note": "The figure under the label comes from Wikidata: \"litter size: 2\". The label claims nothing more.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label only introduces that value without claiming more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its commonest calls, in Wikipedia’s words",
+   "key_sha256": "6514df8b507baca92de0298775176ec96cefb85d5871cc33fa10c018a27a0d8a",
+   "note": "Wikipedia says \"The commonest calls […]...\", so the label \"Its commonest calls\" matches the words it stands over.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "eat-m",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Mammals, of prey counted in nesting time: 61.3%",
+   "key_sha256": "4bae4d52a02be06ba1aefaf78a84aa53446b8185cb2d64db7791a0cb3dd40066",
+   "note": "Matches \"61.3% of prey […]\"; same figure, and the name fits.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "eat-b",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Birds, of prey counted in nesting time: 21.6%",
+   "key_sha256": "d7dcbaffdbbc10d16aee66ef07eb58b3436bb5fd23a685cdd923b56d48612d83",
+   "note": "Matches \"21.6% were birds\" in the same nesting-time count by number.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "eat-r",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Reptiles, of prey counted in nesting time: 13.2%",
+   "key_sha256": "f7d5a493e01039b0221cb49a5ff91bb19fe3c881e355b683c02f65834ecd407f",
+   "note": "Matches \"13.2% were reptiles\" in the same nesting-time count by number.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "soar",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It can soar for hours on end with no wingbeat, seemingly without effort.",
+   "key_sha256": "9397ead587ff1b445461dc9be71cd685540e3f9a3dd74faac51473773377fc37",
+   "note": "The grounds say \"soaring for hours […]\"; the line keeps the hedge \"seemingly\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "People helped in part, without meaning to: they provided food, such as plenty of roadkill and rabbits.",
+   "key_sha256": "780aa4f5e0370d010a3554370b38ded242636c6fffe22cb732f6f487f4fd6e0b",
+   "note": "The grounds say numbers rebounded \"due in part […]\"; \"in part\" and \"without meaning to\" are kept.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "No other bird has a name for often attacking paragliders and hang gliders.",
+   "key_sha256": "27bd099ea77d0fa87bc361583d8c6a0252d57d8b7b8d9fecd7245ecb9581908f",
+   "note": "The grounds say \"the only bird […]\". The line speaks only of the reputation, so it stays within the grounds even though it leaves out that other eagles have been recorded doing it.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "By number of prey animals, over 21 studies together.",
+   "key_sha256": "fbc30d2b28aa6fae5588b7f733d0bc56cefb2e29810750b9dec85e081bf2fabb",
+   "note": "The grounds say \"Out of 21 […]\" and \"prey items by number\". \"Over 21 studies\" can be read as \"more than 21 studies\", which the grounds do not say.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s5",
+    "wp:Prey_spectrum/p1/s5",
+    "wp:Prey_spectrum/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "By number of prey animals, in 21 studies taken together.",
+   "key_sha256": "e7b2db0398d1cd29c99f3d9fbc25954784c6a0a08b43792507bb7387ef343b99",
+   "note": "The grounds say 'Out of 21 […]', which carries 'by number of prey animals' and '21 studies taken together'. The note leaves out 'during nesting efforts', but the rows beside it already say 'in nesting time'.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s5",
+    "wp:Prey_spectrum/p1/s5",
+    "wp:Prey_spectrum/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila audax",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "A snake stands for “reptiles”.",
+   "key_sha256": "c276bb340ebb5ba4e2750297e76431772c6d58c2613abe7190b3c10a6c09d904",
+   "note": "The picture under “reptiles” is a snake (lorc/snake), judged a “stand-in” for the word. The line says only that the snake stands for reptiles and does not claim the eagle takes snakes, which the grounds (\"hunts a wide […]\") do not name.",
+   "rests_on": [
+    "wp:Mammals/p1/s4",
+    "wp:Birds/p2/s7",
+    "wp:lead/p3/s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,765 @@
+{
+ "bird": "Geopelia striata",
+ "slug": "zebra-dove",
+ "name": "Zebra Dove",
+ "sources": {
+  "wikipedia": "Zebra_dove",
+  "wikidata": "Q288485"
+ },
+ "why": [
+  "The lead is the voice: Wikipedia’s opening names the cooing as the thing this dove is known for, people keep it for its calls and hold contests, and two of its names in the Philippines echo the sound. The bars behind the English names stand under Size and look.",
+  "The book is a manual of Philippine birds of 1909: a measured male, the colours, the nest, the eggs, and how common the bird was in Luzon. Of the lands it lists the map’s set has only Siam, so the map is that fill and three lands of the native range from one sentence of Wikipedia’s; the far islands where set-free birds live are told in a line and not drawn."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Its soft cooing",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "People know this dove by its call: a cooing that is soft and pleasant, in staccato notes.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "In Indonesia and Thailand the dove is a popular pet, thanks to its calls. Cooing contests are held there to pick out the bird whose voice is best.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In the Philippines it is known as kurokutok and also batobatong katigbe (“pebbled katigbe”). The article calls these names onomatopoeic to its calls: they imitate the sound.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In his courtship display a male bows and coos, and lifts and spreads his tail as he does so.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20–23",
+        "unit": "cm",
+        "as": "20–23 centimetres",
+        "on": [
+         "wp:Description/p1/s8"
+        ]
+       },
+       "also": {
+        "label": "A 1909 book, of the adult male; its preface says all its measurements are metric:",
+        "stat": {
+         "id": "len-b",
+         "word": "len",
+         "from": "Length, 216 to 229",
+         "to": "Length, 216 to 229",
+         "also": [
+          "unit",
+          "H:p"
+         ]
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "24–26",
+        "unit": "cm",
+        "as": "24–26 cm",
+        "on": [
+         "wp:Description/p1/s8"
+        ]
+       },
+       "also": {
+        "label": "The 1909 book, one wing of five males:",
+        "stat": {
+         "id": "wing-b",
+         "word": "wing",
+         "from": "Wing, 94 to 100",
+         "to": "Wing, 94 to 100"
+        }
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure, marked there as an adult’s weight.",
+       "also": {
+        "label": "Marked “birth weight” on Wikidata:",
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a small, slender bird, and its tail is long and narrow. Above it is brownish-grey, barred in black and white.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its underside is pinkish; neck, breast and belly carry black bars at the sides. Blue-grey is the colour of the face, and the bare skin round its eyes is blue. The tail feathers end in white tips.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A 1909 book of Philippine birds describes the grown male: the front half of the head pearl-gray, the hind crown and the nape dull reddish brown, the neck decorated with sharply cut black and white bars, the middle of the breast vinaceous-pink (a wine-coloured pink).",
+      "on": [
+       "head",
+       "bars",
+       "breast"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The male’s iris is pale blue, his bill and the bare skin about his eyes blue, his legs and feet dull red. The female, the book says, is like the male.",
+      "on": [
+       "eye",
+       "female"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Parks and gardens are places where people commonly see it. Its home is lowland country: scrub, farmland and open land.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1909 book of Philippine birds says it is often found feeding in rice-fields once the grain has been harvested.",
+      "on": [
+       "rice"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats the small seeds of grasses and weeds.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Insects and other small animals without backbones are on its menu as well.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "For finding food it prefers roads, short grass or bare ground.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–2",
+        "unit": "eggs",
+        "as": "One or two white eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "A 1909 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "two oval eggs",
+         "to": "two oval eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13–18",
+        "unit": "days",
+        "as": "13 to 18 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Leaves and blades of grass, laid into a simple platform, make the nest.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A bush or a tree holds it; now and then the ground does, or a window ledge.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Both parents sit on the white eggs. Breeding goes on from September to June where the bird is native.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "It takes the young no more than two weeks to leave the nest. Once three weeks have passed they can fly well.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "A 1909 book of Philippine birds calls the nest a frail mass of twigs with scarcely any hollow. It is placed on the branch of a bush, in a small tree or, according to Whitehead, among hanging creepers.",
+      "on": [
+       "nest"
+      ]
+     },
+     "more": {
+      "id": "eggs2",
+      "say": "The 1909 book: the two oval eggs are pure white, and a nest with fresh eggs was found near Mariveles, Bataan, on February 27, 1902.",
+      "on": [
+       "eggs",
+       "found"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When she has picked a place for the nest, the female settles there and makes guttural sounds; these are to draw in males to help with the building.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It searches for food by itself or as one of a pair. Other doves do not, the article says.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "On the ground its colours hide it well.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "THA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Siam",
+       "to": "Siam"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "Southern Tenasserim",
+       "to": "Amboina"
+      },
+      "why": "five places named one after the other; no area of the map’s set has the name of any of them"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "common",
+       "from": "Luzon",
+       "to": "Luzon"
+      },
+      "why": "an island; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Thailand is filled whole for the book’s “Siam”. No other land is filled for the book: “About this map” lists the places it names that are not drawn, Luzon among them. Malaysia, Singapore and Indonesia are filled for a sentence of Wikipedia’s.",
+    "on": [
+     "range",
+     "common"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MYS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Peninsular Malaysia"
+     }
+    },
+    {
+     "area": "SGP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Singapore"
+     }
+    },
+    {
+     "area": "IDN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Indonesian islands of Sumatra and Java"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Thailand is filled from a 1909 book, which says “Siam”; Malaysia, Singapore and Indonesia for one sentence of Wikipedia’s on the native range. Each is filled whole, though that sentence names only Peninsular Malaysia and, of Indonesia, the islands Sumatra and Java. The Philippines are not filled: the book names Luzon, for which the map has no area, and Wikipedia says only that the bird may be native there. Nothing is filled for Tenasserim, or for the birds that people set free: Laos, Hawaii and the Seychelles, for example, stay plain.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its native home reaches from Java and Sumatra, two Indonesian islands, to Singapore, Peninsular Malaysia, Tenasserim and southern Thailand.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The Philippine islands, Sumbawa, Lombok, Bali and Borneo may be native ground for it as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is popular as a captive bird. Birds that got away, or that people set free on purpose, have started many populations outside the native range.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Today it can be found in Sulawesi, Borneo, Laos and central Thailand, and in Saint Helena, Réunion, Mauritius, the Chagos Archipelago, the Seychelles, New Caledonia, Tahiti and Hawaii.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1909 book of Philippine birds calls it one of the commonest species in Luzon, and says it occurs but rarely in the other islands of the Archipelago.",
+      "on": [
+       "common"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In parts of Indonesia it has become rare, because birds are trapped there for the cage-bird trade.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Yet the dove is common in most parts of the lands it lives in.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Some places have it among their most plentiful birds; the Seychelles and Hawaii are two that the article names.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "A 1909 book of Philippine birds says the dove was then brought into the Manila markets from neighbouring towns.",
+      "on": [
+       "rice"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "While it looks for food it scurries about, moving like a rodent.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1743 George Edwards, an English naturalist, put a picture of this dove in a book. He drew it near London, in Parsons Green, from a live bird at Admiral Charles Wager’s home.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "As he heard it, the bird came from the East Indies.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1909 manual of Philippine birds says this dove’s genus contains the smallest Philippine doves. The manual has this one species in the genus.",
+      "on": [
+       "small"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, gave it the name Columba striata in 1766. He set it in the genus Columba, together with all other pigeons.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In Latin, striatus means “striated”; that is where striata comes from.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today it stands in the genus Geopelia, which William Swainson, an English naturalist, introduced in 1837.",
+      "on": [
+       "wp:Taxonomy/p1/s8",
+       "H:g"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1909 book of Philippine birds heads its account “Barred Ground Dove”. Wikipedia’s article gives that name too, and “barred dove”.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its name is perkutut in Indonesia and merbuk in Malaysia.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Tukmo is another name for it in Filipino, shared with the spotted dove and with other wild doves.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "the page passed 60 statements; four names from other languages stand already"
+  },
+  {
+   "say": "The 1909 book lists Siam, Southern Tenasserim, the Malay Peninsula, the Greater and Lesser Sunda Islands, Celebes and Amboina.",
+   "on": [
+    "range"
+   ],
+   "why": "the legend shows “Siam” and the box “About this map” shows the rest; as a line under the map it said the same once more"
+  },
+  {
+   "say": "The 1909 book gives a name from Manila: Ba-to ba-tó ca-tic'-bi.",
+   "on": [
+    "name"
+   ],
+   "why": "the passage holds a prime mark (after “ca-tic”) that no font of the page carries; a box behind an “i” shows a passage whole, so the generator refuses a page that cites it. Told in the doubts"
+  },
+  {
+   "say": "The 1909 book says the female is said to be less reddish on the occiput, a difference not very obvious except where fully adult birds are compared.",
+   "on": [
+    "female"
+   ],
+   "why": "a fine point of plumage; the line keeps that the female is like the male"
+  },
+  {
+   "say": "The 1909 book says of the genus: tail long and greatly graduated, its feathers very slender; tip of the first primary very slender.",
+   "on": [
+    "tailg"
+   ],
+   "why": "terms a child of ten would need explained; the long, narrow tail is said from Wikipedia"
+  },
+  {
+   "say": "Young birds are paler and duller than grown ones; brown feathers are possible too.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ],
+   "why": "the second sentence does not say plainly whose feathers it means; Size and look has its four tiles"
+  },
+  {
+   "say": "Wikidata’s “litter size” is 2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it agrees with the book’s two eggs; Wikipedia’s figure stands on the face with the book’s words under it, and a third source would add nothing a child needs"
+  },
+  {
+   "say": "The article gives years with four of the far places: Mauritius before 1768, Hawaii 1922, Tahiti 1950, the Chagos Archipelago 1960.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "only with Hawaii does the sentence say what the year is (the bird’s introduction); the line under the map is long as it is"
+  },
+  {
+   "say": "Its nearest relatives are the barred dove of Indonesia’s east and the peaceful dove (New Guinea, Australia); both counted as subspecies of this dove until recently, and their names were often used for all three together.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "needs “subspecies” explained; kept in the doubts, because the 1909 book’s places may reach over those forms"
+  },
+  {
+   "say": "Java is now taken as the place the species was first described from.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "a term of taxonomy that a child of ten would need explained"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s9"
+   ],
+   "why": "needs “subspecies” explained; Its names has enough"
+  },
+  {
+   "say": "The 1909 book’s male and the wing of its five males as two rows of the ruler.",
+   "on": [
+    "len",
+    "wing"
+   ],
+   "why": "the data holds the two measures as quotations now, without a unit or a conversion; a measure that is no number stands in the book’s own words and is not drawn"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: Wikipedia’s sentence gives one or two eggs and stands as the figure; the 1909 book speaks of “the two oval eggs”, shown right under it; Wikidata’s “litter size” is 2 (its source is a paper on clutch sizes) and is not shown.",
+  "Days on the eggs: Wikipedia gives 13 to 18. Wikidata’s 13 days cites the Handbook of the Birds of the World, a work this site links and never copies; it is not shown.",
+  "The length: Wikipedia gives 20–23 cm. The 1909 book’s adult male stands under it in the book’s own words, “Length, 216 to 229”; the passage names no unit. The book’s preface says that all its measurements are in the metric system; it speaks of millimeters only where it tells how the inches of copied descriptions were reduced, and does not say whether this description is a copied one. So the page says “metric” and never “millimetres”, turns the figure into no other unit, and draws no bar for it.",
+  "The weight: no sentence of the article gives one. The two figures are Wikidata’s, from one paper: 47 gram marked “adult weight”, 3.5 gram marked “birth weight”. For a bird the second is presumably the weight at hatching; the page keeps Wikidata’s own word and does not say so.",
+  "The wingspan: Wikipedia’s 24–26 cm; the card prints 25. The 1909 book gives no wingspan, only one wing of five males: “Wing, 94 to 100 (98)”. The page shows “Wing, 94 to 100” under Wikipedia’s wingspan, named as one wing and without a unit. The “(98)” is left out: the passage does not say what it is (by its look the mean of the five).",
+  "The two measures of the book were numbers in the data when the page was first written, and stood as two rows of the ruler in centimetres. The builder has made them quotations (the build’s checker cannot read a number written “216 to 229”), so they stand in the book’s words and the ruler holds Wikipedia’s two figures alone.",
+  "The 1909 book’s line of places (Siam, Southern Tenasserim, Malay Peninsula, Greater and Lesser Sunda Islands, Celebes, Amboina) is a bare list in the passage; the page reads it as the places where the book has the bird. The article says that two close relatives, one of them in the east of Indonesia, were counted as forms of this species until recently, so the book’s list may reach over birds that are other species today; the list is not a line of the page, only the legend’s “Siam” and the box “About this map”.",
+  "The book’s list of Philippine islands is not among the passages (the builder could not have it read a second time) and is not shown. Of the Philippines the page has only the book’s sentence on Luzon and the other islands.",
+  "The map, the book: only “Siam” is an area of the map’s set (Thailand, under its older name). Tenasserim, the Malay Peninsula, the Sunda Islands, Celebes, Amboina and Luzon are names no area has. Celebes is today’s Sulawesi, which the set holds only as six provinces under other names; it is not filled for the book, and lies inside Indonesia, which is filled for Wikipedia.",
+  "The map, Wikipedia: one sentence on the native range fills Malaysia (clause “part”: it says Peninsular Malaysia), Singapore (clause “named”) and Indonesia (clause “part”: it names the islands Sumatra and Java, by the adjective “Indonesian”, not the country’s name). Each is filled whole, so Malaysia’s part of Borneo, and Indonesia from Sumatra to Papua, are filled though the sentence says less. Thailand is the book’s fill; the sentence’s “Southern Thailand” would name it again and adds nothing. Tenasserim is not filled: the sentence does not name the land it lies in.",
+  "The map, the Philippines: not filled. The book’s Luzon is no area of the set, and the article’s sentence says only that the bird may be native to the Philippine islands (a hedge). The sentence on the names used in the Philippines names the land in passing. So a page that rests on a manual of Philippine birds shows the Philippines plain; the line under the map says why.",
+  "The map, the released birds: Laos, Hawaii, Tahiti, Saint Helena, Réunion, Mauritius, the Seychelles, New Caledonia and the Chagos Archipelago are not filled, though one sentence names them outright and another calls the bird among the commonest of Hawaii and the Seychelles. They are populations cut off from the native range, the map would become a map of the world on which the native lands are specks, and a guide advises about six areas; Laos, which borders Thailand, was left out with the rest so that one rule holds for all of them. The lines under the map name every one.",
+  "The Manila name of the 1909 book (“Ba-to ba-tó ca-tic-bi”, with a prime mark after “ca-tic”) is not shown: the passage holds a character that no font of the page carries, and the generator refuses the page. Wikipedia’s “batobatong katigbe”, shown in the lead, looks like the same name in a newer spelling; no source in hand says so.",
+  "The article’s sentence on the two Philippine names ends with “onomatopoeic” after both; whether it means both names or the second alone is not plain. The page says “these names”, as the sentence stands.",
+  "“Vinaceous-pink” is glossed as a wine-coloured pink; the book does not explain the word.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status.",
+  "Conservation’s third line is the 1909 book’s word that the dove was brought into the Manila markets; the book does not say whether for the table or the cage.",
+  "The lead is the call, which the article’s opening names as the thing this dove is known by. The bars that gave the bird its English names are under Size and look.",
+  "Length: 60 statements; the map with its legend and lines takes about 300 of the words on the face."
+ ]
+}

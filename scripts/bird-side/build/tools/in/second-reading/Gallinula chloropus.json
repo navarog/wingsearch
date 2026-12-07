@@ -1,0 +1,76 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE MOOR-HEN. Second line in capitals and small capitals with the stress marks on I and O (GALLÍNULA CHLÓROPUS), then (Linnæus). with the ligature.",
+   "words": "THE MOOR-HEN. Gallínula chlóropus (Linnæus)."
+  },
+  "name1-1": {
+   "same": true,
+   "words": "This familiar species, also known as the Water-hen, is generally distributed throughout the British Islands, and is, as a rule, stationary; though a partial migration takes place in winter from the northern districts where the cold weather is severe and continuous."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Print divides Else-where at a line end; hedge-rows has its hyphen inside a line.",
+   "words": "Elsewhere the Moor-hen manages to exist very well during frosts, resorting to running streams when ponds are frozen over, and finding shelter in plantations, hedge-rows and thick bushes."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "Single curly quotation marks in the print, set off by spaces; the full stop stands inside the last one (marsh.’).",
+   "words": "Its trivial name had its origin at the time when ‘moor’ was equivalent to mire or ‘marsh.’"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Throughout the rest of Europe it is more or less common in suitable localities, and is resident in the Canaries, Madeira and the Azores, as well as in Africa north of the Sahara; its numbers in the last being reinforced by migrants from the north in winter."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "From Ceylon and the Philippines northward our Moor-hen is resident in Asia up to the main island of Japan, and it breeds as far north as Lake Baikal in Siberia."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The nest is generally built in wet places, among reeds, sedge and other aquatic plants or on the roots of alders; but it is often placed on branches of trees and thorn-bushes over water, even twenty feet or more from the ground."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "Typha in italics inside round brackets; &c., with full stop and comma.",
+   "words": "The materials employed are dry reed-flags (Typha), sedge &c., matted together, and the birds have been known to raise the structure when an inundation was threatened."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Both decimal points are raised points set high (1·65 and 1·2); range 7–9 with a short dash; measure-ments divided at a line end.",
+   "words": "The eggs, 7–9 in number, are buffish-white speckled with reddish-brown: measurements 1·65 by 1·2 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "some-times divided at a line end.",
+   "words": "Incubation, which lasts three weeks, sometimes begins in March, and two if not three broods are produced in the season; the young from the first nest assisting their parents in building another, and even in taking care of the second brood."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "larvæ with the ligature; procur-able divided at a line end.",
+   "words": "The Moor-hen usually feeds on slugs, worms, grass, grain when procurable, insects and their larvæ; but it will also devour the young of other water-fowl, and is very pugnacious towards the latter, as well as to members of its own species."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The print has crek-rek- at the end of a line and rek, on the next: the second hyphen falls at the line end, so the print alone cannot show whether it belongs to the word (crek-rek-rek) or is only the division; the first hyphen is inside the line.",
+   "words": "The call-note is a loud crek-rek-rek, several times repeated, especially towards evening."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "olive- stands at the end of a line and brown on the next: the hyphen of olive-brown falls at the line end, so the print alone cannot show whether it belongs to the word. All other hyphens (reddish-hazel, iron-grey, tail-coverts, greenish-yellow) are inside a line or complete on it.",
+   "words": "The adult has the fore part of the bill yellow, base and frontal plate red; irides reddish-hazel; upper parts chiefly dark olive-brown; head, neck and under parts dark iron-grey, with some white streaks on the flanks; belly and vent greyish; median tail-coverts black, in strong contrast with the conspicuously white lower coverts; legs greenish-yellow, with a red garter above the tarsal joint."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Raised point in 6·75; picture shows Length at the end of the line above and 13 in. ; wing 6·75. on the next.",
+   "words": "Length 13 in.; wing 6·75."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Length ends one line, 13 in. begins the next.",
+   "words": "Length 13 in."
+  }
+ }
+}

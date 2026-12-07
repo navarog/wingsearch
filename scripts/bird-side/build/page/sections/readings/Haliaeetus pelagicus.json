@@ -1,0 +1,916 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule, no other eagle on Earth weighs as much as this one.",
+   "key_sha256": "c45d4b6780b77c8eb9cff8d5683acaf37fd82bb2817c91092c8eb3d173a3f7db",
+   "note": "\"Typically, it is […]\": \"as a rule\" keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 5–10 kg",
+   "key_sha256": "201d09a9870471e65f3493a41afb488cf1f69f935ddcfa73c876704486d5eaaf",
+   "note": "\"at about 5 […]\": the number, the unit and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, tip to tip: 1.95–2.50 m",
+   "key_sha256": "43718eff6bc35b9e5fe9f046e1a9e77c2034972a0e63dea94f20b90193a03302",
+   "note": "\"The wingspan is […]\": the figure is the wingspan, not the wing chord.",
+   "rests_on": [
+    "wp:Size/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By some other measures the Philippine eagle and the harpy eagle may be bigger.",
+   "key_sha256": "571ee3bef5d07fe802b62f906669c01ace6bc88cb492647a5912f7d8586568e7",
+   "note": "\"in some other […] the Philippine eagle\": the line is the same claim turned round, and it keeps \"may\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average it seems to weigh about half a kilogram more than a harpy eagle, and over a kilogram more than a Philippine eagle.",
+   "key_sha256": "892165e9b72da77536c7b35badee95420527d459f6900f08ce008647808b89d6",
+   "note": "\"seems to outweigh […]\": the hedges \"seems\", \"around\" and \"more than\" are kept.",
+   "rests_on": [
+    "wp:Size/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 85–105 cm",
+   "key_sha256": "6c5f8ce877b4b3228c4eefbbdf0626808b5f86f01ed491947e2df78954ab25f1",
+   "note": "\"can range in […]\": the line gives the same span for total length.",
+   "rests_on": [
+    "wp:Size/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 6.2–9.5 kg",
+   "key_sha256": "12a7f1657672a24d76c1861c1f7cdc937c0856639b18806cee0b5f15a3f01a5a",
+   "note": "\"Females vary in […]\": the figure is said of females, as in the source.",
+   "rests_on": [
+    "wp:Size/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 4.9–6.8 kg",
+   "key_sha256": "80c2de185d471eb25dbdd2d2bc59d7c01bc328fad2d9267494436e3024e19fd2",
+   "note": "\"males are rather […]\": the figure is said of males, as in the source.",
+   "rests_on": [
+    "wp:Size/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is dark brown to black for the most part. White stands out strongly on parts of its wings, its thighs and its tail; eyes, bill and feet are yellow.",
+   "key_sha256": "2018954d7eb34e800e2fd1277086ea9992491a9b0521af5ec7b9577ee677ae5e",
+   "note": "\"Mature ... mostly dark brown […]\" and \"The eyes, bill […]\": \"parts of its wings\" is a fair plain rendering of the coverts.",
+   "rests_on": [
+    "wp:Plumage/p1/s1",
+    "wp:Plumage/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Probably no eagle alive has a bigger bill.",
+   "key_sha256": "b0d05dd11a8b89edebe8d32960334770b503f5565ba912e0ffec904fbc0e3a59",
+   "note": "\"bill is probably […]\": the hedge \"probably\" and \"living\" are both kept.",
+   "rests_on": [
+    "wp:Standard_measurements_and_physiology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests by the sea, and beside big rivers where old trees grow.",
+   "key_sha256": "206f8458acd588d9ea6cc9c6466a34983c628aad92bf440305722d299beb1256",
+   "note": "The grounds say nests are on the coast […]\". The line leaves out the rocky outcrops and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Kamchatka, eagles spend the winter in river valleys and forests close to the coast.",
+   "key_sha256": "22116cac154bbebd18d5b9921d69df8578047f7fb90918e1f30ccef5e6cdb68e",
+   "note": "The grounds say \"On Kamchatka, eagles […]\". The line drops the irregular distribution, which is an allowed omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish is its main food. On rivers, salmon and trout are its favourites.",
+   "key_sha256": "37ee1111a68960d2304df721496e7b2255ecf201401b7871b0b8063df4d05dbf",
+   "note": "The grounds say \"mainly feed on […]\". The line keeps both the hedge and the river setting.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Kamchatka and along sea coasts, water birds are what it catches most.",
+   "key_sha256": "d654c3f9f12ee5da2aafabfedf2be9270d62e4a2df64452a4b65cdd807e29cdf",
+   "note": "The grounds say \"Along the sea […]\". The line matches this.",
+   "rests_on": [
+    "wp:Diet/p4/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "fishshare",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How much of their food is fish, where they nest on the Amur: about 80%",
+   "key_sha256": "bb43c2df5cede5681811abed73896d99332302ccf27b0b9bc0f766ec4a457907",
+   "note": "The grounds say \"Fish make up […]\". The figure, its hedge and its scope match.",
+   "rests_on": [
+    "wp:Diet/p4/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–3 eggs",
+   "key_sha256": "7d2fe98c60222b276c375c30eb1b496b57a7905c767c05aaf85da2fb171a286a",
+   "note": "The grounds say \"Clutches can contain […]\". The figure matches.",
+   "rests_on": [
+    "wp:Reproduction/p2/s7"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 39–45 days",
+   "key_sha256": "f5a9c2a149626c413716d4aa6f95797ea30418cc96056bf2999498dd052db75a",
+   "note": "The grounds say \"incubation period around […] line's \"about\" keeps the hedge, and the span matches.",
+   "rests_on": [
+    "wp:Reproduction/p2/s9"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a bulky pile of twigs and sticks. It usually sits 15 to 20 m above the ground, high in a tree or on a rocky outcrop.",
+   "key_sha256": "db916f2fd6437150cfdabf61266b642893cf6c3e8ceb9db6ad5369e710477593",
+   "note": "The grounds say \"bulky aeries made […]\" and \"usually place such […]\". The line keeps \"usually\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest’s height: up to […]",
+   "key_sha256": "aed213ffaba09a33b330d46a1a798c9de6f435fe63136fa2f3b00263260a56b4",
+   "note": "The grounds say \"at a height […]\". Paired with the diameter, this is the nest's own size, not how high it is placed, which the next sentence gives as 15–20 m. The figure and \"up to\" match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest’s width: up to 2.5 m",
+   "key_sha256": "22868705b4c93a6ad4015edd3ae2e9d2555b7c551615cf79b6cfb3495dafc2a3",
+   "note": "The grounds say \"diameter up to […]\". Calling the diameter the width is a plainer word, and the \"up to\" hedge is kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are greenish-white. The first are laid about April to May.",
+   "key_sha256": "1e0a45a7b212798b5e7c0c122ce2a075ea8c7894280ee4f142ebd267288517df",
+   "note": "\"They lay their […]\" carries both the colour and the hedged timing.",
+   "rests_on": [
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By August or early September the young have fledged. Usually only one chick lives to be grown up.",
+   "key_sha256": "acb521a313f7f430dc3bfb10d5277be24aa1fbdc10beae8aa03081551454b682",
+   "note": "\"The eaglets fledge […]\" and \"Usually, only one […]\" are matched, with the hedge kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s11",
+    "wp:Reproduction/p2/s8"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly hunts from a tree or a rock ledge 5 to 30 m above the water, and dives on its prey.",
+   "key_sha256": "3347cf7e99370afb70b723b2e8e8d8197e45381000550aa20e2b247476da4139",
+   "note": "\"hunt most commonly […] ... above the water\" and \"prey is captured […]\" match. Leaving out hunting on the wing is no fault.",
+   "rests_on": [
+    "wp:Diet/p7/s1",
+    "wp:Diet/p7/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sometimes stands on a sandbank or an ice floe, in shallow water or close to it, and grabs fish as they pass.",
+   "key_sha256": "73baef018022c7ca84fb1241210c07050384b4e0005a34f269076449021f3fcc",
+   "note": "\"sometimes hunt by […]\" matches, with \"sometimes\" kept.",
+   "rests_on": [
+    "wp:Diet/p7/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These eagles mostly keep to themselves. But in August and September many gather on rivers rich in spawning fish.",
+   "key_sha256": "7e3fa3cc264f644aa163be33f3203cab2a83d8f326aa560cf8722889e6f5c83b",
+   "note": "\"normally solitary birds\" and \"Relatively large numbers ... congregating on particularly […]\" carry the line.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Up to 700 together have been reported on Kamchatka, though groups are usually far smaller.",
+   "key_sha256": "e2bb6aea9632a48855bbc2b0a06dd868c9da2cc0ef0691d2a252753b22cbae2b",
+   "note": "\"On Kamchatka, aggregations […]\" matches.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kamchatka, Sakhalin and Khabarovsk are filled whole, though the sentences name the Kamchatka Peninsula, northern Sakhalin and the Khabarovsk stretch of a coast. North and South Korea are both filled for the one name Korea.",
+   "key_sha256": "063c37465b3a45b2209af1f36623e82bba5bb694078d4373a5afd68112764240",
+   "note": "The legend and the map's words show Kamchatka, Sakhalin and Khabarovsk filled whole, and South Korea and North Korea both filled for \"Korea\". The sentences name \"Kamchatka Peninsula\", \"northern Sakhalin\" and \"Khabarovsk region of […]\", as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p2/s4",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives only on the coasts of north-eastern Asia: in Russia, Japan, Korea and China.",
+   "key_sha256": "5274f2afd6e9682a5e731b19022be27f3ee21ad02246145e1b96279c6c100d98",
+   "note": "\"endemic to coastal […]\" carries \"lives only on the coasts\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Russia it breeds on the Shantar Islands and northern Sakhalin, along the lower Amur, on the coasts round the Sea of Okhotsk and on Kamchatka.",
+   "key_sha256": "f7db2b94368e8e65a5747e744f8fbdd442ed3019e7bb08accaac08e32744bd14",
+   "note": "\"breeds on the […]\" matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most spend the winter further south, on the southern Kuril Islands and on Hokkaido in Japan.",
+   "key_sha256": "e64531da25c344f6ed59b8488a820da6fa311bdc645d0442f8e4cb2a2b6f5f13",
+   "note": "\"Most birds winter […]\" matches, with \"most\" kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every winter, thousands are pushed south by the ice that drifts on the Okhotsk Sea.",
+   "key_sha256": "1a2e95382edc3539e98ddd8e7ba048c35563efc64c3a6e9cb8f1e5a8c0d555ff",
+   "note": "The grounds say \"Each winter, drifting […]\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "pairs-kor",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Koryakan mountains and Penshina bay: over 1,200 pairs",
+   "key_sha256": "3adc1275d340ad824080b94f94a6f7bcfd5811b3470ba8f98747f4ad518af301",
+   "note": "The grounds say \"In the mountains […]\". The place, the number and the hedge \"over\" all match.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "pairs-amur",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lower Amur: 600 pairs",
+   "key_sha256": "c8543c75f1a1afb7c336120ea3b61ce66531f947a7ca38475eefa227a4ab0d4e",
+   "note": "The grounds say \"Another 600 pairs […]\". The figure carries no hedge in the source either.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "pairs-kha",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Khabarovsk region: about 500 pairs",
+   "key_sha256": "2eadd0c55032ba3cc94a552c10950a246aa4428e0ccfad0a116a1b0a3b0358dd",
+   "note": "The grounds say \"About 500 pairs […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "pairs-all",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs in all: about 3,200 pairs",
+   "key_sha256": "65b96290f123772cbb59276bfa8a350ab37928c1f19b32121bcc6182b357614d",
+   "note": "The grounds say \"The total population […]\". \"About\" matches \"around\", and the figure is named as breeding pairs.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s7"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main threats: its habitat is being changed, industry pollutes, and too much fishing leaves it less prey.",
+   "key_sha256": "9aa8a411d26d355181b402762bf9c6c56b798772b57e4774798e5918a7d842ee",
+   "note": "The grounds say the threats \"mainly include habitat […]\". \"The main threats\" keeps the sense of \"mainly\", and the source's sentence can be read as tying the prey loss to overfishing.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Hokkaido, eagles that feed on deer left by hunters risk lead poisoning from the shot.",
+   "key_sha256": "420ac58614da6c66c3f0cd7dbc2de353bc169bac3f95dde4002f562d7c0e06ee",
+   "note": "The grounds say eagles on Hokkaido \"scavenged on sika […]\". Leaving out \"in some areas\" and \"increasingly\" omits detail but claims nothing more.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers today are estimated at 5,000 and are going down.",
+   "key_sha256": "110c6e4639475de5fb656688b3c8e87d82e6012e1d683dc2aa29fc7bac50a177",
+   "note": "The grounds say \"The current population […]\". The hedge \"estimated\" is kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is protected by law, and Japan counts it as a national treasure.",
+   "key_sha256": "db4dd1be40d13c44a0cf3eb8087702c37e4096c1928504685b75145fa76f07d5",
+   "note": "The grounds say \"They are legally […]\", which the line restates.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of these eagles has been wandering about North America. It was first seen in Alaska in August 2020, and has been nicknamed Stella.",
+   "key_sha256": "1cf21c101d02efce91729d3da002c556b9cdd1cf6ed33988f628c0f12841b178",
+   "note": "The grounds say \"A single individual […]\" and that it was \"nicknamed 'Stella'\". The line matches both.",
+   "rests_on": [
+    "wp:Vagrancy/p1/s1",
+    "wp:Vagrancy/p1/s9"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it may walk right up to fishermen it has met before, to within a few feet. With strangers it is wary and keeps away.",
+   "key_sha256": "60fbf4b73f660f3ba50093176e8182cc73bf5e6c9e716c14984200a8c1d09a91",
+   "note": "Grounds: 'may walk boldly […]' and 'behave warily and […].' The line keeps the 'may' and the limit to familiar fishermen.",
+   "rests_on": [
+    "wp:Diet/p3/s4",
+    "wp:Diet/p3/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One study reckoned that some seal pups it flew off with were 9.1 kg or heavier. If that is true, no bird is known to have carried more; but nobody checked the weights.",
+   "key_sha256": "c2e1ece36a87ff02709cce4d729614d808dd95779781afc4cc37045029c48ae8",
+   "note": "Grounds: 'estimated in one study ... some seal pups […].' The line keeps the estimate, the 'some', the 'if true' and the lack of checking.",
+   "rests_on": [
+    "wp:Diet/p6/s8"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its official name with the International Ornithologists’ Union is Steller’s sea eagle, after Georg Wilhelm Steller, a German naturalist.",
+   "key_sha256": "368dba1096517ecbcea2c8ef4730f03b35cc1f4673fe9303171259c4d5bc1640",
+   "note": "Grounds: 'Steller's sea eagle […]' and 'named after the […].'",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it the Pacific sea eagle; two more names are white-shouldered eagle and Steller’s fish eagle.",
+   "key_sha256": "6d67e0a2ca62a15b2f218eb421334ae3e3cc22d7faa85b1f40af3e2404e08c69",
+   "note": "Grounds: 'also is known […].'",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Japanese it is ō-washi, the large or great eagle; in Korean chamsuri, the true eagle.",
+   "key_sha256": "644c09e401a20624c4962749f41b9d14dd8428cd72153592618894020c449813",
+   "note": "Grounds: 'ō-washi (large […])' and 'chamsuri (true eagle).'",
+   "rests_on": [
+    "wp:Taxonomy/p2/s5",
+    "wp:Taxonomy/p2/s6"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peter Simon Pallas described it first, in 1811, as Aquila pelagica. In Ancient Greek, pelagos is the open sea.",
+   "key_sha256": "f8a94e02df01575348af3a17e20f4302ad6d2fb59df10b14a44201181c318f7f",
+   "note": "Grounds: 'described initially as […]' and 'Ancient Greek pelagos […].' Leaving out 'Prussian' is not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The females are the heavier birds.",
+   "key_sha256": "dabc5d2222466dd8d43ad9aa6a312a6a917aaef0562e4aa6fbba3532ed52f582",
+   "note": "Grounds: females weigh '6.2 to 9.5 kg', while 'males are […]' at '4.9 to 6.8 kg'.",
+   "rests_on": [
+    "wp:Size/p1/s2",
+    "wp:Size/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ducks are among the water birds it takes; crabs it may eat when it gets the chance.",
+   "key_sha256": "3108ecbad548b47193251081a03f8fdca3042b8c7b01d580244117380bab0cab",
+   "note": "Grounds: 'Water birds taken […]' and 'may supplement its […] ... crabs ... when given the opportunity.' The line keeps the hedge.",
+   "rests_on": [
+    "wp:Diet/p4/s3",
+    "wp:Diet/p5/s6"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Russia, Japan and China, named whole in the first line below, are filled only in the parts the legend lists. The sea, the river and the island groups in the other lines have no fill of their own.",
+   "key_sha256": "2ec1539a11b85c44b224897e28c0b7a3d485d412142e1303aec809212b86f3e0",
+   "note": "The map fills Khabarovsk and Kamchatka, Sakhalin and Hokkaido, both Koreas and Northeast China; the Sea of […] Amur, the Shantar Islands and the Kurils have no fill of their own. Korea, also named in the first line, is filled whole, which the note's claim about Russia, Japan and China does not contradict.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p2/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Interspecific_competition/p2/s5",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kamchatka” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Kamchatka Peninsula”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "289a48e27316b6052f3a7b4c0ca7ca989ecab9a38e8053407b4c290d765cab80",
+   "note": "Grounds: 'Steller's sea eagle […]' states breeding there, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sakhalin” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Sakhalin”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "86abdb2a950a77d8c145ec614cadb48278cacfbd3b558a17db08e6b993fbdbc0",
+   "note": "\"breeds ... on northern Sakhalin\" names part of Sakhalin as a breeding place. Under the page's rule a part fills the whole land; the source means only the north.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Khabarovsk” is filled and listed under “Lives”, for these words of Wikipedia’s: “Khabarovsk region”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4144a00c380e2642a15e3fa651865649f60b7636223094468a735ab6fe6d3769",
+   "note": "\"About 500 pairs […]\" says the bird lives in that region. The words cover only the coastal part of Khabarovsk, which the rule allows.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Hokkaido” is filled and listed under “Winters”, for these words of Wikipedia’s: “Hokkaidō”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cce14f181a549c4f37ef68af3eb6ae67d32c656a31c967d3fe081198a0afe7da",
+   "note": "\"Most birds winter ... in ... Hokkaidō, Japan\" names Hokkaido as a wintering place. The hedge \"most\" is about the birds, not about the land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “South Korea” and “North Korea” are filled and listed under “Winters”, for these words of Wikipedia’s: “Korea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a80508dbb5dc9d4df101cd0a5d8a7232b4def329738005619b8557e0c031c702",
+   "note": "\"Many eagles migrate ... to Korea ... in winter\" says only \"Korea\". It is unclear whether that means the whole peninsula, so whether it carries the fill for both North Korea and South Korea is uncertain.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northeast China (People's Republic of China)” is filled and listed under “Winters”, for these words of Wikipedia’s: “Northeast China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "113d3f5a7129e4419b674ba67ba27aad319ddea892a46a1fcddd10c331bd6d9e",
+   "note": "The sentence is about co-occurring with cinereous vultures \"during the winter […]\". It implies winter presence but names the land in passing in a sentence about something else.",
+   "rests_on": [
+    "wp:Interspecific_competition/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bae881d075f5b666fb2cc33959a352e35f32fca514542f936519a81c92f8eb0a",
+   "note": "\"listed as vulnerable […] ... IUCN Red List\" states the same status and gives no year.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e408b3951133983a78fac0d73bb81b32e0bc10f690568503e870925e19eb0795",
+   "note": "\"classified as vulnerable […]\" states the same status and gives no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The heavyweight eagle",
+   "key_sha256": "0bdcf9a6bb8db43263f9fc81bf856ab4128e7011fe324ddc29a302a9467b47b7",
+   "note": "\"Typically, it is […]\" and its weight exceeds the harpy's and the Philippine eagle's on average. The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "wp:Size/p3/s1",
+    "wp:lead/p1/s5",
+    "wp:Size/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "eeac352807da58d8dd90253db6f7d8539198a7437d2221216cbcaec535b9236b",
+   "note": "The lines under it give total length, weights, plumage colours and the bill, which are size and look as the title says.",
+   "rests_on": [
+    "wp:Size/p2/s2",
+    "wp:Size/p1/s2",
+    "wp:Size/p1/s2",
+    "wp:Plumage/p1/s1",
+    "wp:Plumage/p1/s5",
+    "wp:Standard_measurements_and_physiology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two is the average.",
+   "key_sha256": "ab39b258e17c447a3f4fc41d4da69e9ed9bc1626188bbb8978d4702bc21b70a3",
+   "note": "\"Clutches can contain […].\"",
+   "rests_on": [
+    "wp:Reproduction/p2/s7"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label only says what the card gives for the nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its cry, in Wikipedia’s words",
+   "key_sha256": "787d0410065283d8b86f6dececaafaab324a956dec2adcffe63091a7fa1bb690",
+   "note": "The sentence says the bird \"is known to […] the label truly introduces those quoted words; leaving out the honking calls is an omission, not a claim. The sentence names the bird as Steller's sea eagle, which the grounds do not tie to the name Pacific Sea-Eagle, so I take it as this species.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "fishbig",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Fish it quite often takes can weigh: up to 6–7 kg",
+   "key_sha256": "222fd4e301f5fed686aea5a1b0e7769812d190d6ee31b8775cd117b76f4dc124",
+   "note": "The source says \"not infrequently preys […]\". The figure, unit and \"up to\" match, but \"quite often\" may read stronger than the litotes \"not infrequently\".",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Kamchatka, Sakhalin and Khabarovsk are filled whole, though the sentences name the Kamchatka Peninsula, northern Sakhalin and the Khabarovsk stretch of a coast.",
+   "key_sha256": "f3b7a3aee746b0c36c15c5ce12da5cae8473c271fa0cc8a1ed6b6955d4467e76",
+   "note": "The sentences name \"the Kamchatka Peninsula\", \"northern Sakhalin\" and \"the Khabarovsk region […]\". The map fills Kamchatka, Sakhalin and Khabarovsk, so the line describes the gap correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of the four countries in the first line below, Russia and Japan are filled only in the parts the legend lists; Korea and China are not filled. The sea, the river and the island groups in the other lines have no fill of their own.",
+   "key_sha256": "cff2b42bc80278cdaf1e881b708b0b19d9c75f37660ab797cfd5be785f7ffbc4",
+   "note": "The map fills only Khabarovsk, Kamchatka and Sakhalin in Russia and Hokkaido in Japan, and nothing in Korea or China. The Sea of […] Amur, the Shantar Islands and the Kuril Islands are named in the lines but have no fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p2/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "fishbig",
+   "kind": "fig",
+   "round": "603",
+   "verdict": "true",
+   "line": "Not rarely it takes fish that weigh: up to 6–7 kg",
+   "key_sha256": "3f22ba6ce00fa15ab922c24a056b9e8d5014e25eb3621b02ae4bebea7282406b",
+   "note": "The source says \"not infrequently preys […]\". The line's \"Not rarely\", \"up to\" and \"6–7 kg\" keep the hedge, the figure and the unit.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "Ducks are among the water birds it takes; crabs it may eat when it gets the chance.",
+   "key_sha256": "9c419ef0b8b0d1756ebea3bca86af298c9890158137bade9a497d9a5c359b150",
+   "note": "\"Water birds taken […]\" carries the first half. \"may supplement its […] ... crabs ... when given the opportunity\" carries the second, with its hedge kept as \"may ... when it gets the chance\"; both pictures fit their words.",
+   "rests_on": [
+    "wp:Diet/p4/s3",
+    "wp:Diet/p5/s6"
+   ]
+  }
+ ]
+}

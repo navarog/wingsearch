@@ -1,0 +1,50 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The English names are printed in capitals and small capitals (LITTLE AUK, SEA-DOVE, DOVEKEY ...), taken as type style; the D of SEA-DOVE is a small capital. The stress mark after 'al' is a short slanting stroke in print, given in the words as a straight apostrophe. The line goes on with 'Adult', not compared.",
+   "words": "A. al'le. (The specific name duplicates the generic. Fig. 740.) Little Auk. Sea-dove. Dovekey, Dovekee or Dovekie. Rotch, Rotche or Rotges. Alle."
+  },
+  "summer-1": {
+   "same": true,
+   "note": "'con-spicuous' is divided at a line end in print.",
+   "words": "Adult ♂ ♀, in summer: Head, neck, and upper parts, glossy blue-black; sides of head and neck with throat and jugulum sooty brown; scapulars edged and secondaries tipped with white, forming conspicuous patches; touches of white about eyes."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Print reads: Length 8.50 ; extent 15.50 ; wing 4.75–5.25 ; tail 1.50 ; tarsus 0.80 (then '; middle toe and', not compared). Decimal points are full stops on the line. The mark between 4.75 and 5.25 is a short rule that I read as an en rule; the cut-out has no hyphen beside it to measure against, so en rule against hyphen is not certain. The t of 'Length' is a little smaller and thinner than its neighbours but is a t.",
+   "words": "Length 8.50; extent 15.50; wing 4.75–5.25; tail 1.50; tarsus 0.80"
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 8.50"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 15.50"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "North Atlantic, both coasts, and Polar seas; in North America S. in winter to the Middle States or beyond."
+  },
+  "storms-1": {
+   "same": true,
+   "words": "Overtaken by storms at this season, this little bird is not seldom blown inland — to Michigan, for instance."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "It is very abundant at its breeding grounds in the far North, being one of the most boreal of birds."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The range 1.60–1.85 is divided at the line end after the dash.",
+   "words": "Egg single, 1.60–1.85 × 1.10–1.25, pale greenish-blue, unmarked."
+  },
+  "cap740-1": {
+   "same": true,
+   "note": "'FIG.' is printed in capital and small capitals, taken as type style.",
+   "words": "Fig. 740. — Sea-dove, nat. size."
+  }
+ }
+}

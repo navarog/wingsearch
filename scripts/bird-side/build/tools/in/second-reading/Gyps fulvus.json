@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Not certain: the mark after 1192 is a little blurred and may show a slight tail, but reads as a full stop as in the other headings. The first u of 'Vulture' is a broken sort (looks like a dotless i) but the word reads as Vulture.",
+   "words": "1192. Gyps fulvus. The Griffon Vulture."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "i-dots of 'in' (horny in), 'birds' and 'iris' not visible (worn).",
+   "words": "Bill horny brown or dusky yellowish, paler on the culmen in adults, greenish horny in younger birds; cere black; iris brownish yellow; legs and feet dirty yellow to greenish grey; 3rd primary longest."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points raised (4·5, 4·25, 3·1); a short dash stands between 26 and 29, as given.",
+   "words": "Length 41 to 47; tail 13; wing 26–29; tarsus 4·5; mid toe without claw 4·25; bill from gape to point 3·1."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'Baluchistan' is divided at the line end (Balu-chistan). i-dots of 'Sind' and of both i's of 'Sikhim' not visible (worn); a speck under the r of 'Northern' and marks in the right margin are blemishes of the scan.",
+   "words": "Southern and South-western Europe, Northern Africa, and South-western Asia; common in Afghanistan, Baluchistan, the Punjab, Sind, and Rajputana, the range in India extending east as far as Nepal and Sikhim, and south to Khandesh and the Deccan."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "i-dots of 'white' and 'sticks' not visible (worn).",
+   "words": "The Griffon generally breeds on rocky cliffs in colonies, and lays a single white egg, about February, in a loosely constructed nest of sticks."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Decimal points raised (3·65, 2·7). The i-dot of the second 'is' is not visible (worn).",
+   "words": "Occasionally, but very rarely, the egg is slightly spotted; the average measurement is 3·65 by 2·7."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The print goes on after 'ranges' with a comma and further words, outside the words given.",
+   "words": "Solitary nests on trees have been observed in North-western India; but in Sind I have no doubt these Vultures breed on the cliffs of the Khirthar and other ranges"
+  },
+  "head-1": {
+   "same": true,
+   "note": "Not certain: 'hair-like' is divided at the line end after 'hair-', so the print cannot show whether the hyphen belongs to the word or only marks the division; the words give 'hair-like'. The second 'white' is worn and looks like 'wlute' (h and i run together, no dot); i-dots of 'with', the first 'white' and 'passing' not visible. The print goes on with a semicolon after 'neck', outside the words given.",
+   "words": "Head thickly covered all round with short white hair-like feathers, passing into white down on the neck"
+  },
+  "same-1": {
+   "same": true,
+   "note": "The i-dot of 'in' (skins in) is not visible (worn).",
+   "words": "It should be remembered that many specimens of Vulture skins in European museums are faded and bleached by exposure; but, so far as I can see, the Indian bird is absolutely identical with the European."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The acute accent on the a of Godávari is printed (small but visible).",
+   "words": "Ball records the species from Manbhoom, and I once saw a large Vulture, that must, I think, have been this species, on the banks of the Godávari near Dumagudem."
+  }
+ }
+}

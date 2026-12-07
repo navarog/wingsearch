@@ -1,0 +1,64 @@
+{
+ "bird": "Passer domesticus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "found almost all over Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "lives",
+   "words": "the House-Sparrow occurs in Madeira",
+   "fact": "map2"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "along the inhabited portions of Siberia",
+   "fact": "map3"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "Siam, Burma",
+   "fact": "map4"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Siam, Burma",
+   "fact": "map4"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "parts of North Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Morocco to the Albert Nyanza; while it swarms in South Arabia and at Aden",
+   "why": "the first two are the ends of its range in Africa (“from … to”), not places of their own; no area of the map’s set is named South Arabia or Aden",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Indian region, as far west as Southern Persia",
+   "why": "no area of the map’s set is named the Indian region, and Southern Persia is a limit (“as far west as”)",
+   "fact": "nd2"
+  },
+  {
+   "words": "to Daüria; but not to Japan or China",
+   "why": "Daüria is a limit (“to”), and the book says the bird does not reach Japan or China",
+   "fact": "nd3"
+  },
+  {
+   "words": "Introduced, like the rabbit, through officious ignorance, in Australia, New Zealand, and the United States",
+   "why": "the book says the bird was introduced there; this page fills no land for an introduced population",
+   "fact": "nd4"
+  }
+ ]
+}

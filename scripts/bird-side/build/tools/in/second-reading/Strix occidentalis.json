@@ -1,0 +1,58 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters and punctuation agree. The stress mark after 'occidenta' is printed as a short slanted stroke (like a prime); the words give a straight apostrophe in the same place. The three English names are in capitals and small capitals; the third begins the second line.",
+   "words": "S. occidenta'lis. (Lat. occidentalis, western.) Western Barred Owl. Spotted Owl. Xanthus Owl."
+  },
+  "smaller-1": {
+   "same": true,
+   "words": "Toes feathered as in S. nebulosa. Decidedly smaller than that species, and otherwise readily distinguished."
+  },
+  "spots-1": {
+   "same": true,
+   "words": "Ground-color of upper parts much the same, but the barring broken up into spotting, for the most part; on back and wing-coverts resulting in irregular variegation, on head making small round white spots."
+  },
+  "under-1": {
+   "same": true,
+   "words": "Under parts quite different, the markings being in bars everywhere, with little difference in pattern between the belly and the breast."
+  },
+  "lining-1": {
+   "same": true,
+   "words": "The lining of the wings is fully spotted with dusky on a tawny ground."
+  },
+  "warmer-1": {
+   "same": true,
+   "words": "The general brown color of the bird is on the whole warmer than that of nebulosa."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 16.00 or more"
+  },
+  "range-1": {
+   "same": true,
+   "words": "Western U. S., southerly; has been found in Colorado, New Mexico, Arizona, California (original specimen from Fort Tejon), Lower California, and some parts of Mexico, and is probably not so rare as has been supposed."
+  },
+  "habits-1": {
+   "same": true,
+   "words": "Habits as far as known not different from those of the Barred Owl;"
+  },
+  "nest-1": {
+   "same": true,
+   "words": "nest in the hollow of a tree, or built on a branch, of small sticks, bark, hay and feathers;"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs known to be 4 in one case,"
+  },
+  "season-1": {
+   "same": true,
+   "words": "and to be laid in April;"
+  },
+  "eggslook-1": {
+   "same": true,
+   "words": "size about 2.05 × 1.80, and shape thus well rounded, as usual in the genus."
+  }
+ }
+}

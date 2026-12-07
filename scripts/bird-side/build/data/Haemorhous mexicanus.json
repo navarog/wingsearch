@@ -1,0 +1,570 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Haemorhous mexicanus",
+ "common": "House Finch",
+ "card": {
+  "id": 151,
+  "common": "House Finch",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 25,
+  "egg_limit": 6.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These finches are rarely alone and can flock in the hundreds.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 439,
+   "page": "383",
+   "lines": [
+    [
+     439,
+     3
+    ],
+    [
+     439,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "383",
+     "text_layer": "C. mexica'nus frontalis. (Lat. mexicanus, Mexican; fro )i talis, pertaining to tlie front.) Crimson-fronted Finch. House Finch. Burion.",
+     "text": "C. mexica'nus fronta'lis. (Lat. mexicanus, Mexican; frontalis, pertaining to the front.) Crimson-fronted Finch. House Finch. Burion.",
+     "differences": [
+      {
+       "text_layer": "mexica'nus frontalis.",
+       "scan": "mexica'nus fronta'lis."
+      },
+      {
+       "text_layer": "fro )i talis",
+       "scan": "frontalis"
+      },
+      {
+       "text_layer": "tlie front",
+       "scan": "the front"
+      }
+     ]
+    }
+   ],
+   "level": "form, as a species heading",
+   "speaks_of": "C. mexicanus frontalis, “Crimson-fronted Finch”, “House Finch”, “Burion”: the form of the card's species found in the United States, under the older genus name Carpodacus",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up",
+   "of": "of the form frontalis",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the marks after “mexica” and “fronta” are the book's stress marks, a slanted stroke after the stressed syllable; they are set as ' here as in every heading of this book in the build, and the readings of the other such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "mexica'nus",
+        "picture_has": "mexica′nus",
+        "class": "quotes"
+       },
+       {
+        "words_have": "fronta'lis",
+        "picture_has": "fronta′lis",
+        "class": "quotes"
+       }
+      ],
+      "note": "The stress mark after the stressed syllable is printed, in both names, as a thin slanted stroke (like a prime, or an acute accent set after the letter); the words give a straight upright apostrophe in both places. The mark is neither left out nor added, only its form differs (straight against slanted), so I name it under quotes. Everything else agrees: the letters, the full stops, the semicolon after Mexican, the brackets. The three English names are in capitals and small capitals in the print (type style), with the f of fronted a small capital.",
+      "words": "C. mexica'nus fronta'lis. (Lat. mexicanus, Mexican; frontalis, pertaining to the front.) Crimson-fronted Finch. House Finch. Burion.",
+      "then": "kept: the marks after “mexica” and “fronta” are the book's stress marks, a slanted stroke after the stressed syllable; they are set as ' here as in every heading of this book in the build, and the readings of the other such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 439,
+   "page": "383",
+   "lines": [
+    [
+     439,
+     8
+    ],
+    [
+     439,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "383",
+     "text_layer": "Bill dusky-brown above, paler below; feet and eyes brown.",
+     "text": "Bill dusky-brown above, paler below; feet and eyes brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up"
+   ],
+   "of": "of the form frontalis",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 439,
+   "page": "383",
+   "lines": [
+    [
+     439,
+     9
+    ],
+    [
+     439,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "383",
+     "text_layer": "Length about 6.00; extent scarcely 10.00; wing 3.00; tail 2.50, scarcely forked; tarsus 0.67; bill 0.40, very turgid, almost as in Pinicola or Pyrrhula.",
+     "text": "Length about 6.00; extent scarcely 10.00; wing 3.00; tail 2.50, scarcely forked; tarsus 0.67; bill 0.40, very turgid, almost as in Pinicola or Pyrrhula.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up"
+   ],
+   "of": "of the form frontalis",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 439,
+   "page": "383",
+   "lines": [
+    [
+     439,
+     18
+    ],
+    [
+     439,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "383",
+     "text_layer": "U. S., rather southerly, from the Kocky Mts. to Oregon and California; western Texas, Colorado, Utah, Nevada, Arizona, western Kansas, New Mexico, and northern Mexico; familiar as a Swallow or Chip-bird, nesting in streets and gardens, where its bright colors, hearty song, and sprightly ways make it a welcome visitor.",
+     "text": "U. S., rather southerly, from the Rocky Mts. to Oregon and California; western Texas, Colorado, Utah, Nevada, Arizona, western Kansas, New Mexico, and northern Mexico; familiar as a Swallow or Chip-bird, nesting in streets and gardens, where its bright colors, hearty song, and sprightly ways make it a welcome visitor.",
+     "differences": [
+      {
+       "text_layer": "Kocky",
+       "scan": "Rocky"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up"
+   ],
+   "of": "of the form frontalis",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 439,
+   "page": "383",
+   "lines": [
+    [
+     439,
+     22
+    ],
+    [
+     439,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "383",
+     "text_layer": "Nesting like that of the Purple Finch in essential particulars; eggs smaller, paler, and of more fugitive bluish tint, with the blackish sprinkling sparser; size 0.68 X 0.60 to 0.75 X 0.54.",
+     "text": "Nesting like that of the Purple Finch in essential particulars; eggs smaller, paler, and of more fugitive bluish tint, with the blackish sprinkling sparser; size 0.68 × 0.60 to 0.75 × 0.54.",
+     "differences": [
+      {
+       "text_layer": "0.68 X 0.60",
+       "scan": "0.68 × 0.60"
+      },
+      {
+       "text_layer": "0.75 X 0.54",
+       "scan": "0.75 × 0.54"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up"
+   ],
+   "of": "of the form frontalis",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "male1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 439,
+   "page": "383",
+   "lines": [
+    [
+     439,
+     4
+    ],
+    [
+     439,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "383",
+     "text_layer": "Adult J: Grayish-brown above, somewhat varied with darker centres and paler edges of the feathers, and for the most part tinged with red. Below dull white, streaked with dark brown, often tinged with red. Fore part of crown, superciliary line, rump, throat, breast, and sometimes side of head, crimson.",
+     "text": "Adult ♂: Grayish-brown above, somewhat varied with darker centres and paler edges of the feathers, and for the most part tinged with red. Below dull white, streaked with dark brown, often tinged with red. Fore part of crown, superciliary line, rump, throat, breast, and sometimes side of head, crimson.",
+     "differences": [
+      {
+       "text_layer": "Adult J:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up"
+   ],
+   "of": "of the form frontalis",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len1",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 439,
+   "page": "383",
+   "lines": [
+    [
+     439,
+     9
+    ],
+    [
+     439,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "383",
+     "text_layer": "Length about 6.00",
+     "text": "Length about 6.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up"
+   ],
+   "of": "of the form frontalis",
+   "label": "Length",
+   "value": "6.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext1",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 439,
+   "page": "383",
+   "lines": [
+    [
+     439,
+     9
+    ],
+    [
+     439,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "383",
+     "text_layer": "extent scarcely 10.00",
+     "text": "extent scarcely 10.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up"
+   ],
+   "of": "of the form frontalis",
+   "label": "Extent",
+   "value": "10.00",
+   "unit": "inches",
+   "qualifier": "scarcely",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing1",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 439,
+   "page": "383",
+   "lines": [
+    [
+     439,
+     9
+    ],
+    [
+     439,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "383",
+     "text_layer": "wing 3.00",
+     "text": "wing 3.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up"
+   ],
+   "of": "of the form frontalis",
+   "label": "Wing",
+   "value": "3.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "7.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tail1",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 439,
+   "page": "383",
+   "lines": [
+    [
+     439,
+     9
+    ],
+    [
+     439,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "383",
+     "text_layer": "tail 2.50",
+     "text": "tail 2.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n436/mode/1up"
+   ],
+   "of": "of the form frontalis",
+   "label": "Tail",
+   "value": "2.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "6.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "nest1",
+     "nest2",
+     "male1",
+     "len1",
+     "ext1",
+     "wing1",
+     "tail1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 439,
+   "parts": [
+    [
+     "In winter, the",
+     "the feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 439,
+   "parts": [
+    "Man. 1887, p. 391; Coues, Key, 4th ed. 1890, p. 899; A. 0."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size2",
+  "nest1",
+  "nest2",
+  "male1",
+  "len1",
+  "ext1",
+  "wing1",
+  "tail1"
+ ]
+}

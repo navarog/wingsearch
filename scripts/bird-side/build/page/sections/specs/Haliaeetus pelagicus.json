@@ -1,0 +1,790 @@
+{
+ "bird": "Haliaeetus pelagicus",
+ "slug": "pacific-sea-eagle",
+ "name": "Pacific Sea-Eagle",
+ "sources": {
+  "wikipedia": "Steller%27s_sea_eagle",
+  "wikidata": "Q269896"
+ },
+ "why": [
+  "The article opens with its weight: as a rule no eagle in the world is heavier. So the lead is the weight, with the span of its wings beside it and the two eagles that may beat it by other measures; the two sexes stand on one ruler under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map is filled only for sentences that name a land of the map’s set, each with its clause; where the article gives numbers the page draws them (the nest, the pairs place by place), and the one block of Wikipedia’s words is the cry written out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The heavyweight eagle",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "As a rule, no other eagle on Earth weighs as much as this one.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "5–10",
+        "unit": "kg",
+        "as": "about 5 to 10 kg",
+        "on": [
+         "wp:lead/p1/s5"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings, tip to tip",
+       "stat": {
+        "id": "span",
+        "fig": "1.95–2.50",
+        "unit": "m",
+        "as": "1.95 to 2.50 m",
+        "on": [
+         "wp:Size/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "By some other measures the Philippine eagle and the harpy eagle may be bigger.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "On average it seems to weigh about half a kilogram more than a harpy eagle, and over a kilogram more than a Philippine eagle.",
+      "on": [
+       "wp:Size/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "85–105",
+        "unit": "cm",
+        "as": "85 to 105 cm",
+        "on": [
+         "wp:Size/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female’s weight",
+        "stat": {
+         "id": "w-f",
+         "fig": "6.2–9.5",
+         "unit": "kg",
+         "as": "6.2 to 9.5 kg",
+         "on": [
+          "wp:Size/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A male’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "4.9–6.8",
+         "unit": "kg",
+         "as": "4.9 to 6.8 kg",
+         "on": [
+          "wp:Size/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The females are the heavier birds."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is dark brown to black for the most part. White stands out strongly on parts of its wings, its thighs and its tail; eyes, bill and feet are yellow.",
+      "on": [
+       "wp:Plumage/p1/s1",
+       "wp:Plumage/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill1",
+      "say": "Probably no eagle alive has a bigger bill.",
+      "on": [
+       "wp:Standard_measurements_and_physiology/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It nests by the sea, and beside big rivers where old trees grow.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "On Kamchatka, eagles spend the winter in river valleys and forests close to the coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fish is its main food. On rivers, salmon and trout are its favourites.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/duck",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p4/s3",
+        "from": "ducks"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p5/s6",
+        "from": "crabs"
+       }
+      }
+     ],
+     "tiles_note": "Ducks are among the water birds it takes; crabs it may eat when it gets the chance."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "On Kamchatka and along sea coasts, water birds are what it catches most.",
+      "on": [
+       "wp:Diet/p4/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How much of their food is fish, where they nest on the Amur",
+       "stat": {
+        "id": "fishshare",
+        "fig": "80",
+        "unit": "%",
+        "as": "about 80%",
+        "on": [
+         "wp:Diet/p4/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Not rarely it takes fish that weigh",
+       "stat": {
+        "id": "fishbig",
+        "fig": "6–7",
+        "unit": "kg",
+        "as": "up to 6 to 7 kg",
+        "on": [
+         "wp:Diet/p1/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "one to three eggs",
+        "on": [
+         "wp:Reproduction/p2/s7"
+        ]
+       },
+       "whose": "Two is the average."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "39–45",
+        "unit": "days",
+        "as": "around 39 – 45 days",
+        "on": [
+         "wp:Reproduction/p2/s9"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a bulky pile of twigs and sticks. It usually sits 15 to 20 m above the ground, high in a tree or on a rocky outcrop.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The nest’s height",
+        "stat": {
+         "id": "nest-h",
+         "fig": "1.5",
+         "unit": "m",
+         "as": "up to 1.5 m",
+         "on": [
+          "wp:Reproduction/p1/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "The nest’s width",
+        "other": true,
+        "stat": {
+         "id": "nest-w",
+         "fig": "2.5",
+         "unit": "m",
+         "as": "up to 2.5 m",
+         "on": [
+          "wp:Reproduction/p1/s1"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are greenish-white. The first are laid about April to May.",
+      "on": [
+       "wp:Reproduction/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "By August or early September the young have fledged. Usually only one chick lives to be grown up.",
+      "on": [
+       "wp:Reproduction/p2/s11",
+       "wp:Reproduction/p2/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It mostly hunts from a tree or a rock ledge 5 to 30 m above the water, and dives on its prey.",
+      "on": [
+       "wp:Diet/p7/s1",
+       "wp:Diet/p7/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It sometimes stands on a sandbank or an ice floe, in shallow water or close to it, and grabs fish as they pass.",
+      "on": [
+       "wp:Diet/p7/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Voice/p1/s1",
+      "from": "a deep barking cry",
+      "to": "ra-ra-ra-raurau"
+     },
+     "lead_in": "Its cry, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "These eagles mostly keep to themselves. But in August and September many gather on rivers rich in spawning fish.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Up to 700 together have been reported on Kamchatka, though groups are usually far smaller.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "RU-KAM",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Kamchatka Peninsula"
+     }
+    },
+    {
+     "area": "RU-SAK",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northern Sakhalin"
+     }
+    },
+    {
+     "area": "RU-KHA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Conservation_status/p2/s4",
+      "from": "Khabarovsk region"
+     }
+    },
+    {
+     "area": "su-JPK",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Hokkaidō"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Kamchatka, Sakhalin and Khabarovsk are filled whole, though the sentences name the Kamchatka Peninsula, northern Sakhalin and the Khabarovsk stretch of a coast.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Conservation_status/p2/s4"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Of the four countries in the first line below, Russia and Japan are filled only in the parts the legend lists; Korea and China are not filled. The sea, the river and the island groups in the other lines have no fill of their own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives only on the coasts of north-eastern Asia: in Russia, Japan, Korea and China.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Russia it breeds on the Shantar Islands and northern Sakhalin, along the lower Amur, on the coasts round the Sea of Okhotsk and on Kamchatka.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Most spend the winter further south, on the southern Kuril Islands and on Hokkaido in Japan.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Every winter, thousands are pushed south by the ice that drifts on the Okhotsk Sea.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Koryakan mountains and Penshina bay",
+        "stat": {
+         "id": "pairs-kor",
+         "fig": "1,200",
+         "unit": "pairs",
+         "as": "over 1,200 pairs",
+         "on": [
+          "wp:Conservation_status/p2/s3"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "The lower Amur",
+        "stat": {
+         "id": "pairs-amur",
+         "fig": "600",
+         "unit": "pairs",
+         "as": "600 pairs",
+         "on": [
+          "wp:Conservation_status/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "The Khabarovsk region",
+        "stat": {
+         "id": "pairs-kha",
+         "fig": "500",
+         "unit": "pairs",
+         "as": "About 500 pairs",
+         "on": [
+          "wp:Conservation_status/p2/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Breeding pairs in all",
+        "other": true,
+        "stat": {
+         "id": "pairs-all",
+         "fig": "3,200",
+         "unit": "pairs",
+         "as": "around 3,200 breeding pairs",
+         "on": [
+          "wp:Conservation_status/p2/s7"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The main threats: its habitat is being changed, industry pollutes, and too much fishing leaves it less prey.",
+      "on": [
+       "wp:Conservation_status/p1/s2",
+       "wp:Conservation_status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "On Hokkaido, eagles that feed on deer left by hunters risk lead poisoning from the shot.",
+      "on": [
+       "wp:Conservation_status/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its numbers today are estimated at 5,000 and are going down.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "It is protected by law, and Japan counts it as a national treasure.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "One of these eagles has been wandering about North America. It was first seen in Alaska in August 2020, and has been nicknamed Stella.",
+      "on": [
+       "wp:Vagrancy/p1/s1",
+       "wp:Vagrancy/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In winter it may walk right up to fishermen it has met before, to within a few feet. With strangers it is wary and keeps away.",
+      "on": [
+       "wp:Diet/p3/s4",
+       "wp:Diet/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One study reckoned that some seal pups it flew off with were 9.1 kg or heavier. If that is true, no bird is known to have carried more; but nobody checked the weights.",
+      "on": [
+       "wp:Diet/p6/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its official name with the International Ornithologists’ Union is Steller’s sea eagle, after Georg Wilhelm Steller, a German naturalist.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "People also call it the Pacific sea eagle; two more names are white-shouldered eagle and Steller’s fish eagle.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In Japanese it is ō-washi, the large or great eagle; in Korean chamsuri, the true eagle.",
+      "on": [
+       "wp:Taxonomy/p2/s5",
+       "wp:Taxonomy/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Peter Simon Pallas described it first, in 1811, as Aquila pelagica. In Ancient Greek, pelagos is the open sea.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "About 4,000 of them live on Kamchatka.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "the article’s other counts for Kamchatka do not sit easily beside it (320 pairs on record; as many as 3,500 birds in winter, possibly), and “eagles” is no unit word a figure may carry"
+  },
+  {
+   "say": "A very rare dark form has white on the tail alone. It was long held to be a race of its own, last seen in 1968, until a dark female hatched in a German falconry in 2001 from parents of the usual colours.",
+   "on": [
+    "wp:Plumage/p1/s4",
+    "wp:Taxonomy/p4/s3",
+    "wp:Taxonomy/p4/s4"
+   ],
+   "why": "a story of one captive bird and a name that no longer stands; three fun facts are the most a page holds"
+  },
+  {
+   "say": "It has 14 tail feathers where the other sea eagles have 12.",
+   "on": [
+    "wp:Size/p4/s1"
+   ],
+   "why": "the sentence’s word for them is one a second reader may not know, and its other half (a beak that is yellow in the young too) is at odds with another sentence of the article"
+  },
+  {
+   "say": "Where they feed in groups, they often rob each other of food.",
+   "on": [
+    "wp:Diet/p7/s5"
+   ],
+   "why": "Behaviour has its tiles: the hunt, the cry and the gatherings"
+  },
+  {
+   "say": "About 35% of those that winter in Japan leave the coast; inland, dead mammals are most of their food, sika deer above all.",
+   "on": [
+    "wp:Diet/p6/s5"
+   ],
+   "why": "the deer left by hunters are told under Conservation, where they matter most"
+  },
+  {
+   "say": "Males seem to average about 89 cm in length, females about 100 cm.",
+   "on": [
+    "wp:Size/p2/s3"
+   ],
+   "why": "one ruler of the two sexes is enough, and the sentence itself begins with a doubt"
+  },
+  {
+   "say": "It also makes honking calls, like those of Canada geese.",
+   "on": [
+    "wp:Voice/p1/s1"
+   ],
+   "why": "the cry written out stands in a block; a fourth tile on the voice would crowd the part"
+  },
+  {
+   "say": "The soles of its feet are bumpy, which helps to hold a slippery fish.",
+   "on": [
+    "wp:Standard_measurements_and_physiology/p2/s1"
+   ],
+   "why": "the sentence says it of every sea eagle and fish eagle, not of this bird alone"
+  },
+  {
+   "say": "It prefers places with big Erman’s birches, and floodplain forests of poplar, willow, alder and larch.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "a list of trees; left out for length"
+  },
+  {
+   "say": "The count for Kamchatka is 320 pairs; for Sakhalin, about 280.",
+   "on": [
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p2/s6"
+   ],
+   "why": "the ruler of pairs keeps the three largest places and the total; six rows are more than a child reads"
+  },
+  {
+   "say": "Since it went back to Newfoundland, the wandering eagle has stayed on that island the whole year.",
+   "on": [
+    "wp:Vagrancy/p1/s7"
+   ],
+   "why": "left out for length; the fun fact tells where it was first seen and its nickname"
+  },
+  {
+   "say": "It may also eat mammals, hares above all, and mussels, worms and squid when it has the chance.",
+   "on": [
+    "wp:Diet/p5/s6"
+   ],
+   "why": "left out for length; the note under the food pictures already says that crabs are an extra"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The name: the card calls the bird Pacific Sea-Eagle, the article Steller’s sea eagle; the page’s head is the card’s, and Its names tells both.",
+  "The weight: the article’s opening gives 5 to 10 kg with an “about”, its part on size 6.2 to 9.5 kg for females and 4.9 to 6.8 kg for males. Both are shown, each with its sentence. Wikidata’s two weights (5.45 kg for a male, 7.9 kg for a female) cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown.",
+  "The wingspan: the article has 1.95 to 2.50 m, says that many sources put the greatest at 2.45 m or less, and names three unverified claims of 2.7 to 2.8 m. The page shows the span of the first sentence alone. The card prints 223 cm; Wikidata’s 220 cm cites the same Handbook and is not shown.",
+  "“The heaviest eagle” is hedged in the article (“typically”), and by other measures two eagles may be larger: the title says heavyweight, the first line “as a rule”.",
+  "Wikidata’s “litter size” of 1.7 is no whole number and is not shown; its 41 days on the eggs cite the Handbook and are not shown. The clutch and the days are the article’s.",
+  "The young bird’s beak: one sentence of the article says the beak is yellow even in young birds, another that a young bird’s beak is blackish-brown. The page says the colours of grown birds only.",
+  "When the grown plumage comes: one sentence says probably in year four or five, another at four years. Not shown.",
+  "The numbers: the article gives 5,000 as today’s estimate and says it is falling, gives about 3,200 breeding pairs in all, and elsewhere calls the outlook favourable. The page shows the first two and not the judgement. No sentence names a year for any of the counts. The pairs of the three places on the ruler do not add up to the total: the article names more places than the ruler has rows (Kamchatka with 320 recorded, Sakhalin, the Shantar Islands, the Kuril Islands).",
+  "Spellings: the article writes Koryakan, Penshina and, once, Okhostsk; the ruler’s names keep the first two as the article has them.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says vulnerable too, in two sentences, and names no year.",
+  "The map rests on sentences alone. Filled: Kamchatka (“Kamchatka Peninsula”, breeds, named), Sakhalin (“northern Sakhalin”, breeds, a part), Khabarovsk (“Khabarovsk region”, lives, a part: the sentence says pairs live on that region’s coast and does not say they breed), Hokkaido (winters, named). Four areas.",
+  "Not filled, though the article names them as places of the bird: Russia, Japan and China whole (the opening sentence; filling Russia whole would paint Europe for a bird of the Pacific coast, and China whole would make a land where few winter the largest patch of the map); Korea (the set has two areas, North Korea and South Korea, and a second reader in round 601 would not pass both for the one name); Northeast China (the one sentence with that name is about another bird, a vulture, and names the land in passing: a second reader in round 601 would not pass it); the state named Amur (the sentences mean the lower river, which does not run through that state); the Shantar Islands, the Kuril Islands and the Okhotsk Sea (no area of the set). Not filled because hedged or strays: Alaska, Maine, Massachusetts, Nova Scotia, Texas, Newfoundland and Labrador, Taiwan, Beijing, the Sakha Republic (vagrants), and Korea as a home all year of the dark form (“may have”).",
+  "The food pictures: the build holds no picture of a fish, the bird’s main food; fish is said in the first line of Food, and the two pictures (a duck, a crab) show lesser prey. A reader of pictures has yet to hold them against their words."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s4",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  }
+ ]
+}

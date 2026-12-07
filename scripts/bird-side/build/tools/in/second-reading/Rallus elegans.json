@@ -1,0 +1,70 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "King Rail.",
+     "picture_has": "KING RAIL· (the point after RAIL stands above the baseline, like a raised point)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "The point after KING RAIL sits visibly higher than the other full stops of the line (after legans, choice, RED-BREASTED RAIL and MARSH-HEN, which are on the baseline). It may be a full stop that printed high, but it looks like a raised point and I cannot tell for certain. The stress mark after the e of e'legans is a short straight upright stroke in the print; the words have a straight mark in the same place. The names are in capitals and small capitals (type style) and their large capitals agree with the words. The print has FRESH- at a line end and WATER on the next line, so it cannot show whether that hyphen belongs to the word or only divides it at the line end.",
+   "words": "R. e'legans. (Lat. elegans, choice.) King Rail. Great Red-breasted Rail. Fresh-water Marsh-hen.",
+   "then": "kept: looked at again on the cut-out, the point after “King Rail” stands a little above the foot of the line, where the points after the heading's other names (“Great Red-breasted Rail.”, “Fresh-water Marsh-hen.”) stand on it; between two names of a heading this book sets a full stop everywhere; it is read as a full stop that printed high, and that reading is not certain (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+  },
+  "like-1": {
+   "same": true,
+   "words": "With a general resemblance to crepitans, but larger and much more brightly colored."
+  },
+  "look-1": {
+   "same": true,
+   "words": "Adult ♂ ♀: Above, distinctly streaked with brownish-black and tawny-olive, the darker color being the central field of each feather; becoming rich chestnut on wing-coverts,"
+  },
+  "look-2": {
+   "same": true,
+   "words": "and plain dark brown on hind-neck and top of head."
+  },
+  "below-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "below-2": {
+   "same": true,
+   "note": "A faint dot stands after throat, before and; it looks like a stray speck and not a point.",
+   "words": "Below, rich rufous or cinnamon-red, brightest on breast, fading on throat and belly; a line of the same over eye, and dusky line through eye; lower eyelid white. Flanks and lining of wings blackish, broadly and distinctly barred with white;"
+  },
+  "len-1": {
+   "same": true,
+   "note": "The picture is small and the figures are thin, but they read 17.00–19.00 with the points on the baseline. The stroke between the figures is short; it looks like a short dash, and at this size it cannot be told for certain from a hyphen.",
+   "words": "Length 17.00–19.00"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "The picture is small and the figures are thin, but they read 23.00–25.00 with the points on the baseline. The stroke between the figures is short; it looks like a short dash, and at this size it cannot be told for certain from a hyphen.",
+   "words": "extent 23.00–25.00"
+  },
+  "range-1": {
+   "same": true,
+   "words": "Eastern U. S., rather southerly, Texas to the Middle States regularly, New England and Ontario casually; in the"
+  },
+  "range-2": {
+   "same": true,
+   "words": "interior to Missouri, Kansas, Nebraska, Iowa, Wisconsin, and Michigan."
+  },
+  "winters-1": {
+   "same": true,
+   "note": "Winters in the stands at the end of one line and South. at the start of the next.",
+   "words": "Winters in the South."
+  },
+  "habitat-1": {
+   "same": true,
+   "words": "Inhabits preferably swamps and marshes above tide-water."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "Nesting similar to that of crepitans; eggs not distinguishable."
+  }
+ }
+}

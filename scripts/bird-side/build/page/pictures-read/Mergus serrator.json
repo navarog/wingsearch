@@ -1,0 +1,25 @@
+{
+ "bird": "Mergus serrator",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf743",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two ducks with long, thin bills, both facing left. One swims in front, with a dark head, a pale collar and white patches on its wing; the other stands on a rock behind it, with a paler head and a short crest at the back of the head.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of two long, thin-billed ducks, both facing left: the front one swims, with a black head, a white collar and white wing patches crossed by dark bars; the one behind stands upright on a rock, with a paler grey head and a thin, wispy crest at the nape. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the swimming bird also has a crest hanging at the back of its head, a dark-speckled breast and a patch of black-edged white scalloped feathers at the side of the breast, that the standing bird shows a white wing patch and a webbed foot on the rock, and that the setting is open water with rocks and a streaked, cloudy sky.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf743",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 473, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head ANATIDAE and the printed page number 473, and on the whole page the figure fills the upper part, above the heading THE RED-BREASTED MERGANSER and the body text. I searched all four enlarged quarters, including the water, rocks and corners, and found no name, initials, monogram or title on the figure, only engraved lines and a few paper specks, so the statement that no maker's name was read holds. The book's author (Saunders) and year (1899) cannot be seen on these pictures and are not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

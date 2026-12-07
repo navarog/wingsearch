@@ -1,0 +1,619 @@
+{
+ "bird": "Rallus elegans",
+ "slug": "king-rail",
+ "name": "King Rail",
+ "sources": {
+  "wikipedia": "King_rail",
+  "wikidata": "Q1265381"
+ },
+ "why": [
+  "The lead is the bird’s size: Wikipedia’s article opens with a large rail of the marshes, and the 1903 book sets it beside the Clapper Rail as the larger and brighter of the two. The page has no picture, so the lead carries a ruler: the two adult weights of the article and Wikidata’s weight at birth.",
+  "The book’s account is short (a description, two measures, one sentence of range, three short notes), and the article has 27 sentences; every passage and nearly every sentence is used once. Habitat was one line of the book’s and stands with Range under “Where it lives”. The book’s measures stand on a ruler of their own under “Size and look”."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A large rail of the marshes",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The king rail is a large rail, brown for the most part. Its home is North America, and it breeds in marshes.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Male, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "369",
+         "unit": "g",
+         "as": "369 g",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Female, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "309",
+         "unit": "g",
+         "as": "309 g",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "At birth, by Wikidata",
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:3"
+        }
+       }
+      ],
+      "note": "The weights of male and female are Wikipedia’s; the male is the larger bird. The weight at birth is Wikidata’s."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book says it looks like the clapper rail in a general way, but is larger and much more brightly coloured.",
+      "on": [
+       "like",
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "number": "len"
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "ext",
+         "number": "ext"
+        }
+       }
+      ],
+      "note": "Both are measures from a 1903 book."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds have a brown back, a rusty-brown breast and face, and a cap of dark brown. The long bill curves down a little.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book: the upper side is clearly streaked with brownish-black and tawny-olive; the wing-coverts turn rich chestnut, and the hind-neck and the top of the head are plain dark brown.",
+      "on": [
+       "look"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The throat is white and the belly light; the flanks are barred.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The 1903 book: underneath it is rich rufous or cinnamon-red, brightest on the breast and fading on throat and belly; the blackish flanks have broad, clear bars of white.",
+      "on": [
+       "below"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The same book notes a line of that red over the eye, a dusky line through the eye, and a white lower eyelid.",
+      "on": [
+       "below"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "The young wear down. Their heads are light brown; back and wings are a darker brown.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a shrimp for “crustaceans”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mainly it eats insects that live in water, and crustaceans.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It looks for food in shallow water with cover close by, and probes the mud as it moves about.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The chicks get small arthropod prey from their parents, passed from a parent’s beak to the chick’s.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "6–14",
+        "unit": "eggs",
+        "as": "6 to 14 pale buff eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ],
+        "others": [
+         {
+          "id": "clutch-wd",
+          "wd": "P7725"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "21–23",
+        "unit": "days",
+        "as": "21 to 23 days",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it builds a platform of marsh plants, raised up, and covers it with a canopy.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The canopy is meant to keep the eggs hidden when a predator searches from above.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An egg is pale buff with brown spots; its usual size is 41 by 30 millimetres.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book says it nests much as the clapper rail does, and that the eggs of the two cannot be told apart.",
+      "on": [
+       "nest",
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Father and mother both sit on the eggs. The young hatch wearing down, and can leave the nest.",
+      "on": [
+       "wp:Breeding/p3/s3",
+       "wp:Breeding/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "They still cannot feed themselves. The parents must feed them, for as long as six weeks after hatching.",
+      "on": [
+       "wp:Breeding/p3/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is active by day. Its smaller relatives are active at night.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The call: a grunt, low and repeated, written “kek-kek-kek”.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court1",
+      "say": "In courtship the male shows the white feathers under his tail.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "USA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Eastern U. S., rather southerly",
+       "to": "Eastern U. S., rather southerly"
+      }
+     },
+     {
+      "area": "US-region-south",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "winters",
+       "from": "Winters in the South",
+       "to": "Winters in the South"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "Texas to the Middle States regularly",
+       "to": "Texas to the Middle States regularly"
+      },
+      "why": "the two ends of a stretch (“Texas to …”), not places of their own; no area of the map’s set is named the Middle States"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "New England and Ontario casually",
+       "to": "New England and Ontario casually"
+      },
+      "why": "the book has the bird there casually, not regularly: a straggler’s place is not filled for the book; and no area of the map’s set is named New England"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "in the interior to Missouri",
+       "to": "and Michigan"
+      },
+      "why": "a limit (“to”): how far inland the range goes"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States is filled whole, though the book says only its east, rather to the south. “The South” is taken for the southern states of the United States, and drawn as “Winters”. “About this map” lists what the book names and the map does not draw for it.",
+    "on": [
+     "range",
+     "winters"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "CA-ON",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Ontario"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1903, but for Mexico and Ontario, which a sentence of Wikipedia’s adds; the book has the bird in Ontario casually. The United States is filled whole, though the book speaks of its east and the first line below of the east of North America. In the South, drawn as “Winters”, the birds of the south-eastern coasts stay all year, as the second line says.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range is the east of North America. In Canada it is found in the south of Ontario.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book gives its range as the eastern United States, rather to the south: regularly from Texas to the Middle States, casually in New England and Ontario, and inland as far as Missouri, Kansas, Nebraska, Iowa, Wisconsin and Michigan.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Along the United States’ south-eastern coasts, king rails stay all year. The rest are migrants: they go to Mexico and to the south of the United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book says that it winters in the South.",
+      "on": [
+       "winters"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "A 1903 book says it lives by preference in swamps and marshes above the reach of the tide.",
+      "on": [
+       "habitat"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "On some coasts king rails are still common. Inland, their numbers have fallen because habitat was lost.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Michigan counts it as an endangered species of the state, protected by law.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "After nesting, a grown king rail moults all its feathers, and for almost a month it cannot fly.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Where king rails and clapper rails live side by side, the two breed with each other. A case can be made that the two are one species.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A courting male often gives food to the bird he is pursuing.",
+      "on": [
+       "wp:Feeding/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book calls it the King Rail and gives two more names: Great Red-breasted Rail and Fresh-water Marsh-hen.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific name is Rallus elegans. The 1903 book explains the Latin word elegans as “choice”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "a listing of one state, Michigan, under that state’s law; not the Red List, and no year. Told in a line of Conservation (con2)."
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata, too, calls the bird diurnal (“diel cycle: diurnality”).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "it agrees with the article’s sentence, which the line in Behaviour rests on, and adds nothing; its source is given on the item only as an item number"
+  },
+  {
+   "say": "The six weeks, at most, in which the parents feed the young: as a figure beside the clutch and the days on the eggs.",
+   "on": [
+    "wp:Breeding/p3/s5"
+   ],
+   "why": "said in a line of Nesting instead: the figure’s four words of Wikipedia’s would take the page over its allowance of 21 (it shows 18)"
+  },
+  {
+   "say": "The book’s length and spread of wings as two large figures over the ruler.",
+   "on": [
+    "len",
+    "ext"
+   ],
+   "why": "they stand once, on the ruler, so that Size and look keeps a tile for each of the book’s two passages of description"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The weights: the article’s sentence sets its hedge of an average before the male’s figure and gives the female’s right after it in the same construction. The page reads both as averages and names both rows so; a second reader was asked.",
+  "Wikidata’s adult weights (416 gram for the male, 306 gram for the female) differ from the article’s 369 g and 309 g. They are not shown: their source on the item is the Handbook of the Birds of the World, a work this site links and never copies. The same holds for Wikidata’s 22 days on the eggs, which lies inside the article’s 21 to 23.",
+  "Wikidata’s “mass: 21.1 gram”, marked “birth weight”, is shown on the lead’s ruler under the name “At birth, by Wikidata”. For a bird that is the weight at hatching; the page keeps Wikidata’s word. The item does not say whether it is a mean.",
+  "The clutch: the article’s 6 to 14 eggs stands on the face; Wikidata’s “litter size: 11” (its source is a paper on clutch sizes) lies inside that span and stands behind the “i” as another source.",
+  "The book’s “extent” (23.00–25.00 inches, 58.4–63.5 cm) is shown as the spread of the wings, as on the other pages that rest on this book. The article gives no wingspan and no length. The game card prints a wingspan of 51 cm, below the book’s span; the card’s figure is not a source and is not shown.",
+  "“Crepitans” in the book is the Clapper Rail. The two lines that compare the birds (lead2, eggs1b) rest on the book’s passage and also on the article’s sentence that gives the clapper rail its scientific name, so that a reader of the grounds can see which bird is meant.",
+  "The map, the United States: the book’s “Eastern U. S., rather southerly” fills the whole country by the rule of names (a part fills its land), Alaska, Hawaii and the west included, where neither the book nor the article puts the bird. The line under the legend and the line under the map say so.",
+  "The map, the South: the book’s “Winters in the South” is drawn as the set’s region “South (United States of America)”, kind “Winters”. That is a judgment: in this book of North American birds “the South” is read as the southern states, not as a direction. The fill hides that the bird is in the South in summer too; the line under the map says that the birds of the south-eastern coasts stay all year.",
+  "The map, not drawn for the book: “Texas to the Middle States regularly” (read as the two ends of a stretch; no area is named the Middle States), “New England and Ontario casually” (a straggler’s place), and the six states after “in the interior to” (read as the inland limit). All but Ontario and New England’s states lie inside the filled United States anyway.",
+  "The map, from the article: Ontario is filled as “Lives” (clause “part”: the sentence says southern Ontario), where the book of 1903 had the bird only casually; Mexico is filled as “Lives” (clause “named”), though the sentence says that birds migrate there, which a reader may take as “Winters”. “Lives” says less and was chosen for that.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. The article names no Red List status. Its sentence on Michigan is a state’s own listing: told as a line of Conservation and named in status_read.",
+  "The habitat line turns the book’s “above tide-water” into “above the reach of the tide”; the book’s third name, Fresh-water Marsh-hen, points the same way.",
+  "The article’s sentence on the two rails as one species ends with the species concept it argues from; the fun fact leaves the concept out and keeps the hedge (“a case can be made”).",
+  "The article gives the colours of the down for “immature birds”, and says in another place that the young hatch in down; the page takes the first for the young and tells the colours under Size and look.",
+  "Not used from Wikidata: the range map image (no source; a page reads nothing from a map of someone else’s) and “diel cycle: diurnality” (among the candidates).",
+  "The game card’s own line about a decline is the game’s and no source of this page; Conservation rests on the article’s sentence alone, which gives no figure.",
+  "The food pictures: the beetle under “insects” is a pair a reader of pictures has held (a stand-in). The shrimp under “crustaceans” was not yet read when the page was written, and the line under the pictures then said the shrimp “is meant to stand for” the word. The reader of pictures has since read it (“fits”: a shrimp is a plain example of a crustacean), and in the fix round after the second reader the line was changed to say that a shrimp stands for the word.",
+  "Length: 52 statements; the map with its legend, its list of places not drawn and its two lines takes a large share of the words on the face."
+ ]
+}

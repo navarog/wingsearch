@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The English name is printed in capitals and small capitals (type style); the apostrophe in WILSON’S is curly in print, as in the words. The stress mark after 'ocean' is a slanting stroke in print, a straight apostrophe in the words.",
+   "words": "O. ocean'icus. (Lat. oceanicus, oceanic.) Wilson’s Stormy Petrel."
+  },
+  "adult-1": {
+   "same": true,
+   "note": "Print sets a space before the colon after 'Adult' (spacing only).",
+   "words": "Adult: Dark sooty-brown, pale gray on wing-coverts, black on wings and tail; upper tail-coverts, and frequently crissum, sides of rump, and base of tail, white."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Adult:"
+  },
+  "size1-2": {
+   "same": true,
+   "words": "Bill and feet black, but webs with a large yellow spot; iris brown."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Adult:"
+  },
+  "size2-2": {
+   "same": true,
+   "note": "The point in 'tail 3.00' is weakly printed (very faint, with a wide gap) but can be made out. Print sets a space before the semicolon after 'bare 1.00' (spacing only).",
+   "words": "Length 7.00; extent about 16.00; wing about 6.00; tail 3.00, nearly even but slightly emarginate; tibia bare 1.00; tarsus 1.30; middle toe and claw 1.10; bill 0.50."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Adult:"
+  },
+  "len-2": {
+   "same": true,
+   "words": "Length 7.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "Adult:"
+  },
+  "ext-2": {
+   "same": true,
+   "words": "extent about 16.00"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'best known' stands without a hyphen in print, across a line end, as in the words.",
+   "words": "One of the commonest and best known Stormy Petrels, widely dispersed over the waters of the globe; on the Atlantic N. to Labrador and Great Britain; Antarctic and Indian Oceans; Australia; New Zealand; breeds in southern seas; common in summer on our Atlantic coast."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nest in burrows or crevices; egg single, white."
+  }
+ }
+}

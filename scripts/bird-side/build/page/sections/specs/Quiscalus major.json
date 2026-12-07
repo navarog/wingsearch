@@ -1,0 +1,671 @@
+{
+ "bird": "Quiscalus major",
+ "slug": "boat-tailed-grackle",
+ "name": "Boat-Tailed Grackle",
+ "sources": {
+  "wikipedia": "Boat-tailed_grackle",
+  "wikidata": "Q1589368"
+ },
+ "why": [
+  "The lead is the tail in the bird’s name: the article gives the grown male a long tail shaped like a keel, and the 1903 book calls the tail much keeled. Beside it stands what the book finds most striking, how unlike male and female are: their two lengths share one ruler. The page has no picture, because the packet names no figure of the book.",
+  "The article is short (28 sentences), so the page is short and uses most of it. The book’s spread wings stand on a ruler beside Wikipedia’s because the two do not agree. The map is filled from one sentence of Wikipedia’s: the book names its lands only as limits, and those are listed as not drawn."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A tail like a boat’s keel",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male is black all over, with a sheen of changing colours. His long tail is shaped like a boat’s keel.",
+      "on": [
+       "wp:Description/p1/s2",
+       "build"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length",
+        "stat": {
+         "id": "len-m",
+         "fig": "37–43",
+         "unit": "cm",
+         "as": "37–43 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "others": [
+          {
+           "id": "len-m-book",
+           "number": "lenm"
+          }
+         ]
+        }
+       },
+       {
+        "label": "A grown female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "26–33",
+         "unit": "cm",
+         "as": "26–33 cm",
+         "on": [
+          "wp:Description/p1/s3"
+         ],
+         "others": [
+          {
+           "id": "len-f-book",
+           "number": "lenf"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book says the female is easily mistaken for another species: she is astonishingly smaller, plain brown, and has no such great tail.",
+      "on": [
+       "female",
+       "habitat1",
+       "build"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "165–250",
+         "unit": "g",
+         "as": "165–250 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A grown female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "90–115",
+         "unit": "g",
+         "as": "90–115 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "By these figures the lightest male weighs more than the heaviest female."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Wings spread, grown birds",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "39–50",
+         "unit": "cm",
+         "as": "39–50 cm",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "A male’s wings, spread, in a 1903 book",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "ext-m",
+         "number": "extm"
+        }
+       },
+       {
+        "label": "A female’s wings, spread, in a 1903 book",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "ext-f",
+         "number": "extf"
+        }
+       }
+      ],
+      "note": "The two sources do not agree: the 1903 book’s males are wider across the wings than Wikipedia’s widest bird."
+     }
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "The male’s bill is long and dark. The iris of his eye is pale yellowish or brown.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look-m-b",
+      "say": "A 1903 book says his gloss is mostly green, turning purple or violet chiefly on the head and neck.",
+      "on": [
+       "male"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "The female has a shorter tail and is tawny brown all over, except for her wings and tail, which are darker.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "young",
+      "say": "A young male is black, but without the sheen of a grown one. A young female looks like a grown one, only duller, with spots or blotches on her breast.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in salt marshes along the coast, and across the peninsula of Florida.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1903 book calls it strictly maritime, a bird of the coast: in that, it says, this species differs from the common Crow Blackbird.",
+      "on": [
+       "food1",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In towns it can be found looking for food on car parks, on the patios of open-air restaurants and in rubbish bins.",
+      "on": [
+       "wp:Habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "crustaceans",
+        "to": "crustaceans"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat5",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "grain"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “crustaceans” and a beetle for “insects”. “Crustaceans” is a 1903 book’s word; the other four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats plants and animals alike, whatever it gets the chance to take: seeds, eggs and minnows too, and even small birds.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food in shrubs, in shallow water or on the ground.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It will also steal food: from people, from other birds and from other animals.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A 1903 book says it may be seen wading at times, and that small fish and crustaceans make up much of what it eats.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s1",
+        "from": "just over three eggs"
+       },
+       "whose": "This is the average."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a cup, well hidden in a tree or a shrub close to water.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "On average a clutch has a little more than three eggs.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males compete with one another. Each tries to defend a harem of females that nest close together, and to mate with them.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is harsh: a “jeeb”. It also has chatters and squeaks of many kinds, typical of grackles.",
+      "on": [
+       "wp:Call/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "Its call has no clucks or whistles of the kind a great-tailed grackle typically gives.",
+      "on": [
+       "wp:Call/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "The South of the United States is filled whole for the word “Southeastern”, though its sentence speaks only of coasts.",
+    "on": [
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-region-south",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Southeastern"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, and fills the whole South of the United States, though the first line below places the bird along the coasts. That line also names the Mid-Atlantic states: no fill is made for those words.",
+    "of": [
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives along the coasts in the south-east of the United States and in the Mid-Atlantic states, and stays there all year.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1903 book has it regularly north to Virginia and Maryland, and casually to New Jersey.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "By that book it breeds throughout its range, and winters from Virginia southward.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In several cities and towns on the Gulf Coast of the United States it has built up sizeable numbers.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "There it uses the comings and goings of people as a shield against predators, and it picks through their rubbish.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A 1903 book called it abundant along the coast of the South Atlantic and Gulf States.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The colour of its eyes changes with the place: pale in Atlantic birds, dark in birds from inland and from the Gulf Coast.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Its range is restricted, and yet it has four subspecies, which differ in size and in the colour of the iris.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "DNA evidence shows that only about one young bird in four has the dominant male for a father: females often mate with other males, successfully, while away from the colony.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Where there are salt marshes, least bitterns often join grackles and form mixed colonies with them.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its name and two other grackles",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Louis Pierre Vieillot, a naturalist from France, was the first to describe it, in 1819.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In its scientific name, Quiscalus major, the word major is Latin for “larger”.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "People once took it and the great-tailed grackle for one and the same species.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "The great-tailed one is generally much like it, but slightly smaller in the body and longer in the tail, and its head lacks the distinct dome this bird has.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam5",
+      "say": "Along the Atlantic coast its range often overlaps with that of the common grackle, a noticeably smaller bird with a shorter tail and no domed head.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A 1903 book heads its account with three English names: Boat-tailed Crow Blackbird, Boat-tailed Grackle and Jackdaw.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the heading holds a stress mark (the prime, U+2032) that no font of a page carries, and the generator refuses a page that cites it; a request is written"
+  },
+  {
+   "say": "A 1903 book translates major as “greater”: greater, it adds, than Q. purpureus.",
+   "on": [
+    "H:s"
+   ],
+   "why": "it stands in the same heading, which the page cannot cite"
+  },
+  {
+   "say": "On average it is about 10% heavier than the great-tailed grackle, its close relative, whose male has the longer tail all the same.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "a comparison that needs the other bird’s weight to mean much; the line on the two species says how they differ"
+  },
+  {
+   "say": "The article also gives the wing bone (13–20 cm), the tail (11–20 cm), the ridge of the bill and the lower leg.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "measures for a handbook, not for a child; and each figure shown costs words of Wikipedia’s, of which this short article allows 29"
+  },
+  {
+   "say": "Wikidata has a grown male at 206.5 g and a grown female at 111.2 g.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "both lie inside Wikipedia’s spans, which stand on the ruler; Wikidata does not say whether they are averages"
+  },
+  {
+   "say": "Wikidata has a weight of 8 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "no other source in hand says anything of the chick to set beside it"
+  },
+  {
+   "say": "A 1903 book: the female is brownish-gray below, frequently whitening on the throat.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the article’s tawny brown and the book’s plain brown are both said; a third line on her colour is too much"
+  },
+  {
+   "say": "A 1903 book: the bill is stout at the base and tapers to a tip that bends down.",
+   "on": [
+    "build"
+   ],
+   "why": "a detail of the bill for a handbook; the article’s long dark bill is said"
+  },
+  {
+   "say": "A 1903 book: nesting and eggs are as in the bird it calls macrurus; the eggs average smaller, but cannot be told apart with certainty.",
+   "on": [
+    "nest1"
+   ],
+   "why": "it says only that nest and eggs are like another bird’s, and the page does not describe that bird’s"
+  },
+  {
+   "say": "A 1903 book gives averages too: a male 16.50 inches long and 22.50 across the wings, a female 13.00 and 17.75.",
+   "on": [
+    "size1",
+    "size2"
+   ],
+   "why": "the book’s spans are shown (behind the lengths, and on the ruler of the wings); the averages lie inside them"
+  },
+  {
+   "say": "It is a passerine, of the family Icteridae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "two words of classification that would each need explaining to a child of ten"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map, the book: Coues (1903) names four lands the map’s set has, none as a place by the rule of names. Virginia and Maryland stand after “N. regularly to” (a limit), New Jersey after “casually to” (a stray), Virginia again in “from Virginia southward” (a limit and a direction). Texas is where the book has the range meet that of Q. macrurus: read here as an end of the range and not drawn; a reader may rule that it should be filled as a breeding land. Its “S. Atlantic and Gulf States” are a group of states that no area is named for (the region “South” holds inland states the words do not cover). So no fill is the book’s; its places are listed as not drawn.",
+  "The map, Wikipedia: the opening sentence has the bird resident all year on coasts of the south-east and the Mid-Atlantic. The area “South (United States of America)” is filled whole as “All year” for the word “Southeastern”, by the clause “part”: the south-east is a part of that region, which reaches from Texas to Delaware. The fill covers inland states (Oklahoma, Arkansas, Kentucky, Tennessee, West Virginia) where no source has the bird; the line under the map says that the fill is the whole region while the line below it places the bird along the coasts. No fill is made for “Mid-Atlantic”: no area has that name, and the region “Northeast” would add New England. Florida, which another sentence names for its peninsula, lies inside the fill and is told in a line of Habitat. The whole United States (named in the same sentence) is not filled: the smaller area is taken.",
+  "The wingspan: Wikipedia gives 39–50 cm for adult birds; the 1903 book’s “extent” is 53.3–59.7 cm for the male and 43.8–46.4 cm for the female (from inches). The book’s male lies above the whole of Wikipedia’s span. Both are shown on one ruler, and the line under it says they do not agree. The game card prints 45 cm (not shown).",
+  "The length: Wikipedia has the male at 37–43 cm and the female at 26–33 cm; the 1903 book 39.4–43.2 cm and 30.5–34.3 cm. The book’s female reaches a little above Wikipedia’s. Wikipedia’s stand on the face, the book’s behind the “i” of each.",
+  "The clutch: the article gives only an average, a little more than three eggs; its own four words for it stand as the figure, marked as Wikipedia’s, with “This is the average.” under them. Wikidata’s “litter size” is 3.5, a number with a fraction, which a page may not show.",
+  "The weight: Wikipedia’s spans (male 165–250 g, female 90–115 g) are shown. Wikidata’s 206.5 g and 111.2 g lie inside them and are not shown. The line under the ruler (the lightest male outweighs the heaviest female) is reckoned from the two spans; no source says it in words.",
+  "The eyes: one sentence gives the grown male an iris that is pale yellowish or brown; two others say the eye colour varies with range, pale on the Atlantic and dark on the Gulf Coast and inland. They do not contradict each other; both are shown.",
+  "The least bitterns: the sentence says they join “grackles” in salt marshes and does not name this species there; the fun fact says “grackles” too.",
+  "“Keel”: the page says “a boat’s keel” (the article has a tail of keel shape, the book a “much keeled” tail). It cannot explain the word further from its sources. The book’s name “Boat-tailed” stands in its heading, which the page cannot cite: the heading holds the prime (U+2032), a stress mark that no font of a page carries. The book’s three English names and its gloss of major are therefore among the candidates, and a request is written.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, so there is no second line and status_read is empty.",
+  "Threats and numbers: the article has no section on conservation. It speaks of predation only where it says towns give protection against it, and of numbers only as sizeable populations in Gulf Coast towns. No “threats” note was written: a reader could take the mention of predation for a threat named. Conservation shows the status, the towns and the book’s “abundant” of 1903.",
+  "Food pictures: “insects” under the beetle (a stand-in), “berries” under the raspberry and “grain” under the wheat were read before. “Crustaceans” under the shrimp (the book’s word) and “frogs” under the frog are new pairs, to be read by the reader of pictures. Small fish and minnows have no picture in the build and are said in lines.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Q. macrurus and Q. purpureus: the book names two other birds by these old scientific names only. The page does not say which birds are meant; no source in hand does. Q. macrurus stands on the page only inside the book’s own words, in the box “About this map”.",
+  "The range in the book and in the article: the 1903 book has the bird regularly north to Virginia and Maryland and only casually in New Jersey; the article has it resident on Mid-Atlantic coasts and names no state but Florida. Both are told, each as its source’s; the page cannot say from them how far north the bird lives today.",
+  "Length: 57 statements and 990 words on the face, at the upper end of the guides’ aim, on an article of 28 sentences: nearly every sentence of the article is used, and 19 statements rest on the book. The words count the legend, three rulers and the fixed lines too. A reader may rule that the line on the common grackle or the book’s “abundant” should go."
+ ]
+}

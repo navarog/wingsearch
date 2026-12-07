@@ -1,0 +1,873 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cerorhinca monocerata",
+ "common": "Rhinoceros Auklet",
+ "card": {
+  "id": 421,
+  "common": "Rhinoceros Auklet",
+  "set": "asia",
+  "points": 5.0,
+  "wingspan_cm": 62,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Asia"
+  ],
+  "fact_line": "For breeding season, these flock-hunting birds grow a horn-like structure above their beaks.",
+  "power": "Roll any 2 [die]. If you roll at least 1 [fish], cache 1 [fish] from the supply on this bird. All players may discard 1 [card] from their hand to gain 1 [fish] from the supply.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     18
+    ],
+    [
+     549,
+     19
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "C. monocera'ta. (Gr. povos, monos, only, single; Kepas, keras, horn. Figs. 722, 723,724.) Unicokn Auklet. Horn-hill Auklet.",
+     "text": "C. monocera'ta. (Gr. μόνος, monos, only, single; κέρας, keras, horn. Figs. 722, 723, 724.) Unicorn Auklet. Horn-bill Auklet.",
+     "differences": [
+      {
+       "text_layer": "povos",
+       "scan": "μόνος"
+      },
+      {
+       "text_layer": "Kepas",
+       "scan": "κέρας"
+      },
+      {
+       "text_layer": "723,724.)",
+       "scan": "723, 724.)"
+      },
+      {
+       "text_layer": "Unicokn",
+       "scan": "Unicorn"
+      },
+      {
+       "text_layer": "Horn-hill",
+       "scan": "Horn-bill"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. monocerata, “Unicorn Auklet” or “Horn-bill Auklet”: the card's bird; the book gives the name “Rhinoceros Auklet” to its genus",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     1
+    ],
+    [
+     549,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "CERATORHI'NA.",
+     "text": "CERATORHI'NA.",
+     "differences": []
+    },
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Ehinoceros Auklet.",
+     "text": "Rhinoceros Auklet.",
+     "differences": [
+      {
+       "text_layer": "Ehinoceros",
+       "scan": "Rhinoceros"
+      }
+     ]
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Ceratorhina, “Rhinoceros Auklet”: the genus of the card's bird, with this one species",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "of": "of the genus Ceratorhina, which has this one species",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "horn",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     9
+    ],
+    [
+     549,
+     11
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "base of upper mandible with a large upright horn, and under mandible with an accessory horny piece lying between its rami; this piece and the horn deciduous, when base of upper mandible covered with a soft cere.",
+     "text": "base of upper mandible with a large upright horn, and under mandible with an accessory horny piece lying between its rami; this piece and the horn deciduous, when base of upper mandible covered with a soft cere.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "of": "of the genus Ceratorhina, which has this one species",
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "one",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     17
+    ],
+    [
+     549,
+     17
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Size large for this subfamily. One species.",
+     "text": "Size large for this subfamily. One species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "of": "of the genus Ceratorhina, which has this one species",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "summer",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     19
+    ],
+    [
+     549,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Adult (J 9 >i\" summer: Bill orange; culmen and base of upper mandible dusky; feet some yellowish color, tarsi behind and soles blackish; claws black.",
+     "text": "Adult ♂ ♀, in summer: Bill orange; culmen and base of upper mandible dusky; feet some yellowish color, tarsi behind and soles blackish; claws black.",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9 >i\" summer:",
+       "scan": "Adult ♂ ♀, in summer:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plumes",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     19
+    ],
+    [
+     549,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Adult (J 9 >i\" summer:",
+     "text": "Adult ♂ ♀, in summer:",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9 >i\" summer:",
+       "scan": "Adult ♂ ♀, in summer:"
+      }
+     ]
+    },
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Sharp plumes of head white, about 1 .00 long.",
+     "text": "Sharp plumes of head white, about 1.00 long.",
+     "differences": [
+      {
+       "text_layer": "1 .00",
+       "scan": "1.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "colors",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     19
+    ],
+    [
+     549,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Adult (J 9 >i\" summer:",
+     "text": "Adult ♂ ♀, in summer:",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9 >i\" summer:",
+       "scan": "Adult ♂ ♀, in summer:"
+      }
+     ]
+    },
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Entire upper parts dusky; a line of white along edge of forearm. Sides of head and neck, of body under wings, with chin, throat, and fore-breast, clear grayish-ash, or bluish-gray; under parts from breast pure white, shading insensibly into color of sides and flanks.",
+     "text": "Entire upper parts dusky; a line of white along edge of forearm. Sides of head and neck, of body under wings, with chin, throat, and fore-breast, clear grayish-ash, or bluish-gray; under parts from breast pure white, shading insensibly into color of sides and flanks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     19
+    ],
+    [
+     549,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Adult (J 9 >i\" summer:",
+     "text": "Adult ♂ ♀, in summer:",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9 >i\" summer:",
+       "scan": "Adult ♂ ♀, in summer:"
+      }
+     ]
+    },
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Length 14.00- 1.5.50",
+     "text": "Length 14.00–15.50",
+     "differences": [
+      {
+       "text_layer": "14.00- 1.5.50",
+       "scan": "14.00–15.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "label": "Length",
+   "value": "14.00–15.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "35.6–39.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     19
+    ],
+    [
+     549,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Adult (J 9 >i\" summer:",
+     "text": "Adult ♂ ♀, in summer:",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9 >i\" summer:",
+       "scan": "Adult ♂ ♀, in summer:"
+      }
+     ]
+    },
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "extent 26.00",
+     "text": "extent 26.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "26.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "66.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "winter",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     28
+    ],
+    [
+     549,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "In winter: Plumage similar; iris white; no horn nor accessory piece under bill, these being shed;",
+     "text": "In winter: Plumage similar; iris white; no horn nor accessory piece under bill, these being shed;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     30
+    ],
+    [
+     549,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Young: Bill like that of adults in winter, lacking horn, but hardly more than half as large.",
+     "text": "Young: Bill like that of adults in winter, lacking horn, but hardly more than half as large.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "spring",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     30
+    ],
+    [
+     549,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Young:",
+     "text": "Young:",
+     "differences": []
+    },
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "The first spring. the horn grows, the accessory piece develops, and the plumage clears up.",
+     "text": "The first spring the horn grows, the accessory piece develops, and the plumage clears up.",
+     "differences": [
+      {
+       "text_layer": "spring. the",
+       "scan": "spring the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nestlings",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     34
+    ],
+    [
+     549,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Nestlings are covered with smoky-brown down resembling those of Lunda cirrata both in size and color.",
+     "text": "Nestlings are covered with smoky-brown down resembling those of Lunda cirrata both in size and color.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "egg",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     35
+    ],
+    [
+     549,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Egg single",
+     "text": "Egg single",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "egglook",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     36
+    ],
+    [
+     549,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "colorless or nearly so, but more or less obscurely marked, as in Lunda and Fratercula; size 2.70 X 1.80.",
+     "text": "colorless or nearly so, but more or less obscurely marked, as in Lunda and Fratercula; size 2.70 × 1.80.",
+     "differences": [
+      {
+       "text_layer": "2.70 X 1.80",
+       "scan": "2.70 × 1.80"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 549,
+   "page": "1069",
+   "lines": [
+    [
+     549,
+     37
+    ],
+    [
+     549,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "1069",
+     "text_layer": "Both coasts and islands of North Pacific to Lower California aud Japan; not specially Arctic; has bred as far S. as the Farallone Lslands.",
+     "text": "Both coasts and islands of North Pacific to Lower California and Japan; not specially Arctic; has bred as far S. as the Farallone Islands.",
+     "differences": [
+      {
+       "text_layer": "aud Japan",
+       "scan": "and Japan"
+      },
+      {
+       "text_layer": "Lslands",
+       "scan": "Islands"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "horn",
+     "one",
+     "summer",
+     "plumes",
+     "colors",
+     "len",
+     "ext",
+     "winter",
+     "young",
+     "spring",
+     "nestlings",
+     "egg",
+     "egglook",
+     "range"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 549,
+   "parts": [
+    [
+     "Length 14.00- 1.5.50;",
+     "horn, 1.25."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept whole: the length and the extent are kept as numbers of their own; the measures of the toes and the bill are left out"
+  },
+  {
+   "item": "range1",
+   "leaf": 549,
+   "parts": [
+    [
+     "In winter: Plumage",
+     "fig. 723)."
+    ]
+   ],
+   "why": "proposed by the chooser and kept shorter (as “winter”): the words in brackets after it name a figure and an older name"
+  },
+  {
+   "item": "nest1",
+   "leaf": 549,
+   "parts": [
+    [
+     "Egg single, colorless",
+     "2.70 X 1.80."
+    ]
+   ],
+   "why": "proposed by the chooser and kept as two passages: the number of the eggs, and their look and size"
+  }
+ ],
+ "uses": [
+  "horn",
+  "one",
+  "summer",
+  "plumes",
+  "colors",
+  "len",
+  "ext",
+  "winter",
+  "young",
+  "spring",
+  "nestlings",
+  "egg",
+  "egglook",
+  "range"
+ ]
+}

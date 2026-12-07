@@ -1,0 +1,14 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "rd-1": {
+   "same": true,
+   "words": "THE RING-DOVE OR WOOD-PIGEON."
+  },
+  "pigeon_len-1": {
+   "same": true,
+   "note": "Figures are old-style ('17'); print has a space before the following semicolon, which is outside the given words.",
+   "words": "Length 17 in."
+  }
+ }
+}

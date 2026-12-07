@@ -1,0 +1,26 @@
+{
+ "bird": "Haemorhous mexicanus",
+ "files": {
+  "sections/wikipedia/House_finch.html": {
+   "url": "https://en.wikipedia.org/wiki/House_finch",
+   "fetched": "2026-12-06T17:05:49Z",
+   "bytes": 261080,
+   "sha256": "6fb83173154a9dfcdb5f9ef5f972ce00074845d332a33c506732516268c5f023",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25170208.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25170208.json",
+   "fetched": "2026-12-05T00:41:45Z",
+   "bytes": 131749,
+   "sha256": "458bcea7b95de2a4ed0d057bc34bf526dd531995e9ec4ebd24c752388775b993",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25170208.html": {
+   "url": "https://www.wikidata.org/wiki/Q25170208",
+   "fetched": "2026-12-06T17:06:09Z",
+   "bytes": 498349,
+   "sha256": "57fe00fac6cdc25e1432ce9a3b72a4084193e33f05b29be690b271c1ee6c0b20",
+   "licence": "CC0 1.0"
+  }
+ }
+}

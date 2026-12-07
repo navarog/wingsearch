@@ -1,0 +1,25 @@
+{
+ "bird": "Ardea alba",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf603",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a large white bird with a long neck bent like an S, a long pointed bill and long thin legs, stepping along the edge of water among grasses, leafy plants and bushes. Long loose feathers trail from its back.",
+   "agrees": true,
+   "remark": "The figure is a black-line wood engraving of a tall white heron facing right: the long neck rises from the breast and arches over in an S, the long pointed bill points down toward the water, one long thin leg is planted on the bank and the other steps forward at the water's edge, with grasses, a broad-leaved plant and bushes around it and long loose plumes drooping from the back over the tail. Everything the line says can be seen and it says nothing that is not there. It leaves out that the bird faces right with its head bowed and bill pointing down as if watching for prey, the dark rock or bank behind its legs, and what looks like a small frog leaping over the water at the lower right.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf603",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 371, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page shows the running head ARDEIDÆ and the printed page number 371, and the figure stands at the top of the page, filling roughly its upper two-thirds above the caption THE GREAT WHITE HERON and the text, so page number and place are right. I searched the four quarters and read no name, initials, monogram or title on the figure; the only doubtful marks are tiny squiggles among the ground strokes below the planted foot and in the grass at the lower edge, which look like plant strokes and cannot be read as letters. The author Saunders and the year 1899 cannot be seen on these pictures, so that part was not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

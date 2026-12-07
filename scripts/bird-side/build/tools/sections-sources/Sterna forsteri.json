@@ -1,0 +1,26 @@
+{
+ "bird": "Sterna forsteri",
+ "files": {
+  "sections/wikipedia/Forster%27s_tern.html": {
+   "url": "https://en.wikipedia.org/wiki/Forster%27s_tern",
+   "fetched": "2026-12-06T16:57:35Z",
+   "bytes": 246545,
+   "sha256": "8bf2dba3c334d195007c2fe4cf65f2a31bc1cd3878c83c38aff03d56f98443c4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q430529.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q430529.json",
+   "fetched": "2026-12-05T02:41:28Z",
+   "bytes": 158529,
+   "sha256": "5e7d292c02b529f62397500a3899e1ad42b8c9a249b75d1441276c382aaef81e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q430529.html": {
+   "url": "https://www.wikidata.org/wiki/Q430529",
+   "fetched": "2026-12-06T16:58:01Z",
+   "bytes": 581800,
+   "sha256": "31b6223793578c50eb554885d9e748d480461b0ec6e10216b48ccc31ba1f56ba",
+   "licence": "CC0 1.0"
+  }
+ }
+}

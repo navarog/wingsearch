@@ -1,0 +1,90 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Gambel's Chickadee.",
+     "picture_has": "GAMBEL’S CHICKADEE.",
+     "class": "quotes"
+    }
+   ],
+   "note": "Only difference is straight vs typographic (curly) apostrophe. The stress mark in 'gam′beli' is a prime-like accent in print; words use a straight apostrophe there. A small speck stands between the 1 and 3 of '132' in the scan (looks like '1:32'); it reads as 132. Part of the figure caption ('nat. size. (Ad. nat. del. E. C.)') intrudes at the right of the first line and was ignored. All letters, figures and other punctuation agree.",
+   "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Read at 280% and the figure numbers at 700%. Print: \"P. gam'beli. (To Wm. Gam-/bel, its original describer as P. montanus. Figs. 131, 132.) / MOUNTAIN CHICKADEE. GAMBEL’S CHICKADEE.\" Two remarks, neither counted as a difference: (1) the first line of the cut-out also holds, to the right of \"Gam-\", the tail of a figure caption in smaller type, \"nat. size. (Ad. nat. del. E. C.)\"; it belongs to another block and words rightly pass over it (Gam-/bel joined). (2) The figure 132 is blemished: specks stand between the 1 and the 3 and on the 3, so it looks like \"1:32\"; I read it as 132, as words have it.",
+    "words": "P. gam'beli. (To Wm. Gambel, its original describer as P. montanus. Figs. 131, 132.) Mountain Chickadee. Gambel’s Chickadee."
+   },
+   "words": "P. gam'beli. (To Wm. Gambel, its original describer as P. montanus. Figs. 131, 132.) Mountain Chickadee. Gambel's Chickadee."
+  },
+  "look-1": {
+   "same": true,
+   "words": "Upper parts ashy-gray, with scarcely a shade, and only on rump, of the ochraceous seen in most other species; under parts similarly grayish-white, without rusty tinge; middle of belly nearly white, the rest more heavily shaded. Wings and tail with comparatively little whitish edging — tail with no more than that of P. carolinensis. Sides of head and neck white; top of head, and throat, black."
+  },
+  "stripe-1": {
+   "same": true,
+   "words": "A conspicuous white superciliary stripe in the black cap, usually meeting its fellow across forehead."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length about 5.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 8.30"
+  },
+  "range-1": {
+   "same": true,
+   "words": "U. S., from Eastern foot-hills of the Rocky Mts. to the Pacific,"
+  },
+  "range-2": {
+   "same": true,
+   "words": "British Columbia to Lower California, chiefly in alpine regions."
+  },
+  "cap131-1": {
+   "same": true,
+   "words": "Fig. 131. — Mountain Chickadee, nat. size. (Ad. nat. del. E. C.)"
+  },
+  "cap132-1": {
+   "same": null,
+   "note": "words not found in the picture: the picture shows the heading line 'MOUNTAIN CHICKADEE. GAMBEL’S CHICKADEE. Upper' (page-271 species heading), not a caption; there is no 'Fig. 132. —' in it",
+   "then": "the cut-out given to the second reading showed another line (the text layer places this caption wrongly on the page); the first reading of the caption stands",
+   "words": "Fig. 132. — Mountain Chickadee."
+  },
+  "fam-1": {
+   "same": true,
+   "note": "the print has the ligature Æ in PARIDÆ, as in the words; a space before the colon is spacing only",
+   "words": "Family PARIDÆ: Titmice, or Chickadees."
+  },
+  "hardy-1": {
+   "same": true,
+   "words": "Most of them are hardy birds, enduring the rigors of winter without inconvenience, and consequently none are properly migratory."
+  },
+  "ditty-1": {
+   "same": true,
+   "note": "the apostrophe in 'man's' is curly in the print and in the words",
+   "words": "They are musical, after a fashion of their own, chirping a quaint ditty; are active, restless, and very heedless of man’s presence; and eat everything."
+  },
+  "holes-1": {
+   "same": true,
+   "note": "'knot-holes' stands whole at the start of a line in the print, with its hyphen within the line",
+   "words": "others live in knot-holes, and similar snuggeries that they usually dig out for themselves."
+  },
+  "prolific-1": {
+   "same": true,
+   "note": "the words stop before the semicolon that follows 'season' in the print",
+   "words": "They are very prolific, laying numerous eggs, and raising more than one brood a season"
+  },
+  "trim-1": {
+   "same": true,
+   "words": "All but one of our species are plainly clad; still they have a pleasing look, with their trim form and the tasteful colors of the head."
+  },
+  "eggs-1": {
+   "same": true,
+   "note": "the print has the multiplication sign × between 0.62 and 0.57, as in the words",
+   "words": "Eggs 0.62 × 0.57, spotted as usual in this genus, or not."
+  }
+ }
+}

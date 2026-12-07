@@ -1,0 +1,645 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Podargus strigoides",
+ "common": "Tawny Frogmouth",
+ "card": {
+  "id": 349,
+  "common": "Tawny Frogmouth",
+  "set": "oceania",
+  "points": 5.0,
+  "wingspan_cm": 82,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These nocturnal birds are masters of camouflage, and are often mistaken for broken tree branches.",
+  "power": "Reset the birdfeeder. Cache 1 [invertebrate] or [rodent] from the birdfeeder (if available) on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 98,
+   "page": "84",
+   "lines": [
+    [
+     98,
+     1
+    ],
+    [
+     98,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "84",
+     "text_layer": "Sp. 40. PODARGUS STRIGOIDES. TAWNY-SHOULDERED PoDARGUS.",
+     "text": "Sp. 40. PODARGUS STRIGOIDES. Tawny-shouldered Podargus.",
+     "differences": [
+      {
+       "text_layer": "TAWNY-SHOULDERED PoDARGUS.",
+       "scan": "Tawny-shouldered Podargus."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Tawny-shouldered Podargus”, Podargus strigoides",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n97/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is (“Wedge-tailed Eagle.”).",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 98,
+   "page": "84",
+   "lines": [
+    [
+     98,
+     14
+    ],
+    [
+     98,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "84",
+     "text_layer": "The Tawny-shouldered Podargus is plentifully dispersed over New South Wales, where it is not restricted to any peculiar character of country, but inhabits alike the thick brushes near the coast, the hilly districts, and the thinly wooded plains of the interior.",
+     "text": "The Tawny-shouldered Podargus is plentifully dispersed over New South Wales, where it is not restricted to any peculiar character of country, but inhabits alike the thick brushes near the coast, the hilly districts, and the thinly wooded plains of the interior.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 98,
+   "page": "84",
+   "lines": [
+    [
+     98,
+     18
+    ],
+    [
+     98,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "84",
+     "text_layer": "I found it breeding on the low swampy islands studding the mouth of the Hunter, and on the Apple-tree (Angophora) flats of Yarrundi, near the Liverpool Range.",
+     "text": "I found it breeding on the low swampy islands studding the mouth of the Hunter, and on the Apple-tree (Angophora) flats of Yarrundi, near the Liverpool Range.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 98,
+   "page": "84",
+   "lines": [
+    [
+     98,
+     31
+    ],
+    [
+     99,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "84",
+     "text_layer": "So lethargic are its slumbers, that it is almost impossible to arouse it, and I have frequently shot one without disturbing its mate sitting close by; it may also be knocked off with sticks or stones,",
+     "text": "So lethargic are its slumbers, that it is almost impossible to arouse it, and I have frequently shot one without disturbing its mate sitting close by; it may also be knocked off with sticks or stones,",
+     "differences": []
+    },
+    {
+     "leaf": 99,
+     "page": "85",
+     "text_layer": "and sometimes is even taken with the hand: when aroused, it flies lazily off with heavy flapping wings to a neighbouring tree, and again resumes its slumbers until the approach of evening, when it becomes as animated and active as it had been previously dull and stupid.",
+     "text": "and sometimes is even taken with the hand: when aroused, it flies lazily off with heavy flapping wings to a neighbouring tree, and again resumes its slumbers until the approach of evening, when it becomes as animated and active as it had been previously dull and stupid.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n97/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n98/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 99,
+   "page": "85",
+   "lines": [
+    [
+     99,
+     13
+    ],
+    [
+     99,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 99,
+     "page": "85",
+     "text_layer": "A bird I shot at Yarrundi, in the middle of the night, had the stomach filled with fresh-captured mantis and locusts (Phasmide and Cicade), which seldom move at night, and the latter of which are generally resting against the upright boles of the trees.",
+     "text": "A bird I shot at Yarrundi, in the middle of the night, had the stomach filled with fresh-captured mantis and locusts (Phasmidæ and Cicadæ), which seldom move at night, and the latter of which are generally resting against the upright boles of the trees.",
+     "differences": [
+      {
+       "text_layer": "Phasmide",
+       "scan": "Phasmidæ"
+      },
+      {
+       "text_layer": "Cicade",
+       "scan": "Cicadæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n98/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n98/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 99,
+   "page": "85",
+   "lines": [
+    [
+     99,
+     29
+    ],
+    [
+     99,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 99,
+     "page": "85",
+     "text_layer": "It makes a slightly-constructed flat nest of sticks carelessly interwoven together, and placed at the fork of a horizontal branch of sufficient size to ensure its safety; the trees most frequently chosen are the Hucalypti, but I have occasionally seen the nest on an Apple-tree (4ngophora) or a Swamp-Oak (Casuarina).",
+     "text": "It makes a slightly-constructed flat nest of sticks carelessly interwoven together, and placed at the fork of a horizontal branch of sufficient size to ensure its safety; the trees most frequently chosen are the Eucalypti, but I have occasionally seen the nest on an Apple-tree (Angophora) or a Swamp-Oak (Casuarina).",
+     "differences": [
+      {
+       "text_layer": "Hucalypti",
+       "scan": "Eucalypti"
+      },
+      {
+       "text_layer": "(4ngophora)",
+       "scan": "(Angophora)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n98/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n98/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 99,
+   "page": "85",
+   "lines": [
+    [
+     99,
+     34
+    ],
+    [
+     100,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 99,
+     "page": "85",
+     "text_layer": "In every instance one of the birds was sitting on the eggs and the other perched on a neighbour-",
+     "text": "In every instance one of the birds was sitting on the eggs and the other perched on a neighbour-",
+     "differences": []
+    },
+    {
+     "leaf": 100,
+     "page": "86",
+     "text_layer": "ing bough, both invariably asleep: that the male participates in the duty of incubation I ascertained by having shot a bird on the nest, which on dissection proved to be a male.",
+     "text": "ing bough, both invariably asleep: that the male participates in the duty of incubation I ascertained by having shot a bird on the nest, which on dissection proved to be a male.",
+     "differences": [],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n98/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n98/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n99/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 100,
+   "page": "86",
+   "lines": [
+    [
+     100,
+     12
+    ],
+    [
+     100,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 100,
+     "page": "86",
+     "text_layer": "The night-call of this species is a loud hoarse noise, consisting of two distinct sounds, which cannot be correctly described.",
+     "text": "The night-call of this species is a loud hoarse noise, consisting of two distinct sounds, which cannot be correctly described.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n99/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n99/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 100,
+   "page": "86",
+   "lines": [
+    [
+     100,
+     3
+    ],
+    [
+     100,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 100,
+     "page": "86",
+     "text_layer": "‘The egos are generally two in number, of a beautiful immaculate white, and of along oval form, one inch and ten lines in~ length by one inch and three lines in diameter.",
+     "text": "The eggs are generally two in number, of a beautiful immaculate white, and of a long oval form, one inch and ten lines in length by one inch and three lines in diameter.",
+     "differences": [
+      {
+       "text_layer": "‘The egos",
+       "scan": "The eggs"
+      },
+      {
+       "text_layer": "of along oval",
+       "scan": "of a long oval"
+      },
+      {
+       "text_layer": "in~ length",
+       "scan": "in length"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n99/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n99/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sleep1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 98,
+   "page": "84",
+   "lines": [
+    [
+     98,
+     21
+    ],
+    [
+     98,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "84",
+     "text_layer": "Like the rest of the genus, this species is strictly nocturnal, sleeping throughout the day on the dead branch of a tree, in an upright position across, and never parallel to, the branch, and which it so nearly resembles as scarcely to be distinguishable from it.",
+     "text": "Like the rest of the genus, this species is strictly nocturnal, sleeping throughout the day on the dead branch of a tree, in an upright position across, and never parallel to, the branch, and which it so nearly resembles as scarcely to be distinguishable from it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "nest1",
+     "habits2",
+     "food2",
+     "nest3",
+     "size1",
+     "voice1",
+     "eggs1",
+     "sleep1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 98,
+   "parts": [
+    "Cont. of Shaw’s Zool., vol. xui. p. 93."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 98,
+   "parts": [
+    "Ib., vol. xni. p. 92. cinereus?"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 98,
+   "parts": [
+    "Nat., tom. xxvu. p. 151, pl."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 98,
+   "parts": [
+    "Cold-River Goatsucker, Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 98,
+   "parts": [
+    [
+     "Podargus humeralis, Gould,",
+     "ii. pl. 3."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 98,
+   "parts": [
+    [
+     "I have occasionally",
+     "midday sun."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 99,
+   "parts": [
+    [
+     "The stomach of",
+     "the branches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 99,
+   "parts": [
+    [
+     "In other specimens",
+     "hollow trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 99,
+   "parts": [
+    [
+     "The whole contour",
+     "of Hurostopodus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 99,
+   "parts": [
+    [
+     "Of its mode of",
+     "the woods."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 100,
+   "parts": [
+    [
+     "The stomach is",
+     "Common Cuckoo."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 100,
+   "parts": [
+    [
+     "All the upper",
+     "tinged with"
+    ],
+    {
+     "leaf": 101,
+     "p": [
+      "purple; inside of",
+      "brownish olive."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "nest1",
+  "habits2",
+  "food2",
+  "nest3",
+  "size1",
+  "voice1",
+  "eggs1",
+  "sleep1"
+ ]
+}

@@ -1,0 +1,1018 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anthus trivialis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings while it flies. From a tree the bird goes up a little way, then comes down like a parachute, its wings held stiff.",
+   "key_sha256": "5797c1355ba0a960c011119a29acb450b8c75814d81fdccc9b45813e3e3f24bd",
+   "note": "Grounds: \"The song flight […]\" and \"rises a short […] line restates these in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near the end, the song is more drawn out.",
+   "key_sha256": "25df37dd984f1357556a3d7e967cea3cf0873f2797936f21c954c6cb8e76a612",
+   "note": "Grounds: \"the song becoming […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the male’s song flight and writes his song out:",
+   "key_sha256": "c3d2bcfd7d741092bbb328931cbf185ea7f36ac643640b7e39f306ffb6d63b15",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, is a book of that year. It gives \"The song of the male, see-ar, see-ar, see-ar\" and describes him rising, hovering and descending while singing.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a plain-looking bird. Its upper side has brown stripes; underneath it is white with a buff breast, and marked with black.",
+   "key_sha256": "56b435005adc3eec24eb04345cce2ac2a81b890997a679f8d4e249a427f5a19f",
+   "note": "\"undistinguished looking species […]\". 'Plain-looking' is a fair plain word for 'undistinguished looking'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It resembles the meadow pipit, which is slightly smaller. A heavier bill sets it apart, and so does a stronger contrast between the buff of the breast and the white of the belly.",
+   "key_sha256": "2de1bace5dc258653691d5633e3ebe2e77947af92c25dc06e67b6f9bb0b472b6",
+   "note": "\"resembles the meadow pipit\" and \"slightly smaller meadow […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds where there are some trees: in scrub and open woodland, and in places such as coppice and lowland heath.",
+   "key_sha256": "4b8cbb97c34a16899b1ee8e48f3d683d90841ba0d5041130f0c15feb1f8b8393",
+   "note": "\"open woodland and scrub\" and \"habitats with a […]\". 'Such as' keeps the source's 'including'.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open woodland on the edge of moorland is where it is most common, or else oak woodland with an open structure.",
+   "key_sha256": "c764211b2e6a054d217fa64dc0e432120aa7bdd1139cf9c6c4be02dfe119686f",
+   "note": "\"most common in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "scrub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height of scrub and brambles in the places it prefers: under 2 m",
+   "key_sha256": "a0489996985cc3cc6472ec9f1146e351f2ce67cf9344b5b9409ce1d909e6baa6",
+   "note": "\"It prefers ... low-growing scrub […]\". The figure, unit and name match the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Trees of medium size with a low canopy are what it prefers, with low scrub and brambles growing there, so that the view sideways stays fairly good.",
+   "key_sha256": "fcc841cab0cd7bffa7ae8a5354567fb833b28e911f38a959db273beeeb357814",
+   "note": "\"prefers medium-sized […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats invertebrates, insects typically. Seeds and some plant material are eaten too.",
+   "key_sha256": "60f2b09197de94c6fc520fe04ec24eb97b39b399cbbd67bbaf44942ec5559b7b",
+   "note": "\"mainly eat invertebrates […]\" and \"will also eat seeds\". 'Mostly' keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–6 eggs",
+   "key_sha256": "cb2762f19a99dada91a51bd4be756a827b98514d1411d025630bc47e1101b1e3",
+   "note": "The source says \"usually 4–6 […]\". The line keeps the number, the span and the hedge \"usually\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: 12–14 days",
+   "key_sha256": "c5e3bb5ecd07d5b5f47991fab3949c314493b029e1d763853def5aefd40d7db3",
+   "note": "The source says \"The eggs hatch […]\", which matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the chicks leave the nest: 12–14 days",
+   "key_sha256": "a17b197a4ecc6687745e554f1e9349ab58b49b8388cbf2cd513c79be34a28e06",
+   "note": "The source says the chicks \"leave the nest […]\", which matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest lies on the ground, among tussocks of grass or heather. The female builds it.",
+   "key_sha256": "90cea682ae6164b63c0caae71c81ed1d3a9b2ef4ca67bab2e06e8dd8ebdbb25b",
+   "note": "The sources say \"nest on the […]\" and \"The nest is […].\" The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has the nest made about the middle of May, of moss, dry grass and roots, with a little hair in its lining.",
+   "key_sha256": "f66b49bc823ca5fdd4266a918435392633fde7d34faa09133e602870ad1db2ae",
+   "note": "The 1899 Saunders manual says \"About the middle of May the nest ... is constructed of moss, dry grass and roots, lined with fine bents and a little hair.\" Leaving out the bents is no fault, and the source and year are named correctly.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs. Father and mother both feed the chicks.",
+   "key_sha256": "3e3d65bfa359b853ee6f43d5e5ac6d4b396d7abc10021d47dac82499e0dd3bac",
+   "note": "The sources say \"incubated by the female\" and \"fed by both parents\", which the line carries.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls “spek”, and strongly; its relative has a weak call.",
+   "key_sha256": "3edacae43c082850faf0b86c53670180c8a94bad24f1d205530459989ff7a75d",
+   "note": "The source says \"The call is […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tree pipit is more likely to be perched in a tree.",
+   "key_sha256": "cd46bdaf4b2be46e01f1a9f8effa69a31a7df715ba43649e7270c825ddcc479c",
+   "note": "The source says \"more likely to […]\". The line keeps the same comparison and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its searching for food is done on the ground.",
+   "key_sha256": "182caf69ca0e5b54488ac51dbea44b5fa5d730da512696e7d0c8ad55a03c11ef",
+   "note": "The source says \"They mostly forage […]\", and the line keeps \"mostly\" as \"Most of\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book’s words England, Wales and Scotland are each filled whole, though the book leaves out the west of Cornwall and has the bird only as a wanderer in the Orkneys. India is filled whole too; the book traces the bird there only as far south as Belgaum and as far east as Chutia-Nagpur.",
+   "key_sha256": "0fbd51b5d799b9fa7813b12d419dd4b31e53842f000a0a5f08c64461cd630c9f",
+   "note": "The legend fills England, Wales, Scotland and India whole. The book's words support the line's points: \"except in the west of Cornwall\", \"merely a wanderer to the Orkneys\", and \"as far south as Belgaum and as far east as Chutia-Nagpur\".",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds through most of Europe, and on through the Palearctic until the East Siberian Mountains in the east.",
+   "key_sha256": "7dafcf0babf946f2128e8ece730681e2a5be934beeb67c6797db98085cfbf1d2",
+   "note": "Grounds: 'breeds throughout most […]'. The line restates this.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates a long way. Its winter is spent in southern Asia and in Africa.",
+   "key_sha256": "7dea6eb574978b78465b5b7dbac5b60624ce5dbc10bf7bd20ede251f9dbe75a3",
+   "note": "Grounds: 'a long-distance […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an 1899 book it generally reaches the south of England early in April, and most leave for the south during September.",
+   "key_sha256": "1a4742d333964fda348abe881306e1ef16ba19bea315d7d3c4144852c31cf095",
+   "note": "Saunders 1899: 'generally arrives in the southern portions of England early in April' and 'The majority depart for the south during the month of September'. The hedges 'generally' and 'most' are kept.",
+   "rests_on": [
+    "habitat1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book knows it in the northern part of Africa mainly as a migrant of spring and autumn, or as a winter resident.",
+   "key_sha256": "80b03f56af8ad0eef21e5686f63554dee0356b1ee9591b8518b9a75f1b5565ce",
+   "note": "Saunders 1899: 'principally known as a migrant in spring and autumn, or as a resident in winter; as it is also in the northern portion of Africa'. 'Mainly' keeps 'principally'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open woodland is where the bird is most common. So there is a need for heavy thinning, which gives a wood gaps.",
+   "key_sha256": "2ac3cccfdce7ef07de44f3b26d6f67207166f8e2e5e630ce46146087a2f724e5",
+   "note": "Grounds: 'most common in […]'. Both named habitats are open woodland, so the shortening is a plainer wording, not an addition.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grass and bracken in a patchwork are to its liking; short turf that has been heavily grazed is not. So grazing that is light to moderate is preferred.",
+   "key_sha256": "109ecaab32fad03c761f8637725ad9e52eeb8a88b2c93b9a673a421fe6e0c707",
+   "note": "Grounds: 'likes a mosaic […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs come in very different colours. An 1899 book lists greyish-white ones mottled with deep brown, rich reddish-brown ones, and some that are almost lilac-pink.",
+   "key_sha256": "d2d92b9e058554fe67e19a8cee50e64009e33f4b3d14aa3a73663143f998a9af",
+   "note": "Saunders 1899: 'subject to much variation; some being greyish-white, mottled with deep brown; others rich reddish-brown; some almost lilac-pink'. Leaving out the Reed-Bunting type is allowed.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The common cuckoo is sometimes a parasite of its nests.",
+   "key_sha256": "04eb190b12b1a67132786dc6318201fa025a6aa70215207c994092ef19994f45",
+   "note": "Grounds: 'The nests are […]'. 'Sometimes' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it may always be told from the meadow pipit: it is somewhat larger and of a warmer buff, has paler legs, and its hind claw is much shorter and more curved.",
+   "key_sha256": "7cd706ea53a4021c2db2fb1b27292fc5dc821e8ff7adb376364f07d7f0e3b3a7",
+   "note": "Saunders 1899: 'may always be distinguished from the Meadow-Pipit by its somewhat larger size, warmer buff tint, paler legs, and much shorter and more curved hind claw'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described this bird in 1758 and named it Alauda trivialis.",
+   "key_sha256": "92972b6521f29a0ead6b8490f1bc48219f15345c88f76d640f4c10cdb23bd140",
+   "note": "Grounds: 'formally described by […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He noted that it was found in Sweden.",
+   "key_sha256": "56ca063c79a4829e1422c001457a9e85c62505ee6d9f1432101fd96a8dbbfab8",
+   "note": "The line restates \"Linnaeus noted that […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, trivialis, goes back to the Latin trivium, a public street. It means “ordinary” or “common”.",
+   "key_sha256": "5830a4abc5d1ddd92b79110dd2a512f6bb35e46a46b1d5120f580e7f2bd8ecb1",
+   "note": "Both parts are in the grounds: \"trivialis is Latin […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Anthus, the first word, is Latin too: a name for some small grassland bird.",
+   "key_sha256": "b58a54b1398adaf433fad875eb52d7be459b6eb1e25df892d09efdc15c990f51",
+   "note": "The grounds say \"anthus is the […]\", given under \"The scientific name […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Anthus. Johann Matthäus Bechstein, a German naturalist, introduced that genus in 1805.",
+   "key_sha256": "caf8f0df09a95869a9b483a0462f6945b4452b388d1826f9b09ac78a9c523fac",
+   "note": "The grounds say \"now placed in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Tree-Pipit”, and says that in Scotland the bird is often mis-named “Wood-Lark”.",
+   "key_sha256": "812155fc6ab11867cc30eaa17542e182f6865c1a64ac1491890dcef7f9aa49b6",
+   "note": "Saunders 1899, p. 131 heads the account \"THE TREE-PIPIT\" and says \"In Scotland, where it is often mis-named 'Wood-Lark'\". The kind of source and the year are right.",
+   "rests_on": [
+    "H:s",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: whether the bird’s numbers rise or fall. Read for it: Wikipedia, “Tree pipit”, the revision of 18 November 2026: no sentence speaks of the bird’s numbers. Wikidata, item Q143313, as it stood on 24 November 2026: the status alone. Saunders, 1899, pp. 131–132: where the bird was common or rare in Britain, not whether its numbers changed.",
+   "key_sha256": "d86d1481e1ce0bd2153139e33c52bd880b21872e3ec6bb3853964bfbc2c33aac",
+   "note": "No sentence, list, caption or box row of the article speaks of a rise or fall in numbers; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata gives only a status and measures. Saunders gives where the bird is plentiful or rare; his \"only been detected breeding in Sutherlandshire since 1875\" is about its spread, not its numbers."
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both measures are an 1899 book’s.",
+   "key_sha256": "7b1d7ae6ad30ef5dc1d24ddb938d8a08d1f35714e189cc3caccd082e2462cbc2",
+   "note": "Saunders 1899 gives \"Length 6 in.; wing 3·3 in.\". These convert to 15.24 cm and 8.38 cm, which match the 15.2 cm and 8.4 cm on the page.",
+   "rests_on": [
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s figures.",
+   "key_sha256": "18bc37a143e9af8fa6a6f491434455223fe2ffa0515959a80875365d88baf1f7",
+   "note": "Both weights are Wikidata's: \"mass: 22 gram\" for the male and \"mass: 25 gram\" for the female, each marked \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “seeds” are an 1899 book’s words.",
+   "key_sha256": "aebdb5f21e55ea0c48dd5b94e87e5dc12aa8d930ff48e9a8e14aa72a28ed817d",
+   "note": "Saunders 1899 says \"The food consists principally of insects, with small seeds\". The picture under \"insects\" is a beetle, judged a stand-in.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “except in the west of Cornwall”, and the map does not draw it: the book excepts it from where the bird is fairly spread; no area of the map’s set has that name.",
+   "key_sha256": "4f0be2b5c5dc7c39baa8e783f5382249c334456e2390a3b8725f84c926f4daf4",
+   "note": "The book says \"except in the west of Cornwall, it is fairly distributed throughout the country in summer\", so it does except that place. The map's set of names is not among the grounds, but this part of a county is plainly not an area that could be filled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “very local in Aberdeenshire, has only been detected breeding in Sutherlandshire since 1875, and is merely a wanderer to the Orkneys”, and the map does not draw it: three places in Scotland where the book has the bird very local, found breeding only since 1875, or merely a wanderer; no area of the map’s set has these names.",
+   "key_sha256": "eb5d30be1bec779148db5fba6cbfd96f01bfb8760516103a5ee8e423c796da1b",
+   "note": "The book says it \"is very local in Aberdeenshire, has only been detected breeding in Sutherlandshire since 1875, and is merely a wanderer to the Orkneys\", all within its Scotland passage. The note gives these three places and what the book says of each correctly.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “On the Continent this species breeds as far north as Tromsö in Norway, and southward to the Pyrenees, the higher grounds of Northern Italy, and the Crimea”, and the map does not draw it: limits (“as far north as”, “southward to”): the book says how far north and south the bird breeds on the Continent, a name that no area of the map’s set has.",
+   "key_sha256": "3360984ec4fd7b034acab4f0695d95043c5ee055dc5d19dd4b25ef3d5f124512",
+   "note": "Calling these limits (\"as far north as Tromsö in Norway\", \"southward to the Pyrenees … the Crimea\") is right. But the closing \"a name that no area of the map's set has\" is unclear: it can be read as covering Norway and Italy, which the words name, and the grounds do not show the set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the northern portion of Africa, from the Canaries and Morocco on the west, to Egypt, Nubia and Abyssinia on the east”, and the map does not draw it: a part of a continent, told by a direction; the lands named after it are its ends from west to east (“from … to …”).",
+   "key_sha256": "95bc9a0ad4b599087aac4d8c43e717cd40075b6768eac2be73c67ab052730f2c",
+   "note": "The book's \"in the northern portion of Africa, from the Canaries and Morocco on the west, to Egypt, Nubia and Abyssinia on the east\" is a part of a continent given by direction, and the named lands are its west and east ends, as the note says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as Belgaum and as far east as Chutia-Nagpur”, and the map does not draw it: limits (“as far south as”, “as far east as”) of the bird’s winter range in India; no area of the map’s set has these names.",
+   "key_sha256": "31df78fd90f906aef41f35a6fcb42cee3a687efd14692ea31fab7ae2460dbdf5",
+   "note": "\"In winter … found in India, as far south as Belgaum and as far east as Chutia-Nagpur\" gives limits of the winter range in India, as the note says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "England, Wales, Scotland and India are filled from a book of 1899. Europe, Africa and Southern Asia are each filled whole for sentences of Wikipedia’s, though the first line below says most of Europe. That line takes the breeding range on to the East Siberian Mountains; beyond Europe the map fills no breeding land.",
+   "key_sha256": "18f459c232521d1cf0b651b1bc0b90af5b23bdb4db68c68768998cf56fa43b56",
+   "note": "The map summary lists Lives: England, Wales, Scotland and Winters: India from the 1899 book, with Breeds: Europe and Winters: Africa, Southern Asia from Wikipedia. The sentence says \"most of Europe […]\", and only Europe is filled under Breeds.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the southern portions of England early in April; and, except in the west of Cornwall, it is fairly distributed throughout the country in summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5ce0485b2035ab4df23864f1fc141368131bd8d3c5f413a5a08a9342fe86afad",
+   "note": "The book says the bird \"is fairly distributed throughout the country in summer\" in England, which carries Lives. The book excepts the west of Cornwall, so it means only a part of England, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Wales it is very common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "56ac7e9411854211c40df60b3b16c36b8411ad3c10793b0a2d3e044c968f25db",
+   "note": "\"in Wales it is very common in the moist, wooded valleys\" says the bird is found in Wales, which carries Lives.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Scotland, where it is often mis-named “Wood-Lark,” it is plentiful in the south-west districts”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ab93f410c037c24eb8e1d7c09c26366f7c7bfde93e6ed94cdefb3ab559791f40",
+   "note": "\"In Scotland … it is plentiful in the south-west districts, while it appears to be fairly diffused in other parts\" says it is found in Scotland. It is rarer in the north, so the book means mainly a part, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter the Tree-Pipit has been found in India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a17efd5760a4ad4edc6cadbbd2202d8883cbe028a1e15d2af4eb10edb271d2ce",
+   "note": "\"In winter the Tree-Pipit has been found in India\" names India and says the bird is there in winter, which carries Winters. The limits Belgaum and Chutia-Nagpur show the book means only a part of India, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Breeds”, for these words of Wikipedia’s: “most of Europe”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f4c1a942f440c6d9aa08151b19e19c131c951b7d4dd55158e3cba532786a91ab",
+   "note": "\"breeds throughout most […]\" says the bird breeds in a part of Europe. By the stated clause that a part fills the land whole, Breeds is carried.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Winters”, for these words of Wikipedia’s: “Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6277d88cc7b02131d7aee2d5e07bdd67c9389fd65e57cc428a28a85a67f9d009",
+   "note": "The sentence says \"migrating in winter […]\", so it names Africa as where the bird winters, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Asia” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0bfb958873553e5af212aed90fd45bbf5553b026a806c547821d5a90f1801cf2",
+   "note": "The sentence says \"migrating in winter to ... southern Asia\", so it names southern Asia as a wintering area, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song flight",
+   "key_sha256": "b85e15d1647a654eed7d4fe133495151eb60064d7620cacf80de74b465d1bf4a",
+   "note": "The article says \"The song flight […]\" and describes it. The 1899 book describes the male rising, hovering and descending \"still singing\", so the title fits all of it.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3",
+    "voice1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "dbee653ee3eb198993d2a8fbcdac564fa6562e995c6a78e76e47929fa35e107a",
+   "note": "The book says \"Length 6 in.\", which is 15.24 cm, shown as 15.2 cm. \"How long\" names that length.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s measure.",
+   "key_sha256": "54f5652ab310b920abaaa7b7c6894416f6decf10a94f065c48047392c706c9d2",
+   "note": "The figure comes from \"Length 6 in.\" in Saunders, An Illustrated Manual of British Birds, 1899, which is an 1899 book.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "51f98ef5f2e1414a15690e9d2b5e41b3bf3ef999b56987b49312f8da08dfcc5d",
+   "note": "Wikidata says \"wingspan: 0.27 metre\", and \"Wings spread\" names a wingspan rightly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure; that is 27 cm.",
+   "key_sha256": "42826af1bd626a47c0042d97424ed421b53270b2bd8e0c10ab0a27d73a3e7c25",
+   "note": "The figure is Wikidata's \"wingspan: 0.27 metre\", and 0.27 m is 27 cm.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "cc082f36cf4ebbe4339791bdf4e6cf4fad99913b5a55baf32da80be4a9b4ef65",
+   "note": "The row stands over the book's \"Length 6 in.\" (15.2 cm), so \"Its length\" is right.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing",
+   "key_sha256": "05c3e9144a9facf722a6308b1eaaee9126a17598d3fb44170bc5141ad07ddd0f",
+   "note": "The book says \"wing 3·3 in.\", which is about 8.38 cm, shown as 8.4 cm. The row names the wing, not the wingspan.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a grown male",
+   "key_sha256": "d13db710cdc25ffac3bf6208c77e5fa3ae4c20c3714c235c3db759b35a5b3ccd",
+   "note": "Wikidata says \"mass: 22 gram; sex or gender: male organism; object of statement has role: adult weight\", which carries \"grown male\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a grown female",
+   "key_sha256": "581e42c060bf91eaddd23619ee317411bd88469244ffd23b0bc54bf3a0dea8e6",
+   "note": "Wikidata gives mass 25 gram marked female organism with role adult weight, which matches 'Weight of a grown female'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "818ef5a536806db659f45567651e420c33b20f7aab318f33f0bdc5947033aed5",
+   "note": "Under the title stand the length, wingspan, wing and weights, and the description 'undistinguished looking species […]…' and how it differs from the meadow pipit. 'Size and look' claims nothing more.",
+   "rests_on": [
+    "number1",
+    "wd:P2050",
+    "number2",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods in one season",
+   "key_sha256": "2b746de888ef54ecd495d498a7b3f16ee1b39f36a7d0a3a628395e54ee9c75f4",
+   "note": "The figure under it is 'Two broods are sometimes reared in the season', and the hedge 'sometimes' is kept. The name only says what the figure is about.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "f0f49b0999e30049866c85f8ca1efa8ebd5fd2da46252fb6fe30d2d8b6e32ae8",
+   "note": "The words come from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 132, so 'An 1899 book' is right.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “On the Continent this species breeds as far north as Tromsö in Norway, and southward to the Pyrenees, the higher grounds of Northern Italy, and the Crimea”, and the map does not draw it: limits (“as far north as”, “southward to”): the book says only how far north and how far south the bird breeds on the Continent.",
+   "key_sha256": "dc19346923750b097142e1a3b429e14557c4a073710f10e62ba8465528ed6f91",
+   "note": "The quoted words give only the bounds of the Continental breeding range: “as far north as Tromsö in Norway” and “southward to the Pyrenees, the higher grounds of Northern Italy, and the Crimea”. The note rightly calls these limits that do not name a land as one where the bird breeds; the rest of the 1899 Saunders sentence, about migrants and Africa, is not part of the quoted words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "which",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "For the book’s words England, Wales and Scotland are each filled whole, though the book leaves out the west of Cornwall and has the bird only as a wanderer in the Orkneys. India is filled whole too; the book traces the bird there only as far south as Belgaum and as far east as Chutia-Nagpur.",
+   "key_sha256": "a851af31352e86940934d163af5ba5a8205e2d523bfbf9d900effec40ba06667",
+   "note": "The map lists England, Wales and Scotland under Lives and India under Winters, each as a whole area. The book says \"except in the west of Cornwall\", \"merely a wanderer to the Orkneys\" and \"as far south as Belgaum and as far east as Chutia-Nagpur\", so each limit the line names is the book's.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "England, Wales, Scotland and India are filled from a book of 1899. Europe and Africa are each filled whole for sentences of Wikipedia’s, though the first line below says most of Europe. That line takes the breeding range on to the East Siberian Mountains; beyond Europe the map fills no breeding land. Of southern Asia, named below for the winter, India alone is filled.",
+   "key_sha256": "fbff4c16f1c3c1886b947ba0c9fe840d408c2b41d79c651690b2c067d40a2f90",
+   "note": "The book is Saunders, 1899, and the map gives Breeds: Europe only and Winters: India, Africa. The page's first line reads \"breeds through most of Europe, and on through the Palearctic until the East Siberian Mountains\", and its winter line names \"southern Asia and ... Africa\", which matches what the note says.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "It calls “spek”, and strongly, unlike its relative the meadow pipit, whose call is weak.",
+   "key_sha256": "d767f37c0bdf842f84a5eb399aaff2898b4b29fb90fb85f25d208da024d66569",
+   "note": "The grounds say \"The call is […]\" and that it \"resembles the meadow pipit\". Read together, they support naming the relative as the meadow pipit.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Of the two look-alikes, the tree pipit and the meadow pipit, the tree pipit is the one more likely to be perched in a tree.",
+   "key_sha256": "226f3c75934b74cdd8eaebf26be5e36747c4f0e2834001d15a48b92cff04fb62",
+   "note": "\"Tree pipits are […]\" comes right after the comparison with its look-alike, the meadow pipit, and the line keeps the hedge \"more likely\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "For the book’s words England, Wales and Scotland are each filled whole, though the book leaves out the west of Cornwall and has the bird only as a wanderer in the Orkneys. India is not filled for the book, which says only that the bird has been found there in winter.",
+   "key_sha256": "911b1bf191d69194659f9ab580bf2262ea54d636fb6dfa4fcef6379a24ede825",
+   "note": "The map lists Lives: England, Wales, Scotland, and the book sets apart \"except in the west of Cornwall\" and \"merely a wanderer to the Orkneys\". India is among the places named but not drawn, and the book says only \"In winter the Tree-Pipit has been found in India\".",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "To suit it, a wood needs heavy thinning, which opens gaps in it.",
+   "key_sha256": "b438e770e46871322a11704e3799a63e560630f434dbb5edd255f171bb41d176",
+   "note": "The source says \"open structured oak […]\". The line is a plainer rendering of that need.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The book names “In winter the Tree-Pipit has been found in India, as far south as Belgaum and as far east as Chutia-Nagpur”, and the map does not draw it: the book says only that the bird has been found in India in winter, and how far south and east (“as far south as”, “as far east as”); no area of the map’s set has the names of those two ends.",
+   "key_sha256": "c2b81d4136076fa30935b586a1a0fc9bc08af940ab5e9b7ae7c0902851da19af",
+   "note": "The book says only \"has been found in India, as far south as Belgaum and as far east as Chutia-Nagpur\", which gives limits and does not say the bird spends the winter there. The map lists this passage as named, not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus trivialis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "England, Wales and Scotland are filled from a book of 1899. Europe, Africa and Southern Asia are each filled whole for sentences of Wikipedia’s, though the first line below says most of Europe. That line takes the breeding range on to the East Siberian Mountains; beyond Europe the map fills no breeding land.",
+   "key_sha256": "ab96667807ff3a1042c4e426d5fb64031669e9be37203759638b3027b84a7a27",
+   "note": "The map shows Breeds: Europe and Winters: Africa, Southern Asia, while the sentence says \"most of Europe […]\". No breeding land beyond Europe is filled, and England, Wales and Scotland come from Saunders 1899.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

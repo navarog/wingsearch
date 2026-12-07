@@ -1,0 +1,991 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Passer domesticus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This sparrow is tied closely to the places where people live and farm. It can live in towns or in the country.",
+   "key_sha256": "8eba1a418f8ccc54053ce806eff7afc8c3bb9004232853965dd738665a5409e2",
+   "note": "\"closely associated with […]\" carry both sentences.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is believed that sparrows and people first came together about 10,000 years ago.",
+   "key_sha256": "4b914ff2297ee7bb05ea0b2e08f96cb4a86ed2cc1b4867e82f1f2eb5a1b71f71",
+   "note": "\"believed to have […]\": the hedge \"believed\" and \"around\" are kept as \"believed\" and \"about\".",
+   "rests_on": [
+    "wp:Relationships_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No wild bird is spread more widely over the planet: people took it, on purpose or by accident, to many regions.",
+   "key_sha256": "a6000d163a80bd0f4521afd6c06bc427df9d243d6a8a259faec7f9a1ca8a38bb",
+   "note": "\"intentional or accidental […]\" and \"on the planet\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it generally spread through Great Britain and Ireland wherever people have homes, except near some high moorland farm-houses and a few of the highest villages.",
+   "key_sha256": "9d2aad93f58831354a9c029f946fa1357a25249165400c7a05f4869c19ceb95e",
+   "note": "The line follows Saunders's words closely, and the 1899 book named matches \"An Illustrated Manual of British Birds, 1899\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 14–18 cm",
+   "key_sha256": "6ae15827b1dba29f88bfa7eca138333356e3d91fd19adad79af8497f178d169c",
+   "note": "\"ranging from 14 […]\" is the length; the number, unit and span match.",
+   "rests_on": [
+    "wp:Measurements_and_shape/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 19–25 cm",
+   "key_sha256": "1ae26ab793c4b9be130dbe25d9dbbebbb2fd5a0441c6500faa6e0f368815ddbc",
+   "note": "\"Wingspan ranges from […]\" matches.",
+   "rests_on": [
+    "wp:Measurements_and_shape/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 24–39.5 g",
+   "key_sha256": "1a09048f52e828ac19411d1e979d7762d8eba9124ade2bcc6de11560191d362a",
+   "note": "\"In mass ... ranges from 24 […]\" matches.",
+   "rests_on": [
+    "wp:Measurements_and_shape/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s crown is dark grey, with chestnut brown beside it on the sides of the head; around the bill and on the throat he is black. A female lacks the black markings and the grey crown, and is mostly buffish.",
+   "key_sha256": "e5ce3a6855f5e8f505cce35d190295f159e3e281c1af7d27fad102991c817e3f",
+   "note": "The line matches \"dark grey crown\", \"chestnut brown flanking […]\" and \"mostly buffish\".",
+   "rests_on": [
+    "wp:Plumage/p1/s2",
+    "wp:Plumage/p1/s3",
+    "wp:Plumage/p1/s4",
+    "wp:Plumage/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s black patch on throat and chest is known as his “bib” or “badge”. All that studies have shown for certain is that such patches get bigger with age.",
+   "key_sha256": "fb45660a9ceb5fd5ce084e7a7026af17420865a9a56e1f59d295bc5a68902a3d",
+   "note": "The line matches \"black throat and […]'\" and studies \"which have […], so the patch is the male's.",
+   "rests_on": [
+    "wp:Plumage/p2/s2",
+    "wp:Plumage/p2/s3",
+    "wp:Plumage/p2/s4"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is found in habitats and climates of many kinds. It typically avoids polar regions, grasslands, extensive woodlands, and deserts, hot and dry, that lie far from human development.",
+   "key_sha256": "aacd524e47ce59580bd3ebd8ca6c3661b2771fc1bba889903759fe76c05d1ce4",
+   "note": "In \"avoids extensive woodlands […]\", the qualifier \"far away from […]\" can apply to every habitat listed. The line ties it to the deserts alone, so it may claim the bird avoids woodlands, grasslands and polar regions even near people.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sparrows are most crowded in the centres of towns. But out in the suburbs, which have more insects, they breed with more success.",
+   "key_sha256": "0b764adc84d89d8f64c86e52ec49ea0c2eff0555fd7d30b6ef42cbc158cf1776",
+   "note": "The line matches \"greatest densities in […].\"",
+   "rests_on": [
+    "wp:Habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that as more land is brought under cultivation, the sparrow appears and rapidly increases.",
+   "key_sha256": "211a580e2a340a367b1593ae8124b46537acbbddb36ab2b17ceb15f876392410",
+   "note": "The line matches \"In proportion as land is brought under cultivation, the Sparrow makes its appearance and rapidly increases.\" The source is Saunders, 1899, a book.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "fd1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown sparrow feeds mostly on seeds, those of weeds and of cereals, but it will eat any food that is to be had.",
+   "key_sha256": "56f3ff16d24cd186b1eded33e94667f3f488c5386e5e9c46237872698a0816c6",
+   "note": "The line matches \"mostly feeds on […]\", and it keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "seeds",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds in its diet on temperate farmland, by several studies: about 90%",
+   "key_sha256": "cbf490c21c5e5f9dd087fd82d28734f0c31f1058575ee7a17773e9913a89477f",
+   "note": "The line matches \"Several studies ... in temperate agricultural areas ... about 90%\", and it keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "fd3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Up to an age of about 15 days, the young are given mainly insects. Grasshoppers and crickets are, in most places, what nestlings get most of.",
+   "key_sha256": "61a8f4921de61094b22e6a7b22c551029d88be21b2db32df67985b1c3f4aefb9",
+   "note": "The line matches \"fed mostly on […]\" and \"In most places […]\", and both hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p3/s3",
+    "wp:Feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "fd3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the young are fed on caterpillars and the larvae of various destructive insects, but finds abundant evidence that an enormous amount of grain is devoured during the greater part of the year.",
+   "key_sha256": "0b967b4fc3b1205a6825fb9beec88842147475fe8e9c10aba6d5a49c2599815b",
+   "note": "The line matches \"fed upon caterpillars and the larvæ of various destructive insects\" and \"abundant evidence that during the greater part of the year an enormous amount of grain &c., is devoured\". The source is Saunders, 1899.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "8f86ab349fb40cd0406dea23ba80b9f20c2a69fa1e541c108aaf4dedd4b2f946",
+   "note": "The line matches \"Clutches usually comprise […]\", and it keeps \"usually\".",
+   "rests_on": [
+    "wp:Eggs_and_young/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 11–14 days",
+   "key_sha256": "faa25c670b886b5ad9293e1f05df7a0241c5f5d7005be127a8f40ea02695f9aa",
+   "note": "The line matches \"incubation period lasting […]\". It leaves out the exceptional values of 9 and 17 days, which is not a fault.",
+   "rests_on": [
+    "wp:Eggs_and_young/p4/s4"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "nst1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually the nest has a dome. Roots and stems make the outside, leaves and dead grass the middle, and feathers, paper and other soft things the lining.",
+   "key_sha256": "157e3ab6aca345eef211b9771312be29242caf92faa9c79801e8b2a58a8b8179",
+   "note": "The line matches \"usually domed\" and \"outer layer of […].\"",
+   "rests_on": [
+    "wp:Nesting/p2/s6",
+    "wp:Nesting/p2/s7"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "nst2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting places vary, but holes are preferred. Most often the nest is built in the eaves of a house or in another crevice of it.",
+   "key_sha256": "199c5d630372ec60875a038021f25f761a318375a9c881438e8fcdc5b352c848",
+   "note": "The line matches \"Nest sites are […]\" and \"most frequently built […].\"",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "nst2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds the nest in trees, among climbing plants, under eaves, in water-spouts and in holes in walls: “in fact almost everywhere”.",
+   "key_sha256": "9fe4d8a406b843c60d4d06d70d3488491a13c9833cd8a068d55bda47574ca812",
+   "note": "The 1899 book places the nest 'in trees, among climbing plants, under the eaves of roofs, in the spouts of water-pipes, in holes in walls … in fact almost everywhere'. The line only leaves out the Sand-Martin banks.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "egg1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: white, or white tinged with blue or green, with spots of grey or brown.",
+   "key_sha256": "d9dc200cf94c3579e228d720ec4488a16432326c53cc16ef7c2f76403c2899df",
+   "note": "The ground says 'white, bluish white […]', and the line says the same.",
+   "rests_on": [
+    "wp:Eggs_and_young/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is a very sociable bird. When feeding it keeps company in every season, and often forms flocks with birds of other species.",
+   "key_sha256": "9b335a0da0f2247c9b64f50838b51d3d6e2d87731da56eda9b290d99f1d659ec",
+   "note": "'a very social bird' and 'gregarious during all […]' are kept, with the hedge 'often'.",
+   "rests_on": [
+    "wp:Social_behaviour_and_social_learning/p1/s1",
+    "wp:Social_behaviour_and_social_learning/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sparrows also bathe together, in dust or in water, and call together in bushes: “social singing”.",
+   "key_sha256": "73960a7797acec96f66f8e01b31ae1f8d5f8bce2dfea13c0f6d0bab0b967cde0",
+   "note": "The ground lists 'social activities such […]'. 'Bathe together' fairly renders social bathing.",
+   "rests_on": [
+    "wp:Social_behaviour_and_social_learning/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How fast it flies, on average: 45.5 km/h",
+   "key_sha256": "cc8cb2ff8fc6bd4a1388d5042c3c1de5a39239db9a7da1771d80d29fefe9c465",
+   "note": "'averaging 45.5 km/h' matches the line's number, unit and 'on average'.",
+   "rests_on": [
+    "wp:Locomotion/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the sounds it makes are versions of one call: a short chirp, given often.",
+   "key_sha256": "3e4813a5cecf09da365ebddb521a2b23c784611ee8767db587bb0991641c1e4e",
+   "note": "'Most house sparrow […]' carries the line, hedge 'most' included.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says “almost all over” and has the bird not yet in the Færoes, which lie inside it. Russia in Asia is filled whole for the inhabited portions of Siberia. Siam is drawn as Thailand and Burma as Myanmar; Cochin is not drawn, and “About this map” lists more that is not.",
+   "key_sha256": "ab00f881eca10a4d1aff264d19eb76395ed93973e28e5920ec34f16673e07b2e",
+   "note": "The line correctly describes the map against the book: 'almost all over Europe', 'not … reached the Færoes', 'along the inhabited portions of Siberia', 'Siam, Burma' drawn as Thailand and Myanmar. Cochin is on neither the map nor the 'not drawn' list, and the line does not claim it is listed.",
+   "rests_on": [
+    "food1",
+    "food2",
+    "range2",
+    "range3",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its first home was the Middle East. With farming it spread over most of Eurasia and into parts of North Africa.",
+   "key_sha256": "a4074a328884a1afcc51631dfb35e3bacbd8053c9412e451a0ea4cfd1c8564c1",
+   "note": "'originated in the […]' carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the mid-1800s on it got to the greater part of the world. The chief cause: people released it on purpose. Its range by introduction takes in Australia, New Zealand, most of North America, southern Africa and the south of South America.",
+   "key_sha256": "7951d094f4705094dea97bdac1e7a847451b83f440c3241d4b3f124858ec30f1",
+   "note": "'Since the mid […]' and the introduced-range list (Australia, New Zealand, most of North America, southern Africa, southern South America) carry the line. It only omits items.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of eastern Asia has no house sparrows at all: the Eurasian tree sparrow takes their place there.",
+   "key_sha256": "c48bc499cf7bc387fafc491ca2b0867a696a218e930c8e0be0829a446c237aef",
+   "note": "'In most of […]' matches the line, hedge 'most' kept.",
+   "rests_on": [
+    "wp:Habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The RSPB lists it as red in the United Kingdom. In the Netherlands, where its numbers have halved since the 1980s, it is even considered endangered.",
+   "key_sha256": "637f351250596afd29c8fe4c7bc51a51373e930667b7dae410dcc67d28686fb2",
+   "note": "The grounds say \"lists the house […]\" and \"dropped in half […].\" The line says no more than this.",
+   "rests_on": [
+    "wp:Population_decline/p2/s3",
+    "wp:Population_decline/p2/s5"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "fall-eu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall in Europe by 2021, over a study of 21 years: nearly 60%",
+   "key_sha256": "6223866bdf52b5468699cb3496f519162c886928cf9a862572c534fcdebfeaff",
+   "note": "The grounds say \"a 21-year […]\". The line keeps the span, the hedge \"nearly\" and the year.",
+   "rests_on": [
+    "wp:Population_decline/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "fall-gb",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall in Great Britain since the peak of the early 1970s: 68%",
+   "key_sha256": "993d9e6c9148fc1ee866b7af820b0978ec49a9550d92fd6a3f451473d1bb0d23",
+   "note": "The grounds say \"populations peaked in […]\". The line gives the overall figure correctly and leaves out the regional 90%.",
+   "rests_on": [
+    "wp:Population_decline/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "fall-na",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated fall in North America since 1966: 84%",
+   "key_sha256": "1799d4b61b9907a3b4aba3c1bfaf86c4ae134bae58fc0d911d50c8091f8f7553",
+   "note": "The grounds say \"is estimated to […]\". The line keeps the hedge \"estimated\", the figure and the start year.",
+   "rests_on": [
+    "wp:Population_decline/p3/s3"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN’s estimates of the world’s house sparrows go as high as almost 1.4 billion birds. Among wild birds, perhaps only the red-billed quelea is more plentiful.",
+   "key_sha256": "e76835e00ad93bdbbebcf2510a0c27365b1335051c3d627e290d9867aecb875d",
+   "note": "The grounds say \"IUCN estimates for […]\" and \"second among all […]\". The hedges \"up to\", \"nearly\" and \"perhaps\" are kept.",
+   "rests_on": [
+    "wp:Population_decline/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In many regions of the world its numbers have been going down. A main cause seems to be that nestlings do not get enough insects to eat.",
+   "key_sha256": "7ad12c49556cef99d74342d270984a0baa2c015e1b0b0b6ae358147cf8e2ffab",
+   "note": "The grounds say \"declining in many […]\". The line keeps \"seems\" and \"a\" main cause.",
+   "rests_on": [
+    "wp:Population_decline/p1/s2",
+    "wp:Population_decline/p5/s3"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "House sparrows have been recorded breeding 640 m underground, in a coal mine in England, and feeding by night on the Empire State Building, up on its observation deck.",
+   "key_sha256": "4711debba702a75d8b43e2da5ccc1d360559d78125175376687a3bf19176f572",
+   "note": "The grounds say \"breeding in an […]\". The line matches.",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A house sparrow can carry out complex tasks for food. Automatic doors, for one: it opens them to get into supermarkets.",
+   "key_sha256": "cacde0cddf1c17f0d02a68eacf1e2013ca7c5e17088e4b8f3c7a493699c97b56",
+   "note": "The grounds say \"can perform complex […]\". The line gives one of the examples, which is allowed.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chased by a predator, a house sparrow can swim if it has to. Captive ones have been recorded as diving, and as swimming a short way under water.",
+   "key_sha256": "81a91832c308e75ee5d19b1aae48d142b08c807a4ef92c4397ff8b4b7035da02",
+   "note": "The grounds say \"can swim when […]\" and \"Captive birds have […]\". The line says no more.",
+   "rests_on": [
+    "wp:Locomotion/p1/s3",
+    "wp:Locomotion/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Linnaeus described it in 1758, as one of the first animals to get a scientific name of the modern kind. He named it Fringilla domestica.",
+   "key_sha256": "bb63f145f8bc5652e1cd83dc3c853d2fed95118218a9d354445bfe2e62a10d43",
+   "note": "The grounds say \"among the first […]\" and \"with the name […]\". The line matches these.",
+   "rests_on": [
+    "wp:Names/p1/s1",
+    "wp:Names/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name means the same as its usual English one. Passer is a Latin word for small, active birds, as “sparrow” is in English; the Latin domesticus says that it belongs to the house.",
+   "key_sha256": "83bbcdfb734de7e5c67b6e72db57596bcd774ac52ae89189fa608ff5fa59468a",
+   "note": "The grounds say the scientific and English names \"have the same meaning\", that passer, like \"sparrow\", is \"a […]\", and that domesticus means \"belonging […]\". The line keeps all three.",
+   "rests_on": [
+    "wp:Names/p2/s1",
+    "wp:Names/p2/s2",
+    "wp:Names/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America, chiefly, it is also called the English sparrow. Dialect names, each used mainly in one region, include spadger in southern England, spuggy in northern England and sprig in Scotland.",
+   "key_sha256": "e73a44b0d9feeb18b5a96b8a12833567c5f1ac90c9b2683bf7ff05e2f8b44f5a",
+   "note": "\"English sparrow, chiefly […]\" is kept with its hedge. Spadger (\"mainly in southern England\"), spuggy (\"mainly in […]\") keep their \"mainly\" in \"each used mainly in one region\".",
+   "rests_on": [
+    "wp:Names/p2/s4",
+    "wp:Names/p2/s5"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Seeds” and “insects” are Wikipedia’s words; “grain” is an 1899 book’s word.",
+   "key_sha256": "0b5babd52cc921f92f2fe112fdf5e357657f1237a7aae759540dd7b301936a18",
+   "note": "\"seeds\" and \"insects\" stand in the Wikipedia sentences, and \"grain\" in Saunders's 1899 book. The insects picture is judged a beetle stand-in, which matches \"A beetle stands for 'insects'\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "food3",
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Morocco to the Albert Nyanza; while it swarms in South Arabia and at Aden”, and the map does not draw it: the first two are the ends of its range in Africa (“from … to”), not places of their own; no area of the map’s set is named South Arabia or Aden.",
+   "key_sha256": "df0a368ec7b5571a2462fb8d58c91e0f62357f03b932f109ee5b7be29ac6db68",
+   "note": "\"from Morocco to the Albert Nyanza\" is a from–to span of limits, not places of their own. The map's set is not among the grounds, but South Arabia and Aden do not appear among the map's filled areas, and neither is plausibly an area name.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Indian region, as far west as Southern Persia”, and the map does not draw it: no area of the map’s set is named the Indian region, and Southern Persia is a limit (“as far west as”).",
+   "key_sha256": "c53a6b2a540350f9904ce4d2e51db97e14daa06db524f245a07a298c870342f3",
+   "note": "\"as far west as Southern Persia\" is a limit. \"the Indian region\" is not an area name, and it is wider than India; India is filled from a Wikipedia sentence, not from this one.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Daüria; but not to Japan or China”, and the map does not draw it: Daüria is a limit (“to”), and the book says the bird does not reach Japan or China.",
+   "key_sha256": "277d265a14e910f0fe2193362b5605f4a5096338a7e62853c43a6af289c2b795",
+   "note": "\"to Daüria\" is a limit, and \"but not to Japan or China\" says the bird is missing there. The line says both.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Introduced, like the rabbit, through officious ignorance, in Australia, New Zealand, and the United States”, and the map does not draw it: the book says the bird was introduced there; this page fills no land for an introduced population.",
+   "key_sha256": "b140f8a2364eb01f1c5a24e72cdc089a80d58c60977920c76cce55ea607d9193",
+   "note": "The book says \"Introduced … in Australia, New Zealand, and the United States\". The map's Lives list holds none of these, so the page fills no land for an introduced population.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Northern Africa, filled whole, and India. The lands where people released the bird, named in the second line below, are not filled, and much of the first line’s Eurasia is not drawn.",
+   "key_sha256": "db24d4f164d0d75e6e326c60fcd94e2ca598b10b419ab23eac257168848edf89",
+   "note": "Lives holds Europe, Madeira, Russia (in Asia), Thailand and Myanmar from the 1899 book (Europe, Madeira, Siberia, Siam, Burma), plus Northern Africa and India from Wikipedia sentences. The note admits that Northern Africa is filled whole for \"parts of North Africa\". The introduced lands are unfilled, and much of Eurasia is undrawn, as it says.",
+   "rests_on": [
+    "food1",
+    "food2",
+    "range6",
+    "food1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Population_decline/p4/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “found almost all over Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f981f0e65fe1c8155bb0807bd6ed7ef3c99691d73426ae381ab758c136ef6aa8",
+   "note": "\"the typical bird, which is found almost all over Europe where grain will grow\" names Europe and says the bird is found there. Under the rule, the hedges \"almost\" and \"where grain will grow\" mean only a part of the area, which is no fault. The book's Færoes exception stands in another sentence not among these grounds.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the House-Sparrow occurs in Madeira”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ae3bed91b67c6e4123ea6ddce07657705a61a9151690122303e77f06bbb52593",
+   "note": "\"the House-Sparrow occurs in Madeira\" names the area and says the bird is found there, which carries Lives.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “along the inhabited portions of Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9273a8afcf614276914d85cc1db40b5440229b6331d3ab13f20413341ba246a1",
+   "note": "The book says it \"can be traced … along the inhabited portions of Siberia to Daüria\". Siberia is the older name for the Asian land of Russia. The book means only the inhabited part, which the rule allows.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Siam, Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "870dd71aecaa49dd5ba3e4597136b18acd21beb6a292d57e57b6a791a21dedeb",
+   "note": "The book says a race of the bird \"inhabits Cochin, Siam, Burma\". Siam is the older name of Thailand, and \"inhabits\" matches Lives.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Siam, Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "efa25574c427e03ce94d61cab0a8aff0672d94b0448a749ef724fddcf3486551",
+   "note": "The book says a race of the bird \"inhabits … Burma\". Burma is the older name of Myanmar, and \"inhabits\" matches Lives.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “parts of North Africa”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1a08517374dd94d8584370fecea8830cb6e9acdcbfa7ef093eb3658e59771505",
+   "note": "The sentence says the bird \"spread … to most of […]\", so it lives there. The page's rule fills a part as the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “India” is filled and listed under “Lives”, for these words of Wikipedia’s: “India”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "52a11a25d84476479d8ab69be8bae5ed7cd1dd080fe56a4892dfa4afb864907e",
+   "note": "The sentence names India only to say the population \"has been […] … particularly in India\". This implies the bird lives there but does not say so. It is something else said of the land, and it hints that numbers are falling.",
+   "rests_on": [
+    "wp:Population_decline/p4/s2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "139696edaf50baf8971a1a9260041f866568f450593ef354ad479b319619195b",
+   "note": "The sentence says \"listed as least […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5f40b342aa62b33ff0e622768ac05de7aa324d6044c02f77ce55e06080a31bd7",
+   "note": "The sentence says \"assessed as least concern […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Relationships_with_humans/p2/s10"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "842df55b745c03fcb59b0816edfcfb7d98bb7487be63da9d0b06df08c7b7e280",
+   "note": "The sentence gives only an IUCN population estimate (\"up to nearly […]\"). It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Population_decline/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Living beside people",
+   "key_sha256": "4de900615bad5d607925d0131451b719d2ec64815278ed752eb0a0e705d2543d",
+   "note": "The grounds say \"strongly associated with […]\", and speak of introductions by people. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Relationships_with_humans/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "90b1084dbb1cc1b1d14a94e37d6572c96abb598a6fb41ffa2c840e58f482bcad",
+   "note": "The row shows 14–18 cm, and the sentence says \"ranging from 14 […] … long\". The name \"Its length\" is what the figure is.",
+   "rests_on": [
+    "wp:Measurements_and_shape/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "108123b7ffb93663fd1d4becfda4e18d2993b934f3b5dd926e1a29212a9ca595",
+   "note": "The row stands over the figure from \"Wingspan ranges from […]\", and \"Its wings, spread\" names the wingspan and claims nothing more.",
+   "rests_on": [
+    "wp:Measurements_and_shape/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e32e089f8863943602152de8359f263dfdeec6e5d642fbe559dd9b1e32e3e10b",
+   "note": "Everything under the title is length, wingspan, mass and plumage (\"14 to 18 cm\", \"19–25 centimetres\", \"24 to 39.5 g\", crown, bib). \"Size and look\" covers this and claims nothing beyond it.",
+   "rests_on": [
+    "wp:Measurements_and_shape/p1/s1",
+    "wp:Measurements_and_shape/p1/s6",
+    "wp:Measurements_and_shape/p2/s1",
+    "wp:Plumage/p1/s2",
+    "wp:Plumage/p1/s3",
+    "wp:Plumage/p1/s4",
+    "wp:Plumage/p3/s1",
+    "wp:Plumage/p2/s2",
+    "wp:Plumage/p2/s3",
+    "wp:Plumage/p2/s4"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "7e7abb54ba3492197990156da2c2afc8c99a3347755262974a749880cf67798a",
+   "note": "The quotation's source is given as \"Howard Saunders, An Illustrated Manual of British Birds, 1899\". It is a book, and the year is 1899.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is exactly what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How its chirp is written down",
+   "key_sha256": "761a149a7745ca2e068453d55529582fe540277285a2eb425862fd1be6fa6ea1",
+   "note": "The ground says \"Transcribed as chirrup […]…\" but this item's grounds never call the note a chirp. Only the context in label-8 (\"its short and […]\") shows that \"this note\" is the chirp.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "12d6d8032839ebf9a2588a636917ad0373e491c3ca801384a0384ba432a8e573",
+   "note": "Under the title are sociability, flocking, bathing, \"social singing\", flight speed (45.5 km/h) and calls. These are behaviour and voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Social_behaviour_and_social_learning/p1/s1",
+    "wp:Social_behaviour_and_social_learning/p1/s2",
+    "wp:Social_behaviour_and_social_learning/p1/s4",
+    "wp:Locomotion/p1/s1",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "It is found in habitats and climates of many kinds. Far from human development, though, it typically avoids hot, dry deserts, polar regions, grasslands and extensive woodlands.",
+   "key_sha256": "04b2c313aeea0749065b91d40234c7f9aeef950a598c4a0b8c5bfcd93ea44fdd",
+   "note": "In the source, \"far away from […]\" may apply only to \"hot, dry deserts\" or to all four habitats. The line applies it to all four, which is one possible reading of \"it typically avoids […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says “almost all over” and has the bird not yet in the Færoes, which lie inside it. Russia in Asia is filled whole for the inhabited portions of Siberia. Siam is drawn as Thailand and Burma as Myanmar; Cochin is not drawn, and “About this map” lists more that is not.",
+   "key_sha256": "fb59e9e20926c3f858b5c8ccdb291d0edba3d4bbd50a82a3c37a8444de59e47d",
+   "note": "The line states the limits openly. The book has \"almost all over Europe\" and the bird not yet reaching \"the Færoes\". It is traced \"along the inhabited portions of Siberia\", and a race \"inhabits Cochin, Siam, Burma\". The grounds list Cochin and other places as named in the book but not drawn.",
+   "rests_on": [
+    "food1",
+    "food2",
+    "range2",
+    "range3",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Northern Africa, filled whole. The lands where people released the bird, named in the second line below, are not filled, and much of the first line’s Eurasia is not drawn.",
+   "key_sha256": "dd2b558219cf85fdb55de241bc75e532bab8e57a517a76181e5e44e78e1acce0",
+   "note": "The fills come from Saunders 1899. Wikipedia's \"parts of North Africa\" is filled as Northern Africa, which the note admits is filled whole. The introduced lands (Australia, New Zealand, North America, etc.) are not filled. The map draws only Europe, Russia in Asia, Thailand and Myanmar of \"most of Eurasia\", so much of it is undrawn.",
+   "rests_on": [
+    "food1",
+    "food2",
+    "range6",
+    "food1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "How this note is written down",
+   "key_sha256": "d2d4da1bd3deedc74e29962232ac055dfab6e0e6185969a4907aa899a1148ba6",
+   "note": "The label stands over \"Transcribed as chirrup […]\", which tells how the note is written down.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer domesticus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It is found in many kinds of climate and habitat. It typically avoids grasslands, extensive woodlands, polar regions, and dry, hot deserts far from human development.",
+   "key_sha256": "64c6b910fde318cb8cce958055131399965ba657212e492f64739cc551165fd4",
+   "note": "The grounds say \"found in widely […]\". The line keeps \"typically\" and the same list in another order, so it adds and loses nothing.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  }
+ ]
+}

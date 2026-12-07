@@ -1,0 +1,117 @@
+{
+ "bird": "Parus major",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "common over the whole of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "lives",
+   "words": "it occurs in the Canaries, is resident throughout a great part of North Africa, and abounds in Asia Minor, Palestine and Persia",
+   "fact": "map3"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "it occurs in the Canaries, is resident throughout a great part of North Africa, and abounds in Asia Minor, Palestine and Persia",
+   "fact": "map3"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "it occurs in the Canaries, is resident throughout a great part of North Africa, and abounds in Asia Minor, Palestine and Persia",
+   "fact": "map3"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "it occurs in the Canaries, is resident throughout a great part of North Africa, and abounds in Asia Minor, Palestine and Persia",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "all-year",
+   "words": "resident and generally distributed in suitable localities throughout England and Wales, Ireland",
+   "fact": "map2"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "all-year",
+   "words": "resident and generally distributed in suitable localities throughout England and Wales, Ireland",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "all-year",
+   "words": "resident and generally distributed in suitable localities throughout England and Wales, Ireland",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "all-year",
+   "words": "resident and generally distributed in suitable localities throughout England and Wales, Ireland",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-central-asia",
+   "kind": "lives",
+   "words": "Central Asia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "Siberia, Mongolia and China",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MNG",
+   "kind": "lives",
+   "words": "Siberia, Mongolia and China",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "Siberia, Mongolia and China",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the greater part of Scotland; but in the northern and western portions of the latter it becomes uncommon; being only a rare visitant to the Isle of Skye, Sutherland, the Orkneys, and, perhaps, the Shetlands",
+   "why": "the book sets apart Skye, Sutherland, the Orkneys and the Shetlands, where the bird is only a rare visitor, and the area Scotland, filled whole, would hold them",
+   "fact": "nd1"
+  },
+  {
+   "words": "down to the Mediterranean",
+   "why": "a limit (“down to”), and a sea, not a land",
+   "fact": "nd2"
+  },
+  {
+   "words": "In most of the islands of that sea it is also found, though seldom in Malta",
+   "why": "the book names none of these islands but Malta, and there it has the bird only seldom",
+   "fact": "nd3"
+  },
+  {
+   "words": "Palestine",
+   "why": "the Palestine of 1899 may be a wider land than the area “State of Palestine” of the map’s set",
+   "fact": "nd4"
+  }
+ ],
+ "not_here": [
+  {
+   "area": "ISL",
+   "words": "Iceland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ]
+}

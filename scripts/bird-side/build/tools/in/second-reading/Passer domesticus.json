@@ -1,0 +1,75 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE HOUSE-SPARROW. Second line in capitals and small capitals with the stress marks on A and E (PÁSSER DOMÉSTICUS), then (Linnæus). with the ligature.",
+   "words": "THE HOUSE-SPARROW. Pásser domésticus (Linnæus)."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The House-Sparrow is generally distributed throughout Great Britain and Ireland wherever human habitations are to be found, except near some of the high moorland farm-houses and a few of the most elevated villages."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "P. indicus in italics; the print reads Cochin, Siam, Burma with commas.",
+   "words": "A smaller and paler race (known as P. indicus, but not considered by the best authorities as entitled to specific distinction) inhabits Cochin, Siam, Burma and the Indian region, as far west as Southern Persia; whence gradations lead back to the typical bird, which is found almost all over Europe where grain will grow."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "P. hispaniolensis in italics.",
+   "words": "In Spain our bird keeps to the towns, and does not seem to clash with P. hispaniolensis, which there breeds in the woods, often occupying the foundations of inhabited nests of large birds of prey. Westward, the House-Sparrow occurs in Madeira, but apparently not in the other Atlantic islands."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In Africa it is found from Morocco to the Albert Nyanza; while it swarms in South Arabia and at Aden."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Introduced, like the rabbit, through officious ignorance, in Australia, New Zealand, and the United States, it has become such a curse that special legislation has been loudly invoked for its destruction."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The well-known nest, of straw, hay, dry grass and all sorts of odd materials, thickly lined with feathers, is placed indifferently in trees, among climbing plants, under the eaves of roofs, in the spouts of water-pipes, in holes in walls, and those in banks originally excavated by the Sand-Martin; in fact almost everywhere."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Raised points before the 9 and the 6 (·9 by ·6); ash- with a hanging hyphen before and; range 5–6 with a short dash.",
+   "words": "The 5–6 eggs are pale bluish-white, blotched, speckled or suffused with ash- and dusky-brown and black: measurements ·9 by ·6 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Three broods are frequently reared in the season."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "larvæ with the ligature; cater-pillars divided at a line end; &c., with full stop and comma.",
+   "words": "The young are fed upon caterpillars and the larvæ of various destructive insects, and in this respect the Sparrow is beneficial; but there is abundant evidence that during the greater part of the year an enormous amount of grain &c., is devoured, and the consensus of opinion appears to be that, while extermination is not advocated (nor practicable), the increase of this species should be checked."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "In proportion as land is brought under cultivation, the Sparrow makes its appearance and rapidly increases, so that it is now established in the Inner Hebrides, the Orkneys, the Shetlands, and other places where it was formerly unknown."
+  },
+  "range6-1": {
+   "same": true,
+   "note": "Færoes with the ligature; Daüria with two dots over the u.",
+   "words": "As yet the House-Sparrow does not appear to have reached the Færoes, but in Scandinavia it occurs, in suitable localities, up to and a little beyond the Arctic circle; while eastward it can be traced across Russia, and along the inhabited portions of Siberia to Daüria; but not to Japan or China."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Adult male: lores black; a narrow streak of white over each eye; crown, nape and lower back ash-grey; region of the ear-coverts chestnut; back chestnut-brown streaked with black; wings brown, with a bar of white on the middle coverts; tail dull brown; throat and breast black, sometimes suffused with bright chestnut; cheeks and sides of the neck white; belly dull white; bill bluish-black; legs pale brown."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Length 6 in.; wing 3 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 6 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 3 in."
+  }
+ }
+}

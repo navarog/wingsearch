@@ -1,0 +1,132 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "3. GALLUS GALLUS (Linnæus). RED JUNGLE FOWL."
+  },
+  "range-1": {
+   "same": true,
+   "words": "Malay and Indian Peninsulas, Indo-Malayan Islands, Indo-Chinese countries."
+  },
+  "phil-1": {
+   "same": true,
+   "words": "The jungle fowl is found throughout the Philippines"
+  },
+  "names-1": {
+   "same": true,
+   "note": "The acute accent on 'bú' is present in print. The marks after 'noc' and 'has' are printed as slanted prime-like stress strokes; not counted as a quotes difference.",
+   "words": "La-bú-yu, Lubang, Manila, and generally; ma-noc' i-has', Bohol."
+  },
+  "comb-1": {
+   "same": true,
+   "note": "Print has 'Adult male.' in italics, followed directly by an em dash, which lies after the quoted stretch.",
+   "words": "Adult male."
+  },
+  "tail-1": {
+   "same": true,
+   "note": "Same picture content as comb-1. Print has 'Adult male.' in italics, followed directly by an em dash, which lies after the quoted stretch.",
+   "words": "Adult male."
+  },
+  "male-1": {
+   "same": true,
+   "note": "Print has no comma after 'Bataan' and a comma after 'measures', exactly as in the words.",
+   "words": "A male from Mariveles, Bataan measures, 660 in length; wing, flat on rule, 235; tail, 368"
+  },
+  "hen-1": {
+   "same": true,
+   "note": "In print an opening double quotation mark stands immediately before 'Adult' and an em dash immediately after 'female.'; both lie outside the quoted stretch.",
+   "words": "Adult female."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "A slight hollow dug in the earth in the shelter of bushes or grass is the usual nest."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "The eggs are much smaller than with domestic varieties; four from a nest found February 26, 1904, near Mariveles,"
+  },
+  "eggs-2": {
+   "same": true,
+   "words": "Bataan, measure respectively: 47 by 36; 44 by 34; 45 by 35; 46 by 35."
+  },
+  "eggcolor-1": {
+   "same": true,
+   "words": "In color the eggs are light creamy buff; the shape is similar to that found in eggs from the domestic varieties."
+  },
+  "voice-1": {
+   "same": true,
+   "note": "All letters and punctuation agree. Immediately after the full stop of 'cock.' there is a small faint raised speck in the picture; it looks like a stray mark on the page rather than a printed apostrophe or quotation mark, but at this size that cannot be decided with certainty.",
+   "words": "The male has a high falsetto voice resembling very much that of a young domestic cock."
+  },
+  "haunt-1": {
+   "same": true,
+   "words": "Delighting in small growth mixed with a tangle of bamboo and rattan, especially if near cultivated fields, this species generally avoids true forest unless there be near-by clearings."
+  },
+  "comb-2": {
+   "same": true,
+   "note": "Print continues 'bluish;'; the semicolon lies after the quoted stretch.",
+   "words": "Top of head decorated with a deeply emarginated, fleshy comb, crimson in color; a wattle on each side of throat also crimson; a round lappet below each ear light bluish"
+  },
+  "tail-2": {
+   "same": true,
+   "words": "middle pair of rectrices curved outward and about twice the length of next pair."
+  },
+  "hen-2": {
+   "same": true,
+   "words": "Soft parts much the same as those of the male; comb very much smaller, and wattles absent."
+  },
+  "p-1": {
+   "same": true,
+   "note": "Print has 'PREFACE.' in full capitals with a full stop, centred; read at 6x. Printed page number shown: 3 (at the right end of the same line). A small cut-off remnant of a mark from the line above touches the top edge of the cut-out; it is not part of the words.",
+   "words": "PREFACE."
+  },
+  "mlen-1": {
+   "same": true,
+   "note": "Print: 'of central rectrices. A male from Mariveles, Bataan measures, 660 in' (line end) 'length ; wing, flat on rule, 235 ; tail, 368 ; bill from front of comb, 17 ;' then a cut-off third line. Given words stand as one unbroken run; 'in' ends the first line and 'length' begins the second, with no hyphen. Comma after Mariveles and after measures, none after Bataan, as given. Figures 660 verified at 10x. More print before ('of central rectrices.') and after. No printed page number shown. Picture is pixel-identical with mwing-1.png and mtail-1.png.",
+   "words": "A male from Mariveles, Bataan measures, 660 in length"
+  },
+  "mwing-1": {
+   "same": true,
+   "note": "Same picture as mlen-1 (pixel-identical). Print: '... A male from Mariveles, Bataan measures, 660 in' (line end) 'length ; wing, flat on rule, 235 ; tail, 368 ; ...'. Letters, commas, semicolon and figures 660 and 235 (the 2 is an old-style figure) verified at 10x. Spacing only, not counted as a difference: the print sets a space before the semicolon ('length ;'), the given words have none ('length;'). No printed page number shown.",
+   "words": "A male from Mariveles, Bataan measures, 660 in length; wing, flat on rule, 235"
+  },
+  "mtail-1": {
+   "same": true,
+   "note": "Same picture as mlen-1 and mwing-1 (pixel-identical). Print: '... A male from Mariveles, Bataan measures, 660 in' (line end) 'length ; wing, flat on rule, 235 ; tail, 368 ; bill from front of comb, 17 ;'. Letters, commas, semicolons and figures 660, 235, 368 verified at 10x. Spacing only, not counted as a difference: the print sets a space before each semicolon ('length ;' and '235 ;'), the given words have none. No printed page number shown.",
+   "words": "A male from Mariveles, Bataan measures, 660 in length; wing, flat on rule, 235; tail, 368"
+  },
+  "flen-1": {
+   "same": true,
+   "note": "Print: '“Adult female.—Top of the head rust-red, shading into orange on the'. 'Adult female.' is in italics with capital A and a full stop, read at 4x, 9x and 10x. Outside the given words: a curly opening double quotation mark “ stands directly before 'Adult', and an em dash follows the full stop with no space ('female.—Top'). A dark spot lies over the last word at the right edge of the cut-out, outside the given words. No printed page number shown.",
+   "words": "Adult female."
+  },
+  "flen-2": {
+   "same": true,
+   "note": "Print: 'wattles absent. Length, 420 ; wing, 190 ; tail, 140 ; tarsus, 61.' Capital L, comma after Length, figures 420 (the 2 is an old-style figure) read at 4x and 9x. The print has a space before the semicolon that follows 420; that semicolon is outside the given words. More print before and after on the same line. No printed page number shown.",
+   "words": "Length, 420"
+  },
+  "unit-1": {
+   "same": true,
+   "note": "Four full lines, read at 4x in three overlapping parts: 'All measurements are in the metric system. In copied descriptions' / 'inches and hundredths have been carefully reduced to millimeters and' / 'the English measurements omitted, tenths and hundredths of millimeters' / 'being disregarded in most instances.' No word is divided at a line end. Spelling 'millimeters' (-ers) both times as given; one comma only, after 'omitted'; full stops after 'system' and 'instances'. A mark at the tail of the y of 'carefully' was enlarged 13x: it is a brown blurred stain on the paper overlapping the descender, not a printed comma; not counted. Only the tops of a cut-off line show at the bottom edge. No printed page number shown.",
+   "words": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances."
+  },
+  "syn1-1": {
+   "same": true,
+   "words": "Phasianus gallus Linnæus, Syst. Nat. ed. 10 (1758), 1, 158."
+  },
+  "syn2-1": {
+   "same": true,
+   "note": "Looked at twice: a thin hairline stroke rises from the top of the u in \"Gallus\", so that at a glance it looks like \"Gallús\". It is much finer than the type and touches the letter; I take it for a blemish of the print or scan, not an accent, but cannot be fully certain from the picture.",
+   "words": "Gallus bankiva Temminck, Pig. et Gall. (1813), 2, 87."
+  },
+  "syn3-1": {
+   "same": true,
+   "words": "Gallus gallus Grant, Cat. Birds Brit. Mus. (1893), 22, 344"
+  },
+  "varies-1": {
+   "same": true,
+   "words": "The length varies greatly, of course, with the development of central rectrices."
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "bird": "Anthus trivialis",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "in the southern portions of England early in April; and, except in the west of Cornwall, it is fairly distributed throughout the country in summer",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "in Wales it is very common",
+   "fact": "map2"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "In Scotland, where it is often mis-named “Wood-Lark,” it is plentiful in the south-west districts",
+   "fact": "map3"
+  },
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "most of Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-africa",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-asia",
+   "kind": "winters",
+   "words": "southern Asia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "except in the west of Cornwall",
+   "why": "the book excepts it from where the bird is fairly spread; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "very local in Aberdeenshire, has only been detected breeding in Sutherlandshire since 1875, and is merely a wanderer to the Orkneys",
+   "why": "three places in Scotland where the book has the bird very local, found breeding only since 1875, or merely a wanderer; no area of the map’s set has these names",
+   "fact": "nd2"
+  },
+  {
+   "words": "On the Continent this species breeds as far north as Tromsö in Norway, and southward to the Pyrenees, the higher grounds of Northern Italy, and the Crimea",
+   "why": "limits (“as far north as”, “southward to”): the book says only how far north and how far south the bird breeds on the Continent",
+   "fact": "nd3"
+  },
+  {
+   "words": "in the northern portion of Africa, from the Canaries and Morocco on the west, to Egypt, Nubia and Abyssinia on the east",
+   "why": "a part of a continent, told by a direction; the lands named after it are its ends from west to east (“from … to …”)",
+   "fact": "nd4"
+  },
+  {
+   "words": "In winter the Tree-Pipit has been found in India, as far south as Belgaum and as far east as Chutia-Nagpur",
+   "why": "the book says only that the bird has been found in India in winter, and how far south and east (“as far south as”, “as far east as”); no area of the map’s set has the names of those two ends",
+   "fact": "nd5"
+  }
+ ]
+}

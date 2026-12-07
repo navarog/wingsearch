@@ -1,0 +1,25 @@
+{
+ "bird": "Cygnus columbianus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf665",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of the head and neck of a white swan, seen from the side and facing left. Behind it are calm water with a small island of trees, hills and a cloudy sky.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving, an unframed oval vignette, of the head and upper neck of a white swan in profile facing left, and behind it lie still water with a small tree-covered island, hills and a dark cloudy sky, so every word of the description can be seen. It says nothing that is not there. It leaves out the bill, which a visitor would want to hear of: dark at the tip and along the edges with a paler patch at the base reaching back to the eye; it also leaves out the island's reflection in the water and the dark rocky headland at the right.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf665",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 415, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top of the page is 415 (beside the running head ANATIDAE), and the figure stands in the upper part of the page, above the heading BEWICK'S SWAN and the text. I searched all four enlarged quarters and found no name, initials, monogram or title on the figure; the only letter-like marks are faint show-through of print from the other side of the leaf in the blank paper at the upper right, outside the engraving. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

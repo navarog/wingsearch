@@ -1,0 +1,26 @@
+{
+ "bird": "Strix nebulosa",
+ "files": {
+  "sections/wikipedia/Great_grey_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_grey_owl",
+   "fetched": "2026-12-06T16:56:53Z",
+   "bytes": 268806,
+   "sha256": "2f32b867f119a0369d434d2caaf2c9f29b2880a92434bb38994319e06b6477a1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q200724.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q200724.json",
+   "fetched": "2026-12-05T00:44:41Z",
+   "bytes": 171527,
+   "sha256": "e26366b86bcaebf60838945d74dc0feeb208028c39cf4e018dc6a560e69eeda7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q200724.html": {
+   "url": "https://www.wikidata.org/wiki/Q200724",
+   "fetched": "2026-12-06T16:57:09Z",
+   "bytes": 625892,
+   "sha256": "a5a8f9baf680194e9776bafab2d526768d34293ec74c18c829ce771a869d8748",
+   "licence": "CC0 1.0"
+  }
+ }
+}

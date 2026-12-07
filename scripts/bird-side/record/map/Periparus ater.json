@@ -1,0 +1,70 @@
+{
+ "bird": "Periparus ater",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "in the central and southern portions of Europe the bird is generally distributed",
+   "fact": "map1"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "found across Asia",
+   "fact": "map4"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "all-year",
+   "words": "a resident species in England, Wales and Ireland",
+   "fact": "map2"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "all-year",
+   "words": "a resident species in England, Wales and Ireland",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "all-year",
+   "words": "a resident species in England, Wales and Ireland",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "all-year",
+   "words": "a resident species in England, Wales and Ireland",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "all-year",
+   "words": "North Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "In Scotland, on the contrary, it is the commonest of the family in the north, and is fairly distributed, except in the Outer Hebrides, Orkneys and Shetlands",
+   "why": "the book excepts three groups of islands, and the area Scotland, filled whole, would hold them",
+   "fact": "nd1"
+  },
+  {
+   "words": "as far north as lat. 65°",
+   "why": "a limit (“as far north as”), and a line of latitude; the map draws whole areas and no such line",
+   "fact": "nd2"
+  },
+  {
+   "words": "In the Caucasus",
+   "why": "a range of mountains; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "to Kamchatka, China and Japan",
+   "why": "ends of the range (“across Asia to …”), not places of their own; Asia is filled for the words that stand before them",
+   "fact": "nd4"
+  }
+ ]
+}

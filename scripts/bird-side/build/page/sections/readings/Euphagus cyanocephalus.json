@@ -1,0 +1,986 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is black, but he shines: purple on the head and neck, bluish green on the rest of his body.",
+   "key_sha256": "37512ef8fdc893842e12c5cf463cc56b7c0564968671211f83c6b4a91124a9fb",
+   "note": "Grounds: \"black plumage with […]\". \"Shines\" is a plain word for iridescent and glossy.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the grown male in summer a very lustrous green-black, with a violet or steel-blue sheen on the head.",
+   "key_sha256": "eb203aac56f909e3d3bdb6533e8fd6b047bbe6807658d9d7171e7b7c9ae50355",
+   "note": "Grounds: \"Adult ♂, in summer: Very lustrous green-black ... especially on head, where the violet or steel-blue sheen\". The source is Coues's Key to North American Birds, 1903, so the book and year match.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book’s first English name for it is Blue-headed Grackle, and it explains the name cyanocephalus from old words: Greek kuanos (Latin cyanus), blue, and Greek kephale, head.",
+   "key_sha256": "b76a5a02195627a932f9904a32a0e22ac4427f4407622a7f098d5140d5fd0f0c",
+   "note": "Grounds: \"(Gr. κύανος, kuanos, Lat. cyanus, blue; κεφαλή, kephale, head.) Blue-headed Grackle. Brewer's Blackbird.\" Blue-headed Grackle stands first, and the derivation matches.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females are brownish grey and show slight hints of that shine. Their eyes are dark brown; a male’s are bright yellow.",
+   "key_sha256": "97bed74a0450b7354cb9f0f8e975125d026bfa1d7843bd5190169ef88bd36c43",
+   "note": "Grounds: \"brownish-grey with […]\" and \"female's eyes are […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "meas-a",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book goes on to measure its “extent”, its tail and its bill:",
+   "key_sha256": "24eac886821fdad23f516c227cc301ccbfdeae2554c6d80231a1e65361f3cb48",
+   "note": "Grounds: \"extent 16.00 or more ... tail 4.00–4.25; bill 0.80\" on p. 481 of the same 1903 book. The line leaves out the other measures, which is allowed.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "alike1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People often mistake it for the common grackle, whose tail is longer. It also looks like the rusty blackbird, the eastern bird of its genus, but its bill is shorter.",
+   "key_sha256": "3390edd3dde6c822f346550b3e10d6a3c49899051c6b562f69d3b77fa09faac0",
+   "note": "Grounds: \"often mistaken for […]\", which is the same as saying the grackle's tail is longer. Also \"the eastern member […] ... has a shorter bill\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open and half-open country, often near water.",
+   "key_sha256": "cc626aca2331ebc32bb3bdc21966c3c8ac801db69f876c2eda8775be72c2dfcd",
+   "note": "Grounds: \"breeding habitat is […]\". The hedge \"often\" is kept, and the region is left out, which is allowed.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book found it very abundant in most parts of the west, on prairie and mountain alike.",
+   "key_sha256": "187adc1b2d4fa49ea25c6afea35939b5aa4f9cfc5defa92c4822d53fb1a40db7",
+   "note": "Grounds: \"very abundant in most parts of the west, both in prairie and mountain\" (Coues, 1903). The hedge \"most parts\" is kept.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around schools and in parking lots it is very common too, and it gets used to people easily.",
+   "key_sha256": "24ada32b964fcfb8d4fbd563e28f841fa0c74cfe6a39732140bcaeb6076ae415",
+   "note": "Grounds: \"also very common […]\".",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can live low down and high up: in Southern California even lower than sea level, and at heights of up to 8,000 feet.",
+   "key_sha256": "0e90f7e203a8733530a4466ffc633c2fbe650dff05112284c16e4e16290052b6",
+   "note": "Grounds: \"as low as […]\". \"Up to\" is the same as \"as high as\".",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds and insects are its main food, with some berries. It looks for them in fields or in shallow water.",
+   "key_sha256": "5ee14c93f65ac1007d3c304af7d36df5bf348f0edd3952e23beed6401cd9dbb0",
+   "note": "The grounds say \"mainly eating seeds […]\" and \"forage in shallow […]\". The line keeps both the \"mainly\" and the \"some\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it catches an insect in the air. Where the ground is marshy it is known to go after insects by wading in shallow water and by standing on water plants.",
+   "key_sha256": "a703e9b9a4523b504538b5c1b3c18e91683891eb96e294dbb05c3b188ed93391",
+   "note": "The grounds say \"sometimes catch insects […]\" and \"In marshy areas […]\". The line keeps \"sometimes\" and \"known to\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some are even known to have eaten other birds’ nestlings, amphibians and smaller mammals.",
+   "key_sha256": "a49b40c6dd25306599e2877e32207189cd1f5d2c4bd9f4cba09cd2ea4b0c7e1d",
+   "note": "The grounds say \"Some have even […]\". The line keeps \"some\" and \"known\".",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–14 days",
+   "key_sha256": "a03a964cc1cf06a2df168acc6b433884f04aec11e96b2811ffbcb075b593b5c9",
+   "note": "The grounds say \"incubates for 12 […]\". The span and unit match. The word \"primarily\" belongs to who incubates, not to how long.",
+   "rests_on": [
+    "wp:Reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks in the nest: 2 weeks",
+   "key_sha256": "e2722d3dc22ee7da2183adbde593144f6ec948b5c669523b226ed743da44f174",
+   "note": "The grounds say \"The chicks leave […]\", so their time in the nest is 2 weeks.",
+   "rests_on": [
+    "wp:Reproduction/p1/s8"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest in the shape of a cup. She uses what lies near, hair, sticks and reeds for example, and binds it with mud or something like it.",
+   "key_sha256": "9216f448f8caefc3bfe4e30db5cc8fd4ce10978841968f6fa46369fb5af049d8",
+   "note": "The grounds say \"built by the […]\" and \"bonded with mud […]\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s4",
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it nests much as the Rusty Grackle does, in bushes and low trees, but sometimes builds on the ground.",
+   "key_sha256": "8eb4d01fca1699fbc7d5123961c6f13db871aa68cfa20210c7aa6f934ab3af42",
+   "note": "The grounds say \"Nidification substantially the same as that of the Rusty Grackle, but the nest is sometimes built on the ground\". The grackle's nest is \"in bushes and low trees\", and the line gives that as the grackle's way. The book is Coues 1903.",
+   "rests_on": [
+    "nest1",
+    "rg_nest"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are usually tan, and darker speckles all over them help to hide them.",
+   "key_sha256": "8791a88dcabc41b340d6bdc475a9fd13a69b08928d06d9e8dca253d020fe0ce6",
+   "note": "The grounds say \"usually a tan […]\". The line keeps \"usually\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book speaks of an endless diversity in their colouring, and gives their average size as 1.00 × 0.70.",
+   "key_sha256": "33e74b1209dabb6bab8ccd453cb70a7733ee7ec6ce3180fb44bddbd6978c3246",
+   "note": "The grounds say \"in the endless diversity of coloration\" and \"the average 1.00 × 0.70\". The line adds no unit, as the book gives none. The book is Coues 1903.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "site1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs like best to nest in treetops. A colony living close to water may nest among reeds or other plants of fresh water as well.",
+   "key_sha256": "dcfa98a3c46458155885b20f9411b54c82cbde932ef221f186b5ad719c2bf670",
+   "note": "The grounds say \"Pairs prefer to […]\" and \"colonies that live […]\". The line leaves out the height, which is allowed, and keeps \"may\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often walks about on the ground, and its head can be seen moving in jerks.",
+   "key_sha256": "61d7c6a059f315bc69e651b8a88aa7f6052969c58b38213d3694874b32d36fc3",
+   "note": "The line matches \"often walk along […]\" and \"can be seen […]\", and it keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls with a sharp “check”.",
+   "key_sha256": "6851fe6eba82940ec8f2389efcc1d81f02821958d635999d6aa15f8de7b00ee1",
+   "note": "This is \"The call is […]\". The line leaves out \"also distinguishable\", which is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "colony",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs in one colony: up to 30 pairs",
+   "key_sha256": "6cd1aa5fbeee1da20350390a53b4a2080800fe015e57d63a0fd023e58b82899a",
+   "note": "The ground says \"in colonies of […]\". The figure, its unit and the hedge \"up to\" are the same, and the name fits.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the months turn cold they tend to gather in flocks and look for food together; other kinds of blackbird sometimes join in.",
+   "key_sha256": "5dd0c5e2844e1fb0501585a9f5edcd09c3f67e806f8c0c959e60e3dd1fe6abb9",
+   "note": "The ground says \"In colder months […]\" and \"Sometimes, other species […]\". The line keeps both hedges, \"tend to\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Behavior/p2/s3",
+    "wp:Behavior/p2/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair does not keep together the whole year, but the same two tend to join up again when the mating season comes. Both parents take part in the feeding.",
+   "key_sha256": "6024b19836dcc293277ff3f974fd64875249bd0791d9361fa9ec281ab31a6571",
+   "note": "The ground says \"mates do not […]\". The line keeps the hedge \"tend to\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "pair1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At mating time a male makes himself look as large as he can: he puffs up his feathers, spreads out tail and wings, and points his beak forward.",
+   "key_sha256": "9ede86e91e329607257886010aab4cd4fac26a4074ecd3d2914a7d01dfafdfac",
+   "note": "The ground says males \"puff up their […]\" and \"point their beak […]\". The line says the same.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled whole, without Alaska and Hawaii, though the book says “Western U. S.”. “British Provinces” is drawn as Canada, filled whole: the site’s own match of an old name. Mexico is filled whole for “S. in Mexico”, though the book takes the bird only as far as Oaxaca.",
+   "key_sha256": "f6b22c1ab23c8b7f3a7ed9b45d0ef4a4143cefde85903c4d509cd29328a97025",
+   "note": "The legend and the map text show United States (main part), Canada and Mexico as Lives. The book's words are \"Western U. S. and British Provinces\" and \"S. in Mexico to Oaxaca\". The line's account of what is filled, and of what the book limits, agrees with these grounds.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across the middle and the west of North America.",
+   "key_sha256": "91afb4241176c46a4880c9bdcc7b08d801abd2fd99df07280d23cb98367ebfa9",
+   "note": "The ground says \"Their breeding habitat ... across central and […]\". Leaving out \"often near water\" is no fault.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the west it often stays the whole year. Others are migrants: Mexico and the Southeastern United States are where they travel to.",
+   "key_sha256": "673aea7e066f5a784142a0adafc990c85b434a75800fc8985268e00e685fba26",
+   "note": "The line keeps the hedge of \"often permanent residents […]\". It matches \"Other birds migrate […]\", and leaving out \"in Spring\" adds nothing.",
+   "rests_on": [
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around the Great Lakes its range has been spreading east. It was still widening its habitat in the 20th century.",
+   "key_sha256": "48d51026e778df632b8466a11f5ffa8b6f8a45e2cd39d7d0121d81f07e8f977c",
+   "note": "The ground says \"expanding east in […]\" and \"expanded their habitat […]\". The line says no more than these.",
+   "rests_on": [
+    "wp:Habitat/p2/s3",
+    "wp:Habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a 1903 book it reached Iowa, Missouri, Wisconsin and Illinois only occasionally.",
+   "key_sha256": "d3eb55fdaec9e5c1fd3d9b4d161963ab785889c09730f4133e01bd2f55f6cbf8",
+   "note": "Coues, Key to North American Birds, 1903, says 'occasionally extending to Iowa, Missouri, Wisconsin, and Illinois'. The line's book and year match, and 'only occasionally' keeps the hedge.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall in numbers, 1966 to 2019: 57%",
+   "key_sha256": "d5670ca35071a09268d7db9c973e248796dc2d2c0243ba7dd411017822b7f9cb",
+   "note": "The ground says 'Their numbers have […].' The figure, unit and span match.",
+   "rests_on": [
+    "wp:Protected_status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "lose",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Range it could lose if it gets 3 °C warmer: 30%",
+   "key_sha256": "1454e60f309f6bcb26a9896577d0ad06ff8f84918ddaff323589860f680ebc6b",
+   "note": "The ground says 'If temperatures rise […].' The line keeps the 'could' and the figure.",
+   "rests_on": [
+    "wp:Protected_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "pop1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate puts the number now living wild at 23 million.",
+   "key_sha256": "341aa48596ae5abd3c25c83d98dd671ab9c92e95bcd89c6e888c1269373b7dd8",
+   "note": "The ground says 'It is estimated […] … in the wild.' The line keeps the estimate hedge, 'now' and 'wild'.",
+   "rests_on": [
+    "wp:Protected_status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Climate change is a moderate threat to it. Heat and wildfires are a particular danger.",
+   "key_sha256": "f9505edf54a492d9e206bc48c5b0f0fa12acc7c37616c7b57f773e7acf1c26f2",
+   "note": "The grounds say 'moderately threatened by […]' and 'Heat and wildfires […].' The line matches both.",
+   "rests_on": [
+    "wp:Protected_status/p1/s2",
+    "wp:Protected_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "law1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A United States law of 1918 protects it in that country. Its name: Migratory Bird Treaty Act.",
+   "key_sha256": "5ce7e571520dbdc50495c27acaef9df330c591d28bd69fd4a2a25c35331888a5",
+   "note": "The ground says it 'is protected in […]'. The line leaves out the exceptions under 50 CFR […], which is an omission and not an added claim.",
+   "rests_on": [
+    "wp:Protected_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A vehicle ploughing a field churns up insects, and these birds have been seen following behind to eat them.",
+   "key_sha256": "b72cbd789d971ef519688a6acc183669066aa53eaf0a58c264bbcdd77c353f75",
+   "note": "The ground says the birds 'have been seen […].' The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behavior/p2/s6"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When they make out a danger, a hawk or even a human, they dive towards it and give an alarm call. Sometimes, when the threat is great, they use force on a predator.",
+   "key_sha256": "81433670d4d965e5187436bb52d2953d1c8675ccf19cfbe23c048485edf488a8",
+   "note": "The grounds say 'identify threats, such […]' and 'Sometimes, when particularly […].' The line keeps 'Sometimes' and the condition.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest usually matches both its eggs and its surroundings in colour, which is crucial for staying alive.",
+   "key_sha256": "0f1997265e5a33dbfcdfbd7c185db9b32bf5d0484b0b5c813e02f8d2773e26f4",
+   "note": "The ground says 'The color of […].' The line keeps 'usually'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s6"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It bears the name of Thomas Mayo Brewer, an ornithologist.",
+   "key_sha256": "08cecb2a1ebd7b213e2b0f168355c139455efc27686a8f5307154c5a14b6aa3e",
+   "note": "The ground says 'It is named […].'",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the New World blackbirds, of medium size. The Eurasian blackbird belongs to another family.",
+   "key_sha256": "257b656e737194f34839dd62554dbf938d8c62dd58304ce5c239e77850cefb8b",
+   "note": "The grounds say \"a medium-sized […]\" and \"in a different […]\"; the line says only this.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: Wikipedia’s wingspan. The article gives it only in a table of measurements, which this page does not cite. Read for it: Wikipedia, “Brewer's blackbird”, the revision of 15 November 2026: a table under the heading “Standard Measurements”, in its section Description, has a row for the wingspan; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q339139: no wingspan. Coues, 1903, vol. 1, p. 481: “extent 16.00 or more”, which the page quotes under Size and look in the book’s own words.",
+   "key_sha256": "bc492de92cbf019d6daf340fbc2c53af87e7312dc2f1863c60c3bcd5b87fb2b7",
+   "note": "The wingspan appears only in the \"Standard Measurements\" table row \"wingspan | 15.5 in (390 mm)\", and no sentence gives one. The Wikidata statements list no wingspan, and Coues p. 481 reads \"extent 16.00 or more\"."
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s weights of a grown male and a grown female.",
+   "key_sha256": "c8fad19f2a606301e59796c229da80873d43a805a8ad68fa3797083bb21eccea",
+   "note": "The two Wikidata mass statements are marked male and female, each with the role \"adult weight\", at 67.2 g and 58.1 g, matching the page.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three words are Wikipedia’s.",
+   "key_sha256": "1576ab10a52c536101430d9cde9d11a70b7c76c9ab83f1adab47f9aed2ee4914",
+   "note": "\"seeds\", \"insects\" and \"berries\" all stand in the sentence \"mainly eating seeds […]\", and the picture under \"insects\" is a scarab beetle marked as a stand-in.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “E. regularly to eastern edge of the plains”, and the map does not draw it: a limit (“E. … to”) told by the edge of the plains, which is no area of the map’s set.",
+   "key_sha256": "040be7b323167419adfe782d044da0e4335bcec61eab2c65cc02d6653a2e92ba",
+   "note": "\"E. regularly to eastern edge of the plains\" gives a direction and a limit only. \"the plains\" names no area of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “occasionally extending to Iowa, Missouri, Wisconsin, and Illinois, casually to Louisiana, and South Carolina”, and the map does not draw it: the book has the bird reaching these six states only occasionally or casually; the map marks none of them by itself, and all six lie inside the United States, which is filled whole for “Western U. S.”.",
+   "key_sha256": "6740a838c2c351064488f5f2d83fc6f982e06d8a4f496caabf40b57c1c6e065d",
+   "note": "The book's words \"occasionally extending to Iowa, Missouri, Wisconsin, and Illinois, casually to Louisiana, and South Carolina\" name six states, all in the US. The map's \"Lives: United States (main part)\" fills the US whole.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “N. to the region of the Saskatchewan”, and the map does not draw it: a limit (“N. to”), told by the region of a river; the set’s Saskatchewan is a province.",
+   "key_sha256": "b2788d07323d79f4d5b8edbdf4f4cfb42dd3791d8039ee6138bf12f5c6289e5c",
+   "note": "\"N. to the region of the Saskatchewan\" is a limit, but the grounds do not say that \"the Saskatchewan\" is a river. The note's \"the region of a river\" reads that into the book.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Oaxaca”, and the map does not draw it: a limit (“to”): the book says how far south in Mexico the bird goes; Oaxaca lies inside Mexico, which is filled whole.",
+   "key_sha256": "682ffc5c2de1d5229da6a0d09ef5e609b937d956f3be62c23d5c1f2c69140c10",
+   "note": "\"S. in Mexico to Oaxaca\" is a southern limit within Mexico, and Mexico is filled whole on the map.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903: the main part of the United States, Canada and Mexico, each whole. That is more land than the book’s words cover, and more than the first line below, which has only the middle and the west of North America.",
+   "key_sha256": "4f2acf85357e173f9aad44fc3bd8eeab59fee68a8e8609d572b06671297ede84",
+   "note": "The map reads \"Lives: United States (main part), Canada, Mexico\", while the book says \"Western U. S. and British Provinces … S. in Mexico\". The first page line says \"across the middle and the west of North America\".",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first bar is a fall that has happened. The second is a loss that could come.",
+   "key_sha256": "e90d514a07d6a7dd4a7329f7361a56cdd4c2bba8fdc131f1ac2cf14af7980aa7",
+   "note": "\"Their numbers have […]\" is a past fall. \"they could lose […]\" is a possible loss.",
+   "rests_on": [
+    "wp:Protected_status/p1/s6",
+    "wp:Protected_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western U. S. and British Provinces”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4a9779f33ad389c1ad9aa06701ed6b92a16b3c9466120efc42cf1e256ed45aae",
+   "note": "The book says \"Western U. S.\", so it names the United States as where the bird is found. It means only the western part, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western U. S. and British Provinces”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f472be9acb910b65604705ece860dad048cd693cf15e9c956299efe980d0f75f",
+   "note": "\"British Provinces\" is an older name for the land of Canada, and the book places the bird there. It means only the western provinces (\"N. to the region of the Saskatchewan\"), which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. in Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "211a9fed9c8f3ab5bb23e739a9b6136128c14143837bf93d7c758db5753a0c05",
+   "note": "\"S. in Mexico to Oaxaca\" is more than a direction. \"in Mexico\" places the bird within Mexico, and only Oaxaca is the limit. The book means only part of Mexico, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2025). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bb605f4a5143896fcf176e99ed1187505101641bdbbed28b7f9e001871cc38a1",
+   "note": "\"They are moderately […]\" states no Red List status and no year.",
+   "rests_on": [
+    "wp:Protected_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s shining head",
+   "key_sha256": "a1e89dab60f94ef25acd9e8fe849cba281dbe472512d990531e79de3635163e3",
+   "note": "The grounds give the male's \"iridescent purple head […] the \"violet or steel-blue sheen\" on the head. The book also gives the names \"Blue-headed Grackle\" and cyanocephalus, \"blue head\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "look1",
+    "H:s",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in a 1903 book",
+   "key_sha256": "5cc31050d1c95083df493e8f2f201f45f8416aca41613fed30dd8d8ea0031fe6",
+   "note": "\"length averaging 10.00\" comes from Coues, Key to North American Birds, 1903, which is a book of 1903.",
+   "rests_on": [
+    "len1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing in the 1903 book",
+   "key_sha256": "b3978cae63cb92f26f5859548c103406227a6f417671d16163903a9d17fb3661",
+   "note": "\"wing 5.00–5.25\" comes from the same 1903 book by Coues.",
+   "rests_on": [
+    "wing1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a male",
+   "key_sha256": "96a1badcec2537fd231c4502e21899340a18a47bbc986d637507d9ffde509d00",
+   "note": "Wikidata gives \"mass: 67.2 gram\" marked male organism, with the role adult weight.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a female",
+   "key_sha256": "cb13a7ab2cb474c95ab717667768ca8c7152995233f73e021d2baea7c474edff",
+   "note": "Wikidata gives \"mass: 58.1 gram\" marked female organism, with the role adult weight.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "479480c66482f039714a2c23b4f0957053fc34319b50f2d8c23d1bc8c54a9f96",
+   "note": "The part holds the length, wing, extent, tail, bill and weights. It also holds how the bird looks next to the common grackle and the rusty blackbird. \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "len1",
+    "wing1",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "size1",
+    "size1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "1391df24f45f473ceba38c52790d7dfc93d2103cabf3cc6de8f78ae9769a50e4",
+   "note": "\"Their clutch size […]\" is the number of eggs in a clutch, which is what the title names.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "dd10dbc5cf542553c0077157c72448cc0b77d5fbc72b1a46e8722cc373b1a69c",
+   "note": "The grounds cite Coues, Key to North American Birds, vol. 1, 1903, a book of 1903. The quoted \"eggs 4–8 rarely, usually 5 or 6\" are its own words.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds nest in colonies, not each pair by itself.",
+   "key_sha256": "f832cef1e728da9b35ebc39d1fd424e24a88ce0e89e610123d963877d3b059f0",
+   "note": "\"Nests are not […]\" carries \"nest in colonies, not each pair by itself\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "7d53827b27bb7ff54f653a65564ae4204aebaf55954305e847fd323779ad29bb",
+   "note": "Under the title stand walking, head jerks, the sharp \"check\" call, colonies, winter flocks, pair bonds and mating display. All are behaviour or voice, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2",
+    "wp:Description/p1/s7",
+    "wp:Reproduction/p2/s1",
+    "wp:Behavior/p2/s3",
+    "wp:Behavior/p2/s4",
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “N. to the region of the Saskatchewan”, and the map does not draw it: a limit (“N. to”): the book says how far north the range goes, not that the bird lives all through that region.",
+   "key_sha256": "d5da4a2060be817d32677959c8631161ce6a7a8908f326988330c24a59cd0d07",
+   "note": "The book's words are \"N. to the region of the Saskatchewan\". That is a northern limit, as the line says, and not a statement that the bird lives all through that region, so leaving it undrawn fits the grounds.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "law1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A United States law of 1918 protects it in that country, though exceptions are allowed, for one where the birds harm crops or gather in numbers that become a nuisance. Its name: Migratory Bird Treaty Act.",
+   "key_sha256": "1b2c64d65b7725a2a10ab01b6bf0ec0aec4ffd62f76638aa86f4941bf08d6dd6",
+   "note": "The source says it is \"protected in […]\" with exceptions for depredations on \"agricultural crops\" among others, or when birds are \"concentrated in such numbers... that they are […]\". The line's \"for one\" marks these as examples, so leaving out the trees, livestock and wildlife is no fault.",
+   "rests_on": [
+    "wp:Protected_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "A male’s length in a 1903 book",
+   "key_sha256": "faaeba0c28a18acb959f4cd976e84d54e7b6d9ce0b3fae87eb0c208c66a53a36",
+   "note": "The quoted words are only \"length averaging 10.00\" from Coues 1903, p. 481. Nothing shown says the figure is a male's, so the label's \"male\" is not carried by the grounds, though it may come from a male's description. The year 1903 and the conversion of 10.00 inches to 25.4 cm are correct.",
+   "rests_on": [
+    "len1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "A male’s wing in the 1903 book",
+   "key_sha256": "d32d0a033c613c56c9f65489e8b22d38d8e9bf78401e563d018f394de1c13d31",
+   "note": "The quoted words are only \"wing 5.00–5.25\" from Coues 1903, and they do not say male, so the label's \"male\" is not shown to be carried. The conversion to 12.7–13.3 cm from inches is correct.",
+   "rests_on": [
+    "wing1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "802",
+   "verdict": "true",
+   "line": "A male’s length in a 1903 book",
+   "key_sha256": "9a1a568df573ddc76dc240ecfde4ec86b92b93e89420d312cf7abc42c552e666",
+   "note": "The book's words are \"Adult ♂, in summer: … length averaging 10.00\" (Coues, 1903), so the row is a male's length from a 1903 book. 10.00 inches is 25.4 cm, and dropping \"in summer\" only leaves something out.",
+   "rests_on": [
+    "len1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "802",
+   "verdict": "true",
+   "line": "A male’s wing in the 1903 book",
+   "key_sha256": "2b400286e549a624438581dfcc9bfc489d3a7226aad8af5095983470722c37ed",
+   "note": "The book's words are \"Adult ♂, in summer: … wing 5.00–5.25\" (Coues, 1903), a male's wing. 5.00–5.25 inches is 12.7–13.3 cm, so the row and its figure match.",
+   "rests_on": [
+    "wing1"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "802",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "825ab49f081330017973a0c96b2d7685f47fcd9ab1f4c42c04bad38431efe7bd",
+   "note": "The part holds lengths, wing, masses and other measurements, so \"Size\" fits. It also holds the likeness to the common grackle (\"often mistaken for\", shorter tail) and to the rusty blackbird (shorter bill), so \"look\" fits. The title claims nothing more.",
+   "rests_on": [
+    "len1",
+    "wing1",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "size1",
+    "size1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  }
+ ]
+}

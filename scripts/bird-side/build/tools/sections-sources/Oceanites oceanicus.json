@@ -1,0 +1,26 @@
+{
+ "bird": "Oceanites oceanicus",
+ "files": {
+  "sections/wikipedia/Wilson%27s_storm_petrel.html": {
+   "url": "https://en.wikipedia.org/wiki/Wilson%27s_storm_petrel",
+   "fetched": "2026-12-06T15:15:29Z",
+   "bytes": 200209,
+   "sha256": "baacfc03b78621c1b262630a9a6dfbe9e7b53b30e302bd5411e3f8c80b32d4dc",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q607024.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q607024.json",
+   "fetched": "2026-12-05T02:58:18Z",
+   "bytes": 181312,
+   "sha256": "6afb0b5e44ed8e44d657c0f1ea4b221ee23ca928d4e4c2e0d855bf2a49b80815",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q607024.html": {
+   "url": "https://www.wikidata.org/wiki/Q607024",
+   "fetched": "2026-12-06T15:15:40Z",
+   "bytes": 659831,
+   "sha256": "1162a7aa14a79d2a49e335b24a70a462b869c830eabe13dd31864d53d6f51d2d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

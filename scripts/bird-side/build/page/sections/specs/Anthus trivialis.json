@@ -1,0 +1,787 @@
+{
+ "bird": "Anthus trivialis",
+ "slug": "tree-pipit",
+ "name": "Tree Pipit",
+ "sources": {
+  "wikipedia": "Tree_pipit",
+  "wikidata": "Q143313"
+ },
+ "why": [
+  "The lead is the song flight: the article calls it unmistakable, and the 1899 book describes the male’s flight in its own words and writes the song out. The book’s picture stands beside it.",
+  "The article is short (30 sentences) and gives no length, weight or wingspan: the length and the wing are the 1899 book’s, the wingspan and the two weights Wikidata’s. What the article says of thinning and grazing stands under Conservation, which would otherwise hold the status alone. The map is the book’s (England, Wales, Scotland, India), with Europe, Africa and Southern Asia from the article’s first two sentences."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf281",
+  "alt": "An old black-and-white engraving of a slender bird seen from the side, perched on a pale branch above a spray of broad leaves. It has a thin pointed bill, dark streaks on its breast and a long tail; behind it are trees, a small bird in flight and, low on the left, a building.",
+  "credit": "From Saunders, 1899, p. 131, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The song flight",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It sings while it flies. From a tree the bird goes up a little way, then comes down like a parachute, its wings held stiff.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Near the end, the song is more drawn out.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book describes the male’s song flight and writes his song out:",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "voice1"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       },
+       "whose": "An 1899 book’s measure."
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure; that is 27 cm."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its wing",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number2"
+        }
+       }
+      ],
+      "note": "Both measures are an 1899 book’s."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a grown male",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "Weight of a grown female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s figures."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a plain-looking bird. Its upper side has brown stripes; underneath it is white with a buff breast, and marked with black.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "It resembles the meadow pipit, which is slightly smaller. A heavier bill sets it apart, and so does a stronger contrast between the buff of the breast and the white of the belly.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds where there are some trees: in scrub and open woodland, and in places such as coppice and lowland heath.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Open woodland on the edge of moorland is where it is most common, or else oak woodland with an open structure.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Height of scrub and brambles in the places it prefers",
+       "stat": {
+        "id": "scrub",
+        "fig": "2",
+        "unit": "m",
+        "as": "less than 2 metres",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s3"
+        ],
+        "q": "under"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Trees of medium size with a low canopy are what it prefers, with low scrub and brambles growing there, so that the view sideways stays fairly good.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects” and “seeds” are an 1899 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats invertebrates, insects typically. Seeds and some plant material are eaten too.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "usually 4–6 eggs",
+        "on": [
+         "wp:lead/p2/s2"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Broods in one season",
+       "stat": {
+        "id": "broods",
+        "word": "nest4",
+        "from": "Two broods are sometimes reared",
+        "to": "Two broods are sometimes reared"
+       },
+       "whose": "An 1899 book’s words."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days to hatching",
+        "stat": {
+         "id": "incub",
+         "fig": "12–14",
+         "unit": "days",
+         "as": "12–14 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ],
+         "others": [
+          {
+           "id": "incub-wd",
+           "wd": "P7770"
+          }
+         ]
+        }
+       },
+       {
+        "label": "Days until the chicks leave the nest",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "12–14",
+         "unit": "days",
+         "as": "12–14 days",
+         "on": [
+          "wp:Breeding/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest lies on the ground, among tussocks of grass or heather. The female builds it.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book has the nest made about the middle of May, of moss, dry grass and roots, with a little hair in its lining.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female sits on the eggs. Father and mother both feed the chicks.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It calls “spek”, and strongly, unlike its relative the meadow pipit, whose call is weak.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Of the two look-alikes, the tree pipit and the meadow pipit, the tree pipit is the one more likely to be perched in a tree.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Most of its searching for food is done on the ground.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ENG",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "in the southern portions of England",
+       "to": "fairly distributed throughout the country in summer"
+      }
+     },
+     {
+      "area": "su-WLS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "in Wales it is very common",
+       "to": "in Wales it is very common"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "In Scotland",
+       "to": "plentiful in the south-west districts"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "except in the west of Cornwall",
+       "to": "except in the west of Cornwall"
+      },
+      "why": "the book excepts it from where the bird is fairly spread; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "very local in Aberdeenshire",
+       "to": "merely a wanderer to the Orkneys"
+      },
+      "why": "three places in Scotland where the book has the bird very local, found breeding only since 1875, or merely a wanderer; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "On the Continent this species breeds as far north as",
+       "to": "and the Crimea"
+      },
+      "why": "limits (“as far north as”, “southward to”): the book says only how far north and how far south the bird breeds on the Continent"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "in the northern portion of Africa",
+       "to": "Abyssinia on the east"
+      },
+      "why": "a part of a continent, told by a direction; the lands named after it are its ends from west to east (“from … to …”)"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "In winter the Tree-Pipit has been found in India",
+       "to": "as far east as Chutia-Nagpur"
+      },
+      "why": "the book says only that the bird has been found in India in winter, and how far south and east (“as far south as”, “as far east as”); no area of the map’s set has the names of those two ends"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s words England, Wales and Scotland are each filled whole, though the book leaves out the west of Cornwall and has the bird only as a wanderer in the Orkneys. India is not filled for the book, which says only that the bird has been found there in winter.",
+    "on": [
+     "habitat1",
+     "nest1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-europe",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "most of Europe"
+     }
+    },
+    {
+     "area": "con-africa",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Africa"
+     }
+    },
+    {
+     "area": "sub-southern-asia",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "southern Asia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "England, Wales and Scotland are filled from a book of 1899. Europe, Africa and Southern Asia are each filled whole for sentences of Wikipedia’s, though the first line below says most of Europe. That line takes the breeding range on to the East Siberian Mountains; beyond Europe the map fills no breeding land.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "mapw3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds through most of Europe, and on through the Palearctic until the East Siberian Mountains in the east.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates a long way. Its winter is spent in southern Asia and in Africa.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In an 1899 book it generally reaches the south of England early in April, and most leave for the south during September.",
+      "on": [
+       "habitat1",
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The book knows it in the northern part of Africa mainly as a migrant of spring and autumn, or as a winter resident.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "To suit it, a wood needs heavy thinning, which opens gaps in it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Grass and bracken in a patchwork are to its liking; short turf that has been heavily grazed is not. So grazing that is light to moderate is preferred.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its eggs come in very different colours. An 1899 book lists greyish-white ones mottled with deep brown, rich reddish-brown ones, and some that are almost lilac-pink.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The common cuckoo is sometimes a parasite of its nests.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says it may always be told from the meadow pipit: it is somewhat larger and of a warmer buff, has paler legs, and its hind claw is much shorter and more curved.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described this bird in 1758 and named it Alauda trivialis.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "He noted that it was found in Sweden.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The second word of its scientific name, trivialis, goes back to the Latin trivium, a public street. It means “ordinary” or “common”.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Anthus, the first word, is Latin too: a name for some small grassland bird.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus today is Anthus. Johann Matthäus Bechstein, a German naturalist, introduced that genus in 1805.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book heads its account “The Tree-Pipit”, and says that in Scotland the bird is often mis-named “Wood-Lark”.",
+      "on": [
+       "H:s",
+       "nest1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book gives the same clutch as the article: 4–6 eggs.",
+   "on": [
+    "nest3"
+   ],
+   "why": "it agrees with the figure shown, and the page had passed 60 statements"
+  },
+  {
+   "say": "Wikidata gives a clutch (its “litter size”) of 4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "one number at the low end of the span that the article and the book both give; told in the doubts"
+  },
+  {
+   "say": "An 1899 book: one kind of egg, not uncommon, looks like a reed bunting’s.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the page had passed 60 statements; the three colours stand among the fun facts"
+  },
+  {
+   "say": "An 1899 book measures the egg at ·82 by ·6 inch.",
+   "on": [
+    "nest3"
+   ],
+   "why": "a collector’s detail, and the proved data holds it only inside the quotation, not as a number"
+  },
+  {
+   "say": "An 1899 book describes the adult male feather by feather: a buff stripe at the eye, sandy-brown above with dark streaks, the outer pair of tail feathers white.",
+   "on": [
+    "size1"
+   ],
+   "why": "long and full of the words of a museum; the article’s plainer description stands on the face"
+  },
+  {
+   "say": "An 1899 book tells of a flock of about a score that was seen getting ready to migrate from cliffs near Exmouth on 26 October.",
+   "on": [
+    "habits2"
+   ],
+   "why": "one man’s sighting on one day; the line on the usual month of leaving stands"
+  },
+  {
+   "say": "An 1899 book finds it very common in the moist, wooded valleys of Wales.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the map’s legend quotes the words; Habitat keeps to what the article says of today"
+  },
+  {
+   "say": "An 1899 book: plentiful in the south-west of Scotland, rarer in the north, and found breeding in Sutherlandshire only since 1875.",
+   "on": [
+    "nest1"
+   ],
+   "why": "local detail of Britain in the 1890s; the legend and “About this map” quote the passage"
+  },
+  {
+   "say": "An 1899 book has it breed on the Continent north to Tromsö in Norway, and south to the Pyrenees, Northern Italy and the Crimea.",
+   "on": [
+    "range1"
+   ],
+   "why": "limits of 1899, listed in “About this map” as not drawn; Range has its three tiles"
+  },
+  {
+   "say": "Two subspecies of the bird are recognised.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the page had passed 60 statements, and the sentence does not name the two"
+  },
+  {
+   "say": "The article’s opening calls it a small bird of the passerines.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "“passerine” is a hard word for a child of ten, and the size is shown in figures"
+  },
+  {
+   "say": "An 1899 book: the food is principally insects, with small seeds.",
+   "on": [
+    "food1"
+   ],
+   "why": "its two words stand under the food pictures, and the article’s line says as much"
+  },
+  {
+   "say": "An 1899 book places the nest on the ground among herbage.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article’s line says the same of the place; what the book says the nest is made of is shown"
+  },
+  {
+   "say": "An 1899 book says it has been found in India in winter.",
+   "on": [
+    "range2"
+   ],
+   "why": "the map’s legend quotes these very words for India; the page had passed 60 statements"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "whether the bird’s numbers rise or fall.",
+   "looked": "Wikipedia, “Tree pipit”, the revision of 18 November 2026: no sentence speaks of the bird’s numbers. Wikidata, item Q143313, as it stood on 24 November 2026: the status alone. Saunders, 1899, pp. 131–132: where the bird was common or rare in Britain, not whether its numbers changed."
+  }
+ ],
+ "doubts": [
+  "The length: the article gives none. The page shows the 1899 book’s 6 inches (15.2 cm), one measure, and beside it the book’s wing of 3·3 inches (8.4 cm).",
+  "The wingspan is Wikidata’s 0.27 metre (its source is a paper on the flight speeds of birds); the article has none. The card prints 26.",
+  "The weights are Wikidata’s: 22 g for a male and 25 g for a female, both marked as adult weight, from a handbook of the birds of Europe, the Middle East and North Africa. The article gives no weight.",
+  "The clutch: the article says usually 4–6 in its opening and 4 to 6 under Breeding; the page shows the form with the hedge. The 1899 book has 4–6 too. Wikidata’s “litter size” of 4 is one number at the low end of that span and is not shown.",
+  "Days to hatching: the article’s 12–14 days stand on the face. Wikidata’s 13 days (its source: the British Trust for Ornithology) lie inside that span and stand in the box behind the figure.",
+  "The song flight: the article has the bird leave a tree, go up a little and parachute down; the 1899 book has the male start on the topmost branch, rise, hover and come down to his perch still singing. The two do not disagree; each is told as its source has it.",
+  "The call: the article sets it against the call of a relative that the sentence itself does not name; the paragraph before speaks of the meadow pipit, and the line names it, citing that paragraph’s first sentence too. The line on perching names the meadow pipit in the same way.",
+  "Perching: the article says the bird is the likelier to perch in trees and does not say likelier than what; the sentence follows a comparison with the meadow pipit. The line leaves it as open as the sentence does.",
+  "Thinning and grazing: the article gives them as needs of the bird’s habitat, in its section on distribution and habitat. They stand under Conservation because the article has no sentence on the status, on numbers or on threats.",
+  "The map, Britain: the book’s England, Wales and Scotland are drawn as “Lives”: the book says the bird is spread there in summer, not in so many words that it nests. England is filled whole though the book excepts the west of Cornwall; Scotland is filled whole though the Orkneys, which the map’s set holds inside that area, had the bird only as a wanderer.",
+  "The map, Europe: the book speaks of “the Continent” and gives only limits (Tromsö, the Pyrenees, Northern Italy, the Crimea), so nothing is filled from it there. Europe is filled as “Breeds” for the article’s opening sentence, which says most of Europe (clause “part”). The whole continent of the map’s set is painted, Ireland, Northern Ireland and Iceland with it, of which no source in hand speaks; England, Wales and Scotland keep the book’s “Lives” inside it.",
+  "The map, Africa and Asia: Africa and Southern Asia are filled as “Winters” for the article’s second sentence (clause “named”); the set’s Southern Asia reaches from Iran to Bangladesh and Sri Lanka, and the sentence’s two words may mean less. The book’s India lies inside it; it is not filled for the book, which says only that the bird has been found there in winter. The book’s northern portion of Africa, bounded from the Canaries to Abyssinia, is a part told by a direction and is not drawn from the book; the Palearctic and the East Siberian Mountains are no areas of the set.",
+  "Sweden: the article says Linnaeus noted the bird there. It is a sentence about the first description, not about the range, and no place of the map is taken from it; Sweden lies inside the filled Europe.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence on a status, so nothing stands beside it.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Length: 60 statements and about 1,050 words on the face, above the guide’s aim of 800; the map with its legend, which quotes the book at some length, and the two lines under it take over 250 of them. The cuts made to stay at 60 statements are among the candidates."
+ ],
+ "status_read": []
+}

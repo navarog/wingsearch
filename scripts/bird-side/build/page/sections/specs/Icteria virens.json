@@ -231,7 +231,7 @@
        }
       },
       {
-       "icon": "delapouite/berries-bowl",
+       "icon": "lorc/blackcurrant",
        "word": {
         "id": "eat2",
         "wpw": "wp:Food_and_feeding/p1/s2",
@@ -239,7 +239,7 @@
        }
       }
      ],
-     "tiles_note": "A beetle stands for “insects”, a heaped bowl for “berries”."
+     "tiles_note": "A beetle stands for “insects”."
     },
     {
      "line": {
@@ -482,6 +482,7 @@
       "PAN"
      ],
      "kind": "winters",
+     "rule": "named",
      "word": {
       "id": "mapw1",
       "wpw": "wp:Distribution_and_habitat/p1/s2",

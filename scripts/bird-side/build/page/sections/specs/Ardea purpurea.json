@@ -1,0 +1,944 @@
+{
+ "bird": "Ardea purpurea",
+ "slug": "purple-heron",
+ "name": "Purple Heron",
+ "sources": {
+  "wikipedia": "Purple_heron",
+  "wikidata": "Q160488"
+ },
+ "why": [
+  "The lead is the hiding: Wikipedia has a secretive heron that skulks among reeds, and the 1899 book tells how hard a standing bird is to make out there. Both sources measure it against the grey heron, and this is where the two birds part.",
+  "Where the sources give numbers they are drawn: length, standing height and wingspan on one ruler with the book’s bill; the clutch, the days on the eggs and the weeks to fledging as figures. The old book’s own words and measures (the platform of bent reeds, the eggs in inches, the eels) stand beside the article’s. The map is the 1899 book’s, with two places from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf599",
+  "alt": "An old black-and-white engraving of a tall bird with a long thin neck, a long pointed bill and very long legs and toes, stepping along the edge of water. The top of its head is dark, thin plumes hang down behind its neck, dark streaks run down the neck, and long loose feathers hang from its breast and back.",
+  "credit": "From Saunders, 1899, p. 369, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Hidden in the reeds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This heron is secretive. It tends to skulk among the reeds and spends less time in open places than the grey heron.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book says its long neck is thin and snake-like, so that birds standing in a lake edged with reeds, nearly belly-deep in water, are hard to make out.",
+      "on": [
+       "habitat3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "quote": "habitat3",
+      "from": "their bodies",
+      "to": "tussocks of rushes."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It looks like the grey heron, which is the more common bird, but it is slightly smaller, slimmer and darker in its feathers.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "78–97",
+        "unit": "cm",
+        "as": "78–97 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "120–152",
+        "unit": "cm",
+        "as": "120–152 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "0.5–1.35",
+        "unit": "kg",
+        "as": "0.5 to 1.35 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "How tall it stands",
+        "stat": {
+         "id": "tall",
+         "fig": "70–94",
+         "unit": "cm",
+         "as": "70 to 94 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its bill, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An adult has a black forehead and crown. A dark stripe runs down the back of its neck and ends in a thin crest that hangs loose.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1899 book gives the adult glossy purplish-black on the crown and long plumes, dark slate-grey on the back, rich maroon-red on the breast, a yellow bill and very long toes.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in marshes, lagoons and lakes that have thick plant growth all round.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Usually it chooses fresh water, above all where beds of Phragmites reed grow. On the coast it may also be found in mangrove swamps.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "small mammals",
+        "to": "small mammals"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "reptiles",
+        "to": "reptiles"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour_and_ecology/p2/s4",
+        "from": "amphibians"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, a snake for “reptiles” and a frog for “amphibians”. The first two are an 1899 book’s words; the third is Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats small mammals, amphibians and fish. Snakes, lizards, spiders, insects, water snails, crustaceans and nestling birds are taken as well.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1899 book names eels above all among the fishes it eats.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It feeds where the water is shallow. Often it waits for prey without moving, or stalks it slowly, and it grabs the prey with its strong beak.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2",
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "usually four or five eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p3/s6"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "usually 3 in number",
+         "to": "usually 3 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "24–28",
+        "unit": "days",
+        "as": "between 24 and 28 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p3/s8"
+        ]
+       }
+      },
+      {
+       "kicker": "The young fledge at",
+       "stat": {
+        "id": "fledge",
+        "fig": "6",
+        "unit": "weeks",
+        "as": "about six weeks",
+        "on": [
+         "wp:Behaviour_and_ecology/p3/s10"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is bulky. The bird makes it of sticks, dead reeds or whatever else is at hand, and pulls the stuff together carelessly.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book tells of nests near Amsterdam about three feet above the water: twelve or fifteen reeds bent down to make a platform, with smaller pieces laid across it.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Each egg is bluish green and, on average, 56 by 45 mm in size.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book gives 2·2 by 1·5 inches, and says the eggs are smaller than the Common Heron’s.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "col1",
+      "say": "It usually nests in a colony with others, but sometimes a nest stands alone.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "fly1",
+      "say": "It flies slowly, with its neck pulled back and its legs trailing far out behind the tail.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "act1",
+      "say": "It is busiest at dawn and at dusk. At night and around midday it roosts together with other birds; while it has young to rear, it is more active by day.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "act1b",
+      "say": "An 1899 book calls it shy, and says it feeds in the twilight or even by night.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It calls “frarnk”, a harsh sound, but more quietly and at a higher pitch than the grey heron.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "stand1",
+      "say": "It often stands with its neck stretched out at a slant, which the grey heron does not do. Even nestlings tend to stand this way.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NLD",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "Its nesting-places",
+       "to": "are in Holland"
+      }
+     },
+     {
+      "area": "FRA",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "it breeds in considerable numbers",
+       "to": "the south and east of France"
+      }
+     },
+     {
+      "area": [
+       "su-ESX",
+       "su-PRX"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "In the Spanish Peninsula it nests freely",
+       "to": "In the Spanish Peninsula it nests freely"
+      }
+     },
+     {
+      "area": [
+       "su-PMD",
+       "CPV",
+       "sub-northern-africa"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "It is found in Madeira",
+       "to": "as well as in Northern Africa"
+      }
+     },
+     {
+      "area": "ETH",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "range2",
+       "from": "in Abyssinia it has been obtained",
+       "to": "in Abyssinia it has been obtained"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "principally a visitor on passage to Belgium",
+       "to": "principally a visitor on passage to Belgium"
+      },
+      "why": "the book has it there mainly as a bird of passage, one that goes through and does not stay"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "from Central Germany",
+       "to": "Southern Russia"
+      },
+      "why": "a limit (“from … to”): the two ends of a stretch of land, not places of their own"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "the Canaries (rarely)",
+       "to": "the Canaries (rarely)"
+      },
+      "why": "the book says “rarely”: a straggler’s land is not filled"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "down to Cape Colony and Madagascar",
+       "to": "down to Cape Colony and Madagascar"
+      },
+      "why": "a limit (“down to”): the names after it are ends of the range, not places of their own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "France is filled whole, though the book names the marshes of the Loire and parts of the south and east. Holland is drawn as the Netherlands, the Spanish Peninsula as the main parts of Spain and Portugal, Abyssinia as Ethiopia. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "habitat2",
+     "nest1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "SEN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Senegal"
+     }
+    },
+    {
+     "area": "MDG",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Madagascar"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, except Senegal and Madagascar, which a sentence of Wikipedia’s adds. The lines below reach much farther than the map: in Europe only the Netherlands, France, Spain and Portugal are filled, and in Asia nothing. France and the Netherlands are filled as whole countries, not as their main parts alone: any land overseas that the map counts to them is coloured with them, though the book names only Holland and parts of France. A fun fact below has French Guiana only among stray records.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "ff3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Africa, Asia and Europe. The western birds range from Portugal in the west to Lake Balkhash in Kazakhstan. In between they live over much of the centre and south of Europe, and in parts of North Africa.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the east it is found from the Indian subcontinent across to the Philippines and eastern China. Northwards it reaches the basins of two rivers, the Amur and the Ussuri.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "From August to October the western birds fly south to tropical Africa; in March they come back north. The birds of Africa stay where they are, and so do most of the eastern birds.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s4",
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "World estimate, 2019",
+       "stat": {
+        "id": "pop",
+        "fig": "180,000–380,000",
+        "unit": "birds",
+        "as": "180,000 to 380,000 individuals",
+        "on": [
+         "wp:Status/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are probably going down.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "What threatens it most is that wetlands are drained and disturbed, and above all that reed beds are destroyed.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Already in 1899 a book wrote that drainage had lately interfered with its nesting places in Holland.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Long toes let this heron walk on plants that float on the water. It sometimes walks across bushes too, and does not even try to grip their branches.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When an adult arrives with food, the chicks pull its beak down. The adult then brings food up from its crop on to the nest; the young may also take food right out of its beak.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On the way back north, these herons often fly on past their usual range, and they turn up as strays in northern Europe, Britain included.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Records have come from Trinidad and Tobago, Barbados, Brazil and French Guiana as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Ardea is the Latin word for “heron”. The second half of its scientific name comes from purpureus, “coloured purple”.",
+      "on": [
+       "wp:Taxonomy/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, gave it the name Ardea purpurea in 1766.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It favours spots near water where plants grow thick, reed beds in particular.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "the page ran long; the lead’s first line and Habitat say as much"
+  },
+  {
+   "say": "That crest is never longer than 140 mm, and is shorter than the grey heron’s.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; a detail of the crest"
+  },
+  {
+   "say": "An 1899 book says male and female are alike in plumage, but the male is the larger.",
+   "on": [
+    "sexes1"
+   ],
+   "why": "the page ran long; the book’s colours are shown"
+  },
+  {
+   "say": "An 1899 book: length about 33 inches, which is 83.8 cm.",
+   "on": [
+    "length1"
+   ],
+   "why": "it lies inside Wikipedia’s span; the page ran long, and the book’s bill stands on the ruler"
+  },
+  {
+   "say": "An 1899 book: wing 14·25 inches.",
+   "on": [
+    "wing1"
+   ],
+   "why": "the folded wing, a measure that tells a child little; the spread wings are Wikipedia’s"
+  },
+  {
+   "say": "Canals, ditches, river banks and mudflats get visits too.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "the page ran long; a list of places"
+  },
+  {
+   "say": "Out in the open on dry slopes: that is where one is more likely to see it in Cape Verde’s islands.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "the page ran long; about one small population"
+  },
+  {
+   "say": "Among insects, land beetles are taken most often, then water beetles and larvae that live in water.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s5"
+   ],
+   "why": "the page ran long; the food line names insects"
+  },
+  {
+   "say": "An 1899 book lists aquatic insects among its food.",
+   "on": [
+    "food2"
+   ],
+   "why": "a fourth food picture would stand for a lesser food; the line names insects"
+  },
+  {
+   "say": "An 1899 book says its breeding places are usually hard to get to: flooded swamps, or the middle of thick masses of reeds.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the page ran long; the lead tells of the reeds"
+  },
+  {
+   "say": "Herons and bitterns all fly with the neck drawn back; storks, cranes and spoonbills stretch it out.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ],
+   "why": "true of whole families, not of this species alone"
+  },
+  {
+   "say": "An 1899 book finds its note more guttural than that of a related heron.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the book’s word “congener” names no bird in that passage, and is hard to say plainly for a child"
+  },
+  {
+   "say": "It is generally the less noisy of the two herons, though throaty sounds like the grey heron’s come from a colony.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the page ran long; the call itself is shown"
+  },
+  {
+   "say": "It seldom perches in a tree.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In Africa it breeds in Senegal, on Madagascar and down the continent’s east coast.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the map shows Senegal and Madagascar for this sentence; Range keeps three lines"
+  },
+  {
+   "say": "Some eastern birds of the north fly south to Malaysia, Thailand or Korea.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "a list of lands; the line says that most eastern birds stay"
+  },
+  {
+   "say": "An 1899 book says that, as a rule, it leaves all the countries on the north side of the Mediterranean in the cold season.",
+   "on": [
+    "nest1"
+   ],
+   "why": "agrees with the article’s line on the autumn flight; the page ran long"
+  },
+  {
+   "say": "An 1899 book: in Abyssinia one was obtained 9,000 feet up.",
+   "on": [
+    "range2"
+   ],
+   "why": "one record of height; the map fills Ethiopia for these words"
+  },
+  {
+   "say": "The IUCN puts the fall in numbers down largely to the draining of wetlands.",
+   "on": [
+    "wp:lead/p2/s4"
+   ],
+   "why": "the next line of Conservation names the same threat"
+  },
+  {
+   "say": "It comes under AEWA, an agreement on conserving the migratory waterbirds of Africa and Eurasia.",
+   "on": [
+    "wp:Status/p1/s3"
+   ],
+   "why": "the name of a treaty; not for a child of ten"
+  },
+  {
+   "say": "Both parents sit on the eggs and care for the young.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s8"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "An egg is laid every third day.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Now and then a nest holds seven or eight eggs; two females may have laid in it.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s6"
+   ],
+   "why": "a guess of the article’s; the usual clutch is shown"
+  },
+  {
+   "say": "At two months the young are on their own, and then they scatter widely.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s10",
+    "wp:Behaviour_and_ecology/p3/s11"
+   ],
+   "why": "the page ran long; the weeks to fledging are shown"
+  },
+  {
+   "say": "Sometimes it nests in one colony with other herons, the goliath heron or the grey heron.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The nest is generally in a reed bed, a canebrake or low bushes near a big lake or other wide wetland.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ],
+   "why": "the page ran long; the book’s nest among reeds is shown"
+  },
+  {
+   "say": "Mathurin Jacques Brisson, a zoologist from France, had described the bird in 1760; Linnaeus cited his work.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page ran long; Its names keeps the name’s meaning and its giver"
+  },
+  {
+   "say": "An 1899 book heads its account “The Purple Heron” and gives the Latin name as Ardea purpurea, with Linnaeus’s name after it.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the same two names as today: nothing a reader would learn"
+  },
+  {
+   "say": "Four subspecies are recognised; the southern one lives only on Madagascar.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Linnaeus gave the East as the bird’s home; in 1920 that was narrowed to France.",
+   "on": [
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "a matter of naming rules, not of the bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: the article’s body gives a clutch that is usually 4–5, its opening about five; the 1899 book says usually 3. The body’s figure stands on the face with the book’s words under it. Wikidata’s “litter size” of 4 (from a paper on clutch sizes) lies inside the article’s span and is not shown.",
+  "The eggs’ size: the article gives 56 by 45 mm and, in brackets, 2.2 by 1.8 inches; the 1899 book 2·2 by 1·5 inches, a narrower egg (1·5 inches is about 38 mm). Both stand on the page, each as its source’s; neither is turned into the other’s unit.",
+  "The length: Wikipedia’s 78–97 cm stands on the face. The 1899 book’s about 33 inches (83.8 cm) lies inside it and is not shown, to keep the page to 60 statements; the book’s bill of 6 inches stands on the ruler.",
+  "The wingspan: Wikipedia’s 120–152 cm stands alone. Wikidata’s 1.35 metre (from a paper on flight speeds) lies inside it and is not shown; the card prints 135.",
+  "Wikidata’s only mass is 51 gram, marked “birth weight”; it is not shown. The adult’s weight is Wikipedia’s.",
+  "The colours: the article calls the breast chestnut brown and the bill brownish-yellow; the 1899 book says rich maroon-red and yellow. The page gives the head from the article and the body’s colours from the book, named as the book’s.",
+  "The voice: the article has the call quieter and higher-pitched than the grey heron’s; the 1899 book calls the note more guttural than that of “its congener”, a word that names no bird in that passage. The book’s line is among the candidates.",
+  "When it is active: the article says dawn and dusk, with roosting at night; the 1899 book says twilight “or even nocturnal”. Both are shown, the book’s as the book’s.",
+  "The young: the article’s opening has them fledge six weeks after hatching, its body at about six weeks; the figure is the body’s.",
+  "Who stays and who migrates: the article’s opening calls the birds of Africa and of tropical Asia mainly sedentary, with now and then a move elsewhere; its body says that Africa’s birds are resident and the eastern birds largely so. The page follows the body.",
+  "The map, the book’s fills: Holland is drawn as the Netherlands, France whole, the Spanish Peninsula as the main parts of Spain and Portugal (the book names Madeira and the Canaries by themselves), then Madeira, Cape Verde, Northern Africa (the map’s subregion of that name: seven lands) and Abyssinia as Ethiopia. France is filled whole by the rule, since the book names none of its far parts by themselves; so its lands overseas are painted as “Breeds” too, French Guiana among them, where the article has the bird only as recorded. A first wording of the line under the legend said so; a second reader doubted it, since the legend does not show those lands, and the words were taken out. In the fix round (7 Dec 2026) the second reading of the lane asked that the page say it: the line under the map now says that France and the Netherlands are filled as whole countries and that any land overseas the map counts to them is coloured with them, and it names the fun fact that has French Guiana only among stray records. Two wordings that said outright that those lands are coloured as breeding lands went before it: one failed the checker (it spoke of what no source says, which the build keeps for the sources’ part), the next was doubted by its reader, since the grounds do not show which lands the fills hold. The set has the main parts (su-FXX, su-NLD); the guide’s clause gives the land whole here, and a ruling on that clause would mend the map.",
+  "The map, not drawn from the book: Belgium (mainly a visitor on passage), Germany and Russia (the two ends of a “from … to”), the Canaries (“rarely”), Cape Colony and Madagascar (after “down to”). The book’s countries on the north side of the Mediterranean, which the bird leaves in the cold season, name no area and are not listed.",
+  "The map, from Wikipedia: Senegal and Madagascar are added as “Breeds” for the sentence that names both as breeding places in Africa (clause “named”). Not added: Portugal (the book’s peninsula fills it already), Kazakhstan, China and the Philippines (ends of a range that would stand apart from the other fills), Korea, Thailand and Malaysia (only some birds fly there), Britain (vagrants), French Guiana, Barbados, Brazil, Trinidad and Tobago (records), and the three continents that one sentence names whole: other sentences name their parts, and the parts are what the map draws. So Asia and the middle and east of Europe stay empty, and the line under the map says so.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. Both status sentences of the article state the same; the year 2019 in one of them belongs to the count of birds. No “also” is shown.",
+  "The count of birds: the article gives its two figures as an estimate, as of 2019; the word “estimate” and the year stand in the name over the figure, since the generator knows no hedge of that kind.",
+  "Fish, a main food, has no picture in the build and is said in a line; the pictures stand under small mammals, reptiles and amphibians, each a pair that a reader of pictures has held already.",
+  "Ethiopia: the book has the bird obtained in Abyssinia at 9,000 feet; the map fills Ethiopia as “Lives” for those words, as the Great Egret’s page does for like words of the same book.",
+  "Not used from Wikidata: the range map image (no source; a page reads nothing from a map of someone else’s).",
+  "Length: 60 statements and about 1,170 words on the face; the map with its legend and its lines takes over 300 of them. The cuts made for length are among the candidates.",
+  "The picture’s description and credit are written from the cut itself; they wait for the reader of pictures."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s4",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); its year, 2019, is the year of the count of birds and is older than Wikidata’s edition of 2021"
+  }
+ ]
+}

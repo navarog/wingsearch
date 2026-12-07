@@ -1,0 +1,831 @@
+{
+ "bird": "Falco vespertinus",
+ "slug": "red-footed-falcon",
+ "name": "Red-Footed Falcon",
+ "sources": {
+  "wikipedia": "Red-footed_falcon",
+  "wikidata": "Q179625"
+ },
+ "why": [
+  "The lead is the borrowed nest: Wikipedia and the 1899 book both have this falcon breed in old nests of rooks, crows and magpies, many pairs together. The book’s leaves hold no figure of the bird, so the page has no picture and the lead carries a ruler instead: how high up the chosen nests are.",
+  "Its dependence on rooks runs from the lead into Conservation, where the sources give counts. Two more rulers are drawn where figures share a unit: the length against the spread wings, and which parent was found on the eggs. The map is the 1899 book’s, with three breeding lands from Wikipedia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The borrowed nest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This falcon builds no nest. It tends to use old nests that other birds have left: those of the rook, the hooded crow and the magpie, for example.",
+      "on": [
+       "wp:Carpathian_Basin/p1/s5",
+       "wp:Habitat/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Breeding is usually in colonies, inside rookeries, since these falcons tend to keep together in groups.",
+      "on": [
+       "wp:Habitat/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book: five or six nests taken over like this may be found in one tree.",
+      "on": [
+       "nest2",
+       "nest3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high up its nests tend to be",
+        "stat": {
+         "id": "nest-high",
+         "fig": "13–20",
+         "unit": "m",
+         "as": "tend to be 13–20 m",
+         "on": [
+          "wp:Habitat/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "How far from the tree top they tend to be, at most",
+        "other": true,
+        "stat": {
+         "id": "nest-top",
+         "fig": "3–4",
+         "unit": "m",
+         "as": "within 3–4 m",
+         "on": [
+          "wp:Habitat/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "It tends to pick nests that sit higher than most of the others."
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "It relies on the nests that rooks build. As rooks have grown fewer, so have the rookeries fit for its colonies.",
+      "on": [
+       "wp:Habitat/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "In Hungary rooks were heavily poisoned from 1980 to 1999. The falcons had to change the way they choose nest sites, and big colonies have almost vanished there.",
+      "on": [
+       "wp:Threats/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "28–34",
+        "unit": "cm",
+        "as": "28–34 cm",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "65–75",
+        "unit": "cm",
+        "as": "65–75 cm",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "155",
+        "unit": "g",
+        "as": "155 g",
+        "on": [
+         "wp:Description/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown male is blue-grey all over, but for his red legs and the red under his tail. On the female, back and wings are grey, head and underside orange, and the face white, with an eye stripe and moustaches that are black.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A young bird has the female’s face pattern; it is brown above, and buff with dark streaks below.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It tends to live in typical steppe country, which reaches from Eastern Europe to Central Asia, as far as Lake Baikal.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is active by day, a bird of open country that has some trees, and is often near water.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "beetles",
+        "to": "beetles"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Dietary_habits/p1/s1",
+        "from": "amphibians"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles”, an 1899 book’s word; a frog for “amphibians”, Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats many kinds of insects; the great green bush-cricket is one. It also takes spadefoot toads, sand lizards, common voles and the nestlings of birds.",
+      "on": [
+       "wp:Dietary_habits/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book: its food is chiefly insects, among them dragonflies, large moths, beetles and grasshoppers; lizards, shrews and field-mice as well.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four eggs",
+        "on": [
+         "wp:Breeding_and_behaviour/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "4–6 eggs",
+         "to": "4–6 eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1899 book says it takes over an old nest in May or June.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book calls the eggs a yellower red than the kestrel’s, and smaller.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sit",
+      "say": "Four nests near a village in northern Serbia were checked every day in 1991. In 59% of cases the female was the one sitting on the eggs, in 41% the male.",
+      "on": [
+       "wp:Serbia/p1/s1",
+       "wp:Serbia/p1/s2",
+       "wp:Serbia/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It regularly hovers while it searches the ground below, and then drops on its target in a short, steep dive. The common kestrel hunts in the same way.",
+      "on": [
+       "wp:Dietary_habits/p1/s2",
+       "wp:Dietary_habits/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its note, in an 1899 book: a clear, shrill “ki”, often repeated.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1899 book calls it remarkably gregarious in its general habits: numbers of them roost close together.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "HUN",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range5",
+       "from": "Hungary it breeds in considerable numbers",
+       "to": "Hungary it breeds in considerable numbers"
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "breeds in Siberia",
+       "to": "breeds in Siberia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "merely a summer-visitor to Europe",
+       "to": "in the west its appearance is irregular"
+      },
+      "why": "the book parts the continent: a wide range in its eastern portions, an irregular appearance in the west. A side of a continent, told by a direction, is no area of the map’s set, and the whole is not filled for one side"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "It has been found in the south of Sweden",
+       "to": "within the last fifty years"
+      },
+      "why": "of Sweden and Finland the book says only that it has been found there, with a limit for Finland (“as far north as”); of Russia it gives one man’s opinion of when the bird’s migration reached the northern provinces"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "as far as Yeneseisk and even Lake Baikal",
+       "to": "as far as Yeneseisk and even Lake Baikal"
+      },
+      "why": "a limit (“as far as”): a town and a lake that say how far east it breeds in Siberia"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range5",
+       "from": "South-eastern Europe",
+       "to": "in the Danubian provinces"
+      },
+      "why": "a part of a continent told by a direction, and provinces named for a river; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range5",
+       "from": "westward it is only a straggler",
+       "to": "it has visited the Canaries in spring"
+      },
+      "why": "a direction in which the book calls it only a straggler; of the two lands named there, it is rare in one and has visited the other"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range6",
+       "from": "In winter it is found in Africa down to Damara Land",
+       "to": "In winter it is found in Africa down to Damara Land"
+      },
+      "why": "the book gives the continent an end (“down to”): filled whole, Africa would hold the lands south of that end, which the book’s words set apart"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range5",
+       "from": "On migration our species is found in Asia Minor",
+       "to": "On migration our species is found in Asia Minor"
+      },
+      "why": "the book has the bird there on migration: a land it passes through, and the map has no colour for that"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Russia in Asia is filled whole for the book’s Siberia, though the book takes the bird there only as far as Lake Baikal. Its Asia Minor, a land of passage, and its Africa, which has an end in the south, are not filled for the book; the winter lands are drawn for a sentence of Wikipedia’s. “About this map” lists what is not drawn.",
+    "on": [
+     "range5",
+     "habitat1",
+     "range6"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-RUE",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Russia"
+     }
+    },
+    {
+     "area": [
+      "UKR",
+      "ROU"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Conservation/p1/s2",
+      "from": "Ukraine, Romania"
+     }
+    },
+    {
+     "area": [
+      "sub-southern-africa",
+      "sub-eastern-africa"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s11",
+      "from": "southern and eastern Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Hungary and Russia in Asia are filled from a book of 1899; sentences of Wikipedia’s add the rest. Russia in Europe is filled whole, though the first line below names its south, and Serbia, named there too, is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw3",
+     "mapw1",
+     "mapw4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In Europe its main areas are southern Russia and Ukraine. Hungary, Romania and Serbia have it in large numbers.",
+      "on": [
+       "wp:Distribution/p1/s1",
+       "wp:Distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Asia its breeding places form a fairly narrow band a little south of the taiga, running east as far as the upper Lena.",
+      "on": [
+       "wp:Distribution/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a migrant: it spends the winter in the south and east of Africa.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Distribution/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "According to researchers it cites, the bird’s official listing is near-threatened, a result of breeding numbers that fell drastically over past decades. The sentence names no year.",
+      "on": [
+       "wp:Carpathian_Basin/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds in the world, an estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "300,000–800,000",
+        "unit": "birds",
+        "as": "between 300,000-800,000 individuals",
+        "on": [
+         "wp:Conservation/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are falling fast, through hunting and the loss of habitat.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In Vojvodina, in northern Serbia, 308 pairs were counted in 1990 and 124 in 1991. Ten years on there were 116 in 2000, and only 61 in 2001.",
+      "on": [
+       "wp:Serbia/p2/s4",
+       "wp:Serbia/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A major blow to its numbers is that natural nest sites are lost or spoiled. Rookeries and their rooks come under attack regularly: nests are shot into, birds killed, and the trees they lived in cut down for wood.",
+      "on": [
+       "wp:Threats/p1/s1",
+       "wp:Threats/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Pesticides too are a huge threat: they make its natural food scarcer. And its habit of perching on power lines means more deaths by electric shock.",
+      "on": [
+       "wp:Threats/p1/s3",
+       "wp:Threats/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It wanders regularly into western Europe. In August 2004 one turned up on Martha’s Vineyard, an island of Massachusetts: the first red-footed falcon ever found in North America.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Vespertinus, its species name, means “of evening” in Latin.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "An 1899 book says it calls most of all towards evening, the time when it usually looks for prey.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "To make more places for it to nest, a conservation project built colonies of nest boxes, and it is known to use such man-made colonies.",
+      "on": [
+       "wp:Conservation_in_the_Pannonian_Region/p1/s1",
+       "wp:Conservation_in_the_Pannonian_Region/p1/s2",
+       "wp:Conservation_in_the_Pannonian_Region/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book says it is sometimes misnamed the Orange-legged Hobby, though it is nearer akin to the kestrel.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book gives the grown male reddish legs and feet, with claws nearly white.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Falco, its genus name, is from a Late Latin word for a sickle; the name points to the bird’s claws.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "More than nine in ten of the falcons counted in Vojvodina still nested in rook colonies.",
+   "on": [
+    "wp:Serbia/p2/s8"
+   ],
+   "why": "the sentence itself does not say where; a figure rests on one sentence, and the place stands only in the sentences around it"
+  },
+  {
+   "say": "Wikidata gives a male 150 gram and a female 167 gram.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "the page ran long; Wikipedia’s average of 155 g stands on the face and lies between the two"
+  },
+  {
+   "say": "Most of the nests it uses tend to lie close to a wood’s edge; it avoids a tree standing alone.",
+   "on": [
+    "wp:Habitat/p1/s6"
+   ],
+   "why": "the page ran long; the lead’s ruler already says where the nests sit"
+  },
+  {
+   "say": "Researchers found nest sites more likely with more natural grassland, and less likely with more broad-leaved forest.",
+   "on": [
+    "wp:Carpathian_Basin/p2/s3"
+   ],
+   "why": "a finding of one model, in words hard for a child of ten"
+  },
+  {
+   "say": "Chicks up to three weeks old get bigger prey, and the youngest are fed most and most often; older chicks are fed less often.",
+   "on": [
+    "wp:Dietary_habits/p1/s4",
+    "wp:Dietary_habits/p1/s5"
+   ],
+   "why": "the page ran long; Food keeps what the grown bird eats"
+  },
+  {
+   "say": "When the eggs hatched, the parent in the nest was mostly the female, and after hatching only she.",
+   "on": [
+    "wp:Serbia/p1/s7"
+   ],
+   "why": "the page ran long; the ruler of who sits on the eggs shows the two parents’ shares"
+  },
+  {
+   "say": "Females took part in defending the nest more often than males; defence grew stronger as nesting went on.",
+   "on": [
+    "wp:Serbia/p1/s9",
+    "wp:Serbia/p1/s12"
+   ],
+   "why": "the sentences do not say against whom, and the page ran long"
+  },
+  {
+   "say": "The longest life known is 13.25 years for a wild bird and 18 years for a captive one.",
+   "on": [
+    "wp:Breeding_and_behaviour/p1/s3"
+   ],
+   "why": "a record by itself; the page ran long"
+  },
+  {
+   "say": "Europe has 26,000 to 39,000 pairs.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "the page ran long; the estimate for the world is shown, and pairs and birds cannot share a ruler"
+  },
+  {
+   "say": "Hungary’s population was put at 700 to 800 in 2005, and was falling steadily.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "the sentence does not say whether birds or pairs are meant"
+  },
+  {
+   "say": "In Hungary only 38% now breed in colonies.",
+   "on": [
+    "wp:Threats/p1/s5"
+   ],
+   "why": "the lead tells the story of the poisoning without the share, which needs “colonially” explained"
+  },
+  {
+   "say": "It appears to be hunted on migration when the chance offers.",
+   "on": [
+    "wp:Threats/p1/s7"
+   ],
+   "why": "the line on its falling numbers names hunting already"
+  },
+  {
+   "say": "Martens and other mammals often take eggs or chicks, even in the nest-box colonies.",
+   "on": [
+    "wp:Conservation_in_the_Pannonian_Region/p1/s3"
+   ],
+   "why": "the page ran long; Conservation keeps the threats that the article sets first"
+  },
+  {
+   "say": "A programme paid for by the European Union began on 1 January 2006 to raise and keep the breeding numbers in two lands, Hungary and the west of Romania.",
+   "on": [
+    "wp:Conservation_in_the_Pannonian_Region/p1/s1"
+   ],
+   "why": "about a project more than about the bird; the nest boxes it made are among the fun facts"
+  },
+  {
+   "say": "Its older name had “western” before it, and the Amur falcon was once counted as a subspecies of it.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the page ran long; Its names keeps the old misnaming, the red feet and the sickle"
+  },
+  {
+   "say": "An 1899 book finds its flight like the kestrel’s, without the dash of the hobby’s.",
+   "on": [
+    "food2"
+   ],
+   "why": "the line on its hunting already likens it to the kestrel"
+  },
+  {
+   "say": "An 1899 book calls it only a straggler in the west and rare in Spain, though it had visited the Canaries in spring.",
+   "on": [
+    "range5"
+   ],
+   "why": "the fun fact has it wander into western Europe; the book’s words are listed under “About this map”"
+  },
+  {
+   "say": "An 1899 book measures an egg at 1·45 by 1·15 inches, and a female’s wing at 10 inches.",
+   "on": [
+    "nest2",
+    "size2"
+   ],
+   "why": "measures of single specimens in inches; the length is shown behind the “i” of the article’s"
+  },
+  {
+   "say": "A pair watched for a week kept to an old magpie nest and drove off a lesser kestrel.",
+   "on": [
+    "wp:Azerbaijan/p1/s1",
+    "wp:Azerbaijan/p1/s3"
+   ],
+   "why": "one pair’s story, told over thirteen sentences; no sentence of them names the place, only the heading does"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: Wikipedia has two to four eggs, the 1899 book 4–6. Both are shown, Wikipedia’s on the face (the newer source wins a figure of the living bird). Wikidata’s “litter size” is 3.5, by its look a mean; it is not shown.",
+  "The status: Wikidata’s is Vulnerable, of the Red List’s edition 2021.3. One sentence of the article has researchers call the bird near-threatened and names no year; it is shown beside the status as Wikipedia’s. Another sentence there speaks of endangered species in general and is named in status_read.",
+  "The length: Wikipedia’s 28–34 cm stands on the face. The 1899 book gives a length with its unit for the female alone (12 inches), and a box behind the “i” cannot name the sex, so the book’s length is not shown.",
+  "The wingspan: Wikipedia’s 65–75 cm stands alone. Wikidata’s 0.72 metre lies inside it and is not shown; the card prints 70.",
+  "The weight: Wikipedia gives an average of 155 g. Wikidata’s 150 gram for a male and 167 gram for a female agree with it and are among the candidates; its 17 gram is marked “birth weight” and is not shown.",
+  "Day or evening: the article calls the bird diurnal; the 1899 book has it usually seek its prey towards evening, and the article derives the species name from the Latin for evening. The page says “active by day” under Habitat and tells the book’s evening as the book’s, under the fun fact on the name.",
+  "The nest: one sentence of the article says flatly that the birds build no nest, another that they tend not to. The lead says the first and keeps “tends to” for the use of old nests.",
+  "The nest’s height: the sentence hedges its 13–20 m with “tend to be”, which is no hedge the generator knows, so the words stand in the name over the figure and in how the figure is written.",
+  "Who sits on the eggs: the 59% and 41% come from four nests near one village in northern Serbia, checked daily in 1991. They stand in a line that says so and cites the sentences that tell it, not as rows of a ruler.",
+  "The counts of pairs: the sentence spells the land Voivodina, an earlier one Vojvodina; the line uses the second spelling and cites both.",
+  "The map, Europe: the book calls the bird a summer visitor to Europe, with a wide range in the east and an irregular appearance in the west, and later only a straggler westward. The continent is not filled whole for that; the reason stands under “About this map”. If a reader holds that the rule of names fills the continent, Europe would be filled as “Lives”.",
+  "The map, Russia: a first map filled Russia in Europe for the book’s words on the northern provinces; a second reader doubted it, since they are one man’s opinion of when the bird came there. Those words now stand under “About this map”, and Russia in Europe is filled as “Lives” for the article’s sentence on the main areas in Europe (clause “part”: the sentence says its south). Siberia is drawn as Russia in Asia, as on every page of this half and on the Snow Bunting’s; the book’s limit there (a town and Lake Baikal) is listed as not drawn, and the line beside the map says how far the book goes.",
+  "The map, Turkey: not filled. The book finds the bird in Asia Minor on migration, and the map has no colour for a land of passage. The article has some isolated breeding areas in northern Turkey; a cut-off population is not filled for a sentence.",
+  "The map, Africa: a first map filled the continent whole as “Winters” for the book’s words; a second reader called that false, since the book ends the range at Damara Land and the continent holds lands south of it. The book’s words now stand under “About this map”, and the map’s Southern Africa and Eastern Africa are filled as “Winters” for the article’s sentence, which names the south and east of Africa. Both are filled whole, which is far more land than the bird winters in.",
+  "The map, from Wikipedia: six areas in all. Beside Russia in Europe and the two winter lands, Ukraine and Romania are added as “Breeds” (named outright as breeding lands). Not added: Vojvodina and Serbia (the map would pass six areas; the line under the map says that Serbia is not filled), the six lands with smaller populations, the Czech Republic, the Baltic States and Germany (irregular or occasional), Massachusetts (one stray bird), central Asia (a part of a continent, far wider than the steppe meant).",
+  "“South Georgia” in the article’s sentence on the southernmost occurrences is read as the south of Georgia in the Caucasus; the map’s set has an island of that name in the Atlantic, which is of course not filled, and Georgia is not filled either, as the sentence names only an edge of the range.",
+  "Food pictures: only pairs a reader has already held are used (a flying beetle for “beetles”, a frog for “amphibians”). A snake for “reptiles” was left out, since the reptiles named are lizards; grasshoppers and bush-crickets, the main food, are said in lines, as no held pair fits those words.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Carpathian_Basin/p1/s2",
+   "why": "speaks of endangered species in general, as what the researchers’ model may serve; it states no status of this bird and no year"
+  }
+ ]
+}

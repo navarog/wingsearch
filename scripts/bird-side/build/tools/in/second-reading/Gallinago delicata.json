@@ -1,0 +1,106 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "No stress mark shows in delicata in the print, and the words have none. The names are printed in capitals and small capitals (AMERICAN SNIPE. WILSON’S SNIPE.), taken as type style; the apostrophe is curly as in the words.",
+   "words": "G. delicata. (Lat. meaning delicate — not in poor health, but dainty, as the bird is when served on toast. Figs. 557, 560, 561.) American Snipe. Wilson’s Snipe."
+  },
+  "names-1": {
+   "same": true,
+   "note": "Printed COM- at the line end, in capitals and small capitals; a divided word (Common).",
+   "words": "Com"
+  },
+  "names-2": {
+   "same": true,
+   "note": "Printed in capitals and small capitals, taken as type style. GUTTER-/SNIPE breaks at the line end; the words give it as one word, Guttersnipe, while JACK-SNIPE, SHAD-BIRD and others on the next line are printed with a hyphen within the line; the print alone cannot show whether a hyphen belongs to the name.",
+   "words": "mon Snipe. “English” Snipe (so called). Meadow Snipe. Marsh Snipe. Guttersnipe. Jack-snipe. Shad-bird. Alewife-bird. Shad-spirit."
+  },
+  "look-1": {
+   "same": true,
+   "note": "Not certain on one point: a small dot stands at the foot of the ♂ sign, between ♂ and ♀ (it looks like '♂. ♀ :'). No mark of punctuation could sensibly stand there and other stray dots stand on this scan (one after two at the end of the third line), so I take it as a speck, not type; the words have no mark there.",
+   "words": "Adult ♂ ♀: Crown black, with a pale ochrey middle stripe. Upper parts brownish-black, varied with bright bay and tawny; scapular feathers smoothly and evenly edged with tawny or whitish, forming two lengthwise stripes on each side when wings are folded."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Not certain on one point: a small dot stands at the foot of the ♂ sign, between ♂ and ♀ (it looks like '♂. ♀ :'). Taken as a speck, not type; the words have no mark there.",
+   "words": "Adult ♂ ♀:"
+  },
+  "len-2": {
+   "same": true,
+   "words": "Length of ♂ 10.50–11.50"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "Not certain on one point: a small dot stands at the foot of the ♂ sign, between ♂ and ♀ (it looks like '♂. ♀ :'). Taken as a speck, not type; the words have no mark there.",
+   "words": "Adult ♂ ♀:"
+  },
+  "ext-2": {
+   "same": true,
+   "words": "Length of ♂ 10.50–11.50; extent 17.50–19.50"
+  },
+  "bill-1": {
+   "same": true,
+   "note": "Not certain on one point: a small dot stands at the foot of the ♂ sign, between ♂ and ♀ (it looks like '♂. ♀ :'). Taken as a speck, not type; the words have no mark there.",
+   "words": "Adult ♂ ♀:"
+  },
+  "bill-2": {
+   "same": true,
+   "words": "Length of ♂"
+  },
+  "bill-3": {
+   "same": true,
+   "words": "bill 2.50 (more or less)"
+  },
+  "weight-1": {
+   "same": true,
+   "note": "Not certain on one point: a small dot stands at the foot of the ♂ sign, between ♂ and ♀ (it looks like '♂. ♀ :'). Taken as a speck, not type; the words have no mark there.",
+   "words": "Adult ♂ ♀:"
+  },
+  "weight-2": {
+   "same": true,
+   "words": "♀ averaging smaller. Weight of various specimens 3 oz. 4 dr. to 4 oz. 3 dr."
+  },
+  "genuine-1": {
+   "same": true,
+   "note": "A small dot stands after see at the end of the fifth line, before above) on the next; taken as a speck at the line end, not type. Double quotation marks about English are curly in the print as in the words.",
+   "words": "This is the genuine Snipe, of all the birds loosely so called; its name of “English” Snipe is a misnomer, as it is indigenous to this country, and distinct from any European species, though closely resembling two of them (G. gallinago and G. gallinula: see above)."
+  },
+  "jack-1": {
+   "same": true,
+   "words": "Its commonest name with sportsmen is “Jack-snipe,” which is well enough in this country, though if said in England it would be understood as G. gallinula."
+  },
+  "tail-1": {
+   "same": true,
+   "note": "A very faint dot may stand after much in 'much narrower'; too faint to be sure there is any mark; taken as a speck.",
+   "words": "In our species the tail is normally composed of 16 feathers, the two lateral of which on each side are abruptly smaller, shorter, and much narrower, resembling under coverts somewhat;"
+  },
+  "range-1": {
+   "same": true,
+   "note": "The picture also shows, above the right of its first line, the end of the caption of Fig. 561, which is no part of the text.",
+   "words": "Open wet places of North America, at large; migratory; breeds from the Northern States northward, but chiefly beyond U. S.; S. into the West Indies and South America in winter, though many remain in the U. S."
+  },
+  "habits-1": {
+   "same": true,
+   "words": "The general habits of this favorite game-bird are too well known to require remark."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "Eggs 3–4"
+  },
+  "egglook-1": {
+   "same": true,
+   "note": "The mark after numerous is read as a comma (set close to the word, as commas are here; the semicolons on these lines stand off from the word).",
+   "words": "Eggs 3–4, 1.55 × 1.15, moderately pyriform, grayish-olive, with more or less brownish shade; markings bold and numerous, most so on the larger end, of varying shades of umber-brown; usually also sharp scratchy lines of black; shell-spots not very noticeable."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "Nest a mere depression in grass or moss of the bog; chicks mottled with white, ashy, ochrey, and dark brown."
+  },
+  "cap560-1": {
+   "same": true,
+   "note": "FIG. is in small capitals (type style). The closing double quotation mark after Rod. is printed as two raised commas, the curly closing form.",
+   "words": "Fig. 560. — The Snipe’s family. (From “Sport with Gun and Rod.” The Century Co., N. Y.)"
+  }
+ }
+}

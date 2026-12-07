@@ -1,0 +1,13 @@
+{
+ "bird": "Quiscalus quiscula",
+ "fills": [
+  {
+   "area": "US-region-south",
+   "kind": "lives",
+   "words": "Southeastern United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

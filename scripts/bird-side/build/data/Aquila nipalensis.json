@@ -1,0 +1,734 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aquila nipalensis",
+ "common": "Steppe Eagle",
+ "card": {
+  "id": 469,
+  "common": "Steppe Eagle",
+  "set": "promoAsia",
+  "points": 9.0,
+  "wingspan_cm": 213,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "rodent": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Agricultural activities and poaching have endangered these formidable scavenging eagles.",
+  "power": "Shuffle the discarded bonus cards, then draw 3 of them and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 347,
+   "page": "336",
+   "lines": [
+    [
+     347,
+     6
+    ],
+    [
+     347,
+     6
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "336",
+     "text_layer": "1202. Aquila bifasciata. The Steppe Eagle .",
+     "text": "1202. Aquila bifasciata. The Steppe Eagle.",
+     "differences": [
+      {
+       "text_layer": "Eagle .",
+       "scan": "Eagle."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Steppe Eagle”, Aquila bifasciata: the card's bird under an older name",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n347/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ie",
+   "volume": "blanford1895",
+   "leaf": 345,
+   "page": "334",
+   "lines": [
+    [
+     345,
+     35
+    ],
+    [
+     345,
+     35
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 345,
+     "page": "334",
+     "text_layer": "1201. Aquila heliaca. The Imperial Eagle .",
+     "text": "1201. Aquila heliaca. The Imperial Eagle.",
+     "differences": [
+      {
+       "text_layer": "Eagle .",
+       "scan": "Eagle."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. heliaca, “The Imperial Eagle”: the bird whose habits the book says the card's bird's are very similar to",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n345/mode/1up",
+   "page_from": "read on the picture",
+   "of": "of the Imperial Eagle (A. heliaca), another bird: the book says the Steppe Eagle’s habits are very similar",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 348,
+   "page": "337",
+   "lines": [
+    [
+     348,
+     6
+    ],
+    [
+     348,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "337",
+     "text_layer": "Length of a male 30 inches; tail 11*5; wing 22; tarsus 4; midloe without claw 2*5; bill from gape 2*8.",
+     "text": "Length of a male 30 inches; tail 11·5; wing 22; tarsus 4; mid-toe without claw 2·5; bill from gape 2·8.",
+     "differences": [
+      {
+       "text_layer": "11*5",
+       "scan": "11·5"
+      },
+      {
+       "text_layer": "midloe",
+       "scan": "mid-toe"
+      },
+      {
+       "text_layer": "2*5",
+       "scan": "2·5"
+      },
+      {
+       "text_layer": "2*8",
+       "scan": "2·8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 348,
+   "page": "337",
+   "lines": [
+    [
+     348,
+     7
+    ],
+    [
+     348,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "337",
+     "text_layer": "Females are rather larger: tail 12 5; wmg 23*5.",
+     "text": "Females are rather larger: tail 12 5; wing 23·5.",
+     "differences": [
+      {
+       "text_layer": "wmg",
+       "scan": "wing"
+      },
+      {
+       "text_layer": "23*5",
+       "scan": "23·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 348,
+   "page": "337",
+   "lines": [
+    [
+     348,
+     9
+    ],
+    [
+     348,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "337",
+     "text_layer": "A winter visitor to Northern India, ranging south as far as Khandesh, ISeom, and Baipur",
+     "text": "A winter visitor to Northern India, ranging south as far as Khandesh, Seoni, and Raipur",
+     "differences": [
+      {
+       "text_layer": "ISeom",
+       "scan": "Seoni"
+      },
+      {
+       "text_layer": "Baipur",
+       "scan": "Raipur"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: the passage now ends at “Raipur”, before the mark after that word (a comma shape standing off from it) and before the word printed with a turned letter, neither of which the picture lets one read for certain",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Raipur, also found",
+        "picture_has": "Raipur ; also found (only the lower, comma-shaped part of the mark is visible, set off from the word by a space)",
+        "class": "punctuation"
+       },
+       {
+        "words_have": "Assam and Burma",
+        "picture_has": "Assam aud Burma",
+        "class": "letter"
+       }
+      ],
+      "note": "Neither place can be read for certain. The mark after Raipur stands off from the word by a space, as the semicolons of this page do and its commas (Khandesh, Seoni) do not; only a comma shape is visible, so it looks like a semicolon whose upper point has not printed, as the dots of i have not (winter, visitor, Seoni, Raipur all show no dot). The second letter of the word between Assam and Burma is open at the top and closed at the foot, like a u (a turned or worn n).",
+      "words": "A winter visitor to Northern India, ranging south as far as Khandesh, Seoni, and Raipur, also found at the same season throughout Assam and Burma.",
+      "then": "corrected: the passage now ends at “Raipur”, before the mark after that word (a comma shape standing off from it) and before the word printed with a turned letter, neither of which the picture lets one read for certain",
+      "read_again": {
+       "same": true,
+       "note": "All of the words are in the picture (after the italic 'Distribution.'), and every letter, capital and comma that can be read agrees: 'A winter visitor to Northern India, ranging south / as far as Khandesh, Seoni, and Raipur'. Not certain: the scan has lost small marks above the letters in places - the i of 'winter', the two i's of 'visitor', the final i of 'Seoni' and the i of 'Raipur' show no dot (they look like a dotless i; read as i). Because of that loss I cannot certify that no stress mark ever stood over the a of 'Khandesh'; none is visible, it looks like a plain a. The mark after 'Raipur' looks like a comma set off by a space (probably a semicolon whose upper point is lost); it lies after the last word given and was not compared.",
+       "words": "A winter visitor to Northern India, ranging south as far as Khandesh, Seoni, and Raipur"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 348,
+   "page": "337",
+   "lines": [
+    [
+     348,
+     11
+    ],
+    [
+     348,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "337",
+     "text_layer": "Beyond Indian limits this Eagle is found in Eastern Europe, North-eastern Africa, and in parts of Central Asia, including Mongolia, Southern and Eastern Siberia, and China.",
+     "text": "Beyond Indian limits this Eagle is found in Eastern Europe, North-eastern Africa, and in parts of Central Asia, including Mongolia, Southern and Eastern Siberia, and China.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 348,
+   "page": "337",
+   "lines": [
+    [
+     348,
+     19
+    ],
+    [
+     348,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "337",
+     "text_layer": "Very similar to those of A. heliaca , except that the nest, which has not been observed within Indian limits, is generally placed on the ground.",
+     "text": "Very similar to those of A. heliaca, except that the nest, which has not been observed within Indian limits, is generally placed on the ground.",
+     "differences": [
+      {
+       "text_layer": "heliaca , except",
+       "scan": "heliaca, except"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len1",
+   "kind": "number",
+   "volume": "blanford1895",
+   "leaf": 348,
+   "page": "337",
+   "lines": [
+    [
+     348,
+     6
+    ],
+    [
+     348,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "337",
+     "text_layer": "Length of a male 30 inches",
+     "text": "Length of a male 30 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up"
+   ],
+   "label": "Length of a male",
+   "value": "30",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "76.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "history1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 348,
+   "page": "337",
+   "lines": [
+    [
+     348,
+     15
+    ],
+    [
+     348,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "337",
+     "text_layer": "For a long time the two plumages of this Eagle were supposed to be phases of A. heliaca (A. imperialis ), and were described as such by Jerdon and Hume. The recognition and separation of A. bifasdata is due to Messrs. Brooks and Anderson.",
+     "text": "For a long time the two plumages of this Eagle were supposed to be phases of A. heliaca (A. imperialis), and were described as such by Jerdon and Hume. The recognition and separation of A. bifasciata is due to Messrs. Brooks and Anderson.",
+     "differences": [
+      {
+       "text_layer": "imperialis )",
+       "scan": "imperialis)"
+      },
+      {
+       "text_layer": "bifasdata",
+       "scan": "bifasciata"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 347,
+   "page": "336",
+   "lines": [
+    [
+     347,
+     28
+    ],
+    [
+     347,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "336",
+     "text_layer": "Coloration. Adult. Almost uniform brown, \\arying from pale greyish brown to deep umber-brown; there is often a rufous-buff patch on the nape, varying much in size; quills and larger scapu¬ lars blackish brown; tail blackish brown, with traces of greyish cross-bars.",
+     "text": "Coloration. Adult. Almost uniform brown, varying from pale greyish brown to deep umber-brown; there is often a rufous-buff patch on the nape, varying much in size; quills and larger scapulars blackish brown; tail blackish brown, with traces of greyish cross-bars.",
+     "differences": [
+      {
+       "text_layer": "\\arying",
+       "scan": "varying"
+      },
+      {
+       "text_layer": "scapu¬ lars",
+       "scan": "scapulars"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n347/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ie_habits",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 346,
+   "page": "335",
+   "lines": [
+    [
+     346,
+     47
+    ],
+    [
+     346,
+     48
+    ]
+   ],
+   "heading": "ie",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "335",
+     "text_layer": "Habits , Sfc, A sluggish heavy bird, often seen sitting on trees, sometimes on the ground in open country.",
+     "text": "Habits, &c. A sluggish heavy bird, often seen sitting on trees, sometimes on the ground in open country.",
+     "differences": [
+      {
+       "text_layer": "Habits , Sfc, A",
+       "scan": "Habits, &c. A"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up"
+   ],
+   "of": "of the Imperial Eagle (A. heliaca), another bird: the book says the Steppe Eagle’s habits are very similar",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ie_food",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 346,
+   "page": "335",
+   "lines": [
+    [
+     346,
+     48
+    ],
+    [
+     346,
+     50
+    ]
+   ],
+   "heading": "ie",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "335",
+     "text_layer": "It feeds much on carrion, though it also kills small mammals, birds, and lizards for food.",
+     "text": "It feeds much on carrion, though it also kills small mammals, birds, and lizards for food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up"
+   ],
+   "of": "of the Imperial Eagle (A. heliaca), another bird: the book says the Steppe Eagle’s habits are very similar",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "size3",
+     "range1",
+     "range2",
+     "nest1",
+     "len1",
+     "history1",
+     "look1",
+     "ie_habits",
+     "ie_food"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 347,
+   "parts": [
+    "B . xlii, pt. 2, p. 345, xhii, pt. 2, p. 239 , id 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 347,
+   "parts": [
+    [
+     "Ibis, 1874, p.",
+     "Oates, B ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 347,
+   "parts": [
+    [
+     "Bes xviii, pt.",
+     "p. 8, id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 347,
+   "parts": [
+    [
+     "F. x, p. 7; Oates,",
+     "Salvadon, Ann."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 347,
+   "parts": [
+    "Gen. (2) v, p. 556, vn, p. 374."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 347,
+   "parts": [
+    [
+     "Aquila impeiialis, Jei",
+     "nee Beehstem."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 347,
+   "parts": [
+    "B M i, p. 240; Hume , S. F. iii, p. 25; Hume fy Dav. 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 348,
+   "parts": [
+    [
+     "Bill and claws",
+     "greenish {Oates)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "size3",
+  "range1",
+  "range2",
+  "nest1",
+  "len1",
+  "history1",
+  "look1",
+  "ie_habits",
+  "ie_food"
+ ]
+}

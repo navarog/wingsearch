@@ -1,0 +1,781 @@
+{
+ "bird": "Falco subbuteo",
+ "slug": "eurasian-hobby",
+ "name": "Eurasian Hobby",
+ "sources": {
+  "wikipedia": "Eurasian_hobby",
+  "wikidata": "Q25876"
+ },
+ "why": [
+  "The lead is the hunt in the air: the article has the hobby quick and skilled enough to catch swallows, even swifts, as they fly, and eating dragonflies while it soars; the 1895 book calls it very swift, and the game card’s own line says it catches insects and birds in flight. The grown bird’s colours stand in the lead as well, since the page has no picture: the packet names no figure of the book.",
+  "The article is short (33 sentences), so nearly all of it is used, and the 1895 book and Wikidata stand beside it wherever they have something of their own: the book’s measures, food, nest, eggs and range, Wikidata’s weights of a male and a female on one ruler with the article’s span. The article has no sentence on a status, a threat or numbers, so falconry stands with the status under “Conservation and people”. The map is the 1895 book’s alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Hunting on the wing",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small, slim falcon is a fast, powerful flier. Its speed and its skill at aerobatics let it catch swallows, and even swifts, in mid-air.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s4",
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "An 1895 book calls it very swift.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It takes big insects too, dragonflies for example. It passes one from its claws to its beak and eats it in the air, soaring slowly round in circles.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In flight it has the look of a sickle: its wings are long and pointed, its tail square.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown hobby is slate-grey on top and dark on the crown, and has two short moustache stripes, both black. Its throat is white and its thighs and the feathers under its tail are rufous, all without streaks; the rest of its underside is whitish, streaked with black.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A close view shows its red “trousers”. Male and female are similar.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "29–36",
+        "unit": "cm",
+        "as": "29–36 cm",
+        "on": [
+         "wp:Description/p3/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "74–84",
+        "unit": "cm",
+        "as": "74–84 cm",
+        "on": [
+         "wp:Description/p3/s1"
+        ],
+        "others": [
+         {
+          "id": "span-wd",
+          "wd": "P2050"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "175–285",
+        "unit": "g",
+        "as": "175–285 g",
+        "on": [
+         "wp:Description/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       },
+       {
+        "label": "A grown male",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ],
+      "note": "The two lower rows are Wikidata’s figures. Both lie inside the span that Wikipedia gives."
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "In an 1895 book the female has the longer wing and tail: 11 and 6, against a male’s 10·25 and 5·5. The passage names no unit.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "size-q",
+      "quote": "size1",
+      "from": "Length of female about 13",
+      "to": "wing 11"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open country is where it lives: marshes and farmland, for example, or taiga and savannah.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In lowlands where small woods stand scattered, hobbies are found far and wide.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is an 1895 book’s word."
+    },
+    {
+     "line": {
+      "id": "food-book",
+      "say": "An 1895 book says it feeds much on insects, especially dragonflies.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Besides insects it catches small birds, and small bats too, all in flight.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4",
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "2–3 eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s1"
+        ],
+        "others": [
+         {
+          "id": "clutch-wd",
+          "wd": "P7725"
+         }
+        ]
+       },
+       "also": {
+        "label": "An 1895 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "usually 3 or 4",
+         "to": "usually 3 or 4"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs, it is said",
+       "stat": {
+        "id": "incub",
+        "fig": "28",
+        "unit": "days",
+        "as": "28 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "incub-wd",
+         "wd": "P7770"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Hobbies tend to use old nests of other birds, a rook’s or a crow’s for example.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It most often picks a tree in a hedge, or one at the very edge of a small wood. From there it can spot an intruder a long way off.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Typically a pair has a single brood, with the eggs laid from June to August.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Father and mother both sit on the eggs, but she does more of it than he.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest-book",
+      "say": "An 1895 book says the nest is placed on a tree. It calls the eggs reddish, speckled darker, of the usual falcon type.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Outside the breeding season it is “crepuscular”: its hunting is done chiefly in the mornings and the evenings.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1895 book uses the same word: it calls the hobby often crepuscular in its movements.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Small groups of hobbies may travel together on migration.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Swallows at a roost, or scattering from one, are known to be harassed by it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "con-europe",
+       "sub-central-asia"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "All Europe",
+       "to": "Central Asia"
+      }
+     },
+     {
+      "area": [
+       "con-africa",
+       "IND"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range1b",
+       "from": "migrating to Africa and India in the winter",
+       "to": "migrating to Africa and India in the winter"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Northern and Central Asia",
+       "to": "Northern and Central Asia"
+      },
+      "why": "“Northern Asia” is a part of a continent told by a direction, and no area of the map’s set has that name; Central Asia, named with it, is drawn"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "probably breeds in the Himalayas",
+       "to": "a summer visitor to Gilgit"
+      },
+      "why": "a range of mountains, under a “probably”, and a place whose name no area of the map’s set has"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "the most southern reported localities",
+       "to": "and Raipur"
+      },
+      "why": "a limit: the places farthest south that it was reported from; no area of the map’s set has one of these names"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "obtained in Cachar (Inglis) and Manipur (Hume)",
+       "to": "obtained in Cachar (Inglis) and Manipur (Hume)"
+      },
+      "why": "the book reports that the bird has been obtained there, under two collectors’ names: finds, and not a statement of where it lives"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "but not in Burma nor in Ceylon",
+       "to": "but not in Burma nor in Ceylon"
+      },
+      "why": "the book says the bird had not been obtained there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe, Central Asia, Africa and India are each filled whole. India is filled though the book met the bird in its plains only occasionally, chiefly to the north. The book’s “Northern Asia” has no area of its own and is not drawn; “About this map” lists it with the other places left out.",
+    "on": [
+     "range1",
+     "range1b",
+     "habitat1",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1895. The book has no word for breeding in Europe or Central Asia, so they are marked “Lives”. Its “Northern Asia” is not drawn, and the north of Asia stays plain. North America, Australia and Brazil, which the last line below names, are not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding grounds stretch across the realm called the Palearctic.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1895 book gives its range as all Europe and Northern and Central Asia, with a move to Africa and India for the winter.",
+      "on": [
+       "range1",
+       "range1b"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "One of its two subspecies migrates a long way and winters in Africa. The other is mainly resident: it does not migrate.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1895 book on the birds of British India says it is commonly found in the Himalayas and probably breeds there; in the plains of India it had only been met with occasionally.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A hobby rarely strays to North America: there are records from Alaska, Washington and Massachusetts, and from British Columbia and Newfoundland in Canada. It has been sighted in Brazil and Australia too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and people",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "People used the hobby in falconry. It was trained to hunt birds such as hoopoes, drongos, larks and quails.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1895 book calls it a former favourite of falconers for hawking small birds such as quails and larks and, in India, hoopoes and king-crows.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People think of it as a bird both bold and courageous.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A games company took the second half of this bird’s scientific name, Subbuteo, for its trademark. Its creator, an ornithologist, had been refused permission to register the name “Hobby”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s3",
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "There is an alarm call named for this bird: the characteristic “hobby” call of house martins or barn swallows.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A hobby gliding with its wings folded often looks like a swift, one of the very birds it can catch.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3",
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People also call it just the hobby. That word goes back to Old French: hobet or hobé.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Falco, the first half of its scientific name, goes back to a Late Latin word for a sickle, falx. It points to the outline of the bird’s wing.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Subbuteo is Latin too: buteo is a buzzard, and sub means “under”, “below” or “less than”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus, a naturalist from Sweden, first described it formally in 1758. The name he used, Falco subbuteo, is still its scientific name.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1895 book on the birds of British India calls it simply “The Hobby”; there it is bird number 1260.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Young birds are generally much browner, scaled above, with streaked buff thighs and under-tail feathers.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the lead has its four tiles, and the grown bird’s colours fill the one on its look"
+  },
+  {
+   "say": "In its first summer the hobby wears a plumage of its own.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the sentence says that there is one, not what it looks like"
+  },
+  {
+   "say": "It belongs with a group of falcons much like it, often counted as a subgenus.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "needs “subgenus” explained; not for a child of ten"
+  },
+  {
+   "say": "An 1895 book: the eggs measure about 1·7 by 1·3.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the passage names no unit, and Nesting has its four tiles"
+  },
+  {
+   "say": "An 1895 book: no nest had been taken in India.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a note on India in 1895; the book’s tree and eggs are shown"
+  },
+  {
+   "say": "An 1895 book describes the grown bird feather by feather: dark slaty grey above, a blackish cheek-stripe, buff or white below with a blackish-brown streak down each breast feather, pale rufous to rich ferruginous on the thighs and under the tail.",
+   "on": [
+    "look1"
+   ],
+   "why": "it agrees with the article’s colours, which stand in the lead, and it is written in a collector’s terms"
+  },
+  {
+   "say": "An 1895 book also measures the tarsus, the middle toe and the bill.",
+   "on": [
+    "size1"
+   ],
+   "why": "no unit is named, and the words are not a child’s; the wing and tail of the two sexes are shown"
+  },
+  {
+   "say": "Wikidata has a mass of 24 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the item does not say what a birth weight is for a bird (a chick just hatched, or the egg); the ruler keeps to grown birds"
+  },
+  {
+   "say": "An 1895 book calls it a summer visitor to Gilgit.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a place that no area of the map has and that a child would not know; it is listed in “About this map”"
+  },
+  {
+   "say": "An 1895 book: the places farthest south in India that it was reported from are Jálna, Belgaum and Raipur.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "three place names of 1895 without a map to show them; listed in “About this map”"
+  },
+  {
+   "say": "Its two subspecies are written F. s. subbuteo and F. s. streichi.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "two shortened scientific names say little to a child; the line tells what each does"
+  },
+  {
+   "say": "The article calls this bird of prey elegant.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "a judgement, not a fact a child would repeat"
+  },
+  {
+   "say": "Linnaeus described it in his Systema Naturae, in that work’s tenth edition.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "the line on Linnaeus gives the year and the name; the book’s title adds little for a child"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Eurasian hobby”, the revision of 18 November 2026: no sentence speaks of either. Wikidata, item Q25876, as it stood on 13 November 2026: the status alone. Blanford, 1895, vol. 3, pp. 422–423: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture file was opened.",
+  "The lead: the article opens with a small, slim falcon; what it is known for is taken from its account of the hunt (swallows and swifts caught as they fly, dragonflies eaten while soaring), which the 1895 book’s “very swift” and the game card’s own line support.",
+  "The length, the wingspan and the weight are Wikipedia’s spans. Wikidata’s wingspan of 0.74 m is the lower end of Wikipedia’s span and stands behind the “i”; the card prints 75 cm.",
+  "The weights: Wikidata gives 181.5 g for a grown male and 240.5 g for a grown female (one source for both); both lie inside Wikipedia’s span and are drawn under it on one ruler. The article says only that the sexes are similar, in its description of the plumage; the 1895 book’s measures and Wikidata’s weights make the female the larger.",
+  "The 1895 book’s measures name no unit in the passage (by the look of it inches: its female of about 13 would be about 33 cm, inside Wikipedia’s span). The page converts nothing: it says in a line that the female has the longer wing and tail, quotes the first of the measures in the book’s own words, and says that the passage names no unit.",
+  "The clutch: Wikipedia has 2–3 eggs, in a sentence whose “typically” stands far before the figure, with the single brood; the figure is shown without a hedge, as the generator allows, and the line on the brood keeps the word. The 1895 book has usually 3 or 4 (shown under the figure); Wikidata’s “litter size” is 3, a whole number, from a paper on clutch sizes (behind the “i”).",
+  "Days on the eggs: the article reports 28 days as something that is said; the name over the figure keeps that. Wikidata has 29 days (its source: the British Trust for Ornithology), shown under it.",
+  "Crepuscular: the article’s sentence itself explains the word by the mornings and evenings; the 1895 book uses the same word without explaining it. The page gives the word in quotation marks with the article’s explanation.",
+  "Falconry: the article lists drongos among the birds it was trained to take, the 1895 book king-crows “in India”. By the look of it these are the same birds under an older name, but no source in hand says so; each line keeps its source’s word.",
+  "The Palearctic: the article says only that the bird breeds across that realm and does not say what it is; the page does not explain the word and sets the 1895 book’s range right under it.",
+  "The two subspecies: the sentence that counts them ends in a colon, and the list after it is not among the article’s sentences; what each does is taken from the two sentences on migration.",
+  "The games company: the sentence begins with “It”; the page reads that as the species name subbuteo, which the sentence before the last explains, and not as the English name. The page does not say what games the company makes: the sentence does not.",
+  "The map, Europe and Central Asia: filled as “Lives” for the book’s “All Europe and Northern and Central Asia”. The book has no word there for breeding; the article has the bird breeding across the whole Palearctic. Europe is the set’s continent whole (Iceland and the other northern islands with it); Central Asia is the set’s subregion of five countries, which may not be what the name meant in 1895.",
+  "The map, Northern Asia: no area of the set has that name, so the north of Asia (Siberia) stays plain, though the book and the article both have the bird there. The set’s “Russia (in Asia)” is the land, but its name is not the book’s, and the rule of names fills by names. The line under the map and the line under the legend both say so. A reader may rule that it should be filled.",
+  "The map, Africa and India: filled as “Winters” for the book’s words on migration. Africa is the set’s continent whole, islands included. India is filled whole, though the same book has the bird commonly in the Himalayas, where it probably breeds, a summer visitor to Gilgit and only occasional in the plains; the line under the legend says the last.",
+  "The map, Manipur: the set has the state, and the book says the bird was obtained there by one collector. It is not filled: a single find in a land the book otherwise fills only as a winter land. Cachar, named with it, is no area of the set.",
+  "The map, places from sentences: none. The article’s Africa is the book’s already (the generator refuses a fill the book’s map shows with the same kind); North America with its states and provinces is named for a rare vagrant, Australia and Brazil for sightings.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence that speaks of a status, so status_read is empty.",
+  "Conservation: beside the status the article has nothing on threats or numbers (a note in the sources says so). Falconry and how people see the bird stand there, under the title “Conservation and people”.",
+  "Food pictures: one pair, the beetle under the 1895 book’s “insects”, read before as a stand-in. The build has no picture of a dragonfly, a swallow or a bat; they are told in lines. A request for a dragonfly is written.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and the mass of 24 g marked as a birth weight."
+ ]
+}

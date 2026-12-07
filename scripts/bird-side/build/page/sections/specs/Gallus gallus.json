@@ -260,7 +260,7 @@
     {
      "tiles": [
       {
-       "icon": "delapouite/plant-seed",
+       "icon": "delapouite/grain",
        "word": {
         "id": "eat1",
         "wpw": "wp:Diet/p1/s2",
@@ -276,7 +276,7 @@
        }
       }
      ],
-     "tiles_note": "A sprouting seed stands for “seeds”, cherries for “fruits”."
+     "tiles_note": "Cherries stand for “fruits”."
     },
     {
      "line": {
@@ -508,6 +508,7 @@
       "BGD"
      ],
      "kind": "lives",
+     "rule": "named",
      "word": {
       "id": "mapw1",
       "wpw": "wp:Range/p1/s1",
@@ -523,6 +524,7 @@
       "VNM"
      ],
      "kind": "lives",
+     "rule": "named",
      "word": {
       "id": "mapw2",
       "wpw": "wp:Range/p1/s1",

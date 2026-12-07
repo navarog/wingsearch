@@ -1,0 +1,887 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Falco subbuteo",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small, slim falcon is a fast, powerful flier. Its speed and its skill at aerobatics let it catch swallows, and even swifts, in mid-air.",
+   "key_sha256": "a05a74d12bd515d7186ba34d5895c4df9fd638938e3146e6f6badfcd5ed1b165",
+   "note": "The grounds say 'small, slim falcon', 'fast and powerful […]'. 'In mid-air' is a plain rendering of 'on the wing'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book calls it very swift.",
+   "key_sha256": "fe68f1402e5c5e8c106e620d645bd335816a688cb281dce1cbfda95ea126deef",
+   "note": "Blanford, The Fauna of British India: Birds, vol. III, 1895, p. 423, says 'it is very swift'. The source kind and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes big insects too, dragonflies for example. It passes one from its claws to its beak and eats it in the air, soaring slowly round in circles.",
+   "key_sha256": "0685a6707dfdc1296449f6b45199d24c7f864b76efa756e08fcd6f53e7404caf",
+   "note": "The grounds say 'will take large […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight it has the look of a sickle: its wings are long and pointed, its tail square.",
+   "key_sha256": "1bcad13925780c0ecd0372d84d5ba789f74a89c17a45a21966facb62cba1f358",
+   "note": "The grounds say 'appearing sickle-like […]'. Leaving out the swift comparison is only an omission.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown hobby is slate-grey on top and dark on the crown, and has two short moustache stripes, both black. Its throat is white and its thighs and the feathers under its tail are rufous, all without streaks; the rest of its underside is whitish, streaked with black.",
+   "key_sha256": "6033a893ce2b7f1ffd8c021ab7d122aa897e87d61b0021276bfb01d82f7bd937",
+   "note": "The grounds say 'slate-grey above […]'. The line matches all of these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A close view shows its red “trousers”. Male and female are similar.",
+   "key_sha256": "6dcad03f93b4fd128814d0f8daebbcdbb337deac630707206162c79465e2a539",
+   "note": "The grounds say 'Close views enable […]' and 'Sexes are similar.' Leaving out the vent is only an omission.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 29–36 cm",
+   "key_sha256": "61c098ebed85ab2908b9c98d2dcc8fcdd0bd251483edb68530db8276afdfef85",
+   "note": "The sentence gives '29–36 cm […] no hedge.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 74–84 cm",
+   "key_sha256": "88913cb42cda51503592916fd60847af9f79a5fd4397618d9e3ed514dcb8f5b5",
+   "note": "The sentence gives 'a wingspan of […]', and the line names it as the wingspan.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 175–285 g",
+   "key_sha256": "2f91b8c3c2b36792f3358f3419f44ffa3c0b058efc0b782bd3cf3c725bd4204f",
+   "note": "The sentence gives 'a weight of […]'.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an 1895 book the female has the longer wing and tail: 11 and 6, against a male’s 10·25 and 5·5. The passage names no unit.",
+   "key_sha256": "ac289ca1bee70e1147907ac01803f6e379446076e852d226f4bf11858e0a76b5",
+   "note": "Blanford (1895) gives 'tail 6; wing 11' for the female and 'wing of male 10·25, tail 5·5', so the female's are the longer. The passage states no unit, as the line says.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open country is where it lives: marshes and farmland, for example, or taiga and savannah.",
+   "key_sha256": "554d9faf8db242aa0d47815eea987ddd0e2a5ece621b6e95f3c295f813a9b57e",
+   "note": "The grounds say 'a bird of […]'. The line keeps these as examples.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In lowlands where small woods stand scattered, hobbies are found far and wide.",
+   "key_sha256": "356fe7c033f10e578c927e10f3b220d144ff765ebe97cf75cdc4c722cf9e995a",
+   "note": "'Widespread in lowlands […]' is carried by 'found far and wide'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "food-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says it feeds much on insects, especially dragonflies.",
+   "key_sha256": "8e62c946b400de18f054b240f067ca1ce8b83e3f446c00558b8013dde721a1bc",
+   "note": "Blanford's Fauna of British India, 1895, says 'feeds much on insects, especially dragonflies'. The source kind and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides insects it catches small birds, and small bats too, all in flight.",
+   "key_sha256": "72c6b6d39e39f375e5a9f1516f44e07df14e3d681c1bac025edbc27a40729a26",
+   "note": "The grounds say 'will take large insects' and 'also captures small […]'. Here 'all in flight' refers to the birds and bats.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "a10f71e14fa8e2210edeb18d2e41df2c4112b2eb54f168d4c84b46617f193b52",
+   "note": "The sentence gives 'laying 2–3 eggs', so the number, span and unit match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, it is said: 28 days",
+   "key_sha256": "e3821e3f9a2d7620f041a419e1d80426ac2add4406199c5327f93db700fbb3ad",
+   "note": "'Incubation is said […]' supports the figure, and the line keeps the hedge 'it is said'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hobbies tend to use old nests of other birds, a rook’s or a crow’s for example.",
+   "key_sha256": "c9d2ff6c6fb6d3411251b4aa794acb22fac8718682e09f2e31a7934fe0db01cc",
+   "note": "'Tend to nest […]' keeps both the hedge and the examples.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It most often picks a tree in a hedge, or one at the very edge of a small wood. From there it can spot an intruder a long way off.",
+   "key_sha256": "33948384bb277e0a44df2640ac761661395896b0c1694f2f65af45cab07af284",
+   "note": "'Most often one […]' supports the line. A spinney is a small wood.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically a pair has a single brood, with the eggs laid from June to August.",
+   "key_sha256": "9db919f48db9336ab484c4122e92179e74f2f653508c126510e646c1a3b1e444",
+   "note": "The grounds say 'typically having a […]'. The line keeps 'typically'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Father and mother both sit on the eggs, but she does more of it than he.",
+   "key_sha256": "54c336901ad11aa7958c84ea7e14374db132c9bf9d8b9f3a67499fa988c6141a",
+   "note": "The grounds say 'both parents share […]'. The 'is said' hedge governs only the 28-day clause.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "nest-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says the nest is placed on a tree. It calls the eggs reddish, speckled darker, of the usual falcon type.",
+   "key_sha256": "e967add867e88ec457a9eb6340ea3c6d1704ce6c0045fdac1e44159ddb63a727",
+   "note": "Blanford 1895, p. 423: \"it is placed on a tree, and the eggs are of the usual Falcon type, reddish, speckled darker\". Leaving out that the nest had not been taken in India is allowed.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season it is “crepuscular”: its hunting is done chiefly in the mornings and the evenings.",
+   "key_sha256": "47c5e6a9d63e8f1f7cd75afcbe72667bee8f3bf7ad997ec52f1fc3eedf0c8967",
+   "note": "\"When not breeding […]\". \"Chiefly\" keeps the hedge \"principally\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book uses the same word: it calls the hobby often crepuscular in its movements.",
+   "key_sha256": "b4ef8de328fcd6f207c0db1ee7512cf3a2f4d64a750704924278f44a124ea016",
+   "note": "Blanford 1895: \"is often crepuscular in its movements\". The line keeps \"often\" and the source and year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small groups of hobbies may travel together on migration.",
+   "key_sha256": "18853790a77b7a6fc3d0eb495983037f50ba3efa3de4c6359517bc3c32dabdef",
+   "note": "\"While on migration […].\" The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s9"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Swallows at a roost, or scattering from one, are known to be harassed by it.",
+   "key_sha256": "b8c043f4a5b7aba30f67f9aa176a52412de69f69f757e313aee749e57e213713",
+   "note": "\"It is known […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe, Central Asia, Africa and India are each filled whole. India is filled though the book met the bird in its plains only occasionally, chiefly to the north. The book’s “Northern Asia” has no area of its own and is not drawn; “About this map” lists it with the other places left out.",
+   "key_sha256": "3798c65c7995752008fea1d7a4f43a35a5afd9b6ef8d8acafcdd219f9a699eb2",
+   "note": "The legend fills Europe and Central Asia under Lives and Africa and India under Winters, from \"All Europe and Northern and Central Asia\" and \"migrating to Africa and India in the winter\". The list of places not drawn includes \"Northern and Central Asia\", and the plains of India are \"only been met with occasionally, chiefly to the northward\". The book's \"met with\" means the bird was reported there; the book does not say Blanford met it himself.",
+   "rests_on": [
+    "range1",
+    "range1b",
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding grounds stretch across the realm called the Palearctic.",
+   "key_sha256": "3b323a77fd1c887f9079fec77c780c9cda7c4942f16f542f10e6451efaa45148",
+   "note": "\"This species breeds […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book gives its range as all Europe and Northern and Central Asia, with a move to Africa and India for the winter.",
+   "key_sha256": "b6368e52ba613a71ae06d0b44d35674082574c829cb6c8b8b1d4524af9ecab22",
+   "note": "Blanford 1895, pp. 422–423: \"All Europe and Northern and Central Asia, migrating to Africa and India in the winter.\"",
+   "rests_on": [
+    "range1",
+    "range1b"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its two subspecies migrates a long way and winters in Africa. The other is mainly resident: it does not migrate.",
+   "key_sha256": "953071fab0e99accb8a36c6e92a70121f05ee9ca45a281d0d1b984147e64c96f",
+   "note": "\"Two subspecies are recognized\"; F. s. subbuteo […]\". The line keeps \"mainly\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book on the birds of British India says it is commonly found in the Himalayas and probably breeds there; in the plains of India it had only been met with occasionally.",
+   "key_sha256": "1078b04ad084db834eb8ba351350ee0bade9dd1f8750cfde3d2fd46bc599cf77",
+   "note": "Blanford, Fauna of British India: Birds, 1895: \"probably breeds in the Himalayas, where it is commonly found ... in the plains of India it has only been met with occasionally\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hobby rarely strays to North America: there are records from Alaska, Washington and Massachusetts, and from British Columbia and Newfoundland in Canada. It has been sighted in Brazil and Australia too.",
+   "key_sha256": "b0d18730b54e7a1b89528719dfc803fe2308b04816bb963a1290eb7761d1b4ac",
+   "note": "The grounds say \"a rare vagrant […] records from Massachusetts, Washington, Alaska, Newfoundland and British Columbia, and \"also been sighted […]\". The line matches these.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People used the hobby in falconry. It was trained to hunt birds such as hoopoes, drongos, larks and quails.",
+   "key_sha256": "7cac3c1eaa8ceedfe34bcd7241e5d46848c68d64e567577e6808900b55e07a70",
+   "note": "The grounds say it \"was used in […].\" The line's \"such as\" keeps the open list.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book calls it a former favourite of falconers for hawking small birds such as quails and larks and, in India, hoopoes and king-crows.",
+   "key_sha256": "3977b1f45da9834db39c74fef5f3cbb747ffc14543926f5e87c2256819c8eb69",
+   "note": "Blanford's Fauna of British India, 1895, says it \"was formerly a favourite with Falconers for hawking small birds, such as quails, larks, &c., and, in India, hoopoes and king-crows.\" The kind of source, the year and the wording all match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People think of it as a bird both bold and courageous.",
+   "key_sha256": "cf9d62a3a36b8ea852e7f0ddf91a356da5304149495e551551b26f623ab11473",
+   "note": "The grounds say it \"is perceived as […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A games company took the second half of this bird’s scientific name, Subbuteo, for its trademark. Its creator, an ornithologist, had been refused permission to register the name “Hobby”.",
+   "key_sha256": "d8526b9aa329a598dc14985e0413e2964f1f9c3f2e2da84a6197aef30241c2d1",
+   "note": "The grounds give the binomial Falco subbuteo, and say \"It became the […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There is an alarm call named for this bird: the characteristic “hobby” call of house martins or barn swallows.",
+   "key_sha256": "b2123743a239b85801db48830d4ffb4c5d473ded01a03521c4becd0acaf6cd52",
+   "note": "The grounds say \"barn swallows or […]\". The call's name is the bird's name, so the line adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hobby gliding with its wings folded often looks like a swift, one of the very birds it can catch.",
+   "key_sha256": "964d1c34470862f3402d8833eb8a6f4c0c2fdfbdd5164d437b3057fb10eaab28",
+   "note": "The grounds say it is \"often resembling a […]\" and that it can \"take swallows and […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it just the hobby. That word goes back to Old French: hobet or hobé.",
+   "key_sha256": "4a9fec41ae7c0fbede5837edf2f2eb2e144d20e1f09876d45be28d797d726491",
+   "note": "The grounds say \"or just hobby\" and that the English name \"comes […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Falco, the first half of its scientific name, goes back to a Late Latin word for a sickle, falx. It points to the outline of the bird’s wing.",
+   "key_sha256": "ae1a00ee067f399ac4dec08e4faffe52cf6a7d1f388db248d213280cd0010edc",
+   "note": "The grounds say the genus name […]\", and that Falco is the first part of the binomial.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subbuteo is Latin too: buteo is a buzzard, and sub means “under”, “below” or “less than”.",
+   "key_sha256": "6e6fdb9d4350875ef786fb5f4e1ab507ba9409fb4b4c5d1d6d8713f6195d8468",
+   "note": "The grounds say subbuteo \"is from […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, first described it formally in 1758. The name he used, Falco subbuteo, is still its scientific name.",
+   "key_sha256": "4d56f1860aa83a4d5b78c65b5bf019db2acad71ebb71c7b9d029449841b9c99a",
+   "note": "The grounds say \"by the Swedish […]\" and \"under the present […]\"; the line says just that.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book on the birds of British India calls it simply “The Hobby”; there it is bird number 1260.",
+   "key_sha256": "5edad1cbce55f077a40543a167d6dfc916bbc834dee92c8ac1a022fc8652dab0",
+   "note": "The grounds read \"1260. Falco subbuteo. The Hobby.\" from Blanford, The Fauna of British India: Birds, 1895. The kind of source, the year, the name and the number all match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Eurasian hobby”, the revision of 18 November 2026: no sentence speaks of either. Wikidata, item Q25876, as it stood on 13 November 2026: the status alone. Blanford, 1895, vol. 3, pp. 422–423: nothing on either.",
+   "key_sha256": "7efc26b9564405a9178ad6a90637eb8facc996e39350ea3d086aa935dcdd7509",
+   "note": "No sentence of the article speaks of a threat or of numbers rising or falling. The box gives only \"Least Concern (IUCN 3.1)\", a status and not a threat or trend. Wikidata has P141 and no trend, and the Blanford passages say nothing on either."
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two lower rows are Wikidata’s figures. Both lie inside the span that Wikipedia gives.",
+   "key_sha256": "90f6d2bc9cf133a4b13e0be70f352eb38376d32660080a511f9a4cfc7ca90ef0",
+   "note": "Wikidata's 181.5 g (male) and 240.5 g (female) both lie inside Wikipedia's \"175–285 g\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is an 1895 book’s word.",
+   "key_sha256": "9b77c99351e18cd88bd50a1e0d26166fec79ed57629376e49b586d94fc03c5cc",
+   "note": "Blanford 1895 says \"feeds much on insects\", so \"insects\" is the book's word. The grounds mark the beetle picture as a \"stand-in\" for it.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Northern and Central Asia”, and the map does not draw it: “Northern Asia” is a part of a continent told by a direction, and no area of the map’s set has that name; Central Asia, named with it, is drawn.",
+   "key_sha256": "d424cdd2bed75762677679ca2a1d977789060398064891d5fc7d14168d54ea97",
+   "note": "The book says \"All Europe and Northern and Central Asia\", and \"Northern Asia\" is a part of a continent told by a direction. The grounds do not give the map's set of areas, so that Central Asia is drawn is taken from the page as stated.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “probably breeds in the Himalayas, where it is commonly found, and it is a summer visitor to Gilgit”, and the map does not draw it: a range of mountains, under a “probably”, and a place whose name no area of the map’s set has.",
+   "key_sha256": "8bffb9fb1531ff34dfcaa25f9d023aa7dc597ffb6bde0d6ceade93e1d86470bb",
+   "note": "\"probably breeds in the Himalayas\" carries both a hedge and a range of mountains. Gilgit is a single place; the map's set is not among the grounds.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the most southern reported localities being Jálna (Jerdon), Belgaum (Butler), and Raipur”, and the map does not draw it: a limit: the places farthest south that it was reported from; no area of the map’s set has one of these names.",
+   "key_sha256": "41d46f3c7fcf29a5225f922e4c926a550fd3f96736720cdd281a885548b3f18c",
+   "note": "\"the most southern reported localities being Jálna..., Belgaum..., and Raipur\" names the farthest places it was reported from, which is a limit.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “obtained in Cachar (Inglis) and Manipur (Hume)”, and the map does not draw it: the book reports that the bird has been obtained there, under two collectors’ names: finds, and not a statement of where it lives.",
+   "key_sha256": "e1dc8096562dc8d8ac623015b66194aa1f6425fecb9b5b8855b20b3ca3d4de45",
+   "note": "\"It has been obtained in Cachar (Inglis) and Manipur (Hume)\" reports finds under the collectors' names, not a statement of where the bird lives.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “but not in Burma nor in Ceylon”, and the map does not draw it: the book says the bird had not been obtained there.",
+   "key_sha256": "c77eed465281e3f1a1bb1acbceeab1be20b432f1bd588b06ebe2b1cb3bea56c6",
+   "note": "\"but not in Burma nor in Ceylon\" follows \"has been obtained\", so it says the bird had not been obtained there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1895. The book has no word for breeding in Europe or Central Asia, so they are marked “Lives”. Its “Northern Asia” is not drawn, and the north of Asia stays plain. North America, Australia and Brazil, which the last line below names, are not filled.",
+   "key_sha256": "a2ebc4a018352fecc3c129d0a2b5985f4f2ad956541068552df67c838771a9b2",
+   "note": "The map lists Lives: Europe, Central Asia and Winters: Africa, India, so North America, Australia and Brazil are unfilled. The book's \"All Europe and Northern and Central Asia\" has no breeding word, and Northern Asia is listed as named but not drawn.",
+   "rests_on": [
+    "range1",
+    "range1b",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "range1b",
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “All Europe and Northern and Central Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fe19751b4179c1b3feaaebcd1c3b0390eac70510813ec584d19bb6b1f6348bd7",
+   "note": "The book's \"All Europe\" names the area and says the bird is found there, which matches Lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” (a subregion of the map’s set; it holds: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan) is filled whole and listed under “Lives”, for these words of the book: “All Europe and Northern and Central Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9e864a27a888f9d31871e3155c58b61949e85a058546e27b6f5019699df19e32",
+   "note": "The book's \"Northern and Central Asia\" names Central Asia as a place the bird is found, so Lives fits. The book's 1895 Central Asia may differ in its bounds, but it covers the five lands given.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Winters”, for these words of the book: “migrating to Africa and India in the winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "984653fc686bb09caeee276db661a29025ce1efd60efaecf5be422ee6beba12e",
+   "note": "\"migrating to Africa ... in the winter\" names Africa as a place it spends the winter. The book likely means only part of Africa, which the rule allows.",
+   "rests_on": [
+    "range1b"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “migrating to Africa and India in the winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7f6f2574586c2569171440a06bae003b23c3fc56b8273260b279f3956aa09ede",
+   "note": "\"migrating to ... India in the winter\" names India as a winter place. The book's 1895 India is British India, which holds the map's India.",
+   "rests_on": [
+    "range1b"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting on the wing",
+   "key_sha256": "4fde4e5125f2824dd79187d64196e864e60bbfbe9e21bbdf940d969404002fc7",
+   "note": "The part under this title says it takes \"swallows and even […] eats insects \"while soaring\", so the title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s6",
+    "food1",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "2d28d37e9738ca7489da176077c6836a2b0c8d7c99ad041a4225ed077fef89b0",
+   "note": "\"29–36 cm […]\" is a length.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c23f62b605275021fa449e96b95200adfddd1c09becc9ba53680ecaa63628a92",
+   "note": "\"a wingspan of […]\" is the span of the spread wings.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "bb63369d9d50aeb642b58a72cb663f72f4624589934c81627d6b0901faabac90",
+   "note": "\"a weight of […]\" is a weight.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male",
+   "key_sha256": "5bda16d78525b0ea10d33eba6c12b30a539effea1e5efb33272ede6d3b81314c",
+   "note": "Wikidata marks the 181.5 gram mass as \"male organism\" with the role \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female",
+   "key_sha256": "6843e3f0d57ec55f6ca470f031567a81aba49f7c70910aa29715a67603558c45",
+   "note": "Wikidata gives mass 240.5 gram with the qualifiers 'sex or gender: female organism' and 'role: adult weight', which carries 'A grown female'.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says:",
+   "key_sha256": "cf74c8a8eabe339164bbb2c88435d78e2a5708c5f24a13e02a1a6d2360271ead",
+   "note": "The quotation 'usually 3 or 4 in number' comes from Blanford, The Fauna of British India: Birds, vol. III, 1895, so it is an 1895 book.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "a659e437df3cfbee8f2ada5d9e982e6549f55bb47dbffc0ed767cfe42d27549b",
+   "note": "Wikidata's item says 'egg incubation period: 29 day', which matches the 29 days the label stands over.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Falco subbuteo",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and people",
+   "key_sha256": "8609a25d550e61fd7537fb7bb69a7d6c134825a7e42f93783b0bcb28a48933ff",
+   "note": "The part holds the IUCN 'least concern' status and lines on falconry and how people perceive the bird ('bold and courageous'), so 'Conservation and people' is fair to what stands under it.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Behaviour_and_ecology/p3/s1",
+    "food1",
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  }
+ ]
+}

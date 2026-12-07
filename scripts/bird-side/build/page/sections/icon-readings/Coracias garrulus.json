@@ -1,0 +1,14 @@
+{
+ "bird": "Coracias garrulus",
+ "readings": [
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog (or toad) sitting, seen from the front: two bulging eyes on top of the head, wide mouth line, folded hind legs at the sides, front feet with toes (could also be: a toad; a frog is likelier)",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting frog seen from the front, exactly the animal the word names.",
+   "round": "701"
+  }
+ ]
+}

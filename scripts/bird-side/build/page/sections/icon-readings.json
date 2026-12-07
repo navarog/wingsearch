@@ -342,6 +342,105 @@
    "verdict": "stand-in",
    "note": "Same picture: cherries are one fruit standing for all fruits, so a reader would take it for 'cherries'.",
    "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/berry-bush",
+   "word": "berries",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a fruit tree seen from the side: a broad leafy crown full of apples (round fruits with short stalks), two bits of trunk at the bottom (could also be: a bush hung with fruit; less likely a cloud or a head of broccoli with apples laid on it)",
+   "verdict": "stand-in",
+   "note": "It shows a whole tree hung with apples, which says fruit but not berries: the kind of food is not mistaken, yet at a glance it is a tree and the fruits are plainly apples.",
+   "round": "icons-601"
+  },
+  {
+   "icon": "delapouite/grain",
+   "word": "seeds",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a filled, tied sack seen from the side with an ear of grain drawn on it, and beside it a heap of loose grains or seeds, a few lying on the ground (could also be: a bag of flour or of animal feed with a pile of it poured out)",
+   "verdict": "fits",
+   "note": "The heap of loose kernels beside the sack shows seeds directly and the ear drawn on the sack marks them as cereal grain, a plain example of seeds, though the sack is the largest shape.",
+   "round": "icons-601"
+  },
+  {
+   "icon": "delapouite/grain",
+   "word": "grains",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a filled, tied sack seen from the side with an ear of grain drawn on it, and beside it a heap of loose grains or seeds, a few lying on the ground (could also be: a bag of flour or of animal feed with a pile of it poured out)",
+   "verdict": "fits",
+   "note": "A sack marked with an ear of grain and a heap of loose grains poured out beside it is a plain picture of grains.",
+   "round": "icons-601"
+  },
+  {
+   "icon": "lorc/acorn",
+   "word": "seeds",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "one acorn seen from the side, lying aslant: smooth nut with a point, a hatched cup on top and a short curved stalk (could also be: a hazelnut in its husk (less likely))",
+   "verdict": "stand-in",
+   "note": "It is clearly one acorn, which a visitor files under nuts rather than seeds: the same sort of plant food, but not what the word seeds calls to mind.",
+   "round": "icons-601"
+  },
+  {
+   "icon": "lorc/wheat",
+   "word": "seeds",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three standing stalks of a cereal seen from the side, each ending in an ear made of paired pointed grains (could also be: leafy sprigs or young plants with paired leaves (less likely))",
+   "verdict": "fits",
+   "note": "Ears of a cereal on their stalks are a plain example of seeds (seeds still on the plant), though the picture says wheat more exactly than seeds in general.",
+   "round": "icons-601"
+  },
+  {
+   "icon": "lorc/wheat",
+   "word": "grain",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three standing stalks of a cereal seen from the side, each ending in an ear made of paired pointed grains (could also be: leafy sprigs or young plants with paired leaves (less likely))",
+   "verdict": "fits",
+   "note": "Three stalks ending in ears of paired kernels are the usual picture of grain.",
+   "round": "icons-601"
+  },
+  {
+   "icon": "lorc/blackcurrant",
+   "word": "berries",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a branching twig seen from the side with six round berries hanging on thin stalks, each berry with a small white dot (a highlight or the eye of the berry) (could also be: olives or small cherries on a twig; less likely buds or beads)",
+   "verdict": "fits",
+   "note": "A twig with round berries hanging on thin stalks shows berries, even if they could at a pinch be taken for olives.",
+   "round": "icons-601"
+  },
+  {
+   "icon": "lorc/pollen-dust",
+   "word": "seeds",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a plant stalk bent over like a crook with a nodding bell-shaped flower or seed head hanging down, a shower of small dots falling out of it (seeds, likelier than pollen), and a curled leaf or tendril at the left (could also be: a wilting flower shedding pollen or drops; at small size a hanging lamp or a shower head with drops)",
+   "verdict": "stand-in",
+   "note": "At a glance it is a drooping flower and the seeds are only small falling dots that could as well be pollen or drops, so it points to plant food but shows seeds only once the word is read; it is the weakest of the set and close to not fitting at small size.",
+   "round": "icons-601"
+  },
+  {
+   "icon": "delapouite/raspberry",
+   "word": "berries",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "one knobbly fruit made of many small round beads, seen from the side, with a leafy cap and a short stalk at the top: a raspberry or blackberry (could also be: a bunch of grapes or a mulberry; less likely a hop cone or a small pine cone)",
+   "verdict": "fits",
+   "note": "A single raspberry or blackberry with its leafy cap is a plain example of berries in everyday speech.",
+   "round": "icons-601"
+  },
+  {
+   "icon": "lorc/elderberry",
+   "word": "berries",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a bare branching twig seen from the side with about eight solid round berries, each at the end of a thin stalk, no leaves (could also be: small cherries or currants on a twig; less likely buds, or a branching diagram with dots)",
+   "verdict": "fits",
+   "note": "A bare twig with solid round berries at the ends of thin stalks shows berries.",
+   "round": "icons-601"
+  },
+  {
+   "icon": "delapouite/cherry",
+   "word": "berries",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three cherries seen from the side, heart-shaped at the top, hanging on long stalks that meet at one point, with a single leaf there (could also be: other small stalked fruits such as crab apples (unlikely))",
+   "verdict": "stand-in",
+   "note": "They are unmistakably cherries on long stalks with a leaf, a small fruit of the same sort as berries but not what a visitor would call berries.",
+   "round": "icons-601"
   }
  ]
 }

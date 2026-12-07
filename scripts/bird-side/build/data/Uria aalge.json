@@ -1,0 +1,1020 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Uria aalge",
+ "common": "Common Murre",
+ "card": {
+  "id": 502,
+  "common": "Common Murre",
+  "set": "promoEurope",
+  "points": 3.0,
+  "wingspan_cm": 67,
+  "egg_limit": 1.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe"
+  ],
+  "fact_line": "Common murres nest in dense colonies of up to 40 birds per square meter.",
+  "power": "For each other bird in this row and column, tuck 1 [card] from the deck behind this bird.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     12
+    ],
+    [
+     562,
+     15
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "U. troi'le. (Nom. propr. of uHcertain reference. \"Possibly a compliment to Troil, the Icelander.\" Newton. Figs. 742, 743, 746.) Common or Foolish Guillemot, Guillem or GwiLYM. Common Murre. Tinker or Tinkershire. Kiddaw or Skiddaw. Marrock. WiLLOCK. ScuTTOCK. ScouT. Strany. Lavy, Frowl.",
+     "text": "U. troi'le. (Nom. propr. of uncertain reference. “Possibly a compliment to Troil, the Icelander.” Newton. Figs. 742, 743, 746.) Common or Foolish Guillemot, Guillem or Gwilym. Common Murre. Tinker or Tinkershire. Kiddaw or Skiddaw. Marrock. Willock. Scuttock. Scout. Strany. Lavy. Frowl.",
+     "differences": [
+      {
+       "text_layer": "uHcertain",
+       "scan": "uncertain"
+      },
+      {
+       "text_layer": "\"Possibly a compliment to Troil, the Icelander.\"",
+       "scan": "“Possibly a compliment to Troil, the Icelander.”"
+      },
+      {
+       "text_layer": "GwiLYM",
+       "scan": "Gwilym"
+      },
+      {
+       "text_layer": "WiLLOCK",
+       "scan": "Willock"
+      },
+      {
+       "text_layer": "ScuTTOCK",
+       "scan": "Scuttock"
+      },
+      {
+       "text_layer": "ScouT",
+       "scan": "Scout"
+      },
+      {
+       "text_layer": "Lavy, Frowl",
+       "scan": "Lavy. Frowl"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "U. troile, “Common or Foolish Guillemot” or “Common Murre”: the card's bird under the name the book gives it",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "shared",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     15
+    ],
+    [
+     562,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "(Several of these",
+     "text": "(Several of these",
+     "differences": []
+    },
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "local British names shared with other Murres, and with the Razor-billed Auk.)",
+     "text": "local British names shared with other Murres, and with the Razor-billed Auk.)",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     19
+    ],
+    [
+     562,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "Adult $ 9 > in summer: Head and neck all around rich dark maroon brown, changing on upper parts into dark slaty -brown, nearly uniform, but most feathers of back and rump with slightly lighter, more grayish -brown, edges.",
+     "text": "Adult ♂ ♀, in summer: Head and neck all around rich dark maroon brown, changing on upper parts into dark slaty-brown, nearly uniform, but most feathers of back and rump with slightly lighter, more grayish-brown, edges.",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9 > in summer:",
+       "scan": "Adult ♂ ♀, in summer:"
+      },
+      {
+       "text_layer": "slaty -brown",
+       "scan": "slaty-brown"
+      },
+      {
+       "text_layer": "grayish -brown",
+       "scan": "grayish-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "under",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     19
+    ],
+    [
+     562,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "Adult $ 9 > in summer:",
+     "text": "Adult ♂ ♀, in summer:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9 > in summer:",
+       "scan": "Adult ♂ ♀, in summer:"
+      }
+     ]
+    },
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "Under parts from throat pure white; sides and flanks marked with dusky or slaty; lining of wings varied with white and dusky.",
+     "text": "Under parts from throat pure white; sides and flanks marked with dusky or slaty; lining of wings varied with white and dusky.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "soft",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     19
+    ],
+    [
+     562,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "Adult $ 9 > in summer:",
+     "text": "Adult ♂ ♀, in summer:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9 > in summer:",
+       "scan": "Adult ♂ ♀, in summer:"
+      }
+     ]
+    },
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "Bill black; mouth yellow; eyes brown; feet blackish.",
+     "text": "Bill black; mouth yellow; eyes brown; feet blackish.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bridled",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     19
+    ],
+    [
+     562,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "Adult $ 9 > in summer:",
+     "text": "Adult ♂ ♀, in summer:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9 > in summer:",
+       "scan": "Adult ♂ ♀, in summer:"
+      }
+     ]
+    },
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "In some cases, not in most, a white \" eye-glass,\" consisting of a rim around eye and handle back of eye in the furrow of the plumage (such birds, which are of either sex, being the so-called Ringed or Bridled Guillemot, U. ringvia).",
+     "text": "In some cases, not in most, a white “eye-glass,” consisting of a rim around eye and handle back of eye in the furrow of the plumage (such birds, which are of either sex, being the so-called Ringed or Bridled Guillemot, U. ringvia).",
+     "differences": [
+      {
+       "text_layer": "\" eye-glass,\"",
+       "scan": "“eye-glass,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "winter",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     31
+    ],
+    [
+     562,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "In winter: White of under parts reaching bill, on sides of head to level of commissure, farther around on sides of neck, leaving only a narrow isthmus of dark color; the two colors shading without distinct line of demarcation; usually a spur of dark color in the furrow behind eye.",
+     "text": "In winter: White of under parts reaching bill, on sides of head to level of commissure, farther around on sides of neck, leaving only a narrow isthmus of dark color; the two colors shading without distinct line of demarcation; usually a spur of dark color in the furrow behind eye.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "fledge",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     39
+    ],
+    [
+     562,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "Fledglings dusky brownish, with white breast and belly, and whitish about head and neck.",
+     "text": "Fledglings dusky brownish, with white breast and belly, and whitish about head and neck.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     40
+    ],
+    [
+     562,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "Length 17.00",
+     "text": "Length 17.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up"
+   ],
+   "label": "Length",
+   "value": "17.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     40
+    ],
+    [
+     562,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "extent 80.00",
+     "text": "extent 30.00",
+     "differences": [
+      {
+       "text_layer": "80.00",
+       "scan": "30.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "30.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "76.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "avg",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     42
+    ],
+    [
+     562,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "The figures are averages of adults; total range of variation 15.00-18.00 in length,",
+     "text": "The figures are averages of adults; total range of variation 15.00–18.00 in length,",
+     "differences": [
+      {
+       "text_layer": "15.00-18.00",
+       "scan": "15.00–18.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 563,
+   "page": "1083",
+   "lines": [
+    [
+     563,
+     3
+    ],
+    [
+     563,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 563,
+     "page": "1083",
+     "text_layer": "European and American coasts and islands of the North Atlantic, to or beyond hit. 80° N.; on the American side breeding from Gulf of St. Lawrence northward; in winter S. to New England.",
+     "text": "European and American coasts and islands of the North Atlantic, to or beyond lat. 80° N.; on the American side breeding from Gulf of St. Lawrence northward; in winter S. to New England.",
+     "differences": [
+      {
+       "text_layer": "hit. 80° N.",
+       "scan": "lat. 80° N."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n562/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n562/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "colony",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 563,
+   "page": "1083",
+   "lines": [
+    [
+     563,
+     5
+    ],
+    [
+     563,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 563,
+     "page": "1083",
+     "text_layer": "Myriads of Murres congregate to breed on rocky islands, incubating their single eggs as closely together as they can find standing-room on the shelves of the cliffs; tlieir ranks serried on ledge after ledge, and clouds of birds whirling through the air.",
+     "text": "Myriads of Murres congregate to breed on rocky islands, incubating their single eggs as closely together as they can find standing-room on the shelves of the cliffs; their ranks serried on ledge after ledge, and clouds of birds whirling through the air.",
+     "differences": [
+      {
+       "text_layer": "tlieir ranks",
+       "scan": "their ranks"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n562/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n562/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 563,
+   "page": "1083",
+   "lines": [
+    [
+     563,
+     7
+    ],
+    [
+     563,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 563,
+     "page": "1083",
+     "text_layer": "The eggs, so numerous as to have commercial value, are notorious for their variability in coloration.",
+     "text": "The eggs, so numerous as to have commercial value, are notorious for their variability in coloration.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n562/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n562/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggsize",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 563,
+   "page": "1083",
+   "lines": [
+    [
+     563,
+     9
+    ],
+    [
+     563,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 563,
+     "page": "1083",
+     "text_layer": "The size is great for that of the bird, averaging 3.25 X 2.00, running unusually from 3.00 to 3.50, with half as much variation in breadth.",
+     "text": "The size is great for that of the bird, averaging 3.25 × 2.00, running unusually from 3.00 to 3.50, with half as much variation in breadth.",
+     "differences": [
+      {
+       "text_layer": "3.25 X 2.00",
+       "scan": "3.25 × 2.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n562/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n562/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ground",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 563,
+   "page": "1083",
+   "lines": [
+    [
+     563,
+     10
+    ],
+    [
+     563,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 563,
+     "page": "1083",
+     "text_layer": "The ground color ranges from creamy to pure white, then through earthy, grayish, bluish, or greenish-white to sea-green and every darker shade of green.",
+     "text": "The ground color ranges from creamy to pure white, then through earthy, grayish, bluish, or greenish-white to sea-green and every darker shade of green.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n562/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n562/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "green",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 563,
+   "page": "1083",
+   "lines": [
+    [
+     563,
+     25
+    ],
+    [
+     563,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 563,
+     "page": "1083",
+     "text_layer": "The green eggs are endlessly varied, in pattern of ihe markings, but are normally more streaked in sharp angular zigzag lines, inextricably confused, reminding one of Cliinese literature.",
+     "text": "The green eggs are endlessly varied, in pattern of the markings, but are normally more streaked in sharp angular zigzag lines, inextricably confused, reminding one of Chinese literature.",
+     "differences": [
+      {
+       "text_layer": "ihe markings",
+       "scan": "the markings"
+      },
+      {
+       "text_layer": "Cliinese",
+       "scan": "Chinese"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n562/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n562/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap742",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     16
+    ],
+    [
+     562,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "Fig. 742. — Common Guillemot, or Murre, nearly nat. size. (From Elliott.)",
+     "text": "Fig. 742. — Common Guillemot, or Murre, nearly nat. size. (From Elliott.)",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure (the head) on the page of the account, among the lines of the species heading in the text layer",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap743",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 562,
+   "page": "1082",
+   "lines": [
+    [
+     562,
+     44
+    ],
+    [
+     562,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "1082",
+     "text_layer": "Fia. 743. — Common Guillemot, nat. size.",
+     "text": "Fig. 743. — Common Guillemot, nat. size.",
+     "differences": [
+      {
+       "text_layer": "Fia. 743.",
+       "scan": "Fig. 743."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n561/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure (the bill, in outline) on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "shared",
+     "look",
+     "under",
+     "soft",
+     "bridled",
+     "winter",
+     "fledge",
+     "len",
+     "ext",
+     "avg",
+     "range",
+     "colony",
+     "eggs",
+     "eggsize",
+     "ground",
+     "green",
+     "cap742",
+     "cap743"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 562,
+   "parts": [
+    [
+     "Young, first winter:",
+     "part light-colored."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the plumage of the first winter, more than a page can use"
+  },
+  {
+   "item": "size3",
+   "leaf": 562,
+   "parts": [
+    [
+     "Length 17.00; extent",
+     "width 0.30."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the measures of twelve body parts in one passage; the length and the extent are kept as numbers of their own"
+  },
+  {
+   "item": "size4",
+   "leaf": 562,
+   "parts": [
+    [
+     "(The figures are",
+     "nat. size."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as it stood: it ran into the caption of Fig. 743; its first half is kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 563,
+   "parts": [
+    [
+     "The markings of",
+     "pyriform shape."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the markings of the creamy and white eggs, more than a page can use"
+  }
+ ],
+ "uses": [
+  "shared",
+  "look",
+  "under",
+  "soft",
+  "bridled",
+  "winter",
+  "fledge",
+  "len",
+  "ext",
+  "avg",
+  "range",
+  "colony",
+  "eggs",
+  "eggsize",
+  "ground",
+  "green",
+  "cap742",
+  "cap743"
+ ]
+}

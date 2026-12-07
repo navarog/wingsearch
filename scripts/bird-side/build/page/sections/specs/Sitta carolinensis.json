@@ -1,0 +1,861 @@
+{
+ "bird": "Sitta carolinensis",
+ "slug": "white-breasted-nuthatch",
+ "name": "White-Breasted Nuthatch",
+ "sources": {
+  "wikipedia": "White-breasted_nuthatch",
+  "wikidata": "Q379240"
+ },
+ "why": [
+  "The lead is the way it climbs: the article has it hopping along trunks and branches with no help from its tail, and able to come down head first as every nuthatch can; a 1903 book’s old name for it, “Devil Downhead”, tells of the same thing. The book’s cut of the head stands beside the lead.",
+  "Where the sources give numbers they are drawn: the article’s two lengths, which do not agree, beside the 1903 book’s measure of a male; two heights of breeding places; the share of seeds in winter. Nesting sets the book against the article on who digs the hole. The life span stands under Conservation, which is titled for it. The map takes the United States and Canada from the book’s words and Mexico from a sentence of the article."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf333",
+  "alt": "An old black-and-white engraving of a bird’s head and neck, seen from the side and facing right, with a long, straight, sharply pointed bill. The top of the head is black, from above the eye to the back of the neck; the face around the round eye, the throat and the front of the neck are white.",
+  "credit": "From Coues, 1903, vol. 1, p. 277, in the upper part of the page. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C., the initials of Elliott Coues."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Down the trunk, head first",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It looks for food on the trunks and branches of trees. Like every nuthatch it can come down a trunk head first, and hang upside down under a branch or twig.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It moves in jerky hops on strong legs and feet, without using its tail as a prop.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book lists “Devil Downhead” and “Treemouse” among its names.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "15.5",
+        "unit": "cm",
+        "as": "about 15.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "20–27",
+        "unit": "cm",
+        "as": "20–27 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "18–30",
+        "unit": "g",
+        "as": "18–30 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length, in one sentence"
+       },
+       {
+        "label": "Its length, in another sentence",
+        "other": true,
+        "stat": {
+         "id": "len2",
+         "fig": "13–14",
+         "unit": "cm",
+         "as": "13–14 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A male’s length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       }
+      ],
+      "note": "Wikipedia’s article gives two lengths, which do not agree."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is light blue-grey above and white on the face and below, with a reddish tinge low on the belly. In males the crown and nape are black.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "female1",
+      "say": "A female’s cap may be grey. Yet many a female wears a black cap, and cannot then be reliably told from a male out of doors.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Mainly it lives on low ground, in woods of deciduous trees (trees that drop their leaves) or of mixed kinds.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the east it likes old, open woods best, orchards, parks, cemeteries and suburban gardens among them. Western and Mexican birds live in open mountain woods of pine and oak.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Height above the sea where it breeds in Tennessee",
+        "stat": {
+         "id": "h-tn",
+         "fig": "1,675",
+         "unit": "m",
+         "as": "1,675 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Height above the sea of nests in Mexico, California and Nevada",
+        "other": true,
+        "stat": {
+         "id": "h-west",
+         "fig": "3,200",
+         "unit": "m",
+         "as": "up to 3,200 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p2/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p2/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p2/s2",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Feeding/p2/s4",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat5",
+        "wpw": "wp:Feeding/p2/s4",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How much of its winter food may be seeds",
+       "stat": {
+        "id": "seeds70",
+        "fig": "70",
+        "unit": "%",
+        "as": "nearly 70%",
+        "on": [
+         "wp:Feeding/p2/s3"
+        ],
+        "q": "nearly"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both insects and seeds; in summer, mainly insects.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It jams big food, such as an acorn or a hickory nut, into a crack in a tree trunk and hammers it open with its strong bill.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Spare seeds are hidden under loose bark or in cracks of trees.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–9",
+        "unit": "eggs",
+        "as": "5 to 9 eggs",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "eggs 5–8",
+         "to": "eggs 5–8"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13–14",
+        "unit": "days",
+        "as": "13 to 14 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is in a tree hole, usually 3 to 12 m up. The hole is usually a natural one in a rotting tree, sometimes a woodpecker’s old nest.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book says the holes are often dug out by the birds themselves, “with infinite labor”. Wikipedia’s article says they seldom dig their own.",
+      "on": [
+       "nest2",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "The female sits on the eggs, fed by the male. Both parents feed the chicks, which fledge 18 to 26 days after hatching.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Voice and ways",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is a noisy bird. A 1903 book says its curious “quank, quank, quank” may often be heard, and lists “Quank” among its names.",
+      "on": [
+       "wp:Voice/p1/s1",
+       "habitat1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Voice/p1/s2",
+      "from": "a rapid nasal",
+      "to": "qui-qui-qui-qui-qui-qui-qui"
+     },
+     "lead_in": "The male’s mating song, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "A pair stays together all year round, until one of the two dies or disappears.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flock1",
+      "say": "In winter it often joins small flocks of mixed kinds of birds; titmice and chickadees lead them.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s1",
+       "wp:Ecology_and_behavior/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Eastern U. S.",
+       "to": "resident"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "except S. Atlantic coast region",
+       "to": "except S. Atlantic coast region"
+      },
+      "why": "a region the book leaves out of the bird’s range, and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Canada and the United States (without Alaska and Hawaii) are filled whole, though the book says only “Eastern U. S.”, less one coast region, and “British Provinces”.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1903, but for Mexico, which a sentence of Wikipedia’s adds. Wikipedia’s article, in the line on breeding below, gives the bird less land than the map fills: of Canada only the south, of Florida only the north.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in woods across North America, from the south of Canada down to northern Florida and the south of Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It does not migrate. Grown birds normally stay in their own territory the whole year.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In some years more birds may wander. Strays have reached Bermuda, Santa Cruz Island and Vancouver Island.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is a common bird with a large range. Its numbers, an estimated 10 million, show signs of rising overall.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Taking dead trees out of forests may harm it locally, since it needs holes to nest in.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In Alberta its breeding range is spreading, and in the north-east regrown forest is raising its numbers.",
+      "on": [
+       "wp:Conservation_status/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "By the estimated average it lives two years. The oldest known reached twelve years, nine months.",
+      "on": [
+       "wp:Predators_and_parasites/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Leaving the nest hole, a bird wipes round the entrance with a bit of fur or plant, which makes the nest harder for a hunter to smell out.",
+      "on": [
+       "wp:Predators_and_parasites/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It may smear blister beetles round the entrance too. The bad smell of the crushed insects, it has been suggested, keeps squirrels away.",
+      "on": [
+       "wp:Predators_and_parasites/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the morning it clears its own droppings out of the place where it slept: an unusual habit.",
+      "on": [
+       "wp:Breeding/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "It usually sleeps alone; in very cold weather, though, a roost of up to 29 has been recorded.",
+      "on": [
+       "wp:Breeding/p2/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In October 1963 one of these birds came down on a ship, RMS Queen Mary, when she was six hours’ sailing from New York City, to the east.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The English name “nuthatch” comes from a habit of some nuthatch species: they wedge a seed or big insect into a crack, then hack at it with the bill.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book calls it the Carolina Nuthatch, and also the White-bellied Nuthatch; it explains carolinensis as Latin for “of Carolina”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "No other North American nuthatch is usually found among deciduous trees; the other three prefer conifers, pines among them.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the page ran long; Habitat keeps where this bird lives"
+  },
+  {
+   "say": "In the north-east of the United States at least one female in ten has a black cap; in Mexico, the Rocky Mountains and the south-east the share is 40–80%.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "the page ran long; the line on the female’s cap says that many are black"
+  },
+  {
+   "say": "Wikidata has a mass of 21.1 g, marked as an adult weight.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "it lies inside Wikipedia’s span of 18–30 g, which is shown; Wikidata does not say what kind of figure it is"
+  },
+  {
+   "say": "Wikidata has a mass of 1.95 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight at hatching to set beside it"
+  },
+  {
+   "say": "A 1903 book gives a male’s spread wings as 10.50–11.00 inches, which is 26.7–27.9 cm.",
+   "on": [
+    "ext"
+   ],
+   "why": "the page ran long; the ruler keeps to the length, where the article is at odds with itself; told in the doubts"
+  },
+  {
+   "say": "A 1903 book has the male’s upper parts clear ashy-blue, the whole crown and nape glossy black, and the under parts dull white with more or less rusty-brown on the flanks.",
+   "on": [
+    "look"
+   ],
+   "why": "it says what the article’s colours say; the page ran long"
+  },
+  {
+   "say": "A 1903 book says the black of a female’s head is imperfect: mixed with the colour of the back, or kept to the nape alone.",
+   "on": [
+    "female"
+   ],
+   "why": "the article’s line on the female’s cap stands; the page ran long"
+  },
+  {
+   "say": "In flight, broad white bands show on its black outer tail feathers.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the page ran long; the look keeps to what the picture of the head shows too"
+  },
+  {
+   "say": "Of the three smaller nuthatches that share its range, none has white feathers right round the eye.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "a mark for telling four birds apart; the page ran long"
+  },
+  {
+   "say": "It must have old or rotting trees with holes to nest in; in the east it favours oak, beech and hickory, whose seeds it can eat.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the line on dead trees under Conservation says what it needs; the page ran long"
+  },
+  {
+   "say": "At feeders it readily takes suet, nuts and sunflower seeds, and it often carries the seeds off to store.",
+   "on": [
+    "wp:Feeding/p2/s5"
+   ],
+   "why": "the page ran long; the hidden seeds are told in a line of Food"
+  },
+  {
+   "say": "It has been seen going to the latrines of raccoons to look for seeds.",
+   "on": [
+    "wp:Feeding/p2/s6"
+   ],
+   "why": "a fourth fun fact; the three shown are things the bird does about its own nest and roost, and one journey"
+  },
+  {
+   "say": "Among the insects it eats are pests: pine weevils, jumping plant lice and scale insects.",
+   "on": [
+    "wp:Feeding/p2/s4"
+   ],
+   "why": "caterpillars and ants stand under the food pictures; the page ran long"
+  },
+  {
+   "say": "On average an egg measures 19 mm by 14 mm; it is creamy white, with speckles of reddish brown.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch, the hole and the care of the young"
+  },
+  {
+   "say": "A 1903 book has the eggs white, thickly speckled with reddish and lilac, and gives their size as “0.80 × 0.60”; the hole, it says, is lined with fur, feathers and grasses.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the passage states no unit, so the measure cannot stand as a figure; the page ran long"
+  },
+  {
+   "say": "For around two weeks after the young fledge, both parents still feed them.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the page ran long; the line on the care of the young stops at fledging"
+  },
+  {
+   "say": "To court a female, the male bows before her with his tail spread and his wings drooping, and sways to and fro; he brings her bits of food as well.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long; Voice and ways keeps the pair that stays together"
+  },
+  {
+   "say": "A pair keeps in touch with a thin, squeaky “nit”, given as often as 30 times a minute, mostly in autumn and winter.",
+   "on": [
+    "wp:Voice/p1/s3"
+   ],
+   "why": "the block gives the song in the article’s words, and the book the “quank”; a third call written out is one too many"
+  },
+  {
+   "say": "The call differs by region: higher and faster in the Rocky Mountains and the Great Basin, more nasal on the Pacific side.",
+   "on": [
+    "wp:Voice/p1/s4"
+   ],
+   "why": "needs the subspecies explained; not for a child of ten"
+  },
+  {
+   "say": "Owls and hawks hunt the grown birds; climbing snakes, small squirrels and woodpeckers eat eggs and nestlings.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1"
+   ],
+   "why": "the page ran long; the fun facts tell how it guards its nest"
+  },
+  {
+   "say": "A treaty law of 1918 on migratory birds protects it in the United States, Canada and Mexico.",
+   "on": [
+    "wp:Conservation_status/p2/s3"
+   ],
+   "why": "the page ran long; the same law is on many pages"
+  },
+  {
+   "say": "Declines have been seen in Florida, in Washington state and more widely across the south-eastern United States.",
+   "on": [
+    "wp:Conservation_status/p2/s1"
+   ],
+   "why": "a list of states; the line keeps the cause, the loss of dead trees"
+  },
+  {
+   "say": "John Latham, an English ornithologist, described it first, in a work of 1790.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps the names a child can use"
+  },
+  {
+   "say": "Sitta goes back to sittē, an Ancient Greek word for a nuthatch.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; the meaning of carolinensis is told from the book’s heading"
+  },
+  {
+   "say": "Seven subspecies are accepted today, and they differ only a little.",
+   "on": [
+    "wp:Geographical_variation/p1/s1"
+   ],
+   "why": "needs “subspecies” explained; the article’s opening says seven to nine"
+  },
+  {
+   "say": "Young birds that find no territory become “floaters”, and it is probably these that wander in some years.",
+   "on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the page ran long; the line on wandering stands under Range"
+  },
+  {
+   "say": "The article’s opening calls its plumage very like the white wagtail’s.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "said once in the opening and nowhere explained; the two birds are no kin"
+  },
+  {
+   "say": "It does not breed in the continent’s cooler and drier parts.",
+   "on": [
+    "wp:lead/p3/s1"
+   ],
+   "why": "the page ran long; the line on breeding gives the ends of the range, and the line under the map says where the map fills more"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names one cut of the book, on p. 277 (leaf 333), and the book’s heading names two figures (136 and 137) for this bird. The cut shows a head with a black cap and a white face. The lettering under it is not among the proved passages, so the hero has no caption. The packet reads “Ad. nat. del. E. C.” in the caption; the credit gives those words, reads them as “drawn from nature by E. C.” and takes the letters for Elliott Coues, whom the figure’s record names as its maker. I opened this one file and no other picture.",
+  "The length: the article gives it twice, and the two do not agree: about 15.5 cm (in the opening and at the start of the Description) and 13–14 cm (in the sentence after that). The 1903 book’s male is 5.50–6.00 inches, 14.0–15.2 cm, which lies between. All three stand on one ruler; the first, which the article states twice, is the large figure.",
+  "The wingspan: Wikipedia has 20–27 cm; the 1903 book’s “extent” of a male is 10.50–11.00 inches, 26.7–27.9 cm, at the top of that span and above it; the game card prints 28 cm. Wikipedia’s stands; the book’s is among the candidates. “Extent” is taken as the spread of the wings, as on the other pages made from this book.",
+  "The weight: Wikipedia’s 18–30 g stands. Wikidata has 21.1 g, marked as an adult weight (inside the span; among the candidates), and 1.95 g, marked as a birth weight.",
+  "The clutch: Wikipedia says 5 to 9 eggs (in two places), the 1903 book “eggs 5–8”; both are shown. Wikidata’s “litter size” is 6.7, a number with a fraction (by its look a mean), which a page does not show.",
+  "Who makes the hole: the 1903 book says the holes are often dug by the birds themselves; the article says they seldom dig their own, and has the nest usually in a natural hole or sometimes an old woodpecker’s. Both are shown, one under the other. The article’s sentence ends with a comparison to the red-breasted nuthatch that can be read two ways; the line takes from it only “seldom”.",
+  "Summer food: the article’s opening calls the bird a pure insect eater in summer; its Feeding section says mainly insects. The page says “mainly”, the word of the fuller section.",
+  "The seeds in winter: the sentence puts the seeds at nearly 70% of what it eats in winter, with a “may be” before the figure. The figure keeps “nearly”, and the name over it keeps “may”.",
+  "The colours: the fullest description in the article is of the grown male of one subspecies. The line on the look rests instead on the opening’s two sentences, which speak of the species, and on the sentence that calls face and underparts white. The opening says “whitish” below, the Description “white”.",
+  "Figures not used because the article’s unit is garbled: the size of a pair’s territory and the size of the bird’s range are both written as lengths in km with areas in other units in brackets. The page says only “a large range”.",
+  "The egg’s size: the article gives 19 mm by 14 mm on average; the 1903 book “0.80 × 0.60” with no unit in the passage (read as inches, about 20 by 15 mm). Neither is on the page: the article’s is among the candidates for length, the book’s for want of a unit.",
+  "The life span: “two years” is the article’s estimated average, and the line says so; the record is given in years and months and stands in a line, not as a figure.",
+  "The map, the book’s fill: “Eastern U. S. (except S. Atlantic coast region) and British Provinces, resident” fills the United States (main part) and Canada, each whole, as “All year” (the book’s “resident”). “Eastern” may be meant of both lands. “British Provinces” is read as an older name for the lands that are Canada today; that is a judgment. The coast region the book excepts lies inside the filled United States: no area of the map’s set has that name, so it is listed as not drawn and the line under the legend says it is filled all the same.",
+  "The map, from a sentence: Mexico is added as “Lives” (clause “named”) for the sentence that has the bird in the west and in Mexico, in mountain woods. Another sentence names the three countries where it occurs: the United States, Canada and Mexico. Not added: Bermuda, Vancouver Island and Santa Cruz Island (vagrants: a hedge); Tennessee, Nevada, California, Florida, Washington, Texas and Alberta, which all lie inside the book’s fills. Alaska and Hawaii stay unfilled: no source places the bird there.",
+  "The map against the lines: the article has the bird breeding from Canada’s south down to the north of Florida and the south of Mexico, and not where the continent is cooler and drier. The map fills Canada, the main United States and Mexico whole. The line under the map says so of Canada and of Florida; the cooler and drier parts are not told on the page (the line is among the candidates).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article states the same status and no year. Two sentences are named in status_read: that one, and the one before it, which speaks of two thresholds of the Red List and states no status.",
+  "The lead: the climbing is taken as what the bird is known for. The article’s opening speaks first of its voice (a chatty bird with a nasal voice); the voice stands under “Voice and ways”, with the song in the article’s words and the book’s “quank”.",
+  "The sentence on black caps among females (Description, third paragraph, third sentence) is cut by the reader of the article so that it runs on into the next one, on young birds; the page does not use it.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Food pictures: all five pairs (beetle for “insects”, a stand-in named under the pictures; grain for “seeds”; acorn for “acorns”; caterpillar for “caterpillars”; ant for “ants”) were read before; no new pair is wanted.",
+  "The second readers’ two doubts (round 601). The line on the word “nuthatch” said “some of these birds”, which could be read of this species alone, and left out the wedging; it now says “some nuthatch species” and tells of the wedging. The line under the map said “the first line below”, which its reader took for the book’s words; it now names Wikipedia’s article and the line on breeding. Both were read “true” in round 602.",
+  "Length: 53 statements and 1000 words on the face. A first form had 60 statements and 1356 words; the cuts are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "states no status and no year: it says the bird comes near neither of two thresholds of the Red List, one for small numbers and one for a fast decline"
+  }
+ ]
+}

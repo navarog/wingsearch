@@ -1,0 +1,26 @@
+{
+ "bird": "Strix occidentalis",
+ "files": {
+  "sections/wikipedia/Spotted_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Spotted_owl",
+   "fetched": "2026-12-06T16:59:40Z",
+   "bytes": 244589,
+   "sha256": "b1c12ca60dd47b4c36c39055854f47e95e0ca927b1e3f36a2499b46a6ff14020",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q748921.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q748921.json",
+   "fetched": "2026-12-05T02:47:09Z",
+   "bytes": 137047,
+   "sha256": "82a8ec8c3185b6f827f29c5efd880f44aa943d77b765e63af1458a187af1697b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q748921.html": {
+   "url": "https://www.wikidata.org/wiki/Q748921",
+   "fetched": "2026-12-06T17:00:06Z",
+   "bytes": 502245,
+   "sha256": "d309e24142509e3e2b90546d3e861b3d3af7d01f0d165fca6d8443a87e61aab4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

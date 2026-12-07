@@ -1,0 +1,1041 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This swan is named for where it breeds: the Arctic and subarctic tundra. Its home there is on rivers, lakes and shallow pools.",
+   "key_sha256": "1021904435239a36b3aeb38ee38a06b3286e9aaa05d250b8c780bf613dbab841",
+   "note": "\"As their common […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like the Arctic’s other swans it migrates. It winters in Europe, Asia and North America.",
+   "key_sha256": "5ffe8d6df2fa76ddbc523fd89e3ecd38b4240567d0c488335533b452d7c049a8",
+   "note": "\"like the other […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It comes in two forms, Bewick’s swan and the whistling swan. Sometimes each is counted as a species of its own.",
+   "key_sha256": "a0de34a24cc68fe00ab80fe6ad29d8a78c2bad225dd306e1b60ea9bc3262481c",
+   "note": "\"2 subspecies, which […] ... and the whistling swan\"; the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the swans called Holarctic it is the smallest. Small and rather short in the neck, it looks like a big white goose.",
+   "key_sha256": "7d5b989adbd14bf6d103ead00aa2f6bf6f45e6bace5a7657847c0bc1319ad04c",
+   "note": "\"the smallest of […]\" and \"The small size […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p5/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 115–150 cm",
+   "key_sha256": "2c7ce8c0430f1719ebb21d5c3b0160d7cf92a18befa972fbdc830df2827fe690",
+   "note": "\"115–150 cm […]\" gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 168–211 cm",
+   "key_sha256": "9d3518f7d43560396f93aaaecde098e0092c88b8dc2ee10ca70346ae21fc4bb6",
+   "note": "\"168–211 cm […]\": the figure is the wingspan, as named.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 3.4–9.6 kg",
+   "key_sha256": "16f784a3b9b09e45894a9591c6347ab4bd76b7b7b61f223e435cd36d0a722d85",
+   "note": "\"a weight range […]\" gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adults are all white, with black feet. The bill is black for the most part, with a fine salmon-pink streak along the line of the mouth and more or less yellow, depending on the form.",
+   "key_sha256": "a946d20ddf87eb2b6345c6b9defb1f45e97401a5d86aba479645a02b7c515f59",
+   "note": "\"entirely white, with […]\". The line leaves out \"in the proximal part\", which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bewick’s swan always shows more black than yellow. The whistling swan’s yellow is just a small spot at the base of the bill, usually hard to see.",
+   "key_sha256": "94e00994481c1cc777488126336fc7ea084ef7bbb5a1c9660658627837e8e2a9",
+   "note": "\"always showing more […]\" is said of Bewick's swan. \"just a small […] ... at the base\" is said of C. c. columbianus, the whistling swan, and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Description/p3/s6",
+    "wp:Description/p4/s5",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female, called a pen, is slightly smaller than the male, the cob. Otherwise the two look the same.",
+   "key_sha256": "588488b4affe69ad875e302ccd30616bec4f685b1a420a28cf629edb207fa008",
+   "note": "\"Pens (females) are […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives Bewick’s Swan a length of 46 to 50 inches and a weight of 13 lbs.",
+   "key_sha256": "27f999e4d3cd279267ba2169bb555ab27f91f93681f845cabd68775d5da4a684",
+   "note": "The book gives 'Length from 46–50 in.' and 'weight 13 lbs.' for Bewick's Swan, dated 1899.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter both forms live on marshland and grassland, often close to the coast.",
+   "key_sha256": "06ebdfd5202bbdbc565642af5816955664b70505f5d5e23611b51da0471d81b9",
+   "note": "'The winter habitat […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the summer home of Bewick’s Swan lies decidedly further north, and less far west, than the Whooper’s: no nesting place was known south of about 68°.",
+   "key_sha256": "f810fdfb80c60fde68c73ab65089c3d392700915502418867e8f2725f803dfc8",
+   "note": "'decidedly more northerly and less westerly than that of the Whooper, no nesting-places being known to the south of about 68°'. The hedge 'about' is kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "fd1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it eats mainly water plants, such as mannagrass, pondweeds and the eelgrass that grows in the sea.",
+   "key_sha256": "270ece1a93a7a0e66b8bb4a4e0fadd5244dd89d771bf93412a692123eddf4e68",
+   "note": "'In summer, their […]'. 'Mainly' is kept, and 'grows in the sea' renders 'marine'.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "fd1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It reaches them by putting its head under water or tipping up as it swims. It also eats some grass on dry land.",
+   "key_sha256": "d7ae8fa50d1aaf7d2e613ae007246448bf679e134952c17fcf5622061646a322",
+   "note": "'acquired by sticking […]'. The line follows the summer-diet line it continues.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "fd2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At other times of the year, much of its food is grain and other crops left on open fields after harvest, potatoes among them.",
+   "key_sha256": "70452a9274b9ed07b435ab322483fafae052ee53a4e81fbe5fcceec8ab49ca7a",
+   "note": "'At other times […].'",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "fd3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the food of Bewick’s Swan is chiefly water plants.",
+   "key_sha256": "732758cffed271d198dc12cebd540305d9c1bef8aa846d66e972b4947de9f020",
+   "note": "'The food consists chiefly of aquatic plants.' The book is dated 1899 and speaks of Bewick's Swan.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–7 eggs",
+   "key_sha256": "57a648db3b72e775be25c8458027ae9c935e942144d3b473fcac66bdf1e76137",
+   "note": "'lay 2–7 eggs'.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 30 days",
+   "key_sha256": "4de82ce7549f3a9c00b72bc40e62e1c0991bd092c695d8d0561584f697c7a4f6",
+   "note": "'which incubate for […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The pair builds a big, mound-shaped nest of plant material on a raised spot near open water.",
+   "key_sha256": "b1da1b3996c1caa9f26eda220eafcb82d584fcec3c65aec748ba3533794478d6",
+   "note": "'The pair build […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female, the pen, lays the eggs and sits on them; usually there are 3 to 5. An egg is 9 to 11.6 cm long and 5.9 to 7.4 cm wide.",
+   "key_sha256": "a40a21d28535e6b2b1a6e655a5ccdfb401672c1bb22242046aab24588fdfb6a4",
+   "note": "The ground says \"The pen (female […]\" and gives sizes of 9–11.6 cm by 5.9–7.4 cm. The line keeps \"usually\" and copies the figures exactly.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5",
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the eggs of Bewick’s Swan are smaller and rather less glossy than the Whooper’s: 3·9 by 2·6 inches.",
+   "key_sha256": "4692ac0d0795f255521c23d871c8b9e2fe8fbf7cc609d78e6d51fdf61b4350c0",
+   "note": "The 1899 Saunders book, on Bewick's Swan, says \"the eggs are smaller than those of that bird [the Whooper], and have rather less gloss: measurements 3·9 by 2·6 in.\" Source, year and figures all match.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "fledge-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whistling swan young fledge after: about 60–75 days",
+   "key_sha256": "43e007ad7dcef061b8e6bcdc36b4d1748941320af6a6b4100bc67caae2a5df57",
+   "note": "The ground says \"those of the […]\". The figure, the unit and the hedge \"about\" are all kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "fledge-b",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bewick’s swan young may fledge after: 40–45 days",
+   "key_sha256": "0d948e29c0003b12a03f918c6abdeba523973ddd6c98580287515b50f75c96e7",
+   "note": "The ground says \"those of Bewick's swan ... may fledge a […]\". The hedge \"may\" and the span are kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tundra swans pair for life: the two stay together until one of them dies.",
+   "key_sha256": "89e0e5a9c4e7e18339d1c1dc8227304848439fdf68928e776f799235bd30cbfb",
+   "note": "The grounds say \"they pair monogamously […]\" and \"mating for life\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Through their first winter migration the young remain with their parents. On the wintering grounds, young of earlier breeding seasons sometimes join the family.",
+   "key_sha256": "f5a91840377e54b60aac7c3bc6339c9d1ceed7acd41103686f4a36940cc46a1d",
+   "note": "The grounds say \"The fledglings stay […]\" and \"The family is […]\". The line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s3",
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While breeding they tend to guard a territory and turn aggressive towards many animals passing by. Outside that season they are rather sociable birds.",
+   "key_sha256": "3b073d4d5037d20a79c0aefc76f688ca94a720164c4e332e41d8b3b1e91e270c",
+   "note": "The ground says \"they tend to […]\". The hedges \"tend to\" and \"rather\" are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are high-pitched honks, like a black goose’s. In flight Bewick’s swan gives a low, soft bark, “bow-wow”, and the whistling swan a markedly high-pitched one of three parts, “wow-wow-wow”.",
+   "key_sha256": "b94f96595335173f7d55bc458fefbaf4e13d372e4daad9e59fde6b74d27e7f98",
+   "note": "The grounds say \"high-pitched honking […]\" and \"a markedly high […]\". Dropping \"ringing\" is a permitted omission.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s3",
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the note of Bewick’s Swan as “tong” or “boong”, quickly uttered.",
+   "key_sha256": "ed7484c0da9a36e157d7a19a1b5f1fab23ed199b6012671ca051f475eb6a9768",
+   "note": "The 1899 Saunders book, on Bewick's Swan, says \"The note sounds like tong or boong quickly uttered\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of England and Wales the book names only some parts of the coasts; both are filled whole. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "5c279dc54a190d21f4bae642a8ad469044c2407b55ef068bccce9e4320003d77",
+   "note": "The book says \"on some parts of the coasts of England and Wales\", and the map fills England and Wales whole. The \"Named in the book, not drawn\" list does hold the book's other names (Outer Hebrides, Orkneys, White Sea, Petchora, Yenesei, Lena, Kamchatka, Mediterranean).",
+   "rests_on": [
+    "range2",
+    "range6",
+    "nest1",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bewick’s swan breeds along Siberia’s coastal lowlands, from the Kola Peninsula in the west to the Pacific. The whistling swan nests on the coastal plains of Canada and Alaska.",
+   "key_sha256": "2dd80fd32d0266982f412f070bafe767e6fd2973a6be4b7d1926cb595ce6b3f9",
+   "note": "The grounds say C. c. bewickii breeds 'across the coastal […]' and C. c. columbianus […]'. The line matches both.",
+   "rests_on": [
+    "wp:C._c._bewickii_distribution/p1/s1",
+    "wp:C._c._columbianus_distribution/p1/s1",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Swans from the lands westward of the Taymyr Peninsula winter in the British Isles, the Netherlands and Denmark. Bewick’s swans that breed in eastern Russia winter on the coasts of Japan, Korea and southern China.",
+   "key_sha256": "09f85d098496a03190664a7950792c056fba932abcfd0c1b8a0ac2d865ea23db",
+   "note": "The grounds say the 'populations west […]'. They say birds 'breeding in eastern Russia … winter in the […]'. The line matches both.",
+   "rests_on": [
+    "wp:C._c._bewickii_distribution/p1/s3",
+    "wp:C._c._bewickii_distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that breed in western Alaska winter by the Pacific, from the south of Alaska to California. Those from the Arctic Ocean’s coast winter on the United States’ Atlantic coast, mainly between Maryland and North Carolina.",
+   "key_sha256": "90270778bc847369715ed9692b51f067c8d67b0a940160fb3caa629a489dfb1a",
+   "note": "The grounds say birds from western Alaska 'winter […] say Arctic Ocean coast birds winter on the US Atlantic coast, 'mainly from Maryland […]'. The line keeps 'mainly'.",
+   "rests_on": [
+    "wp:C._c._columbianus_distribution/p1/s3",
+    "wp:C._c._columbianus_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "pop-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whistling swans, estimated around 1990: nearly 170,000 birds",
+   "key_sha256": "2ea482cb1c86b4c07cc7893560ec3125e48077ca7601f41fc80bc66bad6d18a4",
+   "note": "The ground reads 'estimated to number […]'. The line keeps the hedge, the figure and the date.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "pop-asia",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "East Asia’s wintering birds: about 20,000 birds",
+   "key_sha256": "7caa1368b0a3b361913a98d19456cad284b390460ac37f91acf7598a2119ab94",
+   "note": "The ground reads 'with about 20,000 […]', stated for about 1990. The line keeps 'about' and leaves out the date, which is allowed.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Life in the wild, on average: about 10 years",
+   "key_sha256": "798effd17e7f405e1fd441c93cdf58b6c06e117691ec1725c38b15ae16d5e3af",
+   "note": "The ground reads 'the average lifespan […]'.",
+   "rests_on": [
+    "wp:Ecology_and_biology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest tundra swan on record: over 24 years",
+   "key_sha256": "2d0ddf6c3fe2287715b6b2cf468f8682784a24b8102ba94fc2993e7a56d1062c",
+   "note": "The ground reads 'The oldest recorded […].'",
+   "rests_on": [
+    "wp:Ecology_and_biology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main cause of death among adults is hunting. Each year hunters officially take 4,000 whistling swans, and poachers and native people who hunt for their own food kill 6,000 to 10,000 more.",
+   "key_sha256": "723fb611dfb9c677e336b917cec8db1267166a51c9d8caf4b6c95fb6d76d914b",
+   "note": "The ground says 'main cause of […]'. It adds '6,000–10,000 are […]'. 'Who hunt for their own food' is a plain rendering of 'subsistence'.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No two Bewick’s swans have the same bill pattern. Scientists often draw each bill in detail and give the swans names, to help them study the birds.",
+   "key_sha256": "1de153cd5585e84b1163403554d3a6dcd62fcbf5c5b23de20b63fcde12de8be3",
+   "note": "The ground reads 'bill pattern for […] … and assign names'. The line keeps 'often'.",
+   "rests_on": [
+    "wp:Description/p3/s8"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration these swans can fly 8 km up, in a V formation, according to National Geographic.",
+   "key_sha256": "e468fdc36260f17b4f750eb006ba66286b34a53385368cbc96d94746e3e892a9",
+   "note": "The ground reads 'According to National […].' The line matches it and names the source.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the water holds a lot of iron, as in bog lakes, the feathers of the head and neck take on a golden or rusty tint.",
+   "key_sha256": "01070ef17995896a8558179dd5dff48c98c1b8876a48b47796be3853dd90253b",
+   "note": "Grounds: \"waters that contains […]\". The line keeps every part of this.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "William Yarrell gave Bewick’s swan its name in 1830. He named it for Thomas Bewick, an engraver whose special field was pictures of animals and birds.",
+   "key_sha256": "6fd9ab62736cac726a19aecaf3dc463cfb753445fc35fc27ff679786974de88d",
+   "note": "Grounds: \"named in 1830 […]\". The line matches this.",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book on British birds says Yarrell recognized it as a visitor to “this country” in 1829. It writes the name Cygnus bewicki, Yarrell.",
+   "key_sha256": "fc37a679c21ea88f9a4d349af5e6ce43fd96b9e3806e105ee641e85e64a240c0",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, p. 415, says \"recognized as a visitor to this country by Yarrell in 1829\" and prints \"Cygnus bewicki, Yarrell\". The line names the right kind of source and year.",
+   "rests_on": [
+    "range1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cygnus means “swan” in Latin. The Columbia River gave the bird the second part of its scientific name, columbianus.",
+   "key_sha256": "a305987cf94fb780b0b4d684f3a2651d5b3327d0c565957c6f0fd93ec0bd65cc",
+   "note": "Grounds: \"Cygnus is the […]\". The line leaves out \"type locality\", which is allowed.",
+   "rests_on": [
+    "wp:Etymology/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whistling swan does not live up to its name: its calls on the ground are no whistle, and not notably different from those of Bewick’s swan.",
+   "key_sha256": "eb3fde66daa166d6bdd9bdbd5b2be91baab82d9f337f848b0a7cb2abbf7c5370",
+   "note": "Grounds: \"Contrary to its […]\". The line says the same.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cygnets grow fast, for the nests are in cold regions: a whistling swan’s are fledged twice as quickly as a mute swan’s.",
+   "key_sha256": "0593a370ef727dfc84d9adde576ab5e865e113e4fea160ba470d03025cb6f3a0",
+   "note": "Grounds: \"Since they nest […]\" and \"those of the […]\". The line keeps both the reason and the comparison.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “especially in the Outer Hebrides—and occurs in the Orkneys”, and the map does not draw it: two groups of islands; no area of the map’s set has either name.",
+   "key_sha256": "34b8778f19d7cc67fb02eec6b2bdb636c846bdeab855cdfbbc906c0624496ec9",
+   "note": "\"Outer Hebrides\" and \"Orkneys\" are groups of islands, which by the rules give no ground for a fill. The book also gives them only as Scottish places of winter occurrence.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to the south of about 68°, or to the west of the White Sea, and it was only near the mouth of the Petchora”, and the map does not draw it: two limits of the nesting places (a degree and a sea) and the mouth of a water; none is a land of the map’s set.",
+   "key_sha256": "b626589158d4697f4621dc221ec57ac3bf3f81c3ed651a34b12c22cd27c68a53",
+   "note": "\"to the south of about 68°\" and \"to the west of the White Sea\" are limits of the nesting places. \"the mouth of the Petchora\" is the mouth of a river, not a land of the set.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “On the Yenesei the late Mr. Seebohm, as well as Mr. H. L. Popham, recognized no other Swan to the north of the Arctic circle; and it ranges eastward to beyond the Lena, but has not been obtained in Kamchatka”, and the map does not draw it: no area of the map’s set is named Yenesei or Lena, and the Lena stands as a limit (“eastward to beyond”); of Kamchatka the book says the bird has not been obtained there.",
+   "key_sha256": "e630832a44530be0fecc153c02c724147680d1572461b9b91ca5b0545c0d5955",
+   "note": "\"On the Yenesei\" names a river, and \"eastward to beyond the Lena\" is a limit. Of Kamchatka the book says \"has not been obtained\", so the map rightly leaves all three undrawn.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as the Mediterranean”, and the map does not draw it: a limit (“as far south as”) and a sea, where the book says it has only occasionally been found.",
+   "key_sha256": "502af2d27a4f1e3f094944b933c29da344117c6a29937de0e900b65d30724bd5",
+   "note": "Grounds: \"it has occasionally been found as far south as the Mediterranean\". This is a limit and a sea, and the line keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "England, Wales, Scotland, Japan and China are filled from an 1899 book, the other lands for sentences of Wikipedia’s; each land is filled whole. Not filled: Korea, and the British Isles beyond England, Wales and Scotland. Alaska shows as a breeding land only.",
+   "key_sha256": "c75012ddaf4a57d67472bbabb0a26b77649b6f70160aea8ebd73e9918d6000aa",
+   "note": "The map lists England, Wales, Scotland, Japan and China (from Saunders 1899) and Alaska, Canada, Russia, Denmark, the Netherlands […] US (from Wikipedia) as filled whole. It does not list Korea or the rest of the British Isles, and Alaska stands under Breeds only. The note describes the map correctly.",
+   "rests_on": [
+    "range2",
+    "range6",
+    "wp:C._c._columbianus_distribution/p1/s1",
+    "wp:C._c._bewickii_distribution/p1/s6",
+    "wp:C._c._bewickii_distribution/p1/s3",
+    "wp:C._c._columbianus_distribution/p1/s4",
+    "wp:C._c._bewickii_distribution/p1/s1",
+    "wp:C._c._columbianus_distribution/p1/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:C._c._bewickii_distribution/p1/s3",
+    "wp:C._c._bewickii_distribution/p1/s6",
+    "wp:C._c._columbianus_distribution/p1/s3",
+    "wp:C._c._columbianus_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in severe winters on some parts of the coasts of England and Wales, although rarer than its larger congener; while in Scotland it is sometimes abundant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e5b2c42147eaf05acd6d6e019f60c2bcb74ca8e9640d3cd60407d9dc376cf3be",
+   "note": "Saunders 1899 says it is 'of fairly frequent occurrence in severe winters on some parts of the coasts of England', which is a winter stay in England. That the book means only parts of the coast is allowed by the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in severe winters on some parts of the coasts of England and Wales, although rarer than its larger congener; while in Scotland it is sometimes abundant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a2d9ddefae8254165798424db3ba32a47858a28de5f1dfd63029e05512082a01",
+   "note": "The same words of the book cover Wales: 'in severe winters on some parts of the coasts of England and Wales'. The book means only parts of the coast, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in severe winters on some parts of the coasts of England and Wales, although rarer than its larger congener; while in Scotland it is sometimes abundant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "db727bcb613cb296302ab5ee0254c8d0376b790c55fc11e616d8cefcfb621d05",
+   "note": "'in Scotland it is sometimes abundant' follows the clause on severe winters, but it does not itself name the season. It is not clear that the book says the bird spends the winter in Scotland, as the Winters label claims.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In the cold season it visits Japan and China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9f1c368b710d4c2754638955f05476be5fa7c8e27f0f1f6fe5c22c90cae030ce",
+   "note": "'In the cold season it visits Japan' names Japan as a place the bird spends the winter.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In the cold season it visits Japan and China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a27490175a781990af97f805244af6754c1889396f36c13d877ffdc20a370039",
+   "note": "'In the cold season it visits Japan and China' is a winter stay in China. 'China' in 1899 covers the land of the People's Republic of China.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Alaska” and “Canada” are filled and listed under “Breeds”, for these words of Wikipedia’s: “coastal plains of Alaska and Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c5bc43f3c2dee857dc62461aac5a8529338f5a01dc60645598601609e7e1523b",
+   "note": "'C. c. columbianus […]' gives breeding in both lands. The coastal plains are a part of each land, which fills the whole by the rule.",
+   "rests_on": [
+    "wp:C._c._columbianus_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “eastern Russia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c4c1c801387bf9491dc94e9da6c26fc08851c43cac47d8f492055b3e13d76f97",
+   "note": "'Bewick's swans breeding […]' says the bird breeds in a part of Russia, which fills Russia whole by the rule.",
+   "rests_on": [
+    "wp:C._c._bewickii_distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Denmark” and “Netherlands (main part)” are filled and listed under “Winters”, for these words of Wikipedia’s: “Denmark, the Netherlands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4323b409e22fdda9347391911652c94e5c2c7b8e523339674654eb7f59ceca86",
+   "note": "'to winter in […]' names both lands as winter places, with no hedge.",
+   "rests_on": [
+    "wp:C._c._bewickii_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Winters”, for these words of Wikipedia’s: “Atlantic coast of the United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "52347b74b9a2f8132033fe31c6d1411ddbee557eeb1fb53bc4d95e676a16a568",
+   "note": "'to winter at […]' names a part of the US as a winter place, which fills the whole by the rule.",
+   "rests_on": [
+    "wp:C._c._columbianus_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "57ec80740b3ae0125cc60fcc4f3432ef93f74bd6aaec906b68408d8979423f3c",
+   "note": "The sentence says only that the IUCN does not consider the bird threatened. It names no other Red List status and no year, so nothing goes beyond Wikidata's 'least concern' (2021).",
+   "rests_on": [
+    "wp:Conservation_status/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The swan of the tundra",
+   "key_sha256": "7d874e0f78303040556f067243c66f41305a123fda3228fc93eb470ccc22bedb",
+   "note": "The title rests on 'As their common […]'. What stands under it (migratory 'like the other […]', the two subspecies) is carried by its grounds.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p5/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "e4c55ae7c2d5fece3df4983854afb9a4ed6e8e4685a7e6e39bccc38dbe551dc3",
+   "note": "The row shows 115–150 cm, which the sentence gives as the bird's 'length'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "5507c03d226881b165c4bd93d292c13f31b497bf902b8851c27fb68eaffdd386",
+   "note": "The row shows 168–211 cm, which the sentence gives as the 'wingspan', so 'wings, spread' is right.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing of Bewick’s Swan, 1899 book",
+   "key_sha256": "7867a75cc40c386ef9bec87aadddd077eae186afaf63c35598a79e59f3b9185a",
+   "note": "The book's 'wing about 21 in.' is in Saunders' 1899 manual and is said of Bewick's Swan. 'About 53.3 cm' keeps the hedge and converts the figure correctly.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8d714c672f9a89be32219f6c9592e5a15278777db051603cff6f937046af3bd0",
+   "note": "Everything under the title is length, wingspan, weight, wing, plumage, bill pattern and the sexes' sizes ('Pens ... slightly smaller than cobs'). All of it is size and look, and each line is carried by its sentence.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s6",
+    "wp:Description/p4/s5",
+    "wp:Taxonomy/p1/s1",
+    "wp:Description/p1/s5",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Family life and voice",
+   "key_sha256": "d2a6a833c171f912d919fc6388d6a9e4b1ee20dee62b8a7f8be447b6200d1d7b",
+   "note": "What stands under the title is pairing for life, young staying 'for the first […]', territorial versus gregarious behaviour, and calls, including the 1899 book's 'tong or boong'. All of it is family life and voice, and each line is carried by its grounds.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:lead/p3/s2",
+    "wp:Reproduction/p2/s3",
+    "wp:Reproduction/p2/s4",
+    "wp:Diet/p1/s4",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s3",
+    "wp:Vocalization/p1/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "52f0068872643629f15021c840e677f3d3263d5322a0f1bb54cd01945745b41d",
+   "note": "Under the title stand the 'least concern' status, the population estimates (nearly 170,000; about 20,000), the 'average lifespan […]', 'over 24 years', and hunting as 'the main cause […]'. These are conservation and life span, and the hedges are kept.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s4",
+    "wp:Ecology_and_biology/p1/s1",
+    "wp:Ecology_and_biology/p1/s2",
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Of England and Wales the book names only some parts of the coasts; both are filled whole. Scotland stands under “Lives”: the book names no season for it. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "5333fd73a751171ceb85e0d3cc6320ce58e5fd7faeaa4f668630985b1ffe5402",
+   "note": "The book names only \"some parts of the coasts of England and Wales\", and the map's words show both filled whole. The Scotland clause (\"in Scotland it is sometimes abundant\") names no season of its own, though it follows a clause about \"severe winters\"; the not-drawn list matches the map's words.",
+   "rests_on": [
+    "range2",
+    "range6",
+    "nest1",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "England, Wales, Scotland, Japan and China are filled from an 1899 book, the other lands for sentences of Wikipedia’s; each land is filled whole. Not filled: Korea, and the British Isles beyond England, Wales and Scotland. Alaska shows as a breeding land only.",
+   "key_sha256": "4fc7dcba9ccab17acbb907bb6f10fc0621bdff5d42fe957d122d045341d3036f",
+   "note": "The legend fills England, Wales, Scotland, Japan and China from Saunders 1899 and the rest from Wikipedia's sentences, each filled whole. Korea and the rest of the British Isles are not on the map, and Alaska stands only under Breeds; Korea covers two areas of the set, so leaving it unfilled is no fault.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range6",
+    "wp:C._c._columbianus_distribution/p1/s1",
+    "wp:C._c._bewickii_distribution/p1/s6",
+    "wp:C._c._bewickii_distribution/p1/s3",
+    "wp:C._c._columbianus_distribution/p1/s4",
+    "wp:C._c._bewickii_distribution/p1/s1",
+    "wp:C._c._columbianus_distribution/p1/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:C._c._bewickii_distribution/p1/s3",
+    "wp:C._c._bewickii_distribution/p1/s6",
+    "wp:C._c._columbianus_distribution/p1/s3",
+    "wp:C._c._columbianus_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in severe winters on some parts of the coasts of England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "22253759aa36a5fa402def4d489069732da0a1f05657828346b95723fac3a642",
+   "note": "\"of fairly frequent occurrence in severe winters on some parts of the coasts of England\" says the bird winters there. The book means only parts of the coast, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in severe winters on some parts of the coasts of England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3a24136f7742233db3a3da21e8e724370bf527532ee89d400b3caf1d174ae8ba",
+   "note": "The same words, \"in severe winters on some parts of the coasts of England and Wales\", carry Winters for Wales. The book means only parts of the coast, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Scotland it is sometimes abundant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "026195088221f4782bce9b4c3ce67bf607607110c88feb9924b048e4d5bc905d",
+   "note": "\"in Scotland it is sometimes abundant\" says the bird is found there, which carries Lives. The book stresses parts (\"especially in the Outer Hebrides\", the Orkneys), which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  }
+ ]
+}

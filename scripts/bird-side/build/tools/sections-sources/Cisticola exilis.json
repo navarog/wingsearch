@@ -1,0 +1,26 @@
+{
+ "bird": "Cisticola exilis",
+ "files": {
+  "sections/wikipedia/Golden-headed_cisticola.html": {
+   "url": "https://en.wikipedia.org/wiki/Golden-headed_cisticola",
+   "fetched": "2026-12-06T15:18:16Z",
+   "bytes": 193882,
+   "sha256": "9cd486b3c8602417a67b08df372a07e65a3ec5b03a496377c4b0eb712c0c05d5",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q795503.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q795503.json",
+   "fetched": "2026-12-05T03:02:02Z",
+   "bytes": 128545,
+   "sha256": "f07ece039d7c9aa21cde8f60e664f97680baf1675ba349c4930eb099a2ea825e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q795503.html": {
+   "url": "https://www.wikidata.org/wiki/Q795503",
+   "fetched": "2026-12-06T15:18:26Z",
+   "bytes": 458386,
+   "sha256": "c07a3d9cb635e318781311fc42d576c4261925cc41bc57e027ab8d1dc6fd06c3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

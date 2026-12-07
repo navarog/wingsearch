@@ -1,0 +1,1160 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Morus bassanus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The northern gannet catches fish by diving into the sea at high speed. No seabird of the northern Atlantic is larger.",
+   "key_sha256": "98f5c3dc1d59ee6bfff926437b9ddb280391cc0661721f10e271e82534a69455",
+   "note": "The grounds say it 'catches fish ... by making high […]' and 'is the largest […]'. 'No seabird ... is larger' says no more than that.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Speed on hitting the water: up to 100 […]",
+   "key_sha256": "3f5717cf947f0a594fbdafe6a3c984354a1fff0607dddeebbf5b944e9da78df8",
+   "note": "The grounds say 'hit the water […]'. The number, unit and hedge all match.",
+   "rests_on": [
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height it hunts from: up to 70 m",
+   "key_sha256": "9e92c3c035e0b267ae3c7a3eeebf27b98a43e2f16b21407ae6218696fe890efe",
+   "note": "The grounds say 'They forage from […]'. The figure and 'up to' are kept, and 'hunts from' fits 'forage from'.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "plunge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The plunge takes it down: up to 11 m",
+   "key_sha256": "ea44b7a5a01c826e95ac63deccde59512c8e1e894da78c0116999b210cfe4018",
+   "note": "The grounds say 'penetrate up to […]'. The figure is the depth the dive itself reaches, before the swim down, and the hedge is kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "swim",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Then it swims down, on average: 19.7 m",
+   "key_sha256": "fa0affccc9a879338fd77a91b7973050ed36d6c4a26aa5a17e45aeb3c2342e3e",
+   "note": "The grounds say 'they will swim […]'. The figure is kept and is correctly named as an average.",
+   "rests_on": [
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a dive the body is held straight and stiff, the wings angled back. The bird steers with wings and tail, and folds the wings against its body just before it hits the water.",
+   "key_sha256": "1a24cee2655ca872354f5a1c34216756c0237aa6883e29da4f8e286f9360a0b1",
+   "note": "The grounds say 'bodies straight and […] ... angled back', 'control the direction […]'.",
+   "rests_on": [
+    "wp:Feeding/p2/s3",
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its neck muscles are powerful, and a spongy plate of bone lies where the bill begins: both fit it for such dives. The nostrils lie inside the bill, and the bird can close them against the water.",
+   "key_sha256": "a36c2c70ac9b39adf97c664e5d8da3bffce7802bf7d48d4bbb531f9ea0411391",
+   "note": "The grounds say the body is 'adapted for plunge-diving ... including powerful neck […]'. They also say 'The nostrils are […]'.",
+   "rests_on": [
+    "wp:Adaptations_for_diving/p1/s1",
+    "wp:Adaptations_for_diving/p1/s2"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of an adult: 87–100 cm",
+   "key_sha256": "ebfb9d4deb552b27fcf9db690d6a8b1c515d4e814a65960a5da4b3d367ace252",
+   "note": "The grounds say 'An adult northern gannet ... is 87–100 cm ... long'. The span, unit and subject match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan of an adult: 170–180 cm",
+   "key_sha256": "fed7762fff9b03369dd1815a4060753a93fdc2e640a918943016b36ee70468ba",
+   "note": "The grounds say 'An adult northern […] ... wingspan'. The figure is correctly named as the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of an adult: 2.3–3.6 kg",
+   "key_sha256": "90fc63369af4b4e09aa7cc0c6691281cd6f2ab4c22b1f8e458d288656e0e0c12",
+   "note": "The grounds say 'An adult northern gannet ... weighs 2.3–3.6 kg'. The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown gannet is white, with wing tips of dark brown to black. A buff-yellow tinge on head and neck grows much stronger in the breeding season. The long bill is blue-grey, and bare black skin surrounds the eyes.",
+   "key_sha256": "438dee1db9942f9dd051e2d20b659ffd3f7b858acf469ea9ef1b25b697454d10",
+   "note": "Each part of the line is in the grounds: \"plumage is white […]\" and \"surrounded by black […]\".",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: plumage white, the primaries and their coverts black, the head “washed with amber-yellow”; the bill pale greyish with a greenish or bluish tinge.",
+   "key_sha256": "c12de1db556c674e9bcdd0f5d410bbfd6202f34ab238504a9507ea2efb704dd4",
+   "note": "Coues 1903 says \"Plumage white; primaries and their coverts black; head washed with amber-yellow\" and \"Bill pale grayish, tinged with greenish or bluish\". The source kind and year match.",
+   "rests_on": [
+    "look",
+    "bare"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird fresh from the nest is grey, from dark to slate-grey, with fine white speckles on its upperparts and wings. It gains more white season by season and is mature after five years; a 1903 book has the change complete when the third year ends.",
+   "key_sha256": "c8ab03cabb6cdb807f461b4b595a43644863908b5ff4e12e7a23c1d408f3750a",
+   "note": "The grounds say \"Fledglings are dark […] ... finely speckled with white\" and \"reach maturity after […]\". Coues 1903 says \"the change is completed at the end […] 3d year\".",
+   "rests_on": [
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s14",
+    "clears"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It normally nests in big colonies, on small rocky islands or on cliffs that overlook the ocean. Most colonies are on islands off the coast that have cliffs: from a cliff a gannet gets into the air more easily.",
+   "key_sha256": "091916377b8443a6d733381c38a24900dc753e4e7a8af1309fe2e4c3aa709892",
+   "note": "The grounds say \"normally nest in […]\" and \"mostly located on […]\". The hedges \"normally\" and \"mostly\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Atlantic mackerel and herring are its main food, so it needs water cool enough for those fish. How far north it breeds depends on the sea staying clear of ice in the breeding season.",
+   "key_sha256": "62ddfd8bea6dfc5cb2fdf4f222f1b3aff55a4bdc2f178d684539262ca4b1a0ff",
+   "note": "The grounds say \"water needs to […]\". They also say \"northern limit ... depends on the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "fishlen",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of the fish it mainly eats: 2.5–30.5 cm",
+   "key_sha256": "845055af515f005e5262301c673a0dee55fefa27454638e696d87088c1d18a21",
+   "note": "The sentence reads \"eat mainly fish […]\". The number, the unit and \"mainly\" all match.",
+   "rests_on": [
+    "wp:Feeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly fish that swim in shoals near the surface. Atlantic cod, smelt, haddock, anchovies and sardines are eaten too. Almost any small fish will be taken when the chance comes, and other small animals of the open sea, largely squid.",
+   "key_sha256": "87557e734ea649e33510709fda19c872f26a7d1aa7a7609b26c7990971e79544",
+   "note": "The grounds say \"mainly fish ... that shoal near […]\" and \"Sardines, anchovies, haddock […] ... are also eaten\". They also say \"Virtually any small fish ... or other small […]\".",
+   "rests_on": [
+    "wp:Feeding/p4/s1",
+    "wp:Feeding/p4/s3",
+    "wp:Feeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After a successful dive the fish is swallowed under water, before the bird comes up; a gannet never flies with a fish in its bill. To find fish that are hurt or have been thrown away, a gannet will follow a fishing boat, or cetaceans.",
+   "key_sha256": "e755731f88b19ba417b2ac105c34513ce239478731e443f15568c5229225995c",
+   "note": "The grounds say \"swallow the fish […]\" and \"follow fishing boats […]\".",
+   "rests_on": [
+    "wp:Feeding/p3/s2",
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "be64af46b513aaa8fa14c6a588906c2f67a61f732fcb48a2a9306d885a706fce",
+   "note": "The sentence reads \"Northern gannets lay […]\".",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days of incubation: 42–46 days",
+   "key_sha256": "d6737f1de33e0714136d5bd8a0bf57386c0928e4b09a6dc113e2cc3f1e60d2d1",
+   "note": "The sentence reads \"Incubation takes 42 […]\".",
+   "rests_on": [
+    "wp:Breeding/p5/s6"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at which the young fledge: 84–97 days",
+   "key_sha256": "67188a4c827992ee25599a3fe40e1be7cb4b722b5401240840c179081be606e9",
+   "note": "The sentence says the young 'fledge between 84 […]'. The figure, unit and span all match.",
+   "rests_on": [
+    "wp:Breeding/p7/s2"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is made of debris from the sea, seaweed, plants and earth, and the male usually collects all this. It is a compact cup, typically 30 to 60 cm high; over the years a nest can reach 2 m.",
+   "key_sha256": "e69f00e9577c3925482f18313a77698f36e8dacb2d38ffcc6ee7daa095c50bd0",
+   "note": "The grounds say nests are made […]' and that 'the males usually […]'. They also give 'compact cups typically […]' in height and 'Over years, nests […]'. The line keeps the hedges 'usually', 'typically' and 'can'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2",
+    "wp:Breeding/p4/s3",
+    "wp:Breeding/p4/s5"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: a nest of seaweed and a single egg, “3.00 × 2.00”, pale greenish-blue, flaked over with a white chalky substance.",
+   "key_sha256": "b9212ca1a0d30f1e7faef62af6084b29a51ee80c02ddd22ff2785193e4cc8ec5",
+   "note": "The source is Coues, Key to North American Birds, vol. 2, 1903, so the line rightly names a 1903 book. Its wording follows the book: 'Nest of seaweed; egg single, 3.00 × 2.00, pale greenish-blue flaked over with white chalky substance.'",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fresh egg has a translucent, pale blue shell, which fades to a chalky white that stains easily. It measures about 79 mm by 50 mm.",
+   "key_sha256": "cbc62ad28b1808ab1f4091113520dfd077c2c91c37e9bdd359d2d76c9a70e144",
+   "note": "The sentence says the egg is […] ... long by 50 mm ... wide' and the […]'. The line's 'about' keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A newly hatched chick has no feathers, and its colour is black or dark blue. White down covers it in its second week. A 1903 book puts it this way: the young hatch “naked, blackish, pot-bellied”, and are later covered with thick white or pale yellowish down.",
+   "key_sha256": "e0cd932d8e1cd1800323d7d28d7204474b8aeb8c8e8df2402becfb7a406f6df0",
+   "note": "The grounds say chicks are 'featherless […]' and 'In the second […]'. The quoted 1903 Coues text, 'naked, blackish, pot-bellied; later covered with thick white or pale yellowish down', is given correctly.",
+   "rests_on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s2",
+    "hatch"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long, narrow wings are set towards the front of its body, which makes good use of air currents in flight. Even in calm weather it can reach 55 to 65 km/h. Other seabirds manoeuvre better in the air, though, and a gannet walks with difficulty.",
+   "key_sha256": "da604196f5476b0cb1597b20d3b26dfd2f459236f261a0391ddfb1de016504fc",
+   "note": "The grounds give 'long and narrow ... positioned towards the […]' and 'Even in calm […]'. They also say 'cannot manoeuvre in […]' and 'walk with difficulty'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a loud, vocal bird, above all in the colony. The typical call is harsh, an “arrah-arrah”, or else “urrah-urrah”; a gannet gives it on arriving, or when it challenges another gannet in the colony.",
+   "key_sha256": "314e1742ef6b25909cec85fe976838ca3d30bc40c380a2f276026d6a00964430",
+   "note": "The grounds say 'a loud and […]' and 'harsh arrah-arrah […]'. The line keeps both.",
+   "rests_on": [
+    "wp:Call/p1/s1",
+    "wp:Call/p1/s2"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "According to the ornithologist Nelson, a gannet can tell the call of its own mate, of its chicks and of the birds on neighbouring nests.",
+   "key_sha256": "1e1c31ea3f96dc17656e45f5209d6b2f3e9982b396922a56f1c606c2c632d87e",
+   "note": "The grounds say 'According to Nelson […]'. The second ground names 'The ornithologist Bryan Nelson', which carries the word 'ornithologist'.",
+   "rests_on": [
+    "wp:Call/p1/s5",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair may stay together through several seasons, perhaps all their lives. When the male comes back to the nest, the two face each other breast to breast and fence rapidly with their bills while calling loudly.",
+   "key_sha256": "9ab04e7e03feedcf1b5a5a8b9b0485045118c93f5e6de790ea57d7b73b2a8d18",
+   "note": "The grounds say pairs 'may remain together […]' and give a 'fencing display […]'. They describe the birds 'breast to breast' who 'fence and scissor […]'. The line keeps 'may' and weakens the rest to 'perhaps'.",
+   "rests_on": [
+    "wp:Breeding/p8/s4",
+    "wp:Displays/p2/s5",
+    "wp:Displays/p2/s6",
+    "wp:Displays/p2/s7"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "col1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nests always stand close together, on average 2.3 to a square metre. Male and female both defend the space round their nest fiercely, and fights between males that hold a nest for the first time can last up to two hours, with serious injuries as a result.",
+   "key_sha256": "bf785ce6dfe2b1d3dc78c2cbe8b1d87001754a62e161c9321b02ed4b7b7b9e78",
+   "note": "The grounds say 'nests are always […]' and 'Both sexes fiercely […]'. For the fights between males first occupying nests they say 'Such fights can […]'. The line keeps 'can' and 'up to'.",
+   "rests_on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s6",
+    "wp:Displays/p1/s5",
+    "wp:Displays/p1/s6"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scotland, Ireland, Wales and Québec are each filled whole for one sentence, which names only the sites of the largest colonies there or, for Québec, an island off its coast.",
+   "key_sha256": "9e99808e544ce2a87b190a8d29b38430a866a97625622c10a2a73caa5e8e69ac",
+   "note": "The sentence names only the largest colonies: Bass Rock, St. Kilda and Ailsa Craig 'in Scotland', Sceilg Bheag 'in Ireland', 'Grassholm in Wales […]'. The legend fills each of these four lands as Breeds for that one sentence.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It nests in colonies on either side of the North Atlantic. Over two-thirds of all the birds in the world breed round the British Isles’ coasts.",
+   "key_sha256": "a4b2176bc09f3b68eaa6df94c680c404e85bf0c7377a30ccd52026d2433d42b3",
+   "note": "'colonies on both […]' carries the first sentence. 'More than two […]' means the gannet's world population, but 'all the birds in the world' can be read as all birds of every species.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Breeding_colonies/p1/s5"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest colonies: Grassholm in Wales; Little Skellig in Ireland; Bonaventure Island off Quebec’s coast; and, in Scotland, Ailsa Craig, St. Kilda and the Bass Rock, which had 75,000 pairs in 2014.",
+   "key_sha256": "7290804266a0302779024432acc64efb5a175414b38f936f852b1bfb338a40f6",
+   "note": "'the largest of […] ... Ailsa Craig ... in Scotland, in […]'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After breeding, many adults make for the Mediterranean’s west by way of the Strait of Gibraltar; other birds follow the Atlantic coast of Africa as far as the Gulf of Guinea. Immature birds from Canada’s colonies travel far further south than adults do and reach the Gulf of Mexico.",
+   "key_sha256": "f2aa27a3b633be9b3ffdf30f68e5361a7390ede5317ce77fe7629e5ab56a4ae3",
+   "note": "'Many adults migrate […]'; 'Immature ... from colonies in […]'.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "nests39",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests in 22 colonies in 1939, roughly: 83,000 nests",
+   "key_sha256": "7624f96b9e83cfe9fbbf7188f7392371e9fab4c5415b79a9189c8c4306e1c237",
+   "note": "'In 1939, there […]': 'some' is kept as 'roughly'.",
+   "rests_on": [
+    "wp:Threats_and_conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "nests04",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests in 45 colonies, 2004 survey, roughly: 361,000 nests",
+   "key_sha256": "4234994165abad243db428e7e36c5a22dcccfe2db7a9c91b303c9de7682023b2",
+   "note": "'A 2004 survey […]': 'some' is kept as 'roughly'.",
+   "rests_on": [
+    "wp:Threats_and_conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The population seems to be growing by 3% to 5% a year, though the growth is concentrated in only a few colonies. In the past its numbers were greatly reduced by loss of habitat, the taking of eggs and the killing of adults for meat and feathers.",
+   "key_sha256": "fe4d6cbedd5c93bc863523371a176b5d3988d69b3cb0153a4bee8901a5ec60a5",
+   "note": "'apparently growing between […]'.",
+   "rests_on": [
+    "wp:Threats_and_conservation_status/p1/s2",
+    "wp:Threats_and_conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2022 an outbreak of H5N1, an avian influenza, killed gannets in great numbers at colonies all over the North Atlantic. Unusually many deaths were recorded at 40 colonies, about 75% of all that are known; on the Bass Rock the count of occupied nest sites dropped by at least 71%.",
+   "key_sha256": "e3a4918907e5f97b476c4eeb471db1e1eb92ddc0b70a41eded338b7d03d41079",
+   "note": "'the 2022 H […]%'.",
+   "rests_on": [
+    "wp:Threats_and_conservation_status/p4/s1",
+    "wp:Threats_and_conservation_status/p4/s2",
+    "wp:Threats_and_conservation_status/p4/s3",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A brooding gannet holds its egg wrapped in its warm, webbed feet. Just before the chick starts to hatch, it lets the egg go, so that the shell does not break under the adult’s weight.",
+   "key_sha256": "d0b1d461a1320290ba0b426020b2709573e24d1efeaa38f78cd3dc43071a5b96",
+   "note": "'the egg is […]'.",
+   "rests_on": [
+    "wp:Breeding/p5/s6",
+    "wp:Breeding/p5/s7"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young gannet leaves by launching itself from a cliff and flying: there is no way to practise that beforehand. Afterwards it stays out at sea and learns to fly and to fish.",
+   "key_sha256": "febdf6286a62e53473947f76ee42be283b742c990a5c1d727d703d0800f8ffe8",
+   "note": "'departing by launching […]'.",
+   "rests_on": [
+    "wp:Breeding/p7/s2",
+    "wp:Breeding/p7/s5"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On St Kilda, a remote island, islanders once paid their rent in gannet feathers, which went into pillows and furniture. The stomachs held oil made from the carcasses, and breastbones became wicks for lamps.",
+   "key_sha256": "6f5c3df5a131984b38699b332126d15d661afc26e667a775ce56a20915879666",
+   "note": "Grounds: 'remote island of […]'. The line adds nothing to these.",
+   "rests_on": [
+    "wp:St_Kilda/p1/s1",
+    "wp:St_Kilda/p1/s3",
+    "wp:St_Kilda/p1/s4"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the bird in 1758 as Pelecanus bassanus. The word bassanus points to the Bass Rock (Firth of Forth); a 1903 book, which names the bird S. (D.) bassana, likewise notes: “Of Bass Rock, Firth of Forth.”",
+   "key_sha256": "512face444b2d6d81db9a6f7a1249b3e4e6f10ec5eaecf1acb2588b12e341375",
+   "note": "Grounds: 'Linnaeus… 1758… Pelecanus bassanus', 'bassanus is from […] the 1903 Coues book's 'S. (D.) bassa'na. (Of Bass Rock, Firth of Forth.)'. The line only drops the stress mark.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s6",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The genus name Morus comes from the Ancient Greek moros, “foolish”: breeding gannets and boobies show so little fear that they are easily killed.",
+   "key_sha256": "a1aa055fe5488881117c31ca710e619ddd933ed2541956bf1bcf1fef00bcfbfa",
+   "note": "Grounds: 'Morus is derived […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Gannet” comes from the Old English ganot, “strong or masculine”, and shares an Old Germanic root with “gander”. Because of the bird’s feeding habits the word is also slang for a glutton, a use first recorded in 1929.",
+   "key_sha256": "ce432e5c01a618a0ec7f8fea0f5dad52f7b046cd0ec10c2528ce75e9f16f0e9a",
+   "note": "Grounds: 'Old English ganot […]' and 'slang for a […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s3",
+    "wp:Taxonomy/p3/s9"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Old names such as solan, solan goose or Soland goose go back to a hypothetical Scottish Gaelic word, sulan, which was borrowed from Old Norse sula. It literally means “cleft stick”, after the black wing tips that cross on a perched gannet.",
+   "key_sha256": "fb50b9ccc9fd57b30c2cf6ae02bc75b64934a7f094dbaa00b27924226c062764",
+   "note": "Grounds: 'derive from a […]' and 'literal meaning is […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s4",
+    "wp:Taxonomy/p3/s5"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists these names: Common Gannet, White Gannet, Solan or Soland Goose, Jan van Gent, Grand Fou.",
+   "key_sha256": "7333d97c3dca920c2fe269427e672765b7d029db7f84cefb828e33b7b27a23f8",
+   "note": "The 1903 Coues book lists 'Common Gannet. White Gannet. Solan or Soland Goose. Jan van Gent. Grand Fou.' The line gives the same names.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "At times it goes deeper still, past 25 m.",
+   "key_sha256": "ed45bb9e75b1ca217d13a738ce16adad39ef88a3277ec16917f439f2a9216004",
+   "note": "Grounds: 'they will swim […])'. The line's 'at times' keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Feeding/p2/s6",
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “North Atlantic coasts”, and the map does not draw it: the coasts of an ocean, not a land; no area of the map’s set has that name.",
+   "key_sha256": "87112eaecf3354fb4c124d001f309145859dc71c5ee77ce8d71b817078734bb2",
+   "note": "The book's 'North Atlantic coasts' names the coasts of an ocean, not a land of the map's set.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Bass Rock in […] Bonaventure Island and Gannet Rock”, and the map does not draw it: two rocks and an island, which the book places in a firth and in a gulf of the sea; no area of the map’s set has any of these names.",
+   "key_sha256": "79787ba023ce1b6c5e42d9a5dd2f6980839caa5c4aa1424e63fd3d446813b207",
+   "note": "The book names 'Bass Rock in […] Bonaventure Island and Gannet Rock in the Gulf […]': two rocks and an island, placed in a firth and a gulf, and none of them is an area name.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. to Africa and the Gulf of Mexico in winter”, and the map does not draw it: a limit (“S. to”): the book gives the two as the southern ends of the winter range, not as places of their own, and the second is a gulf of the sea.",
+   "key_sha256": "b1572d02279d2f4db3f2a6f57b82fc09366e691247a58087e2c0523ef53fe25d",
+   "note": "The book's 'S. to Africa and the Gulf of Mexico in winter' is a southern limit of the winter range, and the Gulf of Mexico is a gulf of the sea.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s, which names where the largest colonies are; each land is filled whole. England, Northern Ireland and the rest of Canada stay plain. No winter land is drawn: the line on its travels after breeding names seas and coasts. What the 1903 book names is not drawn either.",
+   "key_sha256": "57840dabf983eb718764605a7831e9eb8c3c6a840ac1c93d48ba33b41f4013cd",
+   "note": "The map fills only the lands of the 'largest colonies' sentence (Scotland, Ireland, Wales, Québec), and the map record says the 1903 Coues book is 'Named in the book, not drawn'. The post-breeding lines name only the Mediterranean, the Strait of Gibraltar, Africa's Atlantic coastline, the Gulf of Guinea and the Gulf of Mexico, which are seas and coasts.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Breeding_colonies/p1/s5",
+    "wp:lead/p2/s1",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5",
+    "range"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Scotland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a466ef1c56ded9362cc4cad54aa27573f427f28bb252ab0ae0272cf653efa09c",
+   "note": "The sentence places nesting colonies at 'the Bass Rock … St. Kilda … and Ailsa Craig … in Scotland', with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "079fc5d88ad6e2881e0ebb1530180c05cf704e280983bb88bff6399ae24d98a5",
+   "note": "The sentence names a nesting colony 'in Ireland (Sceilg […])', with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Wales”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9cf8b9ea5427aed7e4ac10adde5d325619f9f709767efe5f3cd5c38412a296c0",
+   "note": "The sentence names a nesting colony at 'Grassholm in Wales', with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Québec” is filled and listed under “Breeds”, for these words of Wikipedia’s: “off the coast […]”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2c5e5813d5e878e0d873469a44592b2f0660471deb01e4e8d65be28887a25001",
+   "note": "The sentence puts the colony at 'Bonaventure Island … off the coast […]'. It says the island lies off Quebec's coast but does not say it is part of Quebec, so it is unclear whether the 'a part fills the land' clause applies.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c993da66ac90669031acc7df1470bc6e29473be99f3d2b1c032b01a1e4c9e2d2",
+   "note": "The sentence says the IUCN 'considers it a […]', which is the same status, and it gives no year.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "dff229292e2fe9c9d796aeaf49a382099f8c3fbd230a2e04419d4ee75dc2155b",
+   "note": "The sentence gives only a 1992 IUCN population estimate ('some 526,000'), not a Red List status.",
+   "rests_on": [
+    "wp:Threats_and_conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f3068b20266f106c28cc4df7a4f3060e732cb31cca51939544c05a5c31c37631",
+   "note": "The sentence gives only a revised population estimate ('between 950,000 and […]'), not a Red List status or a year for one.",
+   "rests_on": [
+    "wp:Threats_and_conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e23ee4742f1d7be485d766045b92e3a2feb58cc6e00327c7058b83089adc33bd",
+   "note": "The sentence says 'The IUCN lists […]', which matches and gives no newer year.",
+   "rests_on": [
+    "wp:Threats_and_conservation_status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The plunge dive",
+   "key_sha256": "521107ab50256974440b57b94cec7106ab7e69e81944589ad0b6172004cda0c6",
+   "note": "The part's lines rest on 'high-speed dives […]' and the dive speeds, heights and depths, so the title is true of what it stands over and claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:lead/p1/s3",
+    "wp:Feeding/p2/s5",
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s6",
+    "wp:Feeding/p2/s6",
+    "wp:Feeding/p2/s3",
+    "wp:Feeding/p2/s4",
+    "wp:Adaptations_for_diving/p1/s1",
+    "wp:Adaptations_for_diving/p1/s2"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "25a86c304e3492f8855fb343e58a9e1e2bdaaca89b71dc62904af37a8255b785",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903, for \"extent 6 feet, more or less\", so the book and year are right.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length",
+   "key_sha256": "f5a5027f1519e62d003946178ed8a14840f4ff6c8b574dca46b340945703c6d7",
+   "note": "The sentence says the adult \"is 87–100 cm … long\", which is the figure under the label.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the spread wings",
+   "key_sha256": "134e6c4ae15dd745f87093e1268e989d25b83b7b5bb57171b5cdd3361012dccb",
+   "note": "\"170–180 cm … wingspan\": a wingspan is the span across the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, in a 1903 book",
+   "key_sha256": "d16ee8fbf358006086647f81177287ea4c448daeb2b541e5a37269857f74e91f",
+   "note": "Coues 1903 gives \"Length 3 feet or more\"; 91.4 cm or more is the same figure in metric, and the label names the length.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing, in the 1903 book",
+   "key_sha256": "bf304926d8e7e4cde615438062ec970a579c07777ca012a63b11b668f4d7a8a2",
+   "note": "Coues 1903 gives \"wing 17.00–21.00 inches\", and the label names the wing, not the wingspan.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "157e62bf1c2badb3463941f5823c6f8a72ed645be39b78e916d8d4cae587696d",
+   "note": "Under the title stand the length, wingspan, weight and Coues figures, then plumage, bill and eye skin and the young birds' plumage; all are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "ext",
+    "wp:Description/p1/s1",
+    "len",
+    "wing",
+    "wp:lead/p1/s5",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s6",
+    "look",
+    "bare",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s14",
+    "clears"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "dfbe903749af57d2d5c3c29b32270498abb4e4744f507606c4390c8194d459d9",
+   "note": "Coues 1903 says \"egg single\", and that is what the label stands over.",
+   "rests_on": [
+    "eggone"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "\"The game card: nest: ground.\"",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4a3d588b00d0107797a633ede229cfcfa9cda33e6526a28e7c044521dffa948a",
+   "note": "Under the title stand flight, calls, call recognition, pair bonds with the fencing display, and nest defence and fights; all are behaviour or voice.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s5",
+    "wp:Call/p1/s1",
+    "wp:Call/p1/s2",
+    "wp:Call/p1/s5",
+    "wp:Taxonomy/p1/s7",
+    "wp:Breeding/p8/s4",
+    "wp:Displays/p2/s5",
+    "wp:Displays/p2/s6",
+    "wp:Displays/p2/s7",
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s6",
+    "wp:Displays/p1/s5",
+    "wp:Displays/p1/s6"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It nests in colonies on either side of the North Atlantic. Over two-thirds of all northern gannets in the world breed round the British Isles’ coasts.",
+   "key_sha256": "8f8fc58b2b8e3b586020155a920378e07f878272e44dddca4b01885343538210",
+   "note": "\"Both sides of […]\" becomes \"either side\". \"More than two […]\" becomes \"over two-thirds of all northern gannets in the world\". Nothing is added or lost.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Breeding_colonies/p1/s5"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s, which names where the largest colonies are; each land is filled whole. England, Northern Ireland and the rest of Canada stay plain. No winter land is drawn: the line on its travels after breeding names seas and coasts. What the 1903 book names is not drawn either.",
+   "key_sha256": "2d69087e467baee71631221846c098fbb74e4d667f680436345f9b5d1101ae13",
+   "note": "The map rests only on the colonies sentence and fills Scotland, Ireland, Wales and Québec, so England, Northern Ireland and the rest of Canada stay plain. The after-breeding sentences name the Mediterranean, the Strait of Gibraltar, Africa's Atlantic coastline and the Gulf of Guinea and Mexico, and the map lists the 1903 book's names as \"not drawn\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Breeding_colonies/p1/s5",
+    "wp:lead/p2/s1",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5",
+    "range"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Québec” is filled and listed under “Breeds”, for these words of Wikipedia’s: “off the coast […]”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5f447406764b9ec20511ca44240587cc310507f7fe6bcf96ab29fb56ed1117ef",
+   "note": "The sentence says \"Bonaventure Island (60,000 […]\": the colony is placed off Quebec's coast and Quebec serves as a reference point. The grounds do not say the island is part of Quebec, so it is unclear whether they carry \"breeds\" in the land Québec.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Scotland, Ireland and Wales are each filled whole for one sentence, which names only the sites of the largest colonies there. Canada is filled whole for another sentence, which speaks of colonies in Canada; they lie in a gulf and on islands off its eastern coast.",
+   "key_sha256": "772a9da9c39f0e8dfca53b150500286fb7de814fc6ace620521bf482bf3cd414",
+   "note": "Scotland, Ireland and Wales do rest on the 'largest of […] … Grassholm in Wales' sentence. But the Canada fill rests on 'Immature northern gannets […]', which does not say the colonies lie 'in the Gulf […]'; only the separate breeding-range sentence says that, so the line can be read as giving the filling sentence words it lacks.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Migration/p1/s5",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled only for two sentences of Wikipedia’s, which speak of the colonies; each land is filled whole. England and Northern Ireland stay plain. No winter land is drawn: the line on its travels after breeding names seas and coasts. What the 1903 book names is not drawn either.",
+   "key_sha256": "cadb96e18a080183d494a204d2b039bde23850e6f172b9c1bc9e415316f00397",
+   "note": "The fills rest on the largest-colonies sentence (Scotland, Ireland, Wales) and on 'from colonies in Canada' (Canada), both about colonies. The after-breeding lines name the Mediterranean, the Strait of Gibraltar, Africa's Atlantic coastline and the Gulf of Guinea and of Mexico, and the map lists the 1903 book's words as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Migration/p1/s5",
+    "wp:lead/p2/s1",
+    "wp:Breeding_colonies/p1/s5",
+    "wp:lead/p2/s1",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5",
+    "range"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f1a60055f6af38e4b5c6714f271b14c3df0b783bb629d25051a2c9782ee6ad50",
+   "note": "'colonies in Canada' names Canada as a place where the bird has breeding colonies, without hedge, which carries Breeds. The rest of the sentence is about where the immatures go.",
+   "rests_on": [
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Scotland, Ireland and Wales are each filled whole for one sentence, which names only the sites of the largest colonies there. Canada is filled whole for another sentence, which speaks of colonies in Canada and does not say where in that land they lie.",
+   "key_sha256": "91a119293a8111f7c64c103c165e3d2eba1163a9cce18f9e907cdca209a63fc5",
+   "note": "The first sentence names only the largest colonies: Bass Rock, St. Kilda and Ailsa Craig in Scotland, Sceilg Bheag in Ireland and Grassholm in Wales, and the legend fills all three from it. The legend's word \"Canada\" comes from the second sentence, \"from colonies in Canada\", which gives no place within Canada; the first sentence's \"off the coast […]\" is not the ground the legend cites for Canada.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Scotland, Ireland and Wales are each filled whole for one sentence, which names only the sites of the largest colonies there. Canada is filled whole for another sentence, which speaks of colonies in Canada and does not say where in that land they lie.",
+   "key_sha256": "1a3fb7e4b4227bfcebae336e0cb47699f48b225a339d579772d2db4b175c69bd",
+   "note": "Scotland, Ireland and Wales rest on the sentence naming the largest colonies (Bass Rock, St. Kilda, Ailsa Craig, Sceilg Bheag, Grassholm). Canada rests on 'Immature northern gannets […]', which names no place within Canada. The line describes both correctly.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Morus bassanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The map is filled only for two sentences of Wikipedia’s, which speak of the colonies; each land is filled whole. England and Northern Ireland stay plain. No winter land is drawn: the line on its travels after breeding names seas and coasts. What the 1903 book names is not drawn either.",
+   "key_sha256": "202574532a8bde985325d30b2e99a381db4df96d9924fa7643c7a361d0dc15da",
+   "note": "The map's grounds are only the colonies sentence and the 'colonies in Canada' sentence, and its Breeds list is Scotland, Ireland, Wales, Canada, so England and Northern Ireland are plain. The post-breeding lines name the Mediterranean, the Strait of Gibraltar, Africa's Atlantic coastline and the Gulfs of Guinea and Mexico, and no winter area is drawn; Canada rests on Wikipedia's words, not on the 1903 Coues book.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Migration/p1/s5",
+    "wp:lead/p2/s1",
+    "wp:Breeding_colonies/p1/s5",
+    "wp:lead/p2/s1",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5",
+    "range"
+   ]
+  }
+ ]
+}

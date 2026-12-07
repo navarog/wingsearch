@@ -1,0 +1,94 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "g-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "from the bird's golden breast.) (straight apostrophe ')",
+     "picture_has": "from the bird’s golden breast.) (curly apostrophe ’)",
+     "class": "quotes"
+    }
+   ],
+   "note": "Only difference is the straight apostrophe in 'bird's' where the print has a typographic (curly) apostrophe. Letters and punctuation otherwise agree. The stress mark in ICTE'RIA is printed as a slanted prime-like stroke; not counted as a difference. The Greek word reads as iota with breathing and acute, then κτερος with final sigma, agreeing with the words; the breathing over the iota is very small at this size and looks like a smooth breathing, but smooth versus rough cannot be decided with certainty.",
+   "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Read at 250% and the Greek word at 500% and 1000%. Print: \"ICTE'RIA. (Gr. ἴκτερος, ikteros, the jaundice; hence, yellowness; from the bird’s golden / breast.) CHATS.\" The first Greek letter carries a comma-shaped (smooth) breathing followed by an acute, as in words (U+1F34); final sigma; curly apostrophe in bird’s.",
+    "words": "ICTE'RIA. (Gr. ἴκτερος, ikteros, the jaundice; hence, yellowness; from the bird’s golden breast.) Chats."
+   },
+   "words": "ICTE'RIA. (Gr. ἴκτερος, ikteros, the jaundice; hence, yellowness; from the bird's golden breast.) Chats."
+  },
+  "s-1": {
+   "same": true,
+   "words": "I. vi'rens. (Lat. virens, being green. Figs. 195, 196.) Yellow-breasted Chat. Polyglot. Clown. Charlatan. Mountebank."
+  },
+  "f-1": {
+   "same": true,
+   "words": "I. v. longicau'da. (Lat. longus, long; cauda, tail.) Long-tailed Chat."
+  },
+  "open-1": {
+   "same": true,
+   "note": "The diaeresis on the e of 'aërial' is present in print.",
+   "words": "An exclusive inhabitant of low tangled undergrowth, and oftener heard than seen, except during the mating season, when it performs the extravagant aërial evolutions for which, as well as for the variety and volubility of its song, it is noted."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "Nest in crotch of a bush near the ground"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs 3–5, very variable in size and markings"
+  },
+  "genus-1": {
+   "same": true,
+   "words": "Of largest size for this family. Form stout. Coloration simple, chiefly olive, yellow, and white. Sexes alike."
+  },
+  "look-1": {
+   "same": true,
+   "note": "Signs in print: male then female, colon. Print continues 'white;'; the semicolon lies after the quoted stretch.",
+   "words": "Adult ♂ ♀: Bright olive-green, below golden-yellow, belly abruptly white"
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length about 7.50"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent about 10.00"
+  },
+  "range-1": {
+   "same": true,
+   "words": "Eastern U. S., N. to Massachusetts, S. Minnesota, and S. Ontario; breeds throughout its range; winters through E. Mexico to Central America."
+  },
+  "frange-1": {
+   "same": true,
+   "words": "Middle and Western Provinces of the U. S."
+  },
+  "cap195-1": {
+   "same": true,
+   "note": "Caption type is very small; the final mark after 'Chat' reads as a full stop, agreeing with the words.",
+   "words": "Fig. 195. — Yellow-breasted Chat."
+  },
+  "cap196-1": {
+   "same": true,
+   "words": "Fig. 196. — Yellow-breasted Chat, nat."
+  },
+  "cap196-2": {
+   "same": true,
+   "words": "size. (Ad. nat. del. E. C.)"
+  },
+  "rh-1": {
+   "same": true,
+   "words": "MNIOTILTIDÆ: AMERICAN WARBLERS."
+  },
+  "same-1": {
+   "same": true,
+   "words": "Little difference with age, sex, or season in the plumage of this rich bird"
+  },
+  "bill-1": {
+   "same": true,
+   "words": "bill blue-black; feet plumbeous."
+  }
+ }
+}

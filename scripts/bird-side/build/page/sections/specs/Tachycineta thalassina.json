@@ -409,6 +409,7 @@
     {
      "area": "US-AK",
      "kind": "lives",
+     "rule": "part",
      "word": {
       "id": "mapw2",
       "wpw": "wp:Distribution/p1/s3",

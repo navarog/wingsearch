@@ -1,0 +1,863 @@
+{
+ "bird": "Zapornia tabuensis",
+ "slug": "spotless-crake",
+ "name": "Spotless Crake",
+ "sources": {
+  "wikipedia": "Spotless_crake",
+  "wikidata": "Q28122937"
+ },
+ "why": [
+  "The lead is how well the bird hides: the article has it shy and rarely seen, with a loud purring among its calls, and the 1873 book could hear its purring note on every side and hardly get a glimpse of it. A bird that is heard and not seen is a thing a child can hold on to.",
+  "The packet names no figure of the book, so the page has no picture. Numbers are drawn where the sources give them: the length beside the spread wings and the 1873 book’s own measure on one ruler, the clutch and the days on the eggs. The 1873 book stands where it watched the bird: its food, its running, swimming and diving, the cat that caught it, the chicks that dived. The map is the book’s Australia, Tasmania, Tonga and Fiji with four places from two sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Heard, but hardly seen",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This crake is a shy bird of swamps thick with plants, and it is rarely seen.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Distribution_and_habitat/p2/s8",
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1873 book found it easier to hear than to see. In the book’s words:",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "nest1",
+      "from": "although its low purring note",
+      "to": "a glimpse of the bird."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Notes a second in its loudest call",
+       "stat": {
+        "id": "notes",
+        "fig": "25",
+        "unit": "notes",
+        "as": "notes which are roughly 25 per second",
+        "on": [
+         "wp:Description/p3/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "One of its calls is a loud purring. Its high-pitched purr is thought to be its song.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long an adult can get",
+       "stat": {
+        "id": "len",
+        "fig": "17–20",
+        "unit": "cm",
+        "as": "17 – 20 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How wide its wings can reach",
+       "stat": {
+        "id": "span",
+        "fig": "26–29",
+        "unit": "cm",
+        "as": "26 – 29 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "What an adult can weigh",
+       "stat": {
+        "id": "weight",
+        "fig": "40–50",
+        "unit": "g",
+        "as": "between 40 – 50g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "weight-book",
+         "word": "size3",
+         "from": "two ounces",
+         "to": "two ounces"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Total length in an 1873 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len1"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Head, neck and underside are bluish-grey; back and wings are a dark reddish-brown. The bill is black, and the deep red eyes stand out sharply against the head.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird is like an adult, but duller, paler and browner. Its eyes are brownish-orange and begin turning red as it matures.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of freshwater wetlands, and likes best a wetland or swamp with dense plants for its nest. It can be found feeding on open mud near such plants; when disturbed it goes back in among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p4/s2",
+       "wp:Distribution_and_habitat/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It has also been found in swamps made up of flax, cabbage tree and tussock sedge, but raupo tends to be its favourite.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s5"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "An 1873 book, too, found it especially in dense beds of raupo, which gave it plenty of shelter.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "On certain small islands off the coast, where wetlands are scarce, it is known to live and feed in dry forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "size3",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits” and a beetle for “insects”. “Insects” is an 1873 book’s word; “seeds” and “fruits” are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats plants and animals alike. From plants it takes seeds and fruits, the shoots of grasses and the leaves of water plants.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats insects, as adults and as larvae, with beetles among them, and spiders, worms, mollusks and crustaceans. And carrion: animals found dead.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1873 book lists small freshwater mollusks, insects, seeds of water plants and the tender blades of various grasses. Its thin toes, the book says, are well suited to crossing the oozy marsh in search of food.",
+      "on": [
+       "size3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "between 2 and 5 eggs",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "20–22",
+        "unit": "days",
+        "as": "between 20 – 22 days",
+        "on": [
+         "wp:Breeding/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Grasses woven together make the nest, which sits among raupo and tussock sedge. Nests have been found 30 to 50 cm up from the water.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The laying season runs from late August until January is over. An egg is pinkish or a dull, creamy brown, with faint chestnut-coloured flecks.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Both parents sit on the eggs. The chicks stay in the nest for four days at most; then both parents rear them for 4 to 5 months.",
+      "on": [
+       "wp:Breeding/p2/s6",
+       "wp:Breeding/p2/s9",
+       "wp:Breeding/p2/s10"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "A chick only three days out of the egg can already catch live prey.",
+      "on": [
+       "wp:Breeding/p2/s9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1873 book says it seldom takes wing, and then only for a very short distance. But it runs rapidly, swims very gracefully, often dives to escape its enemies, and threads its way among close-growing reed stems with wonderful speed.",
+      "on": [
+       "flight1",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "If predators are about, parents may pretend to be injured to draw their attention away.",
+      "on": [
+       "wp:Threats/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It has various calls, and little is known of what each one means. They include a “pit-pit” that is sharp and high-pitched, a bubbling sound, and a “mook” that changes in pitch and loudness.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-AUS",
+       "su-AUA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "the whole of Australia, Tasmania",
+       "to": "the whole of Australia, Tasmania"
+      }
+     },
+     {
+      "area": [
+       "TON",
+       "FJI"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2b",
+       "from": "Tonga, and Fiji groups",
+       "to": "Tonga, and Fiji groups"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "the islands in Bass’s Strait",
+       "to": "the islands in Bass’s Strait"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2b",
+       "from": "the Society",
+       "to": "the Society"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2b",
+       "from": "probably over the whole extent of the Polynesian archipelago",
+       "to": "probably over the whole extent of the Polynesian archipelago"
+      },
+      "why": "the book says only “probably”: a guess, not a place where it reports the bird"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "over both Islands",
+       "to": "over both Islands"
+      },
+      "why": "the words hold no name of a land; the book, a history of New Zealand’s birds, means that country’s two main islands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Australia’s mainland and Tasmania are filled whole for what an 1873 book reports from Mr. Gould, and Tonga and Fiji for the book’s own words. The book’s “both Islands” name no land: New Zealand is filled for a sentence of Wikipedia’s instead.",
+    "on": [
+     "range2",
+     "range2b",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "New Zealand"
+     }
+    },
+    {
+     "area": "PHL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Philippines"
+     }
+    },
+    {
+     "area": [
+      "su-PNX",
+      "ID-PA",
+      "ID-PB"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Guinea"
+     }
+    },
+    {
+     "area": "NFK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Norfolk Island"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from an 1873 book and from two sentences of Wikipedia’s. New Zealand is filled whole, though the lines below give the South Island few birds. Of Indonesia only its part of New Guinea is filled; Melanesia and Polynesia are not filled as wholes. The Moluccas, the Marquesas, the Tuamotus and Oeno are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is spread widely over the South Pacific: the Philippines and Indonesia, the Moluccas and New Guinea, Australia with Tasmania, Norfolk Island, Melanesia, and south-west Polynesia with New Zealand.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Its range reaches over the southern Pacific as far as the Marquesas Islands, and to the south-east down the chain of the Tuamotus to Pitcairn’s Oeno island.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In New Zealand it lives all over the mainland. The South Island has few, in just a handful of isolated groups; in the North Island it is spread far more widely, though its groups are still few.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Why so few in the south? One belief is that the marsh crake, a more dominant rail whose habitat is very similar, pushes it out. Or the reason may be that it bears the South Island’s colder climate less well.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It has also been found on many islands off the coast: the Chatham Islands, Poor Knights Island, the Kermadec Islands and Manawatāwhi (the Three Kings Islands) among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Mammals that hunt have been introduced, and they put the crake in danger: rats, mustelids, dogs and cats. Of these, cats appear to be the main threat.",
+      "on": [
+       "wp:Threats/p1/s1",
+       "wp:Threats/p1/s2",
+       "wp:Threats/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Habitat has been cleared too: swamps were drained and land cleared for farming, mainly when Europeans arrived. Water pollution and damage to wetlands from grazing are major threats as well.",
+      "on": [
+       "wp:Threats/p1/s5",
+       "wp:Threats/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "How many live in New Zealand is not known at present: a bird so rarely seen is hard to count.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The writer of an 1873 book says he owed his specimens of this bird chiefly to a household cat. In the book’s words:",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "ff1q",
+      "quote": "food1",
+      "from": "a good-natured household cat",
+      "to": "robbed of her prey."
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Neither the writer of the 1873 book, in New Zealand, nor Mr. Gould, in Australia, was ever able to find its nest or its eggs.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Once, though, the writer secured a brood of four newly hatched chicks. Before they were caught they ran briskly, took at once to a ditch of water and tried to escape by diving.",
+      "on": [
+       "nest2",
+       "chicks1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Pūweto is another name for it, used in New Zealand. An 1873 book gives the native names Pueto and Putoto.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "names1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1873 book heads its account with the names Ortygometra tabuensis and Swamp-Crake, and calls the bird an elegant little Rail.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Johann Friedrich Gmelin, a naturalist from Germany, described it formally in 1789. The name he coined was Rallus tabuensis; the word tabuensis comes from Tongatapu, in Tonga.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Zapornia, its genus, is an anagram of Porzana, the genus it was placed in before.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Bones of the bird from the Holocene have turned up on the mainland of New Zealand and on the Chatham Islands.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s7"
+   ],
+   "why": "“Holocene” would need explaining, and the page has no source that explains it"
+  },
+  {
+   "say": "The North Island’s top end tends to have the most sightings.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the page ran long; Range keeps the two islands and the small islands"
+  },
+  {
+   "say": "A list of seven wetlands and islands of New Zealand that count as important for the bird.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "a list of place names; not for a child of ten"
+  },
+  {
+   "say": "Where the habitat does not suit, it can move a short way to another.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s6"
+   ],
+   "why": "the sentence speaks of other subspecies, and the article says elsewhere that there are none; told in the doubts"
+  },
+  {
+   "say": "No subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "needs “subspecies” explained; and another sentence of the article speaks as if there were some"
+  },
+  {
+   "say": "Gmelin’s account goes back to John Latham’s “Tabuan rail” of 1785, which probably rested on a plate by Georg Forster, who sailed with James Cook on the second voyage.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page ran long; Its names has four tiles already"
+  },
+  {
+   "say": "Leach (William Elford) set up the genus Zapornia in 1816; Porzana is Vieillot’s.",
+   "on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "names of naturalists; the anagram is what a child would repeat"
+  },
+  {
+   "say": "Some adults have a pale chin patch, whitish or light grey, now and then; a young bird has a white one on chin and throat.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s2"
+   ],
+   "why": "a detail; the look has two lines already"
+  },
+  {
+   "say": "Feet and legs: reddish-pink on an adult; on a young bird olive-brown to flesh-coloured, reddening with age.",
+   "on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p2/s5"
+   ],
+   "why": "the page ran long; the eyes, which the game card tells of too, are kept"
+  },
+  {
+   "say": "Male and female show no obvious difference and are hard to tell apart.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "How a pair was once watched mating at Pukepuke Lagoon.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "not for a children’s page"
+  },
+  {
+   "say": "For breeding it usually picks big, tall, dense stands of rushes, reeds, sedges or tussocks of grass.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the line on the nest names the plants already"
+  },
+  {
+   "say": "Nests stand close to other platforms that look like nests.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the sentence does not say what those platforms are for"
+  },
+  {
+   "say": "Clutches are believed to get bigger as the season goes on: 3 eggs in August and in September, 5 in December.",
+   "on": [
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s8"
+   ],
+   "why": "the page ran long, and the sentence hedges twice over; the span of the clutch is shown as a figure"
+  },
+  {
+   "say": "At first seven separate calls were picked out; no more than four have been described in the time since.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s5"
+   ],
+   "why": "the two sentences are hard to read together; told in the doubts"
+  },
+  {
+   "say": "An 1873 book: wing from the flexure 3·3 inches, tail 2, bill along the ridge ·7, tarsus 1.",
+   "on": [
+    "size1"
+   ],
+   "why": "a row of measures in inches; the total length is on the ruler"
+  },
+  {
+   "say": "An 1873 book says the bird has a wide range in the world and is sparingly spread over both Islands of New Zealand.",
+   "on": [
+    "range1",
+    "habitat1"
+   ],
+   "why": "the page ran long; the line of Range on the two islands says as much for today"
+  },
+  {
+   "say": "An 1873 book has it also in the Society, Tonga and Fiji groups, and thinks it probably lives over the whole of the Polynesian archipelago.",
+   "on": [
+    "range2b"
+   ],
+   "why": "Tonga and Fiji are on the map in the book’s words; the rest is a guess of the book’s"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture file was opened.",
+  "The purr: the 1873 book calls the note low and purring, like a brood hen’s; the article calls the purr high-pitched and the loudest of the calls. “Low” in the book may mean soft or deep; the page shows the book’s words as the book’s and the article’s as the article’s, and does not settle it.",
+  "The loudest call: the article gives the notes a second of “this call” in the sentence right after the one on the purr and its song. A second reader would not take the two sentences for one call, so the page gives the figure as the loudest call’s, the purr as the song, and does not say that they are the same.",
+  "The length: the article says an adult can reach 17 to 20 cm; the 1873 book’s total length of 7·25 inches is 18.4 cm and lies inside that span. Both stand on one ruler. The article’s “can reach” governs length, wingspan and weight alike; the generator knows no such hedge, so it is kept in the three names over the figures.",
+  "The weight: the article has 40 to 50 g; the 1873 book says the body weighs only two ounces, which is about 57 g if an ounce is 28.35 g, above the article’s span. Both are shown, the book’s in its own words; the page does not turn the ounces into grams, for which it has no source.",
+  "The wingspan: the article’s 26 to 29 cm stands; the game card prints 28.",
+  "The clutch: the article has 2 to 5 eggs, and a belief that clutches grow from 3 to 5 over the season (among the candidates). The 1873 book has no clutch: its writer never found nest or eggs, only a brood of four chicks.",
+  "Subspecies: the article says under Taxonomy that there are none, and under its habitat speaks of what other subspecies do elsewhere. The page says neither.",
+  "The calls: one sentence has seven calls picked out at first, another says more were picked out then and only four described since. The page names three calls and the purr and gives no count.",
+  "The far end of the range: the opening of the article ends the range at an island it writes as Pitcairn and Oeno run together. The page says “Pitcairn’s Oeno island”.",
+  "The map, the book’s part: Australia’s mainland and Tasmania are filled as “Lives” for what the book reports from Mr. Gould (the area “Australia (main part)”, since the book names Tasmania by itself), and Tonga and Fiji for the book’s own words. Not drawn: the islands in Bass’s Strait and the Society group (no area has the name), Polynesia as a whole (the book says only “probably”), and the book’s “both Islands”, which name no land.",
+  "The map, Wikipedia’s part: New Zealand is filled whole as “Lives” for the sentence that has the bird all over the mainland (clause “named”). The two islands were not filled one by one: the sentences that name the South Island all hedge it (few, a handful of cut-off groups, rarely found), and a South Island left plain would say less than both the book and the article do. The Philippines, New Guinea (one place of three areas: the main part of Papua New Guinea and the two Indonesian provinces on the island) and Norfolk Island are filled for the sentence that lists the lands.",
+  "Not filled: Indonesia whole (the sentence adds it at the end of its list; of its parts the same sentence names the Moluccas and New Guinea, and only New Guinea is filled), the Moluccas (the set has two provinces called Maluku and Maluku Utara; left out to keep to about six areas), Melanesia and Polynesia (subregions of the set, not a country or a state), and the Marquesas, the Tuamotus and Oeno (ends of the range that would stand apart from the other fills). The line under the map says so.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status and no year. One sentence under Threats says the bird is open to predation with a word that is also a category’s name; it states no status.",
+  "The names: the article writes pūweto, the 1873 book Pueto and Putoto. All three are shown, each as its source’s.",
+  "The predators: the article says mustelids; the page keeps the word and does not explain it, for it has no source that does.",
+  "Food pictures: the grain under “seeds”, the cherry under “fruits” and the beetle under “insects” are pairs a reader of pictures has held before; none is new.",
+  "The book’s birds were killed for specimens, and by a cat; the page says so once, among the fun facts.",
+  "Fix round (7 Dec 2026): the line on the genus name no longer explains the anagram in letters (Zapornia has eight letters, Porzana seven); it says what the article says."
+ ],
+ "status_read": []
+}

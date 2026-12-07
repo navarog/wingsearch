@@ -1,0 +1,887 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Calidris pygmaea",
+ "common": "Spoon-Billed Sandpiper",
+ "card": {
+  "id": 432,
+  "common": "Spoon-Billed Sandpiper",
+  "set": "asia",
+  "points": 5.0,
+  "wingspan_cm": 35,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "In 2020, there were thought to be fewer than 200 breeding pairs of this critically endangered bird.",
+  "power": "Draw 2 new bonus cards and keep 1. Other players may discard any 2 resources ([wild], [egg], or [card]) to do the same.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     5
+    ],
+    [
+     292,
+     6
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "E. pygmae'us. (Lat. pygmceus, dwarf. Figs. 568, 569.) Spoon-billed Sandpiper. Spathebill.",
+     "text": "E. pygmæ'us. (Lat. pygmæus, dwarf. Figs. 568, 569.) Spoon-billed Sandpiper. Spathebill.",
+     "differences": [
+      {
+       "text_layer": "pygmae'us",
+       "scan": "pygmæ'us"
+      },
+      {
+       "text_layer": "pygmceus",
+       "scan": "pygmæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "E. pygmæus, “Spoon-billed Sandpiper” or “Spathebill”: the card's bird under the name the book gives it",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "like",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     6
+    ],
+    [
+     292,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Adult 9; ill breeding plumage: General appearance of a Stint (as Actodromas minutilla, for example), and size little greater.",
+     "text": "Adult ♀, in breeding plumage: General appearance of a Stint (as Actodromas minutilla, for example), and size little greater.",
+     "differences": [
+      {
+       "text_layer": "Adult 9; ill breeding plumage:",
+       "scan": "Adult ♀, in breeding plumage:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "upper",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     6
+    ],
+    [
+     292,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Adult 9; ill breeding plumage:",
+     "text": "Adult ♀, in breeding plumage:",
+     "differences": [
+      {
+       "text_layer": "Adult 9; ill breeding plumage:",
+       "scan": "Adult ♀, in breeding plumage:"
+      }
+     ]
+    },
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Coloration of upper parts almost exactly as in the species just named, the feathers being black, with indented light chestnut-red edgings, and mostly grayish-white tips; crown simply streaked with reddish and black.",
+     "text": "Coloration of upper parts almost exactly as in the species just named, the feathers being black, with indented light chestnut-red edgings, and mostly grayish-white tips; crown simply streaked with reddish and black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "chest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     6
+    ],
+    [
+     292,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Adult 9; ill breeding plumage:",
+     "text": "Adult ♀, in breeding plumage:",
+     "differences": [
+      {
+       "text_layer": "Adult 9; ill breeding plumage:",
+       "scan": "Adult ♀, in breeding plumage:"
+      }
+     ]
+    },
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Under parts white; wliole throat, breast, and sides of neck overlaid with bright chestnut (as in a highly plumaged Sauderling); breast behind this colored area, and sides of body, spotted with dusky.",
+     "text": "Under parts white; whole throat, breast, and sides of neck overlaid with bright chestnut (as in a highly plumaged Sanderling); breast behind this colored area, and sides of body, spotted with dusky.",
+     "differences": [
+      {
+       "text_layer": "wliole",
+       "scan": "whole"
+      },
+      {
+       "text_layer": "Sauderling",
+       "scan": "Sanderling"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "billfeet",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     6
+    ],
+    [
+     292,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Adult 9; ill breeding plumage:",
+     "text": "Adult ♀, in breeding plumage:",
+     "differences": [
+      {
+       "text_layer": "Adult 9; ill breeding plumage:",
+       "scan": "Adult ♀, in breeding plumage:"
+      }
+     ]
+    },
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Bill and feet black.",
+     "text": "Bill and feet black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     6
+    ],
+    [
+     292,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Adult 9; ill breeding plumage:",
+     "text": "Adult ♀, in breeding plumage:",
+     "differences": [
+      {
+       "text_layer": "Adult 9; ill breeding plumage:",
+       "scan": "Adult ♀, in breeding plumage:"
+      }
+     ]
+    },
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Length about 6.00",
+     "text": "Length about 6.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "6.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bill",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     6
+    ],
+    [
+     292,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Adult 9; ill breeding plumage:",
+     "text": "Adult ♀, in breeding plumage:",
+     "differences": [
+      {
+       "text_layer": "Adult 9; ill breeding plumage:",
+       "scan": "Adult ♀, in breeding plumage:"
+      }
+     ]
+    },
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "bill 0.90",
+     "text": "bill 0.90",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up"
+   ],
+   "label": "Bill, female",
+   "value": "0.90",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "2.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "spoon",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     6
+    ],
+    [
+     292,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Adult 9; ill breeding plumage:",
+     "text": "Adult ♀, in breeding plumage:",
+     "differences": [
+      {
+       "text_layer": "Adult 9; ill breeding plumage:",
+       "scan": "Adult ♀, in breeding plumage:"
+      }
+     ]
+    },
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "the spoon 0.45 wide",
+     "text": "the spoon 0.45 wide",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up"
+   ],
+   "label": "Width of the bill’s spoon, female",
+   "value": "0.45",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "1.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sifter",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     19
+    ],
+    [
+     292,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "this singular instrument probably acting as a sifter or strainer rather than as a shovel, in dabbling in soft mire.",
+     "text": "this singular instrument probably acting as a sifter or strainer rather than as a shovel, in dabbling in soft mire.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nelson",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     20
+    ],
+    [
+     292,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Described from No. 92,281, Mus. Smiths. Inst., Plover Bay, E. Siberia, June 26, 1881, E. W. Nelson,",
+     "text": "Described from No. 92,281, Mus. Smiths. Inst., Plover Bay, E. Siberia, June 26, 1881, E. W. Nelson,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "moore",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     30
+    ],
+    [
+     292,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "for the original North American record of this specimen, in the Barrow collection, taken in summer of 1849 by Captain Moore of the ship \"Plover,\" on Choris Peninsula, Kotzebue Sound, Alaska.",
+     "text": "for the original North American record of this specimen, in the Barrow collection, taken in summer of 1849 by Captain Moore of the ship “Plover,” on Choris Peninsula, Kotzebue Sound, Alaska.",
+     "differences": [
+      {
+       "text_layer": "\"Plover,\"",
+       "scan": "“Plover,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 293,
+   "page": "813",
+   "lines": [
+    [
+     293,
+     6
+    ],
+    [
+     293,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 293,
+     "page": "813",
+     "text_layer": "Asiii, especially India, breeding on the eastern Arctic coast of Siberia, and also on the Arctic coast of Alaska.",
+     "text": "Asia, especially India, breeding on the eastern Arctic coast of Siberia, and also on the Arctic coast of Alaska.",
+     "differences": [
+      {
+       "text_layer": "Asiii",
+       "scan": "Asia"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n292/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n292/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "rare",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 293,
+   "page": "813",
+   "lines": [
+    [
+     293,
+     7
+    ],
+    [
+     293,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 293,
+     "page": "813",
+     "text_layer": "At the time I wrote the 2d edition of the Key (1884), as then stated, only some 25-30 specimens were known, mostly from India, and there was scarcely another specimen in this country than the adult 9 I described as above; others have since been taken, but the bird is still a rare one iu collections.",
+     "text": "At the time I wrote the 2d edition of the Key (1884), as then stated, only some 25–30 specimens were known, mostly from India, and there was scarcely another specimen in this country than the adult ♀ I described as above; others have since been taken, but the bird is still a rare one in collections.",
+     "differences": [
+      {
+       "text_layer": "adult 9 I",
+       "scan": "adult ♀ I"
+      },
+      {
+       "text_layer": "iu collections",
+       "scan": "in collections"
+      },
+      {
+       "text_layer": "25-30",
+       "scan": "25–30"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n292/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n292/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap568",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     22
+    ],
+    [
+     292,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Fig. 568. — Spoon-billed Sandpiper",
+     "text": "Fig. 568. — Spoon-billed Sandpiper.",
+     "differences": [
+      {
+       "text_layer": "Spoon-billed Sandpiper",
+       "scan": "Spoon-billed Sandpiper."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure (the bill and head, seen from above) on the page of the account; its last words, which say the book the figure is from, are left out here: the text layer has the two halves of a divided word of theirs out of order",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap569",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 292,
+   "page": "812",
+   "lines": [
+    [
+     292,
+     26
+    ],
+    [
+     292,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 292,
+     "page": "812",
+     "text_layer": "Fig. 5G9. — Spoon-bill Sandpiper. (From \" Nortli American Shore Birds,\" by D. G, Elliot.)",
+     "text": "Fig. 569. — Spoon-bill Sandpiper. (From “North American Shore Birds,” by D. G. Elliot.)",
+     "differences": [
+      {
+       "text_layer": "Fig. 5G9.",
+       "scan": "Fig. 569."
+      },
+      {
+       "text_layer": "\" Nortli American Shore Birds,\"",
+       "scan": "“North American Shore Birds,”"
+      },
+      {
+       "text_layer": "D. G, Elliot",
+       "scan": "D. G. Elliot"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure (the whole bird) on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "like",
+     "upper",
+     "chest",
+     "billfeet",
+     "len",
+     "bill",
+     "spoon",
+     "sifter",
+     "nelson",
+     "moore",
+     "range",
+     "rare",
+     "cap568",
+     "cap569"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 292,
+   "parts": [
+    [
+     "Primaries plain dusky,",
+     "coverts white-tipped."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the pattern of the wing feathers, more than a page can use"
+  },
+  {
+   "item": "size1",
+   "leaf": 292,
+   "parts": [
+    [
+     "Length about 6.00;",
+     "soft mire."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as it stood: the length, the bill and the spoon's width are kept as numbers of their own, the spoon's use as a passage of its own"
+  },
+  {
+   "item": "name2",
+   "leaf": 292,
+   "parts": [
+    [
+     "Bering Sea, etc.,",
+     "1887, p. 112."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: citations of where the specimen is figured"
+  },
+  {
+   "item": "range1",
+   "leaf": 292,
+   "parts": [
+    [
+     "Ill, for the",
+     "Sound, Alaska.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as it stood: it began in a page number of a citation; the record of 1849 is kept from “for the original North American record”"
+  },
+  {
+   "item": "size2",
+   "leaf": 293,
+   "parts": [
+    [
+     "Some specimens are",
+     "each 0.80."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: three measures of other specimens in one passage"
+  },
+  {
+   "item": "winter",
+   "leaf": 292,
+   "parts": [
+    [
+     "Winter plumage: Forehead,",
+     "pale grayish."
+    ]
+   ],
+   "why": "read and proved, then taken out: tools/grounds.py refuses the transcribed writer (“Ridgway’s Manual of 1887, as Coues quotes it” is not in in/people.json: the list has Robert Ridgway as an author, with no `by`), and a batch lane writes into no shared list"
+  }
+ ],
+ "uses": [
+  "like",
+  "upper",
+  "chest",
+  "billfeet",
+  "len",
+  "bill",
+  "spoon",
+  "sifter",
+  "nelson",
+  "moore",
+  "range",
+  "rare",
+  "cap568",
+  "cap569"
+ ]
+}

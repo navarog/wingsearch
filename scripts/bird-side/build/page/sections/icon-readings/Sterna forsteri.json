@@ -1,0 +1,14 @@
+{
+ "bird": "Sterna forsteri",
+ "readings": [
+  {
+   "icon": "delapouite/cricket",
+   "word": "grasshoppers",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a grasshopper seen from the side, facing right, drawn in broken lines: long folded hind legs rising to a sharp knee, long wings laid back over the body, a head with an eye, feelers and short front legs (could also be: a cricket or locust (same sort of jumping insect; grasshopper is likelier))",
+   "verdict": "fits",
+   "note": "The picture is a grasshopper seen from the side, with long folded hind legs, wings laid back and feelers.",
+   "round": "icons-701"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Todiramphus sanctus",
+ "files": {
+  "sections/wikipedia/Sacred_kingfisher.html": {
+   "url": "https://en.wikipedia.org/wiki/Sacred_kingfisher",
+   "fetched": "2026-12-06T17:04:46Z",
+   "bytes": 256029,
+   "sha256": "70b2360161210c27779bf02d232d33e76e7ef4f15429f0ecdb558b022cd85ef3",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q31998.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31998.json",
+   "fetched": "2026-12-05T03:06:09Z",
+   "bytes": 134373,
+   "sha256": "a5a15ef5f7715da2f80653d030f230ca825e40e70a473503e39608b130bfe974",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q31998.html": {
+   "url": "https://www.wikidata.org/wiki/Q31998",
+   "fetched": "2026-12-06T17:05:02Z",
+   "bytes": 483893,
+   "sha256": "a6871e5ecd069269b2a81dd7335ba0703143ee8fcc6ae7c390a77588577c3d4c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

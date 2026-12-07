@@ -1,0 +1,1192 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Merops apiaster",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It eats mainly insects, and above all hornets, wasps and bees. It catches them in the air, flying out from an open perch.",
+   "key_sha256": "67a4d82cab487903f07dcf051342f70ed0d623c56bdb22fd210e1f25af3db205",
+   "note": "The grounds say 'bee-eaters predominantly […]' and 'They catch insects […]'. The wording matches, but the subject is bee-eaters as a group, so it is unclear whether the grounds say this of this species.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before it eats a bee it gets rid of the sting, by beating the insect again and again against something hard.",
+   "key_sha256": "55e1ac74473c1c8782daea5359b4f580ee88b583c5e4c444e6cad0cb60713299",
+   "note": "The grounds say 'removes the sting […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One bird can eat about 250 bees in a day.",
+   "key_sha256": "6becbdeae15f3834b3a73320dde140507070b74233cfe38491d8c190a77051d9",
+   "note": "The grounds say 'It can eat […]'. The hedge 'around' is kept as 'about'.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, the article calls its effect on bee populations small.",
+   "key_sha256": "4c5f03750a4039e0443c91390d1633df109e2f52c3a775854e1c14589689972d",
+   "note": "The grounds say 'Their impact on […].'",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it can get: 27–29 cm",
+   "key_sha256": "5ab559cb9d25f3bddb87966cab48a230b7b92659b49c9d387c7d0f91fd1c8d02",
+   "note": "The grounds say 'can reach a […]'. Number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How much it can weigh: 44–78 g",
+   "key_sha256": "3d4ec8b219a1e1b64522b06a33a3dafb4b42fda9960b4f75213b9d17d40aaa9b",
+   "note": "The grounds say 'weigh 44–78 g'. Number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A slender bird, rich in colour: brown and yellow above, with green wings and a black beak.",
+   "key_sha256": "9f06aecbb78504cbd024c9dddf889cb7a9d1632de679b87524e4e0b662f50ebd",
+   "note": "The grounds say 'richly coloured, slender bird' and 'brown and yellow […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives the grown male a bright yellow throat with a black band, greenish-blue under parts and a green tail.",
+   "key_sha256": "9439080fd79eec66b0582b0f857b61bead7ec7ae98552a431970fa35a65d8089",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, says of the adult male 'throat bright yellow, with a black band; under parts greenish-blue' and 'tail green'. That is a book of 1899.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That length counts in two long feathers in the middle of the tail. Outside the breeding season the bird is much duller and lacks them.",
+   "key_sha256": "e331dcc42d04a9799a38efdb2af2830631a637d30fa41a08f20d96293ffa5114",
+   "note": "The grounds say 'including the two […] that non-breeding plumage […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The prey that matters most in its food is Hymenoptera (the article’s word): for the most part European honey bees.",
+   "key_sha256": "88e4a99861d89e1bfc54a04f641777c89fa871ef50b34bfe6729a9d97320ce5f",
+   "note": "The grounds say 'The most important […]'. The hedge 'mostly' is kept as 'for the most part'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "spain",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "These in its food, a Spanish study: 69.4–82%",
+   "key_sha256": "6c5761f7dad071c1ad2724b67dbc2fdddb396e782d8f703d0b62b06552882961",
+   "note": "The sentence gives \"69.4% to 82 […]\" from \"A study in Spain\". The line's \"These\" is as vague as the sentence's own \"these\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "meal-bees",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Honey bees in the average meal: 90.8%",
+   "key_sha256": "501fffb602868f8bc77aa7c6d0ea499f9fcb6c4525340e381c8d3505c7a6099c",
+   "note": "\"The average bird […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Predation_of_honey_bees/p2/s4"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "meal-beetles",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beetles in the average meal: 9.2%",
+   "key_sha256": "f88b090bf4ae2ef6c905ee49a673875e9e6678ae0bef813c3beb792cec5ce5ea",
+   "note": "\"and 9.2% beetles\" in the average bird meal matches the figure and its name.",
+   "rests_on": [
+    "wp:Predation_of_honey_bees/p2/s4"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it also kills great numbers of wasps, locusts, grasshoppers, beetles and other insects.",
+   "key_sha256": "d87c5b7f3c442c525bf993053ae9c6e38b2670b7962cc79777cc770ce0235522",
+   "note": "The book says \"it also destroys large numbers of wasps, locusts, grasshoppers, beetles and other insects\" (Saunders, 1899). \"Kills great numbers\" is a plain rewording, and the kind and year of the source are right.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 5–8 eggs",
+   "key_sha256": "026ecf42e2bd427dc3e49d43be1b7cc68d98ccbf30e257d3e80bce6ba8ed14e5",
+   "note": "\"they lay five […]\" matches 5–8 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the eggs are sat on: about 3 weeks",
+   "key_sha256": "e917c6d5c46b72348766e4dc1a712e3a24c63463acccf6fae1a656d8a42c40cc",
+   "note": "\"which they brood […]\": the figure keeps the hedge \"about\", and \"sat on\" is a plain word for brood.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a fairly long tunnel in a sandy bank, for choice near a river’s shore. The birds nest in colonies, usually starting when May begins.",
+   "key_sha256": "8619870ebb5d6dccf3ac46879b3ed68e359e1d871e656c37439c052fd2afae77",
+   "note": "The grounds say \"nesting colonially in […]\" and \"a relatively long tunnel\". The line keeps the hedges \"preferably\" (for choice) and \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says banks beside rivers may be seen honeycombed with its holes, and that the digging sometimes wears the bird’s bill down.",
+   "key_sha256": "45bb09cd0321c9a6c9277c0ae2242a129f5cd80f5d8d806c3c0a4e6f0d46d5fe",
+   "note": "The book says \"banks by the side of rivers or dried-up watercourses may be seen honeycombed with its excavations\" and \"the bill of the bird being sometimes worn down by the operation\" (1899). Leaving out the watercourses is an omission, and \"sometimes\" is kept.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white and round like a ball. They are laid around the start of June, and both parents look after them.",
+   "key_sha256": "0c9b0f21d2b34a20dae35c35460599d362a62a43a63be25dec5e89108e41f070",
+   "note": "The grounds say \"spherical white eggs […]\" and \"Both male and […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "hole1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the great plains below Seville, an 1899 book says, the holes often go slanting or even straight down into the ground.",
+   "key_sha256": "35b03f5c8dba24c5148f52d82ea39b934e1e8a1a3a248f87087217e78e8ca0d4",
+   "note": "The book says \"In the great plains below Seville holes are often bored diagonally or even vertically in the ground\" (1899). The line keeps \"often\", and the place is the book's.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sociable bird. Besides nesting in colonies, it feeds and roosts in company.",
+   "key_sha256": "badcca07a0161879616614f82a22154a8ab93e676d00983e9f259f60e53884a6",
+   "note": "The grounds say \"gregarious, nesting colonially\" and \"They also feed […]\", which the line restates.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When courting, a male keeps the small catches for himself and gives the large ones to the female.",
+   "key_sha256": "9f9cec1946db462378e1988f91ba6c157f1e4786baab710d98938e612cb91cd6",
+   "note": "The grounds say \"During courtship, the […]\", which matches the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "radius",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farthest it feeds from its colony: 12 km",
+   "key_sha256": "5f213cea9bb298b208a140d6b0d2e9fb2ac37b6abd1dd88009b1282afed472d4",
+   "note": "The grounds give \"within a radius […]\". The label \"Farthest\" fits \"maximum\", and the number and unit match.",
+   "rests_on": [
+    "wp:Predation_of_honey_bees/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds do not make for a beekeeper’s hives on purpose, studies show. Their insects are caught over meadows and pastures.",
+   "key_sha256": "515d5aa1522a85568f152574d427a98c8b2a96598bb0e340a78d53e339f16556",
+   "note": "The grounds say \"studies show the […]\" and \"feed on the […]\", which the line restates.",
+   "rests_on": [
+    "wp:Predation_of_honey_bees/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They go in among the hives only in cold, rainy spells, when the bees stay in and other insects are harder to spot.",
+   "key_sha256": "d450faf9e83842d74a74da8746de68385658b873537f24fd38e5ccd1bee554b1",
+   "note": "The grounds say \"enter the apiary […] … to detect\", which the line restates.",
+   "rests_on": [
+    "wp:Predation_of_honey_bees/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual call is mellow and liquid, with a burr in it. The article writes it “prreee” or “prruup”.",
+   "key_sha256": "9369bf8e5ee6b67e6f4fc52e5553a2ac6f5e795ff5057a70007122a9a017b2f6",
+   "note": "The grounds say \"typical call is […]\", which the line restates.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the note as a sharp “quilp”, and calls the flight light and undulating.",
+   "key_sha256": "3bef2d74e5551dab6ab60c4a10484f5429c51b364589c048c6ad48d8fb46d2d6",
+   "note": "Saunders' 1899 Manual says \"The flight is light and undulating; the note is a sharp quilp\". The book and year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Russia and Italy are filled whole, though the book says only their south. The valley of the Danube and the basin of the Mediterranean are not drawn as places of their own. “About this map” lists other places the book names that are not drawn.",
+   "key_sha256": "ab71da7f04f095b94178c7858316ab489a52565c0071c8192ff5b0cab4f3a317",
+   "note": "The legend fills Russia and Italy for \"Southern Russia\" and \"Southern Italy\". The Danube valley and the Mediterranean basin are not mapped as areas. The map text lists \"Named in the book, not drawn\" places, though the grounds do not show the \"About this map\" title itself.",
+   "rests_on": [
+    "range6",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other bee-eater has so large a range. It breeds in central and southern Europe, in western Asia, and in Africa in both the north and the south.",
+   "key_sha256": "0707a125ce293f0a147c2ce158c90a474e4d59c30bba986f752193a3aef797cb",
+   "note": "The grounds say \"largest range of […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of southern Africa stay there. All the others are strong migrants and spend the winter in tropical Africa.",
+   "key_sha256": "a73f91deb20a9a2cf755643c671dfad26cb5de0ba9e66657e2955f03e99ae099",
+   "note": "The grounds say \"Except for the […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring some fly on past their usual range to the north, and now and then the species breeds in northern Europe.",
+   "key_sha256": "0f1a4ff9e54e3caa9ad5fce8753396c7e06c81bf9c168e99ea2aeba1a83a0e79",
+   "note": "The grounds say \"occurs as a […]\". \"Now and then\" matches \"occasional\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the first on record killed in Britain was got in Norfolk in June 1793, and over thirty more since, chiefly on spring migration.",
+   "key_sha256": "e3ca7fe561ae90902ced022ec61c4e8dd80cb6b6f2174f20eee54977818eb0fb",
+   "note": "The cited source is Saunders 1899. It says the first was \"obtained in Norfolk in June 1793\" and that \"over thirty examples have been obtained\" since, \"chiefly on the spring migration\". The line leaves out only the area limits.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests where the climate is warmer and the country open.",
+   "key_sha256": "e8c2be08764939de369aaa8ef19923d459350b39166ea1683c077a0b590a8b95",
+   "note": "The grounds say \"breeds in open […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says sackfuls of the birds were caught in Spain, where the peasants hated them for the harm done to their many hives.",
+   "key_sha256": "d2b9a90d7c3d83022effc6315b3ba9bd46556de5d50c05c23ca602bfb946e58d",
+   "note": "The 1899 book says \"Sacksfull of birds are taken in Spain\" and that the bird \"is hated by the peasants, owing to the ravages inflicted upon their numerous hives\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A net was spread over the face of a bank the birds were using, and water was poured into a trench cut some way behind it.",
+   "key_sha256": "573675e552f2631d05d2f0ccb0c067998c6b55ba6cc83fed37b1c48bb02c9ef3",
+   "note": "The book says \"spreading a net over the face of an occupied bank and pouring water into a parallel trench cut at some distance back\". The line puts this plainly and adds nothing.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "workers",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Worker bees eaten, where it lives: under 1%",
+   "key_sha256": "f6fa5dc19228bceaa60d9bf164523aafaa1085571b1bd81f003f5fb36c8a3810",
+   "note": "The grounds say \"less than 1 […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some beekeepers use kites made to look like falcons to keep the birds off, since bee-eaters fear falcons, which prey on them.",
+   "key_sha256": "aac5014bea1cad76d90fcd6ec2544df4056f405ab252d6273cc44d70850848f0",
+   "note": "The grounds say \"some apiarists utilize […]\".",
+   "rests_on": [
+    "wp:Predation_of_honey_bees/p4/s1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A colony of bee-eaters in a wall of sand by a river was chosen as a possible front picture for the 20-euro banknote’s redesign in the 2020s.",
+   "key_sha256": "bb2a83bc15000ef3483c6a84eb9650f092e99495f61eccafe09d4a8c51d57add",
+   "note": "The ECB \"selected a 'bee […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a study in a eucalyptus forest in Libya, the bees’ rate of gathering food was in some cases higher with the birds present than without them.",
+   "key_sha256": "1603cc32ef33a3ffbb2fc7779f663a203f08866c45bdb0432a076f17e3a7fb51",
+   "note": "The grounds name a study \"in eucalyptus forest […] ... Libya\" and say \"The foraging rate […]\". The \"in some cases\" hedge is kept.",
+   "rests_on": [
+    "wp:Predation_of_honey_bees/p2/s2",
+    "wp:Predation_of_honey_bees/p2/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many beekeepers believe the opposite: that the birds keep worker bees inside the hive through much of the day.",
+   "key_sha256": "e8f6e96bea657961c7219630962c5316ee68ddb6f5b3290fb9d1c393cc52f9b4",
+   "note": "The grounds say \"Many bee-keepers […]\" in the study's finding. Leaving out the May–August span is an omission only.",
+   "rests_on": [
+    "wp:Predation_of_honey_bees/p2/s1",
+    "wp:Predation_of_honey_bees/p2/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name says “bee-eater” twice. Merops is the Ancient Greek word for a bee-eater, and apiaster the Latin one, made from apis, a bee.",
+   "key_sha256": "4fa0532e85ba6c7e8d1419cfb629a56de9548a07de06e3a2dbbd13ed691b0c88",
+   "note": "The grounds say Merops is Ancient […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described it in 1758 under the name it still has, Merops apiaster.",
+   "key_sha256": "d9c628631fcdab6fdbedfab2c8a6eef6ec2ce11e55c1ba3d5033c8468401de2d",
+   "note": "The grounds say it was \"formally described […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as Cape Colony”, and the map does not draw it: a limit (“as far south as”): the book says how far south it is found in winter.",
+   "key_sha256": "d66f6d1f92d07e9a0e9152c7feebac7e9cae1f9a94984e5dd5b85d6bb39757ea",
+   "note": "The book's words \"in winter it is found as far south as Cape Colony\" are a limit of the winter range, as the line says.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Eastward, it reaches the Altai Mountains in summer, and North-western India in winter”, and the map does not draw it: a direction and two ends of the range (“eastward, it reaches”); the first is a range of mountains.",
+   "key_sha256": "6ca61ec2cef8f224877bc538f1b7dd956c37ba13e19086c5dcf41eca0358771f",
+   "note": "\"Eastward, it reaches the Altai Mountains in summer, and North-western India in winter\" gives a direction and two ends of the range, and the Altai is a range of mountains.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “said to have bred in Central and Southern Germany, as well as near Abbeville in the north of France”, and the map does not draw it: the book only has it “said to have bred” in these two places, and adds that north of the Alps it nests only exceptionally.",
+   "key_sha256": "8149168b9c10b254d9a4237351ed6341a065fefc487e48fd4b642f57b325caa3",
+   "note": "The book has \"It is said to have bred\" in Germany and near Abbeville, and \"north of the Alps and Carpathians ... it only does so exceptionally\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Languedoc and Provence”, and the map does not draw it: no area of the map’s set has either name.",
+   "key_sha256": "5785b827869b7c69b39238f7c8f03058cd03a6d9f3ff46e93d13c557ae77d073",
+   "note": "The book says \"nests not infrequently in Languedoc and Provence\". These are regions, not names of map areas as far as the page's set appears; the full set is not given here, so I judged only by the map lines shown.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “south of Derbyshire in England and Pembrokeshire in Wales”, and the map does not draw it: a limit (“south of”): the book says where the birds on record were got, over thirty since 1793 and chiefly on the spring migration.",
+   "key_sha256": "a87f2290dd305b03ec52e4e97a3f184bcfaaaaab98e2579bb546460a8a25000d",
+   "note": "The book says \"since that time over thirty examples have been obtained ... south of Derbyshire in England and Pembrokeshire in Wales: chiefly on the spring migration\", and the first was in 1793.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Western Asia and Southern Africa, which a sentence of Wikipedia’s adds. Central Europe and tropical Africa, named in the lines below, are not marked as such.",
+   "key_sha256": "e7eb010d54cb2f026d12f386eec41628278ec13a557e2d4657e97e827fc07b7b",
+   "note": "The map lists Breeds: Western Asia and Southern Africa from the Wikipedia sentence \"breeding in southern […]\". The other fills come from Saunders 1899, and central Europe and tropical Africa are not filled.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "range7",
+    "range7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Southern Russia, Turkey, Greece, along the valley of the Danube, and in Southern Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c4ac9ea89b58e310321a13238d098c05b7d20f30492447783c43b8c75eb6641a",
+   "note": "The book says that \"In Southern Russia ... the Bee-eater is abundant\", which means it is found there. The book means only the south of Russia, which the rule allows.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Southern Russia, Turkey, Greece, along the valley of the Danube, and in Southern Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "481393b9cdc0804e073c28c6ab39dcbb0ef8d86c16f5a32762dadd7e3b69acb0",
+   "note": "The book says that in \"Turkey ... the Bee-eater is abundant\", which means it is found there and supports the 'Lives' fill.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greece” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Southern Russia, Turkey, Greece, along the valley of the Danube, and in Southern Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7e8e1339f746111d1d5b8b56e5b998c8cf4debc4877416026712e7960284ef12",
+   "note": "The book says that in \"Greece … the Bee-eater is abundant\". That names the country and says the bird is found there, which fits \"Lives\".",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Southern Russia, Turkey, Greece, along the valley of the Danube, and in Southern Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7a815e0141ac0d6adf1521d4cec530addf9513be6940638ad1b9989e5e597a2a",
+   "note": "The book says \"in Southern Italy, the Bee-eater is abundant\", which names Italy as a place where the bird is found. The book means only the south of the country, which the rule allows.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the Spanish Peninsula it swarms”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dba2eb4a59e2f36aa738cc0729784f0b1274ce2de2df60590c34a21bbd623022",
+   "note": "\"in the Spanish Peninsula it swarms\" says the bird is found in a land that holds mainland Spain. The book's words cover the area, so \"Lives\" holds.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the Spanish Peninsula it swarms”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f5e6a561fb06bb33911e16dbe5db09fe3eff0c0a90cfa25b6615c8acdbd67494",
+   "note": "\"Spanish Peninsula\" means the Iberian Peninsula, which includes Portugal. But it is not a name of Portugal, so it is unclear whether these words name this area.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It visits the Canaries and Madeira”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6eccc806e6115a1a8f310c9128b97f33ce560da48f5256cc855cef116cb6787d",
+   "note": "\"It visits the Canaries\" names the islands and says the bird is found there. It is not called missing or a straggler, so \"Lives\" in the sense of found there holds.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It visits the Canaries and Madeira”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8bca05aad616b45f7cf9ff784d7b4053bfdb4df408b3234f5e1999d983140a3f",
+   "note": "\"It visits the Canaries and Madeira\" names Madeira and says the bird is found there. No straggler hedge is given.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “in North Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "01d2d73736542890a453adb5002406960b3e9825bba2f0df534f6975c141db2f",
+   "note": "The book says the bird \"is common … in North Africa\". The area as given also holds Sudan, and it is unclear that the book's \"North Africa\" covers Sudan.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Asia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “western Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ca8436f031cd3f2207ed03a443fe32c1d17c2e977df306985b527cb2c5b3f320",
+   "note": "The sentence says \"breeding in … western Asia\" with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Africa” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ac79dbfabb6dd8a9f82ed617db8e941628822ca4ed9ff3e8646e903d7d091ab8",
+   "note": "The sentence says \"breeding in … northern and southern Africa\" with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bee hunter",
+   "key_sha256": "bcb43a7308344687f17e37ff6208408abfaa25cd9f81ca24ccecd8d43968ffc6",
+   "note": "The grounds say the bird eats \"especially bees, wasps […]\", catches insects in flight and eats \"around 250 bees […]\". The title \"The bee hunter\" claims no more than that.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "c39a9a4488ee3747486a0b9c2fddf2ee92cf537e8e3da3443bd2219d7e830e3d",
+   "note": "The ground is Wikidata's \"wingspan: 0.47 metre\". \"Wings spread\" is a fair plain name for a wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "5bb3829ab598b83862a92bbcb1b1e104d83489e1e66721b4b9a2b80c4aa10f83",
+   "note": "The 0.47 m figure comes from Wikidata's item Q170718 (\"wingspan: 0.47 metre\"), so \"Wikidata's figure\" is correct.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d497b0fa3025dcf967c971fac445ba1a31679c6dbe0ea9a9f7050707dbded8d5",
+   "note": "What stands under it is length, weight, wingspan, colours and plumage (\"richly coloured, slender bird\", the 1899 description, the non-breeding plumage). \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "size2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "fd8a855c01abf2ff1615832012cd95b6588adc387ba8ab08c941a6ae0fd586a1",
+   "note": "The quotation \"generally 5–6 in number\" is from Howard Saunders, An Illustrated Manual of British Birds, 1899. It is a book, and the year is right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the line only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only when food is short.",
+   "key_sha256": "aef9ec1403b00c57da7623c08d1a5833818c568573708df49c3d1cd948ca45f1",
+   "note": "The sentence says the 12 km is the maximum distance, \"reached only when […]\". The line keeps that \"only\".",
+   "rests_on": [
+    "wp:Predation_of_honey_bees/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8c42196275f5e56db342d90d2c5fb2fa14898d27010d9fbc0fed73d96bbdbe8f",
+   "note": "What stands under it is social habits, courtship feeding, foraging near apiaries, the call (\"prreee or prruup\", \"quilp\") and the flight. All of this is behaviour and voice.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p2/s1",
+    "wp:Predation_of_honey_bees/p1/s2",
+    "wp:Predation_of_honey_bees/p1/s2",
+    "wp:Predation_of_honey_bees/p1/s3",
+    "wp:Breeding/p2/s3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "10b5c3f6322a42f822e130593d52736682dfb6162d7bba4453bbe8fc5489014d",
+   "note": "What stands under it is range, breeding, wintering (\"wintering in tropical Africa\"), overshoots and British records, plus the map. \"Where it lives\" is a general title and claims no more than these.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "range7",
+    "range7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "range7",
+    "habitat1",
+    "nest1",
+    "nest1",
+    "range1",
+    "range6",
+    "range7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "range1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and beekeepers",
+   "key_sha256": "3de3498e614592cb92c0aba7f6bbbb4d1d19494dae24c1bdc57725a23af281b7",
+   "note": "What stands under it is the Red List status (\"least concern\", Wikidata), the 1899 account of birds caught in Spain over the peasants' hives, the \"less than 1 […]\" figure and the falcon kite scarecrows. The title fits all of these.",
+   "rests_on": [
+    "wd:P141",
+    "food2",
+    "food2",
+    "wp:Feeding/p2/s4",
+    "wp:Predation_of_honey_bees/p4/s1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Bee-eaters, as their name says, eat mainly insects, and above all hornets, wasps and bees. They catch them in the air, flying out from an open perch.",
+   "key_sha256": "efa228dfffeb011f9efd289fd810c759539b79344dd5f570cbf82e532726d376",
+   "note": "The line matches \"predominantly eat insects […]\" and \"catch insects in […]\". \"Mainly\" keeps the hedge of \"predominantly\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Russia and Italy are filled whole, though the book says only their south; for the Spanish Peninsula, mainland Spain. The Danube’s valley and the Mediterranean’s basin are not drawn as places of their own. “About this map” lists other places the book names that are not drawn.",
+   "key_sha256": "3bbb2f28337e7c69dd3859e9237e8ab3fcc91391de8b37b6b94b3e3fddaeba0f",
+   "note": "The line correctly says that the book names only \"Southern Russia\" and \"Southern Italy\" while the map fills Russia and Italy whole. It also correctly says that \"Spanish Peninsula\" is drawn as Spain (main part), and that the Danube valley and the Mediterranean basin are not drawn, as the legend and the not-drawn list show.",
+   "rests_on": [
+    "range6",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “in North Africa”, and the map does not draw it: no area of the map’s set is surely the book’s North Africa: the set’s “Northern Africa” takes in Sudan.",
+   "key_sha256": "473d32e5358f6df2e2255d47ec05fc0de3b1db446bfeb85c0fbd5ba1f235dc9a",
+   "note": "The grounds give only the book's \"in North Africa\". Nothing in them says what the set's \"Northern Africa\" covers, so the claim that it takes in Sudan is not carried.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Western Asia, Northern Africa and Southern Africa, which a sentence of Wikipedia’s adds. Central Europe and tropical Africa, named in the lines below, are not marked as such.",
+   "key_sha256": "97506d6bd27e0f34310cd582d1381e50d021e74f2a6b09ebd5f3a0af9d4e4720",
+   "note": "The legend shows that the book's words give the fills and that Wikipedia's \"western Asia\" and \"northern and southern Africa\" give the rest. The map lists no fill for \"central Europe\" or \"tropical Africa\", which the lines name.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "range7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Northern Africa” and “Southern Africa” are filled and listed under “Breeds”, for these words of Wikipedia’s: “northern and southern Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b6be0df4793202ff1bca64126fb8d2f9b56199adbcb13117a84f03e7a5763589",
+   "note": "The sentence \"breeding in ... northern and southern Africa\" names both lands as breeding places, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The bee hunter",
+   "key_sha256": "c0f0b225b6bc555b07bb4a0d573987b2a0527857e914692b3f83296f31a2a12e",
+   "note": "The lines under the title say the bird eats \"especially bees\", removes the sting, and \"can eat around […]\". \"The bee hunter\" claims no more than that.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "0dfa3ceca5ed9cd94ead74e21080de153b877500ce2bde98128105b29e5cede1",
+   "note": "Everything under the title is about range, breeding, wintering and records of where the bird is found. \"Where it lives\" claims nothing beyond those lines.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "range7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "range7",
+    "range7",
+    "habitat1",
+    "nest1",
+    "nest1",
+    "range1",
+    "range6",
+    "range7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "range1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “in North Africa”, and the map does not draw it: a part of a continent, told by a direction; the map’s set has no area of just that name.",
+   "key_sha256": "0fb7e905aa0294597dc1a2eae9bb77228b3679c0e696c09537eb1ea3dff2b852",
+   "note": "Saunders (1899) does name the place: 'is common throughout the basin of the Mediterranean and in North Africa'. 'North Africa' is a part of a continent told by a direction. The map's set of names is not among the grounds, so its lack of such an area could not be checked.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "meal",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "In a eucalyptus forest east of Tripoli, in Libya, a study found the average meal of the birds to be honey bees for 90.8% and beetles for 9.2%.",
+   "key_sha256": "d8966dd3e696f4bc0a2b8454d44b4299b4e876509d7bff22ace35608b939e683",
+   "note": "The grounds give a study \"in eucalyptus forest […]\" and \"The average bird […].\" The line matches both, and the figures are unchanged.",
+   "rests_on": [
+    "wp:Predation_of_honey_bees/p2/s2",
+    "wp:Predation_of_honey_bees/p2/s4"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Russia in Europe and Italy are filled whole, though the book says only their south; for the Spanish Peninsula, mainland Spain. The Canaries and Madeira, which the book says it visits, are not drawn, nor the Danube’s valley and the Mediterranean’s basin as places of their own. “About this map” lists other places the book names that are not drawn.",
+   "key_sha256": "057e8a497f7afadc5d82b77a81990c7fb7742e7de418585ffa876121a0190625",
+   "note": "The legend fills Russia (in Europe) and Italy for \"Southern Russia\" and \"Southern Italy\", and Spain (main part) for \"the Spanish Peninsula\". The Canaries and Madeira (\"It visits\") are under \"not drawn\". The line states all this correctly.",
+   "rests_on": [
+    "range6",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The book names “It visits the Canaries and Madeira”, and the map does not draw it: the book says only that the bird visits these islands; the map has no colour for a visit.",
+   "key_sha256": "e48f4ba80c0a74b488756d8055d44da219efb0c9ccac467c5db8fe69035a1b75",
+   "note": "The book says \"It visits the Canaries and Madeira\", a visit only. The map's list shows these islands as not drawn.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Western Asia, Northern Africa and Southern Africa, which a sentence of Wikipedia’s adds. Central Europe and tropical Africa, named in the lines below, are not marked as such.",
+   "key_sha256": "f99689ca830080067f9cae3ee4d474215cfb8783434f1867b4e8b6c8441a3b10",
+   "note": "The map's Lives fills rest on the 1899 book. Western Asia, Northern Africa and Southern Africa come from Wikipedia's \"breeding in southern […]\". Neither central Europe nor tropical Africa (\"wintering in tropical Africa\") appears among the map's areas.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Southern Russia, Turkey, Greece, along the valley of the Danube, and in Southern Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "75839562efe83b52dad3ec166cb85149134ecdada5635841d3a6a34c843bdf8c",
+   "note": "The book says \"In Southern Russia ... the Bee-eater is abundant\", so it is found there, which carries Lives. The book means only the south of Russia in Europe, and the rule allows filling the whole area for a part.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "641",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "d6be31bad1ab4e82762c5d6b78081ecaf4ecf7895251b97b60a684685b3a296a",
+   "note": "The title stands over the bird's range, its breeding, wintering and overshoots, and the places the book names. \"Where it lives\" claims nothing beyond these.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "range7",
+    "range7",
+    "habitat1",
+    "nest1",
+    "nest1",
+    "range1",
+    "range7",
+    "range6",
+    "range7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "range1",
+    "wp:Feeding/p1/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1068 @@
+{
+ "bird": "Upupa epops",
+ "slug": "eurasian-hoopoe",
+ "name": "Eurasian Hoopoe",
+ "sources": {
+  "wikipedia": "Common_hoopoe",
+  "wikidata": "Q25247"
+ },
+ "why": [
+  "The lead is the crest: the article’s opening tells the bird by it, the 1899 book describes its feathers and the male’s strut with it raised, and the book’s engraving shows it spread.",
+  "Where the sources give numbers they are drawn: the bird against its bill, the sizes of its prey, the days at the nest. The foul-smelling nest and the squirting chicks are fun facts, and Habitat has a part of its own because the article says plainly what the bird needs. The map is the 1899 book’s for the north of Africa and the Atlantic islands; the three continents come from a sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf489",
+  "alt": "An old black-and-white engraving of one bird standing on the ground, seen from the side and facing right. It has a long, thin, slightly down-curved bill, a fan of raised feathers with dark tips on its head and bold dark and light bars on its wing and tail; behind it are grass, water with small sailing boats and a far shore.",
+  "credit": "From Saunders, 1899, p. 285, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The crest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The hoopoe is a distinctive bird: cinnamon-coloured, its wings black and white, with a tall crest that it can raise.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book describes the long crest feathers, which can be raised, as richer in tint and tipped with black.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book says the hoopoe moves with particular grace at courtship time, when the male struts about with his crest raised.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "25–32",
+        "unit": "cm",
+        "as": "25–32 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "44–48",
+        "unit": "cm",
+        "as": "44–48 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "46–89",
+        "unit": "g",
+        "as": "46–89 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its bill, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "number": "number2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A broad white band crosses its black tail. The bill is long, narrow and curved downwards; it is black, and fawn only at the base.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "A hoopoe needs two things of a place: ground that is bare or has few plants, to look for food on, and upright surfaces with holes, to nest in.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Many kinds of country offer both, so it lives in many kinds of habitat, among them grasslands, savannas, wooded steppes, heathland and forest glades.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1899 book names the country that suits its habits: swampy woods and timber-fringed meadows.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s7",
+        "from": "crickets"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s7",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s7",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "An insect that could as well be a grasshopper stands for “crickets”, a scarab beetle for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mostly insects. Now and then it also takes frogs, small reptiles, or plant food such as berries and seeds.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It usually feeds on the ground, and alone. Its commoner way is to stride across fairly open ground, stopping now and then to push its whole bill into the earth.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Bigger prey is beaten on the ground or on a favourite stone, to kill it and to knock off legs, wings and other parts that cannot be digested.",
+      "on": [
+       "wp:Food_and_feeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long its prey can be",
+        "stat": {
+         "id": "prey",
+         "fig": "10–150",
+         "unit": "mm",
+         "as": "10 to 150 mm",
+         "on": [
+          "wp:Food_and_feeding/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "The prey size it prefers",
+        "other": true,
+        "stat": {
+         "id": "prey-best",
+         "fig": "20–30",
+         "unit": "mm",
+         "as": "around 20–30 mm",
+         "on": [
+          "wp:Food_and_feeding/p1/s8"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest4",
+        "from": "4–7 eggs",
+        "to": "4–7 eggs"
+       },
+       "whose": "An 1899 book’s words."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "15–18",
+        "unit": "days",
+        "as": "between 15 and 18 days",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nestc",
+      "say": "The number of eggs changes with the place: around 12 in central and northern parts of Europe and Asia, but about four in the tropics, seven in the subtropics.",
+      "on": [
+       "wp:Breeding/p1/s8",
+       "wp:Breeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "nestc-b",
+      "say": "Fresh eggs are milky blue and round, but soon lose that colour as the nest gets dirtier.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Sitting on the eggs"
+       },
+       {
+        "label": "The female keeps the chicks warm",
+        "stat": {
+         "id": "brood",
+         "fig": "9–14",
+         "unit": "days",
+         "as": "between 9 and 14 days",
+         "on": [
+          "wp:Breeding/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "Until the young can fly",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "26–29",
+         "unit": "days",
+         "as": "26 to 29 days",
+         "on": [
+          "wp:Breeding/p2/s7"
+         ]
+        }
+       }
+      ],
+      "note": "While the eggs are being sat on, the female is fed by the male."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A hoopoe’s nest lies in a hole with a narrow way in, in a tree or in a wall. It may have no lining, or hold scraps of this and that.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "To sunbathe, a hoopoe spreads its wings and tail low on the ground and tips its head up. People long took this for a pose of defence. Baths of dust and of sand please it too.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It flies in waves, like a giant butterfly: the wings half close when each beat, or short run of beats, ends.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The male calls often, to make known that the territory is his. Males that are rivals, and females too at times, commonly chase and fight one another, and it can get brutal.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "The usual call has three syllables, a soft-sounding “oop-oop-oop”; two and four are common too. Other calls are hisses and, from an alarmed bird, rasping croaks.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-PAZ",
+       "su-PMD",
+       "su-ESC",
+       "sub-northern-africa",
+       "EGY"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range4",
+       "from": "It is found in the Azores and Madeira",
+       "to": "Egypt and Nubia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "Southward it is generally distributed throughout Europe",
+       "to": "Southward it is generally distributed throughout Europe"
+      },
+      "why": "not filled for these words: they begin with a direction (“Southward”) and do not say from where"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits2",
+       "from": "Devon, Dorset",
+       "to": "Kent"
+      },
+      "why": "counties where some have nested from time to time; no area of the map’s set has the name of one"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "its most southern winter-quarters",
+       "to": "between Abyssinia and Senegambia"
+      },
+      "why": "limits: the book says between which two lands its most southern winter quarters lie, as far as was known"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range5",
+       "from": "temperate Asia up to Mongolia",
+       "to": "has occurred in Japan"
+      },
+      "why": "a part of a continent told by its climate, with a limit (“up to”); and of Japan the book says only that the bird has occurred there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For Europe and Asia the map does not follow the book, which gives its Europe only with a direction and its Asia only up to Mongolia. Europe, Asia and Africa are each filled whole for a sentence of Wikipedia’s. Northern Africa is filled whole for the book too, as the map’s set has it.",
+    "on": [
+     "habitat2",
+     "range5",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-europe",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Europe"
+     }
+    },
+    {
+     "area": "con-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Asia"
+     }
+    },
+    {
+     "area": "con-africa",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Northern Africa, Egypt and three groups of Atlantic islands are filled from a book of 1899; a sentence of Wikipedia’s adds Europe, Asia and Africa, each whole. Of Africa, a line below names North Africa and the north of the lands south of the Sahara.",
+    "of": [
+     "map2",
+     "mapw3",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is widespread in Europe and Asia, in North Africa, and in the north of Africa south of the Sahara.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the north of its range it is a migrant. Most birds of Europe and northern Asia fly to the tropics for the winter, mostly by night; the hoopoes of Africa stay put all year.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Hoopoes on migration have been seen high up, crossing the Himalayas. The first expedition to Mount Everest recorded one at about 6,400 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2",
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book: it reached Great Britain’s southern and eastern coasts so regularly in spring that, left in peace, it would soon have bred there regularly. But when the tame bird appeared, that was the signal to persecute it to death.",
+      "on": [
+       "nest1",
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "By the IUCN’s account its numbers have been going down without a break since 2008, through too much hunting and the loss of habitat.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Europe its numbers seem steady, though it is under threat in several regions.",
+      "on": [
+       "wp:Conservation/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Many of the species it eats count as pests with people; one is the processionary moth, a pest that damages forests, whose pupae it eats. For that reason the law protects it in many countries.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1",
+       "wp:Relationship_with_humans/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A hoopoe mother on the nest makes a stink of her own: while she sits on eggs or chicks, a gland of hers is quickly changed so that it gives a liquid that smells foul. Her nestlings’ glands do the same.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Rubbed into the feathers, it smells like rotting meat and is thought to help keep predators and parasites away. An 1899 book blamed the nest’s unbearable stench on dung, and on the droppings of the female and her young.",
+      "on": [
+       "wp:Breeding/p3/s3",
+       "wp:Breeding/p3/s4",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Once it is six days old, a hoopoe chick can aim jets of droppings at an intruder, and hiss at it the way a snake does.",
+      "on": [
+       "wp:Breeding/p3/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Israel made the hoopoe its national bird in May 2008, after a survey of 155,000 citizens across the nation.",
+      "on": [
+       "wp:Relationship_with_humans/p8/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The call may have given it both its English name and its scientific name. Another explanation: both come from huppée, the bird’s French name, which means crested.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book says the bird owes its English and French names to its note, a soft “bu-bu” or “hoop-hoop”, and not to its crest.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758 and coined its name Upupa epops. In Ancient Greek, epops meant a hoopoe.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its other name is the common hoopoe. No species of hoopoe is more widespread.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Now and then it feeds in the air, chasing swarms of insects; its strong, rounded wings make it quick and able to turn.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "the page ran long; Food keeps to its commoner way, on the ground"
+  },
+  {
+   "say": "It also picks insects off the surface, pokes into heaps of leaves, levers up big stones with its bill and flakes bark off.",
+   "on": [
+    "wp:Food_and_feeding/p1/s6"
+   ],
+   "why": "the page ran long; Food keeps to the probing of the ground, which is its commoner way"
+  },
+  {
+   "say": "Strong muscles of the head let it open its bill while the bill is deep in the soil.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "hard for a child to picture without a drawing, and the page draws none"
+  },
+  {
+   "say": "Its wings are rounded and broad, fit for strong flight, and larger in the northern subspecies that migrate.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; the spread of the wings is shown as a figure"
+  },
+  {
+   "say": "Adults may start to moult once breeding is over and go on with it in their winter home.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "of little interest to a child of ten"
+  },
+  {
+   "say": "In the Himalayas its call can be taken for a cuckoo’s, which usually has four notes.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "says more of the other bird’s call than of this one’s"
+  },
+  {
+   "say": "A female gives a wheezy note when the male feeds her in courtship.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "the line on the voice is long already"
+  },
+  {
+   "say": "A stray of one subspecies was recorded in Alaska, in the Yukon Delta, in 1975.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "one stray bird; a land of a vagrant is not filled on the map either"
+  },
+  {
+   "say": "Ireland had a record year in 2015, with 50 birds or more in its south-west, the most since the 65 of 1965.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Distribution_and_habitat/p1/s9"
+   ],
+   "why": "counts of visiting birds in one country; Range is full"
+  },
+  {
+   "say": "By the early 1980s the hoopoes of northern Europe were reported to be fewer, possibly because the climate changed.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "an old report with two hedges; Conservation has the newer account of a decline"
+  },
+  {
+   "say": "In Ceylon and the Western Ghats, among other regions, hoopoes move with the seasons when the rains come.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "the page ran long; Range keeps the long migration"
+  },
+  {
+   "say": "A pair keeps to itself, though it seems to stay together for one season only.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the sentence says it of the genus, not of this species"
+  },
+  {
+   "say": "The eggs are said to weigh 4.5 g.",
+   "on": [
+    "wp:Breeding/p1/s10",
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "the sentence with the weight does not itself say what weighs so much, so it cannot stand as a figure; and whether one egg or the clutch is meant a child would ask"
+  },
+  {
+   "say": "A lost clutch may be replaced. The female starts to sit with the first egg, so the chicks hatch one after another, which is thought to let the brood shrink when food is short.",
+   "on": [
+    "wp:Breeding/p1/s12",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s8"
+   ],
+   "why": "the page ran long; Nesting has two rulers’ worth of numbers already"
+  },
+  {
+   "say": "Chicks hatch in down; from about the third to the fifth day the quills of the later feathers come through. The female later helps the male to bring food.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the page ran long; the ruler of days tells how the young grow up"
+  },
+  {
+   "say": "What the gland’s liquid is made of may depend on the microbes in the gland, and it may colour the eggs.",
+   "on": [
+    "wp:Breeding/p3/s5"
+   ],
+   "why": "recent findings told with “suggests” and “may”, and hard for a child; the liquid may also work against bacteria, which the fun fact leaves out for the same reason"
+  },
+  {
+   "say": "An 1899 book: in China it used holes in coffins left in the open, and a traveller found a nest inside a dead body.",
+   "on": [
+    "nest3"
+   ],
+   "why": "too grim for a child’s page"
+  },
+  {
+   "say": "An 1899 book: usually a hole in the rotten wood of a tree, often a willow or an ash; sometimes a crack in a wall or a rock.",
+   "on": [
+    "nest2",
+    "nest3"
+   ],
+   "why": "agrees with the article’s tree or wall; Nesting is full"
+  },
+  {
+   "say": "An 1899 book measured one bird: 24.8 cm from the base of the bill, the wing 15.2 cm.",
+   "on": [
+    "number4",
+    "number3"
+   ],
+   "why": "the length leaves the bill out and the wing is the folded wing: beside Wikipedia’s length and wingspan both would mislead; the bill alone is on the ruler"
+  },
+  {
+   "say": "An 1899 book calls it abundant, almost everywhere, in the lands round the Mediterranean and the Black Sea, above all at migration time.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran long; Habitat keeps the book’s woods and meadows"
+  },
+  {
+   "say": "Linnaeus cited two descriptions of 1555, by Belon and by Gessner, and put the bird into one genus with an ibis and a chough.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps the year and the name"
+  },
+  {
+   "say": "Eight subspecies are counted; they differ in size and in how deep their colour is. One more has been proposed for the north-west of India, and some count the hoopoe of Madagascar as a subspecies too.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2",
+    "wp:Subspecies/p1/s4",
+    "wp:lead/p2/s3"
+   ],
+   "why": "needs “subspecies” explained; the page ran long"
+  },
+  {
+   "say": "In Switzerland it has recovered and steadied, yet stays vulnerable.",
+   "on": [
+    "wp:Conservation/p3/s3"
+   ],
+   "why": "Conservation is full; the sentence is named among those that speak of a status"
+  },
+  {
+   "say": "In Morocco hoopoes are sold in markets, alive and as medicine, mostly by herbalists; nobody regulates the trade, and it may threaten the birds there.",
+   "on": [
+    "wp:Relationship_with_humans/p9/s1",
+    "wp:Relationship_with_humans/p9/s2"
+   ],
+   "why": "Conservation is full"
+  },
+  {
+   "say": "In the Torah it stands among the unclean animals; in the Quran it brings Solomon news from Sheba; in Persia it stood for virtue and leads the birds in a book of poems; much of Europe thought it a thief, Scandinavia a herald of war, Estonia a sign of death.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s1",
+    "wp:Relationship_with_humans/p4/s1",
+    "wp:Relationship_with_humans/p5/s1",
+    "wp:Relationship_with_humans/p5/s2",
+    "wp:Relationship_with_humans/p6/s1",
+    "wp:Relationship_with_humans/p6/s2"
+   ],
+   "why": "what people believed, not facts about the bird; the fun facts keep the plainest, Israel’s vote"
+  },
+  {
+   "say": "A comedy of Aristophanes makes it the birds’ king, and in Ovid a cruel king is turned into one.",
+   "on": [
+    "wp:Relationship_with_humans/p7/s1",
+    "wp:Relationship_with_humans/p7/s5"
+   ],
+   "why": "stories, and Ovid’s is not one for a child of ten"
+  },
+  {
+   "say": "A university in Johannesburg has it in its logo, two German municipalities in their arms, and a BBC series for small children shows three of them.",
+   "on": [
+    "wp:Relationship_with_humans/p8/s2",
+    "wp:Relationship_with_humans/p8/s3",
+    "wp:Relationship_with_humans/p10/s1"
+   ],
+   "why": "about emblems and television, not about the bird"
+  },
+  {
+   "say": "An 1899 book lists worms, insects and their larvae, above all those found in dung, and flies caught on the wing.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; the article’s line on the diet stands"
+  },
+  {
+   "say": "What the bill detects in the earth (mole crickets, pupae, the larvae of insects) is pulled out, or dug up with the strong feet.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "the page ran long; the line before it tells how the bill is pushed in"
+  },
+  {
+   "say": "An 1899 book has the eggs pale greenish-blue at first and greenish-olive later.",
+   "on": [
+    "nest4"
+   ],
+   "why": "agrees with the article’s line on the egg colour, which stands"
+  },
+  {
+   "say": "Once they can fly, the young stay about another week with their parents.",
+   "on": [
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "the page ran long; the ruler shows the days until they fly"
+  },
+  {
+   "say": "Halfway through a sunbath it often folds its wings and preens.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1899 book also calls the flight undulating.",
+   "on": [
+    "habits3"
+   ],
+   "why": "says no more than the article’s line on the flight"
+  },
+  {
+   "say": "Fighting birds try to stab a rival with the bill; now and then one is blinded.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page ran long, and it is rough for a child of ten"
+  },
+  {
+   "say": "Birds that breed in Europe usually go to the Sahel belt, south of the Sahara, for the winter.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page ran long; Range says that they fly to the tropics"
+  },
+  {
+   "say": "By nature it belongs to three continents: Africa, Asia, Europe.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "the map is filled for this sentence; the line under it tells where the bird is widespread"
+  },
+  {
+   "say": "In warm, dry summers with plenty of grasshoppers it is known to have bred north of its usual range in Europe, and in southern England.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "the page ran long; Range keeps the 1899 book’s account of Great Britain"
+  },
+  {
+   "say": "Hunting is a worry in the south of Europe and Asia.",
+   "on": [
+    "wp:Conservation/p2/s1"
+   ],
+   "why": "the line on the decline names hunting already"
+  },
+  {
+   "say": "It counts as extinct in Sweden, and in Poland as a bird that needs active conservation.",
+   "on": [
+    "wp:Conservation/p3/s2"
+   ],
+   "why": "the page ran long; the sentence is named among those that speak of a status"
+  },
+  {
+   "say": "The young can strike, too: with one wing, or with the bill.",
+   "on": [
+    "wp:Breeding/p3/s8"
+   ],
+   "why": "the page ran long; the fun fact keeps the droppings and the hiss"
+  },
+  {
+   "say": "The liquid stops shortly before the young go from the nest.",
+   "on": [
+    "wp:Breeding/p3/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In Ancient Egypt hoopoes were held sacred, and were shown on temple and tomb walls.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:Relationship_with_humans/p2/s2"
+   ],
+   "why": "the page ran long; of the stories about people the fun facts keep Israel’s vote"
+  },
+  {
+   "say": "In that vote it beat the white-spectacled bulbul; the vote was held when the country turned 60.",
+   "on": [
+    "wp:Relationship_with_humans/p8/s1"
+   ],
+   "why": "detail of the vote; the fun fact keeps the year and the number of voters"
+  },
+  {
+   "say": "An 1899 book derives the Spanish name “abubilla” from the bird’s soft “bu-bu”.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page ran long; Its names keeps the English and French names"
+  },
+  {
+   "say": "The African hoopoe, one of its subspecies, has at times been counted as a species of its own.",
+   "on": [
+    "wp:lead/p2/s4",
+    "wp:Subspecies/p1/s3"
+   ],
+   "why": "needs “subspecies” explained; the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: the article gives it by region (about 12 in the centre and north of Europe and Asia, about four in the tropics, seven in the subtropics) and never beside the word “eggs”, so the generator cannot hold it as a figure. The 1899 book’s “4–7 eggs” stands as the figure, named as the book’s, and the article’s numbers stand in the line beside it. The two do not agree for Europe, and the page shows both. Wikidata’s “litter size” is 5.7: by its look a mean, and not shown.",
+  "The article’s words for where a clutch is about 12 can be read as the centre and north of both continents or as the centre and north of Europe and all Asia; the line keeps the same order of words and settles nothing.",
+  "The length: Wikipedia has 25–32 cm. The 1899 book measures from the base of the bill, 9·75 inches (24.8 cm), and the bill at 2·5 inches (6.3 cm); together about 31 cm, inside Wikipedia’s span. Only the bill is shown from the book, on the ruler; the book’s length and its folded wing are among the candidates.",
+  "The wingspan: Wikipedia’s 44–48 cm stands alone. Wikidata’s 44 cm (its source is the British Trust for Ornithology’s BirdFacts) is the lower end of it and is not shown; the card prints 46.",
+  "Days on the eggs: Wikipedia has 15 to 18, Wikidata 15 (British Trust for Ornithology). Wikipedia’s span is shown; Wikidata’s figure lies at its lower end and is not shown.",
+  "The smell of the nest: the article puts it down to a liquid from a gland of the female and the nestlings, the 1899 book to dung in the nest and to droppings. Both are told in one fun fact, each as its source’s. The book says the dung generally surrounds or cements the stuff of the nest; the line keeps only that the book blames the dung.",
+  "The name: the article says the call may have given the English and the scientific name, and gives the French word for crested as another explanation. The 1899 book says flatly that the English and French names come from the note and not from the crest. Its names shows both.",
+  "The habitat: the article wants bare or thinly grown ground and holes in upright surfaces; the 1899 book names swampy woods and meadows edged with timber. Both are shown under Habitat, the book’s as the book’s. A first wording set the book’s words in Europe; a second reader missed the book’s “Southward” and “generally”, so the line now names the kind of country alone.",
+  "The Greek word: the article’s sentence on epops has a slip of one small word where “is” is meant; the line reads it as meant.",
+  "The map, Europe: a first build filled the continent for the book’s words, which begin “Southward”; a second reader doubted that those words cover the northern lands of the map’s Europe. The book’s words now stand among the places not drawn, and Europe is filled whole as “Lives” for the article’s sentence that names the three continents (clause “named”): Iceland and the far north with it, and Great Britain, where the book knows the bird as a spring visitor that nested from time to time in a few southern counties and the article has it breed in warm summers.",
+  "The map, the north of Africa: one stretch of the book’s words names the Azores, Madeira, the Canaries, Northern Africa, Egypt and Nubia. The set’s Northern Africa runs from Morocco to Egypt and Sudan. Egypt is listed though it lies inside Northern Africa, because the book names it; Nubia has no area of its own and stands in the legend’s words only.",
+  "The map, Asia: the book’s temperate Asia has an end (Mongolia) and sets Japan apart as a land where the bird has only occurred; on other pages a second reader refused a continent filled for such words. Asia is filled as “Lives” for the same sentence of the article (clause “named”), and the book’s words stand among the places not drawn. Japan and the far north of Siberia are filled with the rest.",
+  "The map, Africa: filled whole as “Lives” for the same sentence (clause “named”). The article’s sentence on the range names only North Africa and the north of the lands south of the Sahara; the line under the map says so. The article counts the African hoopoe of the south as a subspecies of this bird, and the hoopoe of Madagascar as a species that some put with it: Madagascar is filled with the continent.",
+  "The map, China: the book says that holes in coffins are used there, which tells of nests in China. China lies inside the filled Asia and is not marked “Breeds” by itself: the generator lets no sentence’s fill cover the whole of a book’s fill, and one land marked as a breeding land for one kind of nest hole would mislead.",
+  "The map, not added from the article: Alaska (a vagrant), Ireland (visiting birds counted in two years), southern England (inside the filled Europe; bred in warm summers), Ceylon (inside the filled Asia), and Sweden, Poland, Switzerland, Israel and Morocco, each named for a status, a vote or a trade. Great Britain is not filled for the book by itself: the generator lets no fill of a sentence cover the whole of a book’s fill, and the land lies inside the filled Europe.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year for it. The article adds a decline since 2008, by the IUCN’s account, which stands as a line. Three more sentences of the part use a status word of a region or a country (under threat, extinct, vulnerable). The generator’s search finds only the first sentence of the part; all five are named in status_read, and the second reader passed each.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The picture: the engraving stands over the account’s first page and shows the crest spread; no lettering was read on it, so the page gives it no caption.",
+  "Great Britain in 1899: the book says the bird’s appearance was the signal for its persecution, and that the writer was afraid to say how many had been killed in parts of Sussex and Kent. A first wording said the tame birds were hunted down and killed; a second reader found that it could be read of all of them, so the line keeps the book’s signal and leaves the counties out.",
+  "The second readers: round 601, 70 items, 66 true and 4 doubted (the book’s line under Habitat, the fill of Europe for the book’s words, the line under the legend, the book’s line on Great Britain); all four were worded anew or, for the fill, replaced. Round 602, 6 items, all true.",
+  "Length: 56 statements and about 1,270 words on the face, above the guide’s aim; the Range with its map, its legend and its lines takes about 275 of them, the three rulers and the fixed lines of the status a good part of the rest. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "tells of a decline since 2008 by the IUCN’s account: the year is the decline’s, not a listing’s, and no status is named"
+  },
+  {
+   "on": "wp:Conservation/p3/s1",
+   "why": "says the bird is under threat in some regions of Europe: no Red List status of the species, and no year"
+  },
+  {
+   "on": "wp:Conservation/p3/s2",
+   "why": "how Sweden and Poland count the bird: not the Red List’s status of the species, and no year"
+  },
+  {
+   "on": "wp:Conservation/p3/s3",
+   "why": "of Switzerland alone, where the bird is said to stay vulnerable: not the Red List’s status of the species, and no year"
+  }
+ ]
+}

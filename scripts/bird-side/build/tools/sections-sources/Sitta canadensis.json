@@ -1,0 +1,26 @@
+{
+ "bird": "Sitta canadensis",
+ "files": {
+  "sections/wikipedia/Red-breasted_nuthatch.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-breasted_nuthatch",
+   "fetched": "2026-12-06T15:16:52Z",
+   "bytes": 216996,
+   "sha256": "19f17f88cbf751c0cd3fd9f478890973dde0d8ec7d010fa94374632c1a350de8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q597684.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q597684.json",
+   "fetched": "2026-12-05T02:45:31Z",
+   "bytes": 151810,
+   "sha256": "a5a08a362b03b8ee0283e02c9de99e94b9c828a661aa43d6c33bed69aedd258c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q597684.html": {
+   "url": "https://www.wikidata.org/wiki/Q597684",
+   "fetched": "2026-12-06T15:17:03Z",
+   "bytes": 550138,
+   "sha256": "cf71f2e3412436ca4d1a43b53fc80357b3e79e5cf446a611a338f08e7fa8c460",
+   "licence": "CC0 1.0"
+  }
+ }
+}

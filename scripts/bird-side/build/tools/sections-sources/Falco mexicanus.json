@@ -1,0 +1,26 @@
+{
+ "bird": "Falco mexicanus",
+ "files": {
+  "sections/wikipedia/Prairie_falcon.html": {
+   "url": "https://en.wikipedia.org/wiki/Prairie_falcon",
+   "fetched": "2026-12-06T17:01:45Z",
+   "bytes": 226967,
+   "sha256": "ef9074fe0f09b5c1c26f887510e768221b24cabe591b8399f709bfa8c5f0ab14",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q844234.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q844234.json",
+   "fetched": "2026-12-05T00:45:45Z",
+   "bytes": 134326,
+   "sha256": "82db158d458bb763b6a57cd775f61b85eaf14cf2be1c37374d7d1d478e710c04",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q844234.html": {
+   "url": "https://www.wikidata.org/wiki/Q844234",
+   "fetched": "2026-12-06T17:02:05Z",
+   "bytes": 493205,
+   "sha256": "e891663ea5014a8b553442cb2e20dbfaf4037fe29ee82c229b93af932049c180",
+   "licence": "CC0 1.0"
+  }
+ }
+}

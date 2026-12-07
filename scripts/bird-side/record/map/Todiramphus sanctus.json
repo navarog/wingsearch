@@ -1,0 +1,85 @@
+{
+ "bird": "Todiramphus sanctus",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "very generally dispersed over the Australian continent",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-NSW",
+   "kind": "breeds",
+   "words": "a summer resident in New South Wales",
+   "fact": "map2",
+   "why": "“retiring northwards after the breeding-season”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "NZL",
+   "kind": "breeds",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NCL",
+   "kind": "breeds",
+   "words": "New Caledonia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NFK",
+   "kind": "lives",
+   "words": "Norfolk Island",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-PNX",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PA",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PB",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "eastern Indonesia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "throughout the southern portion of the continent",
+   "why": "a part of the continent, told by a direction; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "It does not inhabit Tasmania",
+   "why": "the book says the bird is missing there",
+   "fact": "nd2"
+  },
+  {
+   "words": "On the banks of the Hunter",
+   "why": "a river, not a land; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

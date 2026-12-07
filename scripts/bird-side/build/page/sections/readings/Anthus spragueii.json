@@ -767,6 +767,20 @@
    "line": "Not shown: the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Sprague’s pipit”, the revision of 17 October 2026: its section Description gives a weight in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 303–304: none. Wikidata, item Q1588724, as it stood on 22 September 2026: one mass, 2.47 gram, marked “birth weight”; none of a grown bird.",
    "key_sha256": "68c836f595a5d5d0b1fa40e191aab79e425a9557c03e98f1353d89e008189f87",
    "note": "The article has the weight only in a list under Description (\"Weight: 0.6-0.9 oz (18.2-27 g)\"), and no sentence gives it. Wikidata's only mass is \"2.47 gram\" marked \"birth weight\", and none of the Coues passages give a weight; the file says those are not the whole pages, so the page range cannot be checked beyond them."
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "3f53b83189bef357f5b6805ae85e3c5a520dfbba372f8c63e11987731f264c34",
+   "note": "The picture under “insects” is the flying-beetle icon, seen as a winged scarab beetle and judged a “stand-in” for the word. The line says only that it “stands for” insects, and the grounds have “Sprague's pipits eat […]”, so it claims nothing more.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
   }
  ]
 }

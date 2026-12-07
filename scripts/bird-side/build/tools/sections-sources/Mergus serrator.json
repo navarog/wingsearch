@@ -1,0 +1,26 @@
+{
+ "bird": "Mergus serrator",
+ "files": {
+  "sections/wikipedia/Red-breasted_merganser.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-breasted_merganser",
+   "fetched": "2026-12-06T15:18:00Z",
+   "bytes": 222869,
+   "sha256": "463e2dc690ec3505e0351a2622570a453f727d1b138c9458defcd67db7db7ccd",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q189609.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q189609.json",
+   "fetched": "2026-12-05T02:45:26Z",
+   "bytes": 193378,
+   "sha256": "44409ae29dc404b075598d746f239dd46bbc0912c456d8621713fec2c20c4e03",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q189609.html": {
+   "url": "https://www.wikidata.org/wiki/Q189609",
+   "fetched": "2026-12-06T15:18:10Z",
+   "bytes": 695082,
+   "sha256": "b9c44793c908639db4752ca7f9a190dc92965e05b19555bbdaa945b5f3421af3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

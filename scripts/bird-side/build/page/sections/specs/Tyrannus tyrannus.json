@@ -1,0 +1,708 @@
+{
+ "bird": "Tyrannus tyrannus",
+ "slug": "eastern-kingbird",
+ "name": "Eastern Kingbird",
+ "sources": {
+  "wikipedia": "Eastern_kingbird",
+  "wikidata": "Q1071571"
+ },
+ "why": [
+  "The lead is the kingbird’s boldness: the article has it defending its territory against far larger birds and tells of an experiment with test nests, and the 1903 book names the crows, hawks and owls it flies at. Its scientific name and its family’s English name both say tyrant.",
+  "The article is short (26 sentences), so the 1903 book carries the clutch, the eggs, the nest and the old names, each named as the book’s. The one sentence of measures is drawn as a ruler of length against spread wings. Conservation is thin: the status and the book’s word on how common the bird was. The map is the book’s, with one province from a sentence of the article."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf570",
+  "alt": "An old black-and-white picture of a bird seen from behind, perched on a leafy twig with its head turned to the right and its bill a little open. Its head and back are dark and its throat is white; its wings are partly spread, and its fanned tail is dark with a white band along the end.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap346"
+  },
+  "credit": "From Coues, 1903, p. 514, in the middle of the page. The picture is signed “Louis A. Fuertes”."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "It takes on bigger birds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The eastern kingbird is aggressive in defending its territory, even against birds much bigger than itself.",
+      "on": [
+       "wp:Distribution_and_range/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "Native to the Americas, it is a large one among the tyrant flycatchers.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book says it is noted for its enmity to crows, hawks and owls. It does not hesitate to attack them, to defend its nest “or just to show its spunk”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In an experiment with test nests, the kingbirds’ aggressive mobbing kept crows and ravens from finding those placed close to kingbird nests. Test nests farther away were likelier to be seen by them.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "19–23",
+        "unit": "cm",
+        "as": "19–23 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Across its wings",
+       "stat": {
+        "id": "span",
+        "fig": "33–38",
+        "unit": "cm",
+        "as": "33–38 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "33–55",
+        "unit": "g",
+        "as": "33–55 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Across its wings",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is grey-black above and light below. Its long black tail ends in white, and its wings are long and pointed.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Among the kingbirds it is of average size.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "On its crown is a red patch, but it is seldom seen.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book speaks of a “flaming spot” on the crown, and of a “fiery pompon”.",
+      "on": [
+       "look1",
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "A kingbird catches the eye. It is often found on open land where trees and bushes stand scattered, and there it perches as it forages for insects.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It breeds in open country, and does so across North America.",
+      "on": [
+       "wp:Distribution_and_range/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book finds its nest “a conspicuous object in the orchard or by the wayside”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It waits on an open perch, then flies out and catches an insect in flight. Sometimes it hovers and picks its prey off the plants.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Berries and fruit are eaten too, mainly in the lands where it spends the winter.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "3–5, usually 3 or 4, rarely more",
+        "to": "3–5, usually 3 or 4, rarely more"
+       },
+       "whose": "A 1903 book’s words."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a sturdy cup, built in a shrub or a tree. Sometimes the top of a pole or a stump is used instead.",
+      "on": [
+       "wp:Distribution_and_range/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book describes it as large and cupped, “compactly woven and matted”, on the horizontal bough of a tree.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Kingbirds differ in where the nest goes: some hide it well, others put it out in the open.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "In the south of British Columbia the nest may be in an open field, in a shrub over open water, high in a tree, or even on top of a small stump.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book describes the eggs as white, rosy or creamy, boldly spotted or blotched with reddish and darker brown, and with lilac marks in the shell.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The same book of 1903: they are laid mostly in June, but in different latitudes are also found in May and July.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The nest is defended by male and female alike. A female on a well-hidden nest may stay sitting longer; a female with an open nest may leave it sooner to chase predators away.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An open nest may let the pair see a predator coming sooner; such pairs may count on aggressive behaviour to guard their young.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Animals that on occasion prey on kingbird nests: squirrels, snakes that climb trees, American crows and blue jays.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "The grown birds are likely prey of the American kestrel.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It travels in flocks when it migrates to South America.",
+      "on": [
+       "wp:Distribution_and_range/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "chiefly U. S.",
+       "to": "chiefly U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range1",
+       "from": "breeds throughout its range",
+       "to": "breeds throughout its range"
+      }
+     },
+     {
+      "area": "sub-caribbean",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "winters on the southern border and beyond in some of the West Indies",
+       "to": "winters on the southern border and beyond in some of the West Indies"
+      }
+     },
+     {
+      "area": [
+       "GTM",
+       "BLZ",
+       "HND",
+       "SLV",
+       "NIC",
+       "CRI",
+       "PAN",
+       "con-south-america"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "through Central Am. and S. Am.",
+       "to": "through Central Am. and S. Am."
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "range1",
+       "from": "winters on the southern border and beyond",
+       "to": "winters on the southern border and beyond"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Temperate N. Am.",
+       "to": "Temperate N. Am."
+      },
+      "why": "a part of a continent, told by its climate; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "to Rocky Mts.",
+       "to": "to Rocky Mts."
+      },
+      "why": "a limit (“to”), and a range of mountains"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "rare or casual on the Pacific slope",
+       "to": "rare or casual on the Pacific slope"
+      },
+      "why": "the book has the bird there only rarely or by chance; and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "N. in the interior to Saskatchewan and Athabascan regions, about lat. 57°",
+       "to": "N. in the interior to Saskatchewan and Athabascan regions, about lat. 57°"
+      },
+      "why": "a limit (“N. … to”): the book says how far north the bird goes in the interior, and adds a line of latitude"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range1",
+       "from": "to Bolivia",
+       "to": "to Bolivia"
+      },
+      "why": "a limit (“to”): the book says how far the winter range reaches; Bolivia lies inside the filled South America"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States is filled whole, though the book says “chiefly” and “to Rocky Mts.”. The Caribbean is filled whole for “some of the West Indies”. For “Central Am.” the seven lands from Guatemala and Belize to Panama are filled, each whole; South America is filled whole, though the book takes the winter range only “to Bolivia”.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-BC",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p1/s2",
+      "from": "British Columbia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1903, but for British Columbia, which a sentence of Wikipedia’s adds. The first line below has the bird breeding across North America; of Canada the map fills British Columbia alone. The Caribbean is filled as a winter land for the book’s words; that line does not name it.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a migrant: it breeds across North America and spends the winter in South and Central America.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book: it migrates mainly in April and September.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Three times one has been recorded in Europe, each time in the British Isles: in Ireland twice (October 2012, September 2013) and in Scotland once (September 2016).",
+      "on": [
+       "wp:Distribution_and_range/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A 1903 book calls it abundant in summer, and “familiar to all”.",
+      "on": [
+       "range1",
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People frequently compare its call to an electric fence.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It is a buzzing chirp, high in pitch and unmusical.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A 1903 book says the kingbird is itself attacked, and sometimes beaten, by the hummingbird.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book claims that the Kingbird “destroys a thousand noxious insects for every bee it eats!”",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus of Sweden described it in 1758 as Lanius tyrannus, in edition ten of his book Systema Naturae.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus today, Tyrannus, dates from 1799. Bernard Germain de Lacépède, a naturalist from France, brought it in, and the eastern kingbird is its type species.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book gives it three names: Kingbird, Bee-bird and Bee-martin.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "No subspecies of it are recognised; the word for such a species is monotypic.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book measures the wing at 4.50 inches and the tail at 3.50, and calls the bill small, under 1.00.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book’s measures of wing, tail and bill are no figures of the build and would stand in inches; the length and the spread wings are shown"
+  },
+  {
+   "say": "A 1903 book: the eggs are 0.85 to 1.05 inches long.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a measure in inches that could stand only in a line; Nesting has four tiles"
+  },
+  {
+   "say": "A 1903 book: the tail is black, broadly and sharply tipped with white; bill and feet are black.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s line on the look says as much of the tail, and Size and look has four tiles"
+  },
+  {
+   "say": "A 1903 book calls it a trim and shapely “martinet” in severe black and white.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a hard word for a child of ten; the same passage is used for the lead and for the crown"
+  },
+  {
+   "say": "It is mostly dark grey, with a white belly.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the fuller sentence of the article’s Description is used instead"
+  },
+  {
+   "say": "Wikidata says it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is given only as an item number; no sentence of the article speaks of it"
+  },
+  {
+   "say": "A 1903 book: only the two outer primaries are plainly notched.",
+   "on": [
+    "look1"
+   ],
+   "why": "a mark for telling skins apart, with words a child would need explained"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "whether the bird’s numbers rise or fall.",
+   "looked": "Wikipedia, “Eastern kingbird”, the revision of 3 December 2026: no sentence speaks of the bird’s numbers. Wikidata, item Q1071571, as it stood on 2 November 2026: the status alone. Coues, 1903, vol. 1, pp. 513–514: that the bird was abundant in summer, not whether its numbers changed."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 19–23 cm; the 1903 book’s “about 8.00” inches (20.3 cm) lies inside that span and stands behind the “i”.",
+  "The wingspan: Wikipedia gives 33–38 cm across the wings; the 1903 book’s extent of 14.50 inches (36.8 cm) lies inside it and stands behind the “i”. The card prints 38, which is not shown.",
+  "The clutch: the article gives none. The 1903 book’s own words stand as the figure. Wikidata’s “litter size” is 3.9, by its look a mean; it is not shown.",
+  "The crown: the article calls the patch red and seldom seen; the 1903 book writes of a flaming spot and of a fiery pompon. Both are on the page, each as its source’s.",
+  "Where it winters: the article’s opening names Central and South America, another of its sentences South America alone; the 1903 book adds the southern border of the United States and some of the West Indies, and ends the winter range at Bolivia. The lines keep to the article; the map is the book’s.",
+  "The map, the United States: the book’s first words name the temperate part of North America, for which the map’s set has no area and no ruling names lands, so nothing is filled for them (a request is written). The main part of the United States is filled as “Breeds” for the book’s next words, which name it with “chiefly” and a limit at the Rocky Mountains; the legend’s word rests on the book’s statement that the bird breeds through all its range. The book also has it wintering on the southern border, which is not drawn.",
+  "The map, Canada: the book takes the bird north in the interior to Saskatchewan and the Athabascan regions, which is a limit and not filled. British Columbia is filled as “Breeds” for a sentence of the article on nests in the south of that province (clause “part”); the “may” of that sentence is said of the kind of nesting place, not of the bird being there. The book calls the bird rare or casual on the Pacific slope, so the two sources differ on the far west. The rest of Canada stays plain, though the article has the breeding range across North America: by the rule of names those words would fill the continent from Greenland to Panama.",
+  "The map, the winter lands: the map’s own area called Central America takes in Mexico, which the book does not name; a second reader doubted that fill, so the seven lands from Guatemala and Belize to Panama are filled instead, each whole, and Mexico stays plain, though the book has the bird wintering on the southern border and beyond. South America is filled whole for the book’s short name of the continent, though the book ends the range at Bolivia. The Caribbean is filled whole for the West Indies, of which the book says “some”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence on a status, on threats or on numbers.",
+  "The lead: boldness against bigger birds is taken as what the bird is known for; both sources dwell on it. “Mobbing” is the article’s word and is kept, though a child may not know it: the sources do not explain it.",
+  "The hummingbird that attacks the kingbird, and the thousand insects for every bee, are the 1903 book’s claims alone; each is told as the book’s.",
+  "The article sets the nest and the defence of the territory under its heading on distribution; the page cites the sentences where they stand.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The picture: figure 346 of the 1903 book, on the leaf of the account (p. 514), signed in the picture by Louis A. Fuertes. The description and the credit are not yet held against the cut by a reader of pictures.",
+  "The food pictures: both pairs of picture and word (a flying beetle for insects, a raspberry for berries) were held by a reader of pictures before; fruit, which the article names beside berries, is said in a line and has no picture.",
+  "Length: 60 statements and about 1,020 words on the face, at the upper end of the guide’s span. The article is short, so the 1903 book carries 26 of the statements; the map’s legend, its two lines and the fixed lines of the status take some 250 of the words."
+ ],
+ "status_read": []
+}
