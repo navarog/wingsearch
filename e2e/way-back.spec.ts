@@ -1,8 +1,9 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { Page } from '@playwright/test'
+import { Locator, Page } from '@playwright/test'
 import { ZONE, answerOf, at, atRest, guess, guessBox, helpSheet, openDaily, reveal, rows, wrongGuesses } from './daily'
-import { test, expect, expectPath, birdCount, searchBox, tiles } from './fixtures'
+import { VIEWS, VISITS, counted, leave as endVisit } from './count-stand-in'
+import { test, expect, expectPath, birdCount, birdTile, searchBox, tiles } from './fixtures'
 
 // Where a card leads when it is closed: back to where the visitor came from. A card's page has one
 // control for it, the cross in its bar, and a bonus card's dialog has its close button; Escape does
@@ -606,6 +607,434 @@ test('a card over the puzzle that is loaded again is still left for the puzzle a
   }
   expect(new Set(places).size, `the place of the puzzle after each way out: ${places}`).toBe(1)
 })
+
+// ---- what a page holds besides the card ----
+
+// A page shows more than its card, and some of it opens something over the page: the part about the
+// bird at the end of some birds' pages, whose row of names scrolls the page and whose small "i" opens
+// a box; the note beside a ruling, which is a box as well; the list of plate credits, a dialog over
+// the page; and links that leave the site in a tab of their own. None of them is a step of the
+// history. So they change nothing in where a card leads: whatever was opened and closed on a page,
+// each way out is one step to where the card was opened from, and Back from there is not the card.
+// What is open over a page takes Escape for itself: the box or the list closes, the page stays, and
+// the next Escape leaves the card. The cross and Back leave the card with a box still open.
+
+/** A bird whose page has all of it: the part about the bird, a ruling of its own with its note, and a plate. */
+const JUNGLEFOWL = { id: 417, name: 'Red Junglefowl' }
+const side = (page: Page) => page.locator('app-bird-side')
+/** A box of the part about the bird that is open. Its own button is named "Close" too, so the bar's cross is asked for by the bar. */
+const sideBox = (page: Page) => side(page).locator(':popover-open')
+const cross = (page: Page) => page.locator('app-card-page-bar').getByRole('button', { name: 'Close', exact: true })
+const noteMark = (within: Locator) => within.getByRole('button', { name: 'About this text' }).first()
+const note = (page: Page) => page.locator('app-ruling-note .box:popover-open')
+/** The ways out with something still open over the page: the cross and Back. Escape is the open thing's own then. */
+const PAST_A_BOX: [string, Leave][] = [['the cross', page => cross(page).click()], ['Back', page => page.goBack()]]
+
+/** The entry of the history the tab is on, and how many it has. */
+const entry = async (page: Page) => ({ at: await entryAt(page), of: await entries(page) })
+
+/** The list with the one bird searched for, and its tile. */
+async function searchedFor(page: Page, card: { name: string }) {
+  await page.goto('./')
+  await expect(tiles(page).first()).toBeVisible()
+  await searchBox(page).fill(card.name)
+  await expect.poll(() => new URL(page.url()).searchParams.get('find')).toBe(card.name)
+  const tile = birdTile(page, card.name).locator('mat-card')
+  await expect(tile).toBeVisible()
+  // The tile whole on the screen, as a press on it would bring it, so that the list's place is the one the card is opened over.
+  await tile.scrollIntoViewIfNeeded()
+  await page.waitForLoadState('networkidle')
+  await twoFrames(page)
+  return { tile, before: await list(page) }
+}
+
+/** The page of a card is left: the list is as it was, the tile has the keyboard, and the tab is one entry back with none added. */
+async function leftForTheList(page: Page, tile: Locator, before: Awaited<ReturnType<typeof list>>, was: { at: number, of: number },
+  way: string) {
+  await expect(dialog(page), `the card after ${way}`).toHaveCount(0)
+  await expect(pinned(page)).toHaveCount(0)
+  expect(await list(page), `the list after ${way}`).toEqual(before)
+  await expect(tile, `the tile after ${way}`).toBeFocused()
+  expect(await entry(page), `the entry the browser is on after ${way}`).toEqual({ at: was.at - 1, of: was.of })
+}
+
+test('a page with the part about the bird: a name of its row and a box behind a small "i" are no steps, and each way out leads to the list',
+  async ({ page, isMobile }) => {
+    const { tile, before } = await searchedFor(page, JUNGLEFOWL)
+    const open = async () => {
+      await tile.click()
+      await shown(page, JUNGLEFOWL)
+      await expect(side(page).locator('#sources')).toBeAttached()
+      return entry(page)
+    }
+
+    for (const [way, leave] of waysOfAPage(isMobile)) {
+      const was = await open()
+      // A name of the row at the top of the part scrolls the page to its place.
+      await side(page).locator('.sx-jump a[href$="#range"]').click()
+      await expect(side(page).locator('[id="range"]')).toBeFocused()
+      // A small "i" opens its box. Escape closes the box, and the page stays.
+      await side(page).locator('button.i').first().click()
+      await expect(sideBox(page)).toHaveCount(1)
+      await page.keyboard.press('Escape')
+      await expect(sideBox(page)).toHaveCount(0)
+      await shown(page, JUNGLEFOWL)
+      expect(await entry(page), `the entry the browser is on before ${way}`).toEqual(was)
+
+      await leave(page)
+      await leftForTheList(page, tile, before, was, way)
+    }
+
+    // With a box open the cross and Back leave the card all the same, in one step.
+    for (const [way, leave] of PAST_A_BOX) {
+      const was = await open()
+      await side(page).locator('button.i').first().click()
+      await expect(sideBox(page)).toHaveCount(1)
+      await leave(page)
+      await leftForTheList(page, tile, before, was, `${way}, with a box open`)
+    }
+
+    // A click beside the sheet closes an open box and not the page; the next one leaves the card.
+    if (!isMobile) {
+      const was = await open()
+      await side(page).locator('button.i').first().click()
+      await expect(sideBox(page)).toHaveCount(1)
+      await BESIDE[1](page)
+      await expect(sideBox(page)).toHaveCount(0)
+      await shown(page, JUNGLEFOWL)
+      expect(await entry(page), 'the entry the browser is on after the click that closed the box').toEqual(was)
+      await BESIDE[1](page)
+      await leftForTheList(page, tile, before, was, 'a second click beside the sheet')
+    }
+
+    // No trap: one step further back is the list before the search was typed, not the card. And
+    // Forward from the list is the card, with no box open.
+    await page.goBack()
+    await expect(dialog(page)).toHaveCount(0)
+    await expect.poll(() => address(page)).toBe('')
+    await page.goForward()
+    await page.goForward()
+    await shown(page, JUNGLEFOWL)
+    await expect(sideBox(page)).toHaveCount(0)
+  })
+
+test('over the puzzle, a guessed bird\'s page with the part about the bird is left for the puzzle, whatever was opened on it',
+  async ({ page, isMobile }) => {
+    expect(answerOf()['Common name'], 'the day\'s bird').not.toBe(JUNGLEFOWL.name)
+    await openDaily(page)
+    await guess(page, JUNGLEFOWL.name)
+    await atRest(page)
+    const before = await puzzle(page)
+    const open = async () => {
+      await rowButton(page, JUNGLEFOWL.name).click()
+      await shownOverPuzzle(page, JUNGLEFOWL.name)
+      await expect(side(page).locator('#sources')).toBeAttached()
+      return entry(page)
+    }
+    const left = async (was: { at: number, of: number }, way: string) => {
+      await expect(overPuzzle(page), `the card after ${way}`).toHaveCount(0)
+      expect(await puzzle(page), `the puzzle after ${way}`).toEqual(before)
+      await expect(rowButton(page, JUNGLEFOWL.name), `the row's button after ${way}`).toBeFocused()
+      expect(await entry(page), `the entry the browser is on after ${way}`).toEqual({ at: was.at - 1, of: was.of })
+    }
+
+    for (const [way, leave] of waysOfAPage(isMobile)) {
+      const was = await open()
+      // The note beside a ruling, a name of the part's row and a box of the part: none is a step.
+      await noteMark(sheet(page)).click()
+      await expect(note(page)).toHaveCount(1)
+      await page.keyboard.press('Escape')
+      await expect(note(page)).toHaveCount(0)
+      await side(page).locator('.sx-jump a[href$="#range"]').click()
+      await expect(side(page).locator('[id="range"]')).toBeFocused()
+      await side(page).locator('button.i').first().click()
+      await expect(sideBox(page)).toHaveCount(1)
+      await page.keyboard.press('Escape')
+      await expect(sideBox(page)).toHaveCount(0)
+      await shownOverPuzzle(page, JUNGLEFOWL.name)
+      expect(await entry(page), `the entry the browser is on before ${way}`).toEqual(was)
+
+      await leave(page)
+      await left(was, way)
+    }
+    for (const [way, leave] of PAST_A_BOX) {
+      const was = await open()
+      await side(page).locator('button.i').first().click()
+      await expect(sideBox(page)).toHaveCount(1)
+      await leave(page)
+      await left(was, `${way}, with a box open`)
+    }
+
+    // No trap: the puzzle is where this visit started, so one step back leaves the site, and not onto the card.
+    await page.goBack()
+    expect(page.url()).toBe('about:blank')
+  })
+
+// A name of the row carries the card's own address with its place after it, for a reader who opens
+// it in a tab of its own or hands it on. That tab's visit starts on the card.
+for (const [way, leave] of WAYS.filter(([way]) => way !== 'Back')) {
+  test(`a place of the part about the bird, opened by its address, is left by ${way} for the list, which takes the card's place`,
+    async ({ page }) => {
+      await page.goto(`card/${JUNGLEFOWL.id}#range`)
+      await shown(page, JUNGLEFOWL)
+      await expect(side(page).locator('#sources')).toBeAttached()
+      const was = await entry(page)
+
+      await leave(page)
+      await expect(dialog(page)).toHaveCount(0)
+      // The list's own address: nothing of the card is left in it, its place in the part either.
+      await expect.poll(() => address(page)).toBe('')
+      await expect(tiles(page)).toHaveCount(18)
+      expect(await entry(page), 'the entry the browser is on').toEqual(was)
+      await page.goBack()
+      expect(page.url(), 'where Back leads from the list').toBe('about:blank')
+    })
+}
+
+test('a name of the part\'s row opened in a tab of its own, from a card over the puzzle, is the bird\'s page, left for the list', async ({
+  page, context, isMobile,
+}) => {
+  test.skip(isMobile, 'a new tab by a held key is a desktop\'s')
+  await openDaily(page)
+  await guess(page, JUNGLEFOWL.name)
+  await rowButton(page, JUNGLEFOWL.name).click()
+  await shownOverPuzzle(page, JUNGLEFOWL.name)
+  const name = side(page).locator('.sx-jump a[href$="#range"]')
+  const [tab] = await Promise.all([context.waitForEvent('page'), name.click({ modifiers: ['ControlOrMeta'] })])
+  await shown(tab, JUNGLEFOWL)
+  expect(new URL(tab.url()).hash).toBe('#range')
+  expect(await entries(tab)).toBe(1)
+
+  await cross(tab).click()
+  await expect(dialog(tab)).toHaveCount(0)
+  await expect.poll(() => address(tab)).toBe('')
+  await expect(tiles(tab)).toHaveCount(18)
+  expect(await entries(tab), 'entries of the new tab\'s history').toBe(1)
+  await tab.close()
+  // The tab it came from still has the card over the puzzle.
+  await shownOverPuzzle(page, JUNGLEFOWL.name)
+})
+
+test('the note beside a ruling on a bird\'s page is no step: Escape closes it and the page stays, and each way out leads to the list',
+  async ({ page, isMobile }) => {
+    const { tile, before } = await searchedFor(page, JUNGLEFOWL)
+    const open = async () => {
+      await tile.click()
+      await shown(page, JUNGLEFOWL)
+      const was = await entry(page)
+      await noteMark(sheet(page)).click()
+      await expect(note(page)).toHaveCount(1)
+      return was
+    }
+
+    for (const [way, leave] of waysOfAPage(isMobile)) {
+      const was = await open()
+      await page.keyboard.press('Escape')
+      await expect(note(page)).toHaveCount(0)
+      await shown(page, JUNGLEFOWL)
+      expect(await entry(page), `the entry the browser is on before ${way}`).toEqual(was)
+
+      await leave(page)
+      await leftForTheList(page, tile, before, was, way)
+    }
+
+    // With the note open, the cross and Back leave the card in one step. So does a click beside the
+    // sheet: a press anywhere else closes a note, and the same press is the click on the background.
+    for (const [way, leave] of isMobile ? PAST_A_BOX : [...PAST_A_BOX, BESIDE]) {
+      const was = await open()
+      await leave(page)
+      await leftForTheList(page, tile, before, was, `${way}, with the note open`)
+    }
+
+    // Forward is the card again, and no note is open on it.
+    await page.goForward()
+    await shown(page, JUNGLEFOWL)
+    await expect(note(page)).toHaveCount(0)
+  })
+
+test('the note beside a ruling in a bonus card\'s dialog takes Escape first, and each way out leads to the list', async ({ page }) => {
+  await page.goto('./')
+  await searchBox(page).fill(ANATOMIST.name)
+  const tile = tiles(page).filter({ has: page.locator('app-bonus-card') }).first().locator('mat-card')
+  await tile.scrollIntoViewIfNeeded()
+  await page.waitForLoadState('networkidle')
+  await twoFrames(page)
+  const before = await list(page)
+  const open = async () => {
+    await tile.click()
+    await expectPath(page, `card/${ANATOMIST.id}`)
+    await only(page, ANATOMIST.name)
+    const was = await entry(page)
+    await noteMark(dialog(page)).click()
+    await expect(note(page)).toHaveCount(1)
+    return was
+  }
+
+  for (const [way, leave] of WAYS) {
+    const was = await open()
+    await page.keyboard.press('Escape')
+    await expect(note(page)).toHaveCount(0)
+    await only(page, ANATOMIST.name, ` after Escape closed the note, before ${way}`)
+    expect(await entry(page), `the entry the browser is on before ${way}`).toEqual(was)
+
+    await leave(page)
+    await leftForTheList(page, tile, before, was, way)
+  }
+  // With the note open the dialog's cross and Back leave the card in one step.
+  for (const [way, leave] of [WAYS[0], WAYS[2]]) {
+    const was = await open()
+    await leave(page)
+    await leftForTheList(page, tile, before, was, `${way}, with the note open`)
+  }
+})
+
+test('a card opened from a rules question whose note was opened and closed first is left for the question, with no note open',
+  async ({ page, isMobile }) => {
+    const rulings = await ask(page)
+
+    for (const [way, leave] of waysOfAPage(isMobile)) {
+      // The note beside the first result: Escape closes it, and the question stays.
+      await noteMark(found(page).first()).click()
+      await expect(note(page)).toHaveCount(1)
+      await page.keyboard.press('Escape')
+      await expect(note(page)).toHaveCount(0)
+      await expectQuestion(page, rulings)
+
+      await result(page, COWBIRD).click()
+      await shown(page, COWBIRD)
+      const was = await entry(page)
+
+      await leave(page)
+      await expectQuestion(page, rulings)
+      await expect(note(page), `notes that are open after ${way}`).toHaveCount(0)
+      await expect(result(page, COWBIRD), `the link after ${way}`).toBeFocused()
+      expect(await entry(page), `the entry the browser is on after ${way}`).toEqual({ at: was.at - 1, of: was.of })
+    }
+  })
+
+test('with the plates chosen, the list of plate credits over a page is no step: Escape closes it alone, and Back closes both', async ({
+  page, context, baseURL,
+}) => {
+  const { hostname } = new URL(baseURL)
+  await context.addCookies(Object.entries({ consent: 'denied', assetPack: 'plates' })
+    .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
+  const { tile, before } = await searchedFor(page, JUNGLEFOWL)
+  const dialogs = page.locator('mat-dialog-container')
+  const credits = cardPage(page).locator('app-page-plate figcaption').getByRole('button', { name: 'Plate credits' })
+  const open = async () => {
+    await tile.click()
+    await shown(page, JUNGLEFOWL)
+    const was = await entry(page)
+    await credits.click()
+    await expect(dialogs).toHaveCount(2)
+    await expect(dialogs.nth(1).getByRole('heading', { level: 2 })).toHaveText(/^Plate credits/)
+    // The list is no step of the history: the tab is on the card's entry.
+    expect(await entry(page), 'the entry the browser is on with the list of credits open').toEqual(was)
+    return was
+  }
+
+  // A sheet with a plate is wider and leaves 24px beside it in a window of 1280px: the click beside
+  // the sheet is the other tests'.
+  for (const [way, leave] of WAYS) {
+    const was = await open()
+    await page.keyboard.press('Escape')
+    await expect(dialogs).toHaveCount(1)
+    await shown(page, JUNGLEFOWL)
+    await expect(credits).toBeFocused()
+    expect(await entry(page), `the entry the browser is on before ${way}`).toEqual(was)
+
+    await leave(page)
+    await leftForTheList(page, tile, before, was, way)
+  }
+
+  // Back with the list of credits open closes the list and the card: one step, to the list of cards.
+  const was = await open()
+  await page.goBack()
+  await leftForTheList(page, tile, before, was, 'Back, with the list of credits open')
+  // Forward is the card again, without the list of credits.
+  await page.goForward()
+  await shown(page, JUNGLEFOWL)
+  await expect(dialogs).toHaveCount(1)
+})
+
+// The links of a page that leave the site: the species links, a ruling's source, the source in a
+// ruling's note, the plate's scan, the sources of the part about the bird, and those of the "Fan
+// art" part, "Submit your art" among them. Each opens a tab of its own, so the card's tab gains no
+// entry by any of them and its ways out lead where they led. A test may reach no other host, so
+// the links are read and not followed.
+const PARTS_THAT_LINK_OUT = ['app-species-links', 'app-ruling-note', 'app-fan-art', 'app-page-plate', 'app-bird-side', '.rulings']
+
+test('every link of a page that leaves the site opens a tab of its own, so none is a step of the card\'s tab', async ({
+  page, context, baseURL,
+}) => {
+  const { hostname, origin } = new URL(baseURL)
+  await context.addCookies(Object.entries({ consent: 'denied', assetPack: 'plates' })
+    .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
+  const { tile } = await searchedFor(page, JUNGLEFOWL)
+  await tile.click()
+  await shown(page, JUNGLEFOWL)
+  await expect(side(page).locator('#sources')).toBeAttached()
+  await expect(cardPage(page).locator('app-species-links a').first()).toBeVisible()
+  await expect(cardPage(page).locator('app-page-plate figcaption a').first()).toBeAttached()
+
+  const outside = await cardPage(page).locator('a[href]').evaluateAll((links: HTMLAnchorElement[], { origin, parts }) => links
+    .filter(link => !link.href.startsWith(origin))
+    .map(link => ({
+      to: link.href,
+      part: parts.find(part => link.closest(part)) ?? 'another part',
+      target: link.target,
+      rel: link.rel.split(/\s+/),
+    })), { origin, parts: PARTS_THAT_LINK_OUT })
+  expect([...new Set(outside.map(link => link.part))].sort(), 'the parts of the page that link to another site')
+    .toEqual([...PARTS_THAT_LINK_OUT].sort())
+  for (const link of outside) {
+    expect(link.target, `the target of the link to ${link.to} in ${link.part}`).toBe('_blank')
+    expect(link.rel, `the rel of the link to ${link.to} in ${link.part}`).toEqual(expect.arrayContaining(['noopener', 'noreferrer']))
+  }
+})
+
+// ---- the count without cookies ----
+
+// The count is told the kind of page that takes the screen (count.spec.ts holds the count itself).
+// A step back from the second of two cards shows the card before it, so it is one more view of a
+// card, by the cross and by Escape as by Back: the three are the same step. Leaving a card for the
+// list it was opened over is none, because the list never left. The build ships without a views
+// address and sends none of this; the test hands the page one.
+test('with a views address, each way out of the second of two cards counts the card before it once, and the list counts nothing',
+  async ({ browser, baseURL, isMobile }) => {
+    test.skip(isMobile, 'what is sent does not depend on the window: the desktop project')
+    const visit = `${VISITS} p=/`
+    const view = (kind: 'list' | 'card') => `${VIEWS} p=wingsearch-view-${kind} e=true`
+    const told = await counted(browser, baseURL, { views: VIEWS, consent: 'denied' })
+    const { page } = told
+    await page.goto(`./?find=${encodeURIComponent(KINGFISHER.name)}`)
+    const tile = birdTile(page, KINGFISHER.name).locator('mat-card')
+    await expect(tile).toBeVisible()
+    const sent = [visit, view('list')]
+    await expect.poll(told.plain).toEqual(sent)
+
+    for (const [way, leave] of waysOfAPage(false)) {
+      await tile.click()
+      await shown(page, KINGFISHER)
+      await dialog(page).locator(`[applink="/card/${MOORHEN.id}"]`).first().click()
+      await shown(page, MOORHEN)
+      sent.push(view('card'), view('card'))
+      await expect.poll(told.plain, { message: `two cards opened, before ${way}` }).toEqual(sent)
+
+      // To the card before: a card takes the screen again.
+      await leave(page)
+      await shown(page, KINGFISHER)
+      sent.push(view('card'))
+      await expect.poll(told.plain, { message: `after ${way} from the second card` }).toEqual(sent)
+
+      // To the list the first card was opened over: no view.
+      await leave(page)
+      await expect(dialog(page), `the card after ${way}`).toHaveCount(0)
+      await page.waitForTimeout(1500)
+      expect(told.plain(), `after ${way} from the first card`).toEqual(sent)
+    }
+    await endVisit(told)
+  })
 
 // ---- one wish, one step ----
 

@@ -404,6 +404,37 @@ to the list with its search,
 to the rules question,
 to the puzzle and its guesses,
 with the puzzle at one place of the page whichever way the card was left.
+A page holds more than its card, and what it opens over itself must be no step and must change nothing in where the card leads.
+On a bird whose page has all of it (the Red Junglefowl),
+opened from the list and over the puzzle,
+a name of the row of the part about the bird is pressed,
+a box behind a small "i" is opened and closed with Escape,
+and so is the note beside a ruling:
+the page must stay,
+on the entry of the history it was on,
+and each way out must then lead to the list or the puzzle as it was.
+With a box or a note still open the cross and Back must leave the card in one step.
+A click beside the sheet must close an open box of the part and leave the page, and the next one must leave the card; with a note open the one click must do both.
+The note is tried in a bonus card's dialog too, and beside the result of a rules question before the card is opened from it.
+With the historical plates chosen the list of plate credits is opened over the page:
+Escape must close the list alone,
+Back with the list open must close both in one step,
+and Forward must show the card without the list.
+A place of the part about the bird that is opened by its address (`card/417#range`) must be left by the cross and by Escape for the list at the list's own address,
+in the card's place,
+and a name of the row opened in a tab of its own from a card over the puzzle must be that bird's page,
+left for the list,
+while the first tab keeps its card.
+Every link of that page that leaves the site (the species links,
+a ruling's source,
+the source in a ruling's note,
+the plate's scan,
+the sources of the part about the bird and the links of the "Fan art" part) must open a tab of its own;
+the links are read and not followed.
+With a views address handed to the page ([count-stand-in.ts](count-stand-in.ts)),
+each way out of the second of two cards must count one view of a card,
+for the card before it,
+and leaving that card for the list must count nothing.
 And one wish must be one step, from the second of two cards, where a step too many ends at the list behind the first.
 The second press of a double press of the cross is made once the first has led to the first card,
 and as a browser counts it (its click says 2):

@@ -704,7 +704,22 @@ leaves it by the cross,
 by Escape and by Back,
 and requires the place the visitor came from as it was,
 no entry added to the history and no way back onto the card that was left;
-the same after the card was loaded again,
+the same after the card was loaded again;
+the same with what a page holds besides its card opened on it and closed again (a name of the row of the part about the bird,
+a box behind a small "i",
+the note beside a ruling,
+the list of plate credits),
+none of which is a step and each of which takes Escape for itself while it is open,
+and with a box or a note still open;
+the note beside a ruling also in a bonus card's dialog and beside the result of a rules question a card is opened from;
+a place of the part about the bird,
+opened by its address or in a tab of its own,
+left for the list;
+every link of a page that leaves the site opening a tab of its own;
+with a views address,
+one view of a card counted for a step back to the card before,
+by each way out,
+and none for the list;
 and one step for the second press of a double press of the cross and for Escape,
 Enter or Space that is held,
 for Enter held with Shift,
@@ -2375,11 +2390,28 @@ or the card before this one.
   that card is one of the list's,
   opened on the site,
   and its cross steps back to the puzzle with the first card open over it.
+- **What a page opens over itself is no step, and takes Escape first.**
+  A name of the row of the part about the bird scrolls the page,
+  a small "i" of that part and the mark beside a ruling each open a box,
+  and "Plate credits" opens a list over the page:
+  none of them adds an entry to the history.
+  While one of them is open Escape is its own, because the key ends there before the card hears it: the box or the list closes, the page stays, and the next Escape leaves the card.
+  Back leaves the card with a box, a note or the list still open, in one step, and so does the cross with a box or a note open; Forward shows the card with nothing open.
+  A click beside the sheet closes an open box of the part about the bird and leaves the page where it is (`boxOpen()`),
+  and the next click leaves the card;
+  with a note open the one click closes the note and leaves the card,
+  because a press anywhere else closes a note.
+  A place of the part about the bird that is opened by its address (`card/<id>#range`) is a card the visit started on: the cross and Escape put the list in its place, at the list's own address.
+  Every link of a page that leaves the site opens a tab of its own, so none is a step of the card's tab.
 - **Analytics hears nothing of it.**
   The step back ends at the site's own listeners like any Back (see "View in the address"),
   the list put in a card's place is a write through `ownHistory`,
   and no event is sent for leaving a card;
   `e2e/view-address.spec.ts` walks the ways out with its stand-in for the tag.
+- **The count without cookies is told what it is told at Back.**
+  A step back from a card to the card before it shows a card again, so with a views address it is one view of a card, by the cross and by Escape as by Back.
+  A card that is left for the list, the rules question or the puzzle it was opened over is none: that page never left (see "The count without cookies").
+  The build ships without a views address and sends none of it.
 
 ### A bird's page
 
