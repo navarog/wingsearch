@@ -5,6 +5,7 @@ import { join } from 'node:path'
 import { Browser, BrowserContext, Page, chromium } from '@playwright/test'
 import { ZONE, answerOf, guess, openDaily, rows } from './daily'
 import { test, expect, expectPath, birdTile, searchBox } from './fixtures'
+import { resizeTo } from './open-page'
 import { type PaintedText, paintedTexts } from './contrast'
 import { type Shift, watchThePage } from './page-watch'
 
@@ -1288,36 +1289,60 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
 
 // A test a bird: the birds are read from the files the site ships, so a bird that gets the part and has
 // a plate adds a test, and no test gets longer.
+//
+// A bird's page is loaded once, with the file of credits held back, and is looked at at every width
+// before the credit and after it: the window is made each size in turn (e2e/open-page.ts says what
+// was measured of a page whose window changes against a page that is loaded at that size). The
+// credit itself arrives once, at one of the widths, which is another from bird to bird, so every
+// width has birds whose credit arrives there.
 const WIDTHS = {
   desktop: [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800], [1440, 800]],
   phone: [[320, 640], [390, 844], [760, 900]],
 }
-for (const { id, name } of WITH_PLATE) {
+for (const [n, { id, name }] of WITH_PLATE.entries()) {
   const moves = `nothing under the plate of a bird’s page moves when the plate’s credit arrives (${name})`
   test(`with the historical plates chosen, ${moves}`, async ({ page, context, baseURL, isMobile }) => {
     const widths = isMobile ? WIDTHS.phone : WIDTHS.desktop
-    // The page is loaded at every width, and on a phone once more for the plate's narrowest column: 10 s, and 5 s
-    // a load. On 7 Dec 2026 a bird took 10 to 11 s at the desktop's six widths and 6 to 8 s at the phone's three,
-    // on a busy machine; in the workflow the one test of all the birds took 1.6 to 2.7 s a load.
-    test.setTimeout(10_000 + (widths.length + 1) * 5_000)
+    // The plate's narrowest column is at 1200px, which a phone's widths do not have.
+    const looks = isMobile ? [[1200, 800], ...widths] : widths
+    // 10 s for the one load, and a second a look, of which each width has two. On 7 Dec 2026 a bird took
+    // about 4 s on a busy machine; a load took 1.5 s there and a window made another size 0.1 s.
+    test.setTimeout(10_000 + looks.length * 2 * 1_000)
     expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
-    const { withAndWithout } = await plateWithLateCredit(page, context, baseURL)
+    const { sheet, without, arrives } = await plateWithLateCredit(page, context, baseURL)
+    type Sheet = Awaited<ReturnType<typeof sheet>>
+    const [arrivesAt, tall] = widths[n % widths.length]
+    await without(id, arrivesAt, tall)
+    const before = new Map<number, Sheet>([[arrivesAt, await sheet()]])
+    for (const [width, height] of looks.filter(([width]) => width !== arrivesAt)) {
+      await resizeTo(page, width, height)
+      before.set(width, await sheet())
+    }
+    // Back at the width the page was loaded at, it is the page that was loaded.
+    await resizeTo(page, arrivesAt, tall)
+    expect(await sheet(), `${name} at ${arrivesAt}px: the page before the credit, with its window made other sizes and this size again`)
+      .toEqual(before.get(arrivesAt))
+    await arrives()
+    const after = new Map<number, Sheet>([[arrivesAt, await sheet()]])
+    for (const [width, height] of looks.filter(([width]) => width !== arrivesAt)) {
+      await resizeTo(page, width, height)
+      after.set(width, await sheet())
+    }
     // The plate's narrowest column, at 1200px: the room the page holds there, and how wide the credit is.
-    const narrowest = await withAndWithout(id, 1200, 800)
-    const column = narrowest.after
+    const column = after.get(1200)
     expect(column.room, `${name}: the room held for the credit in the plate's narrowest column`).toBeGreaterThan(100)
-    for (const [width, height] of widths) {
-      // On the desktop 1200px is one of the widths too: the page that was loaded for the column is the look at it.
-      const { before, after } = width === 1200 ? narrowest : await withAndWithout(id, width, height)
-      const at = `${name} at ${width}px`
-      expect(after.parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
-      expect(before.apart && after.apart, `${at}: the plate, its credit and the part stand clear of each other`).toBe(true)
-      expect(after.lines, `${at}: the credit is no taller than the room held for it`).toBeLessThanOrEqual(after.room + 0.5)
-      expect(after.partWide, `${at}: the part is no wider than a passed page’s`).toBeLessThanOrEqual(1064)
+    for (const [width] of widths) {
+      const at = `${name} at ${width}px${width === arrivesAt ? ', where the credit arrived' : ''}`
+      expect(after.get(width).parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.get(width).parts)
+      expect(before.get(width).apart && after.get(width).apart, `${at}: the plate, its credit and the part stand clear of each other`)
+        .toBe(true)
+      expect(after.get(width).lines, `${at}: the credit is no taller than the room held for it`)
+        .toBeLessThanOrEqual(after.get(width).room + 0.5)
+      expect(after.get(width).partWide, `${at}: the part is no wider than a passed page’s`).toBeLessThanOrEqual(1064)
       if (width < 1200) {
         // What makes that room enough for every credit: it is the narrowest column's, and the credit is no narrower here.
-        expect(after.room, `${at}: the room held is the room of the plate's narrowest column`).toBe(column.room)
-        expect(after.wide, `${at}: the credit is at least as wide as in that column`).toBeGreaterThanOrEqual(column.wide)
+        expect(after.get(width).room, `${at}: the room held is the room of the plate's narrowest column`).toBe(column.room)
+        expect(after.get(width).wide, `${at}: the credit is at least as wide as in that column`).toBeGreaterThanOrEqual(column.wide)
       }
     }
   })

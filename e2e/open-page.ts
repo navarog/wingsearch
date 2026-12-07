@@ -15,9 +15,9 @@ import { expect } from './fixtures'
 // for it, the credit's height and its width were read on a page loaded from the card's address, on
 // that page in a window made another size, and on a page that had gone on to the card from another
 // card, for the longest credits in every language in both of the plate's columns, for the credits
-// that name an upscaler, and, with the place of every part of the sheet, for every bird that has
-// the part about the bird and a plate, in every language at 320px and in English at every width the
-// tests open. No number differed.
+// that name an upscaler, and, with the place of every part of the sheet, before the credit has come
+// and after it, for every bird that has the part about the bird and a plate, in every language at
+// 320px and in English at every width the tests open. No number differed.
 
 /** Where each plate's scan is from: the address is a plate's own, so the link under a page's plate says whose credit that is. */
 const PLATES: Record<string, { page: string }> =
