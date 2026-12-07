@@ -4670,6 +4670,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the Andean Condor's (604),
   whose pale ruff and wing feathers the cut had taken for paper.
   Three were looked at with them and left as they are (the Alpine Swift's, 498, the American Crow's, 6, and the American Robin's, 11).
+  The tool's checks were then run over every picture of the pack, and the plates they flag are gone through in batches, with plates whose fault only the eye had found.
+  A flag says where the code counts something and not what it is, so a plate whose mark lies on the picture's own drawing stays byte for byte.
+  The folder's README has a row of its table for every plate a batch edited,
+  a list of the plates a batch looked at and left as they are,
+  each with why,
+  and a list of the plates that are faulted and were not mended,
+  which are in the pack as they were.
   The tool, its rules with the numbers behind them, the checks and the tool's own tests are in [scripts/plates/style/](scripts/plates/style/README.md).
   - **An edit changes how much of a pixel shows, and nothing else.**
     `plate_style.py` loads `cut-plate.py` as a module (there is no second copy of the cutter) and has four operations the pack takes:

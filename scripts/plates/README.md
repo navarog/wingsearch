@@ -762,9 +762,9 @@ they were; `test/plate-style.test.mjs` holds that.
 **The plates the checks flag.** The tool's checks (`style/plate_style.py measure`) were then run over
 every picture of the pack, and the plates they flag are gone through in batches, each plate by the
 same three steps: an examiner decides by the rules, the tool makes the picture, and a verifier who
-has not seen the examiner's work looks at it beside the scan. The rows of the table above from the
-Black-Bellied Whistling-Duck's on are of the first batch, which also took plates whose fault only
-the eye had found. A flag says where the code counts something and not what it is: where the mark
+has not seen the examiner's work looks at it beside the scan. The rows of the table above after
+the Asian Koel's are of the first batch, which also took plates whose fault only the eye had
+found. A flag says where the code counts something and not what it is: where the mark
 lies on the picture's own drawing, the plate stays byte for byte.
 
 Looked at in a batch and left as they are:
