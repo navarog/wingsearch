@@ -1835,6 +1835,10 @@ taken in a window tall enough to hold the tallest map whole,
 is handed to the build's own measure (`scripts/bird-side/site-maps.py`, which needs `python3`),
 by which no pixel may have another colour than it must have along the edges two areas share and away from them.
 The measure is run once for each ten birds.
+Before its first picture it finds the edges of all the lands,
+which takes some 7 s and is the same for every page:
+a test hands the measure a folder of its worker's own to keep them in,
+so a worker finds them once and not once a test (`scripts/bird-side/test_site_maps.py` holds what is kept to what is found).
 Whether enough pixels were compared for the count to say anything is asked of the ten maps together,
 at half the floors the build has for all its pictures together:
 ten maps can be ten small ones,

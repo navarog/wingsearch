@@ -500,7 +500,14 @@ a bird less is named as taken out,
 and a file on neither list,
 a new kind of file in a folder of its own,
 a pinned source of each kind and a page the record lacks are each refused.
-The three scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
+It runs `scripts/bird-side/test_site_maps.py`,
+which holds what `scripts/bird-side/site-maps.py` keeps from one run to the next,
+the edges of the lands that the build's measure of a map's pixels finds before its first picture,
+to what the build's own function finds:
+found once and read after that,
+the same edges either way,
+and a kept file that is cut short or was kept for another base is not read.
+The four scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
 It also holds the folders to holding no pinned source,
 the first layout's generator to being gone,
 the app's lists of the markup it lets in to the check's,
@@ -3095,7 +3102,13 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `scripts/bird-side/test_check.py` plants faults in memory and fails on one the check does not name, at the statement, the text or the file where the fault has such a place.
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
 - **Which checks run where.**
-  In the workflow, inside `npm run test:data`: `check.py`, with the build's own tests of the map's rule, of every page's map and of the base's borders, `test_check.py` and `test_take_in.py`.
+  In the workflow,
+  inside `npm run test:data`:
+  `check.py`,
+  with the build's own tests of the map's rule,
+  of every page's map and of the base's borders,
+  `test_check.py`,
+  `test_take_in.py` and `test_site_maps.py`.
   They are plain Python with no package and make no request, so the workflow's runner needs `python3` and nothing else for them.
   `check.py` names every test of the build's that skips itself, with the reason: the three that draw a page in a browser are not run there, and the browser tests run their measure.
   In the workflow's browser tests: the part as a browser draws it, and the build's measure of every map's pixels (`scripts/bird-side/site-maps.py`).
@@ -3235,6 +3248,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   to the build's own measure (`scripts/bird-side/site-maps.py`):
   along every edge two areas share and away from the edges,
   no pixel may have another colour than it must have.
+  Before its first picture the measure finds the edges of all the lands, the same for every page: the tests hand it a folder of each worker's own to keep them in, so a worker finds them once.
   It tries the measure with a land a shade off its colour, never with a drawn line, and the look at the lines with a stroke as clear as glass.
 - **What a page with the part costs** (measured on 6 Dec 2026 at a server that answers as Pages does, gzip and `max-age=600`, for the Trumpeter Swan, the Red Junglefowl and the Sri Lanka Frogmouth):
   opened and not scrolled,

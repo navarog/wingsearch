@@ -124,11 +124,18 @@ function passed(slug: string) {
   if (!existsSync(file)) writePassed(passedPages, [slug])
   return `file://${file}`
 }
-// The folder goes when the worker does. Not in an `afterAll`: a hook for all tests of a file makes the runner
+let keptEdges: string | null = null
+/**
+ * A folder of this worker's own for the measure of a map's pixels to keep the edges of the lands in: they are
+ * the same for every page, and the measure takes some 7 s to find them, which a worker then pays once and not
+ * once a test (scripts/bird-side/site-maps.py says what is kept).
+ */
+const kept = () => keptEdges ??= mkdtempSync(join(tmpdir(), 'bird-side-kept-'))
+// The folders go when the worker does. Not in an `afterAll`: a hook for all tests of a file makes the runner
 // hand the file's tests to its workers, and to the workflow's shards, in a few large pieces and not one by one,
 // and the tests of ten birds each would then run one after the other in one worker.
 process.on('exit', () => {
-  if (passedPages) rmSync(passedPages, { recursive: true, force: true })
+  for (const folder of [passedPages, keptEdges]) if (folder) rmSync(folder, { recursive: true, force: true })
 })
 
 /**
@@ -1072,7 +1079,7 @@ function measure(folder: string) {
   let run: SpawnSyncReturns<string>
   try {
     writePassed(pages, slugs)
-    run = spawnSync(process.env.PYTHON || 'python3', ['-I', '-B', 'scripts/bird-side/site-maps.py', folder, pages], {
+    run = spawnSync(process.env.PYTHON || 'python3', ['-I', '-B', 'scripts/bird-side/site-maps.py', folder, pages, kept()], {
       cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024,
     })
   } finally {

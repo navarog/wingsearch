@@ -11,9 +11,11 @@
 //                                    check cannot quietly stop looking
 //   scripts/bird-side/test_take_in.py  the way in itself, on a hand-over made from the repository's
 //                                    own pages in a folder of temporary files, and on changed copies
+//   scripts/bird-side/test_site_maps.py  what the measure of a map's pixels keeps from one run to the
+//                                    next, against what the build's own tool finds
 //
 // What needs the pinned sources is test/bird-side-sources.test.mjs, which is skipped without them.
-// Both scripts are plain Python, with no package to install, and make no request.
+// The scripts are plain Python, with no package to install, and make no request.
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
@@ -110,6 +112,23 @@ test('the way in takes a hand-over of the repository’s own pages as it is, and
     /a picture of a book’s page among the records of the scans/, /a folder of pinned sources at the top/, /a page that the record does not name/])
     assert.ok(cases.some(line => kind.test(line)), `no case of: ${kind}`)
   assert.match(done.stdout, new RegExp(`^test_take_in: ${cases.length} cases, ${cases.length} as they should be$`, 'm'))
+})
+
+// site-maps.py hands the build's measure of a map's pixels the pictures a browser test took. Before its
+// first picture the measure finds the edges of all the lands, the same for every page, and with a folder
+// to keep them in the tool has them found once and read after that. What is read has to be what the
+// build's own function finds, or the measure would be of other edges: test_site_maps.py holds the two
+// to each other, and a kept file that is cut short or is another base's to not being read.
+test('what the measure of a map’s pixels keeps from one run to the next is what the build’s tool finds', needsPython, () => {
+  const done = run('test_site_maps.py')
+  assert.equal(done.status, 0, done.stdout + done.stderr)
+  assert.doesNotMatch(done.stdout, /^NOT SO/m)
+  const cases = done.stdout.split('\n').filter(line => line.startsWith('ok '))
+  for (const kind of [/an empty folder: .+ found by the build’s own function, once, and kept in one file/, /edges to keep: borders between two lands, and coast/,
+    /the folder again: the edges are read, not found, and are what was found/, /a file cut short is not read: the edges are found again/,
+    /a file kept for another base, under another name, is not read/, /any other set of paths are found as before, each time, and not kept/])
+    assert.ok(cases.some(line => kind.test(line)), `no case of: ${kind}`)
+  assert.match(done.stdout, new RegExp(`^test_site_maps: ${cases.length} cases, ${cases.length} as they should be$`, 'm'))
 })
 
 // Nothing of a pinned source is in the repository: not an article of Wikipedia, not an item of
