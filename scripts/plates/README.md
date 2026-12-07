@@ -734,6 +734,7 @@ masks:
 | Andean Condor (604) | the cut took the pale ruff and the pale wing feathers for paper, drawing and all, and left scan paper between the legs: the bird's own mask stands, so those parts show as the scan has them, and the rock fades where the plate's bottom line cut it | background removed, edges softened |
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
 | Common Swift (93) | pieces of the painted yellow sky that the cut had kept to the right of the bird (a blot beside its back, streaks between its wings, scraps round a wing's tip) were taken away; the bird and the rock it clings to stay as they were | background removed |
+| White-Throated Dipper (248) | the painted hill, grass, water and stones round the bird were taken away, with the figure 3/4 lettered into them twice; the bird and the rock it stands on stay, and its white throat and breast, which the cut had taken for paper, come back from the scan | background removed |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
