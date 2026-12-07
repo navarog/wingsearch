@@ -226,6 +226,53 @@ test('in German a plate\'s credit marks the lines no language has, under the pla
   await english(row.locator('.scene-removed'), 'a row\'s line about a painted scene')
 })
 
+// Two texts of the plates that German has: the sentence that a plate's book names its bird by a
+// name first given to another bird, and the second paragraph of the list of credits. With the
+// build's file they are German and say nothing; with their rows emptied they are English and say so.
+test('in German the sentence about a book\'s name for the bird and the list\'s second paragraph follow the language file', async ({
+  page, context, baseURL, request,
+}) => {
+  test.setTimeout(120_000)
+  const plates = (await (await request.get('assets/data/plates.json')).json()).plates
+  const NAMED = Number(Object.keys(plates).find(id => plates[id].nameOfAnother))
+  expect(Number.isFinite(NAMED), 'a plate whose book names its bird by another bird\'s name').toBe(true)
+  const { other } = await (await request.get('assets/data/i18n/de.json')).json()
+  const SENTENCE = 'The book names this bird {name}, a name that was first given to another bird.'
+  const PARAGRAPH = Object.keys(other).find(key => key.startsWith('The scans are files of Wikimedia Commons'))
+  for (const key of [SENTENCE, PARAGRAPH]) expect(other[key]?.Translated, `the German for "${key}"`).toBeTruthy()
+  const name: string = plates[NAMED].nameOfAnother
+  const rows: Rows = {}
+  await germanWith(context, rows)
+  await german(context, baseURL, 'plates')
+  const shown = async () => {
+    const dialog = await openCard(page, NAMED)
+    const credit = dialog.locator('app-page-plate figcaption')
+    await expect(credit.getByRole('button')).toBeVisible()
+    return credit
+  }
+
+  let credit = await shown()
+  await expect(credit.locator('.fact')).toHaveText(other[SENTENCE].Translated.replace('{name}', name))
+  await own(credit.locator('.fact'), 'the sentence, which the language has')
+  await credit.getByRole('button').click()
+  const list = page.locator('.plate-credits')
+  await expect(list.locator('> p').nth(1)).toHaveText(other[PARAGRAPH].Translated)
+  await own(list.locator('> p').nth(1), 'the second paragraph, which the language has')
+  await own(list.locator('li .fact', { hasText: name }), 'the sentence in the bird\'s row')
+
+  rows[SENTENCE] = null
+  rows[PARAGRAPH] = null
+  credit = await shown()
+  const inEnglish = SENTENCE.replace('{name}', name)
+  await expect(credit.locator('.fact')).toHaveText(inEnglish)
+  await english(credit.locator('.fact'), 'the sentence without a German row')
+  await credit.getByRole('button').click()
+  await expect(list.locator('> p').nth(1)).toHaveText(PARAGRAPH)
+  await english(list.locator('> p').nth(1), 'the second paragraph without a German row')
+  await expect(list.locator('li .fact', { hasText: name })).toHaveText(inEnglish)
+  await english(list.locator('li .fact', { hasText: name }), 'the sentence in the bird\'s row without a German row')
+})
+
 test('in German the lines about the count without cookies are marked where the language lacks them', async ({ page, context }) => {
   test.skip(!COUNTS.visits, 'this build counts nothing without cookies, and says nothing of a count')
   // A first visit by a link that names the language: the question is on the page.

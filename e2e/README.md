@@ -1731,6 +1731,14 @@ one whose painted scene was left out and one under a licence,
 with the historical plates chosen,
 under the plate and in the list of credits,
 whose first paragraph no language has yet;
+the sentence that a plate's book names its bird by a name first given to another bird and the list's second paragraph,
+which German has,
+first as the build's German file has them,
+where they say nothing of a language,
+and then with their two rows emptied,
+where they are English and say so,
+under the plate,
+in the list and in the bird's row of the list;
 and the lines about the count without cookies on a first visit,
 first as the German file has them and then in a German that lacks them.
 The test of the count is skipped on a build that counts nothing, which says nothing of a count.

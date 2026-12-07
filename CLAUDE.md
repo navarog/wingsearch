@@ -895,6 +895,7 @@ a ruling and its note on the rules question page,
 a bird's page (the line about the pack card's beak, the power in words, the "Fan art" part),
 a German bonus card of the Asia expansion,
 the newer lines of a plate's credit under the plate and in the list,
+the sentence about a book's name for a plate's bird and the list's second paragraph (as German has them, and with their rows emptied),
 the lines about the count without cookies,
 the buttons of the filter rows in the open panel (a food that must not be there and the way back of a row among them),
 and the line about an upscaled picture on a screen with two device pixels to a CSS pixel;
@@ -5120,6 +5121,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The sentences have `{year}`, and `{artist}` and `{year}`, where the year and the name go, and a translation that has lost a place is not used.
     **A fourth sentence stands in the same place and is about the bird's name, not about the ground**: "The book names this bird Phalacrocorax dilophus, a name that was first given to another bird."
     (`nameOfAnother` in the record and in the credit, `NAME_OF_ANOTHER` with `{name}` where the name goes).
+    It is drawn with the three and marked as they are: English, and said so, in a language that has no words for it.
     A reader who looks such a name up finds the other bird, so the credit says it.
     One plate has it,
     the Double-Crested Cormorant's (card 99):
