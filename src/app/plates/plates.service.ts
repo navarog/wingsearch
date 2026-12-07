@@ -277,6 +277,22 @@ export const shownGroundFacts = (credit: PlateCredit, words: (text: string) => s
 }
 
 /**
+ * Whether a line of a credit is English inside another language (`elsewhere`), for the element that
+ * shows it: the line came out as the English one, because the language has no row for it or its
+ * translation lost a place and was not used. A line of which a language has one part and not
+ * another is marked as neither.
+ */
+export const sceneInEnglish = (credit: Pick<PlateCredit, 'scene'>, words: (text: string) => string, elsewhere: boolean): boolean =>
+  elsewhere && !!sceneWords(credit, words) && sceneWords(credit, words) === sceneWords(credit, text => text)
+
+export const licenceInEnglish = (licence: PlateLicence, translated: string, sameLicence: string, elsewhere: boolean): boolean =>
+  elsewhere &&
+  licenceWords(licence, translated, sameLicence).join('{licence}') === licenceWords(licence, LICENCE_LINE, SAME_LICENCE).join('{licence}')
+
+export const editedInEnglish = (credit: Pick<PlateCredit, 'edited'>, words: (text: string) => string, elsewhere: boolean): boolean =>
+  elsewhere && !!editedLine(credit, words) && editedLine(credit, words) === editedLine(credit, text => text)
+
+/**
  * The credits of the historical plates. Like the species links the file is not in the bundle: it
  * is fetched the first time something shows a credit, which is a card's page that shows its plate
  * or the credits list, and kept for the session.

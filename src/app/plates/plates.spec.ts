@@ -53,7 +53,7 @@ describe('historical plates', () => {
   const configure = (assetPack: string, declarations: unknown[] = [], data?: { card: BirdCard }) => {
     dialog = jasmine.createSpyObj('MatDialog', ['open'])
     TestBed.configureTestingModule({
-      declarations: [...declarations, ...WORDS, IconizePipe, RulingSourcePipe, SafePipe],
+      declarations: [...declarations, ...WORDS, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe],
       providers: [
         provideMockStore({ initialState: state(assetPack) }),
         provideHttpClient(),
@@ -877,6 +877,72 @@ describe('historical plates', () => {
       expect(text(el.querySelector('figcaption .scene-removed'))).toBe('Für Wingsearch bearbeitet: gemalte Szene entfernt.')
     })
 
+    // The lines about a painted scene, a licence and an edit say that they are English where they
+    // are, as the lines above and below them do: a line is English where it came out as the English
+    // one, and a line of which the language has one part and not another says neither.
+    describe('says of a line that it is English inside another language, and only there', () => {
+      const mark = (el: HTMLElement, line: string) => {
+        const span = el.querySelector(`figcaption .${line}`)
+        return [span.getAttribute('lang'), span.getAttribute('dir')]
+      }
+      const again = (extra: Partial<AppState>) => {
+        store.setState(state(PLATES, extra))
+        fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+        fixture.detectChanges()
+      }
+
+      it('the sentence that the painted scene was removed', () => {
+        const robin = card('American Robin')
+        const el = show(robin, { plates: { [robin.id]: {
+          artist: 'Ben Example', year: '1848', source: 'Internet Archive', scan: 'Example Town Library',
+          page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+          ground: 'artist', last: 'Ben Example', died: 1890, scene: 'removed',
+        } } }, false)
+
+        expect(mark(el, 'scene-removed')).toEqual([null, null])
+        again({ language: 'de' })
+        expect(mark(el, 'scene-removed')).toEqual(['en', 'ltr'])
+        again({ language: 'de', translatedContent: {
+          [SCENE_TEXT.removed]: { Translated: 'Für Wingsearch bearbeitet: gemalte Szene entfernt.' },
+        } })
+        expect(mark(el, 'scene-removed')).toEqual([null, null])
+      })
+
+      it('the line about the licence of the scan', () => {
+        const el = show(card('American Avocet'), PlatesFile, false)
+
+        expect(mark(el, 'licence')).toEqual([null, null])
+        again({ language: 'de' })
+        expect(mark(el, 'licence')).toEqual(['en', 'ltr'])
+        again({ language: 'de', translatedContent: {
+          [LICENCE_LINE]: { Translated: 'Bearbeitet: auf die Karte zugeschnitten. Dank an {author}, Lizenz des Scans: {licence}' },
+        } })
+        expect(mark(el, 'licence')).toEqual([null, null])
+        // A translation that has lost the place of the name is not used, so the line is the English one.
+        again({ language: 'de', translatedContent: { [LICENCE_LINE]: { Translated: 'Lizenz des Scans: {licence}' } } })
+        expect(text(el.querySelector('figcaption .licence'))).toBe(LICENSED_LINE)
+        expect(mark(el, 'licence')).toEqual(['en', 'ltr'])
+      })
+
+      it('the line about what this site did to the plate after the cut', () => {
+        const el = show(card('Anhinga'))
+
+        expect(mark(el, 'edited')).toEqual([null, null])
+        again({ language: 'de' })
+        expect(mark(el, 'edited')).toEqual(['en', 'ltr'])
+        // The line in German around what was done in English: neither.
+        again({ language: 'de', translatedContent: { [EDITED_LINE]: { Translated: 'Für Wingsearch bearbeitet: {what}' } } })
+        expect(text(el.querySelector('figcaption .edited'))).toBe('Für Wingsearch bearbeitet: background removed, edges softened')
+        expect(mark(el, 'edited')).toEqual([null, null])
+        again({ language: 'de', translatedContent: {
+          [EDITED_LINE]: { Translated: 'Für Wingsearch bearbeitet: {what}' },
+          'background removed': { Translated: 'Hintergrund entfernt' },
+          'edges softened': { Translated: 'Kanten weich gemacht' },
+        } })
+        expect(mark(el, 'edited')).toEqual([null, null])
+      })
+    })
+
     it('follows a late language file in the sentences beside the ground, and keeps the name and the year', () => {
       const robin = card('American Robin')
       const el = show(robin, { plates: { [robin.id]: {
@@ -1306,6 +1372,59 @@ describe('historical plates', () => {
 
       // The ground and the second sentence have no Japanese here; the first sentence has.
       expect(marks(open({ language: 'ja', translatedContent }, file))).toEqual(['en', null, 'en'])
+    })
+
+    // The paragraphs above the rows, and the lines of a row about a painted scene, where the scan is
+    // from, a licence and an edit: each says that it is English where the language has none of it.
+    it('marks the paragraphs above the rows and the lines of the rows that are English inside another language', () => {
+      const el = open({ language: 'de' })
+      const paragraphs = Array.from(el.querySelectorAll('.plate-credits > p'))
+
+      expect(paragraphs.map(paragraph => [paragraph.getAttribute('lang'), paragraph.getAttribute('dir')]))
+        .toEqual([['en', 'ltr'], ['en', 'ltr'], ['en', 'ltr'], ['en', 'ltr']])
+      for (const line of ['scene-removed', 'source', 'licence', 'edited']) {
+        const lines = Array.from(el.querySelectorAll(`li .${line}`))
+        expect(lines.length).withContext(line).toBeGreaterThan(0)
+        const unmarked = lines.filter(span => span.getAttribute('lang') !== 'en' || span.getAttribute('dir') !== 'ltr')
+        expect(unmarked.length).withContext(line).toBe(0)
+      }
+    })
+
+    it('marks none of those lines, and no paragraph, where the language has their words', () => {
+      const el = open({ language: 'de', translatedContent: {
+        [ABOUT_THE_PICTURES]: { Translated: 'Die Vogelbilder sind Tafeln aus alten Vogelbüchern.' },
+        [ABOUT_A_SCENE]: { Translated: 'Wo ein Nachweis „gemalte Szene entfernt“ sagt, stand der Vogel in einer gemalten Szene.' },
+        [SCENE_TEXT.removed]: { Translated: 'Für Wingsearch bearbeitet: gemalte Szene entfernt.' },
+        Scan: { Translated: 'Scan' },
+        Source: { Translated: 'Quelle' },
+        [LICENCE_LINE]: { Translated: 'Bearbeitet: auf die Karte zugeschnitten. Dank an {author}, Lizenz des Scans: {licence}' },
+        [EDITED_LINE]: { Translated: 'Für Wingsearch bearbeitet: {what}' },
+      } })
+
+      expect(el.querySelector('.plate-credits > p').getAttribute('lang')).toBeNull()
+      expect(el.querySelector('.plate-credits > p').getAttribute('dir')).toBeNull()
+      for (const line of ['scene-removed', 'source', 'licence', 'edited']) {
+        const lines = Array.from(el.querySelectorAll(`li .${line}`))
+        expect(lines.length).withContext(line).toBeGreaterThan(0)
+        expect(lines.filter(span => span.hasAttribute('lang')).length).withContext(line).toBe(0)
+      }
+    })
+
+    // The first paragraph is two rows. With one of them in the language it is neither language's.
+    it('marks the first paragraph as neither where the language has one of its two parts', () => {
+      const el = open({ language: 'de', translatedContent: {
+        [ABOUT_A_SCENE]: { Translated: 'Wo ein Nachweis „gemalte Szene entfernt“ sagt, stand der Vogel in einer gemalten Szene.' },
+      } })
+      const first = el.querySelector('.plate-credits > p')
+
+      expect(text(first))
+        .toBe(`${ABOUT_THE_PICTURES} Wo ein Nachweis „gemalte Szene entfernt“ sagt, stand der Vogel in einer gemalten Szene.`)
+      expect(first.hasAttribute('lang')).toBeFalse()
+      expect(first.hasAttribute('dir')).toBeFalse()
+    })
+
+    it('marks no paragraph above the rows on the English site', () => {
+      expect(open().querySelectorAll('.plate-credits > p[lang], .plate-credits > p[dir]').length).toBe(0)
     })
 
     it('marks nothing in a row on the English site', () => {

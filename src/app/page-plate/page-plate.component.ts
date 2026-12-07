@@ -3,8 +3,8 @@ import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
 import { openPlateCredits } from '../plates/plate-credits-dialog.component'
 import {
-  GROUND_TEXT, GroundFact, LICENCE_LINE, SAME_LICENCE, SCAN_VIA, creditLine, editedLine, groundDetail, licenceName, licenceWords,
-  scanWords, sceneWords, shownGroundFacts,
+  GROUND_TEXT, GroundFact, LICENCE_LINE, SAME_LICENCE, SCAN_VIA, creditLine, editedInEnglish, editedLine, groundDetail,
+  licenceInEnglish, licenceName, licenceWords, scanWords, sceneInEnglish, sceneWords, shownGroundFacts,
 } from '../plates/plates.service'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import { Plate } from './page-plates.service'
@@ -119,6 +119,24 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
     return editedLine(this.plate.credit, text => this.words(text))
   }
 
+  // Whether each of those three lines is said in English although the site is shown in another language.
+  get sceneInEnglish(): boolean {
+    return sceneInEnglish(this.plate.credit, text => this.words(text), this.elsewhere)
+  }
+
+  get licenceInEnglish(): boolean {
+    return licenceInEnglish(this.plate.credit.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE), this.elsewhere)
+  }
+
+  get editedInEnglish(): boolean {
+    return editedInEnglish(this.plate.credit, text => this.words(text), this.elsewhere)
+  }
+
+  /** Whether the site is shown in another language than English. */
+  private get elsewhere(): boolean {
+    return this.translate.language() !== DEFAULT_LANGUAGE
+  }
+
   /** Why the plate may be shown, in the reader's language; nothing for a plate that rests on its licence alone. */
   get ground(): string {
     const text = GROUND_TEXT[this.plate.credit.ground]
@@ -136,7 +154,7 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
    * died. None for most plates. Each with whether it is said in English inside another language.
    */
   get facts(): GroundFact[] {
-    return shownGroundFacts(this.plate.credit, text => this.words(text), this.translate.language() !== DEFAULT_LANGUAGE)
+    return shownGroundFacts(this.plate.credit, text => this.words(text), this.elsewhere)
   }
 
   // The lookup's answer as a plain string, for the two lines that are put together here. It is read

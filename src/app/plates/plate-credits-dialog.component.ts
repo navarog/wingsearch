@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core'
+import { Component, ElementRef, afterEveryRender, inject } from '@angular/core'
 import { MatDialog, MatDialogRef } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
 import { Observable, combineLatest } from 'rxjs'
@@ -6,8 +6,8 @@ import { map } from 'rxjs/operators'
 import { AppState, englishOnly } from '../store/app.interfaces'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import {
-  GROUND_TEXT, GroundFact, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, creditLine, editedLine,
-  groundDetail, licenceName, licenceWords, scanWords, sceneWords, shownGroundFacts,
+  GROUND_TEXT, GroundFact, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, creditLine, editedInEnglish,
+  editedLine, groundDetail, licenceInEnglish, licenceName, licenceWords, scanWords, sceneInEnglish, sceneWords, shownGroundFacts,
 } from './plates.service'
 import { TranslatePipe } from '../translate.pipe'
 
@@ -73,9 +73,32 @@ export class PlateCreditsDialogComponent {
   private plates = inject(PlatesService)
   private store = inject<Store<{ app: AppState }>>(Store)
   private translate = inject(TranslatePipe)
+  private host = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement
 
   readonly about = ABOUT_THE_PICTURES
   readonly aboutAScene = ABOUT_A_SCENE
+
+  constructor() {
+    // The list's first paragraph is two `| translate` in a bare <p>, which is how test/plates.test.mjs
+    // holds it, so the template has no place to say that it is English inside another language. It is
+    // said here, of what the paragraph shows: marked where both of its parts are the English ones.
+    afterEveryRender(() => {
+      const first = this.host.querySelector('.plate-credits > p')
+      if (!first)
+        return
+      const said = first.textContent.replace(/\s+/g, ' ').trim()
+      const english = this.elsewhere && said === `${ABOUT_THE_PICTURES} ${ABOUT_A_SCENE}`
+      if (english === (first.getAttribute('lang') === DEFAULT_LANGUAGE))
+        return
+      if (english) {
+        first.setAttribute('lang', DEFAULT_LANGUAGE)
+        first.setAttribute('dir', 'ltr')
+      } else {
+        first.removeAttribute('lang')
+        first.removeAttribute('dir')
+      }
+    })
+  }
 
   /**
    * The words of the line that names the source, in the site's language. A method, as in the
@@ -98,6 +121,39 @@ export class PlateCreditsDialogComponent {
   /** Whether that line's words are English although the site is shown in another language. */
   get scanInEnglish(): boolean {
     return this.translate.inEnglish('Scan') && this.translate.inEnglish(SCAN_VIA)
+  }
+
+  /** The line of a plate whose page names nobody the scan comes from, up to the source's name. */
+  get sourceLead(): string {
+    return this.words('Source') + ': '
+  }
+
+  /** The words before the other species on a plate. */
+  get alsoLead(): string {
+    return this.words('Also on the plate') + ': '
+  }
+
+  /** Whether a text of the interface is said in English although the site is shown in another language. */
+  english(text: string): boolean {
+    return this.translate.inEnglish(text)
+  }
+
+  /** Whether the site is shown in another language than English. */
+  private get elsewhere(): boolean {
+    return this.translate.language() !== DEFAULT_LANGUAGE
+  }
+
+  // Whether the three lines below are said in English inside another language (plates.service.ts).
+  sceneInEnglish(row: PlateCreditRow): boolean {
+    return sceneInEnglish(row.credit, text => this.words(text), this.elsewhere)
+  }
+
+  licenceInEnglish(row: PlateCreditRow): boolean {
+    return licenceInEnglish(row.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE), this.elsewhere)
+  }
+
+  editedInEnglish(row: PlateCreditRow): boolean {
+    return editedInEnglish(row.credit, text => this.words(text), this.elsewhere)
   }
 
   /** That the painted scene of a row's plate was left out, in the words its credit under the plate has; nothing for any other. */
@@ -128,7 +184,7 @@ export class PlateCreditsDialogComponent {
    * rights, the year an artist died. Each with whether it is said in English inside another language.
    */
   facts(row: PlateCreditRow): GroundFact[] {
-    return shownGroundFacts(row.credit, text => this.translate.transform(text), this.translate.language() !== DEFAULT_LANGUAGE)
+    return shownGroundFacts(row.credit, text => this.translate.transform(text), this.elsewhere)
   }
 
   // In the cards' own order, which is alphabetical in the site's language.
