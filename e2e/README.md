@@ -1892,7 +1892,7 @@ at the widths of each layout in English,
 and in every language on a screen 320px wide,
 where a credit is narrowest.
 Both open every bird that has the part and a plate, read from the part's index and the file of credits, so a plate that is added or held back needs no line there.
-The widths are a test a bird, so a bird more is a test more and no test gets longer; the languages are one test, whose time follows that list.
+The widths are a test a bird, so a bird more is a test more and no test gets longer; the languages are a test a language, and a language's time follows that list.
 A bird's page is loaded once for its widths, with the file of credits held back, and its window is made each width in turn before the credit and again after it.
 The credit arrives at one of the widths,
 which is another from bird to bird,

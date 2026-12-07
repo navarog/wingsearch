@@ -1398,15 +1398,17 @@ for (const [n, { id, name }] of WITH_PLATE.entries()) {
 // The same in every other language of the site, where the credit is narrowest of all: on a screen
 // 320px wide. From 761px a credit under a plate is 330px wide, wider than there and wider than in
 // the plate's own column, where e2e/plates.spec.ts holds the longest credits in every language.
-test('in every language, the credit of a plate that the part follows is inside the room held for it, and nothing moves', async ({
-  page, context, baseURL, isMobile,
-}) => {
-  test.skip(!isMobile, 'a phone: the narrowest credit is on its narrowest screen')
-  test.setTimeout(60_000 + WITH_PLATE.length * OTHER_LANGUAGES.length * 4_000)
-  // The tests above are a test a bird, and would be none without a bird.
-  expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
-  const { withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)
-  for (const language of OTHER_LANGUAGES) {
+// A test a language, so a language more is a test more.
+for (const language of OTHER_LANGUAGES) {
+  const inside = 'the credit of a plate that the part follows is inside the room held for it, and nothing moves'
+  test(`in another language, ${inside} (${language})`, async ({ page, context, baseURL, isMobile }) => {
+    test.skip(!isMobile, 'a phone: the narrowest credit is on its narrowest screen')
+    // 20 s, and 5 s a bird, whose page is loaded. On 7 Dec 2026 a language took 24 to 25 s on a busy machine; in
+    // the workflow the one test of all the languages took 0.9 to 1.5 times what it took on that machine.
+    test.setTimeout(20_000 + WITH_PLATE.length * 5_000)
+    // The tests of the widths are a test a bird, and would be none without a bird.
+    expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
+    const { withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)
     await inLanguage(language)
     for (const { id, name } of WITH_PLATE) {
       const { before, after } = await withAndWithout(id, 320, 640, language)
@@ -1414,8 +1416,8 @@ test('in every language, the credit of a plate that the part follows is inside t
       expect(after.parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
       expect(after.lines, `${at}: the credit is no taller than the room held for it`).toBeLessThanOrEqual(after.room + 0.5)
     }
-  }
-})
+  })
+}
 
 // ---- the page is shown once, whole ----
 
