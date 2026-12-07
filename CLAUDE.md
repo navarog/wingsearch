@@ -511,6 +511,7 @@ the fixed words to being rows of every language file,
 the service worker's lists to naming no file of the part,
 and the part's browser tests to having no hook for all the tests of their file,
 with which the runner would hand them to its workers and the workflow's shards in a few large pieces.
+It holds the check to writing the passed pages that are asked for and no others, each the page of its SHA-256, and the browser tests to asking for them bird by bird.
 And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
 `test/bird-side-sources.test.mjs` runs `scripts/bird-side/with-sources.py`,
 the checks that need the pinned sources,

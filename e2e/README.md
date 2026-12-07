@@ -1864,7 +1864,8 @@ the Trumpeter Swan (a long page of a bird of North America),
 the Red Junglefowl (another continent, and a historical plate) and the Sri Lanka Frogmouth (a short page).
 For those three **the part on the site must be the page that was passed,
 element for element**:
-the passed pages are put together again from the repository's pieces (`scripts/bird-side/check.py --pages`, each by its SHA-256, which needs `python3`),
+the passed pages are put together again from the repository's pieces (`scripts/bird-side/check.py --pages <folder> <bird>`, each by its SHA-256, which needs `python3`),
+a worker of the tests writing the page of a bird when a test of its first asks for it and no other bird's,
 one is opened beside the site's page in a window that makes the part as wide,
 and every element must lie at the same place of the part,
 be as large and have the same style,

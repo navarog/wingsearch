@@ -1,5 +1,5 @@
-import { execFileSync, spawnSync } from 'node:child_process'
-import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
+import { type SpawnSyncReturns, execFileSync, spawnSync } from 'node:child_process'
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { Browser, BrowserContext, Page, chromium } from '@playwright/test'
@@ -108,14 +108,21 @@ async function alone(context: BrowserContext, baseURL: string) {
 
 // ---- the pages as they were passed ----
 
+/**
+ * The pages of these birds as they were handed over, put together from the repository's pieces, into a folder.
+ * Only the pages that are asked for: a page is some 0.9 MB, because each holds the lands of its map, and all of
+ * them in a folder of every worker's would be as many megabytes as there are birds.
+ */
+const writePassed = (folder: string, slugs: string[]) => execFileSync(
+  process.env.PYTHON || 'python3', ['-I', '-B', 'scripts/bird-side/check.py', '--pages', folder, ...slugs], { cwd: ROOT, stdio: 'pipe' })
+
 let passedPages: string | null = null
-/** The address of a bird's page as it was handed over, put together from the repository's pieces. */
+/** The address of a bird's page as it was handed over. A worker keeps the pages its tests have asked for. */
 function passed(slug: string) {
-  if (!passedPages) {
-    passedPages = mkdtempSync(join(tmpdir(), 'bird-side-passed-'))
-    execFileSync(process.env.PYTHON || 'python3', ['-I', '-B', 'scripts/bird-side/check.py', '--pages', passedPages], { cwd: ROOT, stdio: 'pipe' })
-  }
-  return `file://${join(passedPages, `${slug}.html`)}`
+  passedPages ??= mkdtempSync(join(tmpdir(), 'bird-side-passed-'))
+  const file = join(passedPages, `${slug}.html`)
+  if (!existsSync(file)) writePassed(passedPages, [slug])
+  return `file://${file}`
 }
 // The folder goes when the worker does. Not in an `afterAll`: a hook for all tests of a file makes the runner
 // hand the file's tests to its workers, and to the workflow's shards, in a few large pieces and not one by one,
@@ -1058,10 +1065,19 @@ type MeasuredSum = { pictures: number, along_edges: number, within: number, wron
 
 /** The build's count on the pictures of a folder: a line for each picture, their sums, and whether the measure passes. */
 function measure(folder: string) {
-  passed(BIRDS[0].slug)
-  const run = spawnSync(process.env.PYTHON || 'python3', ['-I', '-B', 'scripts/bird-side/site-maps.py', folder, passedPages], {
-    cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024,
-  })
+  // The measure reads from a bird's passed page which areas its map fills: the pages of the birds whose pictures
+  // are in the folder, in a folder that goes when the measure has run.
+  const slugs = [...new Set(readdirSync(folder).filter(name => name.endsWith('.png')).map(name => name.split('.')[0]))]
+  const pages = mkdtempSync(join(tmpdir(), 'bird-side-passed-'))
+  let run: SpawnSyncReturns<string>
+  try {
+    writePassed(pages, slugs)
+    run = spawnSync(process.env.PYTHON || 'python3', ['-I', '-B', 'scripts/bird-side/site-maps.py', folder, pages], {
+      cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024,
+    })
+  } finally {
+    rmSync(pages, { recursive: true, force: true })
+  }
   const said = run.stdout.split('\n').filter(line => line.startsWith('{')).map(line => JSON.parse(line))
   const sum: MeasuredSum | undefined = said.find(line => line.sum)?.sum
   expect(sum, `the measure ran: ${run.stderr.slice(-600)}${run.stdout.slice(-300)}`).toBeTruthy()

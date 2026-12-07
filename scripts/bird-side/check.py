@@ -3,6 +3,9 @@
 
     python3 -I scripts/bird-side/check.py                  everything below; exit 1 with the list of what is wrong
     python3 -I scripts/bird-side/check.py --only <slug>    the same for one bird (and no test of the build's own)
+    python3 -I scripts/bird-side/check.py --pages <folder> [<slug> …]
+                                                           writes the pages as they were handed over into the folder: all of
+                                                           them, or those of the birds that are named
 
 `npm run test:data` runs it (test/bird-side.test.mjs), and so does take-in.py after it has written. It reads what
 take-in.py wrote and nothing else, and says of every bird's page:
@@ -729,13 +732,20 @@ def main(argv):
     if '--pages' in argv:
         # The pages as they were handed over, put together from the repository's pieces: for a browser test that
         # holds the part on the site to the page that was read and passed. Each is the page by its SHA-256, or none is written.
+        # With birds named after the folder (by their files' names, as the index has them) only their pages are
+        # written: a page is some 0.9 MB, and a test that needs ten of them should not be handed every one.
         folder = argv[argv.index('--pages') + 1] if argv.index('--pages') + 1 < len(argv) else ''
         if not os.path.isdir(folder):
             print('check: --pages needs a folder that is there')
             return 2
         check = Check()
         manifest = check.repo.json(pieces.MANIFEST)
-        made = {slug: check.page(slug)[1].encode('utf-8') for slug in manifest['birds']}
+        asked = [a for a in argv[argv.index('--pages') + 2:] if not a.startswith('--')]
+        unknown = [slug for slug in asked if slug not in manifest['birds']]
+        if unknown:
+            print('check: --pages was asked for birds that have no page here: %s' % ', '.join(unknown))
+            return 2
+        made = {slug: check.page(slug)[1].encode('utf-8') for slug in (asked or manifest['birds'])}
         differ = [slug for slug, data in made.items() if sha256(data) != manifest['pages'][slug]['sha256']]
         if differ:
             print('check: these pages do not come back from the repository’s pieces as they were handed over: %s' % ', '.join(differ))
@@ -743,7 +753,7 @@ def main(argv):
         for slug, data in made.items():
             with open(os.path.join(folder, slug + '.html'), 'wb') as f:
                 f.write(data)
-        print('check: wrote the %d pages as they were handed over' % len(made))
+        print('check: wrote %s as they were handed over' % ('the %d pages' % len(made) if not asked else '%d of the %d pages' % (len(made), len(manifest['birds']))))
         return 0
     only = [argv[i + 1] for i, a in enumerate(argv) if a == '--only' and i + 1 < len(argv)]
     said = problems(only=only or None)

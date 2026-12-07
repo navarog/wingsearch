@@ -16,7 +16,10 @@
 // Both scripts are plain Python, with no package to install, and make no request.
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
 import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
 import test from 'node:test'
 
 const root = new URL('..', import.meta.url).pathname
@@ -346,6 +349,33 @@ test('the service worker lists no file of the bird pages and fetches none ahead 
 // file (`beforeAll`, `afterAll` at the file's top) makes the runner hand that file's tests to its workers and
 // to the workflow's shards in a few large pieces and not one by one, and those tests would then run one after
 // the other in one worker of one shard. So the file has no such hook; one inside a `describe` is another matter.
+// A browser test that needs the page a bird was handed over as asks the check for it (--pages). A page holds the
+// lands of its map, so the pages of every bird together are as many megabytes as there are birds: a test is handed
+// the pages it names, and the browser tests name them.
+test('the check writes the passed pages that are asked for, each by its SHA-256, and none for a bird without a page', needsPython, () => {
+  const manifest = JSON.parse(read(`${HERE}/taken-in.json`))
+  const [first, last] = [manifest.birds[0], manifest.birds.at(-1)]
+  const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'bird-side-pages-'))
+  try {
+    const two = run('check.py', ['--pages', folder, first, last])
+    assert.equal(two.status, 0, two.stdout + two.stderr)
+    assert.deepEqual(fs.readdirSync(folder).sort(), [`${first}.html`, `${last}.html`].sort())
+    for (const slug of [first, last]) {
+      const page = fs.readFileSync(path.join(folder, `${slug}.html`))
+      assert.equal(createHash('sha256').update(page).digest('hex'), manifest.pages[slug].sha256, slug)
+    }
+    const none = run('check.py', ['--pages', folder, 'no-such-bird'])
+    assert.equal(none.status, 2, none.stdout + none.stderr)
+    assert.match(none.stdout, /no-such-bird/)
+    assert.equal(fs.readdirSync(folder).length, 2, 'a bird without a page writes nothing')
+  } finally {
+    fs.rmSync(folder, { recursive: true, force: true })
+  }
+  const spec = read('e2e/bird-side.spec.ts')
+  assert.match(spec, /'--pages', folder, \.\.\.slugs\]/, 'the browser tests name the pages they ask for')
+  assert.doesNotMatch(spec, /'--pages', \w+\]/, 'no browser test asks for the pages of every bird')
+})
+
 test('the browser tests of the part have no hook for all the tests of their file', () => {
   const spec = read('e2e/bird-side.spec.ts')
   assert.match(spec, /^const GROUPS = /m, 'the tests of ten birds each')
