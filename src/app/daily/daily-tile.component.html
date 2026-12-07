@@ -10,7 +10,7 @@
     </span>
   }
   @if (tile().text) {
-    <span class="text">{{ tile().text }}</span>
+    <span class="text" [appEnglish]="tile().textEnglish">{{ tile().text }}</span>
   }
 </span>
 @if (tile().mark) {

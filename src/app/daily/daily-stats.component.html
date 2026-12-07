@@ -1,15 +1,15 @@
 <dialog #sheet aria-labelledby="daily-stats-title" (click)="onClick($event)" (close)="onClosed()">
   <div class="inside">
-    <h2 id="daily-stats-title">{{ w(words.results) }}</h2>
+    <h2 id="daily-stats-title" [appEnglish]="w.english(words.results)">{{ w(words.results) }}</h2>
 
     <dl class="figures">
-      <div><dd>{{ stats().played }}</dd><dt>{{ w(words.played) }}</dt></div>
-      <div><dd>{{ stats().won }}</dd><dt>{{ w(words.won) }}</dt></div>
-      <div><dd>{{ stats().streak }}</dd><dt>{{ w(words.streak) }}</dt></div>
-      <div><dd>{{ stats().best }}</dd><dt>{{ w(words.bestStreak) }}</dt></div>
+      <div><dd>{{ stats().played }}</dd><dt [appEnglish]="w.english(words.played)">{{ w(words.played) }}</dt></div>
+      <div><dd>{{ stats().won }}</dd><dt [appEnglish]="w.english(words.won)">{{ w(words.won) }}</dt></div>
+      <div><dd>{{ stats().streak }}</dd><dt [appEnglish]="w.english(words.streak)">{{ w(words.streak) }}</dt></div>
+      <div><dd>{{ stats().best }}</dd><dt [appEnglish]="w.english(words.bestStreak)">{{ w(words.bestStreak) }}</dt></div>
     </dl>
 
-    <h3 id="daily-spread-title">{{ w(words.guessesPerWin) }}</h3>
+    <h3 id="daily-spread-title" [appEnglish]="w.english(words.guessesPerWin)">{{ w(words.guessesPerWin) }}</h3>
     <ol class="spread" aria-labelledby="daily-spread-title">
       @for (count of stats().spread; track $index) {
         <li>
@@ -19,22 +19,22 @@
       }
     </ol>
 
-    <p class="kept">{{ w(kept() ? words.keptHere : words.notKept) }}</p>
+    <p class="kept" [appEnglish]="w.english(kept() ? words.keptHere : words.notKept)">{{ w(kept() ? words.keptHere : words.notKept) }}</p>
     @if (countsGames) {
-      <p class="counted counted-all">{{ w(words.countedAll) }}</p>
+      <p class="counted counted-all" [appEnglish]="w.english(words.countedAll)">{{ w(words.countedAll) }}</p>
     }
-    <p class="counted">{{ w(words.counted) }}</p>
+    <p class="counted" [appEnglish]="w.english(words.counted)">{{ w(words.counted) }}</p>
 
     <div class="actions" [attr.role]="asking() ? 'group' : null" [attr.aria-labelledby]="asking() ? 'daily-clear-sure' : null">
       @if (asking()) {
-        <span class="sure" id="daily-clear-sure">{{ w(words.clearSure) }}</span>
-        <button type="button" class="clear-yes" (click)="clear()">{{ w(words.clearYes) }}</button>
-        <button type="button" class="clear-no" #keep (click)="keepThem()">{{ w(words.clearNo) }}</button>
+        <span class="sure" id="daily-clear-sure" [appEnglish]="w.english(words.clearSure)">{{ w(words.clearSure) }}</span>
+        <button type="button" class="clear-yes" (click)="clear()" [appEnglish]="w.english(words.clearYes)">{{ w(words.clearYes) }}</button>
+        <button type="button" class="clear-no" #keep (click)="keepThem()" [appEnglish]="w.english(words.clearNo)">{{ w(words.clearNo) }}</button>
       } @else {
-        <button type="button" class="clear" #clearButton (click)="ask()">{{ w(words.clear) }}</button>
-        <button type="button" class="done" autofocus (click)="close()">{{ w(words.close) }}</button>
+        <button type="button" class="clear" #clearButton (click)="ask()" [appEnglish]="w.english(words.clear)">{{ w(words.clear) }}</button>
+        <button type="button" class="done" autofocus (click)="close()" [appEnglish]="w.english(words.close)">{{ w(words.close) }}</button>
       }
     </div>
-    <p class="note" role="status">{{ done() ? w(words.cleared) : '' }}</p>
+    <p class="note" role="status" [appEnglish]="w.english(words.cleared)">{{ done() ? w(words.cleared) : '' }}</p>
   </div>
 </dialog>

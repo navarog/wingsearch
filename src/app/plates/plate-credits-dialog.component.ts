@@ -1,12 +1,14 @@
-import { Component, inject } from '@angular/core'
+import { Component, ElementRef, afterEveryRender, inject } from '@angular/core'
 import { MatDialog, MatDialogRef } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
 import { Observable, combineLatest } from 'rxjs'
 import { map } from 'rxjs/operators'
-import { AppState } from '../store/app.interfaces'
+import { AppState, englishOnly } from '../store/app.interfaces'
+import { DEFAULT_LANGUAGE } from '../store/languages'
 import {
-  GROUND_TEXT, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, creditLine, editedLine,
-  groundDetail, groundFacts, licenceName, licenceWords, scanWords, sceneWords,
+  GROUND_TEXT, GroundFact, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, UPSCALED, creditLine,
+  editedInEnglish, editedLine, groundDetail, licenceInEnglish, licenceName, licenceWords, scanWords, sceneInEnglish, sceneWords,
+  shownGroundFacts,
 } from './plates.service'
 import { TranslatePipe } from '../translate.pipe'
 
@@ -34,6 +36,8 @@ export interface PlateCreditRow {
   id: number
   /** The bird's name in the site's language */
   name: string
+  /** Whether that name is the English one, because the language has none for the bird */
+  english: boolean
   /** "John Gould · The Birds of Europe · 1837" */
   line: string
   /** A key of the `Other` translation sheet; nothing for a plate that rests on its licence alone */
@@ -71,9 +75,32 @@ export class PlateCreditsDialogComponent {
   private plates = inject(PlatesService)
   private store = inject<Store<{ app: AppState }>>(Store)
   private translate = inject(TranslatePipe)
+  private host = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement
 
   readonly about = ABOUT_THE_PICTURES
   readonly aboutAScene = ABOUT_A_SCENE
+
+  constructor() {
+    // The list's first paragraph is two `| translate` in a bare <p>, which is how test/plates.test.mjs
+    // holds it, so the template has no place to say that it is English inside another language. It is
+    // said here, of what the paragraph shows: marked where both of its parts are the English ones.
+    afterEveryRender(() => {
+      const first = this.host.querySelector('.plate-credits > p')
+      if (!first)
+        return
+      const said = first.textContent.replace(/\s+/g, ' ').trim()
+      const english = this.elsewhere && said === `${ABOUT_THE_PICTURES} ${ABOUT_A_SCENE}`
+      if (english === (first.getAttribute('lang') === DEFAULT_LANGUAGE))
+        return
+      if (english) {
+        first.setAttribute('lang', DEFAULT_LANGUAGE)
+        first.setAttribute('dir', 'ltr')
+      } else {
+        first.removeAttribute('lang')
+        first.removeAttribute('dir')
+      }
+    })
+  }
 
   /**
    * The words of the line that names the source, in the site's language. A method, as in the
@@ -85,7 +112,62 @@ export class PlateCreditsDialogComponent {
 
   /** The words before and after the source's name in the line that names who made the scan. */
   scan(row: PlateCreditRow): [string, string] {
-    return scanWords(row, this.words(SCAN_VIA))
+    return scanWords(row, this.translate.transform(SCAN_VIA))
+  }
+
+  /** That line up to the source's name, as one run of text, as the credit under a card's plate has it. */
+  scanLead(row: PlateCreditRow): string {
+    return this.translate.transform('Scan') + ': ' + this.scan(row)[0]
+  }
+
+  /** Whether that line's words are English although the site is shown in another language. */
+  get scanInEnglish(): boolean {
+    return this.translate.inEnglish('Scan') && this.translate.inEnglish(SCAN_VIA)
+  }
+
+  /** The line of a plate whose page names nobody the scan comes from, up to the source's name. */
+  get sourceLead(): string {
+    return this.words('Source') + ': '
+  }
+
+  /** The words before the other species on a plate. */
+  get alsoLead(): string {
+    return this.words('Also on the plate') + ': '
+  }
+
+  /** Whether a text of the interface is said in English although the site is shown in another language. */
+  english(text: string): boolean {
+    return this.translate.inEnglish(text)
+  }
+
+  /**
+   * "Upscaled for Wingsearch", the last line of the row of a plate whose larger picture an upscaler
+   * enlarged, in the words the credit under such a picture has, and whether it is said in English.
+   */
+  get upscaled(): string {
+    return this.words(UPSCALED)
+  }
+
+  get upscaledInEnglish(): boolean {
+    return this.translate.inEnglish(UPSCALED)
+  }
+
+  /** Whether the site is shown in another language than English. */
+  private get elsewhere(): boolean {
+    return this.translate.language() !== DEFAULT_LANGUAGE
+  }
+
+  // Whether the three lines below are said in English inside another language (plates.service.ts).
+  sceneInEnglish(row: PlateCreditRow): boolean {
+    return sceneInEnglish(row.credit, text => this.words(text), this.elsewhere)
+  }
+
+  licenceInEnglish(row: PlateCreditRow): boolean {
+    return licenceInEnglish(row.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE), this.elsewhere)
+  }
+
+  editedInEnglish(row: PlateCreditRow): boolean {
+    return editedInEnglish(row.credit, text => this.words(text), this.elsewhere)
   }
 
   /** That the painted scene of a row's plate was left out, in the words its credit under the plate has; nothing for any other. */
@@ -111,9 +193,12 @@ export class PlateCreditsDialogComponent {
     return editedLine(row.credit, text => this.words(text))
   }
 
-  /** What a row's ground has beside it, as under a card's plate: what the record of the book says of rights, the year an artist died. */
-  facts(row: PlateCreditRow): string[] {
-    return groundFacts(row.credit, text => this.words(text))
+  /**
+   * What a row's ground has beside it, as under a card's plate: what the record of the book says of
+   * rights, the year an artist died. Each with whether it is said in English inside another language.
+   */
+  facts(row: PlateCreditRow): GroundFact[] {
+    return shownGroundFacts(row.credit, text => this.translate.transform(text), this.elsewhere)
   }
 
   // In the cards' own order, which is alphabetical in the site's language.
@@ -128,6 +213,7 @@ export class PlateCreditsDialogComponent {
         return {
           id: card.id,
           name: card['Common name'],
+          english: englishOnly(card, 'Common name'),
           line: creditLine(credit),
           ground: GROUND_TEXT[credit.ground],
           detail: groundDetail(credit),

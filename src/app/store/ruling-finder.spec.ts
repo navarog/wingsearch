@@ -6,11 +6,11 @@ import {
     NEAREST_LIMIT, RulingEntry, RulingHit, RulingSearchResult
 } from './ruling-finder'
 import Fixture from './ruling-finder.fixture.json'
+import DaJson from '../../assets/data/i18n/da.json'
 import DeJson from '../../assets/data/i18n/de.json'
-import DkJson from '../../assets/data/i18n/dk.json'
 import EsJson from '../../assets/data/i18n/es.json'
 import FrJson from '../../assets/data/i18n/fr.json'
-import JpJson from '../../assets/data/i18n/jp.json'
+import JaJson from '../../assets/data/i18n/ja.json'
 import LtJson from '../../assets/data/i18n/lt.json'
 import NlJson from '../../assets/data/i18n/nl.json'
 import PlJson from '../../assets/data/i18n/pl.json'
@@ -488,7 +488,7 @@ describe('the rulings a rules question finds', () => {
 
         it('knows a name in another script, and takes none of its letters for an English word', () => {
             const ukrainian = translate(UkJson, 'uk')
-            const japanese = translate(JpJson, 'jp')
+            const japanese = translate(JaJson, 'ja')
             const avocet = id('American Avocet')
 
             // One letter of this name is Latin: it used to be the whole name, and every "a" the card.
@@ -509,7 +509,7 @@ describe('the rulings a rules question finds', () => {
         // the rest are a name two cards share in that file, a name left to the rules ("Star"), and
         // the Bird Feeder bonus card, which in English is the card only beside the word "bonus".
         const languages: [string, any, number][] = [
-            ['de', DeJson, 282], ['dk', DkJson, 283], ['es', EsJson, 283], ['fr', FrJson, 283], ['jp', JpJson, 284], ['lt', LtJson, 282],
+            ['de', DeJson, 282], ['da', DaJson, 283], ['es', EsJson, 283], ['fr', FrJson, 283], ['ja', JaJson, 284], ['lt', LtJson, 282],
             ['nl', NlJson, 283], ['pl', PlJson, 283], ['pt', PtJson, 283], ['tr', TrJson, 284], ['uk', UkJson, 284],
         ]
         languages.forEach(([language, payload, sameByName]) => describe(`(${language})`, () => {

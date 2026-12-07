@@ -63,7 +63,7 @@ const sideOf = (id: number) => SIDES[String(MASTER.find(card => Number(card.id) 
 // Where the bird is in each plate's picture of 446 by 684 pixels: left, top, width, height. The page frames the bird.
 const BOXES: Record<string, number[]> = data('plate-boxes.json').boxes
 // The languages of the language select, without English.
-const LANGUAGES = ['de', 'dk', 'es', 'fr', 'jp', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
+const LANGUAGES = ['de', 'da', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
 // So many cards to a test: the tests run side by side, and one that fails names few cards.
 const CHUNK = 101
 

@@ -531,3 +531,10 @@ strong[applink] {
     clip-path: inset(50%);
     white-space: nowrap;
 }
+
+// A tooltip whose text is English inside another language (words.directive.ts). Material draws a
+// tooltip in a layer of its own and lets nothing but a class be set on it, so the class stands in
+// for `dir="ltr"`: the sentence keeps its full stop at its end where the page runs right to left.
+.words-in-english {
+    direction: ltr;
+}

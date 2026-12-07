@@ -75,9 +75,9 @@ const BARBET = 376
 // another bird.
 const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99]
 // The languages that have words of their own for the credit.
-const WORDED = ['en', 'de', 'dk', 'es', 'fr', 'jp', 'nl', 'pl', 'pt', 'uk']
+const WORDED = ['en', 'de', 'da', 'es', 'fr', 'ja', 'nl', 'pl', 'pt', 'uk']
 // The four of them whose words take the most room on a phone.
-const WORDIEST = ['pl', 'nl', 'jp', 'es']
+const WORDIEST = ['pl', 'nl', 'ja', 'es']
 // Prints no beak direction (it faces neither way), and has a plate.
 const BARN_OWL = { id: 22, scientific: 'Tyto alba' }
 // Six eggs, the most a card has, and a plate.
@@ -616,7 +616,7 @@ test('the field and the list follow a change of language made in the same panel'
 // box in the row is the one a short name has, so nothing beside or below it moves.
 // While the Fan Art Pack filter is hidden (src/app/store/fan-art-filter.ts) its toggle is not in
 // the row: the field then has its 144px on every screen and shares its line with Reset.
-const NAMES_SHOWN_WHOLE = ['en', 'de', 'dk', 'es', 'fr', 'jp', 'nl', 'pl', 'pt', 'uk']
+const NAMES_SHOWN_WHOLE = ['en', 'de', 'da', 'es', 'fr', 'ja', 'nl', 'pl', 'pt', 'uk']
 for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
   test(`the closed field shows each pack's name whole, in every language that has one, at ${width}px`,
     async ({ page, context, baseURL, request, isMobile }) => {

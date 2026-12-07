@@ -1,11 +1,16 @@
+import type { Phrases } from '../phrase'
+
 /**
  * Every sentence the puzzle page shows, in English. Each goes through the site's translation
  * (`TranslatePipe`) and is a row of the `Other` sheet of the translation workbooks, so a
- * translator sees it; where a language has no translation yet the English stands.
+ * translator sees it; where a language has no translation yet the English stands, and the element
+ * that shows it says that it is English (`w.english()` of daily-translate.ts).
  * `test/daily-words.test.mjs` fails when one of these has no row.
  *
  * `{n}` and the like are filled in after the translation, so a translator keeps them as they are.
- * This file imports nothing, so that test can read it as it is.
+ * This file imports nothing but a type, which is gone before the file runs, so that test can read
+ * it as it is. `satisfies Phrases` is what tells test/interface-words.test.mjs that the table's
+ * strings are texts handed to the lookup.
  */
 export const WORDS = {
   // The line under the puzzle's name, which says what the puzzle is. The name itself is not here:
@@ -92,6 +97,9 @@ export const WORDS = {
   copied: 'Copied. Paste it wherever you like.',
   shareFailed: 'Could not copy. Select the text below and copy it.',
   shareText: 'The text to share',
+  // The one line of words in the text that is shared (daily-share.ts), after its lamp.
+  shareHint: '1 hint',
+  shareHints: '{n} hints',
   nextBird: 'Next bird in {h} h {m} min',
 
   played: 'Played',
@@ -124,7 +132,11 @@ export const WORDS = {
     + 'promo-pack birds can be guessed but are never the answer.',
   helpTwins: 'Two birds share every clue. A guess that matches on everything and is not today\'s bird says so.',
   helpStart: 'Start guessing',
-}
+} satisfies Phrases
+
+/** The sentence that says how a game ended: `won`, `lost` or `gave` (up). */
+export const endWords = (result: string): string =>
+  result === 'won' ? WORDS.solvedIn : result === 'lost' ? WORDS.outOfGuesses : WORDS.gaveUp
 
 /** Fills `{name}` places of a sentence. */
 export const fill = (text: string, values: Record<string, string | number> = {}): string =>

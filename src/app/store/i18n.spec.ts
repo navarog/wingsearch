@@ -2,10 +2,10 @@ import { appReducer, initialState } from './app.reducer'
 import * as appActions from './app.actions'
 import { AppState, BirdCard } from './app.interfaces'
 import DeJson from '../../assets/data/i18n/de.json'
-import DkJson from '../../assets/data/i18n/dk.json'
+import DaJson from '../../assets/data/i18n/da.json'
 import EsJson from '../../assets/data/i18n/es.json'
 import FrJson from '../../assets/data/i18n/fr.json'
-import JpJson from '../../assets/data/i18n/jp.json'
+import JaJson from '../../assets/data/i18n/ja.json'
 import LtJson from '../../assets/data/i18n/lt.json'
 import NlJson from '../../assets/data/i18n/nl.json'
 import PlJson from '../../assets/data/i18n/pl.json'
@@ -138,7 +138,7 @@ describe('the committed i18n files', () => {
     describe('every language file', () => {
 
         const all: [string, any][] = [
-            ['de', DeJson], ['dk', DkJson], ['es', EsJson], ['fr', FrJson], ['jp', JpJson],
+            ['de', DeJson], ['da', DaJson], ['es', EsJson], ['fr', FrJson], ['ja', JaJson],
             ['lt', LtJson], ['nl', NlJson], ['pl', PlJson], ['pt', PtJson], ['tr', TrJson],
             ['uk', UkJson],
         ]

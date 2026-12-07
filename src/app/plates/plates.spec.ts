@@ -14,6 +14,7 @@ import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard } from '../store/app.interfaces'
 import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES, pageShowsPlate } from '../store/asset-packs'
 import { TranslatePipe } from '../translate.pipe'
+import { WORDS } from '../words.directive'
 import { PagePlateComponent } from '../page-plate/page-plate.component'
 import { PagePlates, Plate } from '../page-plate/page-plates.service'
 import { ABOUT_A_SCENE, ABOUT_THE_PICTURES, PlateCreditsDialogComponent } from './plate-credits-dialog.component'
@@ -21,6 +22,7 @@ import {
   ARTIST_DIED, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINE, NAME_OF_ANOTHER, PlateCredit, PlateCredits, PlateLicence, RIGHTS_NONE,
   RIGHTS_NOTICE,
   SAME_LICENCE, SCAN_VIA, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, licenceName, licenceWords, scanWords, sceneWords,
+  shownGroundFacts,
 } from './plates.service'
 import PlatesFile from '../../assets/data/plates.json'
 import BoxesFile from '../../assets/data/plate-boxes.json'
@@ -52,7 +54,7 @@ describe('historical plates', () => {
   const configure = (assetPack: string, declarations: unknown[] = [], data?: { card: BirdCard }) => {
     dialog = jasmine.createSpyObj('MatDialog', ['open'])
     TestBed.configureTestingModule({
-      declarations: [...declarations, TranslatePipe, IconizePipe, RulingSourcePipe, SafePipe],
+      declarations: [...declarations, ...WORDS, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe],
       providers: [
         provideMockStore({ initialState: state(assetPack) }),
         provideHttpClient(),
@@ -298,6 +300,27 @@ describe('historical plates', () => {
         expect(into(broken)).withContext(broken).toEqual(['Ben Example died in 1927.'])
     })
 
+    // What a template needs beside the sentence: whether it is English inside another language, so
+    // that the element can say so (`lang="en"`).
+    it('says of each sentence whether it is English inside another language', () => {
+      const both: PlateCredit = { ...published, last: 'Ben Example', died: 1927, rights: 'none' }
+      const german = (words: string) => words === ARTIST_DIED ? '{artist} starb {year}.' : words
+
+      // On the English site nothing is English inside another language.
+      expect(shownGroundFacts(both, english, false)).toEqual([
+        { words: 'Ben Example died in 1927.', english: false },
+        { words: 'The source states no rights in its record of the book.', english: false },
+      ])
+      // In German, with one of the two sentences translated.
+      expect(shownGroundFacts(both, german, true)).toEqual([
+        { words: 'Ben Example starb 1927.', english: false },
+        { words: 'The source states no rights in its record of the book.', english: true },
+      ])
+      // A translation that lost a place is not used, so what is shown is English.
+      expect(shownGroundFacts(both, words => words === ARTIST_DIED ? '{artist} ist gestorben.' : words, true)[0])
+        .toEqual({ words: 'Ben Example died in 1927.', english: true })
+    })
+
     it('puts the year of the notice where a language wants it, and does not use a translation that has lost it', () => {
       const noted: PlateCredit = { ...published, rights: 'notice', noticeYear: 1855 }
       const into = (translated: string) => groundFacts(noted, words => words === RIGHTS_NOTICE ? translated : words)
@@ -334,6 +357,23 @@ describe('historical plates', () => {
       // A name is not a pattern.
       expect(groundFacts({ ...published, nameOfAnother: '$& $1' }, english))
         .toEqual(['The book names this bird $& $1, a name that was first given to another bird.'])
+    })
+
+    it('says of that sentence too whether it is English inside another language, whatever name is in it', () => {
+      const named: PlateCredit = { ...published, rights: 'none', nameOfAnother: 'Phalacrocorax dilophus' }
+      const sentence = 'The book names this bird Phalacrocorax dilophus, a name that was first given to another bird.'
+      const german = (words: string) => words === NAME_OF_ANOTHER ? 'Das Buch nennt diesen Vogel {name}.' : words
+
+      expect(shownGroundFacts(named, english, false).map(fact => fact.english)).toEqual([false, false])
+      // The name is a scientific one, the same in every language: the sentence is the language's by its own words.
+      expect(shownGroundFacts(named, german, true)).toEqual([
+        { words: 'The source states no rights in its record of the book.', english: true },
+        { words: 'Das Buch nennt diesen Vogel Phalacrocorax dilophus.', english: false },
+      ])
+      // A language without the row, and one whose translation lost the name's place: English, and said so.
+      expect(shownGroundFacts(named, english, true)[1]).toEqual({ words: sentence, english: true })
+      expect(shownGroundFacts(named, words => words === NAME_OF_ANOTHER ? 'Das Buch nennt ihn anders.' : words, true)[1])
+        .toEqual({ words: sentence, english: true })
     })
 
     // The credits the site ships: the six plates of the one book whose record says nothing about
@@ -890,6 +930,72 @@ describe('historical plates', () => {
       expect(text(el.querySelector('figcaption .scene-removed'))).toBe('Für Wingsearch bearbeitet: gemalte Szene entfernt.')
     })
 
+    // The lines about a painted scene, a licence and an edit say that they are English where they
+    // are, as the lines above and below them do: a line is English where it came out as the English
+    // one, and a line of which the language has one part and not another says neither.
+    describe('says of a line that it is English inside another language, and only there', () => {
+      const mark = (el: HTMLElement, line: string) => {
+        const span = el.querySelector(`figcaption .${line}`)
+        return [span.getAttribute('lang'), span.getAttribute('dir')]
+      }
+      const again = (extra: Partial<AppState>) => {
+        store.setState(state(PLATES, extra))
+        fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+        fixture.detectChanges()
+      }
+
+      it('the sentence that the painted scene was removed', () => {
+        const robin = card('American Robin')
+        const el = show(robin, { plates: { [robin.id]: {
+          artist: 'Ben Example', year: '1848', source: 'Internet Archive', scan: 'Example Town Library',
+          page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+          ground: 'artist', last: 'Ben Example', died: 1890, scene: 'removed',
+        } } }, false)
+
+        expect(mark(el, 'scene-removed')).toEqual([null, null])
+        again({ language: 'de' })
+        expect(mark(el, 'scene-removed')).toEqual(['en', 'ltr'])
+        again({ language: 'de', translatedContent: {
+          [SCENE_TEXT.removed]: { Translated: 'Für Wingsearch bearbeitet: gemalte Szene entfernt.' },
+        } })
+        expect(mark(el, 'scene-removed')).toEqual([null, null])
+      })
+
+      it('the line about the licence of the scan', () => {
+        const el = show(card('American Avocet'), PlatesFile, false)
+
+        expect(mark(el, 'licence')).toEqual([null, null])
+        again({ language: 'de' })
+        expect(mark(el, 'licence')).toEqual(['en', 'ltr'])
+        again({ language: 'de', translatedContent: {
+          [LICENCE_LINE]: { Translated: 'Bearbeitet: auf die Karte zugeschnitten. Dank an {author}, Lizenz des Scans: {licence}' },
+        } })
+        expect(mark(el, 'licence')).toEqual([null, null])
+        // A translation that has lost the place of the name is not used, so the line is the English one.
+        again({ language: 'de', translatedContent: { [LICENCE_LINE]: { Translated: 'Lizenz des Scans: {licence}' } } })
+        expect(text(el.querySelector('figcaption .licence'))).toBe(LICENSED_LINE)
+        expect(mark(el, 'licence')).toEqual(['en', 'ltr'])
+      })
+
+      it('the line about what this site did to the plate after the cut', () => {
+        const el = show(card('Anhinga'))
+
+        expect(mark(el, 'edited')).toEqual([null, null])
+        again({ language: 'de' })
+        expect(mark(el, 'edited')).toEqual(['en', 'ltr'])
+        // The line in German around what was done in English: neither.
+        again({ language: 'de', translatedContent: { [EDITED_LINE]: { Translated: 'Für Wingsearch bearbeitet: {what}' } } })
+        expect(text(el.querySelector('figcaption .edited'))).toBe('Für Wingsearch bearbeitet: background removed, edges softened')
+        expect(mark(el, 'edited')).toEqual([null, null])
+        again({ language: 'de', translatedContent: {
+          [EDITED_LINE]: { Translated: 'Für Wingsearch bearbeitet: {what}' },
+          'background removed': { Translated: 'Hintergrund entfernt' },
+          'edges softened': { Translated: 'Kanten weich gemacht' },
+        } })
+        expect(mark(el, 'edited')).toEqual([null, null])
+      })
+    })
+
     it('follows a late language file in the sentences beside the ground, and keeps the name and the year', () => {
       const robin = card('American Robin')
       const el = show(robin, { plates: { [robin.id]: {
@@ -914,6 +1020,58 @@ describe('historical plates', () => {
       // A translation that has lost the place of the year: the English sentence, with both.
       again({ [ARTIST_DIED]: { Translated: '{artist} ist gestorben.' } })
       expect(facts()).toEqual(['Ben Example died in 1927.', 'The source states no rights in its record of the book.'])
+    })
+
+    it('marks a sentence beside the ground as English where the language has none, and only there', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: {
+        artist: 'Ben Example', year: '1918', source: 'Internet Archive', scan: 'Example Town Library',
+        page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+        ground: 'us-before-1929', last: 'Ben Example', died: 1927, rights: 'none',
+      } } }, false)
+      const marks = () => Array.from(el.querySelectorAll('figcaption .fact'))
+        .map(fact => [fact.getAttribute('lang'), fact.getAttribute('dir')])
+      const again = (extra: Partial<AppState>) => {
+        store.setState(state(PLATES, extra))
+        fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+        fixture.detectChanges()
+      }
+      // The English site marks nothing.
+      expect(marks()).toEqual([[null, null], [null, null]])
+
+      again({ language: 'de', translatedContent: { [ARTIST_DIED]: { Translated: '{artist} starb {year}.' } } })
+      expect(marks()).toEqual([[null, null], ['en', 'ltr']])
+
+      // A translation that has lost the place of the year is not used: the sentence is English, and says so.
+      again({ language: 'de', translatedContent: { [ARTIST_DIED]: { Translated: '{artist} ist gestorben.' } } })
+      expect(marks()).toEqual([['en', 'ltr'], ['en', 'ltr']])
+    })
+
+    it('marks the sentence about the book\'s name for the bird as English where the language has none, and only there', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: {
+        artist: 'Ben Example', year: '1918', source: 'Internet Archive', scan: 'Example Town Library',
+        page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+        ground: 'us-before-1929', nameOfAnother: 'Phalacrocorax dilophus',
+      } } }, false)
+      const fact = () => Array.from(el.querySelectorAll('figcaption .fact'))
+        .map(line => [text(line), line.getAttribute('lang'), line.getAttribute('dir')])
+      const again = (extra: Partial<AppState>) => {
+        store.setState(state(PLATES, extra))
+        fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+        fixture.detectChanges()
+      }
+      const sentence = 'The book names this bird Phalacrocorax dilophus, a name that was first given to another bird.'
+      // The English site marks nothing.
+      expect(fact()).toEqual([[sentence, null, null]])
+
+      // A language that has the row says the sentence in its own words, and marks nothing.
+      again({ language: 'de', translatedContent: { [NAME_OF_ANOTHER]: { Translated: 'Das Buch nennt diesen Vogel {name}.' } } })
+      expect(fact()).toEqual([['Das Buch nennt diesen Vogel Phalacrocorax dilophus.', null, null]])
+
+      // A language without it shows the English sentence and says that it is English.
+      again({ language: 'lt', translatedContent: {} })
+      expect(fact()).toEqual([[sentence, 'en', 'ltr']])
     })
 
     it('opens the list of all credits', () => {
@@ -1284,6 +1442,112 @@ describe('historical plates', () => {
       ])
     })
 
+    it('marks in a row what is English inside another language: the ground and the sentences beside it', () => {
+      const robin = card('American Robin')
+      const translatedContent = { [ARTIST_DIED]: { Translated: '{year}年に{artist}が死去。' } }
+      const file = { plates: { [robin.id]: {
+        artist: 'Ben Example', work: 'A Made-Up Book of Marsh Birds', year: '1918',
+        source: 'Internet Archive', scan: 'Example Town Library',
+        page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+        ground: 'us-before-1929', last: 'Ben Example', died: 1927, rights: 'none',
+      } } }
+      const marks = (el: HTMLElement) => Array.from(rows(el)[0].querySelectorAll('.ground')).map(line => line.getAttribute('lang'))
+
+      // The ground and the second sentence have no Japanese here; the first sentence has.
+      expect(marks(open({ language: 'ja', translatedContent }, file))).toEqual(['en', null, 'en'])
+    })
+
+    // The same of the sentence that a book's name for the bird was first given to another bird.
+    describe('the sentence about the book\'s name for the bird, in a row', () => {
+      const file = () => ({ plates: { [card('American Robin').id]: {
+        artist: 'Ben Example', work: 'A Made-Up Book of Marsh Birds', year: '1918',
+        source: 'Internet Archive', scan: 'Example Town Library',
+        page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+        ground: 'us-before-1929', nameOfAnother: 'Phalacrocorax dilophus',
+      } } })
+      const fact = (el: HTMLElement) => Array.from(rows(el)[0].querySelectorAll('.fact'))
+        .map(line => [text(line), line.getAttribute('lang')])
+
+      it('says that it is English in a language that has no words for it', () => {
+        expect(fact(open({ language: 'lt', translatedContent: {} }, file())))
+          .toEqual([['The book names this bird Phalacrocorax dilophus, a name that was first given to another bird.', 'en']])
+      })
+
+      it('says nothing of its language where the language has it', () => {
+        const german = { [NAME_OF_ANOTHER]: { Translated: 'Das Buch nennt diesen Vogel {name}.' } }
+        expect(fact(open({ language: 'de', translatedContent: german }, file())))
+          .toEqual([['Das Buch nennt diesen Vogel Phalacrocorax dilophus.', null]])
+      })
+
+      it('says nothing of its language on the English site', () => {
+        expect(fact(open({}, file())))
+          .toEqual([['The book names this bird Phalacrocorax dilophus, a name that was first given to another bird.', null]])
+      })
+    })
+
+    // The paragraphs above the rows, and the lines of a row about a painted scene, where the scan is
+    // from, a licence and an edit: each says that it is English where the language has none of it.
+    it('marks the paragraphs above the rows and the lines of the rows that are English inside another language', () => {
+      const el = open({ language: 'de' })
+      const paragraphs = Array.from(el.querySelectorAll('.plate-credits > p'))
+
+      expect(paragraphs.map(paragraph => [paragraph.getAttribute('lang'), paragraph.getAttribute('dir')]))
+        .toEqual([['en', 'ltr'], ['en', 'ltr'], ['en', 'ltr'], ['en', 'ltr']])
+      for (const line of ['scene-removed', 'source', 'licence', 'edited']) {
+        const lines = Array.from(el.querySelectorAll(`li .${line}`))
+        expect(lines.length).withContext(line).toBeGreaterThan(0)
+        const unmarked = lines.filter(span => span.getAttribute('lang') !== 'en' || span.getAttribute('dir') !== 'ltr')
+        expect(unmarked.length).withContext(line).toBe(0)
+      }
+    })
+
+    it('marks none of those lines, and no paragraph, where the language has their words', () => {
+      const el = open({ language: 'de', translatedContent: {
+        [ABOUT_THE_PICTURES]: { Translated: 'Die Vogelbilder sind Tafeln aus alten Vogelbüchern.' },
+        [ABOUT_A_SCENE]: { Translated: 'Wo ein Nachweis „gemalte Szene entfernt“ sagt, stand der Vogel in einer gemalten Szene.' },
+        [SCENE_TEXT.removed]: { Translated: 'Für Wingsearch bearbeitet: gemalte Szene entfernt.' },
+        Scan: { Translated: 'Scan' },
+        Source: { Translated: 'Quelle' },
+        [LICENCE_LINE]: { Translated: 'Bearbeitet: auf die Karte zugeschnitten. Dank an {author}, Lizenz des Scans: {licence}' },
+        [EDITED_LINE]: { Translated: 'Für Wingsearch bearbeitet: {what}' },
+      } })
+
+      expect(el.querySelector('.plate-credits > p').getAttribute('lang')).toBeNull()
+      expect(el.querySelector('.plate-credits > p').getAttribute('dir')).toBeNull()
+      for (const line of ['scene-removed', 'source', 'licence', 'edited']) {
+        const lines = Array.from(el.querySelectorAll(`li .${line}`))
+        expect(lines.length).withContext(line).toBeGreaterThan(0)
+        expect(lines.filter(span => span.hasAttribute('lang')).length).withContext(line).toBe(0)
+      }
+    })
+
+    // The first paragraph is two rows. With one of them in the language it is neither language's.
+    it('marks the first paragraph as neither where the language has one of its two parts', () => {
+      const el = open({ language: 'de', translatedContent: {
+        [ABOUT_A_SCENE]: { Translated: 'Wo ein Nachweis „gemalte Szene entfernt“ sagt, stand der Vogel in einer gemalten Szene.' },
+      } })
+      const first = el.querySelector('.plate-credits > p')
+
+      expect(text(first))
+        .toBe(`${ABOUT_THE_PICTURES} Wo ein Nachweis „gemalte Szene entfernt“ sagt, stand der Vogel in einer gemalten Szene.`)
+      expect(first.hasAttribute('lang')).toBeFalse()
+      expect(first.hasAttribute('dir')).toBeFalse()
+    })
+
+    it('marks no paragraph above the rows on the English site', () => {
+      expect(open().querySelectorAll('.plate-credits > p[lang], .plate-credits > p[dir]').length).toBe(0)
+    })
+
+    it('marks nothing in a row on the English site', () => {
+      const robin = card('American Robin')
+      const el = open({}, { plates: { [robin.id]: {
+        artist: 'Ben Example', year: '1918', source: 'Internet Archive', page: 'https://archive.org/details/madeupbookofmarshbirds',
+        ground: 'us-before-1929', last: 'Ben Example', died: 1927, rights: 'none',
+      } } })
+
+      expect(Array.from(rows(el)[0].querySelectorAll('[lang]')).length).toBe(0)
+    })
+
     // The same sentence as under a card's plate, in the rows whose plate had its painted scene left out.
     it('says in a row that its plate was edited for Wingsearch, where its scene was left out, and in no other row', () => {
       const all = rows(open())
@@ -1374,7 +1638,9 @@ describe('historical plates', () => {
       const select = store.select.bind(store) as (selector: (s: { app: AppState }) => unknown) => Observable<unknown>
       spyOn(store, 'select').and.callFake(((selector: (s: { app: AppState }) => unknown) => {
         const selected = select(selector)
-        return typeof selector(state(SILHOUETTES)) !== 'string' ? selected : new Observable(subscriber => {
+        // The chosen pack is not the only word a card reads from the store (the lookup reads the
+        // language), so the selector is known by what it answers, not by answering a word.
+        return selector(state('a pack')) !== 'a pack' ? selected : new Observable(subscriber => {
           subscriptions++
           return selected.subscribe(subscriber)
         })

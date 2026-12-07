@@ -1,11 +1,13 @@
 <!-- The bar holds the card's name, once the page's own heading has left the screen, and one
      control: the cross that leaves the card for where the visitor came from. A screen reader has
      the name from the page's heading, which is also the dialog's name. -->
-<span class="bar-name" [class.shown]="named" aria-hidden="true">{{name}}</span>
+<span class="bar-name" [class.shown]="named" aria-hidden="true" [appEnglish]="english">{{name}}</span>
 <!-- The cross is a character of the device's own font, not an icon of the icon font: it is drawn
      with the bar, whatever file is late, and a late icon font spelt the icon's name out in letters.
-     The button does not close the page itself: it tells the page, which leaves the card. -->
-<button mat-icon-button type="button" class="close" [attr.aria-label]="words('Close')"
+     The button does not close the page itself: it tells the page, which leaves the card. Its name
+     for a screen reader is a row of the Other sheet (`appLabel`), and says that it is English where
+     the language has no word for it. -->
+<button mat-icon-button type="button" class="close" appLabel="Close"
         (keydown)="onKey($event)" (click)="left.emit($event)">
   <span class="cross" aria-hidden="true">×</span>
 </button>

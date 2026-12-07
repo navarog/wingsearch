@@ -45,7 +45,8 @@ SHOWN = ['Loading…']
 # What nothing says any more. The bar of a card's page has one control, its cross, named by the
 # row `Close`: a card that was opened from the daily puzzle had "Back to Birdle" in its bar, made
 # from this row, and nothing else read it. (`All cards`, which the bar also showed, stays: it is
-# the link at the top of the puzzle's page.)
+# the link at the top of the puzzle's page. `Back to the question`, which the bar showed on a card
+# that was opened from a rules question, is a row that no page shows, and is left in the sheets.)
 GONE = ['Back to {name}']
 
 

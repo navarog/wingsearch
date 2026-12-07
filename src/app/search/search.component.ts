@@ -1,14 +1,17 @@
-import { ChangeDetectorRef, Component, ElementRef, Injector, OnInit, ViewChild, afterNextRender, inject } from '@angular/core'
+import {
+  ChangeDetectorRef, Component, ElementRef, Injector, OnInit, ViewChild, afterNextRender, computed, inject
+} from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import { search, bonusCardSearch, changeLanguage, resetLanguage, changeAssetPack } from '../store/app.actions'
-import { AppState, BonusCard, SearchQuery, Understood } from '../store/app.interfaces'
+import { AppState, BonusCard, SearchQuery, Understood, englishOnly } from '../store/app.interfaces'
 import { stillTyped } from '../store/sentence-search'
 import { AddressView, RANGE_STEPS, defaultQuery } from '../store/view-address'
+import { LANGUAGES } from '../store/languages'
 import { choose, everything, showsEverything } from '../store/filter-choice'
 import { ViewAddressService } from '../view-address.service'
 import { Observable } from 'rxjs'
-import { Options } from '@angular-slider/ngx-slider'
+import { LabelType, Options } from '@angular-slider/ngx-slider'
 import { FormControl } from '@angular/forms'
 import { MatAutocompleteSelectedEvent, MatAutocompleteTrigger } from '@angular/material/autocomplete'
 import { hasModifierKey } from '@angular/cdk/keycodes'
@@ -20,7 +23,7 @@ import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.
 import { AnalyticsService } from '../analytics.service'
 import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { fanArtFilter } from '../store/fan-art-filter'
-import { TranslatePipe } from '../translate.pipe'
+import { TranslatePipe, phrase } from '../translate.pipe'
 import { showsRow } from './understood/understood.component'
 
 @Component({
@@ -63,76 +66,76 @@ export class SearchComponent implements OnInit {
     this.address.moved.pipe(takeUntilDestroyed()).subscribe(view => this.onMoved(view))
   }
 
-  readonly supportedLanguages = [
-    { value: 'de', display: 'Deutsch' },
-    { value: 'dk', display: 'dansk' },
-    { value: 'en', display: 'English' },
-    { value: 'es', display: 'Español' },
-    { value: 'fr', display: 'Français' },
-    { value: 'jp', display: '日本語' },
-    { value: 'lt', display: 'lietuvių' },
-    { value: 'nl', display: 'Nederlands' },
-    { value: 'pl', display: 'Polski' },
-    { value: 'pt', display: 'Português' },
-    { value: 'tr', display: 'Türkçe' },
-    { value: 'uk', display: 'українська' },
-  ]
+  // The site's languages, each under its own name (i18n/languages.json).
+  readonly supportedLanguages = LANGUAGES.map(language => ({ value: language.code, display: language.name }))
 
+  // `display` is a text of the translators' sheet: the template hands it to the lookup.
   readonly supportedExpansions = [
-    { value: 'core', display: 'Base game' },
-    { value: 'european', display: 'European expansion' },
-    { value: 'oceania', display: 'Oceania expansion' },
-    { value: 'asia', display: 'Asia' },
-    { value: 'americas', display: 'Americas expansion' },
+    { value: 'core', display: phrase('Base game') },
+    { value: 'european', display: phrase('European expansion') },
+    { value: 'oceania', display: phrase('Oceania expansion') },
+    { value: 'asia', display: phrase('Asia') },
+    { value: 'americas', display: phrase('Americas expansion') },
   ]
 
   // The "Bird display" select, which the form shows only while the search text is `images`. The
-  // names are translated by `assetPackName`; only the plates' is in the translation sheets.
+  // template says each name with `appWords`, which follows a language file that arrives after the
+  // select is drawn (a page opened at `?find=images` draws it before the file is there).
   readonly assetPacks = [
-    { value: SILHOUETTES, display: 'Silhouettes' },
-    { value: 'robbie', display: 'Robbie\'s birds' },
-    { value: PLATES, display: 'Historical plates' },
+    { value: SILHOUETTES, display: phrase('Silhouettes') },
+    { value: 'robbie', display: phrase('Robbie\'s birds') },
+    { value: PLATES, display: phrase('Historical plates') },
     ...LOCAL_PACKS, // packs that only a local build has; the public site has none (store/local-packs.ts)
   ]
 
   // The buttons of the filter rows, in the order they stand. `icon` is the file in assets/icons/png
   // that draws the button, `name` what a screen reader calls it, and `eventLabel` what Analytics is
   // told with a click: all of them as they were when each button was written out in the template
-  // (five of the promo packs have always sent an empty label).
+  // (five of the promo packs have always sent an empty label). A `name` is a text of the
+  // translators' sheet: the template hands it to the lookup, and the button says whether the
+  // name it got is English.
   readonly powerButtons = ['brown', 'pink', 'white', 'teal', 'yellow']
 
+  readonly powerNames: { [color: string]: string } = {
+    brown: phrase('brown power'),
+    pink: phrase('pink power'),
+    white: phrase('white power'),
+    teal: phrase('teal power'),
+    yellow: phrase('yellow power'),
+  }
+
   readonly foodButtons = [
-    { food: 'invertebrate', icon: 'invertebrate', eventLabel: 'invertebrate' },
-    { food: 'seed', icon: 'seed', eventLabel: 'seed' },
-    { food: 'fruit', icon: 'fruit', eventLabel: 'fruit' },
-    { food: 'fish', icon: 'fish', eventLabel: 'fish' },
-    { food: 'rodent', icon: 'rodent', eventLabel: 'rodent' },
-    { food: 'nectar', icon: 'nectar', eventLabel: 'nectar' },
-    { food: 'wild (food)', icon: 'wild', eventLabel: 'wild' },
-    { food: 'no-food', icon: 'no-food', eventLabel: 'no-food' },
+    { food: 'invertebrate', icon: 'invertebrate', name: phrase('invertebrate'), eventLabel: 'invertebrate' },
+    { food: 'seed', icon: 'seed', name: phrase('seed'), eventLabel: 'seed' },
+    { food: 'fruit', icon: 'fruit', name: phrase('fruit'), eventLabel: 'fruit' },
+    { food: 'fish', icon: 'fish', name: phrase('fish'), eventLabel: 'fish' },
+    { food: 'rodent', icon: 'rodent', name: phrase('rodent'), eventLabel: 'rodent' },
+    { food: 'nectar', icon: 'nectar', name: phrase('nectar'), eventLabel: 'nectar' },
+    { food: 'wild (food)', icon: 'wild', name: phrase('wild (food)'), eventLabel: 'wild' },
+    { food: 'no-food', icon: 'no-food', name: phrase('no-food'), eventLabel: 'no-food' },
   ]
 
   readonly nestButtons = [
-    { nest: 'bowl', icon: 'bowl', name: 'bowl nest' },
-    { nest: 'cavity', icon: 'cavity', name: 'cavity nest' },
-    { nest: 'ground', icon: 'ground', name: 'ground nest' },
-    { nest: 'platform', icon: 'platform', name: 'platform nest' },
-    { nest: 'wild', icon: 'star', name: 'wild nest' },
-    { nest: 'none', icon: 'none', name: 'no nest' },
+    { nest: 'bowl', icon: 'bowl', name: phrase('bowl nest') },
+    { nest: 'cavity', icon: 'cavity', name: phrase('cavity nest') },
+    { nest: 'ground', icon: 'ground', name: phrase('ground nest') },
+    { nest: 'platform', icon: 'platform', name: phrase('platform nest') },
+    { nest: 'wild', icon: 'star', name: phrase('wild nest') },
+    { nest: 'none', icon: 'none', name: phrase('no nest') },
   ]
 
   readonly beakButtons = [
-    { beak: 'left', icon: 'beak_pointing_left', name: 'beak pointing left' },
-    { beak: 'right', icon: 'beak_pointing_right', name: 'beak pointing right' },
+    { beak: 'left', icon: 'beak_pointing_left', name: phrase('beak pointing left') },
+    { beak: 'right', icon: 'beak_pointing_right', name: phrase('beak pointing right') },
   ]
 
   readonly packButtons = [
-    { pack: 'promoAsia', icon: 'promo_asia', name: 'Additional Asian Avians', eventLabel: 'promoAsia' },
-    { pack: 'promoUK', icon: 'promo_uk', name: 'British Birds', eventLabel: '' },
-    { pack: 'promoCA', icon: 'promo_ca', name: 'Birds of Canada', eventLabel: '' },
-    { pack: 'promoEurope', icon: 'promo_europe', name: 'Birds of Continental Europe', eventLabel: '' },
-    { pack: 'promoNZ', icon: 'promo_nz', name: 'Birds of New Zealand', eventLabel: '' },
-    { pack: 'promoUS', icon: 'promo_us', name: 'Birds of U.S.A.', eventLabel: '' },
+    { pack: 'promoAsia', icon: 'promo_asia', name: phrase('Additional Asian Avians'), eventLabel: 'promoAsia' },
+    { pack: 'promoUK', icon: 'promo_uk', name: phrase('British Birds'), eventLabel: '' },
+    { pack: 'promoCA', icon: 'promo_ca', name: phrase('Birds of Canada'), eventLabel: '' },
+    { pack: 'promoEurope', icon: 'promo_europe', name: phrase('Birds of Continental Europe'), eventLabel: '' },
+    { pack: 'promoNZ', icon: 'promo_nz', name: phrase('Birds of New Zealand'), eventLabel: '' },
+    { pack: 'promoUS', icon: 'promo_us', name: phrase('Birds of U.S.A.'), eventLabel: '' },
   ]
 
   // The form as a first visit shows it; the constructor puts the address's view in its place.
@@ -151,39 +154,54 @@ export class SearchComponent implements OnInit {
   canFitStats: boolean
 
   // ariaLabel/ariaLabelHigh name the two handles of each range; without them ngx-slider names
-  // them "ngx-slider" and "ngx-slider-max".
-  eggOptions: Options = {
+  // them "ngx-slider" and "ngx-slider-max". The slider takes its words as plain strings in its
+  // options, so each set of options is made again when the language changes, and only then: a new
+  // object makes the slider build itself again.
+  readonly eggOptions = computed<Options>(() => ({
     showTicksValues: true,
-    ariaLabel: 'Fewest eggs',
-    ariaLabelHigh: 'Most eggs',
+    ariaLabel: this.words('Fewest eggs'),
+    ariaLabelHigh: this.words('Most eggs'),
     stepsArray: RANGE_STEPS.eggs.map(value => ({ value }))
-  }
+  }))
 
-  pointOptions: Options = {
+  readonly pointOptions = computed<Options>(() => ({
     showTicksValues: true,
-    ariaLabel: 'Fewest points',
-    ariaLabelHigh: 'Most points',
+    ariaLabel: this.words('Fewest points'),
+    ariaLabelHigh: this.words('Most points'),
     stepsArray: RANGE_STEPS.points.map(value => ({ value }))
-  }
+  }))
 
-  wingspanOptions: Options = {
-    showTicksValues: true,
-    ariaLabel: 'Smallest wingspan',
-    ariaLabelHigh: 'Largest wingspan',
-    stepsArray: RANGE_STEPS.wingspan.map(value => ({ value })),
-    translate: value => {
-      if (value === 0) { return 'min' }
-      else if (value === 500) { return 'max' }
-      else { return value.toString() }
+  // The two ends of the wingspan slider are words, and under the slider they stand in capitals.
+  // The capitals are made here and not by the stylesheet: a browser makes capitals by the rules of
+  // the language the page says it is in, and a word the language has no text for is English. On
+  // the Turkish site `text-transform: uppercase` set `min` as `MİN`. The slider draws a tick's
+  // text as plain text, so the tick cannot be marked as English the way an element of a template
+  // is; the word is set in the capitals of the language it is in instead. The handles read the
+  // word out as it is written.
+  readonly wingspanOptions = computed<Options>(() => {
+    const ends = new Map([[0, phrase('min')], [500, phrase('max')]].map(([value, text]: [number, string]) => {
+      const word = this.words(text)
+      return [value, { word, capitals: word.toLocaleUpperCase(this.translate.inEnglish(text) ? 'en' : this.translate.language()) }]
+    }))
+    return {
+      showTicksValues: true,
+      ariaLabel: this.words('Smallest wingspan'),
+      ariaLabelHigh: this.words('Largest wingspan'),
+      stepsArray: RANGE_STEPS.wingspan.map(value => ({ value })),
+      translate: (value, label) => {
+        const end = ends.get(value)
+        if (!end) { return value.toString() }
+        return label === LabelType.TickValue ? end.capitals : end.word
+      }
     }
-  }
+  })
 
-  foodCostOptions: Options = {
+  readonly foodCostOptions = computed<Options>(() => ({
     showTicksValues: true,
-    ariaLabel: 'Lowest food cost',
-    ariaLabelHigh: 'Highest food cost',
+    ariaLabel: this.words('Lowest food cost'),
+    ariaLabelHigh: this.words('Highest food cost'),
     stepsArray: RANGE_STEPS.foodCost.map(value => ({ value })),
-  }
+  }))
 
   // What the sliders are bound to; copied into the query when a handle is let go.
   eggs = { ...this.query.eggs }
@@ -547,6 +565,27 @@ export class SearchComponent implements OnInit {
       this.dialog.open(AssetPackDialogComponent, { closeOnNavigation: true, maxWidth: 'min(700px, 80vw)', data: {assetPack} })
   }
 
+  /** A text of the interface as a plain string, for a binding that takes one. */
+  words(text: string): string {
+    return this.translate.transform(text)
+  }
+
+  /** Whether a text of the interface is shown in English inside another language. */
+  english(text: string): boolean {
+    return this.translate.inEnglish(text)
+  }
+
+  /**
+   * What the lookup answers from at the moment: another object once the language or its words have
+   * changed. For the one text of the form that is written through the pipe, which is pure and so is
+   * drawn anew for a new answer.
+   */
+  wordsNow(): unknown {
+    return this.translate.texts()
+  }
+
+  readonly englishOnly = englishOnly
+
   // The text alternatives of the icons in the language and expansion choices: the same names the
   // open list prints beside each icon.
   currentLanguageDisplay() {
@@ -559,14 +598,6 @@ export class SearchComponent implements OnInit {
 
   currentAssetPackDisplay() {
     return this.assetPacks.find(a => a.value === this.assetPack).display
-  }
-
-  // A pack's name in the site's language, for the closed field and for the list. A method and not
-  // `| translate` in the template: that pipe is pure, so it does not run again when the language
-  // file arrives or the language is changed, and the select can be on screen through both (a page
-  // opened at `?find=images` draws it before the file is there).
-  assetPackName(display: string): string {
-    return this.translate.transform(display)
   }
 
   expansionChange(selectedExpansions: string[]) {

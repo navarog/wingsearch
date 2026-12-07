@@ -1,7 +1,6 @@
 import { DOCUMENT } from '@angular/common'
 import { Component, EventEmitter, Input, Output, inject } from '@angular/core'
 import { enterPressesOnce } from '../../held-enter'
-import { TranslatePipe } from '../../translate.pipe'
 
 /**
  * The bar that stays at the top of a card's page: the card's name once the page's own heading has
@@ -14,11 +13,18 @@ import { TranslatePipe } from '../../translate.pipe'
   styleUrls: ['./card-page-bar.component.scss']
 })
 export class CardPageBarComponent {
-  private translate = inject(TranslatePipe)
   private document = inject(DOCUMENT)
 
   @Input()
   name: string
+
+  /**
+   * Whether the name is English inside another language: the cards have no name for it there. The
+   * name is set in capitals, and a browser makes capitals by the rules of the language the text is
+   * said to be in.
+   */
+  @Input()
+  english = false
 
   /** Whether the name is shown. It keeps its place either way, so showing it moves nothing. */
   @Input()
@@ -38,11 +44,5 @@ export class CardPageBarComponent {
    */
   onKey(key: KeyboardEvent) {
     enterPressesOnce(key, this.document.defaultView)
-  }
-
-  // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again
-  // when the language file arrives, and on a card's own address the page is drawn before it has.
-  words(text: string): string {
-    return this.translate.transform(text)
   }
 }

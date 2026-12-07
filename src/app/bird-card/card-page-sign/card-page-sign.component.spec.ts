@@ -2,6 +2,7 @@ import { TestBed, ComponentFixture } from '@angular/core/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { CardPageSignComponent, COUNTING, LOADING, SAYS_SO_AFTER } from './card-page-sign.component'
 import { TranslatePipe } from '../../translate.pipe'
+import { WORDS } from '../../words.directive'
 
 // What the empty sheet of a card's page says while the page waits: the card's name and one line,
 // seen only once the wait is half a second long, and told to a screen reader once, at that moment.
@@ -11,7 +12,7 @@ describe('CardPageSignComponent', () => {
   let fixture: ComponentFixture<CardPageSignComponent>
   let store: MockStore
 
-  const app = (translatedContent = {}) => ({ app: { translatedContent, language: 'en' } })
+  const app = (translatedContent = {}, language = 'en') => ({ app: { translatedContent, language } })
   const sign = (name = 'Bronzed Cowbird'): HTMLElement => {
     fixture = TestBed.createComponent(CardPageSignComponent)
     fixture.componentRef.setInput('name', name)
@@ -37,7 +38,7 @@ describe('CardPageSignComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [CardPageSignComponent],
+      declarations: [CardPageSignComponent, ...WORDS],
       providers: [provideMockStore({ initialState: app() }), TranslatePipe],
     })
     store = TestBed.inject(MockStore)
@@ -174,6 +175,67 @@ describe('CardPageSignComponent', () => {
       begins(el)
 
       expect(status(el).textContent).toBe('Wird geladen…')
+    })
+  })
+
+  // English shown inside another language says so, as everywhere on the site: the line until the
+  // language has its row, the name where the page says the card has none in the language, and what
+  // a screen reader was told, which keeps the words it was given.
+  describe('in another language', () => {
+    const mark = (el: Element) => [el.getAttribute('lang'), el.getAttribute('dir')]
+    const line = (el: HTMLElement) => seen(el).querySelector('.sign-line')
+    const name = (el: HTMLElement) => seen(el).querySelector('.sign-name')
+
+    it('marks the line as English until the language has it, and the name where the page says it is the English one', () => {
+      store.setState(app({}, 'de'))
+      const el = sign()
+      expect(mark(line(el))).toEqual(['en', 'ltr'])
+      expect(mark(name(el))).toEqual([null, null])
+
+      fixture.componentRef.setInput('english', true)
+      fixture.detectChanges()
+      expect(mark(name(el))).toEqual(['en', 'ltr'])
+
+      store.setState(app({ [LOADING]: { Translated: 'Wird geladen…' } }, 'de'))
+      fixture.detectChanges()
+      expect(line(el).textContent).toBe('Wird geladen…')
+      expect(mark(line(el))).toEqual([null, null])
+    })
+
+    it('marks what a screen reader is told as English when it was told the English line, and not before it has words', () => {
+      store.setState(app({}, 'de'))
+      const el = sign()
+      expect(mark(status(el))).toEqual([null, null])
+
+      begins(el)
+      expect(status(el).textContent).toBe('Loading…')
+      expect(mark(status(el))).toEqual(['en', 'ltr'])
+    })
+
+    it('marks the English line that was told before the language arrived, once it has', () => {
+      const el = sign()
+      begins(el)
+      expect(mark(status(el))).toEqual([null, null])
+
+      store.setState(app({ [LOADING]: { Translated: 'Wird geladen…' } }, 'de'))
+      fixture.detectChanges()
+      expect(status(el).textContent).toBe('Loading…')
+      expect(mark(status(el))).toEqual(['en', 'ltr'])
+      expect(mark(line(el))).toEqual([null, null])
+    })
+
+    it('marks nothing on the English site, and not a line that was told in the language', () => {
+      const english = sign()
+      fixture.componentRef.setInput('english', true)
+      begins(english)
+      expect([line(english), name(english), status(english)].map(mark)).toEqual([[null, null], [null, null], [null, null]])
+      english.remove()
+
+      store.setState(app({ [LOADING]: { Translated: 'Wird geladen…' } }, 'de'))
+      const german = sign()
+      begins(german)
+      expect(status(german).textContent).toBe('Wird geladen…')
+      expect(mark(status(german))).toEqual([null, null])
     })
   })
 })

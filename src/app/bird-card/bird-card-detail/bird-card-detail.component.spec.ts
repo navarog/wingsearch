@@ -14,6 +14,7 @@ import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
 import { TranslatePipe } from '../../translate.pipe'
 import { WayBackService } from '../../way-back.service'
+import { WORDS } from '../../words.directive'
 import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
 import { PART_SHEET_LOADER } from '../../bird-side/bird-side.service'
 import { fakeCommunityArt } from '../../fan-art/community-art.fake'
@@ -72,6 +73,7 @@ describe('BirdCardDetailComponent', () => {
     TestBed.configureTestingModule({
       declarations: [
         BirdCardDetailComponent, FanArtComponent, PackBeakComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe, ...drawn,
+        ...WORDS,
       ],
       providers: [
         provideMockStore({ initialState: { app: {
@@ -81,7 +83,7 @@ describe('BirdCardDetailComponent', () => {
         provideHttpClientTesting(),
         { provide: MAT_DIALOG_DATA, useValue: data },
         { provide: WayBackService, useValue: { leave: left } },
-        // The page reads its words through the pipe's `transform()`.
+        // The lookup the page's words go through.
         TranslatePipe,
         ...(players ? [{ provide: CommunityArtService, useValue: fakeCommunityArt(players) }] : []),
         ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
@@ -432,6 +434,16 @@ describe('BirdCardDetailComponent', () => {
       fixture.componentInstance.showCard(byName('Common Moorhen'))
       fixture.detectChanges()
       expect(el.querySelector('app-bird-card')).toBe(second)
+    })
+
+    it('tells the bar whether the name is English, because the bar sets it in capitals', () => {
+      const bar = (el: HTMLElement) => el.querySelector('app-card-page-bar') as unknown as { english: boolean }
+      const el = open({ ...byName('Acorn Woodpecker'), translated: ['Common name'] })
+      expect(bar(el).english).toBe(false)
+
+      fixture.componentInstance.showCard(byName('Common Moorhen'))
+      fixture.detectChanges()
+      expect(bar(el).english).toBe(true)
     })
 
     it('takes its words from the Other sheet when it arrives after the page was drawn', () => {
@@ -840,6 +852,20 @@ describe('BirdCardDetailComponent', () => {
         pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
         expect(await whole(el)).toBe(true)
         expect(sign(el)).toBeNull()
+      })
+
+      // The sign draws the name too, so it is told what the bar is told: whether the name is the
+      // English one, on a card the language's file has no name for.
+      it('is told whether the name is English, as the bar is', () => {
+        const told = (el: HTMLElement) => (sign(el) as unknown as { english: boolean }).english
+        const el = open({ ...byName('Acorn Woodpecker'), translated: ['Common name'] })
+        expect(held(el)).toBe(true)
+        expect(told(el)).toBe(false)
+
+        fixture.componentInstance.showCard(byName('Common Moorhen'))
+        fixture.detectChanges()
+        expect(held(el)).toBe(true)
+        expect(told(el)).toBe(true)
       })
 
       // The sign is placed in the page's own box, so that box is a positioned one while the sign is

@@ -2200,10 +2200,14 @@ const platesDir = join(root, 'src/app/plates')
 const read = path => readFileSync(join(root, path), 'utf8')
 // Where the pack's strings are shown: its own components, the plate on a card's page, and the
 // "Bird display" select with the dialog that opens when a pack is chosen there.
-const platesSources = [
+// The first three are the plates' own; the dialog is every pack's.
+const platesOwn = [
     ...readdirSync(platesDir).filter(name => !name.endsWith('.spec.ts')).map(name => read(`src/app/plates/${name}`)),
     read('src/app/page-plate/page-plate.component.html'),
     read('src/app/page-plate/page-plate.component.ts'),
+]
+const platesSources = [
+    ...platesOwn,
     read('src/app/search/asset-pack-dialog/asset-pack-dialog.component.html'),
     read('src/app/search/asset-pack-dialog/asset-pack-dialog.component.ts'),
 ]
@@ -2215,22 +2219,27 @@ const appSource = [
     .replace(/'\s*\+\s*'/g, '')   // a long string split over two lines in TypeScript
     .replace(/\\'/g, "'")          // an apostrophe in a string, which TypeScript writes with a backslash before it
 
-test('every plates string is used by the app, and every string the plates templates translate is listed', () => {
-    assert.deepEqual(strings.filter(string => !appSource.includes(`'${string}'`)), [], 'listed but not used')
-    // A template translates a string with the pipe, or, where the words have to follow a language
-    // file that arrives after they are drawn, through the component's `words()`.
-    const translated = platesSources.flatMap(source =>
-        [...source.matchAll(/'([^'\n]+)'\s*\|\s*translate|\bwords\('([^'\n]+)'\)/g)].map(m => m[1] ?? m[2]))
+test('every plates string is used by the app, and every string the plates\' own files say is listed', () => {
+    const said = string => appSource.includes(`'${string}'`) || appSource.includes(`"${string}"`)
+    assert.deepEqual(strings.filter(string => !said(string)), [], 'listed but not used')
+    // A template says a text with `appWords="…"` (src/app/words.directive.ts), which follows a
+    // language file that arrives after the text is drawn; code marks one it keeps with
+    // `phrase('…')` or hands it to the lookup itself. test/interface-words.test.mjs holds every
+    // template of the site to that; this holds the plates' own files to the list.
+    const handed = source => [...source.matchAll(
+        /\sapp(?:Words|Label|Alt|Tip|Sentence)="([^"\n]+)"|\b(?:phrase|words|transform|inEnglish)\('([^'\n]+)'\)/g)].map(m => m[1] ?? m[2])
+    const translated = platesOwn.flatMap(handed)
     assert.ok(translated.length > 0)
     // The credit under the plate of a card's page is on screen when a card's own address is opened,
-    // before the language file is there, so all its words go through `words()`. If those calls
-    // were not read here, or the template went back to the pipe, this fails.
+    // before the language file is there. If its words were not read here, or the template went
+    // back to the pipe, which does not run again when the file arrives, this fails.
     const credit = read('src/app/page-plate/page-plate.component.html')
-    const creditWords = [...credit.matchAll(/\bwords\('([^'\n]+)'\)/g)].map(m => m[1])
+    const creditWords = [credit, read('src/app/page-plate/page-plate.component.ts')].flatMap(handed)
     for (const word of ['Scan', 'Source', 'Also on the plate', 'Plate credits'])
         assert.ok(creditWords.includes(word) && translated.includes(word), `the credit of a card's plate: "${word}" was not read`)
     assert.doesNotMatch(credit, /\|\s*translate\b/, 'the credit of a card\'s plate uses the pure pipe')
-    assert.deepEqual(translated.filter(string => !strings.includes(string)), [], 'used but not listed')
+    // "Close" is the word of every dialog's button, a row the sheets have without the plates.
+    assert.deepEqual(translated.filter(string => !strings.includes(string) && string !== 'Close'), [], 'used but not listed')
 })
 
 test('every language file knows every plates string', () => {

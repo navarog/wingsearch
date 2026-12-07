@@ -1,5 +1,5 @@
 import { Component, Input, inject } from '@angular/core'
-import { BirdCard } from '../../store/app.interfaces'
+import { BirdCard, englishOnly } from '../../store/app.interfaces'
 import {
   continentsOf, foodCostIcons, habitatIcons, nestIcon, POWER_TITLES, powerIcons, wingspanText
 } from '../../store/card-words'
@@ -22,9 +22,8 @@ export class CardTilesComponent {
   @Input()
   card: BirdCard
 
-  // For the words a beak that faces neither way is read out with, and the words that open the power.
-  // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again
-  // when the language file arrives, and on a card's own address the page is drawn before it has.
+  // For the words that open the power. Through the lookup's `transform()`, which follows a language
+  // file that arrives after the page is drawn, as it does on a card's own address.
   words(text: string): string {
     return this.translate.transform(text)
   }
@@ -62,6 +61,14 @@ export class CardTilesComponent {
   get powerTitle(): string {
     return this.words(POWER_TITLES[this.card.Color])
   }
+
+  /** Whether those words are English inside another language: the language has no row for them. */
+  get powerTitleEnglish(): boolean {
+    return this.translate.inEnglish(POWER_TITLES[this.card.Color])
+  }
+
+  /** Whether a text of the card is the English one, because the language's file has none for this card. */
+  readonly englishOnly = englishOnly
 
   get powerIcons(): string {
     return powerIcons(this.card)

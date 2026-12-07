@@ -7,8 +7,9 @@
   } @else {
     <div class="daily-wait" role="status">
       @if (dailyFailed()) {
-        {{ t(dailyWords.failed) }}
-        <button type="button" (click)="loadDaily()">{{ t(dailyWords.retry) }}</button>
+        <!-- The space after the sentence is written here: between two elements a line break is no space. -->
+        <span [appWords]="dailyWords.failed" after=" "></span>
+        <button type="button" (click)="loadDaily()" [appWords]="dailyWords.retry"></button>
       }
     </div>
   }
@@ -41,24 +42,42 @@
 <footer>
   <div class="text-wrapper">
     <div class="text">
-      Created with 🖤 by
-      <a appAnalyticsEvent="Github profile" href="https://github.com/navarog" target="_blank" rel="noopener noreferrer">Navarog</a><br>
-      Using <a appAnalyticsEvent="BGG data" href="https://boardgamegeek.com/filepage/193164/wingspan-bird-card-spreadsheet" target="_blank"
-    rel="noopener noreferrer">data</a> made by TawnyFrogmouth<br><br>
-    Uses the following fonts:
-    <br><a appAnalyticsEvent="Cardenio Modern page" href="http://nilscordes.com/?page_id=564&lang=en" target="_blank" rel="noopener noreferrer">Cardenio Modern</a> by Nils Cordes,
-    <br><a appAnalyticsEvent="Jost page" href="https://indestructibletype.com/Jost.html" target="_blank" rel="noopener noreferrer">Jost*</a> by Owen Earl,
-    <br><a appAnalyticsEvent="Open Sans page" href="https://github.com/googlefonts/opensans" target="_blank" rel="noopener noreferrer">Open Sans</a> by Steve Matteson,
-    <br><a appAnalyticsEvent="Pangolin page" href="https://github.com/googlefonts/pangolin" target="_blank" rel="noopener noreferrer">Pangolin</a> by Kevin Burke,
-    <br><a appAnalyticsEvent="Amatic SC page" href="https://github.com/googlefonts/AmaticSC" target="_blank" rel="noopener noreferrer">Amatic SC</a> by Vernon Adams, Ben Nathan and Thomas Jockin,
-    <br>and <a appAnalyticsEvent="Yellowtail page" href="https://github.com/google/fonts/tree/main/apache/yellowtail" target="_blank" rel="noopener noreferrer">Yellowtail</a> by Astigmatic
+      <!-- Each sentence is a text of the translators' sheet, with the names and the links as its
+      parts, so that another language can put them where its own grammar wants them. -->
+      <span appSentence="Created with 🖤 by {name}">
+        <ng-template appPart="name"><a appAnalyticsEvent="Github profile" href="https://github.com/navarog" target="_blank" rel="noopener noreferrer">Navarog</a></ng-template>
+      </span><br>
+      <span appSentence="Using {link|data} made by {name}" [fill]="{ name: 'TawnyFrogmouth' }">
+        <ng-template appPart="link" let-words><a appAnalyticsEvent="BGG data" href="https://boardgamegeek.com/filepage/193164/wingspan-bird-card-spreadsheet" target="_blank"
+    rel="noopener noreferrer">{{words}}</a></ng-template>
+      </span><br><br>
+    <span appWords="Uses the following fonts:"></span>
+    <br><span appSentence="{font} by {name}," [fill]="{ name: 'Nils Cordes' }">
+      <ng-template appPart="font"><a appAnalyticsEvent="Cardenio Modern page" href="http://nilscordes.com/?page_id=564&lang=en" target="_blank" rel="noopener noreferrer">Cardenio Modern</a></ng-template>
+    </span>
+    <br><span appSentence="{font} by {name}," [fill]="{ name: 'Owen Earl' }">
+      <ng-template appPart="font"><a appAnalyticsEvent="Jost page" href="https://indestructibletype.com/Jost.html" target="_blank" rel="noopener noreferrer">Jost*</a></ng-template>
+    </span>
+    <br><span appSentence="{font} by {name}," [fill]="{ name: 'Steve Matteson' }">
+      <ng-template appPart="font"><a appAnalyticsEvent="Open Sans page" href="https://github.com/googlefonts/opensans" target="_blank" rel="noopener noreferrer">Open Sans</a></ng-template>
+    </span>
+    <br><span appSentence="{font} by {name}," [fill]="{ name: 'Kevin Burke' }">
+      <ng-template appPart="font"><a appAnalyticsEvent="Pangolin page" href="https://github.com/googlefonts/pangolin" target="_blank" rel="noopener noreferrer">Pangolin</a></ng-template>
+    </span>
+    <br><span appSentence="{font} by {first}, {second} and {third},"
+      [fill]="{ first: 'Vernon Adams', second: 'Ben Nathan', third: 'Thomas Jockin' }">
+      <ng-template appPart="font"><a appAnalyticsEvent="Amatic SC page" href="https://github.com/googlefonts/AmaticSC" target="_blank" rel="noopener noreferrer">Amatic SC</a></ng-template>
+    </span>
+    <br><span appSentence="and {font} by {name}" [fill]="{ name: 'Astigmatic' }">
+      <ng-template appPart="font"><a appAnalyticsEvent="Yellowtail page" href="https://github.com/google/fonts/tree/main/apache/yellowtail" target="_blank" rel="noopener noreferrer">Yellowtail</a></ng-template>
+    </span>
     <br><br>
-    This is not an official Stonemaier Games app and has no official connection to Wingspan
+    <span appWords="This is not an official Stonemaier Games app and has no official connection to Wingspan"></span>
     <br><br>
     @if (counted(); as line) {
-      <span class="counted">{{ line }}</span><br>
+      <span class="counted" [appEnglish]="countedInEnglish()">{{ line }}</span><br>
     }
-    <button type="button" class="cookie-settings" (click)="openConsent()">{{ t('Cookie settings') }}</button>
+    <button type="button" class="cookie-settings" (click)="openConsent()" appWords="Cookie settings"></button>
   </div>
 </div>
 <div class="image-wrapper">
@@ -67,7 +86,7 @@
   master shipped here before, 137 kB for a decorative footer illustration nobody sees until
   they scroll. Hence `loading="lazy"` too, and the intrinsic size to reserve the box. -->
   <picture>
-    <img src="assets/tit-400.webp" alt="Great Tit" aria-hidden="true"
+    <img src="assets/tit-400.webp" appAlt="Great Tit" aria-hidden="true"
       srcset="assets/tit-400.webp 400w, assets/tit-800.webp 800w" sizes="400px"
       width="400" height="291" loading="lazy" decoding="async">
   </picture>

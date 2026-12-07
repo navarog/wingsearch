@@ -3,6 +3,7 @@ import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { CardPageBarComponent } from './card-page-bar.component'
 import { TranslatePipe } from '../../translate.pipe'
+import { WORDS } from '../../words.directive'
 
 // The bar of a card's page: the card's name, and one control, the cross. The cross closes nothing
 // itself: the bar tells the page that it was pressed, and the page leaves the card
@@ -12,7 +13,7 @@ describe('CardPageBarComponent', () => {
   let store: MockStore
   let left: MouseEvent[]
 
-  const app = (translatedContent = {}) => ({ app: { translatedContent, language: 'en' } })
+  const app = (translatedContent = {}, language = 'en') => ({ app: { translatedContent, language } })
   const bar = (named = false): HTMLElement => {
     fixture = TestBed.createComponent(CardPageBarComponent)
     fixture.componentRef.setInput('name', 'Bronzed Cowbird')
@@ -26,7 +27,7 @@ describe('CardPageBarComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [CardPageBarComponent],
+      declarations: [CardPageBarComponent, ...WORDS],
       providers: [provideMockStore({ initialState: app() }), TranslatePipe],
       // Material's button is left undrawn: the cross is the page's own text.
       schemas: [NO_ERRORS_SCHEMA],
@@ -168,14 +169,50 @@ describe('CardPageBarComponent', () => {
     expect(bar(true).querySelector('.bar-name').classList.contains('shown')).toBe(true)
   })
 
-  // "Close" is a row of the Other sheet. The pipe is pure, so the name is read through the
-  // component, which follows the language file when it arrives after the bar is drawn.
+  // "Close" is a row of the Other sheet, said through the lookup (`appLabel`), which writes the name
+  // again when the language file arrives after the bar is drawn.
   it('takes the cross\'s name from the Other sheet, also when the language arrives after the bar is drawn', () => {
     const el = bar()
     expect(cross(el).getAttribute('aria-label')).toBe('Close')
 
-    store.setState(app({ Close: { Translated: 'Schließen' } }))
+    store.setState(app({ Close: { Translated: 'Schließen' } }, 'de'))
     fixture.detectChanges()
     expect(cross(el).getAttribute('aria-label')).toBe('Schließen')
+  })
+
+  // Until a language has the row the name is English, and the cross says so: a screen reader then
+  // reads it as English. The English site marks nothing.
+  it('says that the cross\'s name is English where the language has no word for it, and not otherwise', () => {
+    const el = bar()
+    const mark = () => [cross(el).getAttribute('lang'), cross(el).getAttribute('dir')]
+    expect(mark()).toEqual([null, null])
+
+    store.setState(app({}, 'de'))
+    fixture.detectChanges()
+    expect(cross(el).getAttribute('aria-label')).toBe('Close')
+    expect(mark()).toEqual(['en', 'ltr'])
+
+    store.setState(app({ Close: { Translated: 'Schließen' } }, 'de'))
+    fixture.detectChanges()
+    expect(mark()).toEqual([null, null])
+  })
+
+  // The name is set in capitals, and a browser makes capitals by the rules of the language a text
+  // is said to be in: a card that has no name in the site's language is told to the bar as English.
+  it('marks the card\'s name as English where the page says it is, on a site in another language', () => {
+    const el = bar()
+    const name = el.querySelector('.bar-name')
+    const mark = () => [name.getAttribute('lang'), name.getAttribute('dir')]
+    store.setState(app({}, 'tr'))
+    fixture.detectChanges()
+    expect(mark()).toEqual([null, null])
+
+    fixture.componentRef.setInput('english', true)
+    fixture.detectChanges()
+    expect(mark()).toEqual(['en', 'ltr'])
+
+    store.setState(app())
+    fixture.detectChanges()
+    expect(mark()).toEqual([null, null])
   })
 })

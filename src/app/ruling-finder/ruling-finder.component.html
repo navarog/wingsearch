@@ -1,22 +1,22 @@
 <div class="finder-header">
-  <h2 [id]="titleId">Rules questions</h2>
-  <button mat-icon-button type="button" class="finder-close" aria-label="Close" (click)="close()">
+  <h2 [id]="titleId" appWords="Rules questions"></h2>
+  <button mat-icon-button type="button" class="finder-close" appLabel="Close" (click)="close()">
     <mat-icon>close</mat-icon>
   </button>
 </div>
 
 <mat-form-field appAnalyticsEvent="Rules question" appearance="fill" class="finder-field">
-  <mat-label>Ask a rules question</mat-label>
+  <mat-label appWords="Ask a rules question"></mat-label>
   <!-- The address follows the typing a moment late. Leaving the box brings it up to date at once, so
   that a link followed straight after the last letter leaves the whole question behind it. -->
   <input #box matInput type="text" autocomplete="off" enterkeyhint="search" maxlength="500" [value]="question()"
     (input)="onInput(box.value)" (keydown.enter)="rest()" (blur)="rest()">
   @if (question()) {
-    <button mat-icon-button matSuffix type="button" aria-label="Clear" (click)="onInput(''); box.focus()">
+    <button mat-icon-button matSuffix type="button" appLabel="Clear" (click)="onInput(''); box.focus()">
       <mat-icon>close</mat-icon>
     </button>
   }
-  <mat-hint>In plain words, in English. Name the card if it is about one.</mat-hint>
+  <mat-hint appWords="In plain words, in English. Name the card if it is about one."></mat-hint>
 </mat-form-field>
 
 <!-- A phone can leave the cursor in the box when a link is tapped, so a touch on the results counts
@@ -33,28 +33,32 @@ as leaving it too. -->
   empty, so that nothing under it moves when the typing rests. A press on a result is such a rest,
   and a result that moved under the press was no longer under it when the press ended. Every line
   the page can say lies in the place with it, out of sight and kept from a screen reader, and the
-  place is as tall as the tallest of them. -->
+  place is as tall as the tallest of them. Each is said through the lookup, as the line itself is,
+  so that the place is as tall as the tallest line of the language in use. -->
   <div class="finder-line" [class.held]="!!result()">
     <p class="finder-status" [class.close]="verdict()?.close" [class.none]="verdict() && !verdict().close"
       [class.waiting]="waiting()">
-      <strong role="status">{{ outcome() }}</strong>
-      {{ caveat() }}
+      <strong role="status" [appWords]="outcome().words" [fill]="outcome().fill"></strong>
+      <span [appWords]="caveat().words" [fill]="caveat().fill" before=" "></span>
     </p>
     @for (line of EVERY_LINE; track $index) {
-      <p class="finder-room" aria-hidden="true"><strong>{{ line.outcome }}</strong> {{ line.caveat }}</p>
+      <p class="finder-room" aria-hidden="true"><strong [appWords]="line.said.outcome.words" [fill]="line.said.outcome.fill"></strong><span
+        [appWords]="line.said.caveat.words" [fill]="line.said.caveat.fill" before=" "></span></p>
     }
   </div>
 
   @if (result(); as page) {
     @for (group of groups(); track group.card?.id) {
       <!-- A card the question names, when none of the rulings above is on its page: what its page
-      holds, as its dialog lists it. Not found by the question's words, and not called close. -->
+      holds, as its dialog lists it. Not found by the question's words, and not called close. The
+      line is one sentence with the card's link in it, so that a translation can put the name
+      where its grammar wants it. -->
       @if (group.card; as card) {
-        <p class="card-page">
-          Your question names
-          <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
-            routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize"></a>.
-          {{ group.line }}
+        <p class="card-page" [appSentence]="group.line.words" [fill]="group.line.fill">
+          <ng-template appPart="card">
+            <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
+              routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize" [appEnglish]="nameInEnglish(card)"></a>
+          </ng-template>
         </p>
       }
       @if (group.entries.length) {
@@ -67,11 +71,11 @@ as leaving it too. -->
                 heading, which some are written in icons. -->
                 <h3>
                   @if (entry.general) {
-                    <span [innerHTML]="entry.name | iconize"></span>
+                    <span appEnglish [innerHTML]="entry.name | iconize"></span>
                   } @else {
                     @for (card of entry.cards; track card.id) {
                       <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
-                        routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize"></a>
+                        routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize" [appEnglish]="nameInEnglish(card)"></a>
                     }
                   }
                 </h3>
@@ -80,30 +84,29 @@ as leaving it too. -->
                 @if (entry.source.startsWith('http')) {
                   <a class="source" appAnalyticsEvent="Ruling source" [eventLabel]="entry.id"
                     [href]="entry.source" target="_blank" rel="noopener noreferrer"
-                    [attr.aria-label]="entry.source | rulingSource">
+                    appLabel="Ruling source: {source}" [fill]="{ source: entry.source | rulingSource }">
                     <mat-icon svgIcon="externalLink"></mat-icon>
                   </a>
                 } @else {
-                  <span class="source" tabindex="0" role="img" [matTooltip]="entry.source"
-                    [attr.aria-label]="entry.source | rulingSource">
+                  <span class="source" tabindex="0" role="img" [matTooltip]="entry.source" matTooltipClass="words-in-english"
+                    appLabel="Ruling source: {source}" [fill]="{ source: entry.source | rulingSource }">
                     <mat-icon svgIcon="externalLink"></mat-icon>
                   </span>
                 }
                 <!-- What the text is. Its link is the same source, and is counted as the icon's is. -->
                 <app-ruling-note class="in-row" [ruling]="entry" [counted]="true"></app-ruling-note>
               </div>
-              <div class="ruling-text" [innerHTML]="entry.text | iconize | safe" appLinkWatcher></div>
+              <div class="ruling-text" appEnglish [innerHTML]="entry.text | iconize | safe" appLinkWatcher></div>
               @if (entry.general && entry.cards.length) {
                 <div class="ruling-cards">
-                  <span class="label">Applies to:</span>
+                  <span class="label" appWords="Applies to" after=":"></span>
                   @for (card of shownCards(entry); track card.id) {
                     <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
-                      routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize"></a>
+                      routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize" [appEnglish]="nameInEnglish(card)"></a>
                   }
                   @if (entry.cards.length > CARD_LIMIT) {
-                    <button type="button" class="more" (click)="toggleCards(entry)">
-                      {{ hiddenCount(entry) ? '+' + hiddenCount(entry) + ' more cards' : 'Show fewer cards' }}
-                    </button>
+                    <button type="button" class="more" (click)="toggleCards(entry)"
+                      [appWords]="hiddenCount(entry) ? moreCards : fewerCards" [fill]="{ count: hiddenCount(entry) }"></button>
                   }
                 </div>
               }
@@ -116,13 +119,12 @@ as leaving it too. -->
     <div class="finder-intro">
       <!-- "In this site's summary": a ruling's text is the site's summary of an answer, as the note
       beside each ruling says, and this sentence used to read as if the answers themselves were shown. -->
-      <p>Type a question about the rules of Wingspan. This page looks through the {{ total }} rulings
-        collected on this site and shows the closest ones, each in this site's summary, with its cards
-        and its source. It does not write an answer of its own.</p>
-      <p class="examples-label">For example:</p>
+      <p [appWords]="intro" [fill]="{ total: total }"></p>
+      <p class="examples-label" appWords="For example:"></p>
+      <!-- The examples are questions to the rulings, which are English: they are asked as written. -->
       <ul class="examples">
         @for (example of examples; track example) {
-          <li><button type="button" (click)="ask(example, box)">{{ example }}</button></li>
+          <li><button type="button" appEnglish (click)="ask(example, box)">{{ example }}</button></li>
         }
       </ul>
     </div>

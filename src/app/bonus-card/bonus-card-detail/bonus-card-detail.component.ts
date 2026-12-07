@@ -4,9 +4,10 @@ import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { select, Store } from '@ngrx/store'
 import { Observable } from 'rxjs'
 import { first, flatMap, tap } from 'rxjs/operators'
-import { AppState, BirdCard, BonusCard } from '../../store/app.interfaces'
+import { AppState, BirdCard, BonusCard, englishOnly } from '../../store/app.interfaces'
 import { compatibleBirdIdsFor, RelatedBonusCard, relatedBonusCards } from '../../store/carousel-bonuses'
 import { enterPressesOnce } from '../../held-enter'
+import { Fill, TranslatePipe } from '../../translate.pipe'
 import { WayBackService } from '../../way-back.service'
 
 @Component({
@@ -25,6 +26,10 @@ export class BonusCardDetailComponent implements OnInit {
   private changeDetector = inject(ChangeDetectorRef)
   private wayBack = inject(WayBackService)
   private document = inject(DOCUMENT)
+  private translate = inject(TranslatePipe)
+
+  /** Whether a text of a card is the English one, because the language's file has none for it. */
+  readonly englishOnly = englishOnly
 
   @ViewChild('cardWrapper', { read: ElementRef })
   cardWrapper: ElementRef
@@ -81,6 +86,16 @@ export class BonusCardDetailComponent implements OnInit {
     this.cardWrapper?.nativeElement.scroll(0, 0)
     this.carousel?.nativeElement.scroll(0, 0)
     this.content?.nativeElement.scroll(0, 0)
+  }
+
+  /** A text of the interface in the site's language, where the template needs it as a string. */
+  words(text: string, fill?: Fill): string {
+    return this.translate.transform(text, fill)
+  }
+
+  /** Whether such a text is shown in English inside another language. */
+  english(text: string): boolean {
+    return this.translate.inEnglish(text)
   }
 
   // The card and carousel sizes are pure CSS now; only the layout switch is left, and it has to

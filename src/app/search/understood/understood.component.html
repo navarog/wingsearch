@@ -1,5 +1,8 @@
 <!-- Always in the page, so that a screen reader announces the filters when they appear. -->
-<p class="visually-hidden" role="status">
+<!-- What is English inside another language says so, with the two attributes the site's `appEnglish`
+     writes: this row is also drawn where that directive is not at hand. A chip's name for a screen
+     reader is on a button that has content of its own and cannot say it. -->
+<p class="visually-hidden" role="status" [attr.lang]="lang(statusEnglish)" [attr.dir]="dir(statusEnglish)">
   @if (read?.chips.length) {
     {{ t('Filter understood') }}:
     @for (chip of read.chips; track chip.words; let last = $last) {
@@ -15,15 +18,18 @@
       <button type="button" class="understood-chip" [attr.aria-label]="nameOf(chip)"
         (pointerdown)="onPointerDown($event)" (pointercancel)="forgetPress()"
         (click)="onClick(chip.words, index)" (keydown)="onKeyDown($event, chip.words, index)">
-        <span class="understood-label">{{ labelOf(chip) }}</span>
+        <span class="understood-label" [attr.lang]="lang(labelEnglish(chip))" [attr.dir]="dir(labelEnglish(chip))">{{ labelOf(chip) }}</span>
         <mat-icon aria-hidden="true">close</mat-icon>
       </button>
     }
     @if (read.text) {
-      <span class="understood-note">{{ t(read.either ? 'Searched for any of' : 'Searched for') }} “{{ read.text }}”</span>
+      <span class="understood-note" [attr.lang]="lang(english(read.either ? 'Searched for any of' : 'Searched for'))"
+        [attr.dir]="dir(english(read.either ? 'Searched for any of' : 'Searched for'))"
+        >{{ t(read.either ? 'Searched for any of' : 'Searched for') }} “{{ read.text }}”</span>
     }
     @if (read.unused) {
-      <span class="understood-note">{{ t('Not used') }}: “{{ read.unused }}”</span>
+      <span class="understood-note" [attr.lang]="lang(english('Not used'))" [attr.dir]="dir(english('Not used'))"
+        >{{ t('Not used') }}: “{{ read.unused }}”</span>
     }
   </div>
 }

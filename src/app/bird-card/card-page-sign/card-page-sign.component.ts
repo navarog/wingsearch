@@ -71,13 +71,30 @@ export class CardPageSignComponent implements OnDestroy {
   @Input()
   name: string
 
+  /** Whether the name is English inside another language: the cards have no name for it there. */
+  @Input()
+  english = false
+
   /** What the status line says: nothing until the sign begins to show, and the line from then on. */
   readonly told = signal('')
 
-  // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again
+  // Through the lookup's `transform()` and not `| translate`: the pipe is pure, so it would not run again
   // when the language file arrives, and on a card's own address the sign can be up before it has.
   get loading(): string {
     return this.translate.transform(LOADING)
+  }
+
+  /** Whether the line is English inside another language, which its element then says. */
+  get loadingInEnglish(): boolean {
+    return this.translate.inEnglish(LOADING)
+  }
+
+  /**
+   * Whether what the status line was given is the English line. It is given its words once, so it
+   * can hold the English ones on a site whose language arrived after them, and says so then.
+   */
+  toldInEnglish(): boolean {
+    return this.told() === LOADING
   }
 
   // The sign has begun to show. Said once: the words are not set again when they change with the

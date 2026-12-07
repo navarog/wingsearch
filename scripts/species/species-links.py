@@ -97,10 +97,10 @@ The committed wikidata.json is all the build needs; without --fetch-wikidata
 the script reads it and makes no request.'''
 
 # Wikipedia editions, by wiki code: English plus one per language the site offers.
-# The app maps its own language codes onto these (dk -> da, jp -> ja).
 WIKIS = ['en', 'da', 'de', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
-# The site's language codes (search.component.ts) -> Wikipedia's.
-APP_LANGUAGES = {'en': 'en', 'de': 'de', 'dk': 'da', 'es': 'es', 'fr': 'fr', 'jp': 'ja', 'lt': 'lt',
+# The site's language codes (i18n/languages.json) -> Wikipedia's. They are the same codes now;
+# until the site took `da` and `ja` it called Danish `dk` and Japanese `jp`.
+APP_LANGUAGES = {'en': 'en', 'de': 'de', 'da': 'da', 'es': 'es', 'fr': 'fr', 'ja': 'ja', 'lt': 'lt',
                  'nl': 'nl', 'pl': 'pl', 'pt': 'pt', 'tr': 'tr', 'uk': 'uk'}
 
 

@@ -14,9 +14,10 @@ import { AnalyticsService } from '../analytics.service'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { cardPageDialog, holdWidthBehind, releaseWidthBehind, wishesToLeave } from '../bird-card/card-page-dialog'
 import { CountService } from '../count.service'
-import { AppState, BirdCard } from '../store/app.interfaces'
+import { AppState, BirdCard, englishOnly } from '../store/app.interfaces'
 import { birdCards as englishBirds } from '../store/card-data'
 import { NOWHERE_AFTER, ownWish } from '../way-back.service'
+import { WordsModule } from '../words.directive'
 import { CLUES, GUESS_LIMIT, allMatch, valuesOf } from './daily-clues'
 import { HINT_AFTER, answerOf, gameOf, guessable, wasSent, withGiveUp, withGuess, withHint, withSent } from './daily-game'
 import { DailyHelpComponent } from './daily-help.component'
@@ -32,7 +33,7 @@ import { shareText } from './daily-share'
 import { DailyStatsComponent } from './daily-stats.component'
 import { ownTiles, rowSpoken, tilesOf } from './daily-tiles'
 import { useWords } from './daily-translate'
-import { WORDS } from './daily-words'
+import { WORDS, endWords } from './daily-words'
 
 /** How many birds the guess box lists for what is typed. */
 const OPTIONS = 8
@@ -101,7 +102,7 @@ interface OpenCard {
 @Component({
   selector: 'app-daily-page',
   imports: [NgTemplateOutlet, RouterLink, DailyRowComponent, DailyLegendComponent, DailyRevealComponent, DailyHelpComponent,
-    DailyStatsComponent],
+    DailyStatsComponent, WordsModule],
   templateUrl: './daily-page.component.html',
   styleUrls: ['./daily-page.component.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -155,6 +156,15 @@ export class DailyPageComponent {
       const tiles = tilesOf(valuesOf(bird), game.rows[index], this.w)
       const twin = allMatch(game.rows[index]) && scheduleKey(bird) !== scheduleKey(game.answer)
       const label = this.w(WORDS.guessNumber, { n: index + 1 })
+      // What of the row is English shown in another language: the row marks each (`appEnglish`).
+      // `spoken` is for the line a screen reader is told, which holds the whole row.
+      const english = {
+        label: this.w.english(WORDS.guessNumber),
+        name: englishOnly(bird, 'Common name'),
+        note: this.w.english(WORDS.twin),
+        opens: this.w.english(WORDS.openCard),
+        spoken: this.w.english(WORDS.guessNumber, ...(twin ? [WORDS.twin] : [])) && tiles.every(tile => tile.english),
+      }
       return {
         id: bird.id,
         label,
@@ -164,6 +174,7 @@ export class DailyPageComponent {
         tiles,
         note: twin ? this.w(WORDS.twin) : '',
         spoken: `${label}: ${bird['Common name']}. ${rowSpoken(tiles)}${twin ? ' ' + this.w(WORDS.twin) + '.' : ''}`,
+        english,
       }
     }).reverse()
   })
@@ -180,6 +191,14 @@ export class DailyPageComponent {
     return [
       this.w(WORDS.hintSet, { set: this.w(WORDS.set[answer.Set] ?? String(answer.Set)) }),
       this.w(WORDS.hintLetter, { letter: letter.toLocaleUpperCase() }),
+    ].slice(0, hints)
+  })
+  /** Of each of those sentences, whether it is English shown in another language. */
+  readonly hintsEnglish = computed(() => {
+    const { hints, answer } = this.game()
+    return [
+      this.w.english(WORDS.hintSet, WORDS.set[answer.Set] ?? String(answer.Set)),
+      this.w.english(WORDS.hintLetter),
     ].slice(0, hints)
   })
   /** How many guesses the next hint needs, or 0 when there is none left to wait for. */
@@ -199,7 +218,11 @@ export class DailyPageComponent {
     return this.find()(this.typed(), guessed, OPTIONS).map(id => {
       const bird = this.byId().get(id)
       const english = this.englishNames.get(id)
-      return { bird, name: bird['Common name'], also: english && english !== bird['Common name'] ? english : '' }
+      return {
+        bird, name: bird['Common name'], also: english && english !== bird['Common name'] ? english : '',
+        // A bird whose name the language file lacks is listed by its English name, which says so.
+        english: englishOnly(bird, 'Common name'),
+      }
     })
   })
   readonly listOpen = computed(() => this.focused() && !this.dismissed() && this.typed().trim().length > 0)
@@ -209,9 +232,12 @@ export class DailyPageComponent {
   readonly freshRow = signal<number | null>(null)
   /** The game ended while the page was open. */
   readonly arriving = signal(false)
-  /** What a screen reader is told after each move. */
+  /** What a screen reader is told after each move, and whether that is English shown in another language. */
   readonly said = signal('')
+  readonly saidEnglish = signal(false)
+  /** What the share button did, in a sentence, and the same of it. */
   readonly shareNote = signal('')
+  readonly shareNoteEnglish = signal(false)
   readonly shareFallback = signal('')
   /** The puzzle whose results the visitor cleared on this page: Analytics is sent nothing more for it. */
   private uncounted: number | null = null
@@ -457,9 +483,21 @@ export class DailyPageComponent {
     this.givingUp.set(false)
     this.freshRow.set(null)
     this.arriving.set(false)
-    this.shareNote.set('')
+    this.shareSays('')
     this.shareFallback.set('')
-    this.said.set(this.w(WORDS.newDay))
+    this.say(this.w(WORDS.newDay), this.w.english(WORDS.newDay))
+  }
+
+  /** Tells a screen reader `words`; `english` is whether every sentence in them is English shown in another language. */
+  private say(words: string, english: boolean) {
+    this.said.set(words)
+    this.saidEnglish.set(english)
+  }
+
+  /** Says under the share button what it did: one of the sentences of `WORDS`, or nothing. */
+  private shareSays(words: string) {
+    this.shareNote.set(words && this.w(words))
+    this.shareNoteEnglish.set(!!words && this.w.english(words))
   }
 
   private update(change: (progress: Progress) => Progress) {
@@ -555,7 +593,7 @@ export class DailyPageComponent {
     if (option)
       this.guess(option.bird)
     else if (this.typed().trim())
-      this.said.set(this.w(WORDS.noSuchBird))
+      this.say(this.w(WORDS.noSuchBird), this.w.english(WORDS.noSuchBird))
     this.focusGuess()
   }
 
@@ -591,11 +629,11 @@ export class DailyPageComponent {
 
     const row = this.rows()[0]
     if (game.result) {
-      this.said.set(`${row.spoken} ${this.ending()}`)
+      this.say(`${row.spoken} ${this.ending()}`, row.english.spoken && this.endingEnglish())
       this.finish()
     } else {
       const left = game.left === 1 ? this.w(WORDS.oneGuessLeft) : this.w(WORDS.guessesLeft, { n: game.left })
-      this.said.set(`${row.spoken} ${left}`)
+      this.say(`${row.spoken} ${left}`, row.english.spoken && this.w.english(game.left === 1 ? WORDS.oneGuessLeft : WORDS.guessesLeft))
       afterNextRender(() => this.showNewestRow(), { injector: this.injector })
     }
   }
@@ -623,7 +661,7 @@ export class DailyPageComponent {
   showHint() {
     const number = this.number()
     this.update(progress => withHint(progress, number))
-    this.said.set(this.hints().at(-1) ?? '')
+    this.say(this.hints().at(-1) ?? '', this.hintsEnglish().at(-1) ?? false)
     this.focusGuess()
   }
 
@@ -637,7 +675,7 @@ export class DailyPageComponent {
       return
     if (this.counted())
       this.count(SENT.gaveUp, 'puzzle_gave_up')
-    this.said.set(this.ending())
+    this.say(this.ending(), this.endingEnglish())
     this.finish()
   }
 
@@ -647,6 +685,11 @@ export class DailyPageComponent {
     const how = result === 'won' ? this.w(WORDS.solvedIn, { n: guesses.length })
       : this.w(result === 'lost' ? WORDS.outOfGuesses : WORDS.gaveUp) + '.'
     return `${how} ${this.w(WORDS.todaysBird)}: ${answer['Common name']}.`
+  }
+
+  /** Whether that sentence is English shown in another language. */
+  private endingEnglish(): boolean {
+    return this.w.english(endWords(this.game().result), WORDS.todaysBird)
   }
 
   /** The game has ended while the page was open: solved, out of guesses or given up. */
@@ -664,7 +707,7 @@ export class DailyPageComponent {
     const game = this.game()
     if (!game.result)
       return
-    const text = shareText({ number: game.number, rows: game.rows, result: game.result, hints: game.hints })
+    const text = shareText({ number: game.number, rows: game.rows, result: game.result, hints: game.hints }, this.w)
     const navigator = this.document.defaultView.navigator
     this.shareFallback.set('')
     let note = ''
@@ -683,12 +726,12 @@ export class DailyPageComponent {
         await navigator.clipboard.writeText(text)
         note = WORDS.copied
       } catch {
-        this.shareNote.set(this.w(WORDS.shareFailed))
+        this.shareSays(WORDS.shareFailed)
         this.shareFallback.set(text)
         return
       }
     }
-    this.shareNote.set(this.w(note))
+    this.shareSays(note)
     if (this.counted())
       this.count(SENT.share, 'puzzle_share')
   }
@@ -719,7 +762,7 @@ export class DailyPageComponent {
     this.kept.set(this.keeper.kept)
     this.freshRow.set(null)
     this.arriving.set(false)
-    this.shareNote.set('')
+    this.shareSays('')
     this.shareFallback.set('')
   }
 

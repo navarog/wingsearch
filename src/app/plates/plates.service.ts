@@ -3,6 +3,7 @@ import { Injectable, InjectionToken, inject } from '@angular/core'
 import { Observable, of } from 'rxjs'
 import { catchError, map, shareReplay } from 'rxjs/operators'
 import ExtraAssets from '../../assets/data/extra-assets.json'
+import { phrase } from '../phrase'
 import PlateFrames from '../page-plate/plate-frames.json'
 import { PLATES } from '../store/asset-packs'
 
@@ -135,15 +136,15 @@ export const PLATE_PACK = new InjectionToken<PlatePack>('the plates the site has
  * and the credit names the source beside it.
  */
 export const GROUND_TEXT: Record<PlateGround, string> = {
-  artist: 'Public domain: the artist died more than 100 years ago',
-  'before-1870': 'Public domain: made before 1870, and the source states that its artist died more than 100 years ago',
-  'us-before-1929': 'Public domain: published in the United States before 1929',
-  'old-publication': 'Public domain: published more than 140 years ago, and the source states that its author ' +
-    'died more than 70 years ago',
+  artist: phrase('Public domain: the artist died more than 100 years ago'),
+  'before-1870': phrase('Public domain: made before 1870, and the source states that its artist died more than 100 years ago'),
+  'us-before-1929': phrase('Public domain: published in the United States before 1929'),
+  // One string, as every text of the interface is: a text put together from pieces is not found by the test that reads them.
+  // eslint-disable-next-line max-len
+  'old-publication': phrase('Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago'),
   // The year of the artist's death was read nowhere, and the year of printing settles it: someone in
   // print by 1849 was 16 or older then, and nobody is known to have lived past 122 (1849 - 16 + 122).
-  'printed-by-1849': 'Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than ' +
-    '70 years ago',
+  'printed-by-1849': phrase('Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago'),
 }
 
 /**
@@ -175,9 +176,9 @@ export const sceneWords = (credit: Pick<PlateCredit, 'scene'>, words: (text: str
  * reader who looks that name up finds the other one. The name goes where the braces are, and it is
  * a scientific name, the same in every language.
  */
-export const RIGHTS_NONE = 'The source states no rights in its record of the book.'
-export const RIGHTS_NOTICE = 'The source notes a copyright of {year} in its record of the book and says nothing else about rights.'
-export const ARTIST_DIED = '{artist} died in {year}.'
+export const RIGHTS_NONE = phrase('The source states no rights in its record of the book.')
+export const RIGHTS_NOTICE = phrase('The source notes a copyright of {year} in its record of the book and says nothing else about rights.')
+export const ARTIST_DIED = phrase('{artist} died in {year}.')
 export const NAME_OF_ANOTHER = 'The book names this bird {name}, a name that was first given to another bird.'
 
 /**
@@ -195,7 +196,7 @@ export const creditLine = (credit: PlateCredit): string =>
  * What follows "Scan:" where the scan's page names who made the scan, in English: a key of the
  * `Other` translation sheet. The two names go where the braces are, in the order a language wants.
  */
-export const SCAN_VIA = '{institution}, via {source}'
+export const SCAN_VIA = phrase('{institution}, via {source}')
 
 /**
  * The words around the source's name in that line, which is a link and so cannot be part of a
@@ -295,6 +296,38 @@ export const groundFacts = (credit: PlateCredit, words: (text: string) => string
   }
   return facts
 }
+
+/** One of those sentences as a template shows it: its words, and whether they are English inside another language. */
+export interface GroundFact {
+  words: string
+  english: boolean
+}
+
+/**
+ * `groundFacts()` for a template, which marks what is English inside another language. In another
+ * language (`elsewhere`) a sentence is English where it came out as the English one: the language
+ * has no row for it, or its translation lost a place and was not used.
+ */
+export const shownGroundFacts = (credit: PlateCredit, words: (text: string) => string, elsewhere: boolean): GroundFact[] => {
+  const english = groundFacts(credit, text => text)
+  return groundFacts(credit, words).map((sentence, at) => ({ words: sentence, english: elsewhere && sentence === english[at] }))
+}
+
+/**
+ * Whether a line of a credit is English inside another language (`elsewhere`), for the element that
+ * shows it: the line came out as the English one, because the language has no row for it or its
+ * translation lost a place and was not used. A line of which a language has one part and not
+ * another is marked as neither.
+ */
+export const sceneInEnglish = (credit: Pick<PlateCredit, 'scene'>, words: (text: string) => string, elsewhere: boolean): boolean =>
+  elsewhere && !!sceneWords(credit, words) && sceneWords(credit, words) === sceneWords(credit, text => text)
+
+export const licenceInEnglish = (licence: PlateLicence, translated: string, sameLicence: string, elsewhere: boolean): boolean =>
+  elsewhere &&
+  licenceWords(licence, translated, sameLicence).join('{licence}') === licenceWords(licence, LICENCE_LINE, SAME_LICENCE).join('{licence}')
+
+export const editedInEnglish = (credit: Pick<PlateCredit, 'edited'>, words: (text: string) => string, elsewhere: boolean): boolean =>
+  elsewhere && !!editedLine(credit, words) && editedLine(credit, words) === editedLine(credit, text => text)
 
 /**
  * The credits of the historical plates. Like the species links the file is not in the bundle: it

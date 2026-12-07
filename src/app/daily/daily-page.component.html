@@ -1,36 +1,37 @@
 <main class="daily">
   <header class="head">
-    <a class="back" routerLink="/"><span class="back-arrow" aria-hidden="true">←</span> {{ w(words.allCards) }}</a>
+    <a class="back" routerLink="/" [appEnglish]="w.english(words.allCards)"><span class="back-arrow" aria-hidden="true">←</span> {{ w(words.allCards) }}</a>
     <div class="title">
       <h1>{{ name }}</h1>
       <div class="under">
-        <p class="what">{{ w(words.heading) }}</p>
-        <p class="number">{{ w(words.number, { n: number() }) }}</p>
+        <p class="what" [appEnglish]="w.english(words.heading)">{{ w(words.heading) }}</p>
+        <p class="number" [appEnglish]="w.english(words.number)">{{ w(words.number, { n: number() }) }}</p>
       </div>
     </div>
     <div class="tools">
-      <button type="button" class="open-help" (click)="openHelp()">{{ w(words.howToPlay) }}</button>
-      <button type="button" class="open-stats" #statsButton (click)="openStats()">{{ w(words.resultsShort) }}</button>
+      <button type="button" class="open-help" (click)="openHelp()" [appEnglish]="w.english(words.howToPlay)">{{ w(words.howToPlay) }}</button>
+      <button type="button" class="open-stats" #statsButton (click)="openStats()"
+        [appEnglish]="w.english(words.resultsShort)">{{ w(words.resultsShort) }}</button>
     </div>
   </header>
 
   <div class="columns">
     <section class="board" [attr.aria-label]="name">
       @if (!kept()) {
-        <p class="notice not-kept">{{ w(words.notKept) }}</p>
+        <p class="notice not-kept" [appEnglish]="w.english(words.notKept)">{{ w(words.notKept) }}</p>
       }
       @if (newDay()) {
-        <p class="notice new-day">{{ w(words.newDay) }}</p>
+        <p class="notice new-day" [appEnglish]="w.english(words.newDay)">{{ w(words.newDay) }}</p>
       }
 
       @if (game().result; as result) {
         <app-daily-reveal [answer]="game().answer" [opens]="answerOpens()" [result]="result" [rows]="game().rows"
           [tiles]="answerTiles()" [hints]="game().hints" [minutesLeft]="minutesLeft()" [arriving]="arriving()"
-          [shareNote]="shareNote()" [shareFallback]="shareFallback()" (share)="share()" (results)="openStats()"
-          (open)="showCard(game().answer.id, true)" />
+          [shareNote]="shareNote()" [shareNoteEnglish]="shareNoteEnglish()" [shareFallback]="shareFallback()"
+          (share)="share()" (results)="openStats()" (open)="showCard(game().answer.id, true)" />
       } @else {
         <div class="guess" #guessBox>
-          <label for="daily-guess">{{ w(words.guessLabel) }}</label>
+          <label for="daily-guess" [appEnglish]="w.english(words.guessLabel)">{{ w(words.guessLabel) }}</label>
           <div class="field">
             <input id="daily-guess" #guessInput type="text" role="combobox" aria-autocomplete="list" aria-controls="daily-options"
               [attr.aria-expanded]="listOpen()"
@@ -38,44 +39,45 @@
               autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go"
               [placeholder]="w(words.guessPlaceholder)" [value]="typed()"
               (input)="onType(guessInput.value)" (keydown)="onKey($event)" (focus)="onFocus()" (blur)="onBlur()">
-            <button type="button" class="go" [disabled]="!options().length" (mousedown)="$event.preventDefault()" (click)="choose()">{{ w(words.guessButton) }}</button>
+            <button type="button" class="go" [disabled]="!options().length" (mousedown)="$event.preventDefault()" (click)="choose()"
+              [appEnglish]="w.english(words.guessButton)">{{ w(words.guessButton) }}</button>
             <ul id="daily-options" class="options" role="listbox" [attr.aria-label]="w(words.guessLabel)" [hidden]="!listOpen()">
               @for (option of options(); track option.bird.id; let i = $index) {
                 <li role="option" id="daily-option-{{ i }}" [class.active]="i === active()" [attr.aria-selected]="i === active()"
                   (mousedown)="$event.preventDefault()" (click)="guess(option.bird)">
-                  <span class="option-name">{{ option.name }}</span>
+                  <span class="option-name" [appEnglish]="option.english">{{ option.name }}</span>
                   @if (option.also) {
-                    <span class="option-also">{{ option.also }}</span>
+                    <span class="option-also" appEnglish>{{ option.also }}</span>
                   }
                 </li>
               } @empty {
-                <li class="none" role="option" aria-disabled="true" aria-selected="false">{{ w(words.noSuchBird) }}</li>
+                <li class="none" role="option" aria-disabled="true" aria-selected="false" [appEnglish]="w.english(words.noSuchBird)">{{ w(words.noSuchBird) }}</li>
               }
             </ul>
           </div>
 
           <div class="moves">
-            <span class="count">{{ w(words.guessOf, { n: game().guesses.length + 1, limit }) }}</span>
+            <span class="count" [appEnglish]="w.english(words.guessOf)">{{ w(words.guessOf, { n: game().guesses.length + 1, limit }) }}</span>
             @if (game().hintsOffered > game().hints) {
-              <button type="button" class="hint" (click)="showHint()">{{ w(words.hintShow) }}</button>
+              <button type="button" class="hint" (click)="showHint()" [appEnglish]="w.english(words.hintShow)">{{ w(words.hintShow) }}</button>
             } @else if (hintAfter()) {
-              <span class="hint-later">{{ w(words.hintLater, { n: hintAfter() }) }}</span>
+              <span class="hint-later" [appEnglish]="w.english(words.hintLater)">{{ w(words.hintLater, { n: hintAfter() }) }}</span>
             }
             @if (game().guesses.length && !givingUp()) {
-              <button type="button" class="give-up" (click)="askGiveUp()">{{ w(words.giveUp) }}</button>
+              <button type="button" class="give-up" (click)="askGiveUp()" [appEnglish]="w.english(words.giveUp)">{{ w(words.giveUp) }}</button>
             }
           </div>
           @if (givingUp()) {
             <div class="sure" role="group" [attr.aria-label]="w(words.giveUpSure)">
-              <span>{{ w(words.giveUpSure) }}</span>
-              <button type="button" class="give-no" #keepGuessing (click)="keepOn()">{{ w(words.giveUpNo) }}</button>
-              <button type="button" class="give-yes" (click)="giveUp()">{{ w(words.giveUpYes) }}</button>
+              <span [appEnglish]="w.english(words.giveUpSure)">{{ w(words.giveUpSure) }}</span>
+              <button type="button" class="give-no" #keepGuessing (click)="keepOn()" [appEnglish]="w.english(words.giveUpNo)">{{ w(words.giveUpNo) }}</button>
+              <button type="button" class="give-yes" (click)="giveUp()" [appEnglish]="w.english(words.giveUpYes)">{{ w(words.giveUpYes) }}</button>
             </div>
           }
           @if (hints().length) {
             <ul class="hints" [attr.aria-label]="w(words.hints)">
               @for (hint of hints(); track $index) {
-                <li>{{ hint }}</li>
+                <li [appEnglish]="hintsEnglish()[$index]">{{ hint }}</li>
               }
             </ul>
           }
@@ -83,11 +85,11 @@
       }
 
       @if (rows().length) {
-        <h2 class="visually-hidden">{{ w(words.yourGuesses) }}</h2>
+        <h2 class="visually-hidden" [appEnglish]="w.english(words.yourGuesses)">{{ w(words.yourGuesses) }}</h2>
         <div class="labels" #rowLabels aria-hidden="true">
           <span class="labels-tiles">
             @for (clue of clues; track clue) {
-              <span>{{ w(words.clue[clue]) }}</span>
+              <span [appEnglish]="w.english(words.clue[clue])">{{ w(words.clue[clue]) }}</span>
             }
           </span>
         </div>
@@ -95,19 +97,19 @@
           @for (row of rows(); track row.id) {
             <li>
               <app-daily-row [label]="row.label" [name]="row.name" [picture]="row.picture" [tiles]="row.tiles"
-                [spoken]="row.spoken" [note]="row.note" [fresh]="row.id === freshRow()"
+                [spoken]="row.spoken" [note]="row.note" [english]="row.english" [fresh]="row.id === freshRow()"
                 [bird]="row.id" [opens]="row.opens" (open)="showCard(row.id)" />
             </li>
           }
         </ol>
       } @else if (!game().result) {
-        <p class="start">{{ w(words.start) }}</p>
+        <p class="start" [appEnglish]="w.english(words.start)">{{ w(words.start) }}</p>
       }
     </section>
 
     <aside class="side">
       <section class="legend" aria-labelledby="daily-legend-title">
-        <h2 id="daily-legend-title">{{ w(words.legend) }}</h2>
+        <h2 id="daily-legend-title" [appEnglish]="w.english(words.legend)">{{ w(words.legend) }}</h2>
         <app-daily-legend />
       </section>
       @if (question(); as template) {
@@ -118,7 +120,7 @@
     </aside>
   </div>
 
-  <p class="visually-hidden said" role="status" aria-live="polite">{{ said() }}</p>
+  <p class="visually-hidden said" role="status" aria-live="polite" [appEnglish]="saidEnglish()">{{ said() }}</p>
   <app-daily-help [kept]="kept()" (closed)="onHelpClosed()" />
   <!-- Closed after a game was cleared from the solved page, the sheet's own button is gone: the
   focus goes to the other button that opens the sheet, which is always on the page. -->

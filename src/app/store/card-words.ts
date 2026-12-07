@@ -1,3 +1,4 @@
+import { phrase } from '../phrase'
 import { BirdCard } from './app.interfaces'
 
 /**
@@ -34,15 +35,17 @@ export const nestIcon = (card: BirdCard): string =>
 export const wingspanText = (card: BirdCard): string =>
     card.Wingspan === '*' ? '*' : `${card.Wingspan} cm`
 
+// A continent's name is the name of its column in the card data, and a text of the translators'
+// sheet: the page hands it to the lookup for what a screen reader says of the map.
 const CONTINENTS: [string, string][] = [
-    ['North America', 'map_na'],
-    ['Central America', 'map_amn'],
-    ['South America', 'map_ams'],
-    ['Europe', 'map_e'],
-    ['Asia', 'map_a'],
-    ['Africa', 'map_af'],
-    ['Oceania', 'map_o'],
-    ['Antarctica', 'map_an'],
+    [phrase('North America'), 'map_na'],
+    [phrase('Central America'), 'map_amn'],
+    [phrase('South America'), 'map_ams'],
+    [phrase('Europe'), 'map_e'],
+    [phrase('Asia'), 'map_a'],
+    [phrase('Africa'), 'map_af'],
+    [phrase('Oceania'), 'map_o'],
+    [phrase('Antarctica'), 'map_an'],
 ]
 
 /** The continents coloured in on the card's map: each one's name in the card data and its map layer. */
@@ -51,11 +54,11 @@ export const continentsOf = (card: BirdCard): { name: string, icon: string }[] =
 
 /** The words that open a power, by its colour. They are keys of the `Other` translation sheet. */
 export const POWER_TITLES: Record<string, string> = {
-    brown: 'WHEN ACTIVATED',
-    white: 'WHEN PLAYED',
-    pink: 'ONCE BETWEEN TURNS',
-    teal: 'ROUND END',
-    yellow: 'GAME END',
+    brown: phrase('WHEN ACTIVATED'),
+    white: phrase('WHEN PLAYED'),
+    pink: phrase('ONCE BETWEEN TURNS'),
+    teal: phrase('ROUND END'),
+    yellow: phrase('GAME END'),
 }
 
 /** The symbols beside a power: predator, flocking, bonus card. */

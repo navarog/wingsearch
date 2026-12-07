@@ -172,4 +172,129 @@ describe('AppEffects', () => {
 
     expect(dispatched.map(action => action.language)).toEqual(['de'])
   })
+
+  // Danish was `dk` and Japanese `jp`, and the service worker carries a file from one version of the
+  // site to the next under its own address only. A visitor who had the Danish file kept, and whose
+  // first visit to the version that renamed it was without a connection, got English. These use the
+  // test browser's own store, the one the worker keeps its files in.
+  describe('a language file that cannot be fetched', () => {
+    const STORE = 'spec:kept-language-files'
+    const DANISH = { birds: { 5: { 'Common name': 'Agernspætte' } }, other: {} }
+
+    const keep = async (file: string, content: unknown) =>
+      (await caches.open(STORE)).put(new URL(file, document.baseURI).href, new Response(JSON.stringify(content)))
+
+    /**
+     * What the effect does when `language` is asked for and its file does not arrive. The action
+     * goes out before the effect is listened to: the stream of actions hands a new listener its
+     * last action, so a second visit in one spec would otherwise ask twice.
+     */
+    const askedWithoutAConnection = (language: string) => {
+      // @ts-ignore -- changeLanguage's payload type is wider than the fields the effect reads.
+      actions$.next(changeLanguage({ language }))
+      const dispatched = firstValueFrom(TestBed.inject(AppEffects).loadLanguage$)
+      http.expectOne(`assets/data/i18n/${language}.json`).error(new ProgressEvent('error'))
+      return dispatched as Promise<unknown> as Promise<{ type: string, language: string, payload: unknown }>
+    }
+
+    /** The store of the site's own, where a file found under a former code is kept under today's. */
+    const KEPT = 'wingsearch:language-files'
+    const keptBySite = async () => await caches.has(KEPT) ? (await (await caches.open(KEPT)).keys()).map(request => request.url) : null
+
+    /** The same when the file does arrive. */
+    const askedWithAConnection = async (language: string, content: unknown) => {
+      // @ts-ignore
+      actions$.next(changeLanguage({ language }))
+      const dispatched = firstValueFrom(TestBed.inject(AppEffects).loadLanguage$)
+      http.expectOne(`assets/data/i18n/${language}.json`).flush(content)
+      return (await dispatched as unknown as { payload: unknown }).payload
+    }
+
+    afterEach(async () => {
+      await caches.delete(STORE)
+      await caches.delete(KEPT)
+    })
+
+    it('is read from what the service worker kept under the code the language had before', async () => {
+      await keep('assets/data/i18n/dk.json', DANISH)
+
+      const action = await askedWithoutAConnection('da')
+
+      expect(action.type).toBe('[App] Set language')
+      expect(action.language).toBe('da')
+      expect(action.payload).toEqual(DANISH)
+    })
+
+    it('is not taken from the file of another language', async () => {
+      await keep('assets/data/i18n/jp.json', DANISH)
+      await keep('assets/data/i18n/de.json', DANISH)
+
+      await expectAsync(askedWithoutAConnection('da')).toBeRejected()
+    })
+
+    it('fails as it always did when nothing was kept', async () => {
+      await expectAsync(askedWithoutAConnection('ja')).toBeRejected()
+    })
+
+    it('fails as it always did for a language that never had another code', async () => {
+      await keep('assets/data/i18n/dk.json', DANISH)
+
+      await expectAsync(askedWithoutAConnection('de')).toBeRejected()
+    })
+
+    it('is not looked for when the file arrives', async () => {
+      await keep('assets/data/i18n/dk.json', DANISH)
+
+      expect(await askedWithAConnection('da', { birds: {} })).toEqual({ birds: {} })
+      expect(await keptBySite()).toBeNull()
+    })
+
+    // The worker deletes what the version before had kept the next time it starts, and a browser
+    // stops a worker that has nothing to do: that is before the visit after this one. So the file
+    // found under the old code is kept by the site, in a store the worker does not delete.
+    it('is still there on a later visit, after the worker has dropped what it had under the old code', async () => {
+      await keep('assets/data/i18n/dk.json', DANISH)
+      await askedWithoutAConnection('da')
+      await caches.delete(STORE)
+
+      const action = await askedWithoutAConnection('da')
+
+      expect(action.type).toBe('[App] Set language')
+      expect(action.language).toBe('da')
+      expect(action.payload).toEqual(DANISH)
+    })
+
+    it('is kept under the code of today, in a store that is not one of the worker\'s', async () => {
+      await keep('assets/data/i18n/dk.json', DANISH)
+      await askedWithoutAConnection('da')
+
+      expect(TestBed.inject(AppEffects).KEPT).toBe(KEPT)
+      // The worker deletes the stores whose names begin with its own prefix, and no other.
+      expect(KEPT).not.toMatch(/^ngsw:/)
+      expect(await keptBySite()).toEqual([new URL('assets/data/i18n/da.json', document.baseURI).href])
+    })
+
+    it('is dropped once the file itself has arrived: a copy grows old, and the worker has the file from then on', async () => {
+      await keep('assets/data/i18n/dk.json', DANISH)
+      await askedWithoutAConnection('da')
+      await caches.delete(STORE)
+
+      expect(await askedWithAConnection('da', { birds: {} })).toEqual({ birds: {} })
+      // The copy is dropped beside the answer, not before it.
+      for (let wait = 0; wait < 200 && (await keptBySite()).length; wait++)
+        await new Promise(resolve => setTimeout(resolve, 10))
+      expect(await keptBySite()).toEqual([])
+
+      await expectAsync(askedWithoutAConnection('da')).toBeRejected()
+    })
+
+    it('makes no store for a visit that has nothing to keep', async () => {
+      await keep('assets/data/i18n/dk.json', DANISH)
+
+      await expectAsync(askedWithoutAConnection('de')).toBeRejected()
+      await expectAsync(askedWithoutAConnection('ja')).toBeRejected()
+
+      expect(await keptBySite()).toBeNull()
+    })
+  })
 })
