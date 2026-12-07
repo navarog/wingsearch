@@ -179,7 +179,7 @@ export const sceneWords = (credit: Pick<PlateCredit, 'scene'>, words: (text: str
 export const RIGHTS_NONE = phrase('The source states no rights in its record of the book.')
 export const RIGHTS_NOTICE = phrase('The source notes a copyright of {year} in its record of the book and says nothing else about rights.')
 export const ARTIST_DIED = phrase('{artist} died in {year}.')
-export const NAME_OF_ANOTHER = phrase('The book names this bird {name}, a name that was first given to another bird.')
+export const NAME_OF_ANOTHER = 'The book names this bird {name}, a name that was first given to another bird.'
 
 /**
  * What the credit of a plate says where the larger picture of the plate was enlarged by an
