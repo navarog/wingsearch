@@ -602,10 +602,11 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. Three plates of that kind have had their scene taken away since (the
-  American White Pelican, card 12, which was kept whole as a rectangle with its border, the
-  Anhinga, 14, and the American Bittern, 4: "The edit", below); whether they were among the 22
-  was not written down. Nobody has gone through all 391 for this. Those that were not edited are
+  any plate was edited. Plates of that kind have had their scene taken away since (the first
+  were the American White Pelican, card 12, which was kept whole as a rectangle with its border,
+  the Anhinga, 14, and the American Bittern, 4; the table under "The edit", below, says
+  "background removed" for each); whether they were among the 22 was not written down. Nobody
+  has gone through all 391 for this. Those that were not edited are
   the plain cut, as they were, and their credits say nothing of an edit.
 
 The five plates from books that came in last (the Bullfinch's, card 55, the Chestnut-Collared
