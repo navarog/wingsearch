@@ -828,7 +828,7 @@ test('no text of the interface is written outside the lookup', () => {
 
 test('the reader finds the texts the site hands to the lookup', () => {
   assert.ok(FILES.length > 60 && FILES.some(file => file.endsWith('search.component.html')), `read ${FILES.length} files`);
-  for (const text of ['Official rulings', 'Appendix entry', 'Compatible bonus cards', 'Toggle brown power', 'Close', 'WHEN ACTIVATED',
+  for (const text of ['Official rulings', 'Appendix entry', 'Compatible bonus cards', 'brown power', 'Show all power colors', 'Close', 'WHEN ACTIVATED',
     'Base game', 'Most eggs', 'Hide official rulings', 'Created with 🖤 by {name}', '{pack} promo pack', 'Ruling source: {source}'])
     assert.ok(KEYS.has(text), `"${text}" is no longer among the texts handed to the lookup`);
   assert.ok(KEYS.size > 150, `${KEYS.size} texts`);

@@ -87,10 +87,10 @@
        on it, so that the two never show together. -->
   <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific power color"
     #powerTip="matTooltip">
-    <div class="choices" role="group" aria-label="Toggle birds with a specific power color">
+    <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific power color')">
       @for (color of offeredPowers(); track color) {
         <span appAnalyticsEvent="Toggle power" [eventLabel]="color" class="pointer shrink" role="button" tabindex="0"
-          [attr.aria-label]="color + ' power'" [attr.aria-pressed]="!!query.colors[color] && powerFilters()"
+          [appLabel]="powerNames[color]" [attr.aria-pressed]="!!query.colors[color] && powerFilters()"
           [ngClass]="{inactive: !query.colors[color], chosen: query.colors[color] && powerFilters()}"
           (click)="togglePower(color)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
           <picture>
@@ -101,7 +101,7 @@
     </div>
     <span class="row-clear">
       @if (powerFilters()) {
-        <button type="button" aria-label="Show all power colors" matTooltip="Show all power colors"
+        <button type="button" appLabel="Show all power colors" appTip="Show all power colors"
           (mouseenter)="powerTip.hide(0)" (click)="clearRow('colors', $event)">
           <mat-icon>close</mat-icon>
         </button>
@@ -110,10 +110,10 @@
   </div>
   <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific food cost"
     #foodTip="matTooltip">
-    <div class="choices" role="group" aria-label="Toggle birds with a specific food cost">
+    <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific food cost')">
       @for (button of offeredFoods(); track button.food) {
         <span appAnalyticsEvent="Toggle food" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0"
-          [attr.aria-label]="query.food[button.food] === 2 ? button.food + ' excluded' : button.food"
+          [appLabel]="query.food[button.food] === 2 ? '{food} excluded' : button.name" [fill]="{ food: words(button.name) }"
           [attr.aria-pressed]="query.food[button.food] !== 0"
           [ngClass]="{
             inactive: query.food[button.food] === 0,
@@ -128,7 +128,7 @@
     </div>
     <span class="row-clear">
       @if (foodFilters()) {
-        <button type="button" aria-label="Show all foods" matTooltip="Show all foods"
+        <button type="button" appLabel="Show all foods" appTip="Show all foods"
           (mouseenter)="foodTip.hide(0)" (click)="clearRow('food', $event)">
           <mat-icon>close</mat-icon>
         </button>
@@ -139,10 +139,10 @@
     <div class="flex-column">
       <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific nest type"
         #nestTip="matTooltip">
-        <div class="choices" role="group" aria-label="Toggle birds with a specific nest type">
+        <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific nest type')">
           @for (button of nestButtons; track button.nest) {
             <span appAnalyticsEvent="Toggle nest" [eventLabel]="button.nest" class="pointer shrink" role="button" tabindex="0"
-              [attr.aria-label]="button.name" [attr.aria-pressed]="!!query.nest[button.nest] && nestFilters()"
+              [appLabel]="button.name" [attr.aria-pressed]="!!query.nest[button.nest] && nestFilters()"
               [ngClass]="{
                 inactive: !query.nest[button.nest],
                 chosen: query.nest[button.nest] && nestFilters(),
@@ -156,7 +156,7 @@
         </div>
         <span class="row-clear">
           @if (nestFilters()) {
-            <button type="button" aria-label="Show all nest types" matTooltip="Show all nest types"
+            <button type="button" appLabel="Show all nest types" appTip="Show all nest types"
               (mouseenter)="nestTip.hide(0)" (click)="clearRow('nest', $event)">
               <mat-icon>close</mat-icon>
             </button>
@@ -230,17 +230,17 @@
         <!-- Before the beaks and not after them, because they stand at the panel's edge. -->
         <span class="row-clear">
           @if (beakFilters()) {
-            <button type="button" aria-label="Show all beak directions" matTooltip="Show all beak directions"
+            <button type="button" appLabel="Show all beak directions" appTip="Show all beak directions"
               (click)="clearRow('beak', $event)">
               <mat-icon>close</mat-icon>
             </button>
           }
         </span>
-        <div class="flex-row choices" role="group" aria-label="Toggle birds with a specific beak type"
+        <div class="flex-row choices" role="group" [attr.aria-label]="words('Toggle birds with a specific beak type')"
           appTip="Toggle birds with a specific beak type">
           @for (button of beakButtons; track button.beak) {
             <span appAnalyticsEvent="Toggle beak" [eventLabel]="button.beak" class="pointer shrink" role="button" tabindex="0"
-              [attr.aria-label]="button.name" [attr.aria-pressed]="!!query.beak[button.beak] && beakFilters()"
+              [appLabel]="button.name" [attr.aria-pressed]="!!query.beak[button.beak] && beakFilters()"
               [ngClass]="{inactive: !query.beak[button.beak], chosen: query.beak[button.beak] && beakFilters()}"
               (click)="toggleBeak(button.beak)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
               <picture>
@@ -304,12 +304,12 @@
           </mat-select>
         </mat-form-field>
       </div>
-      <div class="flex-mgt10 justify-content-unset packs" role="group" aria-label="Promo packs">
+      <div class="flex-mgt10 justify-content-unset packs" role="group" [attr.aria-label]="words('Promo packs')">
         @for (button of packButtons; track button.pack) {
           <span appAnalyticsEvent="Toggle pack" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0"
-            [attr.aria-label]="button.name + ' promo pack'" [attr.aria-pressed]="!!query.promoPack[button.pack]"
+            appLabel="{pack} promo pack" [fill]="{ pack: words(button.name) }" [attr.aria-pressed]="!!query.promoPack[button.pack]"
             [ngClass]="{inactive: !query.promoPack[button.pack], chosen: query.promoPack[button.pack]}"
-            [matTooltip]="button.name + ' promo pack'"
+            appTip="{pack} promo pack"
             (click)="togglePack(button.pack)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
             <picture>
               <img class="pack-image" src="assets/icons/png/expansion-indicators/{{button.icon}}.webp" alt="">

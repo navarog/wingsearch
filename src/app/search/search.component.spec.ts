@@ -1,5 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { ChangeDetectorRef, Component, ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
+import { By } from '@angular/platform-browser'
 import { Router } from '@angular/router'
 import { NEVER } from 'rxjs'
 import { FormsModule, ReactiveFormsModule } from '@angular/forms'
@@ -12,7 +13,7 @@ import { MatFormFieldModule } from '@angular/material/form-field'
 import { MatInputModule } from '@angular/material/input'
 import { MatIconModule } from '@angular/material/icon'
 import { MatSelectModule } from '@angular/material/select'
-import { MatTooltipModule } from '@angular/material/tooltip'
+import { MatTooltip, MatTooltipModule } from '@angular/material/tooltip'
 import { LabelType, NgxSliderModule } from '@angular-slider/ngx-slider'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
@@ -1455,6 +1456,92 @@ describe('SearchComponent template', () => {
 
   // The chips under the search box. The mock store stands in for the reducer: it says how the box was
   // read, before and after a chip is removed.
+  // What a screen reader calls a button of the filter rows, and what the tooltips there say, are
+  // texts of the translators' sheet: the language's where it has them, and English, which then
+  // says that it is English, where it has not.
+  describe('the names of the filter buttons, in another language', () => {
+    const speak = (translated: { [text: string]: string }) => {
+      const translatedContent = Object.fromEntries(Object.entries(translated).map(([text, Translated]) => [text, { Translated }]))
+      TestBed.inject(MockStore).setState({ app: {
+        activeBonusCards: [], bonusCards: [], displayedStats: { rulingCards: 0, fanArtCards: 255 }, translatedContent, language: 'de',
+      } })
+      fixture.detectChanges()
+    }
+    const named = (name: string) => fixture.nativeElement.querySelector(`[aria-label="${name}"]`) as HTMLElement
+    const says = (element: Element) => [element.getAttribute('lang'), element.getAttribute('dir')]
+    const press = (name: string) => {
+      named(name).click()
+      fixture.detectChanges()
+    }
+    const tip = (name: string) => fixture.debugElement.query(By.css(`[aria-label="${name}"]`)).injector.get(MatTooltip)
+
+    it('are English and say so where the language has no name for them', () => {
+      speak({})
+
+      for (const name of ['brown power', 'fish', 'wild (food)', 'ground nest', 'beak pointing left', 'Birds of Canada promo pack']) {
+        expect(named(name)).withContext(name).not.toBeNull()
+        expect(says(named(name))).withContext(name).toEqual(['en', 'ltr'])
+      }
+      press('fish')
+      press('fish')
+      expect(says(named('fish excluded'))).toEqual(['en', 'ltr'])
+      press('ground nest')
+      expect(says(named('Show all nest types'))).toEqual(['en', 'ltr'])
+      expect(tip('Show all nest types').message).toBe('Show all nest types')
+      expect(tip('Show all nest types').tooltipClass).toBe('words-in-english')
+      expect(tip('Birds of Canada promo pack').message).toBe('Birds of Canada promo pack')
+      expect(tip('Birds of Canada promo pack').tooltipClass).toBe('words-in-english')
+      // A group holds its buttons, so its name cannot say a language: that would be the language of all of them.
+      for (const name of ['Toggle birds with a specific power color', 'Toggle birds with a specific beak type', 'Promo packs'])
+        expect(says(named(name))).withContext(name).toEqual([null, null])
+    })
+
+    it('are the language\'s where it has them, and then say nothing of a language', () => {
+      speak({
+        'brown power': 'braune Fähigkeit', fish: 'Fisch', '{food} excluded': '{food} ausgeschlossen', 'ground nest': 'Bodennest',
+        'beak pointing left': 'Schnabel nach links', '{pack} promo pack': 'Promo-Set {pack}', 'Promo packs': 'Promo-Sets',
+        'Show all nest types': 'Alle Nesttypen zeigen', 'Toggle birds with a specific power color': 'Vögel nach Fähigkeitsfarbe',
+      })
+
+      for (const name of ['braune Fähigkeit', 'Fisch', 'Bodennest', 'Schnabel nach links', 'Promo-Set Birds of Canada']) {
+        expect(named(name)).withContext(name).not.toBeNull()
+        expect(named(name).getAttribute('role')).withContext(name).toBe('button')
+        expect(says(named(name))).withContext(name).toEqual([null, null])
+      }
+      expect(named('Promo-Sets').getAttribute('role')).toBe('group')
+      expect(named('Vögel nach Fähigkeitsfarbe').getAttribute('role')).toBe('group')
+      expect(tip('Promo-Set Birds of Canada').message).toBe('Promo-Set Birds of Canada')
+      expect(tip('Promo-Set Birds of Canada').tooltipClass).toBe('')
+      // The names the language lacks stay English beside them, and say so.
+      expect(says(named('pink power'))).toEqual(['en', 'ltr'])
+      expect(says(named('seed'))).toEqual(['en', 'ltr'])
+
+      // A food that must not be there: the sentence is the language's, with the food's name in it.
+      press('Fisch')
+      press('Fisch')
+      expect(named('Fisch ausgeschlossen').getAttribute('aria-pressed')).toBe('true')
+      expect(says(named('Fisch ausgeschlossen'))).toEqual([null, null])
+      // The way back of a row that filters.
+      press('Bodennest')
+      expect(says(named('Alle Nesttypen zeigen'))).toEqual([null, null])
+      expect(tip('Alle Nesttypen zeigen').message).toBe('Alle Nesttypen zeigen')
+      expect(tip('Alle Nesttypen zeigen').tooltipClass).toBe('')
+    })
+
+    it('say that the sentence about an excluded food is English where the language has the food and not the sentence', () => {
+      speak({ fish: 'Fisch' })
+      press('Fisch')
+      press('Fisch')
+
+      expect(named('Fisch excluded').getAttribute('aria-pressed')).toBe('true')
+      expect(says(named('Fisch excluded'))).toEqual(['en', 'ltr'])
+    })
+
+    it('say nothing of a language on the English site', () => {
+      expect(fixture.nativeElement.querySelectorAll('.filter-row [lang], .filter-row [dir], .packs [lang], .packs [dir]').length).toBe(0)
+    })
+  })
+
   describe('the chips of a sentence', () => {
     const CHEAP = { words: 'cheap', label: [{ key: 'food cost' }, { text: '≤ 1' }] }
     const WETLAND = { words: 'wetland', label: [{ key: 'Wetland' }] }

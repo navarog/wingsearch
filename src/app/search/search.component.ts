@@ -91,41 +91,51 @@ export class SearchComponent implements OnInit {
   // The buttons of the filter rows, in the order they stand. `icon` is the file in assets/icons/png
   // that draws the button, `name` what a screen reader calls it, and `eventLabel` what Analytics is
   // told with a click: all of them as they were when each button was written out in the template
-  // (five of the promo packs have always sent an empty label).
+  // (five of the promo packs have always sent an empty label). A `name` is a text of the
+  // translators' sheet: the template hands it to the lookup, and the button says whether the
+  // name it got is English.
   readonly powerButtons = ['brown', 'pink', 'white', 'teal', 'yellow']
 
+  readonly powerNames: { [color: string]: string } = {
+    brown: phrase('brown power'),
+    pink: phrase('pink power'),
+    white: phrase('white power'),
+    teal: phrase('teal power'),
+    yellow: phrase('yellow power'),
+  }
+
   readonly foodButtons = [
-    { food: 'invertebrate', icon: 'invertebrate', eventLabel: 'invertebrate' },
-    { food: 'seed', icon: 'seed', eventLabel: 'seed' },
-    { food: 'fruit', icon: 'fruit', eventLabel: 'fruit' },
-    { food: 'fish', icon: 'fish', eventLabel: 'fish' },
-    { food: 'rodent', icon: 'rodent', eventLabel: 'rodent' },
-    { food: 'nectar', icon: 'nectar', eventLabel: 'nectar' },
-    { food: 'wild (food)', icon: 'wild', eventLabel: 'wild' },
-    { food: 'no-food', icon: 'no-food', eventLabel: 'no-food' },
+    { food: 'invertebrate', icon: 'invertebrate', name: phrase('invertebrate'), eventLabel: 'invertebrate' },
+    { food: 'seed', icon: 'seed', name: phrase('seed'), eventLabel: 'seed' },
+    { food: 'fruit', icon: 'fruit', name: phrase('fruit'), eventLabel: 'fruit' },
+    { food: 'fish', icon: 'fish', name: phrase('fish'), eventLabel: 'fish' },
+    { food: 'rodent', icon: 'rodent', name: phrase('rodent'), eventLabel: 'rodent' },
+    { food: 'nectar', icon: 'nectar', name: phrase('nectar'), eventLabel: 'nectar' },
+    { food: 'wild (food)', icon: 'wild', name: phrase('wild (food)'), eventLabel: 'wild' },
+    { food: 'no-food', icon: 'no-food', name: phrase('no-food'), eventLabel: 'no-food' },
   ]
 
   readonly nestButtons = [
-    { nest: 'bowl', icon: 'bowl', name: 'bowl nest' },
-    { nest: 'cavity', icon: 'cavity', name: 'cavity nest' },
-    { nest: 'ground', icon: 'ground', name: 'ground nest' },
-    { nest: 'platform', icon: 'platform', name: 'platform nest' },
-    { nest: 'wild', icon: 'star', name: 'wild nest' },
-    { nest: 'none', icon: 'none', name: 'no nest' },
+    { nest: 'bowl', icon: 'bowl', name: phrase('bowl nest') },
+    { nest: 'cavity', icon: 'cavity', name: phrase('cavity nest') },
+    { nest: 'ground', icon: 'ground', name: phrase('ground nest') },
+    { nest: 'platform', icon: 'platform', name: phrase('platform nest') },
+    { nest: 'wild', icon: 'star', name: phrase('wild nest') },
+    { nest: 'none', icon: 'none', name: phrase('no nest') },
   ]
 
   readonly beakButtons = [
-    { beak: 'left', icon: 'beak_pointing_left', name: 'beak pointing left' },
-    { beak: 'right', icon: 'beak_pointing_right', name: 'beak pointing right' },
+    { beak: 'left', icon: 'beak_pointing_left', name: phrase('beak pointing left') },
+    { beak: 'right', icon: 'beak_pointing_right', name: phrase('beak pointing right') },
   ]
 
   readonly packButtons = [
-    { pack: 'promoAsia', icon: 'promo_asia', name: 'Additional Asian Avians', eventLabel: 'promoAsia' },
-    { pack: 'promoUK', icon: 'promo_uk', name: 'British Birds', eventLabel: '' },
-    { pack: 'promoCA', icon: 'promo_ca', name: 'Birds of Canada', eventLabel: '' },
-    { pack: 'promoEurope', icon: 'promo_europe', name: 'Birds of Continental Europe', eventLabel: '' },
-    { pack: 'promoNZ', icon: 'promo_nz', name: 'Birds of New Zealand', eventLabel: '' },
-    { pack: 'promoUS', icon: 'promo_us', name: 'Birds of U.S.A.', eventLabel: '' },
+    { pack: 'promoAsia', icon: 'promo_asia', name: phrase('Additional Asian Avians'), eventLabel: 'promoAsia' },
+    { pack: 'promoUK', icon: 'promo_uk', name: phrase('British Birds'), eventLabel: '' },
+    { pack: 'promoCA', icon: 'promo_ca', name: phrase('Birds of Canada'), eventLabel: '' },
+    { pack: 'promoEurope', icon: 'promo_europe', name: phrase('Birds of Continental Europe'), eventLabel: '' },
+    { pack: 'promoNZ', icon: 'promo_nz', name: phrase('Birds of New Zealand'), eventLabel: '' },
+    { pack: 'promoUS', icon: 'promo_us', name: phrase('Birds of U.S.A.'), eventLabel: '' },
   ]
 
   // The form as a first visit shows it; the constructor puts the address's view in its place.
