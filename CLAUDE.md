@@ -4415,15 +4415,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   pillow and scipy in the versions of `scripts/plates/requirements.txt`,
   which is why the data test runs it only with `PLATES_FETCHED` set and skips it where they are missing.
   **Every cut has to be looked at**: a white bird on white paper is cut away with the paper, and a bird in a painted scene has no paper behind it, so that the plain cut keeps the scene as a block.
-  At least twenty-three plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head,
+  At least twenty-two plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head,
   the Pacific Sea-Eagle's shoulders,
   the Maned Duck's flanks,
   the Manx Shearwater's throat and breast),
-  thirteen of the plates from books that were cut plainly,
+  twelve of the plates from books that were cut plainly,
   seven of the ten whose painted scene was left out and three of those under a licence:
   on the site's white ground the part reads as white,
   and on any other ground it would be a hole.
-  The Andean Condor's was a twenty-fourth until it was edited: the cut had taken the drawing of its ruff and of its pale wing feathers with the white, and the bird is now what its mask outlines.
+  The Andean Condor's was one more until it was edited: the cut had taken the drawing of its ruff and of its pale wing feathers with the white, and the bird is now what its mask outlines.
+  So was the Red-Breasted Merganser's, whose flank and collar came back the same way when its painted scene was taken away.
   The folder's README says how each book's plates were cut and what was seen.
 - **A painted scene is left out, and the credit says so.**
   In some books the bird does not stand on bare paper:
@@ -4642,8 +4643,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  Three plates of that kind have had their scene taken away since (the American White Pelican's, the Anhinga's and the American Bittern's; next point);
-  whether they were among the 22 was not written down.
+  Twelve plates of that kind have had their scene taken away since (the American White Pelican's, the Anhinga's and the American Bittern's, and nine more that the folder's README names; next point),
+  and so has one plate from a book,
+  the Red-Breasted Merganser's;
+  whether they were among the 22 was written down for two of them alone,
+  the Common Cuckoo's and the Malleefowl's,
+  which were.
   The others are the plain cut and their credits say nothing of an edit, which is why the list of credits speaks of a scene or a background that was taken away only where a credit says so.
   On the site a bird whose plate is held back is a bird without a plate.
 - **A plate can be edited after the cut**,

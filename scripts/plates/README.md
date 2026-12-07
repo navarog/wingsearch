@@ -568,20 +568,19 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   the bird (a white egret, gull or swan; a duck or a hawk whose white breast is gone, so that its
   legs stand apart from it), the plate is held back, for the reason the hand review left such
   plates out of the first import. Where only part of the bird is white and the rest still reads,
-  the plate is in the pack: on the site's white ground the missing part reads as white. Thirteen
+  the plate is in the pack: on the site's white ground the missing part reads as white. Twelve
   plates that were cut plainly are of that kind: the head of the Bald Eagle, the flanks of the two eiders (the King
   Eider's plate, card 485, and the Common Eider's, 501), the shoulders
-  and thighs of the Pacific Sea-Eagle (card 466), the bellies of the Dovekies (477), the flank
-  and collar of the Red-Breasted Merganser (199), the neck of the Grey Heron (142), the neck
+  and thighs of the Pacific Sea-Eagle (card 466), the bellies of the Dovekies (477), the neck of the Grey Heron (142), the neck
   stripes of the Lineated Woodpeckers (644),
   the head and neck of the Orinoco Goose (657), the thigh patch of the Great Cormorant (393),
   and three of the five plates that came in last, whose missing parts are listed below: the
   tail feathers and the throat of the Chestnut-Collared Longspur (70), the chin and throat of
   the Dickcissels (98) and the tail tips of a New Holland Honeyeater (316). On a ground that
-  is not white each of these would show a hole. The thirteen are plates from books.
-  A fourteenth was of that kind until it was edited: the Andean Condor (604), whose ruff and wing
-  patch the cut took with their drawing, and which now shows them in the scan's own cream ("The
-  edit", below).
+  is not white each of these would show a hole. The twelve are plates from books.
+  Two more were of that kind until they were edited: the Andean Condor (604), whose ruff and wing
+  patch the cut took with their drawing, and the Red-Breasted Merganser (199), whose flank and
+  collar it took; both now show them in the scan's own cream ("The edit", below).
   Seven of the ten plates whose painted scene was left out are of that kind as well: the chin
   stripe and the white of the undertail of the King Rail (158), the flank and the undertail of
   the Ruff (214), the wing bands of the flying Willet and the face, neck and belly of the grey
@@ -602,10 +601,15 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. Three plates of that kind have had their scene taken away since (the
-  American White Pelican, card 12, which was kept whole as a rectangle with its border, the
-  Anhinga, 14, and the American Bittern, 4: "The edit", below); whether they were among the 22
-  was not written down. Nobody has gone through all 391 for this. Those that were not edited are
+  any plate was edited. Twelve plates of that kind have had their scene taken away since ("The
+  edit", below): the American White Pelican, card 12, which was kept whole as a rectangle with
+  its border, the Anhinga, 14, and the American Bittern, 4; the Common Cuckoo and the Malleefowl,
+  two of the seven named here; and the Eurasian Tree Sparrow (117), the Eurasian Hoopoe (383),
+  the Rock Pigeon (422), the Indian Paradise Flycatcher (463), the Rock Ptarmigan (492), the
+  Eurasian Skylark (551) and the Willow Warbler (572). Whether the ten that are not among the
+  seven were among the 22 was not written down. A plate from a book had its scene taken away
+  the same way: the Red-Breasted Merganser (199), whose plain cut had kept a bank, reeds and
+  water round the two birds. Nobody has gone through all 391 for this. Those that were not edited are
   the plain cut, as they were, and their credits say nothing of an edit.
 
 The five plates from books that came in last (the Bullfinch's, card 55, the Chestnut-Collared
@@ -613,7 +617,7 @@ Longspur's, 70, the Dickcissel's, 98, the European Goldfinch's, 119, and the New
 Honeyeater's, 316) were each looked at beside the scan twice, the second time by a reader who
 had only the cut, the scan and the card's names. Both looks missed white parts of birds that
 went with the paper. A third look, at the scan with every pixel the cut leaves out painted on
-it, found them: three of the five are among the thirteen plates above. What is known of the
+it, found them: three of the five are among the twelve plates above. What is known of the
 five and kept (a number of pixels is of the 446 by 684; those of a bird's parts were counted
 inside outlines traced by hand on the scan and are good to about a fifth):
 
