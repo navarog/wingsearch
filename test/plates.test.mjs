@@ -368,7 +368,7 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 }
 // The files found by the bird's name whose pictures were cut on 7 Dec 2026 (the others were cut on 5 Dec, and the
 // American Bittern's wider scan on 6 Dec): the test of the typed numbers holds the project notes to it.
-const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '615', '634', '639', '642', '681', '690']
+const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
@@ -2800,7 +2800,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // The files of 5 December, and which: every other rendition and file page of Wikimedia Commons is of 4 December.
     assert.ok(commonsFiles.length > 800, 'the table no longer has the files of Wikimedia Commons')
     assert.deepEqual(fetchedLater.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
-        ['2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition', '2026-12-05: Willow Tit, rendition'],
+        ['2026-12-05: Amazon Kingfisher, rendition', '2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition', '2026-12-05: Willow Tit, rendition'],
         'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has')
     // "One plate of the pack has the first", and which: the notes name each plate whose source states no rights by its
     // card. The site owner allows such a plate where its ground rests on a year that was read on the plate itself, so
