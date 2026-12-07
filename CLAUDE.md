@@ -280,6 +280,7 @@ a card's own line before the plain one,
 an orphan,
 a text that stays English,
 a machine's line never where a printed text or a text by people stands,
+a line by people of a card's own never where a printed text was typed in for that card,
 and a printed text given to the cards it was typed in for.
 And it holds a rulings memory to the file it is built into (by the English text,
 with who made each translation,
@@ -2598,7 +2599,8 @@ Today every line of the eleven memories is made from a workbook, 12,350 lines in
   **A pull request that changes a workbook is therefore red until the tool was run and its two files are committed with the workbook**;
   before the memory,
   such a change was green and showed nothing on the site until somebody ran the notebook.
-  A line that is not from a workbook is never touched by the importer, except that a text typed into the workbook takes its place.
+  A line that is not from a workbook is never changed by the importer; a text typed into the workbook takes the place of such a line that has its kind, its English text and its card.
+  Where the workbook's text of a card is the plain line and a line from elsewhere is that card's own, the two are two lines and both stay in the memory; the builder then takes the printed one (below).
   Of a memory's first line the importer writes the language's file and the parameters of the workbook's last sheet, and keeps what else it says.
   So a memory that a translation run made elsewhere is brought in as it is: its first line can name the commit of the English the run was made against, and the importer gives it the rest.
 - **A line is found by its kind, its English text and, where it has one, its card** (`ctx`, the card's English name; never an id, because ids are positions).
@@ -2617,6 +2619,14 @@ Today every line of the eleven memories is made from a workbook, 12,350 lines in
   **A machine's line never stands where a printed text or a text by people does**:
   the importer puts a workbook's text in its place,
   and the builder takes a person's line before a machine's whichever of the two is the card's own.
+  **And a line by people never stands where a printed text was typed in for the card**, also where the person's line is the card's own and the printed text the plain line.
+  So of the two lines a text of a card can have the builder takes,
+  in this order:
+  the printed text that was typed in for the card,
+  a line by people,
+  with `--shared` the printed text that was typed in for another card with the same English,
+  a machine's line;
+  and of two of one kind the card's own before the plain one.
   An `orphan` (a line whose English no card has any more) is never built, and neither is a machine's line of a text that `i18n/tm/<code>.english.jsonl` says stays English.
 - **The language files are, byte for byte, what the notebook wrote.**
   The builder writes them as `simplejson` did (ASCII only, two spaces a level, no line end after the last brace),

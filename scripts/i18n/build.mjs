@@ -23,8 +23,9 @@
 // text has none of these marks, and its file is, byte for byte, what the workbook alone used to give.
 //
 // What is never built: an `orphan`; a machine's line where the workbook or a person has a text for the
-// same card; a machine's line of a text that i18n/tm/<code>.english.jsonl says stays English; and, of
-// the rulings, a translation with markup its English text does not have.
+// same card; a person's line of a card's own where a printed text was typed in for that card; a
+// machine's line of a text that i18n/tm/<code>.english.jsonl says stays English; and, of the rulings,
+// a translation with markup or a symbol its English text does not have.
 //
 // It reads the memories, the workbooks (for the order of the rows) and the English card data. It makes
 // no request and needs nothing but Node.
@@ -70,8 +71,16 @@ export const build = (site, memory, { order = orderOf(site), stays = new Set(), 
   const language = memory.header.language
 
   /**
-   * The line of a text on a card, and how the entry marks it: the card's own line before the plain
-   * one, and a line by people before a machine's, whichever of the two it is.
+   * The line of a text on a card, and how the entry marks it. Two lines can stand for one text of a
+   * card, the card's own and the plain one, and the one that is taken is, in this order:
+   *
+   *   the printed text that was typed in for the card, the card's own line before the plain one;
+   *   a line by people, the card's own before the plain one;
+   *   with `shared`, the printed text that was typed in for another card with the same English;
+   *   a machine's line, the card's own before the plain one.
+   *
+   * So a printed text stands wherever an edition has one for the card: a line from elsewhere under
+   * the card's own name does not take the place of the text the workbook has for that card.
    */
   const pick = (kind, en, card) => {
     const stands = line => line && !line.orphan && !(line.from === 'machine' && stays.has(`${kind}\u0000${en}`))
@@ -82,7 +91,9 @@ export const build = (site, memory, { order = orderOf(site), stays = new Set(), 
     const typedFor = plain && (!plain.on || plain.on.includes(card))
     const candidates = [stands(own) ? [own, MARK[own.from]] : undefined,
       stands(plain) && (typedFor || shared) ? [plain, typedFor ? MARK[plain.from] : 'o'] : undefined].filter(Boolean)
-    return candidates.find(([line]) => line.from !== 'machine') ?? candidates[0] ?? []
+    return candidates.find(([line, mark]) => line.from === 'official' && mark !== 'o')
+      ?? candidates.find(([line]) => line.from === 'community')
+      ?? candidates.find(([line]) => line.from !== 'machine') ?? candidates[0] ?? []
   }
 
   const entry = (card, fields, english, flags = []) => {

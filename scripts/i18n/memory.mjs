@@ -7,7 +7,8 @@
 //
 // The key of a line is its `kind`, its English text and, where it has one, its `ctx`. A line without
 // `ctx` is the text of every card that has this English; a line with `ctx` is the text of that one
-// card, and a card's own line is taken before the plain one.
+// card, and a card's own line is taken before the plain one (but for who wrote the two: `pick` in
+// build.mjs has the order).
 //
 // `from` says who wrote the text:
 //     official    a printed edition or a publisher's rulebook (`source`)

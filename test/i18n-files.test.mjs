@@ -473,14 +473,51 @@ test('a built entry says who wrote each of its texts, in the short form', () => 
 })
 
 test('a card\'s own line is taken before the plain one', () => {
+  const flavor = english(third)['Flavor text']
   const { file } = build(site, memoryOf([
     { kind: 'power', en: sharedPower, t: 'für alle', ...printed },
     { kind: 'power', en: sharedPower, ctx: second, t: 'nur hier', ...printed },
-    { kind: 'power', en: sharedPower, ctx: third, t: 'von Leuten', ...people('a reader') },
+    { kind: 'flavor', en: flavor, t: 'von Leuten, für alle', ...people('a reader') },
+    { kind: 'flavor', en: flavor, ctx: third, t: 'von Leuten, nur hier', ...people('another reader') },
   ]))
-  assert.deepEqual([first, second, third, fourth].map(card => file.get('birds').get(idOf(card))['Power text']), ['für alle', 'nur hier', 'von Leuten', 'für alle'])
-  assert.deepEqual(file.get('birds').get(idOf(third)).c, { 'Power text': 'a reader' })
+  assert.deepEqual([first, second, third, fourth].map(card => file.get('birds').get(idOf(card))['Power text']), ['für alle', 'nur hier', 'für alle', 'für alle'])
+  assert.equal(file.get('birds').get(idOf(third))['Flavor text'], 'von Leuten, nur hier')
+  assert.deepEqual(file.get('birds').get(idOf(third)).c, { 'Flavor text': 'another reader' })
   assert.equal('c' in file.get('birds').get(idOf(first)), false)
+})
+
+test('a line by people of a card\'s own does not stand where a printed text was typed in for the card', () => {
+  // Where most cards read alike the workbook's text of a card is the plain line, and a line from
+  // elsewhere under the card's own name has another key: the importer leaves it in the memory. The
+  // builder takes the printed text all the same, where it was typed in for the card.
+  const lines = [
+    { kind: 'power', en: sharedPower, t: 'gedruckt', ...printed, on: [first, second] },
+    { kind: 'power', en: sharedPower, ctx: first, t: 'von Leuten', ...people('a reader') },
+    { kind: 'power', en: sharedPower, ctx: third, t: 'von Leuten', ...people('a reader') },
+  ]
+  const power = file => [first, second, third, fourth].map(card => file.get('birds').get(idOf(card))?.['Power text'])
+  const { file } = build(site, memoryOf(lines))
+  assert.deepEqual(power(file), ['gedruckt', 'gedruckt', 'von Leuten', undefined])
+  assert.equal('c' in file.get('birds').get(idOf(first)), false, 'a printed text has no mark')
+  // The printed text was not typed in for the third card: there the line by people stands, and says whose it is.
+  assert.deepEqual(file.get('birds').get(idOf(third)).c, { 'Power text': 'a reader' })
+  // With `shared` too, where the printed text of another card is the fourth card's and not the third's.
+  const shared = build(site, memoryOf(lines), { shared: true }).file
+  assert.deepEqual(power(shared), ['gedruckt', 'gedruckt', 'von Leuten', 'gedruckt'])
+  assert.deepEqual(shared.get('birds').get(idOf(fourth)).o, ['Power text'])
+  // A printed text that was typed in for every card that prints its English stands on every one.
+  const all = build(site, memoryOf([{ ...lines[0], on: undefined }, lines[2]])).file
+  assert.deepEqual(power(all), ['gedruckt', 'gedruckt', 'gedruckt', 'gedruckt'])
+  assert.ok(!dump(all).includes('von Leuten'))
+
+  // And from a workbook, through the importer: the line from elsewhere stays in the memory, and the
+  // text typed into the workbook is the one that is built.
+  const before = new Memory({ site: 'wingsearch', language: 'zz' })
+  for (const line of lines.slice(1)) before.lines.set(`${line.kind}\u0000${line.en}\u0000${line.ctx}`, line)
+  const { memory } = imported(site, 'zz', madeUpWorkbook({ birds: { [first]: { 'Power text': 'getippt' }, [second]: { 'Power text': 'getippt' } } }), before)
+  assert.equal(memory.get('power', sharedPower, first).t, 'von Leuten', 'the importer changes no line that is not from a workbook')
+  assert.deepEqual(memory.get('power', sharedPower).on, [first, second])
+  assert.deepEqual(power(build(site, Memory.parse(memory.text())).file), ['getippt', 'getippt', 'von Leuten', undefined])
 })
 
 test('a line whose English no card has any more is not built', () => {
