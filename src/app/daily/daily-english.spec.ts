@@ -1,8 +1,11 @@
-import { Component, WritableSignal, signal } from '@angular/core'
+import { Component, NO_ERRORS_SCHEMA, WritableSignal, signal } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { RouterLink, provideRouter } from '@angular/router'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { AnalyticsService } from '../analytics.service'
+import { BirdCardComponent } from '../bird-card/bird-card.component'
+import { CountService } from '../count.service'
+import { IconizePipe } from '../iconize.pipe'
 import { BirdCard } from '../store/app.interfaces'
 import { initialState } from '../store/app.reducer'
 import { birdCards } from '../store/card-data'
@@ -107,16 +110,21 @@ describe('DailyPageComponent in another language', () => {
     ? { ...card, 'Common name': 'Fischadler', translated: ['Common name'] } : { ...card, translated: [] })
   const osprey = cards.find(card => card['Common name'] === 'Fischadler')
 
-  function open(state: object = elsewhere(cards)) {
+  // `countsGames`: whether the build counts the puzzle's games without cookies, which the two sheets then say.
+  function open(state: object = elsewhere(cards), countsGames = false) {
     const [year, month, day] = dateOf(TODAY).split('-').map(Number)
     jasmine.clock().mockDate(new Date(year, month - 1, day, 12))
     counting = signal(false)
     TestBed.resetTestingModule()
     TestBed.configureTestingModule({
       imports: [DailyPageComponent],
+      // The reveal draws the day's bird with the list's own card, which belongs to the list's module.
+      declarations: [BirdCardComponent, IconizePipe, TranslatePipe],
+      schemas: [NO_ERRORS_SCHEMA],
       providers: [
         provideMockStore({ initialState: state }), provideRouter([]), TranslatePipe,
         { provide: AnalyticsService, useValue: { counting, sendEvent: () => undefined } },
+        { provide: CountService, useValue: { countsVisits: countsGames, countsViews: countsGames, birdle: () => undefined } },
       ],
     })
     store = TestBed.inject(MockStore)
@@ -178,6 +186,23 @@ describe('DailyPageComponent in another language', () => {
     one('app-daily-stats .clear').dispatchEvent(new MouseEvent('click'))
     fixture.detectChanges()
     expect(all('app-daily-stats .sure, app-daily-stats .clear-yes, app-daily-stats .clear-no').map(english)).toEqual([true, true, true])
+  })
+
+  // On a build that counts games without cookies both sheets have a sentence more, a row like the others.
+  it('marks the sentence about the count without cookies in both sheets, and not once the language has it', () => {
+    open(elsewhere(cards), true)
+    const lines = () => all('app-daily-help .counted-all, app-daily-stats .counted-all')
+    expect(lines().length).toBe(2)
+    expect(lines().map(line => line.textContent)).toEqual([WORDS.countedAll, WORDS.countedAll])
+    expect(lines().map(english)).toEqual([true, true])
+
+    const state = elsewhere(cards) as { app: { translatedContent: object } }
+    store.setState({ app: { ...state.app, translatedContent: {
+      ...state.app.translatedContent, [WORDS.countedAll]: { Translated: 'Gezählt wird ohne Cookies.' },
+    } } })
+    fixture.detectChanges()
+    expect(lines().map(line => line.textContent)).toEqual(['Gezählt wird ohne Cookies.', 'Gezählt wird ohne Cookies.'])
+    expect(lines().every(unmarked)).toBe(true)
   })
 
   it('marks in a row what is English: a name the language file lacks, a tile whose sentence is, a word', () => {
@@ -243,9 +268,12 @@ describe('DailyPageComponent in another language', () => {
     guess(wrong[0])
     page.giveUp()
     fixture.detectChanges()
-    for (const selector of ['.result', '.kicker', '.name', '.share', '.card', '.results', '.says', '.next', '.plate img'])
+    for (const selector of ['.result', '.kicker', '.name', '.share', '.results', '.says', '.next'])
       expect(english(one(`app-daily-reveal ${selector}`))).withContext(selector).toBe(true)
-    expect(one('app-daily-reveal .plate img').getAttribute('alt')).toBe(`Picture of ${answer['Common name']}`)
+    // The bird's card is one button. Its name is English here and cannot say so: a mark on the
+    // button would be the language of the whole card inside it, whose texts say their own.
+    expect(one('app-daily-reveal .card').getAttribute('aria-label')).toBe(`Open the card of ${answer['Common name']}`)
+    expect(unmarked(one('app-daily-reveal .card'))).toBe(true)
     // The bird's own values: each tile's sentence is English here, and the scientific name is Latin.
     expect(all('app-daily-reveal app-daily-tile').map(english).filter(Boolean).length).toBeGreaterThan(4)
     expect(unmarked(one('app-daily-reveal .latin'))).toBe(true)
