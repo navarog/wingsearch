@@ -1910,19 +1910,22 @@ on the site's own page**:
 for every bird the browser must draw a stroke on the coast's paths and on no other and smooth no fill,
 and a picture of the map where it stands in the page is handed to the build's own measure (`scripts/bird-side/site-maps.py`, which needs `python3`),
 by which no pixel may have another colour than it must have along the edges two areas share and away from them.
-That is a test for every two birds, in the order of the part's index, so a bird that gets the part makes no test longer: the measure is most of a test's time.
-What is to be compared on a map is worked out from the page's own rules, in plain Python, which takes up to 16 s for a map of the whole world and a few seconds for most.
-Before its first picture the measure finds the edges of all the lands,
-which takes some 7 s and is the same for every page:
-a test hands the measure a folder of its worker's own to keep them in,
-so a worker finds them once and not once a test (`scripts/bird-side/test_site_maps.py` holds what is kept to what is found).
-With five maps a test, as the tests were cut while twenty birds had the part, the longest tests of 110 birds would take most of a minute.
-A test loads its first bird from the card's address and the page then goes on to the next bird ([open-page.ts](open-page.ts)); the pictures of every map were the same, byte for byte, taken either way.
+That is a test for every five birds, in the order of the part's index, so a bird that gets the part makes no test longer: the measure is most of a test's time, a second or two a picture.
+What is to be compared on a map is worked out by the build's tool from the page's own rules, and nearly all of that work was one question, which paths hold this point.
+`scripts/bird-side/site-maps.py` answers it sooner and the same (`scripts/bird-side/test_site_maps.py` holds its answer to the build's):
+as the build asks it,
+a map of the whole world took 12 to 16 s and the longest tests of five of today's maps would take most of a minute.
+A test loads its first bird from the card's address and the page then goes on to each next bird ([open-page.ts](open-page.ts));
+the pictures of every map were the same,
+byte for byte,
+taken either way.
 The measure's floors, which say that enough pixels were compared for the count to mean anything, hold for the maps of each test together, which asks more than the maps of all the birds together did.
-That is why a test has two maps and not one:
-three of today's maps would fall under the floors alone (a map of a coast and a few islands has next to nothing to compare),
-and each pair of the list passes together,
-at both sizes.
+Of today's maps three are under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
+and of the tests of five the one that comes nearest has 1.14 times what its floor asks.
+The tests follow the index, so a bird that gets the part moves the birds after it from test to test.
+**A test that falls under a floor with no pixel wrong has small maps that came to stand together, and says nothing against a map.**
+Of the orders today's birds could stand in, about one in fourteen has such a test at the desktop's size, and none at the phone's, where a map has five times the pixels.
+More maps a test make that rarer and every such test longer: with eight a test it is three orders in a thousand.
 A test of its own gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
 Another gives an area of a map a stroke that is as clear as glass, to see the look at the map's lines find it: it is asked of the styles alone, with nothing drawn.
 In another language of the site the page above the part must speak that language,
@@ -2017,7 +2020,7 @@ A look that loads a card's page took 1.6 to 2.8 seconds in those runs, so such a
 There are two ways to keep such a test short, and those nine now go one of them or both:
 
 - **The loop goes around `test()`, not inside it.**
-  A test a language, a test a bird, a test for every two birds: a language or a bird more is then a test more, and no test gets longer.
+  A test a language, a test a bird, a test for every five birds: a language or a bird more is then a test more, and no test gets longer.
   A list the site ships (the index of the birds that have the part about the bird, the file of the plates' credits) is read from the build when the tests are listed, so the tests follow it.
   Where every test of such a loop has to make the same pass first (the cards with the tallest credits are found in English),
   fewer and longer tests cost less in all;

@@ -26,7 +26,7 @@ import { type Shift, watchThePage } from './page-watch'
 // The birds are taken from the list the site ships, so a bird that is added is tested without a
 // line here. What is held on every bird is held in a test a bird, so that no test grows with the
 // list: the page whole against its record, every picture, every box, the fonts and the way out.
-// The maps are held in a test for every two birds, and the late credit of a plate in a test a
+// The maps are held in a test for every five birds, and the late credit of a plate in a test a
 // bird that has a plate. Three birds that differ stand for the others where a test is
 // long: a long page of a bird of North America (Trumpeter Swan), a bird of another continent that
 // has a historical plate (Red Junglefowl) and a short page (Sri Lanka Frogmouth).
@@ -126,18 +126,11 @@ function passed(slug: string) {
   if (!existsSync(file)) writePassed(passedPages, [slug])
   return `file://${file}`
 }
-let keptEdges: string | null = null
-/**
- * A folder of this worker's own for the measure of a map's pixels to keep the edges of the lands in: they are
- * the same for every page, and the measure takes some 7 s to find them, which a worker then pays once and not
- * once a test (scripts/bird-side/site-maps.py says what is kept).
- */
-const kept = () => keptEdges ??= mkdtempSync(join(tmpdir(), 'bird-side-kept-'))
-// The folders go when the worker does. Not in an `afterAll`: a hook for all tests of a file makes the runner
+// The folder goes when the worker does. Not in an `afterAll`: a hook for all tests of a file makes the runner
 // hand the file's tests to its workers, and to the workflow's shards, in a few large pieces and not one by one,
 // and the tests of the birds would then run one after the other in a few workers.
 process.on('exit', () => {
-  for (const folder of [passedPages, keptEdges]) if (folder) rmSync(folder, { recursive: true, force: true })
+  if (passedPages) rmSync(passedPages, { recursive: true, force: true })
 })
 
 /**
@@ -382,8 +375,8 @@ async function leaves(page: Page, way: WayOut, path: string) {
 }
 
 // One page is opened for a bird at each size, and everything that is held on every bird but its map is looked at
-// on it. (The map is held by the tests of the maps further down, a test for every two birds: the measure of a
-// map's pixels takes some seconds a picture, and more before its first.) A bird's page is opened at its card's
+// on it. (The map is held by the tests of the maps further down, a test for every five birds: the measure of a
+// map's pixels takes a second or two a picture.) A bird's page is opened at its card's
 // own address, as a link opens it, or over the list that is there, as a press on a tile opens it: the birds take
 // the two roads in turn.
 //
@@ -1056,7 +1049,7 @@ function measure(folder: string) {
   let run: SpawnSyncReturns<string>
   try {
     writePassed(pages, slugs)
-    run = spawnSync(process.env.PYTHON || 'python3', ['-I', '-B', 'scripts/bird-side/site-maps.py', folder, pages, kept()], {
+    run = spawnSync(process.env.PYTHON || 'python3', ['-I', '-B', 'scripts/bird-side/site-maps.py', folder, pages], {
       cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024,
     })
   } finally {
@@ -1102,36 +1095,40 @@ const mapLines = (page: Page) => side(page).locator('svg.rangemap').evaluate(svg
   }
 })
 
-// A test for every two birds, in the order of the part's index, so a bird that gets the part adds a
-// map to the last test or a test, and no test grows with the list. The measure is the time: what is
-// to be compared on a map is worked out from the page's own rules, in plain Python, and takes up to
-// 16 s for a map of the whole world and a few seconds for most, where a bird's page and the picture
-// of its map take a second or two. (Before its first picture the measure finds the edges of all the
-// lands, some 7 s: a worker keeps those, `kept()`.) With five maps a test, as the tests were cut when
-// twenty birds had the part, the longest tests of 110 birds would take 43 to 55 s on the machine
-// where two take what is said below.
+// A test for every five birds, in the order of the part's index, so a bird that gets the part adds a
+// map to the last test or a test, and no test grows with the list. The measure is most of the time: it
+// takes a second or two a picture, most for a map of the whole world, where a bird's page and the
+// picture of its map take a second. (What is to be compared on a map is worked out by the build's
+// tool from the page's own rules. scripts/bird-side/site-maps.py answers the one question that was
+// nearly all of that work sooner, and the same: as the build asks it, a map of the whole world took
+// 12 to 16 s, and the longest tests of five of today's maps would take 43 to 55 s.)
 //
 // Each test hands the measure its own pictures, so the measure's floors (so many pixels compared
 // for each picture, on the sum) hold for the maps of each test together, where they held for the
-// maps of all the birds together: that asks more. A test whose maps are both of small islands could
-// fall under the floor where the whole list would not; of today's maps three would fall under it
-// alone (a map of a coast and a few islands has next to nothing to compare), and each pair of the
-// list passes together, at both sizes. One map a test is therefore not the cut.
+// maps of all the birds together: that asks more. A test whose maps are all of small islands could
+// fall under the floor where the whole list would not, and the fewer maps a test has the sooner
+// that happens. Of today's 110 maps three are under a floor alone at the desktop's size (a map of a
+// coast and a few islands has next to nothing to compare), and of the tests of five the one that
+// comes nearest has 1.14 times what its floor asks. The tests follow the index, so a bird that gets
+// the part moves the birds after it from test to test: of the orders today's birds could stand in,
+// about one in fourteen has a test under a floor at the desktop's size, and none at the phone's,
+// where a map has five times the pixels. A test that falls under a floor with no pixel wrong has
+// small maps that came to stand together; it says nothing against a map.
 //
-// A test loads its first bird from the card's address, and the page then goes on to the next bird
+// A test loads its first bird from the card's address, and the page then goes on to each next bird
 // (e2e/open-page.ts). The pictures of all the maps were the same, byte for byte, taken either way
 // (7 Dec 2026, at both sizes of the window).
-const MAPS_A_TEST = 2
+const MAPS_A_TEST = 5
 for (let first = 0; first < BIRDS.length; first += MAPS_A_TEST) {
   const birds = BIRDS.slice(first, first + MAPS_A_TEST)
   const which = birds.length > 1 ? `${birds[0].name} to ${birds.at(-1).name}` : birds[0].name
   const title = `the map on the site draws the coast and no other line, and leaves no seam between two areas (${which})`
   test(title, async ({ page, context, baseURL }) => {
-    // 30 s for the first page and for the measure to begin, and 20 s a map. On 7 Dec 2026 a test of two took
-    // 4 to 23 s at the desktop's size and 6 to 25 s at the phone's, on a busy machine at four workers; in the
+    // 40 s for the first page and for the measure to begin, and 20 s a map. On 7 Dec 2026 a test of five took
+    // 9 to 19 s at the desktop's size and 15 to 22 s at the phone's, on a busy machine at four workers; in the
     // workflow the one test of all the maps took 0.8 to 1.3 times what it took on that machine, when twenty birds
     // had the part.
-    test.setTimeout(30_000 + birds.length * 20_000)
+    test.setTimeout(40_000 + birds.length * 20_000)
     await visitor(context, baseURL)
     const { coast, areas } = landsOf()
     const width = await tallWindow(page)
@@ -1170,8 +1167,7 @@ for (let first = 0; first < BIRDS.length; first += MAPS_A_TEST) {
 // The measure sees what the site draws: with the land of one map a shade off its colour, it says so. (A shade
 // of the land, and no line: a map with a border is drawn nowhere, not for a test either.)
 test('the measure of the map’s seams says so when the land of a map is a shade off its colour', async ({ page, context, baseURL }) => {
-  // On 7 Dec 2026 the test took 3 to 5 s on a busy machine, with the edges of the lands kept by its worker; where
-  // the measure has to find them first it takes 7 s more.
+  // On 7 Dec 2026 the test took 3 to 5 s on a busy machine.
   test.setTimeout(60_000)
   await visitor(context, baseURL)
   await tallWindow(page)

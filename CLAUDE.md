@@ -501,12 +501,12 @@ and a file on neither list,
 a new kind of file in a folder of its own,
 a pinned source of each kind and a page the record lacks are each refused.
 It runs `scripts/bird-side/test_site_maps.py`,
-which holds what `scripts/bird-side/site-maps.py` keeps from one run to the next,
-the edges of the lands that the build's measure of a map's pixels finds before its first picture,
-to what the build's own function finds:
-found once and read after that,
-the same edges either way,
-and a kept file that is cut short or was kept for another base is not read.
+which holds the answer `scripts/bird-side/site-maps.py` gives the build's measure of a map's pixels to its one costly question,
+which paths hold a point,
+to the build's own answer:
+on rings made up for the test,
+on the base's own rings,
+and on the edges the build's function finds with either.
 The four scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
 It also holds the folders to holding no pinned source,
 the first layout's generator to being gone,
@@ -867,7 +867,7 @@ where the row's names carry the card's address and not the puzzle's;
 when a picture and the lands of the map are asked for,
 and a map whose lands come late;
 that every bird's map draws no stroke but the coast's and passes the build's own measure of its pixels,
-in a test for every two birds;
+in a test for every five birds;
 that the measure of a map's pixels sees a land a shade off its colour,
 and the look at a map's lines an area that is given a stroke;
 another language of the site;
@@ -3257,7 +3257,16 @@ The pages come in batches, and nothing here is written for a number of them: a t
   to the build's own measure (`scripts/bird-side/site-maps.py`):
   along every edge two areas share and away from the edges,
   no pixel may have another colour than it must have.
-  Before its first picture the measure finds the edges of all the lands, the same for every page: the tests hand it a folder of each worker's own to keep them in, so a worker finds them once.
+  What is compared on a map is worked out by the build's tool,
+  and nearly all of that work was one question,
+  which paths hold a point:
+  `site-maps.py` answers it sooner and the same,
+  and `test_site_maps.py` holds its answer to the build's.
+  The measure's floors,
+  so many pixels compared for each picture,
+  hold for the five maps of a test together:
+  a batch can bring small maps to stand together in a test,
+  which then falls under a floor with no pixel wrong and says nothing against a map (`e2e/README.md` has the numbers).
   It tries the measure with a land a shade off its colour, never with a drawn line, and the look at the lines with a stroke as clear as glass.
 - **What a page with the part costs** (measured on 6 Dec 2026 at a server that answers as Pages does, gzip and `max-age=600`, for the Trumpeter Swan, the Red Junglefowl and the Sri Lanka Frogmouth):
   opened and not scrolled,
@@ -3303,8 +3312,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `e2e/bird-side.spec.ts` holds the credit back,
   lets it go and requires every part of the sheet to begin where it began:
   for every bird at the widths of each layout in English,
-  and in every other language for one bird on a screen 320px wide,
-  where the test then goes on to the other birds and holds each credit to the room that page held before its credit came.
+  and in every other language for one bird of every twenty on a screen 320px wide,
+  where the test then goes on to the other birds of its twenty and holds each credit to the room that page held before its credit came.
 - **On paper.**
   A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
   Where a page has it,

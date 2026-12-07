@@ -11,8 +11,8 @@
 //                                    check cannot quietly stop looking
 //   scripts/bird-side/test_take_in.py  the way in itself, on a hand-over made from the repository's
 //                                    own pages in a folder of temporary files, and on changed copies
-//   scripts/bird-side/test_site_maps.py  what the measure of a map's pixels keeps from one run to the
-//                                    next, against what the build's own tool finds
+//   scripts/bird-side/test_site_maps.py  the quicker answer the measure of a map's pixels is given to
+//                                    its one costly question, against the build's own answer
 //
 // What needs the pinned sources is test/bird-side-sources.test.mjs, which is skipped without them.
 // The scripts are plain Python, with no package to install, and make no request.
@@ -114,19 +114,23 @@ test('the way in takes a hand-over of the repository’s own pages as it is, and
   assert.match(done.stdout, new RegExp(`^test_take_in: ${cases.length} cases, ${cases.length} as they should be$`, 'm'))
 })
 
-// site-maps.py hands the build's measure of a map's pixels the pictures a browser test took. Before its
-// first picture the measure finds the edges of all the lands, the same for every page, and with a folder
-// to keep them in the tool has them found once and read after that. What is read has to be what the
-// build's own function finds, or the measure would be of other edges: test_site_maps.py holds the two
-// to each other, and a kept file that is cut short or is another base's to not being read.
-test('what the measure of a map’s pixels keeps from one run to the next is what the build’s tool finds', needsPython, () => {
+// site-maps.py hands the build's measure of a map's pixels the pictures a browser test took. What is
+// compared on a map is worked out by the build's tool, and nearly all of that work is one question,
+// which paths hold this point, which the build answers by going round each ring whole. The tool answers
+// it from bands of each ring's edges, in a fraction of the time. An answer that differed from the build's
+// would make the measure one of other edges: test_site_maps.py holds the two to each other, on rings
+// made up for it, on the base's own, and on the edges the build's function finds with either.
+test('the measure of a map’s pixels is told which paths hold a point as the build’s own tool tells it', needsPython, () => {
   const done = run('test_site_maps.py')
   assert.equal(done.status, 0, done.stdout + done.stderr)
   assert.doesNotMatch(done.stdout, /^NOT SO/m)
   const cases = done.stdout.split('\n').filter(line => line.startsWith('ok '))
-  for (const kind of [/an empty folder: .+ found by the build’s own function, once, and kept in one file/, /edges to keep: borders between two lands, and coast/,
-    /the folder again: the edges are read, not found, and are what was found/, /a file cut short is not read: the edges are found again/,
-    /a file kept for another base, under another name, is not read/, /any other set of paths are found as before, each time, and not kept/])
+  for (const kind of [/the build’s own way is in place until the quicker one is asked for, which hands the build’s back/,
+    /rings made up for the test: every point gets the build’s answer, at the heights where an edge begins, ends or changes its band/,
+    /a ring whose points are not whole numbers, and a point that has no height, are left to the build’s way/,
+    /the base’s own rings: points beside their corners, .+ get the build’s answer/,
+    /the edges of all the lands, as the measure finds them before its first picture, are the same lists either way/,
+    /the edges of a page’s areas, .+ are the same lists either way/])
     assert.ok(cases.some(line => kind.test(line)), `no case of: ${kind}`)
   assert.match(done.stdout, new RegExp(`^test_site_maps: ${cases.length} cases, ${cases.length} as they should be$`, 'm'))
 })
