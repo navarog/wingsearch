@@ -5,7 +5,7 @@ import { Observable } from 'rxjs'
 import { first, flatMap, tap } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard, englishOnly } from '../../store/app.interfaces'
 import { compatibleBirdIdsFor, RelatedBonusCard, relatedBonusCards } from '../../store/carousel-bonuses'
-import { TranslatePipe } from '../../translate.pipe'
+import { Fill, TranslatePipe } from '../../translate.pipe'
 
 @Component({
   standalone: false,
@@ -73,8 +73,13 @@ export class BonusCardDetailComponent implements OnInit {
   }
 
   /** A text of the interface in the site's language, where the template needs it as a string. */
-  words(text: string): string {
-    return this.translate.transform(text)
+  words(text: string, fill?: Fill): string {
+    return this.translate.transform(text, fill)
+  }
+
+  /** Whether such a text is shown in English inside another language. */
+  english(text: string): boolean {
+    return this.translate.inEnglish(text)
   }
 
   // The card and carousel sizes are pure CSS now; only the layout switch is left, and it has to

@@ -63,7 +63,12 @@ class TranslatedWords {
  * string; test/interface-words.test.mjs fails on a text that is written any other way.
  *
  * However many of these there are, they read the one table above: none builds a table of its own.
+ *
+ * It is provided in the root injector, so that a component, a directive or a pipe can ask for it
+ * wherever it is drawn: a spec that draws a symbol or a ruling's source does not have to know that
+ * their names are looked up.
  */
+@Injectable({ providedIn: 'root' })
 @Pipe({
   standalone: false,
   name: 'translate'

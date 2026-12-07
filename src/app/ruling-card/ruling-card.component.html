@@ -7,15 +7,18 @@
     } @else {
       <h2 appWords="Official ruling"></h2>
     }
+    <!-- The two names are bound and not said with appLabel: this panel is also drawn where the
+         site's directives are not at hand. -->
     @if (card.source.startsWith('http')) {
       <a appAnalyticsEvent="Ruling source" [eventLabel]="card.id"
         [href]="card.source" target="_blank" rel="noopener noreferrer"
-        appLabel="Ruling source: {source}" [fill]="{ source: card.source | rulingSource }">
+        [attr.aria-label]="words('Ruling source: {source}', { source: card.source | rulingSource })">
         <mat-icon svgIcon="externalLink"></mat-icon>
       </a>
     }
     @if (!card.source.startsWith('http')) {
-      <a [matTooltip]="card.source" matTooltipClass="words-in-english" role="img" appLabel="Ruling source: {source}" [fill]="{ source: card.source | rulingSource }">
+      <a [matTooltip]="card.source" matTooltipClass="words-in-english" role="img"
+        [attr.aria-label]="words('Ruling source: {source}', { source: card.source | rulingSource })">
         <mat-icon svgIcon="externalLink"></mat-icon>
       </a>
     }

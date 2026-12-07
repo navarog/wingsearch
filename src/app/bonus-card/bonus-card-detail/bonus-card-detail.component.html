@@ -17,7 +17,9 @@
       @if (data.card.rulings.length) {
         <div class="rulings" [ngClass]="{'negative-margin': !data.card.Note}">
           @if (data.card.rulings.length) {
-            <h2 appWords="Official rulings"></h2>
+            <!-- In `{{ }}` and not with appWords, like the two names below: this part is also drawn
+                 where the site's directives are not at hand. -->
+            <h2 [appEnglish]="english('Official rulings')">{{ words('Official rulings') }}</h2>
           }
           <div>
             @for (ruling of data.card.rulings; track ruling) {
@@ -28,13 +30,13 @@
                 <span class="marks">
                   @if (ruling.source.startsWith('http')) {
                     <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
-                      appLabel="Ruling source: {source}" [fill]="{ source: ruling.source | rulingSource }">
+                      [attr.aria-label]="words('Ruling source: {source}', { source: ruling.source | rulingSource })">
                       <mat-icon svgIcon="externalLink"></mat-icon>
                     </a>
                   }
                   @if (!ruling.source.startsWith('http')) {
                     <a [matTooltip]="ruling.source" matTooltipClass="words-in-english" role="img"
-                      appLabel="Ruling source: {source}" [fill]="{ source: ruling.source | rulingSource }">
+                      [attr.aria-label]="words('Ruling source: {source}', { source: ruling.source | rulingSource })">
                       <mat-icon svgIcon="externalLink"></mat-icon>
                     </a>
                   }

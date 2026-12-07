@@ -1,5 +1,6 @@
-import { Component, Input } from '@angular/core'
+import { Component, Input, inject } from '@angular/core'
 import { BirdCard, BonusCard, RulingCard, englishOnly, isBonusCard } from '../store/app.interfaces'
+import { Fill, TranslatePipe } from '../translate.pipe'
 
 /**
  * A ruling in the result list (issue #46). Not a card: it is prose, so it lays out as a full-width panel
@@ -16,6 +17,7 @@ import { BirdCard, BonusCard, RulingCard, englishOnly, isBonusCard } from '../st
   styleUrls: ['./ruling-card.component.scss']
 })
 export class RulingCardComponent {
+  private translate = inject(TranslatePipe)
 
   @Input()
   card: RulingCard
@@ -39,6 +41,11 @@ export class RulingCardComponent {
   /** Whether the card's name is the English one, because the language's file has none for it. */
   nameInEnglish(card: BirdCard | BonusCard): boolean {
     return englishOnly(card, isBonusCard(card) ? 'Bonus card' : 'Common name')
+  }
+
+  /** A text of the interface in the site's language, where the template needs it as a string. */
+  words(text: string, fill?: Fill): string {
+    return this.translate.transform(text, fill)
   }
 
   toggle(event: MouseEvent) {
