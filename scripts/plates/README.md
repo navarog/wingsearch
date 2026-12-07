@@ -733,6 +733,7 @@ masks:
 | Anhinga (14) | the painted scene behind the two birds is taken away; the birds and the trunk they sit on stay, and the trunk fades where it was cut | background removed, edges softened |
 | Andean Condor (604) | the cut took the pale ruff and the pale wing feathers for paper, drawing and all, and left scan paper between the legs: the bird's own mask stands, so those parts show as the scan has them, and the rock fades where the plate's bottom line cut it | background removed, edges softened |
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
+| Desert Wheatear (380) | the painted hills, rocks and plants behind the three birds are taken away; the left bird's white wing lining and belly stand as its mask outlines them; a soft patch of rock or earth is kept under each bird | background removed, edges softened |
 | Western Rockhopper Penguin (703) | the painted rocks, sea and water behind and in front of the two penguins are taken away, with the scale mark and the initials in them; the birds' white fronts come back from the scan in its own tone; a soft patch of the rock is kept under the feet | background removed, edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the

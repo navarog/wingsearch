@@ -1124,7 +1124,7 @@ describe('historical plates', () => {
       expect(text(row('Andean Condor').querySelector('.edited'))).toBe('Edited for Wingsearch: background removed, edges softened')
       expect(row('American Robin').querySelector('.edited')).toBeNull()
       const edited = Object.values(credits).filter(credit => credit.edited)
-      expect(edited.length).toBe(7)
+      expect(edited.length).toBe(8)
       expect(all.filter(found => found.querySelector('.edited')).length).toBe(edited.length)
     })
 
