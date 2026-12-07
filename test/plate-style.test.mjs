@@ -451,6 +451,41 @@ test('the plates the READMEs name as edited are the edited plates of the pack, e
         assert.match(section, new RegExp(`\\(${id}\\)`), `scripts/plates/README.md no longer names the plate ${id} that was left as it is`)
 })
 
+// The rules' fade is 28 pixels of the card wide. A plate may have a wider one on an edge where 28 does
+// not give what the rules ask for, and its row of the README's table then names the width, so that a
+// reader of the table knows which plates depart from the rule, and by how much.
+const FADE = 28
+const fadeProblems = (readme, records) => {
+    const section = readme.slice(readme.indexOf('\n## The edit\n'), readme.indexOf('\n## The frame on a card\'s page\n'))
+    const found = []
+    for (const id of Object.keys(records).filter(id => records[id].edit)) {
+        const row = new RegExp(`^\\| [^|(]+ \\(${id}\\) \\|([^|]*)\\|`, 'm').exec(section)?.[1] ?? ''
+        const said = [...row.matchAll(/over (\d+) pixels of the card/g)].map(match => Number(match[1])).filter(width => width !== FADE)
+        const has = [...new Set(records[id].edit.ops.filter(op => op.op === 'fade' && op.width !== FADE).map(op => op.width))]
+        for (const width of has)
+            if (!said.includes(width)) found.push(`${id} ${records[id].bird}: a fade over ${width} pixels of the card, which its row of the table does not name`)
+        for (const width of said)
+            if (!has.includes(width)) found.push(`${id} ${records[id].bird}: its row of the table names a fade over ${width} pixels of the card, which it does not have`)
+    }
+    return found
+}
+
+test('a fade is 28 pixels of the card wide, and a plate with another width names it in its row of the README\'s table', () => {
+    const readme = read('scripts/plates/README.md')
+    assert.deepEqual(fadeProblems(readme, now.records), [])
+    assert.match(readme.replace(/\s+/g, ' '), new RegExp(`fades to nothing over ${FADE} pixels of the card, or over a width that the plate's row of the table below names`),
+        'scripts/plates/README.md no longer says how wide a fade is')
+
+    // The rule finds a wider fade that no row names, and a row that names a width its plate does not have.
+    const id = edited.find(id => now.records[id].edit.ops.some(op => op.op === 'fade' && op.width === FADE))
+    const wider = structuredClone(now.records)
+    wider[id].edit.ops.find(op => op.op === 'fade').width = 60
+    assert.deepEqual(fadeProblems(readme, wider), [`${id} ${now.records[id].bird}: a fade over 60 pixels of the card, which its row of the table does not name`])
+    const row = new RegExp(`^(\\| [^|(]+ \\(${id}\\) \\|[^|]*)(\\|)`, 'm')
+    assert.deepEqual(fadeProblems(readme.replace(row, '$1, over 60 pixels of the card $2'), now.records),
+        [`${id} ${now.records[id].bird}: its row of the table names a fade over 60 pixels of the card, which it does not have`])
+})
+
 // A later pass over the plates looks at more of them than it edits. The folder's README names, between
 // two pairs of marks, the plates that were looked at and are good as they are, and the plates that are
 // faulted and could not be mended and so stay as they were. Such a plate has no edit: its file is the

@@ -675,7 +675,8 @@ what the pack keeps of an edit.
 opacity of the cut and nothing else: `remove-frame` (the scan is cut again from a box just inside
 a drawn frame), `recut` (cut again with other settings), `remove-background` (what lies outside
 the bird's mask, and a perch's, is made clear; a soft ground patch may be kept under the feet) and
-`fade` (a straight cut edge fades to nothing over 28 pixels of the card). Every pixel that shows
+`fade` (a straight cut edge fades to nothing over 28 pixels of the card, or over a width that
+the plate's row of the table below names). Every pixel that shows
 is a pixel of the scan, scaled to the card. Nothing is drawn, filled, repainted, recoloured or
 mirrored, and the bird itself is never faded. The tool has one operation that changes colour,
 `levels` (every pixel times one number); the pack takes no plate with it, and the import refuses

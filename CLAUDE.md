@@ -314,6 +314,9 @@ the three plates that were looked at and left are the files they were,
 a plate that the folder's README lists as looked at and left in a later batch,
 or as not mended,
 has no edit and is the cutter's own picture,
+a fade that is wider than the rules' 28 pixels of the card is named,
+with its width,
+in its plate's row of the folder's README,
 the tool is plain code that loads the cutter and names no model outside the mask step,
 its folder holds no weights,
 every note a file of the tool names is a file of the repository,
@@ -4673,7 +4676,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `recut` (the cutter again, with a box or other numbers),
     `remove-frame` (cut from a box just inside a drawn frame),
     `remove-background` (what lies outside the bird's mask and a perch's is made clear;
-    a soft patch of ground may be kept under the feet) and `fade` (a straight cut edge fades to nothing over 28 pixels of the card).
+    a soft patch of ground may be kept under the feet) and `fade` (a straight cut edge fades to nothing over 28 pixels of the card,
+    or over a wider way on an edge where 28 does not give what the rules ask for:
+    the plate's row of the table in the folder's README then names the width,
+    and `test/plate-style.test.mjs` fails on a wider fade that no row names).
     Every pixel that shows is a pixel of the scan, scaled; a fade ends in transparency and never in a paper tone, because the site draws a plate on two papers.
     Nothing is drawn, filled, repainted, recoloured or mirrored.
     The tool has a fifth operation, `levels`, which changes a colour: the import refuses a plate with it.
