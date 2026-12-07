@@ -658,7 +658,8 @@ below). What is known of them and kept:
   between the feet of the Blue-Headed Parrot (613, 46) and of the Spectacled Owl (683, 43), and
   in the fork of a twig beside the Roadside Hawk (667, two bits of 94 and 53). On the site's
   white ground they do not show.
-- The Roadside Hawk's branches end in a straight line where the plate's ruled frame was, and
+- The Roadside Hawk's branches ended in a straight line where the plate's ruled frame was
+  (they fade there since the plate was edited: "The edit", below), and
   the sand under the Variable Oystercatcher is ragged at the right, where its wash fades into
   the paper.
 - Two plates show another plumage than the one the card's name or picture brings to mind. The
@@ -745,6 +746,7 @@ masks:
 | Great Cormorant (393) | the cut ended at the page's inset edge and sliced the lowest toe of the adult's front foot in a straight line, and it kept a block of painted water under the young bird's bill: it is cut again down to just under the toe, above the caption, the water and the gutter's shadow at the left are taken away, and the ground fades where the box cuts it | recut, background removed, edges softened |
 | Green Heron (141) | the cut looked for a page inside the scan and so took the tail's tip and the ends of the front foot's toes, with a claw, in straight lines: it is cut again from the whole scan, which has them, and the stump and the branch fade where the scan's lower edge cuts them | recut, edges softened |
 | Red-Tailed Comet (2010) | a painted landscape stood in a vignette behind the two flying birds, which do not touch it, and the page's edge cut the rock at the right in a straight line: the landscape is taken away round the birds' own outlines and the rock fades where it was cut; the perched bird, its flowering plant and the rock are the cut's own | background removed, edges softened |
+| Roadside Hawk (667) | the trunk and the branch above it ran into the plate's ruled frame and ended at the right in one straight cut, and two thin twigs ended flat at the top and at the left where they ran into it: the three ends fade, and nothing else is changed; no part of the bird lies where it fades | edges softened |
 | Satyr Tragopan (428) | the cut took the shaded left margin of the scan for the page's edge, so the bill, the forehead and the front of the crest ended in a straight line and a block of that shaded paper stood over the head: it is cut again from a box that begins left of the bill, with the margin's shade counted as paper, and the head is whole | recut |
 | Snowy Owl (224) | the three owls stood before a painted scene of sky, mountains, sea and ice, which the scan ends in a straight line at the right, and the cut had taken the white owl's head and back and the large owl's face and breast for paper, drawing and all: the scene is taken away and the birds' own mask stands, so the owls show as the scan has them, on the rock the large one stands on | background removed |
 | Surfbird (594) | the two birds fly before a painted scene, which the cut kept as a block of sea and cloud with straight ends at the left, the right and the bottom, with blots of the sky's wash round the upper bird and pieces of the lettering under the block: the scene and the lettering are taken away, and both birds stay whole by their mask | background removed |
