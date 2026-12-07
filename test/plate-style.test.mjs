@@ -486,6 +486,29 @@ test('a fade is 28 pixels of the card wide, and a plate with another width names
         [`${id} ${now.records[id].bird}: its row of the table names a fade over 60 pixels of the card, which it does not have`])
 })
 
+// A fade never reaches the bird: the tool makes none without the bird's mask, also on a plate where nothing
+// else is taken away. The list of credits speaks of the program that marked a bird's outline only where a
+// background was taken away, so the notes say the rest, and say it of no number of plates.
+const fadeMaskProblems = records => Object.entries(records)
+    .filter(([, plate]) => plate.edit?.ops.some(op => op.op === 'fade') && !plate.edit.masks?.bird)
+    .map(([id, plate]) => `${id} ${plate.bird}: an edge fades and the edit names no mask of the bird`)
+
+test('a plate with an edge that fades has the bird\'s mask, and the notes say that a fade reads it', () => {
+    assert.deepEqual(fadeMaskProblems(now.records), [])
+    assert.match(read('scripts/plates/README.md').replace(/\s+/g, ' '),
+        /A `fade` reads the bird's mask as well, also on a plate where nothing else is taken away/,
+        'scripts/plates/README.md no longer says that a fade reads the bird\'s mask')
+    const guide = read('CLAUDE.md')
+    assert.match(guide, /A plate whose perch or ground only fades uses the bird's mask as well, to keep the fade off the bird/)
+    assert.doesNotMatch(guide, /\b(?:two|\d+) plates whose perch only fades\b/, 'CLAUDE.md counts the plates whose edge only fades')
+
+    // The rule finds a plate that fades without the mask.
+    const id = edited.find(id => now.records[id].edit.ops.some(op => op.op === 'fade'))
+    const without = structuredClone(now.records)
+    delete without[id].edit.masks.bird
+    assert.deepEqual(fadeMaskProblems(without), [`${id} ${now.records[id].bird}: an edge fades and the edit names no mask of the bird`])
+})
+
 // A later pass over the plates looks at more of them than it edits. The folder's README names, between
 // two pairs of marks, the plates that were looked at and are good as they are, and the plates that are
 // faulted and could not be mended and so stay as they were. Such a plate has no edit: its file is the

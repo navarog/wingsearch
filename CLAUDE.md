@@ -317,6 +317,7 @@ has no edit and is the cutter's own picture,
 a fade that is wider than the rules' 28 pixels of the card is named,
 with its width,
 in its plate's row of the folder's README,
+a plate with an edge that fades has the bird's mask,
 the tool is plain code that loads the cutter and names no model outside the mask step,
 its folder holds no weights,
 every note a file of the tool names is a file of the repository,
@@ -4722,7 +4723,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     "Where a background was taken away, a program marked the bird's outline and plain code removed the rest.
     Nothing was drawn, filled, repainted, recoloured or mirrored."
     `test/plate-style.test.mjs` holds the records to each of its sentences.
-    The two plates whose perch only fades use the bird's mask as well, to keep the fade off the bird; the paragraph does not say that, and the folder's README does.
+    A plate whose perch or ground only fades uses the bird's mask as well, to keep the fade off the bird; the paragraph does not say that, and the folder's README does.
   - **Someone who did not make the masks looks.**
     An edited picture comes into the pack only after a fresh look at the scan,
     the picture before and after,

@@ -685,7 +685,9 @@ one.
 **Where the bird is.** For a `remove-background` something has to say which pixels are the bird.
 That is a mask: a 1-bit picture the size of the scan, made once by `style/make_masks.py` with a
 segmentation model (HQ-SAM, ViT-B) from boxes and points that the record keeps. The mask says
-where the bird is and does nothing else: plain code multiplies a scan pixel's opacity by it. The
+where the bird is and does nothing else: plain code multiplies a scan pixel's opacity by it. A
+`fade` reads the bird's mask as well, also on a plate where nothing else is taken away: where the
+bird lies, the fade leaves the picture as it is, and the tool makes no fade without that mask. The
 masks are files of this repository (`style/masks/<card id>.<name>.png`), each pinned by its
 SHA-256 in the plate's record, so **a picture is made again from its scan, its record and its
 masks with no model running**. The model's weights and code are not in the repository
