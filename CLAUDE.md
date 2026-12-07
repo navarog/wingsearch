@@ -4642,8 +4642,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  Three plates of that kind have had their scene taken away since (the American White Pelican's, the Anhinga's and the American Bittern's; next point);
-  whether they were among the 22 was not written down.
+  Plates of that kind have had their scene taken away since (the American White Pelican's, the Anhinga's and the American Bittern's first; next point):
+  each is a row of the table of edited plates in the folder's README whose credit adds "background removed",
+  and whether they were among the 22 was not written down.
   The others are the plain cut and their credits say nothing of an edit, which is why the list of credits speaks of a scene or a background that was taken away only where a credit says so.
   On the site a bird whose plate is held back is a bird without a plate.
 - **A plate can be edited after the cut**,
@@ -4670,7 +4671,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `recut` (the cutter again, with a box or other numbers),
     `remove-frame` (cut from a box just inside a drawn frame),
     `remove-background` (what lies outside the bird's mask and a perch's is made clear;
-    a soft patch of ground may be kept under the feet) and `fade` (a straight cut edge fades to nothing over 28 pixels of the card).
+    a soft patch of ground may be kept under the feet) and `fade` (a straight cut edge fades to nothing over 28 pixels of the card,
+    or over fewer where the faded thing is narrower than that and the record says so).
     Every pixel that shows is a pixel of the scan, scaled; a fade ends in transparency and never in a paper tone, because the site draws a plate on two papers.
     Nothing is drawn, filled, repainted, recoloured or mirrored.
     The tool has a fifth operation, `levels`, which changes a colour: the import refuses a plate with it.
