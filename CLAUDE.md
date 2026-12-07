@@ -271,6 +271,7 @@ a line taken out,
 a line that no cell has,
 a changed writer,
 a language file changed by hand) and fails on a fault that is not found.
+It holds the importer to giving a memory that was made elsewhere the file of its language in its first line, and to refusing a memory of another language.
 With a language that is made up and stands in no file of the repository it holds what the builder does with a line by who wrote it:
 the short form (`m`, `c`),
 a card's own line before the plain one,
@@ -2578,6 +2579,8 @@ Today every line of the eleven memories is made from a workbook, 12,350 lines in
   before the memory,
   such a change was green and showed nothing on the site until somebody ran the notebook.
   A line that is not from a workbook is never touched by the importer, except that a text typed into the workbook takes its place.
+  Of a memory's first line the importer writes the language's file and the parameters of the workbook's last sheet, and keeps what else it says.
+  So a memory that a translation run made elsewhere is brought in as it is: its first line can name the commit of the English the run was made against, and the importer gives it the rest.
 - **A line is found by its kind, its English text and, where it has one, its card** (`ctx`, the card's English name; never an id, because ids are positions).
   A line without `ctx` is the text of every card that prints that English, and a card's own line is taken before it.
   The workbooks have 85 English texts with more than one translation, on 269 card fields: two cards with the same power, typed in differently.
