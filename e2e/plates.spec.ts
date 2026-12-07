@@ -174,7 +174,8 @@ const sourceLine = (say: (text: string) => string, source = 'Wikimedia Commons')
 // scene was left out by the cut itself.
 const LIST_ABOUT = [
   'The bird pictures are plates from old bird books, all in the public domain. '
-    + 'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; '
+    + 'Each was cut to the card from a scan. '
+    + 'On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; '
     + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
     + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored. '
     + 'Where a credit says "painted scene removed", the bird stood in a painted scene and the scene around it was left out '

@@ -30,7 +30,8 @@ const EDITED = [
 const AS_THEY_WERE = [{ id: 498, name: 'Alpine Swift' }, { id: 6, name: 'American Crow' }, { id: 11, name: 'American Robin' }]
 // The first paragraph of the list of all credits.
 const LIST_ABOUT = 'The bird pictures are plates from old bird books, all in the public domain. '
-  + 'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; '
+  + 'Each was cut to the card from a scan. '
+  + 'On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; '
   + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
   + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.'
 // The sentence that follows it in the same paragraph, a string of its own: it is about the plates whose
