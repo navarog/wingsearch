@@ -7,7 +7,8 @@
   } @else {
     <div class="daily-wait" role="status">
       @if (dailyFailed()) {
-        <span [appWords]="dailyWords.failed"></span>
+        <!-- The space after the sentence is written here: between two elements a line break is no space. -->
+        <span [appWords]="dailyWords.failed" after=" "></span>
         <button type="button" (click)="loadDaily()" [appWords]="dailyWords.retry"></button>
       }
     </div>

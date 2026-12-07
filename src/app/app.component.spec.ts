@@ -228,7 +228,8 @@ describe('AppComponent, started at an address', () => {
 describe('AppComponent, in another language', () => {
   afterEach(() => TestBed.inject(Title).setTitle(HOME_TITLE))
 
-  it('marks what it says of a puzzle that cannot be fetched as English where the language lacks it, and words the title', async () => {
+  /** The shell at the puzzle's address, with the puzzle's code not fetched, in a language with these rows. */
+  async function failedPuzzle(language: string, translatedContent: { [text: string]: { Translated: string } }) {
     const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
     Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
     TestBed.configureTestingModule({
@@ -237,7 +238,7 @@ describe('AppComponent, in another language', () => {
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         { provide: AnalyticsService, useValue: analytics },
-        provideMockStore({ initialState: { app: { language: 'de', translatedContent: { 'Try again': { Translated: 'Noch einmal' } } } } }),
+        provideMockStore({ initialState: { app: { language, translatedContent } } }),
         TranslatePipe,
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -249,10 +250,23 @@ describe('AppComponent, in another language', () => {
     await router.navigateByUrl('/birdle')
     fixture.componentInstance.dailyFailed.set(true)
     fixture.detectChanges()
+    return { fixture, router, wait: fixture.nativeElement.querySelector('.daily-wait') as HTMLElement }
+  }
 
-    const wait: HTMLElement = fixture.nativeElement.querySelector('.daily-wait')
+  // The sentence was text and the button stood after it on a line of its own, which a browser draws
+  // as a space. Now that the sentence is an element, the space is the element's own: without it
+  // the button stood 5px nearer and the page read "…loaded.Try again".
+  it('keeps the space between the sentence about a puzzle that cannot be fetched and its button, as the page always had it', async () => {
+    const { wait } = await failedPuzzle('en', {})
+    expect(wait.textContent).toBe('The puzzle could not be loaded. Try again')
+    expect(wait.querySelector('[lang], [dir]')).toBeNull()
+  })
+
+  it('marks what it says of a puzzle that cannot be fetched as English where the language lacks it, and words the title', async () => {
+    const { fixture, router, wait } = await failedPuzzle('de', { 'Try again': { Translated: 'Noch einmal' } })
     const [failed, retry] = [wait.querySelector('span'), wait.querySelector('button')]
-    expect(failed.textContent).toBe('The puzzle could not be loaded.')
+    expect(failed.textContent).toBe('The puzzle could not be loaded. ')
+    expect(wait.textContent).toBe('The puzzle could not be loaded. Noch einmal')
     expect([failed.getAttribute('lang'), failed.getAttribute('dir')]).toEqual(['en', 'ltr'])
     expect(retry.textContent).toBe('Noch einmal')
     expect(retry.hasAttribute('lang')).toBe(false)
