@@ -4086,7 +4086,7 @@ listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds
 a plate for 490 of the 747 bird and hummingbird cards (65.6%).
 412 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
-Another 24 plates have a record and are held back ("A plate can be held back" below).
+Another 25 plates have a record and are held back ("A plate can be held back" below).
 Chosen,
 a bird that has a plate is painted with it in the list and on its card,
 and the bird's page shows the plate whole with its credit under it;
@@ -4300,7 +4300,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   is refused ("A licence that asks for credit" below).
   402 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 24 were found later by the bird's name,
+  The other 25 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
@@ -4588,7 +4588,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 - **Every value a credit shows is quoted from a fetched file.**
   The files of Wikimedia Commons,
   renditions and file pages,
-  were fetched on 4 December 2026 (three files on 5 December: the Red Avadavat's rendition, and the file page and the rendition of the American Bittern's wider scan),
+  were fetched on 4 December 2026 (four files on 5 December:
+  the Red Avadavat's rendition,
+  the file page and the rendition of the American Bittern's wider scan,
+  and of the files found after the first nineteen the Willow Tit's rendition),
   each once (the pictures of the first 402 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 19 files found later were cut on 5 December from the files of the table,
@@ -4596,7 +4599,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from its wider scan,
   on 6 December,
   and those of the files found after these 19,
-  5 in all,
+  6 in all,
   on 7 December),
   the leaves and records of the books at the Internet Archive on 4 and 5 December,
   and `scripts/plates/fetched.tsv` lists every file with its address,
@@ -4619,7 +4622,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  24 are held back:
+  25 are held back:
   10 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
   2 whose file carries a copyright notice in its embedded data (one of 2012, and one that names the library that gave the scan with "all rights reserved", in data that dates itself to 2012),
   1 whose page states a licence without saying clearly whom it asks to be named (the Black Vulture's, card 32, under CC BY-SA 4.0),
@@ -4628,10 +4631,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   under CC BY 2.0:
   it was found by the bird's name,
   and its record was written while the pack could credit no licence),
-  1 whose page says that the plate shows another bird than the card's (the Emu's,
+  2 whose page says that the plate shows another bird than the card's (the Emu's,
   card 286:
   its page says the plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius baudinianus)",
-  and that "the specimen was later shown to come from King Island instead"),
+  and that "the specimen was later shown to come from King Island instead") and (the Willow Tit's,
+  card 445,
+  which was found by the bird's name:
+  its page says that the plate shows a Coal Tit above and the Willow Tit below,
+  the plate prints one title over both figures and no word at either,
+  and the scan's right edge cuts the lower figure's tail and wing),
   6 whose cut loses a pale bird with the paper,
   2 whose bird cannot be taken out of its painted scene whole,
   and 1 whose cut with the painted scene left out is not in the pack yet (the California Scrub-Jay's, card 583).
