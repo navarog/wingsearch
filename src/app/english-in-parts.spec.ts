@@ -1,11 +1,11 @@
 import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { TestBed } from '@angular/core/testing'
 import { MatIconModule } from '@angular/material/icon'
-import { MAT_DIALOG_DATA } from '@angular/material/dialog'
+import { MAT_DIALOG_DATA, MatDialog } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { of } from 'rxjs'
 import { provideHttpClient } from '@angular/common/http'
-import { provideHttpClientTesting } from '@angular/common/http/testing'
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import Swan from '../assets/data/bird-side/trumpeter-swan.json'
 import { AnalyticsService } from './analytics.service'
 import { BirdSideComponent } from './bird-side/bird-side.component'
@@ -23,6 +23,11 @@ import { IconizePipe } from './iconize.pipe'
 import { RulingCardComponent } from './ruling-card/ruling-card.component'
 import { RulingNoteComponent } from './ruling-note/ruling-note.component'
 import { NOTE_WORDS } from './ruling-note/ruling-note-words'
+import { PagePlateComponent } from './page-plate/page-plate.component'
+import { Plate } from './page-plate/page-plates.service'
+import { PLATE_SCREEN } from './page-plate/plate-screen'
+import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
+import { PlateCredit, UPSCALED } from './plates/plates.service'
 import { RulingSourcePipe } from './ruling-source.pipe'
 import { SafePipe } from './safe.pipe'
 import { UnderstoodComponent } from './search/understood/understood.component'
@@ -38,7 +43,8 @@ import { WORDS } from './words.directive'
 // their texts through a method of their component and not through one of the directives: the line
 // about the beak of the Fan Art Pack's card, the chips of a search read as a sentence, the "Fan art"
 // part, the note beside a ruling, the cookie question's lines about the count, the power in words
-// and the name of a ruling's source. Each is drawn here in a stand-in German that has a few of its
+// the name of a ruling's source and the line about a plate's upscaled picture. Each is drawn here in a
+// stand-in German that has a few of its
 // rows: what the language has carries no mark, what it lacks is marked `lang="en" dir="ltr"`, and
 // on the English site nothing is marked. The part about the bird is the other way round: it says
 // that it is English as a whole, and a word of the site's in it that the language has says so.
@@ -518,6 +524,80 @@ describe('English inside another language, in the parts that say their texts thr
       expect(unmarked(source())).toBe(true)
     })
   })
+  // "Upscaled for Wingsearch": the last line of the credit under a plate whose larger picture an
+  // upscaler enlarged, on a screen that is given that picture, and of the plate's row in the list.
+  describe('the line about a plate\'s upscaled picture', () => {
+    const credit: PlateCredit = {
+      artist: 'A. Painter', year: '1850', source: 'Wikimedia Commons', page: 'https://commons.wikimedia.org/wiki/File:Stand-in.jpg',
+      ground: 'before-1870', large: 'upscaled',
+    }
+    const dense = { matches: true, addEventListener: () => undefined, removeEventListener: () => undefined }
+    const plate: Plate = {
+      picture: 'assets/cards/birds/10.webp?upscaled-line', larger: 'assets/cards/birds/10.webp?upscaled-line-larger', credit,
+      frame: { height: 54, box: [73, 160, 355, 222] },
+    }
+
+    it('is marked under the plate where the language lacks it, and not where it has it', () => {
+      start({
+        declarations: [PagePlateComponent, ...WORDS],
+        imports: [MatIconModule],
+        providers: [
+          provideMockStore({ initialState: site }), provideHttpClient(), provideHttpClientTesting(),
+          { provide: MatDialog, useValue: { open: () => undefined } },
+          { provide: PLATE_SCREEN, useValue: dense },
+        ],
+        schemas: [NO_ERRORS_SCHEMA],
+      })
+      const fixture = TestBed.createComponent(PagePlateComponent)
+      fixture.componentRef.setInput('plate', plate)
+      fixture.componentRef.setInput('name', 'A stand-in')
+      fixture.detectChanges()
+      const line = () => fixture.nativeElement.querySelector('figcaption .upscaled') as HTMLElement
+      expect(text(line())).toBe(UPSCALED)
+      expect(unmarked(line())).toBe(true)
+
+      store.setState(german())
+      fixture.detectChanges()
+      expect(text(line())).toBe(UPSCALED)
+      expect(english(line())).toBe(true)
+
+      store.setState(german({ [UPSCALED]: 'Für Wingsearch hochskaliert' }))
+      fixture.detectChanges()
+      expect(text(line())).toBe('Für Wingsearch hochskaliert')
+      expect(unmarked(line())).toBe(true)
+    })
+
+    it('is marked in the plate\'s row of the list of credits where the language lacks it, and not where it has it', () => {
+      start({
+        declarations: [PlateCreditsDialogComponent, TranslatePipe, ...WORDS],
+        imports: [MatIconModule],
+        providers: [
+          provideMockStore({ initialState: { app: { ...initialState, language: 'de', translatedContent: {} } } }),
+          provideHttpClient(), provideHttpClientTesting(),
+          { provide: MatDialog, useValue: { open: () => undefined } },
+        ],
+        schemas: [NO_ERRORS_SCHEMA],
+      })
+      const fixture = TestBed.createComponent(PlateCreditsDialogComponent)
+      fixture.detectChanges()
+      TestBed.inject(HttpTestingController).expectOne('assets/data/plates.json').flush({ plates: { [birds[0].id]: credit } })
+      fixture.detectChanges()
+      const line = () => fixture.nativeElement.querySelector('li .upscaled') as HTMLElement
+      expect(text(line())).toBe(UPSCALED)
+      expect(english(line())).toBe(true)
+
+      store.setState({ app: { ...initialState, language: 'de', translatedContent: rows({ [UPSCALED]: 'Für Wingsearch hochskaliert' }) } })
+      fixture.detectChanges()
+      expect(text(line())).toBe('Für Wingsearch hochskaliert')
+      expect(unmarked(line())).toBe(true)
+
+      store.setState({ app: { ...initialState } })
+      fixture.detectChanges()
+      expect(text(line())).toBe(UPSCALED)
+      expect(unmarked(line())).toBe(true)
+    })
+  })
+
   describe('the part about the bird', () => {
     // The part watches for its pictures' places coming near; nothing comes near here.
     class Still { observe() {} unobserve() {} disconnect() {} takeRecords(): IntersectionObserverEntry[] { return [] } }

@@ -6,8 +6,9 @@ import { map } from 'rxjs/operators'
 import { AppState, englishOnly } from '../store/app.interfaces'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import {
-  GROUND_TEXT, GroundFact, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, creditLine, editedInEnglish,
-  editedLine, groundDetail, licenceInEnglish, licenceName, licenceWords, scanWords, sceneInEnglish, sceneWords, shownGroundFacts,
+  GROUND_TEXT, GroundFact, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, UPSCALED, creditLine,
+  editedInEnglish, editedLine, groundDetail, licenceInEnglish, licenceName, licenceWords, scanWords, sceneInEnglish, sceneWords,
+  shownGroundFacts,
 } from './plates.service'
 import { TranslatePipe } from '../translate.pipe'
 
@@ -136,6 +137,18 @@ export class PlateCreditsDialogComponent {
   /** Whether a text of the interface is said in English although the site is shown in another language. */
   english(text: string): boolean {
     return this.translate.inEnglish(text)
+  }
+
+  /**
+   * "Upscaled for Wingsearch", the last line of the row of a plate whose larger picture an upscaler
+   * enlarged, in the words the credit under such a picture has, and whether it is said in English.
+   */
+  get upscaled(): string {
+    return this.words(UPSCALED)
+  }
+
+  get upscaledInEnglish(): boolean {
+    return this.translate.inEnglish(UPSCALED)
   }
 
   /** Whether the site is shown in another language than English. */

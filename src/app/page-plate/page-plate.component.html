@@ -64,7 +64,7 @@
       }
       <!-- After the words the credit always had, and only where the upscaled picture is the one drawn. -->
       @if (upscaled) {
-        <span class="upscaled">{{upscaled}}</span>
+        <span class="upscaled" [appEnglish]="upscaledInEnglish">{{upscaled}}</span>
       }
       <button type="button" class="all" (click)="openCredits()" appWords="Plate credits"></button>
     }

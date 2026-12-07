@@ -160,6 +160,11 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
     return this.larger && this.plate.credit?.large === 'upscaled' ? this.words(UPSCALED) : ''
   }
 
+  /** Whether that line is said in English although the site is shown in another language. */
+  get upscaledInEnglish(): boolean {
+    return this.translate.inEnglish(UPSCALED)
+  }
+
   /**
    * The larger picture did not arrive: it is given up, and the plate is drawn from the card's
    * picture. Only the larger picture's element tells of it, and that element is gone, with its
