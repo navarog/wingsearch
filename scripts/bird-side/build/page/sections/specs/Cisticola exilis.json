@@ -805,7 +805,7 @@
    "on": [
     "wd:P2067:1"
    ],
-   "why": "taken out in the fix round of 7 Dec 2026: the second reading found that the figure fits the weight of an egg and not of a chick, and Wikidata does not say which; the pages that landed before show no such figure"
+   "why": "taken out in the second pass of 7 Dec 2026: the second reading found that the figure fits the weight of an egg and not of a chick, and Wikidata does not say which; the pages that landed before show no such figure"
   }
  ],
  "not_found": [
@@ -825,7 +825,7 @@
   "The range, book against article: the book has the bird in two colonies only; the article has it across Australia (north, west, east and south-east are each named for a breeding season). Both are shown: the book’s in the legend and the line under it, the article’s in the fills marked “Wikipedia”.",
   "The sexes: the 1865 book’s writer dissected his birds and found male and female alike in plumage; the article says the male looks different in the breeding season and that the two look alike outside it. Both stand in Size and look, each as its source’s. The book does not say at what time of year its birds were shot.",
   "Who described it: the article says Vigors and Horsfield described it in 1827 as Malurus exilis and that the genus Cisticola dates from 1829 (Kaup). The book says Latham appears to have noticed it first, as the Exile Warbler, and that Vigors and Horsfield then placed it in Cisticola. The page gives the article’s account in one line and the book’s first notice in another, as the book’s; who placed it in Cisticola is not said on the page.",
-  "Weights: Wikipedia’s 6–10 g stands as the figure. Wikidata’s 0.99 g (marked birth weight) is not shown: by all signs it is an egg’s weight, and Wikidata does not say which (fix round, 7 Dec 2026). Wikidata’s 8.5 g (marked adult weight) lies inside Wikipedia’s span and is a candidate.",
+  "Weights: Wikipedia’s 6–10 g stands as the figure. Wikidata’s 0.99 g (marked birth weight) is not shown: by all signs it is an egg’s weight, and Wikidata does not say which (second pass, 7 Dec 2026). Wikidata’s 8.5 g (marked adult weight) lies inside Wikipedia’s span and is a candidate.",
   "The clutch: Wikipedia’s three or four is the figure. Wikidata’s “litter size” of 3.2 has a fraction and may not be shown. Wikidata’s 11 days on the eggs cites a handbook this site links and never copies; Wikipedia’s own 11 days is shown.",
   "The nest’s height: the sentence gives 3 m as the most. It stands in a line (“at most 3 m”), not as a figure: the generator reads the words “more than” before a figure as the hedge “over”, which would turn the sense round.",
   "The display flight’s 5 minutes stand in a line: the build has no unit word for minutes.",

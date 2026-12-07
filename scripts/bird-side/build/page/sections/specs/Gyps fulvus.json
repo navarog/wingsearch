@@ -795,14 +795,14 @@
    "on": [
     "wd:P2067:1"
    ],
-   "why": "taken out in the fix round of 7 Dec 2026: the second reading found that the figure fits the weight of an egg and not of a chick, and Wikidata does not say which; the pages that landed before show no such figure"
+   "why": "taken out in the second pass of 7 Dec 2026: the second reading found that the figure fits the weight of an egg and not of a chick, and Wikidata does not say which; the pages that landed before show no such figure"
   },
   {
    "say": "The chick is naked when it hatches.",
    "on": [
     "wp:Description/p1/s4"
    ],
-   "why": "taken out in the fix round of 7 Dec 2026: the second reader and the builder both believe, from their own knowledge and with no source in hand, that a vulture’s chick hatches in down; the line followed its sentence"
+   "why": "taken out in the second pass of 7 Dec 2026: the second reader and the builder both believe, from their own knowledge and with no source in hand, that a vulture’s chick hatches in down; the line followed its sentence"
   }
  ],
  "not_found": [],
@@ -811,7 +811,7 @@
   "The lead: no sentence of the article says outright what the bird is known for. Soaring is taken, because the article gives a whole section to its flight and its heat, and says the bird has been a model in studies of soaring.",
   "The lead glosses “basal metabolic rate” as the body’s rate at rest; the article uses the term and does not explain it.",
   "The wingspan: Wikipedia has 2.3–2.8 m, Wikidata 2.591 m (its source is a magazine article, named in the box), the game card 252 cm. Wikipedia’s span and Wikidata’s figure stand on one ruler; the card’s is not shown.",
-  "Weights: Wikipedia’s spans stand on a ruler. Wikidata’s adult weight of 8.328 kg lies inside them and is not shown. Wikidata’s 252 g, marked there as a birth weight, is not shown either: it fits the weight of an egg of the size the 1895 book gives, not of a chick, and Wikidata does not say which (fix round, 7 Dec 2026).",
+  "Weights: Wikipedia’s spans stand on a ruler. Wikidata’s adult weight of 8.328 kg lies inside them and is not shown. Wikidata’s 252 g, marked there as a birth weight, is not shown either: it fits the weight of an egg of the size the 1895 book gives, not of a chick, and Wikidata does not say which (second pass, 7 Dec 2026).",
   "The article gives the weights of male and female for the nominate race and one average for the Indian subspecies. The note under the ruler keeps the term “nominate race”, which the page cannot explain from its sources.",
   "The clutch: the article says one egg, the 1895 book a single white egg, Wikidata 1. The article’s figure stands, with the book’s words under it.",
   "Days on the eggs: the article gives none. Wikidata’s 54 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown. The kinds of a “not found” note do not include it, so it is said here only.",

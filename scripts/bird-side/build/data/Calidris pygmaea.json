@@ -865,7 +865,7 @@
      "pale grayish."
     ]
    ],
-   "why": "read and proved, then taken out: tools/grounds.py refuses the transcribed writer (“Ridgway’s Manual of 1887, as Coues quotes it” is not in in/people.json: the list has Robert Ridgway as an author, with no `by`), and a batch lane writes into no shared list"
+   "why": "read and proved, then taken out: tools/grounds.py refuses the transcribed writer (“Ridgway’s Manual of 1887, as Coues quotes it” is not in in/people.json: the list has Robert Ridgway as an author, with no `by`), and a batch writes into no shared list"
   }
  ],
  "uses": [

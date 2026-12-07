@@ -913,7 +913,7 @@
    "on": [
     "wd:P2067:1"
    ],
-   "why": "taken out in the fix round of 7 Dec 2026: the second reading found that the figure fits the weight of an egg and not of a chick, and Wikidata does not say which; the pages that landed before show no such figure"
+   "why": "taken out in the second pass of 7 Dec 2026: the second reading found that the figure fits the weight of an egg and not of a chick, and Wikidata does not say which; the pages that landed before show no such figure"
   }
  ],
  "not_found": [],
@@ -929,7 +929,7 @@
   "The eye: the article’s opening says gold brown, its description dull red for a grown bird, and the 1865 book “rich reddish hazel”. The page gives no eye colour.",
   "The clutch: Wikipedia has two to five, the 1865 book three or four, Wikidata a “litter size” of 4. Wikipedia’s span is the figure and the book’s words stand under it.",
   "Days on the eggs: the article has the chicks hatch about 20 days from the start of incubation. Wikidata’s 21 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
-  "The weight at birth: Wikidata’s 16.2 g, marked “birth weight”, is not shown: it fits the weight of an egg of the size the page gives, and Wikidata does not say which (fix round, 7 Dec 2026). Wikidata’s adult weight of 300 g lies inside Wikipedia’s span and is not shown.",
+  "The weight at birth: Wikidata’s 16.2 g, marked “birth weight”, is not shown: it fits the weight of an egg of the size the page gives, and Wikidata does not say which (second pass, 7 Dec 2026). Wikidata’s adult weight of 300 g lies inside Wikipedia’s span and is not shown.",
   "The wingspan: Wikipedia’s 65–85 cm stands; the game card prints 75.",
   "The nest: the game card says “platform”, the article a bowl, the 1865 book “round, deep, and open”. The card’s word is shown as the card’s.",
   "The breeding season: the 1865 book has August to January and two broods; the article has June to September in the north and a later start in cooler parts, to January in a few alpine parts. The book’s stands on the page as the book’s; the article’s is among the candidates.",

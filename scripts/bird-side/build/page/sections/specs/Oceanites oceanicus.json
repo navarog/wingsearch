@@ -728,14 +728,14 @@
    "on": [
     "wd:P2067:1"
    ],
-   "why": "taken out in the fix round of 7 Dec 2026: the second reading found that the figure fits the weight of an egg and not of a chick, and Wikidata does not say which; the pages that landed before show no such figure"
+   "why": "taken out in the second pass of 7 Dec 2026: the second reading found that the figure fits the weight of an egg and not of a chick, and Wikidata does not say which; the pages that landed before show no such figure"
   },
   {
    "say": "In New Zealand one population, named maorianus, may have died out.",
    "on": [
     "wp:Taxonomy/p1/s2"
    ],
-   "why": "taken out in the fix round of 7 Dec 2026: the second reader knows that bird as found alive again in 2003 and now counted a species of its own; not checked against a source, for that would be a request"
+   "why": "taken out in the second pass of 7 Dec 2026: the second reader knows that bird as found alive again in 2003 and now counted a species of its own; not checked against a source, for that would be a request"
   }
  ],
  "not_found": [],
@@ -743,7 +743,7 @@
   "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
   "The numbers of birds: the article gives three estimates (8 to 20 million birds in 2022, called stable; 12 to 30 million in 2010; over 50 million pairs in a book of 1998). They are told in lines, the newest in the lead and the two older under Conservation: the build has no unit for millions of birds, so they cannot stand as figures or on a ruler (a request is written). The page does not say that the numbers fell: the article calls the newest estimate stable and does not compare the three.",
   "One sentence of the article on the pairs of Antarctica (Behaviour and ecology, third paragraph, first sentence) has lost its figures: it reads as a span from 10 to 10. It is not used.",
-  "The weight: Wikipedia gives 40 g on average; Wikidata has 34 gram marked as an adult weight, from a paper on body sizes. The two stand on one ruler, each row named for its source; they do not agree, and the page does not choose. Wikidata’s 9.4 gram, marked as a birth weight, is not shown: it fits an egg’s weight, and Wikidata does not say which (fix round, 7 Dec 2026).",
+  "The weight: Wikipedia gives 40 g on average; Wikidata has 34 gram marked as an adult weight, from a paper on body sizes. The two stand on one ruler, each row named for its source; they do not agree, and the page does not choose. Wikidata’s 9.4 gram, marked as a birth weight, is not shown: it fits an egg’s weight, and Wikidata does not say which (second pass, 7 Dec 2026).",
   "The length and the wings: Wikipedia has 16 to 18.5 cm and 38 to 42 cm. The 1903 book’s 7 inches (17.8 cm) and about 16 inches (40.6 cm) lie inside both and stand behind the “i” of each row. Wikidata’s wingspan of 0.396 metre lies inside the span too and is not shown; the card prints 38 cm.",
   "The clutch: the article, the 1903 book and Wikidata (litter size 1) agree on one egg. Wikipedia’s figure and the book’s words are shown.",
   "Wikidata’s 43 days on the egg cites the Handbook of the Birds of the World (a work this site links and never copies) and is not shown; the article gives no such figure.",
