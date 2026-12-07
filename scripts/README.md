@@ -33,7 +33,7 @@ app imports. This is the only path by which card data changes.
 | `language-to-json.ipynb` | `i18n/*.xlsx` → `src/assets/data/i18n/<lang>.json` |
 | `sync-i18n-sheets.py` | brings `i18n/*.xlsx` back in line with the card data |
 | `de-asia-bonus-cards.py` | one correction of `i18n/de.xlsx`, kept as a script because a workbook cannot be merged: the eleven German bonus cards of the Asia expansion get their appendix entry in `Note` and a points line in `VP` only where one was read on a German card. Safe to run again; `--check` writes nothing |
-| `align-with-english.py` | writes the lines of `i18n/aligned-with-english.json` into the workbooks: translated points lines whose numbers follow the English card because no printed card of the language was read (the first two were the German and the Lithuanian Photographer). One cell each, every other part of the workbook kept. Safe to run again; `--check` writes nothing, and a cell that somebody changed since stops it |
+| `align-with-english.py` | writes the lines of `i18n/aligned-with-english.json` into the workbooks: translated points lines whose numbers follow the English card because no printed card of the language was read (the first were the Photographer's in German, Lithuanian and Portuguese). One cell each, every other part of the workbook kept. Safe to run again; `--check` writes nothing, and a cell that somebody changed since stops it |
 | `run.py` | runs a notebook's code cells without Jupyter |
 
 Open them in Jupyter to edit, or run them headless:

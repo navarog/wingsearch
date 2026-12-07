@@ -228,12 +228,16 @@ which the test lists with what became of each;
 each is the line of its language file,
 has the numbers and symbols of the English card as the card data has it today,
 and has the words of the cards of the same language that the record names;
-it tries the check on copies with one fault each,
-and runs `scripts/transform/align-with-english.py`,
+it tries the check on the record without each of its lines and without all of them,
+and on a made-up record with one fault each;
+and it runs `scripts/transform/align-with-english.py`,
 the script that writes the record's lines into the workbooks,
 on the workbooks,
 on copies put back to what they were,
-and on workbooks and records it has to stop at.
+and on a made-up record about copies of two workbooks:
+lines it has to write,
+and workbooks and records it has to stop at.
+Only its first tests read which lines the record holds, so a line that leaves the record or joins it changes one line of the test, its line of `LINES`.
 `test/ruling-notes.test.mjs` holds three things about the note beside a ruling that are about files beside the app (see "The note beside a ruling"):
 every ruling the site shows,
 and every row of `rulings.tsv`,
@@ -2056,6 +2060,10 @@ There is no compile-time locale build.
   and nothing in the repository says where it was read.
   Since 6 December 2026 both say 3 and 6, in the words the language's own cards use for such a line (those of Large Bird Specialist and Passerine Specialist, which score in the same bands).
   The numbers are the English card's, and no printed German or Lithuanian card was read.
+  The Portuguese Photographer is the same kind of line and the first of them:
+  it said 3 and 7 as the English card's row did,
+  and was set to 3 and 6 in the commit that corrected that row to the printed cards,
+  with no Portuguese card read.
   `i18n/aligned-with-english.json`,
   beside the workbooks,
   is the record of such lines:
@@ -2075,7 +2083,13 @@ There is no compile-time locale build.
   The site shows nothing of the record: a visitor gets the card with the line.
   **A line leaves the record on the day a printed card of its language is read.**
   Take its entry out of `i18n/aligned-with-english.json` and write where the line was read beside its key in `LINES` of that test, which fails until both are done.
-  If the card prints another line, change the cell with a script, as that one changes it, never by hand, and make the language file again.
+  It passes once they are, whichever line it was and also when the record is empty after it.
+  If the card prints another line,
+  change the cell with a script,
+  as that one changes it,
+  never by hand,
+  make the language file again,
+  and give `test/data-corrections.test.mjs` the new line where it holds the old one.
   To align another line, add it to the record and to `LINES`, run the script and make the language files again.
 - `TranslatePipe` translates static UI strings from the `other` sheet.
   It's both declared as a pipe and provided as a service, and components inject it directly (e.g. `bird-card.component.ts` for power titles).
