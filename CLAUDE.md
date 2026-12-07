@@ -2841,6 +2841,11 @@ The pages come in batches, and nothing here is written for a number of them: a t
   nothing in the workflow does that for them.
 - **Which birds have one is in the bundle; what a bird's says is fetched.**
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
+  That list is the one thing of the part that every visitor downloads,
+  and it grows with the pages:
+  at 110 birds it is 4.8 kB,
+  and the first load is 3.3 kB more than it was at twenty birds (1.6 kB gzipped),
+  some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (57 to 120 kB, 9 to 20 kB gzipped) is fetched when its page opens,
   and with the first of a visit the part's style sheet,
@@ -2952,9 +2957,17 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
+  For all 110 birds of 7 December 2026,
+  by the sizes of the files gzipped as Pages serves them:
+  opened and not scrolled,
+  15 to 26 kB;
+  read to the end,
+  260 to 399 kB,
+  with a book's picture of up to 132 kB.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part costs what it did: the bundle is 26 kB smaller than with the first layout (4 kB gzipped).
+  A page without the part asks for no file of it, and for the same number of files as before there were 110: what it pays is the list in the bundle (above).
+  The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
   and the service worker has them in no list:
