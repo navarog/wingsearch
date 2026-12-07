@@ -12,6 +12,7 @@ import { CommunityArtService } from '../../fan-art/community-art.service'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
 import { BirdSide, BirdSideService } from '../../bird-side/bird-side.service'
 import { CardPageData } from '../card-page-dialog'
+import { RulingTexts } from '../../ruling-texts.service'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
 import { TranslatePipe, phrase } from '../../translate.pipe'
 
@@ -47,6 +48,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
 }>>(Store)
   private changeDetector = inject(ChangeDetectorRef)
   private translate = inject(TranslatePipe)
+  /** A ruling's text and heading in the site's language, where the language has them. */
+  protected readonly rulingTexts = inject(RulingTexts)
   private plates = inject(PagePlates)
   private species = inject(SpeciesLinksService)
   private birdSides = inject(BirdSideService)

@@ -13,6 +13,11 @@
 // memory. They are committed, so they are a third copy, and this test holds each to being, byte for
 // byte, what the builder makes. It also holds what the builder does with a line by who wrote it.
 //
+// A language's translated rulings are a memory of their own (i18n/tm/<code>.rulings.jsonl), built
+// into a file of their own that the site asks for when a ruling is first shown. This test holds the
+// builder to what such a file may hold, the files to the memories, and the English rulings, which
+// every translation is found by, to being the ones they were.
+//
 // The languages of these tests' own examples are made up and stand in no file of the repository: a
 // workbook of them is cells written here, and a memory of them is lines written here.
 import { test } from 'node:test'
@@ -22,10 +27,12 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { createHash } from 'node:crypto'
 import { crc32 } from 'node:zlib'
 import { asTitle, build, dump, run as runBuild, staysEnglish } from '../scripts/i18n/build.mjs'
 import { imported, importWorkbook, run as runImport } from '../scripts/i18n/import.mjs'
 import { FIELD_ORDER, Memory, byCodePoints, fromWorkbook, ordered } from '../scripts/i18n/memory.mjs'
+import { HAS_RULINGS, buildRulings } from '../scripts/i18n/rulings.mjs'
 import { FLAGS, memoryCodes, places, readSite, workbookCodes } from '../scripts/i18n/site.mjs'
 import { readWorkbook, sheetParts, table, unzip } from '../scripts/i18n/workbook.mjs'
 
@@ -546,4 +553,209 @@ test('the order of a file\'s rows is the order of the language\'s workbook', () 
   const rows = table(readWorkbook(fs.readFileSync(path.join(at.workbooks, 'de.xlsx'))), 'Birds').rows.map(row => String(row.id))
   assert.deepEqual(de, rows.filter(id => de.includes(id)))
   assert.notDeepEqual(de, [...de].sort((a, b) => a - b), 'and that is not the order of the ids')
+})
+
+// =============================================================================================
+// a language's rulings
+// =============================================================================================
+
+const json = file => JSON.parse(read(file))
+const general = json('src/assets/data/general.json')
+// A ruling written about a card, with a link to a card and a symbol in it, and two general rulings.
+const linked = json('src/assets/data/master.json').flatMap(card => card.rulings ?? [])
+  .find(ruling => /<strong applink="[^"]*">/.test(ruling.text) && /\[[a-z-]+\]/.test(ruling.text))
+const [link] = linked.text.match(/<strong applink="[^"]*">/)
+const [symbol] = linked.text.match(/\[[a-z-]+\]/)
+const [one, two, three] = Object.values(general).filter(ruling => ruling.name && ruling.text !== linked.text)
+
+const rulingsOf = lines => {
+  const memory = new Memory({ site: 'wingsearch', language: 'zz', part: 'rulings' })
+  for (const line of lines) memory.lines.set(`${line.kind}\u0000${line.en}\u0000${line.ctx ?? ''}`, line)
+  return Memory.parse(memory.text())
+}
+const rulebook = { from: 'official', source: 'the rulebook of the edition' }
+
+test('a rulings memory is built into translations by their English text, each with who made it', () => {
+  const { file, problems, count } = buildRulings(rulingsOf([
+    { kind: 'ruling', en: linked.text, id: linked.id, t: `Zzz ${link}die Karte</strong> ${symbol}`, ...machine },
+    { kind: 'ruling.general', en: one.text, id: one.id, t: 'Zzz von Leuten', ...people('a reader'), issue: 7 },
+    { kind: 'ruling.general', en: two.text, id: two.id, t: 'Zzz aus dem Regelheft', ...rulebook },
+    { kind: 'ruling.heading', en: one.name, t: 'Zzz Kopf', ...machine },
+  ]))
+  assert.deepEqual(problems, [])
+  assert.equal(count, 4)
+  assert.deepEqual([...file.keys()], ['rulings', 'headings'])
+  // A machine's text says so, a text by people names them, a publisher's text has no mark.
+  assert.deepEqual(Object.fromEntries(file.get('rulings')), {
+    [linked.text]: { t: `Zzz ${link}die Karte</strong> ${symbol}`, m: true },
+    [one.text]: { t: 'Zzz von Leuten', c: 'a reader' },
+    [two.text]: { t: 'Zzz aus dem Regelheft' },
+  })
+  assert.deepEqual(Object.fromEntries(file.get('headings')), { [one.name]: { t: 'Zzz Kopf', m: true } })
+  // As the site is given it: ASCII only, like a language file, and it reads back the same.
+  const text = dump(file)
+  assert.match(text, /^\{\n {2}"rulings": \{\n {4}"/)
+  assert.doesNotMatch(text, /[^\n -~]/)
+  assert.deepEqual(JSON.parse(text).rulings[one.text], { t: 'Zzz von Leuten', c: 'a reader' })
+  // No id is in the file: a ruling is found by what it says, and one id can stand on several texts.
+  assert.doesNotMatch(text, new RegExp(`"${linked.id}"`))
+})
+
+test('an orphan and a text that stays English are no part of a rulings file', () => {
+  const lines = [
+    { kind: 'ruling.general', en: one.text, id: one.id, t: 'Zzz verwaist', ...machine, orphan: true },
+    { kind: 'ruling.general', en: two.text, id: two.id, t: 'Zzz bleibt Englisch', ...machine },
+    { kind: 'ruling.general', en: three.text, id: three.id, t: 'Zzz von Leuten', ...people('a reader') },
+    { kind: 'ruling.heading', en: two.name, t: 'Zzz Kopf', ...machine },
+  ]
+  const stays = staysEnglish([{ kind: 'ruling.general', en: two.text }, { kind: 'ruling.general', en: three.text }].map(row => JSON.stringify(row)).join('\n'))
+  const { file, problems, count } = buildRulings(rulingsOf(lines), stays)
+  assert.deepEqual(problems, [])
+  // The list is about a machine's lines: a text by people stands.
+  assert.deepEqual([...file.get('rulings').keys()], [three.text])
+  assert.deepEqual([...file.get('headings').keys()], [two.name])
+  assert.equal(count, 2)
+  // Without the list the machine's line is built, and the orphan still is not.
+  assert.deepEqual([...buildRulings(rulingsOf(lines)).file.get('rulings').keys()].sort(), [two.text, three.text].sort())
+})
+
+test('a translated ruling has the markup and the symbols of its English text and no other', async t => {
+  const built = line => buildRulings(rulingsOf([{ kind: 'ruling', en: linked.text, id: linked.id, ...machine, ...line }]))
+  const refused = (line, why) => {
+    const { file, problems, count } = built(line)
+    assert.equal(count, 0, 'the line is not built')
+    assert.equal(file.get('rulings').size + file.get('headings').size, 0)
+    assert.equal(problems.length, 1)
+    assert.match(problems[0], why)
+    assert.ok(problems[0].startsWith(`${line.kind ?? 'ruling'} ${linked.id} `), 'the problem names the line')
+  }
+  await t.test('as its English has them, it is built', () => {
+    assert.deepEqual(built({ t: `${symbol} Zzz ${link}Karte</strong>` }).problems, [])
+    assert.deepEqual(built({ t: 'Zzz, ohne Verweis und ohne Symbol' }).problems, [], 'a translation need not use them')
+  })
+  await t.test('a tag of its own', () => refused({ t: 'Zzz <img src="x" onerror="alert(1)">' }, /markup its English text does not have: <img src="x" onerror="alert\(1\)">$/))
+  await t.test('a link to another card', () => refused({ t: `Zzz ${link.replace(/\d+/, '99999')}Karte</strong>` }, /markup its English text does not have: <strong applink="\/card\/99999">$/))
+  await t.test('a link out of the site', () => refused({ t: 'Zzz <a href="https://example.com">hier</a>' }, /markup its English text does not have: <a href="https:\/\/example.com"> <\/a>$/))
+  await t.test('a symbol of its own', () => refused({ t: 'Zzz [kein-symbol]' }, /a symbol its English text does not have: \[kein-symbol\]$/))
+  await t.test('no translation', () => refused({ t: '  ' }, /the line has no translation$/))
+  await t.test('a kind that is no ruling', () => refused({ kind: 'power', t: 'Zzz' }, /not a kind of line a rulings memory has$/))
+  await t.test('two translations of one English text', () => {
+    const { file, problems } = buildRulings(rulingsOf([
+      { kind: 'ruling', en: one.text, id: one.id, t: 'Zzz so', ...machine },
+      { kind: 'ruling.general', en: one.text, id: one.id, t: 'Zzz anders', ...machine },
+    ]))
+    assert.equal(file.get('rulings').size, 1)
+    assert.match(problems[0], /this English text has two translations/)
+    // The same translation under both kinds is one text.
+    assert.deepEqual(buildRulings(rulingsOf([
+      { kind: 'ruling', en: one.text, id: one.id, t: 'Zzz so', ...machine },
+      { kind: 'ruling.general', en: one.text, id: one.id, t: 'Zzz so', ...machine },
+    ])).problems, [])
+  })
+})
+
+test('the builder writes a language\'s rulings file, and the language file says that there is one', async t => {
+  const folder = scratch(t)
+  const memories = path.join(folder, 'tm'), out = path.join(folder, 'out')
+  fs.mkdirSync(memories)
+  const language = path.join(out, 'zz.json'), rulings = path.join(out, 'rulings', 'zz.json')
+  fs.writeFileSync(path.join(memories, 'zz.jsonl'), memoryOf([{ kind: 'name', en: first, t: 'Zzz Name', ...machine }]).text())
+  const write = lines => fs.writeFileSync(path.join(memories, 'zz.rulings.jsonl'), rulingsOf(lines).text())
+  const builds = (options = {}) => runBuild({ at, memories, out, codes: ['zz'], ...options }).zz
+  const parameters = () => JSON.parse(fs.readFileSync(language, 'utf8')).parameters
+
+  await t.test('without a rulings memory: no rulings file, and nothing in the language file', () => {
+    assert.equal(builds().rulings, 0)
+    assert.deepEqual(parameters(), { 'Show bonus cards match symbols': { Value: false } })
+    assert.equal(fs.existsSync(rulings), false)
+  })
+  await t.test('with one: the file, and the parameter', () => {
+    write([{ kind: 'ruling.general', en: one.text, id: one.id, t: 'Zzz', ...machine }, { kind: 'ruling.heading', en: one.name, t: 'Zzz Kopf', ...machine }])
+    assert.deepEqual(builds({ check: true }).differs.sort(), ['zz.json', 'rulings/zz.json'].map(name => path.relative(root, path.join(out, name))).sort(), 'a check says what is not built yet')
+    assert.equal(fs.existsSync(rulings), false, 'and writes nothing')
+    assert.equal(builds().rulings, 2)
+    assert.deepEqual(parameters(), { 'Show bonus cards match symbols': { Value: false }, [HAS_RULINGS]: { Value: true } })
+    assert.deepEqual(JSON.parse(fs.readFileSync(rulings, 'utf8')), { rulings: { [one.text]: { t: 'Zzz', m: true } }, headings: { [one.name]: { t: 'Zzz Kopf', m: true } } })
+    assert.deepEqual(builds({ check: true }).differs, [], 'built, a second run finds nothing to do')
+  })
+  await t.test('a rulings file that was changed by hand is found', () => {
+    const text = fs.readFileSync(rulings, 'utf8')
+    fs.writeFileSync(rulings, text.replace('"Zzz"', '"Zzy"'))
+    assert.deepEqual(builds({ check: true }).differs, [path.relative(root, rulings)])
+    builds()
+    assert.equal(fs.readFileSync(rulings, 'utf8'), text)
+  })
+  await t.test('a line that is refused fails the command, which names it', () => {
+    write([{ kind: 'ruling.general', en: one.text, id: one.id, t: 'Zzz <b>fett</b>', ...machine }, { kind: 'ruling.heading', en: one.name, t: 'Zzz Kopf', ...machine }])
+    const ran = spawnSync(process.execPath, [path.join(root, 'scripts/i18n/build.mjs'), 'zz', '--tm', memories, '--out', out], { encoding: 'utf8' })
+    assert.equal(ran.status, 1, ran.stdout + ran.stderr)
+    assert.match(ran.stderr, /zz, a ruling that is not built: ruling\.general \S+ .*markup its English text does not have: <b> <\/b>/)
+    assert.deepEqual(Object.keys(JSON.parse(fs.readFileSync(rulings, 'utf8')).rulings), [], 'and the line is in no file')
+  })
+  await t.test('a memory that builds nothing, and a memory that is gone: the file goes, and the parameter with it', () => {
+    write([{ kind: 'ruling.general', en: one.text, id: one.id, t: 'Zzz', ...machine, orphan: true }])
+    assert.deepEqual(builds({ check: true }).differs.map(name => name.replace(/ \(.*/, '')).sort(),
+      ['zz.json', 'rulings/zz.json'].map(name => path.relative(root, path.join(out, name))).sort())
+    assert.equal(builds().rulings, 0)
+    assert.equal(fs.existsSync(rulings), false)
+    assert.deepEqual(parameters(), { 'Show bonus cards match symbols': { Value: false } })
+    write([{ kind: 'ruling.general', en: one.text, id: one.id, t: 'Zzz', ...machine }])
+    builds()
+    assert.equal(fs.existsSync(rulings), true)
+    fs.unlinkSync(path.join(memories, 'zz.rulings.jsonl'))
+    builds()
+    assert.equal(fs.existsSync(rulings), false)
+    assert.equal(HAS_RULINGS in parameters(), false)
+  })
+})
+
+const rulingsMemories = () => fs.readdirSync(at.memories).filter(file => file.endsWith('.rulings.jsonl')).map(file => file.slice(0, -'.rulings.jsonl'.length)).sort()
+const rulingsFiles = () => fs.existsSync(at.rulingsFiles) ? fs.readdirSync(at.rulingsFiles).sort() : []
+
+test('the rulings files are the ones the rulings memories build, and each language file says whether it has one', () => {
+  // What a rulings file holds is held with the language files, above: the builder's check reads both.
+  const built = rulingsMemories().filter(code => buildRulings(Memory.load(path.join(at.memories, `${code}.rulings.jsonl`))).count)
+  assert.deepEqual(rulingsMemories().filter(code => !memoryCodes(at).includes(code)), [], 'a rulings memory of a language that has no memory')
+  assert.deepEqual(rulingsFiles(), built.map(code => `${code}.json`), 'src/assets/data/rulings holds a file for every rulings memory that builds anything, and nothing else')
+  for (const code of memoryCodes(at))
+    assert.equal(HAS_RULINGS in json(`src/assets/data/i18n/${code}.json`).parameters, built.includes(code),
+      `${code}: the language file says "${HAS_RULINGS}" exactly where the language has a rulings file`)
+  for (const code of rulingsMemories())
+    assert.deepEqual(buildRulings(Memory.load(path.join(at.memories, `${code}.rulings.jsonl`))).problems, [], `i18n/tm/${code}.rulings.jsonl has a line that is not built`)
+})
+
+test('the site asks for a rulings file where the builder writes it, in a language whose file says it has one', () => {
+  const service = read('src/app/ruling-texts.service.ts')
+  assert.ok(service.includes(`parameters?.['${HAS_RULINGS}']?.Value`), 'the site reads the parameter the builder writes')
+  assert.equal(path.relative(path.join(root, 'src'), at.rulingsFiles).split(path.sep).join('/'), 'assets/data/rulings')
+  assert.ok(service.includes('`assets/data/rulings/${language}.json`'), 'and asks for the file in the folder the builder writes to')
+  // Every `.json` beside the language files is read as a language file, by the site's tests and its
+  // scripts, which is why the rulings have a folder of their own.
+  assert.notEqual(at.rulingsFiles, at.languageFiles)
+  // The four places that draw a ruling ask the service for its text and for whether it is English.
+  for (const [template, texts, headings] of [['bird-card/bird-card-detail/bird-card-detail.component.html', 1, 1], ['bonus-card/bonus-card-detail/bonus-card-detail.component.html', 1, 0],
+    ['ruling-card/ruling-card.component.html', 1, 1], ['ruling-finder/ruling-finder.component.html', 1, 1]]) {
+    const html = read(`src/app/${template}`).replace(/<!--[\s\S]*?-->/g, '')
+    const count = pattern => (html.match(pattern) ?? []).length
+    assert.equal(count(/\[appEnglish\]="rulingTexts\.inEnglish\((\w+)\.text\)" \[innerHTML\]="rulingTexts\.text\(\1\.text\) \| iconize \| safe"/g), texts, `${template}: a ruling's text`)
+    assert.equal(count(/\[appEnglish\]="rulingTexts\.headingInEnglish\((\w+)\.name\)" \[innerHTML\]="rulingTexts\.heading\(\1\.name\) \| iconize"/g), headings, `${template}: a ruling's heading`)
+    // And none draws a ruling's text or heading past the service.
+    assert.equal(count(/\[innerHTML\]="(?:ruling|card|entry)\.(?:text|name) /g), 0, `${template}: a ruling drawn without the service`)
+  }
+})
+
+// The English rulings: every general ruling as general.json has it, and every ruling written about a
+// card under that card's English name, in the files' order. Which birds a general ruling reaches is
+// not part of it: that changes with every new bird.
+const englishRulings = () => {
+  const of = (file, name) => json(`src/assets/data/${file}`).filter(card => card.rulings?.length).map(card => [card[name], card.rulings])
+  return createHash('sha256').update(JSON.stringify({ general, birds: [...of('master.json', 'Common name'), ...of('hummingbirds.json', 'Common name')],
+    bonuses: of('bonus.json', 'Bonus card') })).digest('hex')
+}
+const ENGLISH_RULINGS = '83a3f8c2a95ea630f5f8668d489fabe809a49dc45a95eced974ab706fb7af304'
+
+test('the English rulings are the ones they were', () => {
+  assert.equal(englishRulings(), ENGLISH_RULINGS, 'A ruling was changed, added or taken out. If that was meant, put the new hash into ENGLISH_RULINGS. '
+    + 'A translated ruling is found by its English text, so in every language that has a rulings memory (i18n/tm/<code>.rulings.jsonl) '
+    + 'a ruling whose text was changed is shown in English until its line has followed.')
 })

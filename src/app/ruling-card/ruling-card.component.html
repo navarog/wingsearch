@@ -3,7 +3,7 @@
     <!-- Iconized like the body: a heading is a rulings.tsv cell like any other, and some of them are
     written in icons -- `[wild] [wild] ➔ [wild]` is a heading, not a sentence. -->
     @if (card.name) {
-      <h2 appEnglish [innerHTML]="card.name | iconize"></h2>
+      <h2 [appEnglish]="rulingTexts.headingInEnglish(card.name)" [innerHTML]="rulingTexts.heading(card.name) | iconize"></h2>
     } @else {
       <h2 appWords="Official ruling"></h2>
     }
@@ -27,7 +27,7 @@
     <!-- The link in the note is the same source, so it is counted as the icon's link is. -->
     <app-ruling-note class="in-row" [ruling]="card" [counted]="true"></app-ruling-note>
   </div>
-  <div class="ruling-text" appEnglish [innerHTML]="card.text | iconize | safe" appLinkWatcher></div>
+  <div class="ruling-text" [appEnglish]="rulingTexts.inEnglish(card.text)" [innerHTML]="rulingTexts.text(card.text) | iconize | safe" appLinkWatcher></div>
   @if (card.cards.length) {
     <div class="ruling-cards">
       <span class="label" appWords="Applies to" after=":"></span>

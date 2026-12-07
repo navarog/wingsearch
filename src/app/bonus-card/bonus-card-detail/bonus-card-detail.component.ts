@@ -5,6 +5,7 @@ import { Observable } from 'rxjs'
 import { first, flatMap, tap } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard, englishOnly } from '../../store/app.interfaces'
 import { compatibleBirdIdsFor, RelatedBonusCard, relatedBonusCards } from '../../store/carousel-bonuses'
+import { RulingTexts } from '../../ruling-texts.service'
 import { Fill, TranslatePipe } from '../../translate.pipe'
 
 @Component({
@@ -22,6 +23,8 @@ export class BonusCardDetailComponent implements OnInit {
 }>>(Store)
   private changeDetector = inject(ChangeDetectorRef)
   private translate = inject(TranslatePipe)
+  /** A ruling's text and heading in the site's language, where the language has them. */
+  protected readonly rulingTexts = inject(RulingTexts)
 
   /** Whether a text of a card is the English one, because the language's file has none for it. */
   readonly englishOnly = englishOnly

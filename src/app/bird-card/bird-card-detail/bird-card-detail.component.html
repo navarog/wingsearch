@@ -130,9 +130,9 @@
 <ng-template #rule let-ruling>
   <div class="ruling">
     @if (ruling.name) {
-      <h3 appEnglish [innerHTML]="ruling.name | iconize"></h3>
+      <h3 [appEnglish]="rulingTexts.headingInEnglish(ruling.name)" [innerHTML]="rulingTexts.heading(ruling.name) | iconize"></h3>
     }
-    <span appEnglish [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
+    <span [appEnglish]="rulingTexts.inEnglish(ruling.text)" [innerHTML]="rulingTexts.text(ruling.text) | iconize | safe" appLinkWatcher></span>
     <!-- The source's icon and the mark of the note keep to one line: the mark is what the text is,
          and its source once more. -->
     <span class="marks">

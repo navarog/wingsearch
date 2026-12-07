@@ -2,6 +2,7 @@
 // The files the site loads, built from the translation memory:
 //
 //     i18n/tm/<code>.jsonl           ->  src/assets/data/i18n/<code>.json      the language file
+//     i18n/tm/<code>.rulings.jsonl   ->  src/assets/data/rulings/<code>.json   the rulings, where a language has any (rulings.mjs)
 //
 //     node scripts/i18n/build.mjs            every language that has a memory
 //     node scripts/i18n/build.mjs de uk      these two
@@ -22,7 +23,8 @@
 // text has none of these marks, and its file is, byte for byte, what the workbook alone used to give.
 //
 // What is never built: an `orphan`; a machine's line where the workbook or a person has a text for the
-// same card; and a machine's line of a text that i18n/tm/<code>.english.jsonl says stays English.
+// same card; a machine's line of a text that i18n/tm/<code>.english.jsonl says stays English; and, of
+// the rulings, a translation with markup its English text does not have.
 //
 // It reads the memories, the workbooks (for the order of the rows) and the English card data. It makes
 // no request and needs nothing but Node.
@@ -30,6 +32,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { Memory, byCodePoints, fromWorkbook } from './memory.mjs'
+import { HAS_RULINGS, buildRulings } from './rulings.mjs'
 import { BIRD_FIELDS, BONUS_FIELDS, FLAGS, GOAL_FIELDS, memoryCodes, orderOf, places, readSite, said, workbookOf } from './site.mjs'
 
 /** How an entry marks a field by who wrote it. A printed text has no mark. */
@@ -159,6 +162,7 @@ export const dump = value => {
 export const run = ({ at = places(), codes = [], check = false, shared = false, memories = at.memories, out = undefined } = {}) => {
   const site = readSite(at)
   const languageFiles = out ?? at.languageFiles
+  const rulingsFiles = out ? path.join(out, 'rulings') : at.rulingsFiles
   const result = {}
   const all = fs.existsSync(memories) ? memoryCodes({ memories }) : []
   for (const code of codes.length ? codes : all) {
@@ -168,7 +172,12 @@ export const run = ({ at = places(), codes = [], check = false, shared = false, 
     const stays = fs.existsSync(beside('english.jsonl')) ? staysEnglish(fs.readFileSync(beside('english.jsonl'), 'utf8')) : new Set()
     const order = orderOf(site, workbookOf(at.workbooks, code))
     const { file, counted } = build(site, memory, { order, stays, shared })
+    // A language that has translated rulings says so in its language file, and the site asks for the
+    // rulings file of no other language.
+    const rulings = fs.existsSync(beside('rulings.jsonl')) ? buildRulings(Memory.load(beside('rulings.jsonl')), stays) : undefined
+    if (rulings?.count) file.get('parameters').set(HAS_RULINGS, { Value: true })
     const wanted = [[path.join(languageFiles, `${code}.json`), dump(file)]]
+    if (rulings?.count) wanted.push([path.join(rulingsFiles, `${code}.json`), dump(rulings.file)])
     const differs = []
     for (const [name, text] of wanted) {
       const before = fs.existsSync(name) ? fs.readFileSync(name, 'utf8') : undefined
@@ -178,8 +187,15 @@ export const run = ({ at = places(), codes = [], check = false, shared = false, 
       fs.mkdirSync(path.dirname(name), { recursive: true })
       fs.writeFileSync(name, text)
     }
+    // A rulings file that no memory builds any more is a file the site would go on loading.
+    const left = path.join(rulingsFiles, `${code}.json`)
+    if (!rulings?.count && fs.existsSync(left)) {
+      differs.push(`${path.relative(at.root, left)} (no rulings memory builds it)`)
+      if (!check) fs.unlinkSync(left)
+    }
     result[code] = { differs, counted, birds: file.get('birds').size, bonuses: file.get('bonuses').size, goals: file.get('goals').size,
-      interface: [...file.get('other').values()].filter(row => row.Translated !== null).length }
+      interface: [...file.get('other').values()].filter(row => row.Translated !== null).length,
+      rulings: rulings?.count ?? 0, problems: rulings?.problems ?? [] }
   }
   return result
 }
@@ -196,6 +212,9 @@ const main = argv => {
     const by = built.counted
     const counted = `${built.birds} birds, ${built.bonuses} bonus cards, ${built.goals} goals, ${built.interface} texts of the interface; `
       + `texts: ${by.official} printed, ${by.community} by people, ${by.machine} by a machine`
+      + (built.rulings ? `; ${built.rulings} rulings and headings` : '')
+    for (const problem of built.problems) console.error(`${code}, a ruling that is not built: ${problem}`)
+    if (built.problems.length) wrong++
     if (!built.differs.length) console.log(`${code}: as the memory builds it. ${counted}`)
     else if (!check) console.log(`${code}: written ${built.differs.join(', ')}. ${counted}`)
     else {
