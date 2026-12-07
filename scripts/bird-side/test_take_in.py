@@ -18,9 +18,11 @@ on that folder and on changed copies of it:
                              named as having no part any more and its files as taken out;
   a file on neither list     (TAKE, LEFT): refused before anything is planned, exit 2, the file named;
   a new kind of file         in a folder of its own below a folder a list takes, and below one a list leaves:
-                             refused, exit 2, both named. A name in a list is for the files of one folder, so
-                             what a later batch brings in a new folder is asked about and never passed in silence;
+                             refused, exit 2, both named. A `*` in a list's name never reaches into a folder below,
+                             so what a later batch brings in a new folder is asked about and never passed in silence;
   a pinned source            (a book's text layer) among the files a list takes: refused, exit 2;
+  the other kinds of it      (a scan's record, a picture of a book's page, a file in a folder of sources, a layer
+                             of the map's source), each among the files a list takes: each refused, exit 2;
   a scan's picture           among the records of the scans, of which a list takes the records: refused, exit 2;
   a folder of sources        at the hand-over's top, with a pinned article in it: refused, exit 2;
   a page the record lacks    refused, exit 2.
@@ -183,6 +185,21 @@ def cases(given):
     shutil.rmtree(folder)
     yield ('a book’s text layer among the files a list takes: refused, as a file that never goes into a repository',
            code == 2 and 'refused, and nothing written' in said and 'abook00auth_djvu.xml' in said and 'never goes into a repository' in said, said)
+
+    # ---- the other kinds that never go in, each where a name of a list takes files
+    never = ('build/data/abook00auth_scandata.xml', 'build/figures/abook00auth_0012_w1200.jpg',
+             'build/tools/in/scans/sources/n12.json', 'build/data/ne_110m_land.geojson')
+    folder = copy_of(given)
+    passed = []
+    for rel in never:
+        write(folder, rel, 'not for a repository\n')
+        code, said = take_in(folder)
+        os.remove(os.path.join(folder, *rel.split('/')))
+        if not (code == 2 and 'refused, and nothing written' in said and rel in said and 'never goes into a repository' in said):
+            passed.append('%s: exit %d\n%s' % (rel, code, said[-400:]))
+    shutil.rmtree(folder)
+    yield ('a scan’s record, a picture of a book’s page, a file in a folder of sources and a layer of the map’s source, each among the files '
+           'a list takes: each refused, as a file that never goes into a repository', not passed, '\n'.join(passed))
 
     # ---- a scan's picture beside the records of the scans
     folder = copy_of(given)

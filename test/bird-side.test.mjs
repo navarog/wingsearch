@@ -102,7 +102,9 @@ test('the way in takes a hand-over of the repository’s own pages as it is, and
   assert.doesNotMatch(done.stdout, /^NOT SO/m)
   const cases = done.stdout.split('\n').filter(line => line.startsWith('ok '))
   for (const kind of [/as the repository gives it out: nothing to change/, /a word of a statement changed on a page and in the record/,
-    /a page changed in its markup alone/, /a bird less/, /a file that is on neither list/, /a book’s text layer/, /a page that the record does not name/])
+    /a page changed in its markup alone/, /a bird less/, /a file that is on neither list/, /a new kind of file in a folder of its own/,
+    /a book’s text layer/, /a scan’s record, a picture of a book’s page, a file in a folder of sources and a layer of the map’s source/,
+    /a picture of a book’s page among the records of the scans/, /a folder of pinned sources at the top/, /a page that the record does not name/])
     assert.ok(cases.some(line => kind.test(line)), `no case of: ${kind}`)
   assert.match(done.stdout, new RegExp(`^test_take_in: ${cases.length} cases, ${cases.length} as they should be$`, 'm'))
 })
@@ -338,4 +340,14 @@ test('the service worker lists no file of the bird pages and fetches none ahead 
     'assets/bird-side/part.css',
     'assets/data/bird-side/${this.birds[scientificName]}.json',
   ])
+})
+
+// The browser tests of the part go over every bird in tests of ten birds each. A hook for all the tests of a
+// file (`beforeAll`, `afterAll` at the file's top) makes the runner hand that file's tests to its workers and
+// to the workflow's shards in a few large pieces and not one by one, and those tests would then run one after
+// the other in one worker of one shard. So the file has no such hook; one inside a `describe` is another matter.
+test('the browser tests of the part have no hook for all the tests of their file', () => {
+  const spec = read('e2e/bird-side.spec.ts')
+  assert.match(spec, /^const GROUPS = /m, 'the tests of ten birds each')
+  assert.deepEqual(spec.match(/^test\.(beforeAll|afterAll)\(/mg) ?? [], [])
 })

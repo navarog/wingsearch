@@ -1144,11 +1144,14 @@ With the request for the larger picture refused,
 as on a visit without a connection,
 the plate has to be drawn from the card's picture,
 with the bird where it stands with the larger one and no word of an upscaler.
-On paper:
-every page that is printed whole and has a plate is printed three times each from a window with one device pixel and from one with two,
-in a test of its own for each card,
-and [pdf-pictures.mjs](pdf-pictures.mjs) reads from each printed file which pictures it draws and where on its sheets,
-and where its links lie.
+On paper: fourteen of the pages that are printed whole and have a plate are printed three times each from a window with one device pixel and from one with two, in a test of its own for each card.
+The fourteen are spread evenly over the list of such pages,
+ten whose plate has a larger picture and four whose plate has none,
+and their number does not follow the number of birds that have the part:
+a page is printed six times,
+what keeps a plate whole on its sheet is one rule of the plate's stylesheet,
+and the pages differ in where on a sheet the plate comes to lie.
+[pdf-pictures.mjs](pdf-pictures.mjs) reads from each printed file which pictures it draws and where on its sheets, and where its links lie.
 From one device pixel the plate has to be the card's picture,
 in its own shape,
 with no larger picture asked for;
@@ -1675,14 +1678,75 @@ Without `E2E_AI_PACK` the same build fails every test of the file, as a public b
 [bird-side.spec.ts](bird-side.spec.ts) is about "The bird", the part in sections that some birds' pages end with (see [scripts/bird-side](../scripts/bird-side/README.md)).
 A part is a page that was made, read and passed where its sources are, and comes into the repository with its record.
 The spec takes its birds from the list the site ships, so a bird that is added is tested without a line there.
-On every bird's page every statement must have exactly the words of its lines in `record/facts/<bird>.tsv` and every line must be shown,
+**A test that goes over every bird is cut into tests of ten birds each** (`GROUP`),
+named after their place in the list ("birds 31 to 40 of 110"):
+a batch of pages adds tests,
+and no test grows with the number of pages.
+A last few birds, fewer than five, go with the ten before them.
+**A bird's page is opened once at each size,
+and everything that is held on every bird is looked at on that one page**:
+a second test that went over the birds would open every page a second time,
+and the tests of one file stand together in the list the workflow's shards cut,
+once for each of the two sizes,
+so they are the time of one shard or two however many shards there are.
+The file has no `afterAll` or `beforeAll` at its top,
+on purpose:
+with one,
+the runner hands the file's tests to its workers and to the shards in a few large pieces and not one by one,
+and the tests of ten birds each would run one after the other in one worker (`test/bird-side.test.mjs` holds it).
+The first bird of a test is opened at its card's own address,
+as a link opens it,
+and each bird after it over the list the page before was left for,
+as a press on a tile opens it,
+so the site is loaded once for the ten.
+On every bird's page,
+at both sizes,
+every statement must have exactly the words of its lines in `record/facts/<bird>.tsv` and every line must be shown,
 every other marked text (a passage, where it stands, a figure behind a number, a picture's lines, what the map says of a place) must be a line of `record/texts/<bird>.tsv`,
 the parts must come in their order with the row of their names above them and the sources at the end,
 every small "i" must be named after its statement and so must the box it opens,
-and nothing may reach past the sheet or be cut by its box.
+every button that opens a box must be what lies at its own middle and must open its own box and no other,
+whole inside the window and with words in it,
+and the box's "Close" must close it,
+every picture of the part must have arrived,
+and the lands of the map with them,
+nothing may reach past the sheet or be cut by its box,
+and on the desktop no text of the part or of a box may be drawn by a font of the device (a name with a sign over a letter, a word in Greek letters, a book's sign).
+**The map must draw no border,
+on the site's own page**:
+the browser must draw a stroke on the coast's paths and on no other and smooth no fill,
+and a picture of the map where it stands in the page,
+taken in a window tall enough to hold the tallest map whole,
+is handed to the build's own measure (`scripts/bird-side/site-maps.py`, which needs `python3`),
+by which no pixel may have another colour than it must have along the edges two areas share and away from them.
+The measure is run once for each ten birds.
+Whether enough pixels were compared for the count to say anything is asked of the ten maps together,
+at half the floors the build has for all its pictures together:
+ten maps can be ten small ones,
+and a map of a few islands has next to no pixel away from its edges.
+**The page must then be left as any card's page is.**
+With a box open Escape must close the box and leave the page;
+then one way out must take the page away and leave the list,
+at the list's address and under the list's title:
+Escape,
+Close,
+"All cards" or a click beside the sheet,
+each bird by one of them in turn (on a phone the sheet is as wide as the screen, so there are three).
+**Two boxes are known to scroll sideways on a phone, and are pinned by name** (`KNOWN_TO_SCROLL`): the box behind the wingspan on the Red Crossbill's page and on the Bearded Reedling's.
+It holds the address that Wikidata names as its source, a word with no place to break, which is 3 and 2px wider than the box at 390px.
+That is how the pages were passed: the pages' own browser tests look at the width of a page and not of a box, and a page is mended where it is made.
+A pin whose box no longer scrolls fails, so it goes with the correction, and a box of another page that scrolls sideways fails until it is mended or pinned.
+One test plants what those looks are there for and requires each to be named:
+an "i" that opens another's box,
+an "i" whose box is gone,
+a box wider than the window,
+a box whose words are wider than it,
+a "Close" that closes nothing,
+a page whose Escape is taken away,
+and a picture that does not arrive.
 Three birds that differ stand for the others where a test is long:
-the Trumpeter Swan (the longest page),
-the Red Junglefowl (another continent, and a historical plate) and the Sri Lanka Frogmouth (the shortest).
+the Trumpeter Swan (a long page of a bird of North America),
+the Red Junglefowl (another continent, and a historical plate) and the Sri Lanka Frogmouth (a short page).
 For those three **the part on the site must be the page that was passed,
 element for element**:
 the passed pages are put together again from the repository's pieces (`scripts/bird-side/check.py --pages`, each by its SHA-256, which needs `python3`),
@@ -1737,12 +1801,10 @@ each once,
 their place must have its size before,
 and the next bird of the same visit must ask for neither the lands nor the part's style sheet again.
 With the lands held back the map must show its sea and its list of places, and nothing may move when the lands arrive.
-**The map must draw no border,
-on the site's own page**:
-for every bird the browser must draw a stroke on the coast's paths and on no other and smooth no fill,
-and a picture of the map where it stands in the page is handed to the build's own measure (`scripts/bird-side/site-maps.py`, which needs `python3`),
-by which no pixel may have another colour than it must have along the edges two areas share and away from them.
-The test then gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
+A test of its own gives the land of one map a shade off its colour to see the measure of a map's pixels say so,
+and gives one area a stroke as clear as glass to see the look at the map's lines name it;
+it draws no line to try either,
+because a map with a border is drawn nowhere.
 In another language of the site the page above the part must speak that language,
 the part must say `lang="en"`,
 its fixed words must follow a translation that arrives after the part is drawn,
@@ -1753,12 +1815,16 @@ The part must ask for no font file that the same page asks for without it (the p
 and the browser must have drawn every sign of the part with a font of the site's;
 the test adds a snowman to a statement to see that look find a font of the device.
 With cookies accepted, nothing the part does may add a command for the analytics tag.
-With the historical plates chosen and the file of credits held back until the page is drawn,
-every part of the sheet must begin where it began once the credit is there:
-at the widths of each layout in English,
-and in every language on a screen 320px wide,
-where a credit is narrowest.
-Both tests open every bird that has the part and a plate, read from the part's index and the file of credits, so a plate that is added or held back needs no line there; their time follows that list.
+With the historical plates chosen and the file of credits held back until the page is drawn, every part of the sheet must begin where it began once the credit is there.
+The birds are those whose credit is the longest of its kind, at the widths of each layout and, on a screen 320px wide, in every other language.
+A kind is what a credit holds beside the artist, the work and the year: its ground, who the scan comes from, a licence, an edit, a scene left out, a note on rights, a second species, an upscaler.
+The room is one number for every bird and a credit's height follows what it holds, so the longest of each kind stands for the others of its kind there.
+Every bird's own credit is held to its room by [every-card.spec.ts](every-card.spec.ts),
+which opens the page of every card that has a plate with the plates chosen,
+at 1280px in the plate's narrowest column and on a phone,
+and waits for the part where a page has one.
+While every such bird was opened here at every width and in every language the time of these tests followed the number of pages six and eleven times over.
+The list is read from the part's index and the file of credits, so a plate that is added or held back needs no line there.
 The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
 A card's page holds back what its sheet holds until its symbols and its fonts are here, and the part's file arrives before that moment or after it.
 With the symbols and the fonts held back, the page writes down every frame, and none may draw anything of the part while the page is held back.

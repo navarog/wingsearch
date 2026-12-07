@@ -153,7 +153,7 @@ and the two specs in `src/app/ruling-finder/` render that page's template and dr
 `src/app/bird-side/bird-side.spec.ts` holds the site's frame around the part about the bird (see "The bird side of a bird's page"):
 that a bird without the part is answered at once and asks for nothing,
 that a bird's file and the part's style sheet are fetched once and asked for again after a failure,
-that the markup of every part the site ships is let in whole,
+that the markup of three parts the site ships is let in whole (the browser tests open every one),
 that a part with anything out of the lists is refused whole and runs nothing while it is read,
 that the lands of the map come between their two marks and only when the map is near,
 that the site's own words follow the language and a page's own texts do not,
@@ -456,7 +456,8 @@ as it was given out nothing changes,
 a changed word names its bird and its statement and no other bird,
 a bird less is named as taken out,
 and a file on neither list,
-a pinned source and a page the record lacks are each refused.
+a new kind of file in a folder of its own,
+a pinned source of each kind and a page the record lacks are each refused.
 The three scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
 It also holds the folders to holding no pinned source,
 the first layout's generator to being gone,
@@ -465,7 +466,9 @@ the part's break points to what the site's sheet takes more than the build's pag
 the part's style sheets to setting no `visibility`,
 the signs' fonts to the build's files,
 the fixed words to being rows of every language file,
-and the service worker's lists to naming no file of the part.
+the service worker's lists to naming no file of the part,
+and the part's browser tests to having no hook for all the tests of their file,
+with which the runner would hand them to its workers and the workflow's shards in a few large pieces.
 And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
 `test/bird-side-sources.test.mjs` runs `scripts/bird-side/with-sources.py`,
 the checks that need the pinned sources,
@@ -767,7 +770,8 @@ where that picture lies,
 printed from one device pixel and from two,
 the first time and again,
 and is whole on one sheet with its credit under it,
-on every page that goes to paper whole and has a plate;
+on fourteen of the pages that go to paper whole and have a plate,
+spread evenly over their list;
 that the plate follows a screen whose device pixels change under an open page,
 with each file in its own place;
 that the list,
@@ -781,9 +785,23 @@ and that the service worker's lists and the first page name no larger picture.
 The pack has no plate that an upscaler enlarged, so for that line the spec serves the build's credits with the plates of small scans marked as upscaled.
 `e2e/bird-side.spec.ts` holds "The bird" as a browser draws it (see "The bird side of a bird's page"):
 on every bird that has the part,
+in tests of ten birds each,
 every statement and every other marked text against the record,
 the parts in their order,
-and every small "i" and its box named after its statement;
+every small "i" and its box named after its statement,
+every "i" opening its own box,
+whole inside the window,
+and "Close" closing it,
+every picture arrived,
+nothing reaching sideways,
+no text left to a font of the device,
+a map that draws no stroke but the coast's and passes the build's own measure of its pixels,
+and the page left as any card's page is,
+by Escape,
+Close,
+"All cards" or a click beside the sheet;
+that the looks at the pictures,
+the boxes and the way out each name a planted fault;
 for three birds that differ,
 the part on the site against the page that was passed,
 element for element,
@@ -795,7 +813,7 @@ the part in a guessed bird's card over the daily puzzle,
 where the row's names carry the card's address and not the puzzle's;
 when a picture and the lands of the map are asked for,
 and a map whose lands come late;
-that every bird's map draws no stroke but the coast's and passes the build's own measure of its pixels;
+that the measure of a map's pixels sees a land a shade off its colour;
 another language of the site;
 a device that asks for a dark page;
 a file with a script,
@@ -805,7 +823,7 @@ which fonts the part alone asks for;
 that analytics is told nothing;
 that a bird without the part asks for nothing of it;
 that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives,
-on every bird that has the part and a plate,
+for the longest credit of each kind at the widths of each layout and in every language,
 read from the two files the build ships;
 that nothing of the part is drawn while its page is held back;
 that nothing drawn is at another place when the part arrives after its page is shown;
@@ -2497,7 +2515,8 @@ A bonus card keeps its dialog.
     between `beforeprint` and `afterprint` the screen is not asked,
     because the answer is then the paper's and the other file would have to be fetched while the sheet is made.
     So a page printed from one device pixel has the card's picture where it lies on the screen, as before there were larger pictures, and one printed from a dense screen has the larger picture.
-    `e2e/plate-large.spec.ts` prints every page that goes to paper whole and has a plate,
+    `e2e/plate-large.spec.ts` prints fourteen of the pages that go to paper whole and have a plate,
+    spread evenly over their list (ten whose plate has a larger picture, four whose plate has none; while fourteen pages had the bird side and a plate it printed them all),
     three times each from one device pixel and from two,
     and reads from the printed file which picture lies where (`e2e/pdf-pictures.mjs`):
     the bird is on the same place of the same sheet in all six.
@@ -2513,7 +2532,7 @@ A bonus card keeps its dialog.
     printed on Letter sheets without margins,
     six had the plate across the end of a sheet and five more the credit on the next sheet or over two sheets.
     With the two rules three plates stand where they stood, eleven begin the next sheet, and one page takes a sheet more.
-    The same test holds it for each of those pages:
+    The same test holds it for each page it prints:
     the plate's picture once in every print,
     its frame (worked out from where the picture lies, by `plate-frame.ts`) inside its sheet,
     the credit's link to the scan's page under it on the same sheet,
@@ -2723,14 +2742,15 @@ A bonus card keeps its dialog.
 
 ### The bird side of a bird's page
 
-Twenty birds' pages end with "The bird":
+Some birds' pages end with "The bird" (110 of the 707 on 7 December 2026; `src/assets/data/bird-side/index.json` says which):
 the bird itself,
 after everything the card says,
 in ten sections in one order (a lead, size and look, habitat, food, nesting, behaviour, range with a map, conservation, fun facts, its names) and then the sources.
-Three of the twenty have nine sections, because their sources say nothing for one.
+Some have nine sections, because their sources say nothing for one (18 of the 110).
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
+The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
 - **A part is a page that was made, read and passed elsewhere, and the repository changes no word of it.**
   A page is made by the build in `scripts/bird-side/build/` (Python, standard library) where its pinned sources are:
@@ -2752,6 +2772,20 @@ The first layout of this part, for three birds and from old books alone, is gone
   and the three `bird-side-signs` fonts with their two licence texts in `src/assets/fonts/`.
   `scripts/bird-side/taken-in.json` has the SHA-256 of each, and `npm run test:data` holds each to it.
   The same command on a newer hand-over leaves the repository as that hand-over gives it, takes out what it no longer gives, and says what changed bird by bird; a second run changes nothing.
+  **A file of a hand-over that the tool neither takes nor knows to leave stops it before it writes anything** (`TAKE` and `LEFT` in the tool).
+  A `*` in a name of those two lists stands for one name and never reaches into a folder below,
+  so a kind of file that a later batch brings in a folder of its own is asked about and never passed in silence;
+  only a folder that is left whole is named with `**`.
+  A third list,
+  `NEVER`,
+  stands over `TAKE`:
+  a file that a name of `TAKE` fits is refused all the same when it is a book's text layer or scan record,
+  a picture of a book's page,
+  anything in a folder of pinned sources or a layer of the map's source.
+  Do not loosen it;
+  `test_take_in.py` plants a file of each of those kinds among the files that are taken,
+  and a page's picture and a folder of sources where neither list speaks,
+  and requires each refusal.
   **Never write a sentence about a bird into a template, a stylesheet, TypeScript, a bird's file or a language file**: it is changed in the build, where the sources are, read again, and taken in.
   [scripts/bird-side/README.md](scripts/bird-side/README.md) has the files, the tools and the licences.
 - **Every statement has its record, and that is the rule of the part.**
@@ -2798,7 +2832,7 @@ The first layout of this part, for three birds and from old books alone, is gone
 - **Which birds have one is in the bundle; what a bird's says is fetched.**
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   Keyed by scientific name, like the species links, because ids are positional.
-  A bird's own file (57 to 118 kB, 9 to 18 kB gzipped) is fetched when its page opens,
+  A bird's own file (57 to 120 kB, 9 to 20 kB gzipped) is fetched when its page opens,
   and with the first of a visit the part's style sheet,
   `assets/bird-side/part.css` (34 kB, 6 kB gzipped),
   as a `<link>`.
@@ -2846,6 +2880,7 @@ The first layout of this part, for three birds and from old books alone, is gone
   The component hands the translation only what a bird's file names under `labels`, and follows the language when its file arrives late or is changed.
   None is translated today.
   Three lines of the list are words of the frame a page was made in and are drawn nowhere on the site; the test names them.
+  The list is the build's, for every page it can make, so a line can be a row before a page draws it (a unit no figure has yet); the test says how many such lines there are and pins none.
   A page's own texts,
   its titles among them,
   are English in every language of the site,
@@ -2861,6 +2896,9 @@ The first layout of this part, for three birds and from old books alone, is gone
   and does not cancel it.
   And a press beside an open box that lands on the page's ground closes the box and not the page (`boxOpen()` in `BirdCardDetailComponent`).
   A browser that does not know the popover (Firefox before 125) gets the part without the boxes and their "i"; every source is still named in the list at the end.
+  **On a phone the box behind a wingspan can be narrower than a word in it**: the address that Wikidata names as its source, which has no place to break.
+  On two pages the box then scrolls sideways by 2 and 3px (the Red Crossbill's and the Bearded Reedling's, at 390px).
+  That is the pages' own style, so it is not mended on the site: `e2e/bird-side.spec.ts` pins the two boxes by name (`KNOWN_TO_SCROLL`), fails on a third, and fails on a pin whose box no longer scrolls.
   **The CDK's overlay itself carries `popover`**, so a test that looks for a box asks for `app-bird-side [popover]`: `closest('[popover]')` is true of every element of a card's page.
 - **A page with the part has three `navigation` landmarks.**
   A passed page ends, before its sources, with its own row of links to eBird, All About Birds and Wikipedia, under the name the species links under the card have.
@@ -2897,7 +2935,7 @@ The first layout of this part, for three birds and from old books alone, is gone
   to the build's own measure (`scripts/bird-side/site-maps.py`):
   along every edge two areas share and away from the edges,
   no pixel may have another colour than it must have.
-  It tries the measure with a land a shade off its colour, never with a drawn line.
+  It tries the measure with a land a shade off its colour, never with a drawn line, and the look at the lines with a stroke as clear as glass.
 - **What a page with the part costs** (measured on 6 Dec 2026 at a server that answers as Pages does, gzip and `max-age=600`, for the Trumpeter Swan, the Red Junglefowl and the Sri Lanka Frogmouth):
   opened and not scrolled,
   15 to 21 kB more than a page without the part (the bird's file and the style sheet);
@@ -2933,7 +2971,13 @@ The first layout of this part, for three birds and from old books alone, is gone
   `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
   `e2e/bird-side.spec.ts` holds the credit back,
   lets it go and requires every part of the sheet to begin where it began,
-  at the widths of each layout in English and in every language on a screen 320px wide.
+  for the longest credit of each kind at the widths of each layout in English and in every language on a screen 320px wide.
+  A kind is what a credit holds beside the artist, the work and the year; the room is one number for every bird, so the longest of a kind stands for its kind there.
+  Every bird's own credit is held to its room by `e2e/every-card.spec.ts`,
+  which opens the page of every card that has a plate with the plates chosen,
+  at 1280px in the plate's narrowest column and on a phone,
+  and waits for the part where a page has one.
+  **A test that opens every bird at every width, or in every language, grows with the pages many times over: do not write one.**
 - **On paper.**
   A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
   Where a page has it,

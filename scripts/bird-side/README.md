@@ -51,6 +51,14 @@ it, and a second run changes nothing. Read what the command says changed; where 
 words of the pages changed, run `add-labels.py` (below); then `npm run test:data`, and `npm run
 build-pages && npm run test:e2e`. A file of a hand-over that the tool neither takes nor knows to leave
 stops it before it writes anything: somebody has to say which it is (`TAKE` and `LEFT` in the tool).
+A `*` in a name of those two lists stands for one name and never reaches into a folder below
+(`build/page/sections/links/*.json` is a file a bird in that folder, and nothing below it), so a kind
+of file that a later batch brings in a folder of its own is asked about and never passed in silence;
+only a folder that is left whole is named with `**`. And a third list, `NEVER`, stands over `TAKE`: a file that a name of `TAKE` fits is
+refused all the same when it is a book's text layer or scan record, a picture of a book's page,
+anything in a folder of pinned sources or a layer of the map's source. `test_take_in.py` plants a file
+of each of those kinds among the files that are taken, and a page's picture and a folder of sources
+where neither list speaks, and requires each refusal.
 
 ## Where things lie
 

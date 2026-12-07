@@ -9,10 +9,11 @@ import { type PaintedText, paintedTexts } from './contrast'
 import { type Shift, watchThePage } from './page-watch'
 
 // "The bird" at the end of a card's page: what Wikipedia, Wikidata and old books say about the bird
-// itself, in ten parts, each statement with the place it rests on behind a small "i". Twenty birds
-// have it. A part is a page that was made, read and passed where its sources are, and comes into
-// the repository with its record (scripts/bird-side/take-in.py); test/bird-side.test.mjs holds the
-// files to that record. These tests hold what a browser draws of it on the site:
+// itself, in ten parts, each statement with the place it rests on behind a small "i". Some birds
+// have it: the list the site ships (src/assets/data/bird-side/index.json) says which. A part is a
+// page that was made, read and passed where its sources are, and comes into the repository with
+// its record (scripts/bird-side/take-in.py); test/bird-side.test.mjs holds the files to that
+// record. These tests hold what a browser draws of it on the site:
 //
 // - the part on the site is the page that was passed, element for element: at the same place of the
 //   part, of the same size, in the same style. The passed pages are put together again from the
@@ -22,9 +23,11 @@ import { type Shift, watchThePage } from './page-watch'
 //   they come near, nothing moves when they arrive, and no other host is asked for anything.
 //
 // The birds are taken from the list the site ships, so a bird that is added is tested without a
-// line here. Three birds that differ stand for the others where a test is long: the longest page
-// (Trumpeter Swan), a bird of another continent that has a historical plate (Red Junglefowl) and the
-// shortest page (Sri Lanka Frogmouth).
+// line here. What is held on every bird is held in tests of ten birds each (`GROUPS`), so that no
+// test grows with the list: the page whole against its record, every picture, every box, the
+// fonts, the way out, and the map. Three birds that differ stand for the others where a test is
+// long: a long page of a bird of North America (Trumpeter Swan), a bird of another continent that
+// has a historical plate (Red Junglefowl) and a short page (Sri Lanka Frogmouth).
 
 const ROOT = join(__dirname, '..')
 const repo = (file: string) => readFileSync(join(ROOT, file), 'utf8')
@@ -61,6 +64,18 @@ async function open(page: Page, id: number) {
   await page.goto(`card/${id}`)
   await expect(side(page).locator('#sources')).toBeAttached()
   // A page holds back what its sheet holds until its symbols and its fonts are here.
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+  await page.evaluate(() => document.fonts.ready)
+}
+
+/** The page of a card opened over the list that is there, as a press on the card's tile opens it. */
+async function openFromList(page: Page, path: string) {
+  await expect(page.locator('.card-page')).toHaveCount(0)
+  await page.evaluate(path => {
+    history.pushState(null, '', path)
+    dispatchEvent(new PopStateEvent('popstate', { state: null }))
+  }, path)
+  await expect(side(page).locator('#sources')).toBeAttached()
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
 }
@@ -102,9 +117,11 @@ function passed(slug: string) {
   }
   return `file://${join(passedPages, `${slug}.html`)}`
 }
-test.afterAll(() => {
+// The folder goes when the worker does. Not in an `afterAll`: a hook for all tests of a file makes the runner
+// hand the file's tests to its workers, and to the workflow's shards, in a few large pieces and not one by one,
+// and the tests of ten birds each would then run one after the other in one worker.
+process.on('exit', () => {
   if (passedPages) rmSync(passedPages, { recursive: true, force: true })
-  passedPages = null
 })
 
 /**
@@ -216,76 +233,325 @@ const layoutFaults = (page: Page) => page.evaluate(() => {
 
 // ---- every bird ----
 
-test('every bird that has the part: the page draws it whole, statement for statement as its record has it', async ({ page, context, baseURL }) => {
-  test.setTimeout(300_000)
-  await visitor(context, baseURL)
-  expect(BIRDS.length, 'the birds that have the part').toBeGreaterThanOrEqual(20)
-  const plain = (text: string) => text.replace(/\s+/g, ' ').trim()
-  for (const { slug, id, name } of BIRDS) {
-    await open(page, id)
-    await allArrives(page)
-    const where = `${name} (card/${id})`
-    const on = await side(page).evaluate((part, marks) => {
-      const text = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
-      const texts: string[] = []
-      // The map carries the mark of its frame too, as the frame's name: the frame's words stand in the box about the map.
-      for (const mark of marks)
-        for (const el of Array.from(part.querySelectorAll(`[${mark}]:not(svg)`))) texts.push(`${mark}\t${el.getAttribute(mark)}\t${text(el)}`)
-      for (const picture of Array.from(part.querySelectorAll('img[data-figure]')))
-        texts.push(`alt\t${picture.getAttribute('data-figure')}\t${picture.getAttribute('alt')}`)
-      for (const title of Array.from(part.querySelectorAll('svg.rangemap > title'))) texts.push(`map-words\t${title.id.slice(0, -2)}\t${text(title)}`)
-      return {
-        facts: Array.from(part.querySelectorAll('[data-fact]')).map(el => `${el.getAttribute('data-fact')}\t${text(el)}`),
-        texts,
-        tops: Array.from(part.querySelectorAll('[data-top]')).map(el => el.getAttribute('data-top')),
-        jumps: Array.from(part.querySelectorAll('.sx-jump a')).map(link => link.getAttribute('href').split('#')[1]),
-        names: Array.from(part.querySelectorAll('button.i')).map(button => button.getAttribute('aria-label')),
-        named: Array.from(part.querySelectorAll('button.i')).filter(button => {
-          const box = Array.from(part.querySelectorAll('[popover]')).find(box => box.id === button.getAttribute('popovertarget'))
-          return box?.getAttribute('aria-label') === button.getAttribute('aria-label')
-        }).length,
-        boxes: part.querySelectorAll('[popover]').length,
-        opened: new Set(Array.from(part.querySelectorAll('[popovertarget]')).map(button => button.getAttribute('popovertarget'))).size,
-        maps: part.querySelectorAll('svg.rangemap').length,
-        last: part.parentElement.lastElementChild === part,
-        language: part.getAttribute('lang'),
-      }
-    }, TEXT_MARKS)
-    // Every statement the page shows has its line of the record, with these words, and every line is shown.
-    const lines = table(`scripts/bird-side/record/facts/${slug}.tsv`)
-    expect([...new Set(on.facts)].sort(), `${where}: the statements against the record`)
-      .toEqual([...new Set(lines.map(row => `${row.fact}\t${plain(row.shown)}`))].sort())
-    expect(on.facts.length, `${where}: statements`).toBeGreaterThanOrEqual(36)
-    // Every other text that carries a mark of the record is a line of it: a passage and where it stands,
-    // a figure behind a number, a picture's lines, what the map says of a place.
-    // (A line of the kind `name` is a title or a name of the page, which stands under the mark of the site's own words.)
-    const record = table(`scripts/bird-side/record/texts/${slug}.tsv`)
-    const texts = record.filter(row => !['name', 'data-card'].includes(row.mark)).map(row => `${row.mark}\t${row.key}\t${plain(row.text)}`)
-    expect([...new Set(on.texts)].sort(), `${where}: the other texts against the record`).toEqual([...new Set(texts)].sort())
-    expect(on.texts.length, `${where}: texts`).toBeGreaterThan(40)
-    // The two names of the card, which a passed page prints above its part, are the site's own card here.
-    const card = (key: string) => record.find(row => row.mark === 'data-card' && row.key === key).text
-    await expect(page.locator('.card-page .sheet .card-content .title'), where).toHaveText(card('common'))
-    expect(card('scientific'), where).toBe(the(slug).bird)
+// What is held on every bird is held in tests of ten birds each, so that no test grows with the list and the
+// runner can hand the groups to its workers. The groups are cut from the list the site ships: a bird that is
+// added is in the last group, or begins the next one, without a line here.
+// A last few birds, fewer than half a group, go with the ten before them: a test of two birds would ask of two
+// maps what is asked of ten.
+const GROUP = 10
+const TESTS = Math.max(1, Math.round(BIRDS.length / GROUP))
+const GROUPS = Array.from({ length: TESTS }, (_, k) => BIRDS.slice(k * GROUP, k + 1 < TESTS ? (k + 1) * GROUP : undefined))
+const groupName = (k: number) => `birds ${k * GROUP + 1} to ${k * GROUP + GROUPS[k].length} of ${BIRDS.length}`
 
-    // The parts in their order (a bird of which the sources say nothing for one part has nine of the ten), the
-    // row of their names at the top, the sources at the end; one map.
-    const parts = PARTS.filter(part => on.tops.includes(part))
-    expect(parts.length, `${where}: parts`).toBeGreaterThanOrEqual(PARTS.length - 1)
-    expect(on.tops, where).toEqual(['bird', ...parts, 'sources'])
-    expect(on.jumps, `${where}: the row of names leads to the parts`).toEqual(parts)
-    expect(on.maps, where).toBe(1)
-    expect(on.last, `${where}: the part is the last of the sheet`).toBe(true)
-    expect(on.language, `${where}: the part says that it is English`).toBe('en')
-    // Each small "i" is named after its statement, and so is the box it opens. (The names are the page's own.
-    // On one page two share a name: the Red Crossbill's, whose two statements begin with the same words.)
-    expect(on.names.filter(name => !/^Where this is from: \S/.test(name)), `${where}: the names of the “i”`).toEqual([])
-    expect(on.named, `${where}: the “i” whose box has its name`).toBe(on.names.length)
-    expect(on.boxes, `${where}: boxes`).toBe(on.opened)
-    expect(on.boxes).toBeGreaterThan(30)
+/** The tab's title at the list, which a page that closes puts back. */
+const HOME = repo('src/index.html').match(/<title>([^<]*)<\/title>/)[1]
 
-    expect(await layoutFaults(page), `${where}: the part inside the site’s page`).toEqual([])
+/**
+ * The pictures of the part that did not arrive, once each of them has arrived or failed and the lands of the map
+ * are there. All of them are asked for, without scrolling to them: as for paper.
+ */
+async function picturesLost(page: Page) {
+  await page.evaluate(() => window.dispatchEvent(new Event('beforeprint')))
+  await page.waitForFunction(() => {
+    const part = document.querySelector('app-bird-side')
+    return Array.from(part.querySelectorAll('img')).every(picture => picture.complete) && part.querySelectorAll('svg.rangemap g.rm-b path').length > 0
+  })
+  await page.evaluate(() => document.fonts.ready)
+  await twoFrames(page)
+  return side(page).evaluate(part => Array.from(part.querySelectorAll('img')).filter(picture => !picture.naturalWidth)
+    .map(picture => picture.getAttribute('data-figure') ?? picture.getAttribute('src') ?? 'a picture without an address'))
+}
+
+/**
+ * The boxes that are known to scroll sideways on a phone 390px wide, as their pages were passed: the box behind
+ * the wingspan, which holds the address Wikidata names as its source (https://app.bto.org/birdfacts/results/…),
+ * a word with no place to break that is wider than the box's line. On five pages it runs through the box's
+ * padding to the box's edge; on these two it is 2 and 3px wider than the box, which then scrolls sideways.
+ * The pages' own browser tests look at the width of a page and not of a box. Pinned and not mended here: a page
+ * is changed where it is made. A pin whose box no longer scrolls fails, so it goes with the correction.
+ */
+const KNOWN_TO_SCROLL: Record<string, string[]> = {
+  'red-crossbill': ['p-red-crossbill-span'],
+  'bearded-reedling': ['p-bearded-reedling-span'],
+}
+
+/**
+ * Every button of the part that opens a box, pressed as a click or a key presses it: what is wrong. One box
+ * opens, and it is the button's own: a box is named as its button is (a small "i" after its statement, the
+ * map's button by its words), which is what tells an "i" that was pointed at another's box. The box is whole
+ * inside the window and holds words, and its "Close" closes it. And each such button is what lies at its own
+ * middle, so that a press there is its own. The boxes that scroll sideways are named apart, by their ids.
+ */
+const boxFaults = (page: Page) => side(page).evaluate(part => {
+  const wrong: string[] = []
+  const sideways: string[] = []
+  const open = () => Array.from(part.querySelectorAll<HTMLElement>(':popover-open'))
+  const shut = (box: HTMLElement) => (box as HTMLElement & { hidePopover(): void }).hidePopover()
+  const openers = Array.from(part.querySelectorAll<HTMLElement>('[popovertarget]:not([popovertargetaction="hide"])'))
+  for (const button of openers) {
+    const called = button.getAttribute('aria-label') ?? button.textContent.replace(/\s+/g, ' ').trim()
+    const name = `“${called}”`
+    button.scrollIntoView({ block: 'center', behavior: 'instant' })
+    const at = button.getBoundingClientRect()
+    const hit = document.elementFromPoint(at.left + at.width / 2, at.top + at.height / 2)
+    if (button !== hit && !button.contains(hit)) wrong.push(`something else lies over the middle of ${name}`)
+    button.click()
+    const boxes = open()
+    if (boxes.length !== 1) {
+      wrong.push(`${name} opens ${boxes.length ? `the boxes ${boxes.map(box => box.id).join(', ')}` : 'no box'}`)
+      boxes.forEach(shut)
+      continue
+    }
+    if (boxes[0].getAttribute('aria-label') !== called) wrong.push(`${name} opens the box ${boxes[0].id}, which is named “${boxes[0].getAttribute('aria-label')}”`)
+    const box = boxes[0].getBoundingClientRect()
+    if (box.width < 100 || box.height < 40) wrong.push(`the box of ${name} is ${box.width} by ${box.height}px`)
+    if (box.left < 0 || box.top < 0 || box.right > innerWidth + 0.5 || box.bottom > innerHeight + 0.5) wrong.push(`the box of ${name} reaches past the window`)
+    if (boxes[0].scrollWidth > boxes[0].clientWidth + 1) sideways.push(boxes[0].id)
+    if (boxes[0].textContent.trim().length < 20) wrong.push(`the box of ${name} holds no words`)
+    const close = boxes[0].querySelector<HTMLElement>('button.shut')
+    if (close) close.click()
+    else wrong.push(`the box of ${name} has no “Close”`)
+    if (open().length) {
+      if (close) wrong.push(`“Close” leaves the box of ${name} open`)
+      open().forEach(shut)
+    }
   }
+  return { openers: openers.length, wrong, sideways }
+})
+
+/** The ways out of a card's page: each bird's page is left by one of them, in turn. */
+const WAYS_OUT = ['Escape', 'Close', 'All cards', 'a click beside the sheet'] as const
+type WayOut = typeof WAYS_OUT[number]
+/** On a phone the sheet is as wide as the screen, and there is nothing beside it to click. */
+const wayOut = (index: number, isMobile: boolean): WayOut => WAYS_OUT[index % (isMobile ? 3 : 4)]
+
+/**
+ * Leaves the open page of a card, as a page without the part is left, and says what is not so: with a box open
+ * Escape closes the box and the page stays; then, by this way out, the page is gone and the list is there, at
+ * the list's address and under the list's title.
+ */
+async function leaves(page: Page, way: WayOut, path: string) {
+  const wrong: string[] = []
+  const here = () => new URL(page.url()).pathname
+  const home = path.slice(0, path.indexOf('card/'))
+  await side(page).locator('button.i').first().evaluate((button: HTMLElement) => button.click())
+  if (await openBoxes(page).count() !== 1) wrong.push('the first “i” opened no box')
+  await page.keyboard.press('Escape')
+  await twoFrames(page)
+  if (await openBoxes(page).count()) wrong.push('Escape left the box open')
+  if (await page.locator('.card-page .sheet').count() !== 1 || here() !== path) wrong.push(`Escape, with a box open, left the page: the address is ${here()}`)
+
+  const bar = page.locator('.card-page app-card-page-bar')
+  if (way === 'Escape') await page.keyboard.press('Escape')
+  else if (way === 'a click beside the sheet') {
+    const ground = await page.evaluate(() => {
+      const beside = [[4, innerHeight / 2], [12, innerHeight / 2], [innerWidth - 4, innerHeight / 2]]
+      return beside.find(([x, y]) => document.elementFromPoint(x, y)?.matches('.card-page')) ?? null
+    })
+    if (ground) await page.mouse.click(ground[0], ground[1])
+    else wrong.push('the page has no ground beside the sheet')
+  } else {
+    const button = bar.getByRole('button', { name: way, exact: true })
+    if (await button.count() === 1) await button.click()
+    else wrong.push(`the bar has ${await button.count()} buttons “${way}”`)
+  }
+  const gone = await page.locator('.card-page').waitFor({ state: 'detached', timeout: 5_000 }).then(() => true, () => false)
+  if (!gone) wrong.push(`${way}: the page is still there`)
+  const atHome = await page.waitForFunction(([home, title]) => location.pathname === home && document.title === title, [home, HOME], { timeout: 5_000 })
+    .then(() => true, () => false)
+  if (!atHome) wrong.push(`${way}: the address is ${here()} and the title “${await page.title()}”`)
+  if (!await page.locator('.card-grid .card-tile').count()) wrong.push(`${way}: the list is not there`)
+  return wrong
+}
+
+// One page is opened for a bird at each size, and everything that is held on every bird is looked at on it: a
+// second test that went over the birds would open every page a second time. The first bird of a test is opened
+// at its card's own address, as a link opens it; the page is then left for the list, and each bird after it is
+// opened over that list, as a press on a tile opens it, which loads the site once for the ten.
+for (const [k, birds] of GROUPS.entries()) {
+  test(`every bird that has the part: the page draws it whole, as its record has it, with a map of the coast and no other line, and is left as any card’s page (${groupName(k)})`, async ({
+    page, context, baseURL, isMobile,
+  }) => {
+    test.setTimeout(60_000 + birds.length * 30_000)
+    await visitor(context, baseURL)
+    expect(BIRDS.length, 'the birds that have the part').toBeGreaterThanOrEqual(20)
+    const plain = (text: string) => text.replace(/\s+/g, ' ').trim()
+    const { coast, areas } = basePaths()
+    expect(coast, 'the paths of the coast').toBeGreaterThan(100)
+    expect(areas, 'the areas').toBeGreaterThan(400)
+    const { width, height } = page.viewportSize()
+    const shots = mkdtempSync(join(tmpdir(), 'bird-side-maps-'))
+    // Where the time of the ten goes, as a note on the test in the report: what to look at when the pages grow.
+    const spent: Record<string, number> = {}
+    const timed = async <T>(what: string, look: () => Promise<T> | T) => {
+      const from = Date.now()
+      try { return await look() } finally { spent[what] = (spent[what] ?? 0) + Date.now() - from }
+    }
+    try {
+      for (const { slug, id, name } of birds) {
+        const path = new URL(`card/${id}`, baseURL).pathname
+        await timed('opening', () => id === birds[0].id ? open(page, id) : openFromList(page, path))
+        const where = `${name} (card/${id})`
+        // No picture is broken: each has arrived, and the lands of the map with them.
+        expect(await timed('pictures', () => picturesLost(page)), `${where}: pictures that did not arrive`).toEqual([])
+        const on = await timed('record', () => side(page).evaluate((part, marks) => {
+          const text = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
+          const texts: string[] = []
+          // The map carries the mark of its frame too, as the frame's name: the frame's words stand in the box about the map.
+          for (const mark of marks)
+            for (const el of Array.from(part.querySelectorAll(`[${mark}]:not(svg)`))) texts.push(`${mark}\t${el.getAttribute(mark)}\t${text(el)}`)
+          for (const picture of Array.from(part.querySelectorAll('img[data-figure]')))
+            texts.push(`alt\t${picture.getAttribute('data-figure')}\t${picture.getAttribute('alt')}`)
+          for (const title of Array.from(part.querySelectorAll('svg.rangemap > title'))) texts.push(`map-words\t${title.id.slice(0, -2)}\t${text(title)}`)
+          return {
+            facts: Array.from(part.querySelectorAll('[data-fact]')).map(el => `${el.getAttribute('data-fact')}\t${text(el)}`),
+            texts,
+            tops: Array.from(part.querySelectorAll('[data-top]')).map(el => el.getAttribute('data-top')),
+            jumps: Array.from(part.querySelectorAll('.sx-jump a')).map(link => link.getAttribute('href').split('#')[1]),
+            names: Array.from(part.querySelectorAll('button.i')).map(button => button.getAttribute('aria-label')),
+            named: Array.from(part.querySelectorAll('button.i')).filter(button => {
+              const box = Array.from(part.querySelectorAll('[popover]')).find(box => box.id === button.getAttribute('popovertarget'))
+              return box?.getAttribute('aria-label') === button.getAttribute('aria-label')
+            }).length,
+            boxes: part.querySelectorAll('[popover]').length,
+            opened: new Set(Array.from(part.querySelectorAll('[popovertarget]')).map(button => button.getAttribute('popovertarget'))).size,
+            maps: part.querySelectorAll('svg.rangemap').length,
+            last: part.parentElement.lastElementChild === part,
+            language: part.getAttribute('lang'),
+          }
+        }, TEXT_MARKS))
+        // Every statement the page shows has its line of the record, with these words, and every line is shown.
+        const lines = table(`scripts/bird-side/record/facts/${slug}.tsv`)
+        expect([...new Set(on.facts)].sort(), `${where}: the statements against the record`)
+          .toEqual([...new Set(lines.map(row => `${row.fact}\t${plain(row.shown)}`))].sort())
+        expect(on.facts.length, `${where}: statements`).toBeGreaterThanOrEqual(36)
+        // Every other text that carries a mark of the record is a line of it: a passage and where it stands,
+        // a figure behind a number, a picture's lines, what the map says of a place.
+        // (A line of the kind `name` is a title or a name of the page, which stands under the mark of the site's own words.)
+        const record = table(`scripts/bird-side/record/texts/${slug}.tsv`)
+        const texts = record.filter(row => !['name', 'data-card'].includes(row.mark)).map(row => `${row.mark}\t${row.key}\t${plain(row.text)}`)
+        expect([...new Set(on.texts)].sort(), `${where}: the other texts against the record`).toEqual([...new Set(texts)].sort())
+        expect(on.texts.length, `${where}: texts`).toBeGreaterThan(40)
+        // The two names of the card, which a passed page prints above its part, are the site's own card here.
+        const card = (key: string) => record.find(row => row.mark === 'data-card' && row.key === key).text
+        await expect(page.locator('.card-page .sheet .card-content .title'), where).toHaveText(card('common'))
+        expect(card('scientific'), where).toBe(the(slug).bird)
+
+        // The parts in their order (a bird of which the sources say nothing for one part has nine of the ten), the
+        // row of their names at the top, the sources at the end; one map.
+        const parts = PARTS.filter(part => on.tops.includes(part))
+        expect(parts.length, `${where}: parts`).toBeGreaterThanOrEqual(PARTS.length - 1)
+        expect(on.tops, where).toEqual(['bird', ...parts, 'sources'])
+        expect(on.jumps, `${where}: the row of names leads to the parts`).toEqual(parts)
+        expect(on.maps, where).toBe(1)
+        expect(on.last, `${where}: the part is the last of the sheet`).toBe(true)
+        expect(on.language, `${where}: the part says that it is English`).toBe('en')
+        // Each small "i" is named after its statement, and so is the box it opens. (The names are the page's own,
+        // and two statements of a page that begin with the same words share one.)
+        expect(on.names.filter(name => !/^Where this is from: \S/.test(name)), `${where}: the names of the “i”`).toEqual([])
+        expect(on.named, `${where}: the “i” whose box has its name`).toBe(on.names.length)
+        expect(on.boxes, `${where}: boxes`).toBe(on.opened)
+        expect(on.boxes).toBeGreaterThan(30)
+        // Every "i", and the map's own button, opens its box, whole inside the window, and "Close" closes it.
+        const pressed = await timed('boxes', () => boxFaults(page))
+        expect(pressed.wrong, `${where}: the boxes, each opened by its button`).toEqual([])
+        expect(pressed.sideways, `${where}: boxes that scroll sideways`).toEqual(isMobile ? KNOWN_TO_SCROLL[slug] ?? [] : [])
+        expect(pressed.openers, `${where}: buttons that open a box`).toBeGreaterThanOrEqual(on.boxes)
+
+        expect(await timed('layout', () => layoutFaults(page)), `${where}: the part inside the site’s page`).toEqual([])
+        // No text of the part or of its boxes is left to a font of the device: a name in another alphabet, or with
+        // a sign over a letter, is set in a face the site serves. (The faces are the same on a phone.)
+        if (!isMobile) expect(await timed('fonts', () => deviceFonts(page, context)), `${where}: signs of the part that a font of the device drew`).toEqual([])
+
+        // The map draws the coast and nothing else with a line, as the browser has worked its styles out.
+        const drawnWith = await timed('map lines', () => mapLines(page))
+        expect(drawnWith.paths, `${where}: the paths of the map`).toBe(coast + areas)
+        expect(drawnWith.coast, `${where}: the coast is drawn with its line`).toBe(coast)
+        expect(drawnWith.others, `${where}: paths that are not the coast and have a stroke`).toEqual([])
+        expect(drawnWith.smoothed, `${where}: fills that are smoothed, so that a seam can show`).toEqual([])
+        expect(drawnWith.outlined, `${where}: a line around a group of the map`).toBe(0)
+        // A picture of it where it stands in the page, for the count of its pixels below, in a window tall enough
+        // to hold the tallest map whole under the page's bar.
+        await timed('map picture', async () => {
+          await page.setViewportSize({ width, height: 1400 })
+          await mapPicture(page, shots, `${slug}.${width}`)
+          await page.setViewportSize({ width, height })
+        })
+
+        // The page is left as the page of any card is.
+        const way = wayOut(BIRDS.findIndex(bird => bird.id === id), isMobile)
+        expect(await timed('way out', () => leaves(page, way, path)), `${where}: the way out`).toEqual([])
+      }
+
+      // No pixel of a map has another colour than it must have, by the build's own measure: no seam between two
+      // areas that are filled alike, and no line where two colours meet.
+      const measured = await timed('map pixels', () => measure(shots))
+      expect(measured.lines.filter(line => line.wrong).map(line => line.words), 'maps with a pixel of another colour').toEqual([])
+      expect(measured.sum.pictures).toBe(birds.length)
+      expect(measured.sum.wrong, 'pixels of another colour, in all the maps').toBe(0)
+      // And enough was compared for that to say anything. Half the build's floors for all its pictures together
+      // (300 and 20,000 a picture): ten maps can be ten small ones. A map of the world has some 21,000 pixels away
+      // from its edges at 1280px, and a map of a few islands next to none.
+      expect(measured.sum.along_edges, 'pixels compared along the edges').toBeGreaterThan(150 * birds.length)
+      expect(measured.sum.within, 'pixels compared away from the edges').toBeGreaterThan(10_000 * birds.length)
+    } finally {
+      rmSync(shots, { recursive: true, force: true })
+      test.info().annotations.push({
+        type: 'seconds', description: Object.entries(spent).map(([what, ms]) => `${what} ${(ms / 1000).toFixed(1)}`).join(', '),
+      })
+    }
+  })
+}
+
+test('the looks at every bird find a picture that did not arrive, an “i” without its box, a box that is not whole and a page that stays', async ({
+  page, context, baseURL, guard, isMobile,
+}) => {
+  await visitor(context, baseURL)
+  // The first bird of the list that has a picture.
+  const withPicture = BIRDS.find(bird => /<img [^>]*data-figure=/.test(JSON.parse(repo(`src/assets/data/bird-side/${bird.slug}.json`)).part))
+  expect(withPicture, 'a bird whose part has a picture').toBeTruthy()
+  const { id } = withPicture
+  const path = new URL(`card/${id}`, baseURL).pathname
+  await open(page, id)
+  expect(await picturesLost(page)).toEqual([])
+  expect(await boxFaults(page)).toMatchObject({ wrong: [], sideways: [] })
+
+  // An "i" that names the box of another, and one whose box is gone.
+  const [first, second, third] = await side(page).locator('button.i').evaluateAll(all => all.slice(0, 3).map(button => button.getAttribute('popovertarget')))
+  await side(page).locator('button.i').first().evaluate((button, other) => button.setAttribute('popovertarget', other), second)
+  await side(page).locator(`[id="${third}"]`).evaluate(box => box.remove())
+  let found = (await boxFaults(page)).wrong.join('\n')
+  expect(found).toContain(`opens the box ${second}`)
+  expect(found).toMatch(/opens no box/)
+  await side(page).locator('button.i').first().evaluate((button, own) => button.setAttribute('popovertarget', own), first)
+  // A box that is wider than the window, and one whose "Close" does nothing.
+  await side(page).locator(`[id="${first}"]`).evaluate((box: HTMLElement) => { box.style.width = '3000px'; box.style.maxWidth = 'none' })
+  await side(page).locator(`[id="${second}"] button.shut`).evaluate(close => close.removeAttribute('popovertarget'))
+  found = (await boxFaults(page)).wrong.join('\n')
+  expect(found).toMatch(/reaches past the window/)
+  expect(found).toMatch(/“Close” leaves the box of /)
+  // A box whose words are wider than it: a word with no place to break.
+  await side(page).locator(`[id="${first}"]`).evaluate((box: HTMLElement) => { box.style.width = ''; box.style.maxWidth = '' })
+  await side(page).locator(`[id="${second}"] p`).last().evaluate(words => { words.textContent = 'a'.repeat(240) })
+  expect((await boxFaults(page)).sideways).toEqual([second])
+
+  // A page that Escape does not close: the key is taken away before the page hears it.
+  await page.evaluate(() => addEventListener('keydown', key => {
+    if (key.key === 'Escape' && !document.querySelector('app-bird-side :popover-open')) key.stopImmediatePropagation()
+  }, true))
+  expect((await leaves(page, 'Escape', path)).join('\n')).toMatch(/Escape: the page is still there/)
+  // And the same page, with nothing in the key's way, closes by each way out there is at this size.
+  for (const [index, way] of WAYS_OUT.entries()) {
+    if (wayOut(index, isMobile) !== way) continue
+    await open(page, id)
+    expect(await leaves(page, way, path), way).toEqual([])
+  }
+
+  // A picture that does not arrive.
+  guard.mayFail.push(/\/assets\/bird-side\/[^/]+\.webp$/)
+  await page.route(/\/assets\/bird-side\/[^/]+\.webp$/, route => route.abort())
+  await open(page, id)
+  expect((await picturesLost(page)).length, 'pictures that did not arrive').toBeGreaterThan(0)
 })
 
 // ---- the part on the site is the page that was passed ----
@@ -802,66 +1068,68 @@ function measure(folder: string) {
   return { lines: said.filter(line => line.picture) as Measured[], sum, passed: run.status === 0 }
 }
 
-test('the map on the site draws the coast and no other line, and leaves no seam between two areas', async ({ page, context, baseURL }) => {
-  test.setTimeout(600_000)
-  await visitor(context, baseURL)
+/** The paths of the map base: the coast's, and the areas'. */
+function basePaths() {
   const base = repo('src/assets/bird-side/map-base.svg')
   const pathsOf = (group: string) => (base.split(`<g class="${group}"`)[1].split('</g>')[0].match(/<path /g) ?? []).length
   const [coast, land, over] = ['coast', 'land', 'over'].map(pathsOf)
-  expect(coast, 'the paths of the coast').toBeGreaterThan(100)
-  expect(land + over, 'the areas').toBeGreaterThan(400)
-  const { width } = page.viewportSize()
-  // A window tall enough to hold the tallest map whole, under the page's bar.
-  await page.setViewportSize({ width, height: 1400 })
-  const shots = mkdtempSync(join(tmpdir(), 'bird-side-maps-'))
-  for (const { id, name, slug } of BIRDS) {
-    await open(page, id)
-    await allArrives(page)
-    const map = side(page).locator('svg.rangemap')
-    await map.scrollIntoViewIfNeeded()
-    const lines = await map.evaluate(svg => {
-      const stroked = (el: Element) => { const style = getComputedStyle(el); return style.stroke !== 'none' && parseFloat(style.strokeWidth) > 0 }
-      const paths = Array.from(svg.querySelectorAll('g.rm-b path'))
-      const areas = paths.filter(path => !path.closest('.coast'))
-      return {
-        coast: paths.filter(path => path.closest('.coast') && stroked(path)).length,
-        paths: paths.length,
-        others: areas.filter(stroked).map(path => path.id),
-        smoothed: areas.filter(path => getComputedStyle(path).shapeRendering !== 'crispedges').map(path => path.id),
-        outlined: [svg, ...Array.from(svg.querySelectorAll('g, use'))].filter(el => {
-          const style = getComputedStyle(el)
-          return style.outlineStyle !== 'none' || style.filter !== 'none' || parseFloat(style.borderTopWidth) > 0 && el !== svg
-        }).length,
-      }
-    })
-    expect(lines.paths, `${name}: the paths of the map`).toBe(coast + land + over)
-    expect(lines.coast, `${name}: the coast is drawn with its line`).toBe(coast)
-    expect(lines.others, `${name}: paths that are not the coast and have a stroke`).toEqual([])
-    expect(lines.smoothed, `${name}: fills that are smoothed, so that a seam can show`).toEqual([])
-    expect(lines.outlined, `${name}: a line around a group of the map`).toBe(0)
+  return { coast, areas: land + over }
+}
 
-    await mapPicture(page, shots, `${slug}.${width}`)
+/** What the map of the open page draws with a line, as the browser has worked it out. */
+const mapLines = (page: Page) => side(page).locator('svg.rangemap').evaluate(svg => {
+  const stroked = (el: Element) => { const style = getComputedStyle(el); return style.stroke !== 'none' && parseFloat(style.strokeWidth) > 0 }
+  const paths = Array.from(svg.querySelectorAll('g.rm-b path'))
+  const areas = paths.filter(path => !path.closest('.coast'))
+  return {
+    coast: paths.filter(path => path.closest('.coast') && stroked(path)).length,
+    paths: paths.length,
+    others: areas.filter(stroked).map(path => path.id),
+    smoothed: areas.filter(path => getComputedStyle(path).shapeRendering !== 'crispedges').map(path => path.id),
+    outlined: [svg, ...Array.from(svg.querySelectorAll('g, use'))].filter(el => {
+      const style = getComputedStyle(el)
+      return style.outlineStyle !== 'none' || style.filter !== 'none' || parseFloat(style.borderTopWidth) > 0 && el !== svg
+    }).length,
   }
+})
 
-  // No pixel of another colour than it must have, by the build's own measure.
-  const measured = measure(shots)
-  expect(measured.lines.filter(line => line.wrong).map(line => line.words), 'maps with a pixel of another colour').toEqual([])
-  expect(measured.sum.pictures).toBe(BIRDS.length)
-  expect(measured.sum.along_edges, 'pixels compared along the edges').toBeGreaterThan(300 * BIRDS.length)
-  expect(measured.sum.within, 'pixels compared away from the edges').toBeGreaterThan(20_000 * BIRDS.length)
-  expect(measured.passed, 'the measure passes').toBe(true)
-
-  // The measure sees what the site draws: with the land of one map a shade off its colour, it says so. (A shade
-  // of the land, and no line: a map with a border is drawn nowhere, not for a test either.)
-  rmSync(shots, { recursive: true, force: true })
-  const { slug } = BIRDS.at(-1)
-  await side(page).locator('svg.rangemap').evaluate((svg: SVGElement) => svg.style.setProperty('--map-land', '#e4e1d4'))
-  await twoFrames(page)
-  await mapPicture(page, shots, `${slug}.off`)
-  const off = measure(shots)
-  rmSync(shots, { recursive: true, force: true })
-  expect(off.passed).toBe(false)
-  expect(off.sum.wrong, 'pixels of another colour, with the land a shade off').toBeGreaterThan(1000)
+test('the measure of a map’s pixels sees what the site draws: a land a shade off its colour, and a line around an area', async ({
+  page, context, baseURL,
+}) => {
+  test.setTimeout(180_000)
+  await visitor(context, baseURL)
+  const { width } = page.viewportSize()
+  await page.setViewportSize({ width, height: 1400 })
+  // A bird with a map of a continent: a map of a few islands has too few pixels for the second half of this test.
+  const { id, slug } = THREE[0]
+  await open(page, id)
+  await allArrives(page)
+  const shots = mkdtempSync(join(tmpdir(), 'bird-side-maps-'))
+  try {
+    // As it is, the measure finds no pixel of another colour on this map. (Whether enough pixels were compared
+    // for a measure is asked of the sums of ten maps, in the tests of every bird: one map can have few edges.)
+    await mapPicture(page, shots, `${slug}.${width}`)
+    const asItIs = measure(shots)
+    expect(asItIs.sum.wrong, 'pixels of another colour on the map as the site draws it').toBe(0)
+    expect(asItIs.sum.within, 'pixels compared away from the edges').toBeGreaterThan(20_000)
+    rmSync(shots, { recursive: true, force: true })
+    // With the land a shade off its colour, it says so. (A shade of the land, and no line: a map with a border
+    // is drawn nowhere, not for a test either.)
+    await side(page).locator('svg.rangemap').evaluate((svg: SVGElement) => svg.style.setProperty('--map-land', '#e4e1d4'))
+    await twoFrames(page)
+    await mapPicture(page, shots, `${slug}.off`)
+    const off = measure(shots)
+    expect(off.passed).toBe(false)
+    expect(off.sum.wrong, 'pixels of another colour, with the land a shade off').toBeGreaterThan(1000)
+  } finally {
+    rmSync(shots, { recursive: true, force: true })
+  }
+  // And the look at the map's lines finds an area that is given one: asked of the styles alone, with nothing
+  // drawn (the stroke is as clear as glass).
+  expect((await mapLines(page)).others).toEqual([])
+  await side(page).locator('svg.rangemap g.rm-b path:not(.coast path)').first()
+    .evaluate((area: SVGElement) => { area.style.stroke = 'transparent'; area.style.strokeWidth = '1px' })
+  expect((await mapLines(page)).others.length, 'areas with a stroke').toBe(1)
 })
 
 // ---- another language ----
@@ -1022,6 +1290,10 @@ async function deviceFonts(page: Page, context: BrowserContext) {
     return ways.size
   })
   expect(ways, 'the ways the part sets text').toBeGreaterThan(5)
+  // A probe can ask for a file of signs that nothing laid out has asked for yet: a box that was never opened holds such a sign.
+  await twoFrames(page)
+  await page.evaluate(() => document.fonts.ready)
+  await twoFrames(page)
   const cdp = await context.newCDPSession(page)
   await cdp.send('DOM.enable')
   await cdp.send('CSS.enable')
@@ -1278,15 +1550,34 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
   return { withAndWithout, inLanguage: (language: string) => cookie('language', language) }
 }
 
-test('with the historical plates chosen, nothing under the plate of a bird’s page moves when the plate’s credit arrives', async ({
+// A page is opened anew for every look, because the file of credits is asked for once a visit, so the looks are
+// counted. How tall a bird's own credit is in the room held for it is held for every bird elsewhere:
+// e2e/every-card.spec.ts opens the page of every card that has a plate, with the plates chosen, at both sizes,
+// which on a wide screen is the plate's narrowest column, and waits for this part where a page has it. What is
+// held here is what the part changes: that the room is held under a plate that the part follows, at every
+// layout, and that nothing moves when the credit comes late. The birds are those whose credit has the most to
+// say, one for each kind of credit: the lines a credit can have beside the artist, the work and the year (who
+// the scan comes from, a licence, an edit, a scene left out, a note on rights, a second species, an upscaler).
+// The list is read from the files the build ships, so it follows the plates and the pages without a line here.
+const credit = (id: number) => PLATES[id] as Record<string, unknown>
+const creditKind = (id: number) => [credit(id).ground, !!credit(id).scan, !!credit(id).licence, !!credit(id).edited, !!credit(id).scene,
+  credit(id).rights ?? '', !!credit(id).also, credit(id).large === 'upscaled'].join(' ')
+const creditLength = (id: number) => JSON.stringify(credit(id)).length
+const LONGEST_OF_A_KIND = [...WITH_PLATE.reduce((longest, bird) => {
+  const kind = creditKind(bird.id)
+  if (!longest.has(kind) || creditLength(bird.id) > creditLength(longest.get(kind).id)) longest.set(kind, bird)
+  return longest
+}, new Map<string, typeof WITH_PLATE[number]>()).values()]
+
+test('with the historical plates chosen, the longest credit of each kind moves nothing under its plate at any width', async ({
   page, context, baseURL, isMobile,
 }) => {
   const widths = isMobile ? [[320, 640], [390, 844], [760, 900]] : [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800], [1440, 800]]
-  // A page is opened for every bird at every width, and once more: the time follows the list.
-  test.setTimeout(60_000 + WITH_PLATE.length * (widths.length + 1) * 4_000)
-  expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
+  // A page is opened for each of these birds at every width, and once more: the time follows the kinds of credit.
+  test.setTimeout(60_000 + LONGEST_OF_A_KIND.length * (widths.length + 1) * 6_000)
+  expect(LONGEST_OF_A_KIND.length, 'kinds of credit among the birds that have a plate and the part').toBeGreaterThanOrEqual(2)
   const { withAndWithout } = await plateWithLateCredit(page, context, baseURL)
-  for (const { id, name } of WITH_PLATE) {
+  for (const { id, name } of LONGEST_OF_A_KIND) {
     // The plate's narrowest column, at 1200px: the room the page holds there, and how wide the credit is.
     const column = (await withAndWithout(id, 1200, 800)).after
     expect(column.room, `${name}: the room held for the credit in the plate's narrowest column`).toBeGreaterThan(100)
@@ -1309,22 +1600,24 @@ test('with the historical plates chosen, nothing under the plate of a bird’s p
 // The same in every other language of the site, where the credit is narrowest of all: on a screen
 // 320px wide. From 761px a credit under a plate is 330px wide, wider than there and wider than in
 // the plate's own column, where e2e/plates.spec.ts holds the longest credits in every language.
-test('in every language, the credit of a plate that the part follows is inside the room held for it, and nothing moves', async ({
-  page, context, baseURL, isMobile,
-}) => {
-  test.skip(!isMobile, 'a phone: the narrowest credit is on its narrowest screen')
-  test.setTimeout(60_000 + WITH_PLATE.length * OTHER_LANGUAGES.length * 4_000)
-  const { withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)
-  for (const language of OTHER_LANGUAGES) {
+// Some of a credit's words follow the language, and they are the words of its kind (its ground, its
+// licence, what was done to it), so the birds are the longest of each kind here too.
+for (const language of OTHER_LANGUAGES) {
+  test(`in ${language}, the longest credit of each kind under a plate that the part follows is inside the room held for it, and nothing moves`, async ({
+    page, context, baseURL, isMobile,
+  }) => {
+    test.skip(!isMobile, 'a phone: the narrowest credit is on its narrowest screen')
+    test.setTimeout(60_000 + LONGEST_OF_A_KIND.length * 8_000)
+    const { withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)
     await inLanguage(language)
-    for (const { id, name } of WITH_PLATE) {
+    for (const { id, name } of LONGEST_OF_A_KIND) {
       const { before, after } = await withAndWithout(id, 320, 640, language)
       const at = `${name} at 320px in ${language}`
       expect(after.parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
       expect(after.lines, `${at}: the credit is no taller than the room held for it`).toBeLessThanOrEqual(after.room + 0.5)
     }
-  }
-})
+  })
+}
 
 // ---- the page is shown once, whole ----
 
