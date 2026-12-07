@@ -36,18 +36,21 @@ const WIDEST: Framed[] = [
   { id: 462, name: 'Indian Courser', box: [73, 188, 355, 166], tall: 42 },
 ]
 // The three narrowest. All are taller than the tallest frame, which is the last step under the
-// picture's own shape: they stand in it with more room at their sides.
+// picture's own shape: they stand in it with more room at their sides. The third is one of the
+// edited plates: the trunk its bird perches on fades at the bottom, where the cut ended it, and
+// the last three rows of that are too faint to see.
 const TALLEST: Framed[] = [
   { id: 330, name: 'Red-Backed Fairywren', box: [176, 101, 150, 340], tall: 122 },
   { id: 201, name: 'Red-Cockaded Woodpecker', box: [172, 101, 157, 340], tall: 122 },
-  { id: 369, name: 'Brown Shrike', box: [171, 101, 159, 340], tall: 122 },
+  { id: 369, name: 'Brown Shrike', box: [171, 101, 159, 339], tall: 122, faint: { bottom: 3 } },
 ]
 // Between them: a tall plate whose frame is its own (and whose credit is the longest of the pack),
 // a wide one, and a hummingbird's, which is nearly square. The first is one of the edited plates:
 // the trunk it sits on fades where it was cut, and the last three rows of that are fainter than
-// the white a screenshot is read against.
+// the white a screenshot is read against. The second is edited too: the mound its bird stands on
+// fades at the bottom, where the plate's own base line cut it, and its last four rows are as faint.
 const WOODPECKER: Framed = { id: 2, name: 'Acorn Woodpecker', box: [139, 101, 223, 339], tall: 118, faint: { bottom: 3 } }
-const GRACKLE: Framed = { id: 83, name: 'Common Grackle', box: [73, 141, 355, 259], tall: 61 }
+const GRACKLE: Framed = { id: 83, name: 'Common Grackle', box: [73, 141, 355, 258], tall: 61, faint: { bottom: 4 } }
 const WOODSTAR: Framed = { id: 2000, name: 'Amethyst Woodstar', box: [88, 101, 326, 340], tall: 84 }
 const ROADRUNNER = WIDEST[0]
 const SHOWN = [...WIDEST, GRACKLE, WOODSTAR, WOODPECKER, ...TALLEST]
