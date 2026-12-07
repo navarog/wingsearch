@@ -1159,8 +1159,10 @@ describe('historical plates', () => {
       ])
       expect(text(row('Andean Condor').querySelector('.edited'))).toBe('Edited for Wingsearch: background removed, edges softened')
       expect(row('American Robin').querySelector('.edited')).toBeNull()
+      // How many plates were edited is the records' matter and is typed nowhere: the list has the line in as
+      // many rows as the credits file has edited plates, and in no other.
       const edited = Object.values(credits).filter(credit => credit.edited)
-      expect(edited.length).toBe(19)
+      expect(edited.length).toBeGreaterThan(0)
       expect(all.filter(found => found.querySelector('.edited')).length).toBe(edited.length)
     })
 
