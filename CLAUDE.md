@@ -1096,6 +1096,8 @@ the job's `shard` list says how many,
 each shard downloads the site the build job uploaded (the `wingsearch-site` artifact, the folder that job also hands to Pages) and runs its part of the tests with `--shard`,
 and a red shard uploads its report as `playwright-report-shard-<n>`.
 They were one step of the build job until 4 Dec 2026, when that step had grown to 10 min 41 s and, with the tests of one more pull request, the job no longer ended inside its 20 minutes.
+They were six shards until 7 Dec 2026, when the slowest shard's job took 19 min 38 s of its 20 minutes on master and was cancelled at the limit on the next pull request.
+They are nineteen now, and a shard's limit is 40 minutes.
 `test/ci-browser-shards.test.mjs` holds the workflow to what makes the shards the whole suite:
 the list is 1 to its length with none left out,
 the command divides by that length,
@@ -1106,8 +1108,17 @@ no `if` on that step,
 and no `always()` or other status function in the deploy's `if`,
 with which a job runs after a job it needs has failed).
 **For more shards, add a number to the list and change nothing else.**
+**More shards do not make the slowest shard much shorter.**
+Playwright cuts the list by the number of tests and not by their time,
+and the slow tests stand together in it:
+the desktop tests of `e2e/plates.spec.ts`,
+of which two take over 6 minutes each,
+those of `e2e/plate-large.spec.ts` before them,
+and those of `e2e/bird-side.spec.ts`.
+By the times of the runs of 7 Dec 2026 the slowest of nineteen shards takes about 10 minutes of tests and most of the others under 5, and no number up to forty brings the slowest under 8.
+The shard that holds those tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
 On master the `deploy` job runs as soon as the build job and every shard have passed,
-so **a push to master goes live some minutes later** (the build job, then the slowest shard, then the deploy):
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take about 11 minutes, then the deploy):
 nothing in the workflow waits for an approval.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).

@@ -1927,14 +1927,14 @@ Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test an
 ### In CI: shards, side by side
 
 In CI the tests run in a job of their own, `browser-tests`, once the build job has passed.
-The job runs as several copies at the same time, the shards (the `shard` list of the job in `.github/workflows/ci.yml` says how many: six when this was written).
+The job runs as several copies at the same time, the shards (the `shard` list of the job in `.github/workflows/ci.yml` says how many: nineteen since 7 Dec 2026, six before).
 Each copy downloads the site the build job built and checked (the `wingsearch-site` artifact) into `dist/wingsearch` and runs its part of the tests on it, served as above:
 
 ```bash
-npm run test:e2e -- --shard=2/6   # the second of six parts, as the second copy runs it
+npm run test:e2e -- --shard=2/19   # the second of nineteen parts, as the second copy runs it
 ```
 
-Playwright cuts the list of tests into parts of the same number of tests, so every test is in exactly one shard; a shard runs its tests two at a time, as the whole suite did.
+Playwright cuts the list of tests into parts of about the same number of tests, so every test is in exactly one shard; a shard runs its tests two at a time, as the whole suite did.
 The deploy job needs the build job and every shard, so it cannot start when a browser test fails.
 A red shard does not stop the others, and uploads its report as `playwright-report-shard-<its number>`.
 
@@ -1942,11 +1942,27 @@ To see that the shards together are the whole suite, list the tests of each and 
 
 ```bash
 npx playwright test --list | grep ' › ' | sort > /tmp/all.txt
-for i in 1 2 3 4 5 6; do npx playwright test --list --shard=$i/6; done | grep ' › ' | sort > /tmp/shards.txt
+for i in $(seq 19); do npx playwright test --list --shard=$i/19; done | grep ' › ' | sort > /tmp/shards.txt
 cmp /tmp/all.txt /tmp/shards.txt && echo "$(wc -l < /tmp/all.txt) tests, each in one shard"
 ```
 
 The parts are equal in tests, not in time: the tests of one file stand together in the list, so a file of slow tests makes its shard the slowest.
+**More shards make the other shards shorter and the slowest one hardly.**
+On 7 Dec 2026 the slowest of six shards took 18.4 minutes of tests on master and its job 19 min 38 s of the 20 minutes it then had;
+with the tests of the next pull request that job was cancelled at the limit.
+With each test's time from those runs laid on the cuts of other numbers of shards,
+the slowest of nineteen takes about 10 minutes,
+the next three or four 5 to 10 and the rest under 5,
+and no number up to forty brings the slowest under 8.
+The shards that take over 5 minutes hold the slow tests of three files:
+the desktop tests of `plates.spec.ts` (two of them open the longest credits in every language, over 6 minutes each, and run side by side),
+those of `plate-large.spec.ts` just before them in the list,
+and those of `bird-side.spec.ts`,
+on the desktop and on the phone.
+Such a shard gets shorter only when those tests do.
+A test added anywhere before them in the list moves the cuts, and the slow tests can then fall together another way: up to about 15 minutes with the tests of that day.
+GitHub's machines differ as well: the same tests took between two thirds and four thirds of the time from one of the two runs to the other.
+The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
 the deploy needs them all,
 and they test the build job's build) and to a red shard staying red:
