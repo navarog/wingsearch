@@ -26,8 +26,9 @@ const other = language => JSON.parse(read(`src/assets/data/i18n/${language}.json
 
 // ---- the words ----
 
-// What the page draws its words with: `words('…')` in a template of the page, and the power's
-// opening words, which the page takes from a table by the power's colour.
+// What the page draws its words with: a text a template of the page hands to the lookup
+// (`appWords="…"` and the other ways of src/app/words.directive.ts, or `words('…')`), and the
+// power's opening words, which the page takes from a table by the power's colour.
 const TEMPLATES = [
   'src/app/bird-card/bird-card-detail/bird-card-detail.component.html',
   'src/app/bird-card/card-page-bar/card-page-bar.component.html',
@@ -38,17 +39,20 @@ const TEMPLATES = [
   'src/app/fan-art/fan-art.component.html',
 ];
 const PLATE_TEMPLATE = 'src/app/page-plate/page-plate.component.html';
-const wordsOf = file => [...read(file).matchAll(/words\('((?:[^'\\]|\\.)+)'\)/g)].map(([, text]) => text.replace(/\\'/g, '\''));
+const wordsOf = file => [
+  ...[...read(file).matchAll(/words\('((?:[^'\\]|\\.)+)'\)/g)].map(([, text]) => text.replace(/\\'/g, '\'')),
+  ...[...read(file).matchAll(/\sapp(?:Words|Alt|Label|Tip|Sentence)="([^"]+)"/g)].map(([, text]) => text),
+];
 const powerTitles = [...read('src/app/store/card-words.ts').match(/POWER_TITLES[^=]*=\s*\{([^}]+)\}/)[1].matchAll(/'([A-Z ]+)'/g)].map(([, text]) => text);
 const WORDS = [...new Set([...TEMPLATES.flatMap(wordsOf), ...powerTitles])];
 
 // The words of a plate's credit: the ones its template hands over, and the grounds, which it takes
-// from a table. A ground's text can be written as two strings joined by `+`.
+// from a table whose texts are marked `phrase('…')`.
 const plateService = read('src/app/plates/plates.service.ts');
-const grounds = [...plateService.match(/GROUND_TEXT[^=]*=\s*\{([\s\S]+?)\n\}/)[1].matchAll(/:\s*((?:'(?:[^'\\]|\\.)*'\s*\+?\s*)+)/g)]
+const grounds = [...plateService.match(/GROUND_TEXT[^=]*=\s*\{([\s\S]+?)\n\}/)[1].matchAll(/:\s*(?:phrase\()?((?:'(?:[^'\\]|\\.)*'\s*\+?\s*)+)/g)]
   .map(([, joined]) => [...joined.matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(([, part]) => part).join(''));
 // And the four sentences a ground can have after it, which the credit takes from four constants.
-const facts = [...plateService.matchAll(/export const (?:RIGHTS_NONE|RIGHTS_NOTICE|ARTIST_DIED|NAME_OF_ANOTHER) = '((?:[^'\\]|\\.)+)'/g)]
+const facts = [...plateService.matchAll(/export const (?:RIGHTS_NONE|RIGHTS_NOTICE|ARTIST_DIED|NAME_OF_ANOTHER) = (?:phrase\()?'((?:[^'\\]|\\.)+)'/g)]
   .map(([, text]) => text);
 const PLATE_WORDS = [...new Set([...wordsOf(PLATE_TEMPLATE), ...grounds, ...facts])];
 // Whether the site has plates: the entry of extra-assets.json the page reads.
@@ -67,10 +71,10 @@ test('the page takes its words from the translation, and the test finds them', (
     'The source notes a copyright of {year} in its record of the book and says nothing else about rights.', '{artist} died in {year}.',
     'The book names this bird {name}, a name that was first given to another bird.'],
     'the four sentences a ground can have after it');
-  // A word written into a template as plain text would be English for everyone. The headings the
-  // dialog always had in English are the ones allowed to stay so.
+  // A word written into a template as plain text would be English for everyone
+  // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {
-    assert.doesNotMatch(read(file), /\|\s*translate\b/, `${file}: the pipe is pure and does not run again when the language file arrives; use words()`);
+    assert.doesNotMatch(read(file), /\|\s*translate\b/, `${file}: the pipe is pure and does not run again when the language file arrives; say it with appWords`);
   }
 });
 

@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, input } from '@angular/core'
+import { WordsModule } from '../words.directive'
 import { Tile } from './daily-tiles'
 
 /**
@@ -7,6 +8,7 @@ import { Tile } from './daily-tiles'
  */
 @Component({
   selector: 'app-daily-tile',
+  imports: [WordsModule],
   templateUrl: './daily-tile.component.html',
   styleUrls: ['./daily-tile.component.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,

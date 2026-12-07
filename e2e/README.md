@@ -1331,6 +1331,20 @@ one step up,
 by exactly what it is taller,
 for the answer and for the footer's link.
 
+[languages.spec.ts](languages.spec.ts) is about the languages.
+The page says which one it is shown in:
+`<html lang>` and `<html dir>` are English's at the start,
+German's after a switch and English's again,
+and on the English site no element says a language of its own.
+In German a text the language file has is unmarked and one it has not says `lang="en" dir="ltr"`.
+A link from before Japanese took the code `ja` (`?lang=jp`) opens in Japanese, and a cookie from before Danish took `da` (`language=dk`) shows Danish, each from the one file under today's code.
+In Turkish a card's page sets a Turkish name in Turkish capitals (the dotted `İ`) and an English name,
+which says it is English,
+in English ones;
+`innerText` is the text as it is drawn,
+capitals included.
+The two words under the wingspan slider, `min` and `max`, which the Turkish file does not have, are in English capitals there too.
+
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address.
 It filters the list and reloads;
 opens the copied address in a second browser profile and compares the figures and the cards in order;
@@ -1655,6 +1669,98 @@ While the reveal arrives every frame is read:
 nothing that is laid out may change its place after the first frame that shows the reveal,
 and for a visitor who asked for reduced motion nothing may animate.
 A finished game that is loaded again shows the same reveal, there at once.
+
+[daily-languages.spec.ts](daily-languages.spec.ts) plays the puzzle in German, a language that has none of its sentences yet.
+The tests answer the request for the German file themselves, with the build's own file and every row of the puzzle empty, so that they stay what they are on the day a translation arrives.
+Everything the page says in English must say that it is English (`lang="en" dir="ltr"`): "How to play", the board, a row with its seven tiles, the results and the solved page.
+The test walks every run of text on the page and allows only these to be unmarked: the puzzle's name, a bird's German name, the Latin name, the German sentence about the bird and the score.
+A bird the German file does not name is listed and shown by its English name, which says so.
+The card in the reveal is the list's own card and is left out of that walk:
+it says of its texts what a card of the list says,
+and the button around it,
+named "Open the card of" and the bird's German name,
+carries no mark,
+because it holds the card.
+A row's button holds a picture and no word, so it says the language of its name.
+A guessed bird's card is opened over the puzzle from its row: the way back in its bar, "Back to Birdle", is the puzzle's sentence and says that it is English.
+The text to share is read from the box the page shows when the browser will not copy (the test takes the clipboard away):
+the puzzle's name,
+figures,
+squares and the address,
+in a box that is named in English and says so.
+A second test fills five of the puzzle's rows in:
+those are shown in German and unmarked,
+the way back from a guessed bird's card among them,
+the text's one line of words,
+about a hint,
+is the German one,
+and the tab's title has German words between the puzzle's name and the site's.
+The last test is a counted visit in German with the stand-in.
+While the game is on,
+no request holds a name of the day's bird or asks for its picture,
+the one language file asked for is `de.json`,
+the address is the puzzle's own,
+the tab has the puzzle's English title,
+neither the page nor what the browser keeps holds the bird,
+and no hit holds a bird's name,
+English or German;
+after the end the page shows the bird by its German name and the hits still hold none.
+
+[english-in-parts.spec.ts](english-in-parts.spec.ts) is the same question for the parts of the site that say their texts through their component: one view of each, in German.
+Each test answers the request for the German file itself, with the build's file and a few rows set: a text for a row the view is to show in German, nothing for a row the language is to lack.
+So every view has a text the language has,
+which must carry no mark,
+beside texts it lacks,
+which must say `lang="en" dir="ltr"`,
+and the tests stay what they are on the day a translator fills one of those rows.
+The views are the chips of a search read as a sentence (the address names the language, because a search text in the address is read in English otherwise),
+with their notes and the line a screen reader is told,
+which has words of both languages and says neither;
+a ruling of the rules question page with the note beside it,
+whose mark holds an icon and no word,
+so that its name says its language;
+a bird's page with the line about the beak of its Fan Art Pack card,
+the power in words under the fold and the "Fan art" part,
+once for a bird nobody has drawn and once for the credit of Robbie's drawing;
+a German bonus card of the Asia expansion that shows the English points line,
+which is marked,
+and one whose points line was read on a German card,
+which is not;
+a plate that was edited after the cut,
+one whose painted scene was left out and one under a licence,
+with the historical plates chosen,
+under the plate and in the list of credits,
+whose first paragraph no language has yet;
+the sentence that a plate's book names its bird by a name first given to another bird and the list's second paragraph,
+which German has,
+first as the build's German file has them,
+where they say nothing of a language,
+and then with their two rows emptied,
+where they are English and say so,
+under the plate,
+in the list and in the bird's row of the list;
+and the lines about the count without cookies on a first visit,
+first as the German file has them and then in a German that lacks them.
+The test of the count is skipped on a build that counts nothing, which says nothing of a count.
+Two views came with the rows of filter buttons and the larger pictures of the plates.
+The open filter panel:
+a button whose name the German of the test has says nothing of a language,
+one whose name is English says so,
+a pack's name stands in a sentence the language has,
+a food that must not be there is the language's word in an English sentence,
+which is marked,
+the way back of a row that filters is marked by its name,
+and a group of buttons,
+which holds its buttons,
+says nothing.
+And a plate that the test says is upscaled (the build's file of credits is answered with one plate's `large` changed, as [plate-large.spec.ts](plate-large.spec.ts) does it),
+on a screen with two device pixels to a CSS pixel:
+"Upscaled for Wingsearch" is marked under the plate and in the plate's row of the list of credits.
+One test is the part about the bird, which is the other way round.
+The part says `lang="en"` on its element in every language,
+so a word of the site's in it that German has (the test fills "Range" in) says `lang="de"`,
+in the section's heading and in the row of names,
+while a word German lacks and the bird's own title say nothing and are English with the part.
 
 [ai-pack.spec.ts](ai-pack.spec.ts) is about the "Bird display" select, which the filter panel shows while the search text is `images`.
 The public site offers the silhouettes, Robbie's hand-drawn birds and the historical plates there.

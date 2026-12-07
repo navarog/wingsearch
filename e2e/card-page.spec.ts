@@ -843,7 +843,7 @@ for (const [width, height] of [[320, 640], [390, 844], [761, 800], [1280, 800]])
     expect(english.letters).toBeGreaterThanOrEqual(13)
 
     // The longest line the site has: three links, the last of them "Wikipedia (English)".
-    await context.addCookies([{ name: 'language', value: 'dk', url: baseURL }])
+    await context.addCookies([{ name: 'language', value: 'da', url: baseURL }])
     const FLYCATCHER = { id: 573, name: 'Acadian Flycatcher' }
     await page.goto(`card/${FLYCATCHER.id}`)
     await expectPath(page, `card/${FLYCATCHER.id}`)

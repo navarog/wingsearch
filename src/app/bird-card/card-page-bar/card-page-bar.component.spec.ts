@@ -4,6 +4,7 @@ import { MatDialogModule, MatDialogRef } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { BACK_TO_THE_QUESTION, CardPageBarComponent, TO_THE_LIST } from './card-page-bar.component'
 import { TranslatePipe } from '../../translate.pipe'
+import { WORDS } from '../../words.directive'
 
 // The bar of a card's page: the way back, the card's name, Close. The way back says where it leads,
 // and what it closes the page with is what takes the visitor there: `DisplayComponent` goes to the
@@ -14,7 +15,7 @@ describe('CardPageBarComponent', () => {
   let store: MockStore
   let closed: jasmine.Spy
 
-  const app = (translatedContent = {}) => ({ app: { translatedContent, language: 'en' } })
+  const app = (translatedContent = {}, language = 'en') => ({ app: { translatedContent, language } })
   const bar = (fromQuestion: boolean, wayBackWords?: () => string): HTMLElement => {
     fixture = TestBed.createComponent(CardPageBarComponent)
     fixture.componentRef.setInput('name', 'Bronzed Cowbird')
@@ -37,7 +38,7 @@ describe('CardPageBarComponent', () => {
     closed = jasmine.createSpy('close')
     TestBed.configureTestingModule({
       imports: [MatDialogModule],
-      declarations: [CardPageBarComponent],
+      declarations: [CardPageBarComponent, ...WORDS],
       providers: [
         provideMockStore({ initialState: app() }),
         { provide: MatDialogRef, useValue: { close: closed } },
@@ -113,19 +114,63 @@ describe('CardPageBarComponent', () => {
     }
   })
 
-  // "All cards" is a row of the Other sheet. The words for the question are English in every
-  // language, like the page they lead to, and are not handed to the translation at all.
-  it('takes "All cards" from the Other sheet, and leaves the words for the question in English', () => {
+  // Both ways back are rows of the Other sheet, like the words of the pages they lead to: the
+  // rules question page's texts are rows too. Until a language has a row the words are English
+  // and say so.
+  it('takes the words of both ways back from the Other sheet, and marks them as English where the language has none', () => {
     const translated = {
       'All cards': { Translated: 'Alle Karten' },
       [BACK_TO_THE_QUESTION]: { Translated: 'Zurück zur Frage' },
     }
     const list = bar(false)
-    store.setState(app(translated))
+    store.setState(app(translated, 'de'))
     fixture.detectChanges()
     expect(said(wayBack(list))).toBe('Alle Karten')
 
     const question = bar(true)
+    expect(said(wayBack(question))).toBe('Zurück zur Frage')
+    expect(wayBack(question).querySelector('[lang]')).toBeNull()
+
+    // A language that has no row for it yet.
+    store.setState(app({ 'All cards': { Translated: 'Alle Karten' } }, 'de'))
+    fixture.detectChanges()
     expect(said(wayBack(question))).toBe('Back to the question')
+    const marked = wayBack(question).querySelector('[lang]')
+    expect([marked.getAttribute('lang'), marked.getAttribute('dir')]).toEqual(['en', 'ltr'])
+    expect(marked.textContent.trim()).toBe('Back to the question')
+  })
+
+  // The words a place hands over are that place's: it also says whether they are English, and the
+  // bar marks them then. The daily puzzle's "Back to Birdle" is a row no language has yet.
+  it('marks the words it is handed as English where the place that handed them says so, and not otherwise', () => {
+    const english = signal(true)
+    fixture = TestBed.createComponent(CardPageBarComponent)
+    fixture.componentRef.setInput('name', 'Bronzed Cowbird')
+    fixture.componentRef.setInput('wayBack', () => english() ? 'Back to Birdle' : 'Zurück zu Birdle')
+    fixture.componentRef.setInput('wayBackEnglish', () => english())
+    store.setState(app({}, 'de'))
+    fixture.detectChanges()
+    const button = wayBack(fixture.nativeElement)
+
+    expect(said(button)).toBe('Back to Birdle')
+    const marked = button.querySelector('[lang]')
+    expect([marked.getAttribute('lang'), marked.getAttribute('dir')]).toEqual(['en', 'ltr'])
+    expect(marked.textContent.trim()).toBe('Back to Birdle')
+    // The arrow is no word, and is outside the mark.
+    expect(marked.contains(button.firstElementChild)).toBe(false)
+
+    // The language has the row now.
+    english.set(false)
+    fixture.detectChanges()
+    expect(said(button)).toBe('Zurück zu Birdle')
+    expect(button.querySelector('[lang]')).toBeNull()
+
+    // On the English site nothing is marked, whatever the place says; and words handed over with
+    // nothing said of their language carry no mark.
+    english.set(true)
+    store.setState(app())
+    fixture.detectChanges()
+    expect(button.querySelector('[lang]')).toBeNull()
+    expect(wayBack(bar(false, () => 'Back to Birdle')).querySelector('[lang]')).toBeNull()
   })
 })

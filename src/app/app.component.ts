@@ -1,5 +1,5 @@
 import { Location } from '@angular/common'
-import { Component, OnInit, Type, inject, signal } from '@angular/core'
+import { Component, OnInit, Type, effect, inject, signal } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { MatDialog } from '@angular/material/dialog'
 import { MatIconRegistry } from '@angular/material/icon'
@@ -9,8 +9,9 @@ import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
 import { CountService, countLine, pageKind } from './count.service'
-import { DAILY_TITLE, SHELL_WORDS, isDailyUrl } from './daily/daily-route'
+import { SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
+import { DEFAULT_LANGUAGE, languageCode } from './store/languages'
 import { TranslatePipe } from './translate.pipe'
 
 @Component({
@@ -27,6 +28,7 @@ export class AppComponent implements OnInit {
   private router = inject(Router)
   private dialog = inject(MatDialog)
   private tabTitle = inject(Title)
+  private lookup = inject(TranslatePipe)
 
   title = 'wingsearch'
   displayConsent = false
@@ -55,9 +57,14 @@ export class AppComponent implements OnInit {
     if (this.onDaily()) {
       // The service worker answers /birdle with the list's page, title and all: a visitor who has
       // been here before and opens the puzzle's address gets the puzzle's title from here.
-      this.tabTitle.setTitle(DAILY_TITLE)
+      this.tabTitle.setTitle(this.dailyTitle())
       this.loadDaily()
     }
+    // The words of that title follow a language file that arrives after the page.
+    effect(() => {
+      if (this.onDaily())
+        this.tabTitle.setTitle(this.dailyTitle())
+    })
     // The visit is counted for the page this load opened, whether or not the router finds a route
     // for the address; a page opened after that is a view. The count is told the kind of page,
     // one of four words, and never the address.
@@ -68,6 +75,11 @@ export class AppComponent implements OnInit {
         this.showDaily(isDailyUrl(event.urlAfterRedirects))
         this.count.page(pageKind(event.urlAfterRedirects))
       })
+  }
+
+  /** The puzzle's title: its name and the site's, and between them the words as the site's language has them. */
+  private dailyTitle(): string {
+    return dailyTitle(this.lookup.transform(SHELL_WORDS.title))
   }
 
   /** The address has become, or stopped being, the daily puzzle's. */
@@ -82,7 +94,7 @@ export class AppComponent implements OnInit {
     }
     // The puzzle's own page is served with its own title (tools/card-pages); inside the app the
     // tab follows the page the same way.
-    this.tabTitle.setTitle(daily ? DAILY_TITLE : HOME_TITLE)
+    this.tabTitle.setTitle(daily ? this.dailyTitle() : HOME_TITLE)
     // Either page starts at its top: the list is drawn anew, and the link to the puzzle is there.
     window.scrollTo(0, 0)
   }
@@ -100,8 +112,8 @@ export class AppComponent implements OnInit {
 
   ngOnInit(): void {
     // The language cookie is only ever written once the banner has been answered, so reading it
-    // here needs no separate check.
-    this.analytics.start(this.cookies.getCookie('language') || 'en')
+    // here needs no separate check. An old cookie may still hold a code the site once used.
+    this.analytics.start(languageCode(this.cookies.getCookie('language')) || DEFAULT_LANGUAGE)
     this.displayConsent = this.analytics.consent === null
   }
 
@@ -121,6 +133,13 @@ export class AppComponent implements OnInit {
    */
   counted(): string {
     return countLine(this.count, text => this.t(text))
+  }
+
+  /** Whether that line is English inside another language: each of its sentences came out as the English one. */
+  countedInEnglish(): boolean {
+    // A lookup that stands in for the site's in a spec may have `transform()` alone.
+    const elsewhere = (this.translate.language?.() ?? DEFAULT_LANGUAGE) !== DEFAULT_LANGUAGE
+    return elsewhere && this.counted() === countLine(this.count, text => text)
   }
 
   t(text: string): string {

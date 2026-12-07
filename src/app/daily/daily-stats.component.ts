@@ -2,6 +2,7 @@ import {
   ChangeDetectionStrategy, ChangeDetectorRef, Component, ElementRef, Injector, afterNextRender, computed, inject, input, output, signal,
   viewChild,
 } from '@angular/core'
+import { WordsModule } from '../words.directive'
 import { CountService } from '../count.service'
 import { Stats } from './daily-progress'
 import { useWords } from './daily-translate'
@@ -13,6 +14,7 @@ import { WORDS } from './daily-words'
  */
 @Component({
   selector: 'app-daily-stats',
+  imports: [WordsModule],
   templateUrl: './daily-stats.component.html',
   styleUrls: ['./daily-stats.component.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,

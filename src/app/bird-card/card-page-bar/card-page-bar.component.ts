@@ -1,5 +1,5 @@
-import { Component, Input, inject } from '@angular/core'
-import { TranslatePipe } from '../../translate.pipe'
+import { Component, Input } from '@angular/core'
+import { phrase } from '../../phrase'
 
 /**
  * What the page is closed with by "All cards". `DisplayComponent` then goes to the list; closed in
@@ -8,11 +8,11 @@ import { TranslatePipe } from '../../translate.pipe'
 export const TO_THE_LIST = 'list'
 
 /**
- * What the way back reads on a card that was opened from a rules question. English in every
- * language and not a row of the translation sheets, like every string of the page it leads to
- * (see "The rules question page" in CLAUDE.md).
+ * What the way back reads on a card that was opened from a rules question. A row of the translation
+ * sheets, like every text of the page it leads to (see "The rules question page" in CLAUDE.md):
+ * English, and marked so, until a language has it.
  */
-export const BACK_TO_THE_QUESTION = 'Back to the question'
+export const BACK_TO_THE_QUESTION = phrase('Back to the question')
 
 /**
  * The bar that stays at the top of a card's page: the way back, the card's name once the page's own
@@ -25,13 +25,19 @@ export const BACK_TO_THE_QUESTION = 'Back to the question'
   styleUrls: ['./card-page-bar.component.scss']
 })
 export class CardPageBarComponent {
-  private translate = inject(TranslatePipe)
-
   readonly toTheList = TO_THE_LIST
   readonly backToTheQuestion = BACK_TO_THE_QUESTION
 
   @Input()
   name: string
+
+  /**
+   * Whether the name is English inside another language: the cards have no name for it there. The
+   * name is set in capitals, and a browser makes capitals by the rules of the language the text is
+   * said to be in.
+   */
+  @Input()
+  english = false
 
   /** Whether the name is shown. It keeps its place either way, so showing it moves nothing. */
   @Input()
@@ -51,9 +57,7 @@ export class CardPageBarComponent {
   @Input()
   wayBack?: () => string
 
-  // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again
-  // when the language file arrives, and on a card's own address the page is drawn before it has.
-  words(text: string): string {
-    return this.translate.transform(text)
-  }
+  /** Whether the words of that way back are English inside another language, which they then say. */
+  @Input()
+  wayBackEnglish?: () => boolean
 }

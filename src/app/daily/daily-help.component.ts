@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, ElementRef, inject, input, output, signal, viewChild } from '@angular/core'
 import { CountService } from '../count.service'
+import { WordsModule } from '../words.directive'
 import { GUESS_LIMIT } from './daily-clues'
 import { HINT_AFTER } from './daily-game'
 import { DailyLegendComponent } from './daily-legend.component'
@@ -14,7 +15,7 @@ import { WORDS } from './daily-words'
  */
 @Component({
   selector: 'app-daily-help',
-  imports: [DailyLegendComponent],
+  imports: [DailyLegendComponent, WordsModule],
   templateUrl: './daily-help.component.html',
   styleUrls: ['./daily-help.component.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,

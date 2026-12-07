@@ -1,6 +1,6 @@
 import { CLUES, ClueKey, ClueRow, ClueValues } from './daily-clues'
 import { Words } from './daily-translate'
-import { WORDS } from './daily-words'
+import { WORDS, fill } from './daily-words'
 
 /**
  * What a tile shows and says. A tile is one clue of one guess: the guessed bird's own value, drawn
@@ -38,7 +38,20 @@ export interface Tile {
   swatch: string
   /** The whole tile in words. */
   spoken: string
+  /**
+   * Whether those words are the English ones, and whether the word the tile prints is. Where the
+   * site is shown in another language, the tile and the word then say that they are English
+   * (`appEnglish`); on the English site nothing is marked.
+   */
+  english: boolean
+  textEnglish: boolean
 }
+
+/** What a tile says of its own words: see `Tile.english`. A figure or a dash is no word. */
+const inEnglish = (spoken: string, englishSpoken: string, text: string, englishText: string) => ({
+  english: spoken === englishSpoken,
+  textEnglish: /\p{L}/u.test(text) && text === englishText,
+})
 
 const NEST_ICONS: Record<string, string> = { bowl: 'bowl', cavity: 'cavity', ground: 'ground', platform: 'platform', wild: 'star' }
 
@@ -101,6 +114,7 @@ export function tilesOf(values: ClueValues, row: ClueRow, w: Words): Tile[] {
     const said = towards
       ? NUMBER_WORDS[key][verdict + towards]
       : verdict === 'hit' ? WORDS.verdict.hit : near ? WORDS.verdict.part : WORDS.verdict.miss
+    const spoken = (words: Words) => `${words(WORDS.clue[key])}: ${valueOf(key, values, words)}. ${words(said)}`
     return {
       key,
       state,
@@ -108,22 +122,27 @@ export function tilesOf(values: ClueValues, row: ClueRow, w: Words): Tile[] {
       icons: iconsOf(key, values),
       text: textOf(key, values, w),
       swatch: key === 'power' && values.power !== 'none' ? values.power : '',
-      spoken: `${w(WORDS.clue[key])}: ${valueOf(key, values, w)}. ${w(said)}`,
+      spoken: spoken(w),
+      ...inEnglish(spoken(w), spoken(fill), textOf(key, values, w), textOf(key, values, fill)),
     }
   })
 }
 
 /** The seven values of a bird by themselves, as tiles without a mark: the day's bird's, once the game is over. */
 export function ownTiles(values: ClueValues, w: Words): Tile[] {
-  return CLUES.map(key => ({
-    key,
-    state: 'own',
-    mark: '',
-    icons: iconsOf(key, values),
-    text: textOf(key, values, w),
-    swatch: key === 'power' && values.power !== 'none' ? values.power : '',
-    spoken: `${w(WORDS.clue[key])}: ${valueOf(key, values, w)}.`,
-  }))
+  return CLUES.map(key => {
+    const spoken = (words: Words) => `${words(WORDS.clue[key])}: ${valueOf(key, values, words)}.`
+    return {
+      key,
+      state: 'own',
+      mark: '',
+      icons: iconsOf(key, values),
+      text: textOf(key, values, w),
+      swatch: key === 'power' && values.power !== 'none' ? values.power : '',
+      spoken: spoken(w),
+      ...inEnglish(spoken(w), spoken(fill), textOf(key, values, w), textOf(key, values, fill)),
+    }
+  })
 }
 
 /** A row in one sentence, for the row's own label and for the announcement after a guess. */

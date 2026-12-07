@@ -5057,371 +5057,371 @@
   },
   {
    "query": "øreskar",
-   "language": "dk",
+   "language": "da",
    "id": 99,
    "name": "Øreskarv",
    "rule": "drop"
   },
   {
    "query": "øreskarvv",
-   "language": "dk",
+   "language": "da",
    "id": 99,
    "name": "Øreskarv",
    "rule": "double"
   },
   {
    "query": "øerskarv",
-   "language": "dk",
+   "language": "da",
    "id": 99,
    "name": "Øreskarv",
    "rule": "swap"
   },
   {
    "query": "øreskafv",
-   "language": "dk",
+   "language": "da",
    "id": 99,
    "name": "Øreskarv",
    "rule": "neighbourKey"
   },
   {
    "query": "øreskorv",
-   "language": "dk",
+   "language": "da",
    "id": 99,
    "name": "Øreskarv",
    "rule": "wrongVowel"
   },
   {
    "query": "ørescarv",
-   "language": "dk",
+   "language": "da",
    "id": 99,
    "name": "Øreskarv",
    "rule": "phonetic"
   },
   {
    "query": "hvidskæget honningæder",
-   "language": "dk",
+   "language": "da",
    "id": 316,
    "name": "Hvidskægget Honningæder",
    "rule": "drop"
   },
   {
    "query": "hvidskæggett",
-   "language": "dk",
+   "language": "da",
    "id": 316,
    "name": "Hvidskægget Honningæder",
    "rule": "double"
   },
   {
    "query": "hvdiskægget honningæder",
-   "language": "dk",
+   "language": "da",
    "id": 316,
    "name": "Hvidskægget Honningæder",
    "rule": "swap"
   },
   {
    "query": "hbidskægget",
-   "language": "dk",
+   "language": "da",
    "id": 316,
    "name": "Hvidskægget Honningæder",
    "rule": "neighbourKey"
   },
   {
    "query": "hvidskægget hunningæder",
-   "language": "dk",
+   "language": "da",
    "id": 316,
    "name": "Hvidskægget Honningæder",
    "rule": "wrongVowel"
   },
   {
    "query": "hvidskæggethonningæder",
-   "language": "dk",
+   "language": "da",
    "id": 316,
    "name": "Hvidskægget Honningæder",
    "rule": "missingSeparator"
   },
   {
    "query": "hvidscægget",
-   "language": "dk",
+   "language": "da",
    "id": 316,
    "name": "Hvidskægget Honningæder",
    "rule": "phonetic"
   },
   {
    "query": "rosenbryset",
-   "language": "dk",
+   "language": "da",
    "id": 209,
    "name": "Rosenbrystet Kernebider",
    "rule": "drop"
   },
   {
    "query": "rosenbrystett",
-   "language": "dk",
+   "language": "da",
    "id": 209,
    "name": "Rosenbrystet Kernebider",
    "rule": "double"
   },
   {
    "query": "rosenbrystte",
-   "language": "dk",
+   "language": "da",
    "id": 209,
    "name": "Rosenbrystet Kernebider",
    "rule": "swap"
   },
   {
    "query": "rosenbeystet kernebider",
-   "language": "dk",
+   "language": "da",
    "id": 209,
    "name": "Rosenbrystet Kernebider",
    "rule": "neighbourKey"
   },
   {
    "query": "rosenbrystet kernebeder",
-   "language": "dk",
+   "language": "da",
    "id": 209,
    "name": "Rosenbrystet Kernebider",
    "rule": "wrongVowel"
   },
   {
    "query": "rosenbrystetkernebider",
-   "language": "dk",
+   "language": "da",
    "id": 209,
    "name": "Rosenbrystet Kernebider",
    "rule": "missingSeparator"
   },
   {
    "query": "rosenbristet kernebider",
-   "language": "dk",
+   "language": "da",
    "id": 209,
    "name": "Rosenbrystet Kernebider",
    "rule": "phonetic"
   },
   {
    "query": "amerikansk sortspæte",
-   "language": "dk",
+   "language": "da",
    "id": 188,
    "name": "Amerikansk Sortspætte",
    "rule": "drop"
   },
   {
    "query": "amerikkansk",
-   "language": "dk",
+   "language": "da",
    "id": 188,
    "name": "Amerikansk Sortspætte",
    "rule": "double"
   },
   {
    "query": "ameriknask",
-   "language": "dk",
+   "language": "da",
    "id": 188,
    "name": "Amerikansk Sortspætte",
    "rule": "swap"
   },
   {
    "query": "ajerikansk",
-   "language": "dk",
+   "language": "da",
    "id": 188,
    "name": "Amerikansk Sortspætte",
    "rule": "neighbourKey"
   },
   {
    "query": "amerukansk",
-   "language": "dk",
+   "language": "da",
    "id": 188,
    "name": "Amerikansk Sortspætte",
    "rule": "wrongVowel"
   },
   {
    "query": "amerikansksortspætte",
-   "language": "dk",
+   "language": "da",
    "id": 188,
    "name": "Amerikansk Sortspætte",
    "rule": "missingSeparator"
   },
   {
    "query": "americansk",
-   "language": "dk",
+   "language": "da",
    "id": 188,
    "name": "Amerikansk Sortspætte",
    "rule": "phonetic"
   },
   {
    "query": "taffeand",
-   "language": "dk",
+   "language": "da",
    "id": 61,
    "name": "Stor Taffeland",
    "rule": "drop"
   },
   {
    "query": "tafffeland",
-   "language": "dk",
+   "language": "da",
    "id": 61,
    "name": "Stor Taffeland",
    "rule": "double"
   },
   {
    "query": "stor tafefland",
-   "language": "dk",
+   "language": "da",
    "id": 61,
    "name": "Stor Taffeland",
    "rule": "swap"
   },
   {
    "query": "taffsland",
-   "language": "dk",
+   "language": "da",
    "id": 61,
    "name": "Stor Taffeland",
    "rule": "neighbourKey"
   },
   {
    "query": "stor taffiland",
-   "language": "dk",
+   "language": "da",
    "id": 61,
    "name": "Stor Taffeland",
    "rule": "wrongVowel"
   },
   {
    "query": "stortaffeland",
-   "language": "dk",
+   "language": "da",
    "id": 61,
    "name": "Stor Taffeland",
    "rule": "missingSeparator"
   },
   {
    "query": "ztor taffeland",
-   "language": "dk",
+   "language": "da",
    "id": 61,
    "name": "Stor Taffeland",
    "rule": "phonetic"
   },
   {
    "query": "australk topdue",
-   "language": "dk",
+   "language": "da",
    "id": 282,
    "name": "Australsk Topdue",
    "rule": "drop"
   },
   {
    "query": "australsk toopdue",
-   "language": "dk",
+   "language": "da",
    "id": 282,
    "name": "Australsk Topdue",
    "rule": "double"
   },
   {
    "query": "australsk otpdue",
-   "language": "dk",
+   "language": "da",
    "id": 282,
    "name": "Australsk Topdue",
    "rule": "swap"
   },
   {
    "query": "auxtralsk",
-   "language": "dk",
+   "language": "da",
    "id": 282,
    "name": "Australsk Topdue",
    "rule": "neighbourKey"
   },
   {
    "query": "aistralsk topdue",
-   "language": "dk",
+   "language": "da",
    "id": 282,
    "name": "Australsk Topdue",
    "rule": "wrongVowel"
   },
   {
    "query": "australsktopdue",
-   "language": "dk",
+   "language": "da",
    "id": 282,
    "name": "Australsk Topdue",
    "rule": "missingSeparator"
   },
   {
    "query": "australsc",
-   "language": "dk",
+   "language": "da",
    "id": 282,
    "name": "Australsk Topdue",
    "rule": "phonetic"
   },
   {
    "query": "ea",
-   "language": "dk",
+   "language": "da",
    "id": 298,
    "name": "Kea",
    "rule": "drop"
   },
   {
    "query": "keaa",
-   "language": "dk",
+   "language": "da",
    "id": 298,
    "name": "Kea",
    "rule": "double"
   },
   {
    "query": "kae",
-   "language": "dk",
+   "language": "da",
    "id": 298,
    "name": "Kea",
    "rule": "swap"
   },
   {
    "query": "keq",
-   "language": "dk",
+   "language": "da",
    "id": 298,
    "name": "Kea",
    "rule": "neighbourKey"
   },
   {
    "query": "keu",
-   "language": "dk",
+   "language": "da",
    "id": 298,
    "name": "Kea",
    "rule": "wrongVowel"
   },
   {
    "query": "kee",
-   "language": "dk",
+   "language": "da",
    "id": 298,
    "name": "Kea",
    "rule": "phonetic"
   },
   {
    "query": "sngspurv",
-   "language": "dk",
+   "language": "da",
    "id": 225,
    "name": "Sangspurv",
    "rule": "drop"
   },
   {
    "query": "sanngspurv",
-   "language": "dk",
+   "language": "da",
    "id": 225,
    "name": "Sangspurv",
    "rule": "double"
   },
   {
    "query": "sangpsurv",
-   "language": "dk",
+   "language": "da",
    "id": 225,
    "name": "Sangspurv",
    "rule": "swap"
   },
   {
    "query": "sabgspurv",
-   "language": "dk",
+   "language": "da",
    "id": 225,
    "name": "Sangspurv",
    "rule": "neighbourKey"
   },
   {
    "query": "sangsporv",
-   "language": "dk",
+   "language": "da",
    "id": 225,
    "name": "Sangspurv",
    "rule": "wrongVowel"
   },
   {
    "query": "sangzpurv",
-   "language": "dk",
+   "language": "da",
    "id": 225,
    "name": "Sangspurv",
    "rule": "phonetic"
@@ -6198,168 +6198,168 @@
   },
   {
    "query": "セキショヤケイ",
-   "language": "jp",
+   "language": "ja",
    "id": 417,
    "name": "セキショクヤケイ",
    "rule": "drop"
   },
   {
    "query": "セセキショクヤケイ",
-   "language": "jp",
+   "language": "ja",
    "id": 417,
    "name": "セキショクヤケイ",
    "rule": "double"
   },
   {
    "query": "セキショヤクケイ",
-   "language": "jp",
+   "language": "ja",
    "id": 417,
    "name": "セキショクヤケイ",
    "rule": "swap"
   },
   {
    "query": "カウ",
-   "language": "jp",
+   "language": "ja",
    "id": 393,
    "name": "カワウ",
    "rule": "drop"
   },
   {
    "query": "カカワウ",
-   "language": "jp",
+   "language": "ja",
    "id": 393,
    "name": "カワウ",
    "rule": "double"
   },
   {
    "query": "ワカウ",
-   "language": "jp",
+   "language": "ja",
    "id": 393,
    "name": "カワウ",
    "rule": "swap"
   },
   {
    "query": "コウライウイス",
-   "language": "jp",
+   "language": "ja",
    "id": 365,
    "name": "コウライウグイス",
    "rule": "drop"
   },
   {
    "query": "コウラライウグイス",
-   "language": "jp",
+   "language": "ja",
    "id": 365,
    "name": "コウライウグイス",
    "rule": "double"
   },
   {
    "query": "コラウイウグイス",
-   "language": "jp",
+   "language": "ja",
    "id": 365,
    "name": "コウライウグイス",
    "rule": "swap"
   },
   {
    "query": "ロクシウビタキ",
-   "language": "jp",
+   "language": "ja",
    "id": 439,
    "name": "ロクショウビタキ",
    "rule": "drop"
   },
   {
    "query": "ロクショウビタタキ",
-   "language": "jp",
+   "language": "ja",
    "id": 439,
    "name": "ロクショウビタキ",
    "rule": "double"
   },
   {
    "query": "ロクショウタビキ",
-   "language": "jp",
+   "language": "ja",
    "id": 439,
    "name": "ロクショウビタキ",
    "rule": "swap"
   },
   {
    "query": "キバラタイヨウチウ",
-   "language": "jp",
+   "language": "ja",
    "id": 410,
    "name": "キバラタイヨウチョウ",
    "rule": "drop"
   },
   {
    "query": "キバラタイヨウウチョウ",
-   "language": "jp",
+   "language": "ja",
    "id": 410,
    "name": "キバラタイヨウチョウ",
    "rule": "double"
   },
   {
    "query": "キバラタイヨウチウョ",
-   "language": "jp",
+   "language": "ja",
    "id": 410,
    "name": "キバラタイヨウチョウ",
    "rule": "swap"
   },
   {
    "query": "インドオノガン",
-   "language": "jp",
+   "language": "ja",
    "id": 395,
    "name": "インドオオノガン",
    "rule": "drop"
   },
   {
    "query": "インドオオオノガン",
-   "language": "jp",
+   "language": "ja",
    "id": 395,
    "name": "インドオオノガン",
    "rule": "double"
   },
   {
    "query": "インオドオノガン",
-   "language": "jp",
+   "language": "ja",
    "id": 395,
    "name": "インドオオノガン",
    "rule": "swap"
   },
   {
    "query": "ムネアカシキドリ",
-   "language": "jp",
+   "language": "ja",
    "id": 376,
    "name": "ムネアカゴシキドリ",
    "rule": "drop"
   },
   {
    "query": "ムネアカゴシシキドリ",
-   "language": "jp",
+   "language": "ja",
    "id": 376,
    "name": "ムネアカゴシキドリ",
    "rule": "double"
   },
   {
    "query": "ムネアカゴシキリド",
-   "language": "jp",
+   "language": "ja",
    "id": 376,
    "name": "ムネアカゴシキドリ",
    "rule": "swap"
   },
   {
    "query": "カノコト",
-   "language": "jp",
+   "language": "ja",
    "id": 433,
    "name": "カノコバト",
    "rule": "drop"
   },
   {
    "query": "カノコババト",
-   "language": "jp",
+   "language": "ja",
    "id": 433,
    "name": "カノコバト",
    "rule": "double"
   },
   {
    "query": "カノコトバ",
-   "language": "jp",
+   "language": "ja",
    "id": 433,
    "name": "カノコバト",
    "rule": "swap"

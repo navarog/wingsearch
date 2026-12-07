@@ -1,7 +1,7 @@
 import { Component, OnInit, Input, inject } from '@angular/core'
 import { Observable } from 'rxjs'
 import { Store } from '@ngrx/store'
-import { BirdCard, AppState, GroupType, BenefitType } from '../store/app.interfaces'
+import { BirdCard, AppState, GroupType, BenefitType, englishOnly } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
 import { cardArtUrl, showsPlate } from '../store/asset-packs'
 import { beakDirectionIcons } from '../store/fan-art'
@@ -24,6 +24,13 @@ export class HummingbirdCardComponent implements OnInit {
   assetPack$: Observable<string>
 
   parameters$: { [key: string]: { Value: unknown }}
+
+  readonly englishOnly = englishOnly
+
+  /** A text of the interface as a plain string, for a binding that takes one. */
+  words(text: string): string {
+    return this.translate.transform(text)
+  }
 
   ngOnInit(): void {
     this.assetPack$ = this.store.select(({ app }) => app.assetPack)
@@ -74,7 +81,8 @@ export class HummingbirdCardComponent implements OnInit {
       [GroupType.Topaz]: 'topaz'
     }
 
-    return this.translate.transform(groupMap[this.card.Group])
+    // The name of the group's picture, and of its file: not a text, so not one to translate.
+    return groupMap[this.card.Group]
   }
 
   getBenefitIcon() {

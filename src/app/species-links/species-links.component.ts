@@ -1,6 +1,7 @@
 import { AfterViewChecked, Component, ElementRef, Input, OnChanges, OnDestroy, QueryList, ViewChildren, inject } from '@angular/core'
 import { Observable } from 'rxjs'
 import { tap } from 'rxjs/operators'
+import { TranslatePipe } from '../translate.pipe'
 import { SpeciesLink, SpeciesLinksService } from './species-links.service'
 
 /** The smallest letters a line is set in to fit. No line of the site's links comes near it. */
@@ -41,6 +42,7 @@ export function fitLine(line: HTMLElement) {
 })
 export class SpeciesLinksComponent implements OnChanges, AfterViewChecked, OnDestroy {
   private species = inject(SpeciesLinksService)
+  private translate = inject(TranslatePipe)
 
   @Input()
   scientificName: string
@@ -81,6 +83,11 @@ export class SpeciesLinksComponent implements OnChanges, AfterViewChecked, OnDes
       this.drawnAnew = false
       this.fit()
     }
+  }
+
+  /** A text of the interface as a plain string, for a binding that takes one. */
+  words(text: string): string {
+    return this.translate.transform(text)
   }
 
   ngOnDestroy(): void {

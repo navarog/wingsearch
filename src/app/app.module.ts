@@ -2,7 +2,7 @@ import { PlatformLocation } from '@angular/common'
 import { BrowserModule } from '@angular/platform-browser'
 import { ReactiveFormsModule, FormsModule } from '@angular/forms'
 import { provideHttpClient } from '@angular/common/http'
-import { NgModule } from '@angular/core'
+import { NgModule, inject, provideAppInitializer } from '@angular/core'
 import { MatAutocompleteModule } from '@angular/material/autocomplete'
 import { MatButtonModule } from '@angular/material/button'
 import { MatCardModule } from '@angular/material/card'
@@ -43,11 +43,13 @@ import { BirdCardDetailComponent } from './bird-card/bird-card-detail/bird-card-
 import { BonusCardDetailComponent } from './bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { AppEffects } from './store/app.effects'
 import { TranslatePipe } from './translate.pipe'
+import { WordsModule } from './words.directive'
 import { UnderstoodComponent } from './search/understood/understood.component'
 import { LanguageDialogComponent } from './search/language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './search/asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsEventDirective } from './analytics-event.directive'
 import { ApplinkDirective } from './applink.directive'
+import { PageLanguage } from './page-language'
 import { PressToOpenDirective } from './press-to-open.directive'
 import { RulingSourcePipe } from './ruling-source.pipe'
 import { RulingNoteComponent } from './ruling-note/ruling-note.component'
@@ -125,6 +127,7 @@ import { SitePlatformLocation } from './browser-history'
     MatTooltipModule,
     NgxSliderModule,
     ReactiveFormsModule,
+    WordsModule,
     StoreModule.forRoot({ app: appReducer, router: routerReducer }, {}),
     StoreRouterConnectingModule.forRoot(),
     StoreDevtoolsModule.instrument({ maxAge: 25, logOnly: environment.production }),
@@ -148,6 +151,8 @@ import { SitePlatformLocation } from './browser-history'
     // The router writes its addresses with the browser's own history functions, and hears Back and
     // Forward before any script the page loads later.
     { provide: PlatformLocation, useClass: SitePlatformLocation },
+    // `<html lang>` and `<html dir>` follow the language from the first moment on.
+    provideAppInitializer(() => inject(PageLanguage).follow()),
   ],
   bootstrap: [AppComponent]
   // `entryComponents` was removed with ViewEngine: Ivy resolves dialog components from the

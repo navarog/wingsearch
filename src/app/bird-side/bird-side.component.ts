@@ -1,5 +1,6 @@
 import { Component, ElementRef, HostBinding, HostListener, Input, OnChanges, OnDestroy, effect, inject } from '@angular/core'
 import { Subscription } from 'rxjs'
+import { DEFAULT_LANGUAGE } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
 import { BASE_FROM, BASE_TO, readBase, readPart } from './bird-side-markup'
 import { BirdSide, BirdSideService } from './bird-side.service'
@@ -48,6 +49,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   // The site's own words of the part, as the page has them, and its own names of controls and regions.
   private labels: [Element, string][] = []
   private names: [Element, string][] = []
+  // The words among them that say the site's language, because the part around them says English.
+  private spoken = new Set<Element>()
   // The links to another place of the part, each with the place.
   private jumps = new Map<Element, string>()
   private watcher: IntersectionObserver | null = null
@@ -86,6 +89,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     this.map = null
     this.labels = []
     this.names = []
+    this.spoken.clear()
     this.jumps.clear()
     this.host.classList.remove(...this.sheets)
     this.sheets = []
@@ -141,8 +145,19 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   }
 
   private relabel() {
-    for (const [element, text] of this.labels)
+    // The part says of itself that it is English. A word of the site's that the language has is the
+    // one text in it that is not, so it says the site's language, for as long as it is shown in it.
+    // (A name of a control or a region cannot: its element holds texts of the part.)
+    const language = this.translate.language()
+    for (const [element, text] of this.labels) {
       element.textContent = this.translate.transform(text)
+      if (language !== DEFAULT_LANGUAGE && !this.translate.inEnglish(text)) {
+        element.setAttribute('lang', language)
+        this.spoken.add(element)
+      } else if (this.spoken.delete(element)) {
+        element.removeAttribute('lang')
+      }
+    }
     for (const [element, name] of this.names)
       element.setAttribute('aria-label', this.translate.transform(name))
   }

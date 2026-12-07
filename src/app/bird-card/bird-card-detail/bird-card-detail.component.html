@@ -8,7 +8,8 @@
   [class.arriving]="arriving()" (mousedown)="onPress($event)" (mouseup)="onRelease($event)" (click)="onClick($event)">
   <!-- The name is in the bar only while the page's own heading is out of view. -->
   <app-card-page-bar class="page-bar" [name]="data.card['Common name']" [named]="nameInBar()"
-    [fromQuestion]="!!data.fromQuestion" [wayBack]="data.wayBack"></app-card-page-bar>
+    [english]="englishOnly(data.card, 'Common name')" [fromQuestion]="!!data.fromQuestion" [wayBack]="data.wayBack"
+    [wayBackEnglish]="data.wayBackEnglish"></app-card-page-bar>
 
   <article class="sheet" [class.hummingbird]="hummingbird" [attr.aria-busy]="arriving() ? 'true' : null">
     <!-- The card as the app draws it. What stands under the picture is a line each, inside the card's
@@ -37,14 +38,15 @@
          one thing the drawn card does not show: the beak of the bird's Fan Art Pack card, where it
          faces another way. -->
     <div class="head">
-      <h1 id="bird-dialog-title" class="name" [class.visually-hidden]="phone">{{data.card['Common name']}}</h1>
+      <h1 id="bird-dialog-title" class="name" [class.visually-hidden]="phone"
+        [appEnglish]="englishOnly(data.card, 'Common name')">{{data.card['Common name']}}</h1>
       @if (data.card['Native name']) {
         <div class="native">{{data.card['Native name']}}</div>
       }
       <div class="scientific">{{data.card['Scientific name']}}</div>
       @if (!hummingbird) {
         <details class="fold">
-          <summary>{{words('The card in words')}}</summary>
+          <summary appWords="The card in words"></summary>
           <app-card-tiles [card]="data.card"></app-card-tiles>
         </details>
         <app-pack-beak [card]="data.card"></app-pack-beak>
@@ -54,8 +56,8 @@
     @if (data.card.Note) {
       <div class="how">
         <div class="note">
-          <h2>Appendix entry</h2>
-          <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher></div>
+          <h2 appWords="Appendix entry"></h2>
+          <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher [appEnglish]="englishOnly(data.card, 'Note')"></div>
         </div>
       </div>
     }
@@ -69,7 +71,7 @@
     @if (data.card.rulings?.length || data.card.additionalRulings?.length) {
       <div class="rulings">
         @if (data.card.rulings?.length) {
-          <h2>Official rulings</h2>
+          <h2 appWords="Official rulings"></h2>
           <div class="rules" [class.alone]="data.card.rulings.length === 1"
             [style.column-count]="columns(data.card.rulings.length)">
             @for (ruling of data.card.rulings; track $index) {
@@ -82,11 +84,11 @@
                heading and their number, so that what is about this card alone comes first. -->
           @if (phone) {
             <details class="related">
-              <summary><h2>{{relatedHeading}}</h2> ({{data.card.additionalRulings.length}})</summary>
+              <summary><h2 [appWords]="relatedHeading"></h2> ({{data.card.additionalRulings.length}})</summary>
               <ng-container [ngTemplateOutlet]="related"></ng-container>
             </details>
           } @else {
-            <h2>{{relatedHeading}}</h2>
+            <h2 [appWords]="relatedHeading"></h2>
             <ng-container [ngTemplateOutlet]="related"></ng-container>
           }
         }
@@ -128,20 +130,20 @@
 <ng-template #rule let-ruling>
   <div class="ruling">
     @if (ruling.name) {
-      <h3 [innerHTML]="ruling.name | iconize"></h3>
+      <h3 appEnglish [innerHTML]="ruling.name | iconize"></h3>
     }
-    <span [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
+    <span appEnglish [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
     <!-- The source's icon and the mark of the note keep to one line: the mark is what the text is,
          and its source once more. -->
     <span class="marks">
       @if (ruling.source.startsWith('http')) {
         <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
-          [attr.aria-label]="ruling.source | rulingSource">
+          appLabel="Ruling source: {source}" [fill]="{ source: ruling.source | rulingSource }">
           <mat-icon svgIcon="externalLink"></mat-icon>
         </a>
       }
       @if (!ruling.source.startsWith('http')) {
-        <a [matTooltip]="ruling.source" role="img" [attr.aria-label]="ruling.source | rulingSource">
+        <a [matTooltip]="ruling.source" matTooltipClass="words-in-english" role="img" appLabel="Ruling source: {source}" [fill]="{ source: ruling.source | rulingSource }">
           <mat-icon svgIcon="externalLink"></mat-icon>
         </a>
       }

@@ -38,7 +38,7 @@ const birds = [...readJson(join(data, 'master.json')), ...readJson(join(data, 'h
 
 // Languages with at least some translated names. Portuguese has none yet, so it would only repeat
 // English.
-const LANGUAGES = ['de', 'dk', 'es', 'fr', 'jp', 'lt', 'nl', 'pl', 'tr', 'uk']
+const LANGUAGES = ['de', 'da', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'tr', 'uk']
 const PER_LANGUAGE = 8
 const ENGLISH_RANDOM = 90
 const ENGLISH_EXTREMES = 5 // the shortest and the longest names, on top of the random ones

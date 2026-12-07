@@ -1,9 +1,9 @@
 <div class="option-container">
   <div class="row">
     <div class="description-container">
-      <div class="name" [innerHTML]="card['Bonus card'] | iconize">
+      <div class="name" [innerHTML]="card['Bonus card'] | iconize" [appEnglish]="englishOnly(card, 'Bonus card')">
       </div>
-      <div class="description" [innerHTML]="card.Condition | iconize">
+      <div class="description" [innerHTML]="card.Condition | iconize" [appEnglish]="englishOnly(card, 'Condition')">
       </div>
     </div>
     <div class="points">
@@ -11,13 +11,14 @@
         <div class="condition">
           @for (part of condition; track part) {
             <div class="part" [ngClass]="{point: part.point}"
-            [innerHTML]="part.value | iconize"></div>
+            [innerHTML]="part.value | iconize" [appEnglish]="englishOnly(card, 'VP')"></div>
           }
         </div>
       }
     </div>
   </div>
   @if (card['Explanatory text']) {
-    <div class="explanation" [innerHTML]="card['Explanatory text'] | iconize"></div>
+    <div class="explanation" [innerHTML]="card['Explanatory text'] | iconize"
+      [appEnglish]="englishOnly(card, 'Explanatory text')"></div>
   }
 </div>

@@ -1,20 +1,22 @@
-<h2 id="bonus-strip-title">Compatible bonus cards <span class="subtitle">(Best point value)</span></h2>
+<h2 id="bonus-strip-title"><span appWords="Compatible bonus cards" after=" "></span><span class="subtitle"
+  appWords="(Best point value)"></span></h2>
 <ul class="strip" aria-labelledby="bonus-strip-title" [attr.tabindex]="scrolls ? 0 : null">
   @for (bonus of cards; track bonus.id) {
     <li>
       <div class="bonus-card-wrapper">
         <app-bonus-card [card]="bonus"></app-bonus-card>
       </div>
-      <div class="bonus-card-title">{{bonus['Bonus card']}}</div>
-      <div class="bonus-card-vp-average">
-        {{bonus['VP Average']}}
-        <picture class="icon-picture">
-          <img class="icon-image" src="assets/icons/png/point.webp" alt="point" aria-hidden="true"
-            aria-label="point icon">
-        </picture>
-        on average
+      <div class="bonus-card-title" [appEnglish]="englishOnly(bonus, 'Bonus card')">{{bonus['Bonus card']}}</div>
+      <div class="bonus-card-vp-average" appSentence="{points} {point} on average" [fill]="{ points: bonus['VP Average'] }">
+        <ng-template appPart="point">
+          <picture class="icon-picture">
+            <img class="icon-image" src="assets/icons/png/point.webp" appAlt="point" aria-hidden="true"
+              appLabel="{name} icon" [fill]="{ name: words('point') }">
+          </picture>
+        </ng-template>
       </div>
-      <div class="bonus-card-condition" [innerHTML]="bonus.Condition | iconize"></div>
+      <div class="bonus-card-condition" [innerHTML]="bonus.Condition | iconize"
+        [appEnglish]="englishOnly(bonus, 'Condition')"></div>
     </li>
   }
 </ul>

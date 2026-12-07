@@ -3,7 +3,7 @@ import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog'
 import { provideLocationMocks } from '@angular/common/testing'
 import { Router, RouterModule, provideRouter } from '@angular/router'
-import { provideMockStore } from '@ngrx/store/testing'
+import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { EVERY_LINE, REST_DELAY, RulingFinderComponent, RulingFinderData, lineFor } from './ruling-finder.component'
 import { ApplinkDirective } from '../applink.directive'
 import { IconizePipe } from '../iconize.pipe'
@@ -13,7 +13,9 @@ import { BirdCard } from '../store/app.interfaces'
 import { initialState } from '../store/app.reducer'
 import { cardName, rulingFinder } from '../store/ruling-finder'
 import Fixture from '../store/ruling-finder.fixture.json'
+import { TranslatePipe } from '../translate.pipe'
 import { ViewAddressService } from '../view-address.service'
+import { WORDS } from '../words.directive'
 
 // The rules question page, rendered for real except for its Material parts: what it shows for a
 // question, and that everything it shows is a ruling's own text, cards and source.
@@ -24,7 +26,8 @@ describe('RulingFinderComponent', () => {
   const data: RulingFinderData = { question: '' }
   const ref = jasmine.createSpyObj('DialogRef', ['close'])
   const finder = rulingFinder(initialState.birdCards, initialState.bonusCards)
-  const iconize = new IconizePipe()
+  // The pipe asks the lookup for the symbols' names, so it is made where the lookup is provided.
+  let iconize: IconizePipe
 
   // In the dialog the pane limits the height and the results scroll; `height` stands in for the pane.
   const open = (question: string, height = ''): HTMLElement => {
@@ -45,7 +48,7 @@ describe('RulingFinderComponent', () => {
     delete data.place
     address = jasmine.createSpyObj('ViewAddressService', ['ask'])
     TestBed.configureTestingModule({
-      declarations: [RulingFinderComponent, IconizePipe, RulingSourcePipe, SafePipe, ApplinkDirective],
+      declarations: [RulingFinderComponent, IconizePipe, RulingSourcePipe, SafePipe, ApplinkDirective, ...WORDS],
       imports: [RouterModule],
       providers: [
         provideRouter([]),
@@ -54,9 +57,35 @@ describe('RulingFinderComponent', () => {
         { provide: DialogRef, useValue: ref },
         { provide: DIALOG_DATA, useValue: data },
         { provide: ViewAddressService, useValue: address },
+        // The lookup the page's words go through.
+        TranslatePipe,
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })
+    iconize = TestBed.runInInjectionContext(() => new IconizePipe())
+  })
+
+  it('says its own words in the language of the site, and of the rulings that they are English', () => {
+    const el = open('Can the Bronzed Cowbird hold any eggs?')
+    const mark = (selector: string) => [el.querySelector(selector).getAttribute('lang'), el.querySelector(selector).getAttribute('dir')]
+    // On the English site nothing says its language.
+    expect(el.querySelectorAll('[lang]').length).toBe(0)
+    const count = fixture.componentInstance.verdict().hits.length
+    expect(count).toBeGreaterThan(1)
+
+    const german = {
+      'The {count} closest rulings, best match first.': { Translated: 'Die {count} nächsten Regelklärungen, die beste zuerst.' },
+    }
+    TestBed.inject(MockStore).setState({ app: { ...initialState, language: 'de', translatedContent: german } })
+    fixture.detectChanges()
+
+    // A sentence the language has, with its number in it, and unmarked.
+    expect(words(el.querySelector('.finder-status strong'))).toBe(`Die ${count} nächsten Regelklärungen, die beste zuerst.`)
+    expect(mark('.finder-status strong')).toEqual([null, null])
+    // What it has not, and a ruling, which no language has: English, and said to be.
+    expect(words(el.querySelector('h2'))).toBe('Rules questions')
+    expect(mark('h2')).toEqual(['en', 'ltr'])
+    expect(mark('.finder-results .ruling-text')).toEqual(['en', 'ltr'])
   })
 
   it('shows what the page is for, and no result, until there is a question', () => {

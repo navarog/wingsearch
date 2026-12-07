@@ -6,7 +6,7 @@ import { Observable } from 'rxjs'
 import { map } from 'rxjs/operators'
 import { AppState } from '../../store/app.interfaces'
 import { hasPlate } from '../../store/asset-packs'
-import { TranslatePipe } from '../../translate.pipe'
+import { phrase } from '../../phrase'
 import { openPlateCredits } from '../../plates/plate-credits-dialog.component'
 
 export interface DialogData {
@@ -26,7 +26,7 @@ export interface PlateCoverage {
  * are counted when the dialog opens; a translation keeps both as they are, wherever its grammar
  * wants them.
  */
-export const PLATE_COVERAGE = '{plates} of the {birds} birds have a plate. The others keep their silhouette.'
+export const PLATE_COVERAGE = phrase('{plates} of the {birds} birds have a plate. The others keep their silhouette.')
 
 @Component({
   standalone: false,
@@ -43,7 +43,6 @@ export class AssetPackDialogComponent {
   data = inject<DialogData>(MAT_DIALOG_DATA)
   private dialog = inject(MatDialog)
   private store = inject<Store<{ app: AppState }>>(Store)
-  private translate = inject(TranslatePipe)
 
   // Counted from the cards and the pack's index rather than written into the sentence, so the
   // text cannot fall behind the pack. `birdCards` is birds and hummingbirds, in every language.
@@ -51,9 +50,8 @@ export class AssetPackDialogComponent {
     map(cards => ({ plates: cards.filter(card => hasPlate(card.id)).length, birds: cards.length })),
   )
 
-  coverage({ plates, birds }: PlateCoverage): string {
-    return this.translate.transform(PLATE_COVERAGE).replace('{plates}', String(plates)).replace('{birds}', String(birds))
-  }
+  /** The sentence the two numbers go into; the template fills its places. */
+  readonly coverageWords = PLATE_COVERAGE
 
   // On top of this dialog, as the credit under a card opens it on top of the card.
   openCredits(): void {

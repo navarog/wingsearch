@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, ElementRef, computed, input, output, signal, viewChild } from '@angular/core'
+import { WordsModule } from '../words.directive'
 import { DailyTileComponent } from './daily-tile.component'
 import { Tile } from './daily-tiles'
 
@@ -13,7 +14,7 @@ import { Tile } from './daily-tiles'
  */
 @Component({
   selector: 'app-daily-row',
-  imports: [DailyTileComponent],
+  imports: [DailyTileComponent, WordsModule],
   templateUrl: './daily-row.component.html',
   styleUrls: ['./daily-row.component.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -32,6 +33,11 @@ export class DailyRowComponent {
   readonly spoken = input.required<string>()
   /** A line under the name, for a guess that matches on every clue and is not the day's bird. */
   readonly note = input('')
+  /**
+   * Which of the label, the name, the note and the button's name are English shown in another
+   * language: each then says so. The button holds a picture and no word, so its name is all it says.
+   */
+  readonly english = input<{ label: boolean, name: boolean, note: boolean, opens?: boolean }>({ label: false, name: false, note: false })
   /** The row has just been guessed: its tiles turn over one after another. */
   readonly fresh = input(false)
   /**

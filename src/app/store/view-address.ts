@@ -1,5 +1,6 @@
 import { Expansion, PromoPack, SearchQuery } from './app.interfaces'
 import { fanArtFilter } from './fan-art-filter'
+import { DEFAULT_LANGUAGE, languageCode } from './languages'
 import { stillTyped } from './sentence-search'
 import BonusCards from '../../assets/data/bonus.json'
 
@@ -19,10 +20,6 @@ import BonusCards from '../../assets/data/bonus.json'
  * language", for each visitor; any other address says its sets itself (none named means all of them), so
  * it lists the same cards for whoever opens it.
  */
-
-/** The site's languages, as the language cookie and the i18n files name them. */
-export const LANGUAGES = ['de', 'dk', 'en', 'es', 'fr', 'jp', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
-const DEFAULT_LANGUAGE = 'en'
 
 /** What the address describes: the search form's query and the language the site is shown in. */
 export interface AddressView {
@@ -391,7 +388,9 @@ export const fromParams = (params: string | URLSearchParams, home: Home): Addres
     if (!fanArtFilter())
         query.fanArt = false
 
-    const language = LANGUAGES.find(code => code === (given.get(LANGUAGE) ?? '').trim().toLowerCase())
+    // By its code, or by a code the site once used for it: a link written when Danish was `dk` and
+    // Japanese `jp` still opens in that language.
+    const language = languageCode(given.get(LANGUAGE))
     if (!said && !language)
         return homeView(home)
     return { query, language: language ?? assumedLanguage(query, home) }

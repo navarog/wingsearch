@@ -2,35 +2,44 @@
   <div class="ruling-header">
     <!-- Iconized like the body: a heading is a rulings.tsv cell like any other, and some of them are
     written in icons -- `[wild] [wild] ➔ [wild]` is a heading, not a sentence. -->
-    <h2 [innerHTML]="(card.name || ('Official ruling' | translate)) | iconize"></h2>
+    @if (card.name) {
+      <h2 appEnglish [innerHTML]="card.name | iconize"></h2>
+    } @else {
+      <h2 appWords="Official ruling"></h2>
+    }
+    <!-- The two names are bound and not said with appLabel: this panel is also drawn where the
+         site's directives are not at hand. -->
     @if (card.source.startsWith('http')) {
       <a appAnalyticsEvent="Ruling source" [eventLabel]="card.id"
         [href]="card.source" target="_blank" rel="noopener noreferrer"
-        [attr.aria-label]="card.source | rulingSource">
+        [attr.aria-label]="words('Ruling source: {source}', { source: card.source | rulingSource })"
+        [appEnglish]="english('Ruling source: {source}')">
         <mat-icon svgIcon="externalLink"></mat-icon>
       </a>
     }
     @if (!card.source.startsWith('http')) {
-      <a [matTooltip]="card.source" role="img" [attr.aria-label]="card.source | rulingSource">
+      <a [matTooltip]="card.source" matTooltipClass="words-in-english" role="img"
+        [attr.aria-label]="words('Ruling source: {source}', { source: card.source | rulingSource })"
+        [appEnglish]="english('Ruling source: {source}')">
         <mat-icon svgIcon="externalLink"></mat-icon>
       </a>
     }
     <!-- The link in the note is the same source, so it is counted as the icon's link is. -->
     <app-ruling-note class="in-row" [ruling]="card" [counted]="true"></app-ruling-note>
   </div>
-  <div class="ruling-text" [innerHTML]="card.text | iconize | safe" appLinkWatcher></div>
+  <div class="ruling-text" appEnglish [innerHTML]="card.text | iconize | safe" appLinkWatcher></div>
   @if (card.cards.length) {
     <div class="ruling-cards">
-      <span class="label">{{'Applies to' | translate}}:</span>
+      <span class="label" appWords="Applies to" after=":"></span>
       @for (applies of shownCards; track applies.id) {
         <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(applies)"
-          routerLink="/card/{{applies.id}}" [innerHTML]="cardName(applies) | iconize"></a>
+          routerLink="/card/{{applies.id}}" [innerHTML]="cardName(applies) | iconize" [appEnglish]="nameInEnglish(applies)"></a>
       }
       @if (hiddenCount) {
         <button type="button" class="more" (click)="toggle($event)">+{{hiddenCount}}</button>
       }
       @if (expanded) {
-        <button type="button" class="more" (click)="toggle($event)">{{'Show less' | translate}}</button>
+        <button type="button" class="more" (click)="toggle($event)" appWords="Show less"></button>
       }
     </div>
   }

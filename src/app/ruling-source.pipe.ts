@@ -1,4 +1,5 @@
 import { Pipe, PipeTransform } from '@angular/core'
+import { phrase } from './phrase'
 
 // Where a ruling was published, by the sites rulings.tsv cites. Every Stonemaier subdomain is the
 // publisher's own site.
@@ -25,20 +26,23 @@ export function rulingSite(source: string): string {
 }
 
 /**
- * The accessible name of a ruling's source link, which shows only an icon: "Ruling source:
- * BoardGameGeek" for a link, the source itself ("Ruling source: Oceania Expansion rulebook") for
- * a source that is not a web page.
+ * What a screen reader says for a ruling's source link, which shows only an icon. A text of the
+ * translators' sheet; the templates say it as `appLabel="Ruling source: {source}"`.
  */
+export const RULING_SOURCE = phrase('Ruling source: {source}')
+
+/** The accessible name of a ruling's source link in English: "Ruling source: BoardGameGeek". */
 export function rulingSourceName(source: string): string {
-  return `Ruling source: ${rulingSite(source)}`
+  return RULING_SOURCE.replace('{source}', rulingSite(source))
 }
 
+/** The `{source}` of "Ruling source: {source}": a name, so it is the same in every language. */
 @Pipe({
   standalone: false,
   name: 'rulingSource'
 })
 export class RulingSourcePipe implements PipeTransform {
   transform(source: string): string {
-    return rulingSourceName(source)
+    return rulingSite(source)
   }
 }

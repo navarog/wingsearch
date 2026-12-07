@@ -6,13 +6,13 @@
     <div class="upper-row">
       <div class="green-square">
         <picture>
-          <img src="assets/icons/png/{{getGroupIcon()}}.webp" alt="{{getGroupIcon()}} hummingbirds"
+          <img src="assets/icons/png/{{getGroupIcon()}}.webp" appAlt="{group} hummingbirds" [fill]="{ group: words(getGroupIcon()) }"
             class="group" aria-hidden="true">
         </picture>
       </div>
       <div class="title-border">
         <div class="title">
-          <span [innerHTML]="displayName(card) | iconize"></span>
+          <span [innerHTML]="displayName(card) | iconize" [appEnglish]="englishOnly(card, 'Common name')"></span>
         </div>
         <div class="scientific">{{card['Scientific name']}}</div>
       </div>
@@ -20,13 +20,13 @@
     <div class="lower-column">
       <div class="attract-icon">
         <picture>
-          <img src="assets/icons/png/attract.webp" alt="attract hummingbirds"
+          <img src="assets/icons/png/attract.webp" appAlt="attract hummingbirds"
             class="attract" aria-hidden="true">
         </picture>
       </div>
       <div class="benefit-square">
         <picture>
-          <img src="assets/icons/png/{{getBenefitIcon()}}.webp" alt="{{this.card.Benefit}} benefit"
+          <img src="assets/icons/png/{{getBenefitIcon()}}.webp" appAlt="{benefit} benefit" [fill]="{ benefit: card.Benefit }"
             class="benefit" aria-hidden="true">
         </picture>
       </div>
@@ -34,7 +34,7 @@
     <!-- A historical plate may face the other way than the printed card, and this card shows no
          beak icon of its own, so one is added while a plate is the picture. -->
     @if (plateShown(assetPack)) {
-      <span class="beak printed" [innerHTML]="printedBeakIcons | iconize" [attr.title]="'Beak direction' | translate"></span>
+      <span class="beak printed" [innerHTML]="printedBeakIcons | iconize" [attr.title]="words('Beak direction')"></span>
     }
   </div>
 </div>

@@ -5,6 +5,7 @@ import { ConsentComponent } from './consent.component'
 import { AnalyticsService } from '../analytics.service'
 import { COUNT_WORDS, CountService } from '../count.service'
 import { TranslatePipe } from '../translate.pipe'
+import { WORDS } from '../words.directive'
 
 describe('ConsentComponent', () => {
   let fixture: ComponentFixture<ConsentComponent>
@@ -14,10 +15,11 @@ describe('ConsentComponent', () => {
   beforeEach(() => {
     analytics = jasmine.createSpyObj('AnalyticsService', ['accept', 'decline'])
     TestBed.configureTestingModule({
-      declarations: [ConsentComponent],
+      declarations: [ConsentComponent, ...WORDS],
       providers: [
         { provide: AnalyticsService, useValue: analytics },
-        { provide: TranslatePipe, useValue: { transform: (text: string) => text === 'Decline' ? 'Ablehnen' : text } },
+        provideMockStore({ initialState: { app: { language: 'de', translatedContent: { Decline: { Translated: 'Ablehnen' } } } } }),
+        TranslatePipe,
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })
@@ -40,6 +42,13 @@ describe('ConsentComponent', () => {
 
   it('shows its text through the translation lookup', () => {
     expect(buttons().map(b => b.textContent.trim())).toEqual(['Accept', 'Ablehnen'])
+  })
+
+  it('says of a text the language does not have that it is English, and of the others nothing', () => {
+    const [accept, decline] = buttons()
+
+    expect([accept.getAttribute('lang'), accept.getAttribute('dir')]).toEqual(['en', 'ltr'])
+    expect([decline.getAttribute('lang'), decline.getAttribute('dir')]).toEqual([null, null])
   })
 
   it('accepts', () => {
@@ -65,7 +74,7 @@ describe('ConsentComponent with the real translation lookup', () => {
   // stays in English: that is what the first build of it did.
   it('switches language when the language file arrives while it is showing', async () => {
     TestBed.configureTestingModule({
-      declarations: [ConsentComponent],
+      declarations: [ConsentComponent, ...WORDS],
       providers: [
         provideZonelessChangeDetection(),
         provideMockStore({ initialState: { app: { translatedContent: {} } } }),

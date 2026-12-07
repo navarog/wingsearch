@@ -10,6 +10,7 @@ import { PagePlateComponent } from './page-plate.component'
 import { PagePlates, Plate } from './page-plates.service'
 import { GROUND_TEXT, PLATE_PACK, PlateCredit, PlatePack, creditLine, groundDetail } from '../plates/plates.service'
 import { TranslatePipe } from '../translate.pipe'
+import { WORDS } from '../words.directive'
 import ExtraAssets from '../../assets/data/extra-assets.json'
 import { birdCards } from '../store/card-data'
 
@@ -74,7 +75,7 @@ describe('the plate of a card\'s page', () => {
   // The plate is shown to a visitor who has chosen the plates for the cards, so that is the choice here.
   const configure = (pack?: PlatePack, assetPack = 'plates') => {
     TestBed.configureTestingModule({
-      declarations: [PagePlateComponent],
+      declarations: [PagePlateComponent, ...WORDS],
       providers: [
         provideMockStore({ initialState: { app: { translatedContent: {}, assetPack } } }),
         provideHttpClient(),

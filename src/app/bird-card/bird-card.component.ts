@@ -1,8 +1,9 @@
 import { Component, OnInit, Input, inject } from '@angular/core'
 import { Observable } from 'rxjs'
 import { Store } from '@ngrx/store'
-import { BirdCard, AppState, ExpansionType, PackType } from '../store/app.interfaces'
-import { TranslatePipe } from '../translate.pipe'
+import { BirdCard, AppState, ExpansionType, PackType, englishOnly } from '../store/app.interfaces'
+import { POWER_TITLES } from '../store/card-words'
+import { TranslatePipe, phrase } from '../translate.pipe'
 import { cardArtUrl, showsPlate } from '../store/asset-packs'
 import { beakDirectionIcons } from '../store/fan-art'
 
@@ -31,6 +32,20 @@ export class BirdCardComponent implements OnInit {
   habitats: string[]
   eggs: any[]
   wingspan: string
+
+  /** What a habitat's symbol stands for at the top of the card, by the habitat's name in the card data. */
+  readonly habitatBirds = {
+    Forest: phrase('forest birds'),
+    Grassland: phrase('grassland birds'),
+    Wetland: phrase('wetland birds'),
+  }
+
+  readonly englishOnly = englishOnly
+
+  /** A text of the interface as a plain string, for a binding that takes one. */
+  words(text: string): string {
+    return this.translate.transform(text)
+  }
 
   ngOnInit(): void {
     this.habitats = ['Wetland', 'Grassland', 'Forest'].filter(h => this.card[h])
@@ -76,16 +91,10 @@ export class BirdCardComponent implements OnInit {
   }
 
   getPowerTitle() {
-    const textMap = {
-      brown: 'WHEN ACTIVATED',
-      white: 'WHEN PLAYED',
-      pink: 'ONCE BETWEEN TURNS',
-      teal: 'ROUND END',
-      yellow: 'GAME END'
-    }
-
-    const text = this.translate.transform(textMap[this.card.Color])
-    return `<span class="intro">${text}: </span>`
+    const title = POWER_TITLES[this.card.Color]
+    // Said in English where the language has no words for it, and marked so.
+    const mark = this.translate.inEnglish(title) ? ' lang="en" dir="ltr"' : ''
+    return `<span class="intro"${mark}>${this.translate.transform(title)}: </span>`
   }
 
   // The ceiling appFitText starts its search from, as a share of the card's height. Longer text
@@ -186,17 +195,18 @@ export class BirdCardComponent implements OnInit {
     return packNames.includes(this.card.Set)
   }
 
-  getPackTitle() {
+  /** The name of the card's promo pack, as the lookup knows it. */
+  packTitle() {
     const packTitleMap = {
-      promoAsia: 'Additional Asian Avians',
-      promoUK: 'British Birds',
-      promoCA: 'Birds of Canada / Oiseaux du Canada',
-      promoEurope: 'Birds of Continental Europe',
-      promoNZ: 'Birds of New Zealand / Ngā Manu o Aotearoa',
-      promoUS: 'Birds of U.S.A.'
+      promoAsia: phrase('Additional Asian Avians'),
+      promoUK: phrase('British Birds'),
+      promoCA: phrase('Birds of Canada / Oiseaux du Canada'),
+      promoEurope: phrase('Birds of Continental Europe'),
+      promoNZ: phrase('Birds of New Zealand / Ngā Manu o Aotearoa'),
+      promoUS: phrase('Birds of U.S.A.')
     }
 
-    return this.translate.transform(packTitleMap[this.card.Set])
+    return packTitleMap[this.card.Set]
   }
 
   getPackIcon() {

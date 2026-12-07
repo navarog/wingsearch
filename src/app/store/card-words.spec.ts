@@ -57,7 +57,7 @@ describe('card-words', () => {
     it('has the opening words of every power colour, the ones the card prints', () => {
         const colors: string[] = [...new Set(birds.map(card => card.Color).filter(Boolean))].sort()
         expect(colors).toEqual(Object.keys(POWER_TITLES).sort())
-        const translate = { transform: (text: string) => text }
+        const translate = { transform: (text: string) => text, inEnglish: () => false }
         for (const color of colors) {
             const onCard = BirdCardComponent.prototype.getPowerTitle.call({ card: { Color: color }, translate })
             expect(onCard).toBe(`<span class="intro">${POWER_TITLES[color]}: </span>`)

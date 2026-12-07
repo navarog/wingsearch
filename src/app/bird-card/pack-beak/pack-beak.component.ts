@@ -1,6 +1,7 @@
 import { Component, Input, inject } from '@angular/core'
 import { BirdCard } from '../../store/app.interfaces'
 import { beakDirectionIcons, fanArtBeakDiffers } from '../../store/fan-art'
+import { DEFAULT_LANGUAGE, directionOf } from '../../store/languages'
 import { TranslatePipe } from '../../translate.pipe'
 
 /**
@@ -30,6 +31,31 @@ export class PackBeakComponent {
   // address the page is drawn before the language file has arrived.
   words(text: string): string {
     return this.translate.transform(text)
+  }
+
+  // What an element says of its words where they are English inside another language: the language
+  // and the direction, as the site's `appEnglish` writes them, and nothing otherwise.
+  lang(text: string): string | null {
+    return this.translate.inEnglish(text) ? DEFAULT_LANGUAGE : null
+  }
+
+  dir(text: string): string | null {
+    return this.translate.inEnglish(text) ? directionOf(DEFAULT_LANGUAGE) : null
+  }
+
+  // The same for the word "Neither", which stands inside the line of `label` in the place of the
+  // symbols: it says its language only where that is not the line's, English inside a line of the
+  // site's language or the site's language inside an English line.
+  wordLang(symbols: string, label: string): string | null {
+    const word = this.translate.inEnglish('Neither')
+    if (symbols || word === this.translate.inEnglish(label))
+      return null
+    return word ? DEFAULT_LANGUAGE : this.translate.language()
+  }
+
+  wordDir(symbols: string, label: string): string | null {
+    const language = this.wordLang(symbols, label)
+    return language ? directionOf(language) : null
   }
 
   // Getters rather than fields: the page hands the next card through the input.
