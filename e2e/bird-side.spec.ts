@@ -822,12 +822,16 @@ async function tallWindow(page: Page) {
 
 // A test for every five birds, in the order of the part's index, so a bird that gets the part adds a
 // map to the last test or a test, and no test grows with the list. The measure is the time: it takes
-// some 10 s before its first picture and 1 to 6 s a picture after that, where a bird's page and the
-// picture of its map take a second. Each test hands the measure its own pictures, so the measure's
-// floors (so many pixels compared for each picture, on the sum) hold for the maps of each test together,
-// where they held for the maps of all the birds together: that asks more. A test whose maps are all of
-// small islands could fall under the floor where the whole list would not; of today's maps the five
-// with the fewest pixels pass together.
+// some 10 s before its first picture and 1 to 6 s a picture after that, most for a map of a whole
+// continent, where a bird's page and the picture of its map take a second. Fewer maps a test make
+// the tests little shorter and their sum longer: with four, the longest test took what the longest
+// of five took, and every test more is the measure's 10 s again.
+//
+// Each test hands the measure its own pictures, so the measure's floors (so many pixels compared
+// for each picture, on the sum) hold for the maps of each test together, where they held for the
+// maps of all the birds together: that asks more. A test whose maps are all of small islands could
+// fall under the floor where the whole list would not; of today's maps the five with the fewest
+// pixels pass together, and the fewer maps a test has the sooner that happens.
 //
 // A test loads its first bird from the card's address, and the page then goes on to each next bird
 // (e2e/open-page.ts). The pictures of all the maps were the same, byte for byte, taken either way
@@ -838,10 +842,10 @@ for (let first = 0; first < BIRDS.length; first += MAPS_A_TEST) {
   const which = birds.length > 1 ? `${birds[0].name} to ${birds.at(-1).name}` : birds[0].name
   const title = `the map on the site draws the coast and no other line, and leaves no seam between two areas (${which})`
   test(title, async ({ page, context, baseURL }) => {
-    // 30 s for the first page and for the measure to begin, and 15 s a map. On 7 Dec 2026 a test of five took
-    // 22 to 32 s at the desktop's size and 27 to 36 s at the phone's, on a busy machine; in the workflow the one
+    // 40 s for the first page and for the measure to begin, and 20 s a map. On 7 Dec 2026 a test of five took
+    // 22 to 39 s at the desktop's size and 27 to 42 s at the phone's, on a busy machine; in the workflow the one
     // test of all the maps took 0.8 to 1.3 times what it took on that machine.
-    test.setTimeout(30_000 + birds.length * 15_000)
+    test.setTimeout(40_000 + birds.length * 20_000)
     await visitor(context, baseURL)
     const { coast, areas } = landsOf()
     const width = await tallWindow(page)
