@@ -1196,7 +1196,7 @@ On a first visit, with the cookie question unanswered, that line and every other
 The room the page holds for a credit must be enough for every credit with that line, in English and for the tallest ones in each other language, in both widths of the plate's column.
 Which plates a language opens is found in English,
 so a language is no test of its own:
-a test is the English pass and then six languages at the most,
+a test is the English pass and then four languages at the most,
 so that a language more makes no test longer than that.
 A language is one load, and the page then goes on from card to card and to the other column as the tests of the longest credits do ([open-page.ts](open-page.ts)).
 And `ngsw.json` must name no larger picture in a list, the data group of the plates must have room for both files of every plate, and `index.html` and a card's page must name none.

@@ -802,14 +802,16 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 // in each of the plate's two columns.
 //
 // Which plates a language opens is found by the English pass, so a language cannot be a test of its
-// own: a test is the English pass and then some of the languages, six at the most, so that a language
-// more makes no test longer than that. A language is one load: its first card by the card's address,
+// own: a test is the English pass and then some of the languages, four at the most, so that a language
+// more makes no test longer than that. The English pass is the larger part of such a test, and every
+// test makes it, so fewer languages a test make the tests little shorter and their sum longer.
+// A language is one load: its first card by the card's address,
 // each next one inside the open page, the way Back and Forward go on to it, and the other column in
 // the same page with the window made the other size (open-page.ts says why those are the same looks
 // as a load for each).
 const COLUMNS = [[1200, 800, 270], [1424, 900, 320]]
 const OTHER_LANGUAGES = ['de', 'da', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
-const LANGUAGES_A_TEST = 6
+const LANGUAGES_A_TEST = 4
 test.describe('a window with two device pixels to a CSS pixel', () => {
   test.use({ deviceScaleFactor: 2 })
 
@@ -821,9 +823,9 @@ test.describe('a window with two device pixels to a CSS pixel', () => {
     }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
       // 5 s for each language's one load and a second a look, which is a card in a column. On 7 Dec 2026 a test
-      // took 23 to 26 s on a busy machine, 13 s of them the English pass. The two tests these came from loaded a
-      // page for every look and took 85 s each on that machine and 156 to 168 s in the workflow, 1.8 to 2 times
-      // as long.
+      // took 18 to 21 s on a busy machine, about 13 s of them the English pass (with six languages a test, 23 to
+      // 26 s). The two tests these came from loaded a page for every look and took 85 s each on that machine and
+      // 156 to 168 s in the workflow, 1.8 to 2 times as long.
       test.setTimeout((1 + languages.length) * 5_000 + (ENLARGED.length + languages.length * 3) * COLUMNS.length * 1_000)
       const found: string[] = []
       /** The page of a card in a language: the first of the language by a load, each next one inside the open page. */
