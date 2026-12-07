@@ -434,7 +434,10 @@ the links are read and not followed.
 With a views address handed to the page ([count-stand-in.ts](count-stand-in.ts)),
 each way out of the second of two cards must count one view of a card,
 for the card before it,
-and leaving that card for the list must count nothing.
+and leaving that card for the list must count nothing;
+a card over the puzzle,
+opened and left by each way out,
+must count nothing either.
 And one wish must be one step, from the second of two cards, where a step too many ends at the list behind the first.
 The second press of a double press of the cross is made once the first has led to the first card,
 and as a browser counts it (its click says 2):

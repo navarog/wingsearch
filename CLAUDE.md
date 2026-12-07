@@ -719,7 +719,7 @@ every link of a page that leaves the site opening a tab of its own;
 with a views address,
 one view of a card counted for a step back to the card before,
 by each way out,
-and none for the list;
+and none for the list or for a card over the puzzle;
 and one step for the second press of a double press of the cross and for Escape,
 Enter or Space that is held,
 for Enter held with Shift,
