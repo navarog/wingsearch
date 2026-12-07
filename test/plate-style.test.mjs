@@ -424,6 +424,19 @@ test('what the list of all credits says about the edited plates is true of them'
         }
     }
 
+    // The sentence speaks of the outline only where a background was taken away. The guide says the
+    // rest: a plate whose edge only fades uses the bird's mask as well, to keep the fade off the bird.
+    // It says so of no number of plates, because the number moves with every plate that is edited,
+    // and it is true of each such plate: its record pins the bird's mask.
+    const guide = read('CLAUDE.md')
+    assert.match(guide, /A plate whose perch or ground only fades uses the bird's mask as well, to keep the fade off the bird/)
+    assert.doesNotMatch(guide, /\b(?:two|\d+) plates whose perch only fades\b/, 'CLAUDE.md counts the plates whose edge only fades')
+    for (const id of edited) {
+        const edit = now.records[id].edit
+        if (edit.ops.some(op => op.op === 'fade') && !edit.ops.some(op => op.op === 'remove-background'))
+            assert.ok(edit.masks?.bird, `${id}: an edge fades and the edit names no mask of the bird`)
+    }
+
     // "Nothing was drawn, filled, repainted, recoloured or mirrored." An edit is made of the tool's
     // operations and of nothing else, and the pack takes all of them but the one that changes a
     // colour. With the scans at hand the tool's own check holds each picture to its scan's pixels

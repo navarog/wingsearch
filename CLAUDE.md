@@ -4709,7 +4709,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     "Where a background was taken away, a program marked the bird's outline and plain code removed the rest.
     Nothing was drawn, filled, repainted, recoloured or mirrored."
     `test/plate-style.test.mjs` holds the records to each of its sentences.
-    The two plates whose perch only fades use the bird's mask as well, to keep the fade off the bird; the paragraph does not say that, and the folder's README does.
+    A plate whose perch or ground only fades uses the bird's mask as well, to keep the fade off the bird; the paragraph does not say that, and the folder's README does.
   - **Someone who did not make the masks looks.**
     An edited picture comes into the pack only after a fresh look at the scan,
     the picture before and after,
