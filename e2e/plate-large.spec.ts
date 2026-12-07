@@ -4,6 +4,7 @@ import { Browser, BrowserContext, Page } from '@playwright/test'
 import { QUESTION } from './count-lines'
 import { ZONE, answerOf, at, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
 import { test, expect, openFilters, searchBox, tiles } from './fixtures'
+import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
 import { linksOf, picturesOf } from './pdf-pictures.mjs'
 import { PlateBox, STEPS, frameHeight, placing, placingBox } from '../src/app/page-plate/plate-frame'
@@ -807,52 +808,98 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 // Where the plate has a column of its own the page holds the room of the longest credit, so that
 // nothing under the column moves when the credit arrives. A credit with the line about an upscaled
 // picture is one line longer on the screens that show it, and has to fit that room too: every
-// upscaled plate in English, and in every other language the three whose English credit is tallest.
-for (const [width, height, column] of [[1200, 800, 270], [1424, 900, 320]]) {
-  test.describe(`a window ${width}px wide with two device pixels to a CSS pixel`, () => {
-    test.use({ deviceScaleFactor: 2 })
+// upscaled plate in English, and in every other language the three whose English credit is tallest,
+// in each of the plate's two columns.
+//
+// Which plates a language opens is found by the English pass, so a language cannot be a test of its
+// own: a test is the English pass and then some of the languages, four at the most, so that a language
+// more makes no test longer than that. The English pass is the larger part of such a test, and every
+// test makes it, so fewer languages a test make the tests little shorter and their sum longer.
+// A language is one load: its first card by the card's address,
+// each next one inside the open page, the way Back and Forward go on to it, and the other column in
+// the same page with the window made the other size (open-page.ts says why those are the same looks
+// as a load for each).
+const COLUMNS = [[1200, 800, 270], [1424, 900, 320]]
+const OTHER_LANGUAGES = ['de', 'da', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
+const LANGUAGES_A_TEST = 4
+test.describe('a window with two device pixels to a CSS pixel', () => {
+  test.use({ deviceScaleFactor: 2 })
 
-    test(`the room held for a credit is enough for the credits that say "Upscaled for Wingsearch", in a column ${column}px wide`, async ({
+  for (let first = 0; first < OTHER_LANGUAGES.length; first += LANGUAGES_A_TEST) {
+    const languages = OTHER_LANGUAGES.slice(first, first + LANGUAGES_A_TEST)
+    const enough = 'the room held for a credit is enough for the credits that say "Upscaled for Wingsearch"'
+    test(`${enough}, in a column 270px and 320px wide (English, then ${languages.join(', ')})`, async ({
       page, context, baseURL, isMobile,
     }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
-      test.setTimeout(600_000)
-      await page.setViewportSize({ width, height })
+      // 5 s for each language's one load and a second a look, which is a card in a column. On 7 Dec 2026 a test
+      // took 18 to 22 s on a busy machine, about 13 s of them the English pass (with six languages a test, 23 to
+      // 26 s). The two tests these came from loaded a page for every look and took 85 s each on that machine and
+      // 156 to 168 s in the workflow, 1.8 to 2 times as long.
+      test.setTimeout((1 + languages.length) * 5_000 + (ENLARGED.length + languages.length * 3) * COLUMNS.length * 1_000)
       const found: string[] = []
-      const room = async (id: number) => {
-        await openCard(page, id)
+      /** The page of a card in a language: the first of the language by a load, each next one inside the open page. */
+      let open = 0
+      const show = async (id: number, language: string) => {
+        if (!open) {
+          await page.goto(`card/${id}`)
+          // The language's file arrives after the page is drawn, and the page says the language once its words are in.
+          await expect(page.locator('html')).toHaveAttribute('lang', language)
+          await shows(page, id, { plate: true })
+        } else if (open !== id) await goOnTo(page, id, { plate: true })
+        open = id
         await expect(said(page)).toBeVisible()
-        return credit(page).evaluate(caption => ({
+      }
+      /** The credit of the open card in the window as it is, held to its room. */
+      let window = 0
+      const look = async (id: number, language: string) => {
+        const column = COLUMNS[window][2]
+        const at = await credit(page).evaluate(caption => ({
           held: parseFloat(getComputedStyle(caption).minHeight),
           taken: caption.getBoundingClientRect().height,
           lines: Math.max(...[...caption.children].map(line => line.getBoundingClientRect().bottom)) - caption.getBoundingClientRect().top,
           column: caption.getBoundingClientRect().width,
         }))
-      }
-      const tall: [number, number][] = []
-      await withPlates(context, baseURL)
-      for (const id of ENLARGED) {
-        const at = await room(id)
-        expect(at.column, 'the width of the plate\'s column').toBe(column)
-        expect(at.held, `the room held for the credit of card ${id}`).toBeGreaterThan(100)
-        tall.push([id, at.lines])
+        expect(at.column, `the width of the plate's column on the page of card ${id}`).toBe(column)
+        expect(at.held, `the room held for the credit of card ${id} in a column ${column}px wide`).toBeGreaterThan(100)
         if (at.taken > at.held + 0.5 || at.lines > at.held + 0.5)
-          found.push(`card ${id} in en: a credit ${Math.round(at.lines)}px tall in ${at.held}px`)
+          found.push(`card ${id} in ${language}, in a column ${column}px wide: a credit ${Math.round(at.lines)}px tall in ${at.held}px`)
+        return at.lines
       }
-      const tallest = tall.sort((a, b) => b[1] - a[1]).slice(0, 3).map(([id]) => id)
-      for (const language of ['de', 'dk', 'es', 'fr', 'jp', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']) {
+      const otherWindow = async () => {
+        window = 1 - window
+        await resizeTo(page, COLUMNS[window][0], COLUMNS[window][1])
+      }
+
+      // English: every upscaled plate in both columns. A card is first seen in the window the card before it was left in.
+      await page.setViewportSize({ width: COLUMNS[window][0], height: COLUMNS[window][1] })
+      await withPlates(context, baseURL)
+      const tall: [number, number][][] = COLUMNS.map(() => [])
+      for (const id of ENLARGED) {
+        await show(id, 'en')
+        tall[window].push([id, await look(id, 'en')])
+        await otherWindow()
+        tall[window].push([id, await look(id, 'en')])
+      }
+      const tallest = tall.map(column => column.sort((a, b) => b[1] - a[1]).slice(0, 3).map(([id]) => id))
+
+      // Every other language: in each column the three plates whose English credit is tallest there.
+      for (const language of languages) {
         await context.clearCookies()
         await withPlates(context, baseURL, language)
-        for (const id of tallest) {
-          const at = await room(id)
-          if (at.taken > at.held + 0.5 || at.lines > at.held + 0.5)
-            found.push(`card ${id} in ${language}: a credit ${Math.round(at.lines)}px tall in ${at.held}px`)
+        open = 0
+        for (const [nth] of COLUMNS.entries()) {
+          if (nth) await otherWindow()
+          for (const id of tallest[window]) {
+            await show(id, language)
+            await look(id, language)
+          }
         }
       }
       expect(found).toEqual([])
     })
-  })
-}
+  }
+})
 
 // The larger pictures are for the pages that show them. The service worker fetches none of them by
 // itself and has none in its table of hashes (they are kept as they are seen, with the plates), and

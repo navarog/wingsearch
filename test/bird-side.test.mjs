@@ -364,10 +364,10 @@ test('the service worker lists no file of the bird pages and fetches none ahead 
   ])
 })
 
-// The browser tests of the part go over every bird in tests of ten birds each. A hook for all the tests of a
-// file (`beforeAll`, `afterAll` at the file's top) makes the runner hand that file's tests to its workers and
-// to the workflow's shards in a few large pieces and not one by one, and those tests would then run one after
-// the other in one worker of one shard. So the file has no such hook; one inside a `describe` is another matter.
+// The browser tests of the part go over every bird in a test a bird. A hook for all the tests of a file
+// (`beforeAll`, `afterAll` at the file's top) makes the runner hand that file's tests to its workers and to the
+// workflow's shards in a few large pieces and not one by one, and those tests would then run one after the
+// other in a few workers of a few shards. So the file has no such hook; one inside a `describe` is another matter.
 // A browser test that needs the page a bird was handed over as asks the check for it (--pages). A page holds the
 // lands of its map, so the pages of every bird together are as many megabytes as there are birds: a test is handed
 // the pages it names, and the browser tests name them.
@@ -397,6 +397,6 @@ test('the check writes the passed pages that are asked for, each by its SHA-256,
 
 test('the browser tests of the part have no hook for all the tests of their file', () => {
   const spec = read('e2e/bird-side.spec.ts')
-  assert.match(spec, /^const GROUPS = /m, 'the tests of ten birds each')
+  assert.match(spec, /^for \(const \[index, \{ slug, id, name \}\] of BIRDS\.entries\(\)\) \{\n {2}test\(/m, 'a test a bird')
   assert.deepEqual(spec.match(/^test\.(beforeAll|afterAll)\(/mg) ?? [], [])
 })
