@@ -187,6 +187,13 @@ test('a memory is written the one way the format has', () => {
   }
 })
 
+test('a memory that a merge left its marks in says so', () => {
+  const rows = read('i18n/tm/de.jsonl').split('\n')
+  const marked = [...rows.slice(0, 3), '<<<<<<< HEAD', rows[3], '=======', rows[4], '>>>>>>> theirs', ...rows.slice(5)].join('\n')
+  assert.throws(() => Memory.parse(marked, 'i18n/tm/de.jsonl'), /^Error: i18n\/tm\/de\.jsonl, line 4: a merge left its marks in the memory\. Take one side's file whole, then run `npm run i18n`\.$/)
+  assert.doesNotThrow(() => Memory.parse(rows.join('\n'), 'i18n/tm/de.jsonl'))
+})
+
 test('the lines of a memory are in the order of their code points, as the format sorts them', () => {
   // U+FF5E sorts before U+1F426 by code points and after it by UTF-16 units.
   assert.ok(byCodePoints('～', '🐦') < 0 && '～' > '🐦')

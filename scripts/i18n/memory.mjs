@@ -74,6 +74,9 @@ export class Memory {
   /** The memory a file's text holds. `name` is said in an error. */
   static parse(text, name = 'the memory') {
     const rows = text.split('\n').filter(row => row.trim()).map((row, at) => {
+      // A merge that could not put two sides together leaves its marks in the file.
+      if (/^(<{7}|={7}|>{7})/.test(row))
+        throw new Error(`${name}, line ${at + 1}: a merge left its marks in the memory. Take one side's file whole, then run \`npm run i18n\`.`)
       try {
         return JSON.parse(row)
       } catch (error) {
