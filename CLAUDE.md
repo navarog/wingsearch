@@ -1135,9 +1135,19 @@ of which two take over 6 minutes each,
 those of `e2e/plate-large.spec.ts` before them,
 and those of `e2e/bird-side.spec.ts`.
 By the times of the runs of 7 Dec 2026 the slowest of nineteen shards takes about 10 minutes of tests and most of the others under 5, and no number up to forty brings the slowest under 8.
+Those runs had the part about the bird on twenty birds.
+With 110 its tests took about twice as long on one machine,
+and no run of the workflow has timed them:
+the first shard,
+which holds its desktop tests whole,
+is then expected to be the slowest,
+at 12 to 16 minutes of tests,
+and the tenth,
+with most of the phone's,
+to come next.
 The shard that holds those tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
 On master the `deploy` job runs as soon as the build job and every shard have passed,
-so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take about 11 minutes, then the deploy):
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 13 to 17 minutes, then the deploy):
 nothing in the workflow waits for an approval.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).

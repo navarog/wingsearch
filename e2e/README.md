@@ -2021,6 +2021,17 @@ With each test's time from those runs laid on the cuts of other numbers of shard
 the slowest of nineteen takes about 10 minutes,
 the next three or four 5 to 10 and the rest under 5,
 and no number up to forty brings the slowest under 8.
+Those runs had the part about the bird on twenty birds.
+With 110 the tests of `bird-side.spec.ts` took about twice as long on one machine,
+and no run of the workflow has timed them:
+the first shard,
+which holds the desktop's whole,
+is then expected to be the slowest,
+at 12 to 16 minutes,
+and the tenth,
+with most of the phone's,
+to come next,
+at 9 to 14.
 The shards that take over 5 minutes hold the slow tests of three files:
 the desktop tests of `plates.spec.ts` (two of them open the longest credits in every language, over 6 minutes each, and run side by side),
 those of `plate-large.spec.ts` just before them in the list,

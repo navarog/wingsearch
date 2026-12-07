@@ -17,7 +17,9 @@ concurrency:
 # Each limit is several times the job's longest healthy run, so only a stuck run reaches it:
 #
 #   build          about 3m 50s on 4 Dec 2026 (14m 30s, less the browser tests' 10m 41s)
-#   browser-tests  about 11m expected for the slowest shard (see the job)
+#   browser-tests  about 11m expected for the slowest shard by the logs of 7 Dec 2026, and 13
+#                  to 17m since the part about the bird is on 110 birds, which no run of the
+#                  workflow has timed (see the job)
 #   visual-diff    4m 7s on 3 Dec 2026
 #   deploy         54s on 3 Dec 2026
 #
@@ -157,12 +159,23 @@ jobs:
   # and that of eighteen 13 to 14, and no number up to forty brings it under 8. Add to each
   # a shard's set-up: about a minute in those twelve jobs.
   #
+  # Those logs had the part "The bird" on twenty birds. It was then put on 110, and the tests
+  # of e2e/bird-side.spec.ts go over every bird that has it. No run of the workflow has timed
+  # them with the 110. On one machine they took about twice what the twenty took there: 18
+  # and a half minutes of tests on the desktop and 23 on the phone, where the twenty took 7
+  # and a half and 11. The desktop's stand whole in the first of the nineteen shards, which
+  # is then the slowest: 11 minutes there on a shard's two workers, and 12 to 16 here by how
+  # much longer the logs above are than that machine's times. The phone's are cut over the
+  # tenth shard and the eleventh, and the tenth comes next, at 9 to 14. A hundred birds more
+  # add 5 to 9 minutes to the first shard, and as much to the tenth and eleventh together.
+  #
   # Two things move these numbers. GitHub's machines differ: the same tests took between
   # two thirds and four thirds of the time from one of those two runs to the other. And a
   # test added anywhere before the slow ones moves the cuts: with the tests of 7 Dec the
   # slowest of nineteen can come to 15 minutes. The limit is for a stuck run, not for a
-  # slow machine or a suite that has grown: it is three and a half times the 11 minutes
-  # expected for the slowest job. A shard that is slow by the three files named above gets
+  # slow machine or a suite that has grown: it was set at three and a half times the 11
+  # minutes then expected for the slowest job, and is more than twice the 17 expected with
+  # the 110 birds. A shard that is slow by the three files named above gets
   # shorter only when their tests do. When a shard that holds none of them takes over 8
   # minutes, add shards.
   browser-tests:
