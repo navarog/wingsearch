@@ -13,8 +13,9 @@ import { test, expect, searchBox, tiles, birdTile } from './fixtures'
 // command it is) makes its language file and its rulings file from them, and the tests answer the
 // requests for the German files with the two. It stands in no file of the repository and in no build.
 //
-// The last test is about the build as it is: a language asks for a rulings file exactly when its
-// language file says that it has one, which today is no language.
+// The last tests are about the build as it is: a language asks for a rulings file exactly when its
+// language file says that it has one, which today is no language. They are a test a language, so
+// that a language more is a test more and no test gets longer (README, "How long a test may take").
 
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 // The cards and the rulings of the build under test.
@@ -298,13 +299,16 @@ test('a rulings file with a tag that is opened and not closed: its ruling is sho
   expect(await page.evaluate(() => 'ranFromARuling' in window)).toBe(false)
 })
 
-test('the build: a language asks for a rulings file exactly when its language file says it has one', async ({
-  page, context, baseURL, guard,
-}) => {
-  const languages = readdirSync(join(SITE, 'assets', 'data', 'i18n')).filter(file => file.endsWith('.json'))
-    .map(file => file.slice(0, -'.json'.length))
-  expect(languages.length).toBeGreaterThan(5)
-  const has = (code: string) => !!json(`i18n/${code}.json`).parameters?.[HAS_RULINGS]?.Value
+// ---- the build as it is ----
+
+/** The languages of the build under test, read when the tests are listed, so that the tests follow them. */
+const LANGUAGES = readdirSync(join(SITE, 'assets', 'data', 'i18n')).filter(file => file.endsWith('.json'))
+  .map(file => file.slice(0, -'.json'.length))
+/** Whether a language's file says that the language has a rulings file. */
+const has = (code: string) => !!json(`i18n/${code}.json`).parameters?.[HAS_RULINGS]?.Value
+
+test('the build has a rulings file for exactly the languages whose language file says that they have one', () => {
+  expect(LANGUAGES.length).toBeGreaterThan(5)
   const files = (() => {
     try {
       return readdirSync(join(SITE, 'assets', 'data', 'rulings')).map(file => file.slice(0, -'.json'.length)).sort()
@@ -312,22 +316,26 @@ test('the build: a language asks for a rulings file exactly when its language fi
       return []
     }
   })()
-  expect(files, 'the build has a rulings file for exactly the languages that say so').toEqual(languages.filter(has).sort())
-
-  // German and English in each of the four places, every other language on a bird's page.
-  const walks = [...['en', 'de'].flatMap(code => Object.keys(PLACES).map(place => [code, place])),
-    ...languages.filter(code => code !== 'de').map(code => [code, 'a bird\'s page'])]
-  // One page a walk, and a walk more with every language: about a second each here, which left the
-  // usual half minute too little room on a busy machine.
-  test.setTimeout(30_000 + walks.length * 5_000)
-  for (const [code, place] of walks) {
-    await reads(context, baseURL, code)
-    const before = guard.requests.length
-    const { texts } = await PLACES[place](page, code)
-    await expect(page.locator('html')).toHaveAttribute('lang', code)
-    expect(await texts.count(), `${code}, ${place}: rulings are shown`).toBeGreaterThan(0)
-    const asked = guard.requests.slice(before).filter(url => RULINGS_FILE.test(url)).map(url => new URL(url).pathname)
-    expect(asked, `${code}, ${place}: the rulings files asked for`)
-      .toEqual(code !== 'en' && has(code) ? [`/wingsearch/assets/data/rulings/${code}.json`] : [])
-  }
+  expect(files).toEqual(LANGUAGES.filter(has).sort())
 })
+
+// English and German in each of the four places, every other language on a bird's page: four pages
+// or one a test. (One test walked all of them until there was a rule about a test's time: eighteen
+// pages, 18 to 22 s on a busy machine on 7 Dec 2026, and a page more with every language.)
+for (const code of ['en', ...LANGUAGES]) {
+  const places = ['en', 'de'].includes(code) ? Object.keys(PLACES) : ['a bird\'s page']
+  test(`the build, ${code}: the site asks for a rulings file exactly when the language's file says that it has one`, async ({
+    page, context, baseURL, guard,
+  }) => {
+    for (const place of places) {
+      await reads(context, baseURL, code)
+      const before = guard.requests.length
+      const { texts } = await PLACES[place](page, code)
+      await expect(page.locator('html')).toHaveAttribute('lang', code)
+      expect(await texts.count(), `${place}: rulings are shown`).toBeGreaterThan(0)
+      const asked = guard.requests.slice(before).filter(url => RULINGS_FILE.test(url)).map(url => new URL(url).pathname)
+      expect(asked, `${place}: the rulings files asked for`)
+        .toEqual(code !== 'en' && has(code) ? [`/wingsearch/assets/data/rulings/${code}.json`] : [])
+    }
+  })
+}

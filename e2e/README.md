@@ -1742,8 +1742,10 @@ so the test requires that ruling in English and marked,
 no picture in a ruling but a symbol's,
 nothing of the tag in the page,
 no request in its name and nothing run.
-The last is about the build as it is: a language asks for a rulings file exactly when its language file says that it has one.
-It reads that from the build's language files, opens German and English in the four places and every other language on a bird's page, and lists the rulings files asked for, which today are none.
+The last tests are about the build as it is: a language asks for a rulings file exactly when its language file says that it has one.
+One reads the build's files alone: the rulings files it has are those of the languages whose language file says so, which today are none.
+The others are a test a language, read from the build's language files when the tests are listed, so that a language more is a test more and no test gets longer.
+Each opens its language (English and German in the four places, every other language on a bird's page) and lists the rulings files asked for, which today are none.
 
 [english-in-parts.spec.ts](english-in-parts.spec.ts) is the same question for the parts of the site that say their texts through their component: one view of each, in German.
 Each test answers the request for the German file itself, with the build's file and a few rows set: a text for a row the view is to show in German, nothing for a row the language is to lack.
