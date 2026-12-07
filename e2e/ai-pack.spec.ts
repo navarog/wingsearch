@@ -150,9 +150,11 @@ test.describe('the public site', () => {
         await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
         await page.waitForLoadState('networkidle')
 
-        // Both guesses and the reveal: the silhouette, also of the bird the pack had a picture for.
-        const drawn = await page.locator('app-daily-row img.thumb, app-daily-reveal .plate img')
+        // Both guesses and the reveal's card: the silhouette, also of the bird the pack had a picture for.
+        const drawn = await page.locator('app-daily-row img.thumb')
           .evaluateAll((pictures: HTMLImageElement[]) => pictures.map(picture => picture.getAttribute('src')))
+        drawn.push(await reveal(page).locator('.card app-bird-card .content-wrapper').evaluate(wrapper =>
+          new URL(getComputedStyle(wrapper).backgroundImage.replace(/^url\("(.*)"\)$/, '$1')).pathname.replace(/^\/wingsearch\//, '')))
         expect(drawn).toHaveLength(3)
         expect(drawn.filter(picture => !/^assets\/cards\/birds\/\d+\.webp$/.test(picture))).toEqual([])
         expect(await rows(page).last().locator('img.thumb').getAttribute('src')).toBe(`assets/cards/birds/${birdNamed(inThePack).id}.webp`)

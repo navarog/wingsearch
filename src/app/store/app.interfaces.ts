@@ -1,4 +1,5 @@
 import { Suggestion } from './name-suggest'
+import { LabelPart, Reading } from './sentence-search'
 
 export interface AppState {
     birdCards: BirdCard[]
@@ -7,11 +8,14 @@ export interface AppState {
         birdCards: any
         bonusCards: any
         names: { suggest: (query: string, limit: number) => Suggestion[] }
+        sentences: { read: (text: string, asText?: string[]) => Reading, isNameWord: (word: string) => boolean }
     }
     query: SearchQuery
     // The query the displayed cards were guessed for, when it matched nothing and they are the closest
     // names instead (see name-suggest.ts); null when they are what the query found.
     suggestionsFor: string | null
+    // What the search read out of the query when it was read as a sentence; null when it was not.
+    understood: Understood | null
     // No `rulingCards` beside these: the rulings corpus is derived from them and memoized in rulings.ts
     // rather than stored, so that a view which is off by default costs nothing until it is switched on.
     displayedCards: (BirdCard | BonusCard | RulingCard)[]
@@ -28,6 +32,21 @@ export interface AppState {
     // The site's own language code ('en', 'de', 'da', ...), for anything that has to pick a file or
     // a URL by language rather than read a translated string -- the species links in the card dialog.
     language: string
+}
+
+/**
+ * How a query that found nothing was read as a sentence (see sentence-search.ts), for the chips under
+ * the search box. Nothing here is a filter: the filters are derived from the query on every search.
+ */
+export interface Understood {
+    // One per phrase that became a filter. `words` is what a removed chip adds to `SearchQuery.asText`.
+    chips: { words: string, label: LabelPart[] }[]
+    // The leftover words as they were searched for; empty when the filters were all of it.
+    text: string
+    // The words are alternatives -- kinds of bird, `heron egret` -- rather than all wanted on one card.
+    either: boolean
+    // Leftover words that no card has, so the result does not depend on them.
+    unused: string
 }
 
 export interface BirdCard {
@@ -180,6 +199,14 @@ export interface Ruling {
     id: string
     text: string
     source: string
+    // True where the repository's records show that the text was drafted with a language model
+    // (scripts/rulings/drafted.py has the grounds). The note beside the ruling says so. Absent or
+    // false says nothing either way: no record shows who worded that text.
+    modelDrafted?: boolean
+    // True where the records show that the ruling stood before the rulings pipeline and that a
+    // language model changed its words since. The note says "edited" then and not "drafted". No
+    // ruling has both.
+    modelEdited?: boolean
 }
 
 /**
@@ -353,6 +380,9 @@ export interface SearchQuery {
     // Narrows the birds to the ones the Fan Art Pack has a card for. Optional because a query from before
     // it existed means "off", which is also how the reducer reads it.
     fanArt?: boolean
+    // Phrases of `main` the player does not want read as filters: removing a chip under the search box
+    // adds its words here, and they are searched as plain text from then on. See sentence-search.ts.
+    asText?: string[]
 }
 
 export interface DisplayedStats {

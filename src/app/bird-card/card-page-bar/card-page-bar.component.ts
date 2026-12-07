@@ -49,4 +49,11 @@ export class CardPageBarComponent {
    */
   @Input()
   fromQuestion = false
+
+  /**
+   * For a card that was opened from a place with a name of its own, the daily puzzle: what the way
+   * back reads, in the language in use. It then leads back there, as Close does.
+   */
+  @Input()
+  wayBack?: () => string
 }

@@ -1,13 +1,16 @@
 <!-- The page of a bird or a hummingbird card. The whole of it scrolls: the bar stays at the top, and around
      the sheet the site's background shows, where a click goes back to the list. -->
 @let plate = plate$ | async;
+<!-- `arriving`: what the sheet holds, and the bar's way back, are laid out at once and shown when the
+     card's symbols and the page's fonts are here, so that the page is seen once, as it will stay
+     (`holdUntilWhole()` in the component). -->
 <div #content matDialogContent class="detail-container card-page" [class.phone]="phone" [class.with-plate]="!!plate"
-  (mousedown)="onPress($event)" (mouseup)="onRelease($event)" (click)="onClick($event)">
+  [class.arriving]="arriving()" (mousedown)="onPress($event)" (mouseup)="onRelease($event)" (click)="onClick($event)">
   <!-- The name is in the bar only while the page's own heading is out of view. -->
   <app-card-page-bar class="page-bar" [name]="data.card['Common name']" [named]="nameInBar()"
-    [english]="englishOnly(data.card, 'Common name')" [fromQuestion]="!!data.fromQuestion"></app-card-page-bar>
+    [english]="englishOnly(data.card, 'Common name')" [fromQuestion]="!!data.fromQuestion" [wayBack]="data.wayBack"></app-card-page-bar>
 
-  <article class="sheet" [class.hummingbird]="hummingbird">
+  <article class="sheet" [class.hummingbird]="hummingbird" [attr.aria-busy]="arriving() ? 'true' : null">
     <!-- The card as the app draws it. What stands under the picture is a line each, inside the card's
          wrapper: the links to the species, and room for more lines above them. The links' place is
          held until they are known, and for a card that was drawn before they were. -->
@@ -27,8 +30,12 @@
     </div>
 
     <!-- The name, which is also the dialog's name (DisplayComponent opens it with aria-labelledby on
-         this id), and the card's numbers. On a phone the card above carries the name, so the heading
-         is for screen readers only there, and the numbers are folded under one line. -->
+         this id). On a phone the card above carries the name, so the heading is for screen readers
+         only there. Under it, what the card says: its numbers and, last, its power in words. The
+         card itself shows all of that, so it is under one line, closed when the page opens, at
+         every width, and the page says nothing of the card twice. Under that line, in sight, the
+         one thing the drawn card does not show: the beak of the bird's Fan Art Pack card, where it
+         faces another way. -->
     <div class="head">
       <h1 id="bird-dialog-title" class="name" [class.visually-hidden]="phone"
         [appEnglish]="englishOnly(data.card, 'Common name')">{{data.card['Common name']}}</h1>
@@ -37,37 +44,20 @@
       }
       <div class="scientific">{{data.card['Scientific name']}}</div>
       @if (!hummingbird) {
-        @if (phone) {
-          <details class="fold">
-            <summary appWords="The card in words"></summary>
-            <app-card-tiles [card]="data.card"></app-card-tiles>
-          </details>
-        } @else {
+        <details class="fold">
+          <summary appWords="The card in words"></summary>
           <app-card-tiles [card]="data.card"></app-card-tiles>
-        }
+        </details>
+        <app-pack-beak [card]="data.card"></app-pack-beak>
       }
     </div>
 
-    @if ((data.card.Color && data.card['Power text']) || data.card.Note) {
+    @if (data.card.Note) {
       <div class="how">
-        @if (data.card.Color && data.card['Power text']) {
-          <div class="power" [ngClass]="data.card.Color.toLowerCase()">
-            @if (powerIcons) {
-              <span class="power-icons" [innerHTML]="powerIcons | iconize"></span>
-            }
-            <span class="power-text">
-              <span class="intro" [appEnglish]="powerTitleInEnglish">{{powerTitle}}: </span>
-              <span [innerHTML]="data.card['Power text'] | iconize:powerOnColor:powerOnColor"
-                [appEnglish]="englishOnly(data.card, 'Power text')"></span>
-            </span>
-          </div>
-        }
-        @if (data.card.Note) {
-          <div class="note">
-            <h2 appWords="Appendix entry"></h2>
-            <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher [appEnglish]="englishOnly(data.card, 'Note')"></div>
-          </div>
-        }
+        <div class="note">
+          <h2 appWords="Appendix entry"></h2>
+          <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher [appEnglish]="englishOnly(data.card, 'Note')"></div>
+        </div>
       </div>
     }
 
@@ -104,38 +94,23 @@
       </div>
     }
 
-    @if (hasFanArtCard) {
-      <!-- The Fan Art Pack's card for this bird is mechanically the same card, so what it adds is
-           its own flavour text, and on 40 birds a beak facing another way -- which matters to the
-           beak-direction goals. The flavour text exists in English only, whatever the language. -->
-      <div class="fan-art">
-        <h2 appWords="Fan Art Pack"></h2>
-        <div class="fan-art-flavor" lang="en" dir="ltr">{{data.card['Fan Art flavor text']}}</div>
-        @if (fanArtBeakDiffers) {
-          <div class="fan-art-beak-label" appWords="Beak direction"></div>
-          <div class="fan-art-beak">
-            <span class="direction"><span appWords="Fan Art card" after=" "></span>
-              @if (fanArtBeakIcons) {
-                <span class="icons" [innerHTML]="fanArtBeakIcons | iconize"></span>
-              } @else {
-                <span class="icons" appWords="Neither"></span>
-              }</span>
-            <span class="direction"><span appWords="Regular card" after=" "></span>
-              @if (regularBeakIcons) {
-                <span class="icons" [innerHTML]="regularBeakIcons | iconize"></span>
-              } @else {
-                <span class="icons" appWords="Neither"></span>
-              }</span>
-          </div>
-          <div class="fan-art-beak-note" appWords="The beak filter uses the regular card."></div>
-        }
-      </div>
-    }
+    <!-- Fan art: on every card's page, and the same whatever "Bird display" is set to. It holds the
+         pictures the site has of the bird, or the sentence that it has none, and the way to send a
+         picture. -->
+    <app-fan-art class="fan-art-part" [card]="data.card"></app-fan-art>
 
-    <!-- The plate, where the site has one for this card: beside the name on a wide screen, at the end
-         of the page on a phone. Without one the part is left out and the sheet is narrower. -->
+    <!-- The plate, where the site has one for this card: beside the name on a wide screen, after
+         everything the card says on a narrower one. Without one the part is left out and the sheet
+         is narrower. -->
     @if (plate) {
       <app-page-plate class="hero" [plate]="plate" [name]="data.card['Common name']" [beakNote]="!hummingbird"></app-page-plate>
+    }
+
+    <!-- The bird side: the bird itself, in sections, after everything the card says: what Wikipedia,
+         Wikidata and old books say of it, each statement with its source. Only the birds the site has
+         it for have this part; for every other the page ends above. -->
+    @if (side$ | async; as side) {
+      <app-bird-side class="bird-side" [side]="side" [card]="data.card.id"></app-bird-side>
     }
   </article>
 </div>
@@ -149,23 +124,29 @@
   </div>
 </ng-template>
 
-<!-- One ruling: a general ruling's heading, where it has one, the text, and where it was published. -->
+<!-- One ruling: a general ruling's heading, where it has one, the text, where it was published, and
+     the note that the text is a summary. -->
 <ng-template #rule let-ruling>
   <div class="ruling">
     @if (ruling.name) {
       <h3 appEnglish [innerHTML]="ruling.name | iconize"></h3>
     }
     <span appEnglish [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
-    @if (ruling.source.startsWith('http')) {
-      <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
-        appLabel="Ruling source: {source}" [fill]="{ source: ruling.source | rulingSource }">
-        <mat-icon svgIcon="externalLink"></mat-icon>
-      </a>
-    }
-    @if (!ruling.source.startsWith('http')) {
-      <a [matTooltip]="ruling.source" matTooltipClass="words-in-english" role="img" appLabel="Ruling source: {source}" [fill]="{ source: ruling.source | rulingSource }">
-        <mat-icon svgIcon="externalLink"></mat-icon>
-      </a>
-    }
+    <!-- The source's icon and the mark of the note keep to one line: the mark is what the text is,
+         and its source once more. -->
+    <span class="marks">
+      @if (ruling.source.startsWith('http')) {
+        <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
+          appLabel="Ruling source: {source}" [fill]="{ source: ruling.source | rulingSource }">
+          <mat-icon svgIcon="externalLink"></mat-icon>
+        </a>
+      }
+      @if (!ruling.source.startsWith('http')) {
+        <a [matTooltip]="ruling.source" matTooltipClass="words-in-english" role="img" appLabel="Ruling source: {source}" [fill]="{ source: ruling.source | rulingSource }">
+          <mat-icon svgIcon="externalLink"></mat-icon>
+        </a>
+      }
+      <app-ruling-note [ruling]="ruling"></app-ruling-note>
+    </span>
   </div>
 </ng-template>

@@ -1,15 +1,17 @@
-// The page of a card (src/app/bird-card/bird-card-detail) has two things that no spec in the
+// The page of a card (src/app/bird-card/bird-card-detail) has three things that no spec in the
 // browser can hold, because they are about files beside the app:
 //
 // - Its words. Every string the page hands to the translation is a row of the `Other` sheet in
-//   every language's workbook, so a translator is shown it; and the fold's line on a phone,
-//   "The card in words", is translated in all eleven.
+//   every language's workbook, so a translator is shown it; and the line of the fold over what the
+//   card says, "The card in words", is translated in all eleven.
 // - Its plate. Where the site has a historical plate for a card and the visitor has chosen the
 //   plates, the page shows it at its end, and asks for the picture only when it comes into view
 //   (page-plate.spec.ts). The service worker must not fetch plates ahead of time either: they are
 //   a picture for each card, like the birds' own, and are kept once a visit has shown them. This
 //   is held on the addresses the page asks for, for a bird and a hummingbird card. The words of a
 //   plate's credit are rows that come with the plates: they are asked for while the site has one.
+// - Its inks. A component's stylesheet cannot read another's, so each part of the page writes the
+//   page's colours and its measure again. Each is held to the page's value here.
 // Run with `npm run test:data`.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -31,6 +33,10 @@ const TEMPLATES = [
   'src/app/bird-card/bird-card-detail/bird-card-detail.component.html',
   'src/app/bird-card/card-page-bar/card-page-bar.component.html',
   'src/app/bird-card/card-tiles/card-tiles.component.html',
+  // The line about the beak of a bird's Fan Art Pack card, under the fold over what the card says.
+  'src/app/bird-card/pack-beak/pack-beak.component.html',
+  // The "Fan art" part.
+  'src/app/fan-art/fan-art.component.html',
 ];
 const PLATE_TEMPLATE = 'src/app/page-plate/page-plate.component.html';
 const wordsOf = file => [
@@ -53,7 +59,8 @@ const hasPlates = 'plates' in JSON.parse(read('src/assets/data/extra-assets.json
 
 test('the page takes its words from the translation, and the test finds them', () => {
   assert.ok(LANGUAGES.length === 11, `eleven languages beside English, found ${LANGUAGES.length}`);
-  for (const word of ['The card in words', 'All cards', 'Beak direction', 'Neither', 'Fan Art Pack', 'WHEN ACTIVATED', 'GAME END'])
+  for (const word of ['The card in words', 'All cards', 'Beak direction', 'Neither', 'Fan Art card', 'Regular card',
+    'The beak filter uses the regular card.', 'Fan art', 'No fan art for this bird yet.', 'WHEN ACTIVATED', 'GAME END'])
     assert.ok(WORDS.includes(word), `"${word}" is no longer among the page's words: ${WORDS.join(' | ')}`);
   for (const word of ['Source', 'Also on the plate', 'Public domain: the artist died more than 100 years ago',
     'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago'])
@@ -72,9 +79,14 @@ test('the page takes its words from the translation, and the test finds them', (
 // The tiles are the card's symbols and numbers. The site has no translated word for what they are,
 // so a word under a tile would be English in every language until someone translates it: the two
 // they hand over are rows the sheets had before the page, read out for a beak that faces neither way.
+// The row under them is the card's power in the card's own words: its text from the card, and the
+// words that open it from the table of the five kinds, which the card itself is drawn with.
 test('the tiles add no word of their own', () => {
   const tiles = 'src/app/bird-card/card-tiles/card-tiles.component.html';
   assert.deepEqual(wordsOf(tiles).sort(), ['Beak direction', 'Neither']);
+  assert.match(read(tiles), /\{\{powerTitle\}\}/, 'the power\'s row no longer opens with the words of its kind');
+  assert.match(read('src/app/bird-card/card-tiles/card-tiles.component.ts'), /this\.words\(POWER_TITLES\[this\.card\.Color\]\)/,
+    'the words that open the power are no longer the table\'s, read through words()');
   // Nothing written between the tags either: what is left of the template without its tags, its
   // comments and its `{{ }}` and `@` blocks has no letter in it.
   const plain = read(tiles).replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '').replace(/\{\{[\s\S]*?\}\}/g, '')
@@ -166,4 +178,31 @@ test('the service worker fetches no plate and no credit ahead of time, and keeps
   assert.ok(onRequest.some(group => matcher(group.resources.files)(credits)), 'the file of credits is no longer kept as a file');
   // The control: the same reading does find what the worker fetches by itself.
   assert.ok(ahead.some(group => matcher(group.resources.files)('/assets/icons/png/point.webp')), 'the matcher finds nothing at all');
+});
+
+// ---- the inks ----
+
+// The parts of the page are components with stylesheets of their own, and each names the colours it
+// sets its text in, and how wide a block of text gets, as the page's stylesheet does: `$ink`, `$soft`
+// and the others. The values are written again in each, so a colour of the page that is changed is
+// changed in one place and stays in the others, as the bird side's soft brown did (test/bird-side.test.mjs
+// holds that part). The line about the beak of a Fan Art Pack card and the "Fan art" part are two
+// more copies.
+test('what a part of the page names as the page\'s stylesheet does has the page\'s value', () => {
+  const named = file => Object.fromEntries([...read(file).matchAll(/^\$([a-z-]+):\s*([^;]+);/gm)].map(([, name, value]) => [name, value.trim()]));
+  const page = named('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss');
+  assert.deepEqual([page.ink, page.soft, page.measure], ['#4a4139', '#73675d', '540px'], 'the test reads the page\'s names');
+  const PARTS = {
+    'src/app/bird-card/pack-beak/pack-beak.component.scss': ['ink', 'soft', 'measure'],
+    'src/app/fan-art/fan-art.component.scss': ['ink', 'soft', 'line', 'link', 'measure'],
+    'src/app/bird-card/card-tiles/card-tiles.component.scss': ['paper', 'line'],
+    'src/app/bird-card/card-page-bar/card-page-bar.component.scss': ['ink', 'line'],
+    'src/app/bonus-card/bonus-strip/bonus-strip.component.scss': ['paper', 'soft'],
+  };
+  for (const [file, names] of Object.entries(PARTS)) {
+    const part = named(file);
+    const shared = Object.keys(part).filter(name => name in page);
+    assert.deepEqual(shared, names, `${file}: what it names as the page does`);
+    assert.deepEqual(Object.fromEntries(shared.map(name => [name, part[name]])), Object.fromEntries(shared.map(name => [name, page[name]])), file);
+  }
 });

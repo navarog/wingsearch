@@ -7,7 +7,8 @@
 // connection, and for one who already has the worker when a new version starts to use it.
 //
 // This holds the list to the source: every picture a template, a component or a stylesheet can
-// draw is in it, except the bird pictures (too many to fetch for everyone) and the few that are
+// draw is in it, except the bird pictures (too many to fetch for everyone), the pictures from old
+// books on a bird's page (a few birds have them) and the few that are
 // named below with the reason; every line of the list names a file; nothing in it is drawn by
 // nothing; and no group the worker fetches by itself reaches the big things. An address that
 // is put together from pieces when the page runs cannot be followed, so that fails as well.
@@ -33,6 +34,19 @@ const LEFT_TO_THE_VISIT = new Map([
 // The pictures of the birds, in the regular art and in each pack: one per card. A visitor keeps
 // the ones their own visits have shown, and a card without its picture is drawn without one.
 const BIRD_PICTURE = /^\/assets\/cards\/birds[^/]*\//;
+// A folder of bird pictures that may hold no picture: the players' pack, which the "Fan art" part
+// of a bird's page shows (src/app/fan-art). The folder fills and empties as players' pictures are
+// taken in and taken down, so it is taken both ways here and nothing in this file changes with a
+// picture: a player's first picture can be taken in by one commit. With a picture in it, it is a
+// folder of bird pictures like the others. Without one, where an address that fits no file is a
+// mistake everywhere else, the folder has to be there and the build has to copy a picture that
+// is put into it. `madeUp` is the address of such a picture.
+const MAY_BE_EMPTY = new Set(['/assets/cards/birds-community/*.webp']);
+const madeUp = pattern => pattern.replaceAll('*', '11');
+// The pictures cut from old books that a bird's page shows under "The bird". A few birds have
+// them, and a page asks for one only when its place comes near the screen: a visitor keeps the
+// ones their own visits have shown, as with the birds' own pictures.
+const BOOK_PICTURE = /^\/assets\/bird-side\//;
 // The worker of every visitor fetches the whole list. What the page has just loaded is answered
 // by the browser's cache; the rest is a download, and at worst all of it is. So the list is
 // kept small: past this, raise the number on purpose or leave a large picture to the visit.
@@ -104,7 +118,9 @@ const NEVER_COPIED = ['.gitkeep', '**/.DS_Store', '**/Thumbs.db'];
 const angular = JSON.parse(read(path.join(root, 'angular.json')));
 const copied = angular.projects.wingsearch.architect.build.options.assets.filter(a => typeof a === 'object' && a.input === 'src/assets');
 const fits = (glob, file) => patternToRegex(glob, { classes: true }).test(file);
-const ships = file => copied.some(a => fits(a.glob, file) && ![...NEVER_COPIED, ...(a.ignore || [])].some(i => fits(i, file)));
+// `lines` are angular.json's. The last test asks with a line more.
+const shipsBy = lines => file => lines.some(a => fits(a.glob, file) && ![...NEVER_COPIED, ...(a.ignore || [])].some(i => fits(i, file)));
+const ships = shipsBy(copied);
 const assets = walk(path.join(root, 'src/assets')).map(f => path.relative(path.join(root, 'src/assets'), f).split(path.sep).join('/')).filter(ships);
 const size = new Map(assets.map(f => [`/assets/${f}`, fs.statSync(path.join(root, 'src/assets', f)).size]));
 for (const sheet of sheets) {
@@ -147,10 +163,40 @@ function sheetPieces(text) {
     .map(m => ({ line: css.slice(0, m.index).split('\n').length, piece: m[0] }));
 }
 
-const drawn = () => [
-  ...pages.flatMap(file => pagePictures(read(file)).map(use => ({ ...use, file: rel(file), files: served.filter(f => patternToRegex(use.pattern).test(f)) }))),
-  ...sheets.flatMap(file => sheetPictures(read(file)).map(use => ({ line: use.line, pattern: use.path, file: rel(file), files: served.includes(use.path) ? [use.path] : [] }))),
+// `files` is what the build serves. The last test hands in another list than the repository's.
+const drawn = (files = served) => [
+  ...pages.flatMap(file => pagePictures(read(file)).map(use => ({ ...use, file: rel(file), files: files.filter(f => patternToRegex(use.pattern).test(f)) }))),
+  ...sheets.flatMap(file => sheetPictures(read(file)).map(use => ({ line: use.line, pattern: use.path, file: rel(file), files: files.includes(use.path) ? [use.path] : [] }))),
 ];
+
+// What is wrong with the pictures the site draws, as drawn() lists them. A folder that may be
+// empty and holds no picture is asked two things of the source in place of a file: `folder`,
+// whether it is there, and `copies`, whether the build would copy a picture that is put into it.
+// The last test asks with other answers than the repository's.
+const isFolder = dir => fs.statSync(path.join(root, 'src', dir), { throwIfNoEntry: false })?.isDirectory() ?? false;
+const isCopied = (file, by = ships) => by(file.replace(/^\/assets\//, ''));
+function wrongPictures(uses, { mayBeEmpty = MAY_BE_EMPTY, folder = isFolder, copies = isCopied } = {}) {
+  const wrong = [];
+  for (const use of uses) {
+    if (use.files.length === 0 && mayBeEmpty.has(use.pattern)) {
+      const dir = path.posix.dirname(use.pattern);
+      if (!folder(dir)) wrong.push(`${use.file}:${use.line} draws ${use.pattern}, and src${dir} is no folder`);
+      else if (!copies(madeUp(use.pattern))) wrong.push(`${use.file}:${use.line} draws ${use.pattern}, and the build would copy no picture of that folder (angular.json)`);
+      continue;
+    }
+    if (use.files.length === 0) wrong.push(`${use.file}:${use.line} draws ${use.pattern}, and the build serves no such file`);
+    for (const f of use.files) {
+      if (kept(f) || takenOut(f) || BIRD_PICTURE.test(f) || BOOK_PICTURE.test(f) || LEFT_TO_THE_VISIT.has(f)) continue;
+      wrong.push(`${use.file}:${use.line} can draw ${f}, which the worker does not fetch by itself: ${HOW}`);
+    }
+  }
+  for (const pattern of mayBeEmpty) {
+    // Only a bird's picture is left to the visit by its folder. Any other has to be in the worker's list.
+    if (!BIRD_PICTURE.test(pattern)) wrong.push(`${pattern} is in MAY_BE_EMPTY and is no folder of bird pictures`);
+    if (!uses.some(use => use.pattern === pattern)) wrong.push(`${pattern} is in MAY_BE_EMPTY and nothing draws it`);
+  }
+  return [...new Set(wrong)];
+}
 
 test('the service worker fetches the pictures by itself, with every version', () => {
   assert.ok(group, `ngsw-config.json has no ${GROUP} group`);
@@ -166,15 +212,7 @@ test('the service worker fetches the pictures by itself, with every version', ()
 test('every picture a template, a component or a stylesheet can draw is fetched by the worker', () => {
   const uses = drawn();
   assert.ok(uses.length > 40, 'no pictures found in src');
-  const wrong = [];
-  for (const use of uses) {
-    if (use.files.length === 0) wrong.push(`${use.file}:${use.line} draws ${use.pattern}, and the build serves no such file`);
-    for (const f of use.files) {
-      if (kept(f) || takenOut(f) || BIRD_PICTURE.test(f) || LEFT_TO_THE_VISIT.has(f)) continue;
-      wrong.push(`${use.file}:${use.line} can draw ${f}, which the worker does not fetch by itself: ${HOW}`);
-    }
-  }
-  assert.deepEqual([...new Set(wrong)], []);
+  assert.deepEqual(wrongPictures(uses), []);
 });
 
 test('every address of a picture is written in one piece', () => {
@@ -262,13 +300,24 @@ test('a file whose names are not looked at for a symbol writes no picture', () =
   }
 });
 
+// What a group that is fetched in full must never reach: a bird's picture in any art, a picture
+// from a book, the link-preview pictures, the pages written at build time, the card data and
+// translations. A folder of bird pictures that may be empty is in it by a made-up picture, so
+// that a line which reaches the folder is found before the first picture is.
+const big = (files = served) => [...new Set([
+  ...files.filter(f => BIRD_PICTURE.test(f) || BOOK_PICTURE.test(f) || f.startsWith('/assets/data/')),
+  ...[...MAY_BE_EMPTY].map(madeUp), '/preview/11.jpg', '/card/11.html', '/sitemap.xml',
+])];
+
+// What each group that the worker fetches in full reaches of it. The last test asks with a
+// made-up group and another list of served files.
+const reachedInFull = (files = served, groups = assetGroups) => groups.filter(g => g.installMode !== 'lazy')
+  .map(g => ({ group: g.name, reaches: big(files).filter(matcher(g.resources.files)) }));
+
 test('the worker fetches nothing big by itself', () => {
-  // What a group that is fetched in full must never reach: a bird's picture in any art, the
-  // link-preview pictures, the pages written at build time, the card data and translations.
-  const big = [...served.filter(f => BIRD_PICTURE.test(f) || f.startsWith('/assets/data/')), '/preview/11.jpg', '/card/11.html', '/sitemap.xml'];
-  assert.ok(big.length > 700, 'the bird pictures were not found in src/assets');
-  for (const g of assetGroups.filter(g => g.installMode !== 'lazy')) {
-    assert.deepEqual(big.filter(matcher(g.resources.files)), [], `the ${g.name} group is fetched by every visitor, and reaches these`);
+  assert.ok(big().length > 700, 'the bird pictures were not found in src/assets');
+  for (const { group, reaches } of reachedInFull()) {
+    assert.deepEqual(reaches, [], `the ${group} group is fetched by every visitor, and reaches these`);
   }
   const bytes = served.filter(kept).reduce((n, f) => n + size.get(f), 0);
   assert.ok(bytes <= MOST_BYTES, `the ${GROUP} group comes to ${bytes} bytes, over ${MOST_BYTES}: `
@@ -331,4 +380,68 @@ test('a picture is noticed in each way the site can write it', () => {
   assert.ok(fits('[!a-c]x', 'dx') && !fits('[!a-c]x', 'ax'));
   assert.deepEqual(['icons/pwa/192x192.png', 'ogimage.jpg', 'tit-400.webp', 'fonts/OFL.txt'].filter(f => !ships(f)), []);
   assert.deepEqual(['icons/pwa/original.png', 'background.png', '.gitkeep', 'fonts/jost-latin-wght-normal.woff2'].filter(ships), []);
+});
+
+// The repository is in one of two states at a time: the players' folder holds no picture, or it
+// holds some. So the rule is tried here on both, whichever the repository is in, and on the
+// faults it has to find in each: with the addresses the site writes, a list of served files that
+// is changed for the trial, and answers about the source that are changed one at a time.
+test('the players\' folder is taken without a picture and with pictures, and a fault is found either way', () => {
+  assert.ok(MAY_BE_EMPTY.size > 0, 'MAY_BE_EMPTY names no folder, so this test tries nothing: it goes with the list');
+  for (const pattern of MAY_BE_EMPTY) {
+    const dir = path.posix.dirname(pattern);
+    const picture = madeUp(pattern);
+    const inFolder = patternToRegex(pattern);
+    assert.ok(inFolder.test(picture) && BIRD_PICTURE.test(picture), `${picture} is no picture of ${pattern}`);
+    const without = served.filter(f => !inFolder.test(f));
+    const states = [['without a picture', without], ['with a picture', [...without, picture]]]
+      .map(([state, files]) => ({ state, files, uses: drawn(files) }));
+    // A picture in the folder changes nothing of what the rule says of the site.
+    assert.deepEqual(wrongPictures(states[1].uses), wrongPictures(states[0].uses));
+    // The rest is about this folder alone, so that a fault elsewhere fails its own test and not this one.
+    const only = { mayBeEmpty: new Set([pattern]) };
+    const ofFolder = uses => uses.filter(use => use.pattern === pattern);
+    for (const { state, files, uses } of states) {
+      assert.ok(ofFolder(uses).length > 0, `nothing draws ${pattern}`);
+      // The trial is of the state it says: the rule sees the picture, or sees none.
+      for (const use of ofFolder(uses)) assert.deepEqual(use.files, state === 'with a picture' ? [picture] : [], state);
+      assert.deepEqual(wrongPictures(ofFolder(uses), only), [], state);
+      // No group the worker fetches by itself may reach the folder: one that does is found,
+      // before the first picture and after it. A group that keeps what a visit has asked for may.
+      const reaching = installMode => [{ name: 'made-up', installMode, resources: { files: [`${dir}/**`] } }];
+      assert.deepEqual(reachedInFull(files, reaching('prefetch')), [{ group: 'made-up', reaches: [picture] }], state);
+      assert.deepEqual(reachedInFull(files, reaching('lazy')), [], state);
+    }
+    // An entry of the list that nothing draws.
+    assert.deepEqual(wrongPictures([], only), [`${pattern} is in MAY_BE_EMPTY and nothing draws it`]);
+    // Without a picture the source is asked: the folder is gone, or the build leaves it out.
+    // The second is also what is left of a folder with pictures that the build does not copy.
+    // The answers here go by what is asked: it has to be this folder, and a picture of it.
+    const empty = ofFolder(states[0].uses);
+    const at = [...new Set(empty.map(use => `${use.file}:${use.line}`))];
+    const noFolder = at.map(place => `${place} draws ${pattern}, and src${dir} is no folder`);
+    const notCopied = at.map(place => `${place} draws ${pattern}, and the build would copy no picture of that folder (angular.json)`);
+    assert.deepEqual(wrongPictures(empty, { ...only, folder: d => d === dir, copies: f => f === picture }), []);
+    assert.deepEqual(wrongPictures(empty, { ...only, folder: d => d !== dir, copies: f => f === picture }), noFolder);
+    assert.deepEqual(wrongPictures(empty, { ...only, folder: d => d === dir, copies: f => f !== picture }), notCopied);
+    // And the answers the repository gives are the builder's: the folder is there, a picture put
+    // into it is copied, and what angular.json leaves out is not, by a line for every folder
+    // or, as it would be with a line more, by one for this folder.
+    assert.ok(isFolder(dir) && !isFolder(`${dir}-nowhere`) && !isFolder(picture));
+    assert.ok(isCopied(picture) && !isCopied(`${dir}/.gitkeep`) && !isCopied(picture.replace(/\.webp$/, '.png')));
+    const leftOut = shipsBy(copied.map(a => ({ ...a, ignore: [...(a.ignore || []), `${dir.replace(/^\/assets\//, '')}/**`] })));
+    assert.ok(!isCopied(picture, leftOut), `${picture} is copied by a build that leaves its folder out`);
+    assert.deepEqual(wrongPictures(empty, { ...only, copies: f => isCopied(f, leftOut) }), notCopied);
+  }
+  // Only a folder of bird pictures may be empty: any other picture has to be in the worker's list.
+  assert.deepEqual(wrongPictures([], { mayBeEmpty: new Set(['/assets/icons/png/*.webp']) }),
+    ['/assets/icons/png/*.webp is in MAY_BE_EMPTY and is no folder of bird pictures', '/assets/icons/png/*.webp is in MAY_BE_EMPTY and nothing draws it']);
+  // Every other address is held as before: one that fits no file, and a file that the list lacks.
+  const made = (pattern, files) => [{ file: 'src/app/made-up.ts', line: 7, pattern, files }];
+  const none = { mayBeEmpty: new Set() };
+  assert.deepEqual(wrongPictures(made('/assets/cards/birds-nowhere/*.webp', []), none),
+    ['src/app/made-up.ts:7 draws /assets/cards/birds-nowhere/*.webp, and the build serves no such file']);
+  assert.deepEqual(wrongPictures(made('/assets/made-up.webp', ['/assets/made-up.webp']), none),
+    [`src/app/made-up.ts:7 can draw /assets/made-up.webp, which the worker does not fetch by itself: ${HOW}`]);
+  assert.deepEqual(wrongPictures(made('/assets/cards/birds/*.webp', ['/assets/cards/birds/11.webp']), none), []);
 });

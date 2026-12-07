@@ -6,8 +6,11 @@
     margin: 0;
 }
 
-// The shape of every plate (446 by 684), held before the picture is there.
+// The plate's place, held before the picture is there. Its shape is the shape of what this plate
+// shows, which the component sets (`plate-frame.ts`); a pack that does not say where its birds are
+// has the shape of the whole picture (446 by 684), and the picture fills it.
 .frame {
+    position: relative;
     aspect-ratio: 446 / 684;
     border: 1px solid #c7c1b3;
     border-radius: 4px;
@@ -15,6 +18,9 @@
     box-shadow: 0 2px 10px rgba(40, 30, 20, 0.18);
     overflow: hidden;
 
+    // Where the frame has the bird's shape the picture is larger than the frame, and the component
+    // says where it lies (`placed`): the bird fills the frame up to its margin, and the frame cuts
+    // off the rest of the picture, which is empty.
     img {
         display: block;
         width: 100%;
@@ -23,9 +29,10 @@
     }
 }
 
-// The credit. Its box is there before the credit is, and where the plate has a column of its own
-// the page gives it the room of the longest credit (`--caption-room`), so that the column is as tall
-// before the file of credits has arrived as after, and nothing under it moves.
+// The credit. Its box is there before the credit is, and where something stands under the plate
+// (in its own column from 1200px, and below that on a page that goes on with the bird side) the page
+// gives it the room of the longest credit (`--caption-room`), so that the plate is as tall before
+// the file of credits has arrived as after, and nothing under it moves.
 figcaption {
     display: flex;
     flex-wrap: wrap;
@@ -37,14 +44,17 @@ figcaption {
     font-size: 13px;
     font-weight: 400;
     line-height: 1.45;
-    color: #74685e;
+    color: #73675d;
 
     .credit {
         flex-basis: 100%;
         color: #4a4139;
     }
 
+    .scene-removed,
     .source,
+    .licence,
+    .edited,
     .ground,
     .also,
     .note {

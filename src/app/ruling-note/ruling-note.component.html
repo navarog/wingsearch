@@ -1,0 +1,31 @@
+<!-- The mark. Its name is what a screen reader says for it, and the box's sentences are its
+     description, so that they are read with the button whether the box is drawn or not. -->
+<button #mark type="button" class="mark" [attr.aria-label]="words(WORDS.name)" [attr.aria-expanded]="open()"
+  [attr.aria-controls]="id" [attr.aria-describedby]="id + '-says'" (click)="press()">
+  <mat-icon aria-hidden="true">info_outline</mat-icon>
+</button>
+<!-- The box can take the focus itself (not by Tab), so that a press on its words does not hand
+     the focus to something outside the note, which would close it. -->
+<div #box class="box" popover="manual" role="note" tabindex="-1" [id]="id" [attr.aria-labelledby]="id + '-title'">
+  <p class="title" [id]="id + '-title'">{{ words(WORDS.title) }}</p>
+  <!-- One paragraph, a sentence each: what the text is, that a language model drafted it or
+       edited it where a record shows one of the two, and then a sentence of the place the note
+       stands in, about the same text, where it has one. -->
+  <p class="says" [id]="id + '-says'">
+    <span class="line summary">{{ words(WORDS.summary) }}</span>&ngsp;
+    @if (ruling.modelDrafted) {
+      <span class="line model">{{ words(WORDS.model) }}</span>&ngsp;
+    } @else if (ruling.modelEdited) {
+      <span class="line edited">{{ words(WORDS.edited) }}</span>&ngsp;
+    }
+    <ng-content></ng-content>
+  </p>
+  @if (address) {
+    <p class="origin">{{ words(WORDS.original) }}:
+      <a class="original" [href]="ruling.source" target="_blank" rel="noopener noreferrer"
+        (click)="sourceFollowed()">{{ site }}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
+    </p>
+  } @else {
+    <p class="origin">{{ words(WORDS.source) }}: <span class="document">{{ site }}</span></p>
+  }
+</div>

@@ -1,0 +1,169 @@
+# scripts/bird-side: the part about the bird at the end of a card's page
+
+Some birds' pages end with a part called "The bird": the bird itself, in ten sections in one order
+(among them its size and look, its habitat, its food, its nesting, its range on a map, its conservation
+status and its names) and then the sources, after everything the card says. This folder holds those pages as they were made, the record of where
+every word of them comes from, and the one tool that brings them into the repository.
+
+**The rule: every statement has its record.** A sentence, a number, a word under an icon, a place on
+the map: each is tied to what it rests on, and a visitor finds that behind the small "i" beside it.
+
+- **Wikipedia** is said in the pages' own words. A line names the article's revision and the place of
+  the sentence it rests on, and the record keeps the SHA-256 of that sentence, not the sentence.
+  Wikipedia's own words stand only in a block marked "Wikipedia · CC BY-SA 4.0", with the link.
+- **Wikidata** gives the conservation status and a few figures, each with the item it was read from.
+- **Old books** in the public domain give passages, figures and pictures: the words given as a book's
+  are the book's own, proved letter for letter against the scan.
+- **The card** gives what the game prints.
+
+A test fails on a statement without a line of the record, a line without a statement, a changed word,
+a text that is neither, and a line that no second reader has read on the words it has today.
+
+## The pages are made elsewhere and come in by one command
+
+A page is made by the build in `build/` (`build/page/sections.py`, Python, standard library) **where
+its pinned sources are**: the articles and the items as they were fetched, and the scans of the books.
+Those are never in a repository. There the page is checked against its sources, read, and passed, and
+what is handed over is a folder: the build, the pages (one HTML file each, with everything inside), each
+bird's list for the map, the map base, and the record.
+
+```bash
+python3 -I scripts/bird-side/take-in.py <hand-over>           # takes it in, says what changed, runs the check
+python3 -I scripts/bird-side/take-in.py <hand-over> --check   # writes nothing; exit 1 when it would change a file
+```
+
+`take-in.py` copies the files of the build that the repository keeps, cuts the record into a file for
+each bird, cuts every page into its pieces (`pieces.py`: every byte of a page goes into exactly one
+piece, and the pieces put together must give the handed-over page byte for byte), makes the part's style
+sheet for the site, writes `taken-in.json` (every file it wrote, with its SHA-256) and takes out every
+file of its folders that the hand-over does not give. Then it says what changed, bird by bird, and runs
+`check.py`.
+
+**No file it writes is changed by hand.** That is everything under `build/`, `map/`, `record/`,
+`src/assets/data/bird-side/` and `src/assets/bird-side/`, and `borders.json`, `RULES-SECTIONS.md`,
+`taken-in.json`, the three `bird-side-signs` fonts and the two licence texts beside them in
+`src/assets/fonts/`. `npm run test:data` holds each to its SHA-256. To change a sentence, a figure, a
+place of a map or the look of a page, change it in the build where the sources are, have the page read
+again, and take the new hand-over in.
+
+**A newer hand-over** is taken in by the same command. The repository is then as that hand-over gives
+it, and a second run changes nothing. Read what the command says changed; where it says that the fixed
+words of the pages changed, run `add-labels.py` (below); then `npm run test:data`, and `npm run
+build-pages && npm run test:e2e`. A file of a hand-over that the tool neither takes nor knows to leave
+stops it before it writes anything: somebody has to say which it is (`TAKE` and `LEFT` in the tool).
+
+## Where things lie
+
+| | |
+|---|---|
+| `take-in.py`, `pieces.py` | the way in, and how a page is cut into its pieces and put together again |
+| `taken-in.json` | every file the way in wrote, with its SHA-256, and the SHA-256 of every page as handed over |
+| `check.py` | holds the repository's pages to their record, with no source at hand (its head says what) |
+| `test_check.py` | plants faults in memory, one after the other, and fails when the check does not name one, at its place where it has one |
+| `test_take_in.py` | makes a hand-over of the repository's own pages in a folder of temporary files and holds the way in to it and to changed copies |
+| `with-sources.py` | the checks that need the pinned sources; run by hand where they are (below) |
+| `site-maps.py` | the build's measure of a map's pixels, on pictures the site's browser test takes of the site's own page |
+| `add-labels.py` | adds the fixed words of the pages to the translation workbooks and makes the language files again |
+| `game-icons-license.txt` | the licence file of the collection the food icons are from, as it was fetched |
+| `record/facts/<bird>.tsv` | **the record**: every statement of the bird's page, one line for each thing it rests on |
+| `record/texts/<bird>.tsv` | every other text of the page that is not a fixed word, with what it is made from |
+| `record/pages/<bird>.html` | the page's skeleton: the handed-over page with a name in the place of each piece |
+| `record/map/<name>.json` | the bird's list for the map: the places, each with what it rests on |
+| `map/` | the map base (`base.svg`), its areas and frames, and the rule of the map (`RULE.md`) |
+| `borders.json` | how the base fills each place where maps of the world differ |
+| `RULES-SECTIONS.md` | the rule of a page in sections, in full |
+| `build/` | the build as handed over: generator, checker, planted faults, specs, second readings, the approved fixed words, icons, the pictures cut from the books, the proved passages, the tools. `build/README-SECTIONS.md` says what is where |
+
+What the site serves is made from these and committed: `src/assets/data/bird-side/<bird>.json` (the
+part's markup and its boxes, fetched when the bird's page is opened), `index.json` beside it (which
+birds have the part, by scientific name), and in `src/assets/bird-side/` the pictures, the part's style
+sheet (`part.css`) and the lands of the map (`map-base.svg`, one file for every bird). The component is
+`src/app/bird-side/`. It writes no word and decides nothing about a bird.
+
+## The checks, and where each runs
+
+| | runs | needs |
+|---|---|---|
+| `check.py`: the files, the page from its pieces, the texts against the record, the readings, the sources' marks, the map's drawing and strokes, the markup, the order | `npm run test:data`, in the workflow | `python3` |
+| the build's own `test_map.py`, `test_page_maps.py`, `test_borders.py` (but for its one test that reads Natural Earth's layers) | inside `check.py` | `python3` |
+| `test_check.py`: every planted fault is named, by a finding of its kind that names its statement, its text or its file where it changes one | `npm run test:data`, in the workflow | `python3` |
+| `test_take_in.py`: the way in takes the repository's own pages as they are, names what a changed hand-over changes and refuses what it must | `npm run test:data`, in the workflow | `python3` |
+| `test/bird-side.test.mjs`: the three above, and the site's frame (the app's lists are the check's, a map's style among them, the break points, the fonts, the fixed words, the service worker's lists) | `npm run test:data`, in the workflow | |
+| `tools/card-pages/bird-side.test.mjs`: the build serves the repository's files and fetches none ahead of time | `npm run test:pages`, in the workflow | a build |
+| `e2e/bird-side.spec.ts`: the part as a browser draws it, against the record and against the handed-over page; `site-maps.py` on pictures of every bird's map | `npm run test:e2e`, in the workflow | a build, `python3` |
+| `with-sources.py`: the generator makes the same files from the pinned sources; the build's checker reads every line against the sentence it rests on; nothing of Wikipedia's whole in what is about to be committed (`--scrub <git ref>`); the build's planted faults (`--red`) | by hand, and in `npm run test:data` where `BIRD_SIDE_SOURCES` is set | the pinned sources |
+| the one test of `test_borders.py` that reads Natural Earth's layers | by hand: `NATURAL_EARTH_DIR=<folder>` with either of the two above | the layers (49 MB) |
+
+```bash
+npm run test:data                                                    # what the workflow runs
+BIRD_SIDE_SOURCES=<folder> NATURAL_EARTH_DIR=<folder> python3 -I scripts/bird-side/with-sources.py --scrub origin/master
+```
+
+`BIRD_SIDE_SOURCES` is the hand-over's `build/sources`. Without it the workflow cannot see whether a
+line is true to Wikipedia's sentence (the sentence is not here) or the key of a second reading (it
+holds the grounds); it holds every line to the SHA-256 of the page that was passed where those are.
+
+**Those hashes are in `taken-in.json`, a file of this repository.** They hold a page against every
+change that leaves that file alone. A change that rewords a statement in the bird's file, in its line
+of the record, in the build's spec and in the `line` of its second reading, and puts the hashes right,
+passes `check.py`. So a pull request that changes `taken-in.json` or a file it lists, and is no take-in
+of a hand-over, is for its reader to refuse, or to run `with-sources.py` on where the pinned sources
+are: the generator then makes other files than the repository has, and the build's checker reads the
+reading's key.
+
+## The map
+
+A map shows where the bird lives on a base that draws the coast and **no national border**: an area is
+filled or it is not, and no line stands between two areas. `map/RULE.md` has the rule. The base is built
+from four layers of Natural Earth (public domain), which are not in the repository; `map/areas.json`
+pins each under `sources` by its address, its size and its SHA-256. `check.py` runs the build's tests
+of the rule, of every page's map and of the base's borders; `e2e/bird-side.spec.ts` counts the pixels of
+every bird's map as the site draws it (`site-maps.py`), and holds every element of a map to having no
+stroke but the coast's and the rings round small areas.
+
+## The fixed words
+
+The site's own words in a part (a section's name, "Close", "About this map") are the lines of
+`build/page/sections/labels-approved.txt`. Each is a row of the `Other` sheet of every translation
+workbook and of every language file:
+
+```bash
+python scripts/bird-side/add-labels.py           # adds the rows the workbooks lack, makes the language files again
+python scripts/bird-side/add-labels.py --check   # writes nothing; says what is missing
+```
+
+It needs the transform group of `scripts/requirements.txt`. It only adds, so it can be run again: the
+workbooks are binary and do not merge, so after a merge that brings other rows, take the other side's
+workbooks and language files and run it once more. A page's own texts, its titles among them, are
+English in every language and are no rows.
+
+## What never comes into the repository
+
+A pinned article of Wikipedia, or any whole sentence of one outside a marked block; an item of Wikidata
+as it was fetched; a scan, a text layer or a page picture of a book, beyond the pictures cut from them
+(`build/figures/`); a layer of Natural Earth; a path of a machine. `take-in.py` refuses such a file by
+its name, `test/bird-side.test.mjs` holds the folders to the same names, and `with-sources.py --scrub`
+reads everything that is about to be committed beside the pinned articles.
+
+## Licences
+
+- **Wikipedia's words**, in the marked blocks of a page and nowhere else: CC BY-SA 4.0, credited on the
+  page with the article, its revision and the licence's address.
+- **Wikidata**: CC0.
+- **The books** and the pictures cut from their pages are in the public domain; `build/tools/works.json`
+  and `build/figures/figures-made.json` give the ground for each, and a page says it in its sources.
+- **The food icons** are from the game-icons collection, by Delapouite and Lorc, under CC BY 3.0.
+  `build/page/icons.json` names each icon's author and address, `game-icons-license.txt` is the
+  collection's own licence file as it was fetched, and a page draws each icon's path unchanged and
+  credits it in its sources.
+- **The map base** is made from Natural Earth, which is in the public domain.
+- **The signs' fonts** are made from Source Code Pro and Cantarell, under the SIL Open Font License
+  (`src/assets/fonts/README.md`).
+
+## What no machine checks
+
+That a plain sentence says no more than what it rests on is a reading. The pages' own sentences were
+written with a language model and each was read against its ground by a second reader, also a language
+model, that was given only the words and the ground; the record holds each reading with its verdict,
+and the check fails on a line whose words changed since. `build/README-SECTIONS.md` and
+`RULES-SECTIONS.md` say what else was read by whom, and what was not.

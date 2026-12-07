@@ -2,14 +2,25 @@
   <h2 matDialogTitle><span appWords="Plate credits" after=" "></span><span class="count">({{rows.length}})</span></h2>
 
   <div matDialogContent class="plate-credits">
-    <p appWords="The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn."></p>
+    <p>
+      {{about | translate}}
+      {{aboutAScene | translate}}
+    </p>
     <p appWords="The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server."></p>
-    <p appWords="A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now."></p>
+    <p>
+      {{'Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.' | translate}}
+    </p>
+    <p>
+      {{'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.' | translate}}
+    </p>
     <ul>
       @for (row of rows; track row.id) {
         <li>
           <span class="bird" [appEnglish]="row.english">{{row.name}}</span>
           <span class="credit">{{row.line}}</span>
+          @if (sceneRemoved(row); as said) {
+            <span class="scene-removed">{{said}}</span>
+          }
           @if (row.scan) {
             <span class="source"><span [appEnglish]="scanInEnglish">{{scanLead(row)}}</span><a
               [href]="row.page" target="_blank" rel="noopener noreferrer"
@@ -19,7 +30,16 @@
             <span class="source"><span appWords="Source" after=": "></span><a [href]="row.page" target="_blank" rel="noopener noreferrer"
               >{{row.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
           }
-          <span class="ground" [appWords]="row.ground" [after]="row.detail"></span>
+          @if (row.licence; as licence) {
+            <span class="licence">{{licenceLine(row)[0]}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer"
+              >{{licenceName(licence)}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceLine(row)[1]}}</span>
+          }
+          @if (edited(row); as line) {
+            <span class="edited">{{line}}</span>
+          }
+          @if (row.ground) {
+            <span class="ground" [appWords]="row.ground" [after]="row.detail"></span>
+          }
           @for (fact of facts(row); track fact.words) {
             <span class="ground fact" [appEnglish]="fact.english">{{fact.words}}</span>
           }

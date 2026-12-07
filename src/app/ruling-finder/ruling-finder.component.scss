@@ -51,10 +51,45 @@
     padding: 6px 24px 20px;
 }
 
-.finder-status {
+// The place of the line above the results. What the line says changes when the typing rests, and a
+// press on a result is such a rest: a line that grew or shrank then moved the result from under the
+// press. So the line shares one grid cell with every line the page can say (`.finder-room`, out of
+// sight), and the cell is as tall as the tallest of them at this width, whatever the line says.
+.finder-line {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+
+    > * {
+        grid-area: 1 / 1;
+    }
+
+    // With no question in the box there is nothing under the line to hold still, and the place is
+    // given up at once. What the line last said stays in the page until the empty box has rested,
+    // out of sight as before; left its room, it moved the examples under it at that rest.
+    &:not(.held) {
+        height: 0;
+        overflow: hidden;
+    }
+}
+
+.finder-status, .finder-room {
     margin: 0;
     font-size: 15px;
     line-height: 1.4;
+}
+
+// The box a line has when it says something (`.close` and `.none` below), as tall as its own words.
+.finder-room {
+    align-self: start;
+    visibility: hidden;
+    padding: 8px 12px;
+    border-left: 4px solid transparent;
+}
+
+.finder-status {
+    // A line shorter than its place stands in the middle of it. (A browser that does not know this
+    // for a paragraph, before early 2024, leaves the words at the top.)
+    align-content: center;
     transition: opacity .12s;
 
     &.close, &.none {
@@ -68,8 +103,8 @@
         border-left-color: #a35a00;
     }
 
-    // While the question is being typed the line is about an older one. It goes out of sight and
-    // keeps its room, so the rulings under it stay where they are.
+    // While the question is being typed the line is about an older one. It goes out of sight, and
+    // its place stays as it is, so the rulings under it stay where they are.
     &.waiting {
         opacity: 0;
     }
@@ -98,7 +133,7 @@
 }
 
 // Straight under the status line when the question's words found nothing.
-.finder-status + .card-page {
+.finder-line + .card-page {
     margin-top: 12px;
 }
 
@@ -142,6 +177,11 @@
             width: 12px;
             height: 12px;
         }
+    }
+
+    // The source's padding reaches 8px past its icon; the mark of the note starts where that ends.
+    app-ruling-note {
+        margin-left: 8px;
     }
 }
 

@@ -1,0 +1,268 @@
+import { Page } from '@playwright/test'
+import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
+import { test, expect, tiles, openFilters, searchBox } from './fixtures'
+import { PaintedText, contrast, onPictures, paintedTexts, rgb } from './contrast'
+import { QUESTION, SAYS } from './count-lines'
+
+// The page's own text has to stand out from its ground: 4.5 to 1, and 3 to 1 for large type and for
+// a symbol of the icon font (contrast.ts has the measure). A switched-off filter used to be drawn at
+// half strength, words and picture together, which left its number at 2 to 1: the habitat counts as
+// the page opens, the rulings switch, the Fan Art Pack's, the name of an expansion that is switched
+// off. (The Fan Art Pack's switch is drawn only while the site has that filter,
+// src/app/store/fan-art-filter.ts: it is read here when it is there, and must not be there otherwise.) These tests read what the browser painted, on the views named in their titles, and fail on any
+// text of the page's own that is under its line. Each runs at 1280x800 and at 390x844. A view they
+// do not open is not held: the rules question page and what the historical plates add to a visit,
+// for two.
+//
+// Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
+// picture. One place on a picture is held all the same, by the pixels under its letters: the cookie
+// question. The footer's text is on a picture too and is not looked at. Two things on a picture are
+// known to be under 3 to 1 and are left as they are: the site's name over the background, and the
+// white cross that closes a bonus card.
+
+const say = (text: PaintedText) => `${text.where} "${text.text}": ${text.color} on ${text.ground} is `
+  + `${text.ratio.toFixed(2)} to 1, and ${text.size}px${text.icon ? ' of the icon font' : ''} needs ${text.line}`
+
+/** The page's own texts that are under their line, as a failure prints them. */
+const faint = (texts: PaintedText[]) => texts.filter(text => !text.face && text.ratio !== null && text.ratio < text.line).map(say)
+
+const at = (texts: PaintedText[], place: string) => texts.filter(text => text.where.includes(place))
+const symbol = (texts: PaintedText[], name: string) => texts.filter(text => text.icon && text.text.endsWith(name))
+
+// The switches of the panel that are a symbol and words, and their symbols.
+const SWITCHES = FAN_ART_FILTER ? ['rulings-toggle', 'fan-art-toggle'] : ['rulings-toggle']
+const SYMBOLS = FAN_ART_FILTER ? ['gavel', 'palette'] : ['gavel']
+
+/** Nothing is still fading or sliding: a text half-way through a fade measures fainter than it is. */
+async function settled(page: Page) {
+  await page.evaluate(() => document.fonts.ready)
+  await expect.poll(() => page.evaluate(() => document.getAnimations().filter(a => a.playState === 'running').length)).toBe(0)
+}
+
+/** The list with the cookie question answered, so that the question is not what a test reads. */
+async function openList(page: Page, baseURL: string) {
+  await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+}
+
+// The stats bar: bonus cards, hummingbirds, birds, then the three habitats.
+const stat = (page: Page, n: number) => page.locator('app-stats .stats-entry').nth(n)
+const [BONUSES, BIRDS, FOREST, GRASSLAND] = [0, 2, 3, 4]
+const strength = (page: Page, n: number) => stat(page, n).locator('picture').evaluate(el => getComputedStyle(el).opacity)
+
+async function expectSwitchedOffReadable(page: Page) {
+  await openFilters(page)
+  await settled(page)
+  const texts = await paintedTexts(page, { root: 'mat-expansion-panel' })
+
+  // What this is about is on the page: the three habitats nobody has filtered by, and the switches.
+  expect(at(texts, 'stats-entry.inactive'), 'habitat counts that are switched off').toHaveLength(3)
+  expect(at(texts, 'rulings-toggle.inactive'), 'the rulings switch, off').toHaveLength(1)
+  expect(at(texts, 'fan-art-toggle.inactive'), 'the Fan Art Pack switch, off').toHaveLength(FAN_ART_FILTER ? 1 : 0)
+  expect(at(texts, 'fan-art-count'), 'the count beside it').toHaveLength(FAN_ART_FILTER ? 1 : 0)
+  expect(SYMBOLS.flatMap(name => symbol(texts, name)), 'the switches\' symbols').toHaveLength(SYMBOLS.length)
+  expect(symbol(texts, 'palette'), 'the Fan Art Pack switch\'s symbol').toHaveLength(FAN_ART_FILTER ? 1 : 0)
+  expect(faint(texts)).toEqual([])
+  return texts
+}
+
+test('switched off, the counts and the two switches of the filter panel can be read', async ({ page, baseURL }) => {
+  await openList(page, baseURL)
+  const texts = await expectSwitchedOffReadable(page)
+
+  // From 600px the counts stand in the panel's header, and the keyboard that opened the panel is
+  // still on it: the header is darker then, and that is the ground the counts were just held to.
+  if (await page.locator('mat-expansion-panel-header app-stats').count())
+    expect(at(texts, 'stats-entry.inactive')[0].ground).not.toBe(at(texts, 'rulings-toggle')[0].ground)
+})
+
+test.describe('at 700px wide, where the panel is white and the counts are in its header', () => {
+  test.use({ viewport: { width: 700, height: 800 } })
+
+  test('switched off, the counts and the two switches can be read', async ({ page, baseURL }) => {
+    await openList(page, baseURL)
+    await expectSwitchedOffReadable(page)
+  })
+})
+
+test('switched off still looks switched off beside switched on', async ({ page, baseURL }) => {
+  await openList(page, baseURL)
+  await openFilters(page)
+  await settled(page)
+  const off = await paintedTexts(page, { root: 'mat-expansion-panel' })
+  // A count's picture is what says "off": it is at half strength, the number is not.
+  expect(await strength(page, FOREST)).toBe('0.5')
+  expect(await strength(page, BONUSES)).toBe('1')
+
+  await stat(page, FOREST).click()
+  await stat(page, GRASSLAND).click()
+  await stat(page, GRASSLAND).click()
+  await stat(page, BONUSES).click()
+  await page.locator('.rulings-toggle').click()
+  if (FAN_ART_FILTER) await page.locator('.fan-art-toggle').click()
+  await expect(page.locator('app-ruling-card').first()).toBeAttached()
+  await settled(page)
+  expect(await strength(page, FOREST), 'a habitat birds must have').toBe('1')
+  expect(await strength(page, GRASSLAND), 'a habitat birds must not have').toBe('1')
+  expect(await strength(page, BONUSES), 'bonus cards filtered out').toBe('0.5')
+
+  // The whole page this time: the rulings are now in the list.
+  const on = await paintedTexts(page)
+  expect(at(on, 'app-ruling-card').length, 'texts of the rulings in the list').toBeGreaterThan(50)
+  expect(faint(on)).toEqual([])
+
+  // The switches have no picture, only a colour. On and off are as far apart as two greys can
+  // be told apart at a glance: 2 to 1 between them, measured the way text is measured against a ground.
+  for (const place of SWITCHES) {
+    const [was, is] = [at(off, place)[0], at(on, place)[0]]
+    expect(contrast(rgb(was.color), rgb(is.color)), `${place}: off (${was.color}) beside on (${is.color})`).toBeGreaterThanOrEqual(2)
+  }
+  for (const name of SYMBOLS) {
+    const [was, is] = [symbol(off, name)[0], symbol(on, name)[0]]
+    expect(contrast(rgb(was.color), rgb(is.color)), `${name}: off (${was.color}) beside on (${is.color})`).toBeGreaterThanOrEqual(2)
+  }
+})
+
+test('with the birds switched off, the habitat counts can still be read', async ({ page, baseURL }) => {
+  await openList(page, baseURL)
+  await openFilters(page)
+  await stat(page, BIRDS).click()
+  await expect(page.locator('app-stats .stats-entry.ignore')).toHaveCount(3)
+  await settled(page)
+  const texts = await paintedTexts(page, { root: 'mat-expansion-panel' })
+  expect(at(texts, 'stats-entry.inactive.ignore')).toHaveLength(3)
+  expect(faint(texts)).toEqual([])
+})
+
+test('the name of an expansion that is switched off can be read', async ({ page, baseURL }) => {
+  await openList(page, baseURL)
+  await openFilters(page)
+  await page.locator('.expansion-wrapper mat-select').click()
+  const options = page.locator('.expansion-option')
+  await expect(options).toHaveCount(5)
+  // Switched off, and still the option the pointer and the keyboard are on: its ground is the darkest.
+  await options.nth(1).click()
+  await expect(options.nth(1)).not.toHaveClass(/mdc-list-item--selected/)
+  await settled(page)
+
+  const texts = await paintedTexts(page, { root: '.mat-mdc-select-panel' })
+  expect(at(texts, 'option-content')).toHaveLength(5)
+  expect(faint(texts)).toEqual([])
+  // Off shows in two ways. Its picture is at half strength, as on a count. And because a picture
+  // that is pale by itself hardly shows that, and the list has no checkbox, its name is as far from
+  // a selected name as the two switches are off from on.
+  const icon = (n: number) => options.nth(n).locator('.option-icon').evaluate(el => getComputedStyle(el).opacity)
+  expect(await icon(1)).toBe('0.5')
+  expect(await icon(0)).toBe('1')
+  expect(await options.nth(1).evaluate(el => getComputedStyle(el).opacity), 'the option itself').toBe('1')
+  const [on, off] = at(texts, 'option-content')
+  expect(contrast(rgb(off.color), rgb(on.color)), `off (${off.color}) beside on (${on.color})`).toBeGreaterThanOrEqual(2)
+})
+
+test('the list as it opens, the cookie question, a search that finds nothing', async ({ page, isMobile }) => {
+  // A first visit: the question is on the page.
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
+  await settled(page)
+  const opened = await paintedTexts(page, { mark: true })
+  expect(opened.length).toBeGreaterThan(150)
+  // The question stands on a picture: its heading, the line about the count without cookies (on a
+  // build that counts visits), its words and its two buttons are held to the pixels under them.
+  const question = at(opened, 'app-consent')
+  expect(question.length, 'texts of the cookie question').toBe(SAYS.line ? 5 : 4)
+  expect(question.map(text => text.ground), 'the question is on a picture').toEqual(question.map(() => null))
+  await onPictures(page, opened, text => question.includes(text))
+  expect(question.map(text => text.ratio), 'the picture was measured under each').not.toContain(null)
+  expect(faint(opened)).toEqual([])
+
+  // Under the pointer the closed panel's header is a shade darker.
+  if (!isMobile) {
+    await page.locator('mat-expansion-panel-header').hover({ position: { x: 5, y: 5 } })
+    await settled(page)
+    const hovered = await paintedTexts(page, { root: 'mat-expansion-panel' })
+    expect(at(hovered, 'stats-entry')).toHaveLength(6)
+    expect(at(hovered, 'stats-entry')[0].ground).not.toBe(at(opened, 'stats-entry')[0].ground)
+    expect(faint(hovered)).toEqual([])
+  }
+
+  await searchBox(page).fill('ospray')
+  await expect(page.locator('.suggestion-note')).toBeVisible()
+  await settled(page)
+  const nothing = await paintedTexts(page)
+  expect(at(nothing, 'suggestion-note')).toHaveLength(1)
+  expect(faint(nothing)).toEqual([])
+})
+
+test('an opened bonus card, its note and its rulings', async ({ page, baseURL }) => {
+  await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+  await page.goto('card/1000')
+  await expect(page.locator('mat-dialog-container .rulings .ruling').first()).toBeAttached()
+  await settled(page)
+  const texts = await paintedTexts(page, { root: '.cdk-overlay-container' })
+  expect(at(texts, 'div.ruling').length, 'texts of the rulings').toBeGreaterThan(5)
+  expect(at(texts, 'div.note').length, 'texts of the note').toBeGreaterThan(0)
+  expect(faint(texts)).toEqual([])
+})
+
+test("a bird's page: its power in words under the fold, and the headings of its rulings", async ({ page, baseURL }) => {
+  await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+  // Osprey: a brown power, and rulings it shares with other birds, each under a heading.
+  await page.goto('card/182')
+  await expect(page.locator('.card-page details.fold summary')).toBeVisible()
+  await expect(page.locator('app-species-links a').first()).toBeVisible()
+  // What the card says is folded away, and on a phone the related rulings are too; a visitor opens them.
+  await page.evaluate(() => document.querySelectorAll('details').forEach(fold => { fold.open = true }))
+  await expect(page.locator('.card-page .tiles > li.power')).toBeVisible()
+  await settled(page)
+
+  const texts = await paintedTexts(page, { root: '.cdk-overlay-container' })
+  // Beside the drawn card the power stands once, in words: the last row under the fold, the words of
+  // its kind and then its text. The row is on the tiles' paper whatever the kind of the power, so it
+  // is read like any other text of the page and no band is under it.
+  const power = at(texts, 'app-card-tiles').filter(text => /strong\.kind|span\.power-text/.test(text.where))
+  // The Osprey's text has a symbol in it, so it is two runs of words.
+  expect(power.map(text => text.text.slice(0, 14)), 'the kind of the power, then its text')
+    .toEqual(['WHEN ACTIVATED', 'All players ga', 'from the suppl'])
+  expect(power.map(text => text.face), 'not on the face of a card').toEqual([null, null, null])
+  expect(power.map(text => text.ground), 'on paper, not on a picture').not.toContain(null)
+  expect(Math.min(...power.map(text => text.ratio)), 'the row on its paper').toBeGreaterThanOrEqual(4.5)
+  expect(texts.filter(text => !text.face && text.ground === null), 'nothing of the page beside the cards is on a picture').toEqual([])
+
+  const headings = at(texts, 'div.ruling h3')
+  expect(headings.length, 'headings of the rulings').toBeGreaterThan(0)
+  expect(at(texts, 'app-species-links').length, 'the species links').toBeGreaterThanOrEqual(3)
+  expect(faint(texts)).toEqual([])
+
+  // The page's soft brown is written in more than one stylesheet. It is one brown on the page.
+  const soft = [...headings, ...at(texts, 'app-bonus-strip span.subtitle'), ...at(texts, 'app-bonus-strip div.bonus-card-condition')]
+  expect(soft.length, 'the headings, and the soft lines of the row of bonus cards').toBeGreaterThan(headings.length + 1)
+  expect([...new Set(soft.map(text => text.color))], 'one soft brown').toHaveLength(1)
+})
+
+// The line about the beak of a bird's Fan Art Pack card stands under the fold on the birds whose
+// pack card faces another way, which the Osprey's does not. Its stylesheet writes the page's ink
+// and the page's soft brown again: the line is read here, and its two colours are the page's.
+test("a bird whose Fan Art Pack card faces another way: the line about that beak", async ({ page, baseURL }) => {
+  await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+  // Abbott's Booby.
+  await page.goto('card/263')
+  await expect(page.locator('.card-page app-pack-beak .beak-note')).toBeVisible()
+  await expect(page.locator('app-species-links a').first()).toBeVisible()
+  await settled(page)
+
+  const texts = await paintedTexts(page, { root: '.cdk-overlay-container' })
+  const words = [...at(texts, 'div.beak-label'), ...at(texts, 'span.direction')]
+  const note = at(texts, 'div.beak-note')
+  expect([...words, ...note].map(text => text.text)).toEqual(['Beak direction', 'Fan Art card', 'Regular card', 'The beak filter uses the regular card.'])
+  expect([...words, ...note].map(text => text.ground), 'on the sheet\'s paper, not on a picture').not.toContain(null)
+  expect(Math.min(...[...words, ...note].map(text => text.ratio)), 'the line on its paper').toBeGreaterThanOrEqual(4.5)
+  // One ink and one soft brown on the page: the appendix entry's, and that of the line over the row of bonus cards.
+  const ink = at(texts, 'app-bird-card-detail div.note div')
+  const soft = at(texts, 'app-bonus-strip span.subtitle')
+  expect(Math.min(ink.length, soft.length), 'the page\'s own running text and its soft line').toBeGreaterThan(0)
+  expect([...new Set([...words, ...ink].map(text => text.color))], 'one ink').toHaveLength(1)
+  expect([...new Set([...note, ...soft].map(text => text.color))], 'one soft brown').toHaveLength(1)
+  expect(faint(texts)).toEqual([])
+})

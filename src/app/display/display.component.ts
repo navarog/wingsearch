@@ -10,6 +10,7 @@ import { filter } from 'rxjs/operators'
 import { MatDialog } from '@angular/material/dialog'
 import { scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
+import { cardPageDialog, holdWidthBehind, releaseWidthBehind } from '../bird-card/card-page-dialog'
 import { TO_THE_LIST } from '../bird-card/card-page-bar/card-page-bar.component'
 import { BonusCardDetailComponent } from '../bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { AnalyticsService } from '../analytics.service'
@@ -178,25 +179,15 @@ export class DisplayComponent implements OnInit {
   }
 
   // A bird's or a hummingbird's page: the dialog, the size of the window, with the site's background
-  // behind it in place of the dimmed list. The size is the overlay's own (`100%`), not the window's
-  // (`100vw`).
+  // behind it in place of the dimmed list (`cardPageDialog`, which the daily puzzle opens a card with
+  // as well).
   private openPage(card: BirdCard, id: string) {
     const pages = [this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID]
     this.holdListWidth()
-    this.dialog.open(BirdCardDetailComponent, {
-      // The page is told whether it was opened from a rules question: the way back in its bar then
-      // reads "Back to the question" and closes the page as Close does.
-      data: { card, fromQuestion: isRulingsUrl(this.returnUrl) },
-      panelClass: ['card-detail-panel', 'card-page-panel'],
-      backdropClass: 'card-page-backdrop',
-      closeOnNavigation: false,
-      height: '100%',
-      width: '100%',
-      maxWidth: '100%',
-      id,
-      autoFocus: 'dialog',
-      ariaLabelledBy: 'bird-dialog-title',
-    }).afterClosed().subscribe(how => {
+    // The page is told whether it was opened from a rules question: the way back in its bar then
+    // reads "Back to the question" and closes the page as Close does.
+    const page = this.dialog.open(BirdCardDetailComponent, cardPageDialog(id, { card, fromQuestion: isRulingsUrl(this.returnUrl) }))
+    page.afterClosed().subscribe(how => {
       if (pages.every(other => other === id || !this.dialog.getDialogById(other)))
         this.releaseListWidth()
       if (![...pages, this.BONUS_DIALOG_ID].every(other => other === id || !this.dialog.getDialogById(other)))
@@ -216,17 +207,14 @@ export class DisplayComponent implements OnInit {
   // closes: over three seconds each with the whole list scrolled in, against under half a second.
   // So the list is held at the width it has until the page has closed and its scrollbar is back.
   private holdListWidth() {
-    const body = document.body
-    if (!body.style.width)
-      body.style.width = `${body.getBoundingClientRect().width}px`
+    holdWidthBehind(document)
   }
 
   // The scrollbar has to be back before the list is let go: a browser finds out that a window needs
   // one by laying the page out without it first, and that pass is the whole list at the wider width
   // again unless the list is still held. Asking for a measure is what makes the browser do it now.
   private releaseListWidth() {
-    document.documentElement.getBoundingClientRect()
-    document.body.style.removeProperty('width')
+    releaseWidthBehind(document)
   }
 
   openBonusDialog(card: BonusCard) {

@@ -198,15 +198,23 @@ async function compose({ text, nameMax, nameMin, fitNameSource }) {
     const r = el.getBoundingClientRect()
     return r.width > 0 && r.height > 0 && (r.right > card.right + 1 || r.bottom > card.bottom + 1)
   }).map(label)
-  return { nameSize, smallest, smallestAt, clipped, outside }
+  // What the card in the picture is drawn with: its backgrounds, of which the bird is one, and its symbols.
+  const pictures = [...backgrounds, ...[...slot.querySelectorAll('img')].map(img => img.currentSrc || img.src)]
+  return { nameSize, smallest, smallestAt, clipped, outside, pictures }
 }
 
 const COMPONENTS = { Bird: 'app-bird-card', Hummingbird: 'app-hummingbird-card', Bonus: 'app-bonus-card' }
 
 // The value of the app's `assetPack` cookie that means the silhouettes (SILHOUETTES in
-// src/app/store/asset-packs.ts), and what a card drawn with any other pack asks for.
+// src/app/store/asset-packs.ts), and what a card drawn with any other pack is drawn with.
 export const PREVIEW_ASSET_PACK = 'silhouette'
 const OTHER_ART = /\/assets\/cards\/birds-[^/]+\//
+
+// The pictures of an art pack among the ones a card in a preview is drawn with. It is the card that
+// is looked at, and not what the page around it asks for: a bird's page shows the fan art the site
+// has of the bird in a part of its own, whatever pictures are chosen for the cards, and that part
+// is not in the preview.
+export const otherArt = pictures => pictures.filter(picture => OTHER_ART.test(picture))
 
 // Opens one page on the build and returns a function that draws a card on it. `warmup` cards are
 // drawn once first and thrown away: a face loads when text first uses it (Jost 300 italic, Open
@@ -230,7 +238,6 @@ async function openRenderer(browser, outDir, warmup = []) {
   context.on('requestfinished', request => {
     const url = request.url()
     if (!url.startsWith(ORIGIN + '/') && !url.startsWith('data:')) errors.push(`request left the build: ${url}`)
-    if (OTHER_ART.test(url)) errors.push(`a preview was drawn with an art pack: ${url}`)
   })
   await page.goto(`${ORIGIN}${BASE}`)
   await page.addStyleTag({ content: DIALOG_CSS + FRAME_CSS })
@@ -278,6 +285,8 @@ async function openRenderer(browser, outDir, warmup = []) {
     const image = await page.screenshot({
       type: 'jpeg', quality: PREVIEW.quality, clip: { x: 0, y: 0, width: PREVIEW.width, height: PREVIEW.height },
     })
+    const art = otherArt(metrics.pictures)
+    if (art.length) errors.push(`a preview was drawn with an art pack: ${art.join(', ')}`)
     if (errors.length) throw new Error(`card-previews: while drawing card ${card.id}: ${errors.join('; ')}`)
     return { image, metrics }
   }

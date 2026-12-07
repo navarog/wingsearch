@@ -1,0 +1,415 @@
+{
+ "bird": "Meliphaga lewinii",
+ "slug": "lewins-honeyeater",
+ "sheet": "page-more.css",
+ "name": "Lewin's Honeyeater",
+ "works": [
+  "gould1865"
+ ],
+ "cite_every_page": true,
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "Even when it is hidden among the leaves, its loud ringing whistle always gives it away.",
+    "on": [
+     "voice"
+    ]
+   },
+   "more": {
+    "id": "ff1b",
+    "say": "It pours the note out continually through the months of spring and summer.",
+    "on": [
+     "voice"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "The writer was often able to come within a few yards of it without alarming it in the least.",
+    "on": [
+     "tame"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "The nest the writer found was shaped like a cup and hung by its brim, like the nests of the rest of its group.",
+    "on": [
+     "nest"
+    ]
+   },
+   "more": {
+    "id": "ff3b",
+    "say": "It was in the thickest part of a creeping plant that hung over a small pool.",
+    "on": [
+     "nest"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "Behind the ears it has an oval spot of fine yellow.",
+    "on": [
+     "look"
+    ]
+   },
+   "more": {
+    "id": "ff4b",
+    "say": "The book also calls it the Yellow-eared Honey-eater.",
+    "on": [
+     "common"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "It is beautifully pictured in Lewin’s “Birds of New Holland”.",
+    "on": [
+     "lewin"
+    ]
+   },
+   "more": {
+    "id": "ff5b",
+    "say": "Swainson proposed the name Lewinii for it, and the book adopts that name.",
+    "on": [
+     "lewin"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "With two other birds of its group, it seeks honey and insects among hanging creepers.",
+   "on": [
+    "gbrush",
+    "syn4"
+   ],
+   "why": "on the page under “What it eats”"
+  },
+  {
+   "say": "It lays two eggs, pearly white, spotted with purplish brown.",
+   "on": [
+    "eggs"
+   ],
+   "why": "kept in reserve; five are on the page"
+  },
+  {
+   "say": "Male and female are alike in colour, but the female is smaller.",
+   "on": [
+    "sexes"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "It prefers low shrubby trees to bigger ones.",
+   "on": [
+    "tame"
+   ],
+   "why": "on the page under “Where it lives”"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "delapouite/flying-beetle",
+    "word": {
+     "id": "eat1",
+     "word": "food",
+     "from": "insects",
+     "to": "insects"
+    }
+   },
+   {
+    "icon": "lorc/pollen-dust",
+    "word": {
+     "id": "eat2",
+     "word": "food",
+     "from": "the pollen of flowers",
+     "to": "the pollen of flowers"
+    }
+   },
+   {
+    "icon": "delapouite/berries-bowl",
+    "word": {
+     "id": "eat3",
+     "word": "food",
+     "from": "occasionally fruits and berries",
+     "to": "occasionally fruits and berries"
+    }
+   },
+   {
+    "icon": "lorc/dripping-honey",
+    "word": {
+     "id": "eat4",
+     "word": "gbrush",
+     "from": "honey",
+     "to": "honey",
+     "also": [
+      "syn4"
+     ]
+    },
+    "whose": true
+   }
+  ],
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "Like the rest of its group, it feeds on insects and the pollen of flowers, and now and then on fruits and berries.",
+     "on": [
+      "food"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb2",
+     "say": "Like two other kinds of its group, it seeks honey and insects among the hanging strands of Tecoma and other creepers.",
+     "on": [
+      "gbrush",
+      "syn4"
+     ]
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "none": "Its length is in no book we have read.",
+   "looked": "Gould, 1865, vol. 1, pp. 503–504 (the whole account of this bird): no length; the only size it gives is that of the eggs (“eleven and a half lines long by eight lines broad”). Wikidata, item Q657063, read on 4 December 2026 at 19:24 UTC: no length."
+  },
+  "bars": [],
+  "wingspan": {
+   "id": "span",
+   "none": "Its wingspan is in no book we have read.",
+   "looked": "Gould, 1865, vol. 1, pp. 503–504: none. Wikidata, item Q657063, read on 4 December 2026 at 19:24 UTC: no wingspan."
+  },
+  "weight": {
+   "id": "weight",
+   "wikidata": "mass_m",
+   "also": {
+    "id": "weightf",
+    "wikidata": "mass_f"
+   }
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "It is olive-green above, and the same colour but paler below.",
+     "on": [
+      "look"
+     ]
+    },
+    "more": {
+     "id": "look1b",
+     "say": "Round the eyes it is blackish, and below the eye runs a narrow stripe of yellow.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "Its bill is black at the tip and yellow at the base. Its legs are a purplish flesh-colour.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "Male and female are alike in colour, but the female is smaller.",
+     "on": [
+      "sexes",
+      "gsize"
+     ]
+    },
+    "more": {
+     "id": "look3b",
+     "say": "The young soon take on the feathers of the grown birds, but their colour is not so rich.",
+     "on": [
+      "sexes"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": "AU-NSW",
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "common",
+      "from": "very common in New South Wales",
+      "to": "very common in New South Wales"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "common",
+      "from": "all parts of the river Hunter",
+      "to": "all parts of the river Hunter"
+     },
+     "why": "a river, not a land"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "common",
+      "from": "the Liverpool and other ranges",
+      "to": "the Liverpool and other ranges"
+     },
+     "why": "ranges, not a land; no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "common",
+      "from": "South Australia",
+      "to": "South Australia"
+     },
+     "why": "the writer saw none there and does not believe the bird goes so far to the west"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "The map fills New South Wales whole. The book also names a river and some ranges; they are not drawn, and “About this map” lists them.",
+   "on": [
+    "common"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It is very common in New South Wales, where it lives in the thick brushes.",
+     "on": [
+      "common"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "The writer found it especially plentiful in all parts of the river Hunter, and on the Liverpool and other ranges.",
+     "on": [
+      "common"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "The writer saw none in South Australia, and does not believe it goes so far to the west.",
+     "on": [
+      "common"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "It prefers low shrubby trees to bigger ones.",
+     "on": [
+      "tame"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "The book’s own name for it is Ptilotis lewinii, Lewin’s Honey-eater.",
+     "on": [
+      "H:s"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "nam2",
+     "say": "In its text the book calls it the Yellow-eared Honey-eater.",
+     "on": [
+      "common"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its names in the book",
+  "list": [
+   {
+    "year_of": "gould1865",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "Lewin’s Honey-eater.",
+      "to": "Lewin’s Honey-eater."
+     },
+     {
+      "id": "name2",
+      "word": "common",
+      "from": "The Yellow-eared Honey-eater",
+      "to": "The Yellow-eared Honey-eater"
+     },
+     {
+      "id": "name3",
+      "word": "syn2",
+      "from": "Ptilotis lewinii",
+      "to": "Ptilotis lewinii"
+     },
+     {
+      "id": "name4",
+      "word": "syn1",
+      "from": "Meliphaga chrysotis",
+      "to": "Meliphaga chrysotis"
+     },
+     {
+      "id": "name5",
+      "word": "syn4",
+      "from": "Ptilotis chrysotis",
+      "to": "Ptilotis chrysotis"
+     },
+     {
+      "id": "name6",
+      "word": "syn3",
+      "from": "Spot-eared Creeper",
+      "to": "Spot-eared Creeper"
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "The page has no picture beside the fun facts: the book (Gould’s handbook of 1865) has no pictures. No picture was taken from anywhere else.",
+  "No length and no spread of wings are on the page: the book’s account gives neither (the only size is that of the eggs), and Wikidata’s item has neither. So this page has no ruler and no bar against the Wood-Pigeon.",
+  "The weight is Wikidata’s: 36 g for a grown male, 32 g for a grown female. Wikidata cites the “Handbook of Australian, New Zealand and Antarctic Birds”, which was not read; its item page names as publishers Oxford University Press and the Royal Australasian Ornithologists Union. (Whether a figure that rests on that handbook may be shown was put to the owner. Ruled 5 Dec 2026: the weight stays, marked as Wikidata’s with its reference.)",
+  "“Honey” is said by the book of three birds by name, “P. chrysotis” among them. That P. chrysotis is this bird rests on the book’s own list of names for it (“Ptilotis chrysotis, Gould, Birds of Australia”); both passages are behind the ⓘ, and the tile says whose food it is.",
+  "The icons are near fits: a flying beetle for “insects”, a cloud of pollen for “the pollen of flowers”, a bowl of berries for “occasionally fruits and berries” (one tile for the book’s two words), dripping honey for “honey”. The book’s word stands under each (decision 7).",
+  "“Very common in New South Wales” fills New South Wales whole. The river Hunter and the Liverpool range are listed and not drawn (they are no areas of the map; both lie in what is filled). South Australia is listed as a place where the writer saw none. Where else the bird lives, the book does not say here.",
+  "The small unfilled patch inside New South Wales is today’s Australian Capital Territory, which is an area of its own in the map’s set (as is the Jervis Bay Territory on the coast). The book of 1865 names New South Wales only, and the map fills the area of that name as it is today. Filling the patch would rest on the site’s own knowledge of the old border, not on the book. (Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.)",
+  "“Its group” stands for the book’s “genus” (“like the rest of its group”): the site’s plain word.",
+  "The book’s own name for the bird is Ptilotis lewinii; in its text it calls it the Yellow-eared Honey-eater. The page’s title, “Lewin’s Honeyeater”, is the site’s. The list under “The name” mixes English and scientific names, so its label says “Its names in the book”.",
+  "The nest is one nest, the one the writer found; the page says so (a first wording made it the bird’s nest in general, and the second reader doubted it).",
+  "“Beautifully pictured” stands for the book’s “beautifully figured”."
+ ]
+}

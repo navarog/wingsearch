@@ -64,6 +64,11 @@ export const WORDS = {
   oneGuessLeft: 'One guess left.',
   twin: 'Same clues, another bird',
   todaysBird: 'Today\'s bird',
+  // What the button of a guess's row is called, which holds the bird's picture, and the day's bird's
+  // card in the reveal: either opens the bird's card.
+  openCard: 'Open the card of {bird}',
+  // The way back in the bar of a card that was opened from a row. {name} is the puzzle's name.
+  backTo: 'Back to {name}',
 
   legend: 'What the tiles say',
   legendHit: 'the same as today\'s bird',
@@ -88,7 +93,6 @@ export const WORDS = {
   solvedIn: 'Solved in {n}!',
   outOfGuesses: 'Out of guesses',
   gaveUp: 'Not this time',
-  seeCard: 'See the whole card',
   share: 'Share',
   shareSays: 'What is shared: the squares, the number of the puzzle and the link. No names and no clues.',
   sharedDone: 'Shared.',
@@ -99,7 +103,6 @@ export const WORDS = {
   shareHint: '1 hint',
   shareHints: '{n} hints',
   nextBird: 'Next bird in {h} h {m} min',
-  picture: 'Picture of {name}',
 
   played: 'Played',
   won: 'Won',
@@ -111,6 +114,11 @@ export const WORDS = {
   // An event or a parameter more makes this sentence untrue; change the two together.
   counted: 'If you accepted cookies, Google Analytics counts that you opened the day\'s puzzle, the number of each guess, '
     + 'and whether you solved it, gave up or shared it. It is never sent a bird\'s name or anything you typed.',
+  // What the count without cookies is told of a game, for every visitor: the two requests of
+  // CountService.birdle. Shown only while the site has a views address (see count.service.ts).
+  // Two lines of the how-to-play sheet on a phone 390px wide, which then still shows all it says
+  // on a screen 844px tall: a longer sentence is a third line, and the sheet's last line is cut.
+  countedAll: 'Every game is counted without cookies at its start and its end, with the puzzle\'s number alone.',
   notKept: 'This browser does not let the page keep anything, so your results and streak last only until the page is closed.',
   clear: 'Clear my results',
   clearSure: 'Clear every result and the streak?',

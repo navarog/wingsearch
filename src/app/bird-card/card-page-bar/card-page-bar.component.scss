@@ -32,6 +32,12 @@ $bar-phone: 48px;
     }
 }
 
+// The words of the way back are set anew when their font comes, a pixel or two from where they
+// were. So it is shown with the sheet's content, once the fonts are here (`arriving` is the page's).
+:host-context(.arriving) .back {
+    visibility: hidden;
+}
+
 .bar-name {
     flex: 1 1 0;
     min-width: 0;

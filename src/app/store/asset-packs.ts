@@ -6,6 +6,9 @@ export const SILHOUETTES = 'silhouette'
 /** The historical plates: public-domain bird plates, credited in `assets/data/plates.json`. */
 export const PLATES = 'plates'
 
+/** Robbie's hand-drawn birds: fan art, for the cards the index lists under this name. */
+export const ROBBIE = 'robbie'
+
 /**
  * What a visitor who has chosen nothing sees. The choice is stored only when it differs from this,
  * so changing the value changes the site for everyone who has not picked a pack themselves.
@@ -16,6 +19,12 @@ const covers = (assetPack: string, id: number): boolean => !!ExtraAssets[assetPa
 
 /** Whether the historical plates have a picture for this card. */
 export const hasPlate = (id: number): boolean => covers(PLATES, id)
+
+/**
+ * Whether Robbie has drawn this card's bird. The card's page shows the drawing in its "Fan art"
+ * part whatever pack is chosen for the cards, so this asks the index and not the choice.
+ */
+export const hasRobbieDrawing = (id: number): boolean => covers(ROBBIE, id)
 
 /** Whether this card is drawn with a historical plate while `assetPack` is the chosen pack. */
 export const showsPlate = (assetPack: string, id: number): boolean => assetPack === PLATES && hasPlate(id)

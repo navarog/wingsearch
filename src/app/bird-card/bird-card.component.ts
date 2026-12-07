@@ -120,7 +120,7 @@ export class BirdCardComponent implements OnInit {
   }
 
   /**
-   * A historical plate is shown as it was drawn, and about half of them face the other way than the
+   * A historical plate is never mirrored, and about half of them face the other way than the
    * printed card, whose direction is what the beak goals count. So a card that shows a plate also
    * shows the printed direction, in the grid as well as in the detail dialog.
    */

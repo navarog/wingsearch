@@ -1,0 +1,496 @@
+{
+ "about": "What the second reader of the pictures said of each text that describes or credits a picture. The reader saw the picture and the words, nothing else of the work. A text of a page that is not in this list, word for word, counts as not read, and the record test fails.",
+ "readings": [
+  {
+   "figure": "buller1888-plate-wrybill",
+   "kind": "alt",
+   "text": "A small grey and white shore bird with a long black bill and a dark band on its breast, standing on sand before a rock.",
+   "agrees": true,
+   "remark": "The crop shows one bird, brownish grey above and white below, with a long thin black bill, a dark scaly band across the breast and dark grey legs, stepping on pebbly sand at the water's edge in front of a weed-covered rock; every claim holds. It leaves out the two orange feet of a second bird that stand on the rock at the top left edge of the crop, which a blind visitor would probably want to hear about (the note covers it).",
+   "reader": "a second reader in a fresh context, who saw the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "buller1888-plate-wrybill",
+   "kind": "credit",
+   "text": "Part of a plate by J. G. Keulemans, in Buller, 1888.",
+   "agrees": true,
+   "remark": "The small lettering under the plate at the left reads \"J.G.KEULEMANS DELt & LITH\" (the t small and raised), so the name and its spelling are right, and the page does show only the lower part of the plate. The printer's line at the right, \"JUDD & Cº LIMITED, IMP\", is not mentioned, which is an omission and not an error.",
+   "reader": "a second reader in a fresh context, who saw the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "buller1888-plate-wrybill",
+   "kind": "note",
+   "text": "The orange feet at the top are another bird’s: the plate shows two.",
+   "agrees": true,
+   "remark": "The whole plate shows two birds: above, standing on the rock, a brown-backed bird with black face and breast and orange legs, lettered \"SAND PLOVER. THINORNIS NOVÆ ZEALANDIÆ.\"; below, the grey bird, lettered \"WRY-BILLED PLOVER. ANARHYNCHUS FRONTALIS.\". The two orange feet at the top of the crop are the feet of the upper bird.",
+   "reader": "a second reader in a fresh context, who saw the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "coues-fig460",
+   "kind": "alt",
+   "text": "An old black-and-white picture from the book: two falcons on a rock, the nearer one facing us, the other behind it, seen from the side.",
+   "agrees": true,
+   "remark": "The picture is an uncoloured engraving of two falcons: the nearer one sits on a rock ledge at the lower right, body turned to the right and head turned full face to the viewer; the other sits on a higher rock behind it to the left, seen from the side and a little from behind, head in profile. Every claim holds; strictly only the head of the nearer bird faces us, and the bushes in the right background are not mentioned.",
+   "reader": "a second reader in a fresh context, who saw the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "coues-fig460",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 669. The book took the cut from Brehm and does not name who drew it.",
+   "agrees": true,
+   "remark": "The caption reads \"FIG. 460. — Peregrine Falcon, or Duck Hawk, ⅓ nat. size. (From Brehm.)\" (the fraction is tiny; I read it as one third) and names no draughtsman or engraver, so both claims hold for the caption. I can vouch only for this caption and picture, not for the rest of the book; there are loose strokes on the rock at the lower left that might be a signature, but I cannot read any name in them (see the answer to the extra question).",
+   "reader": "a second reader in a fresh context, who saw the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "cassin-plate2",
+   "kind": "alt",
+   "text": "An old coloured plate: two black, white and red woodpeckers on the trunk of a tree.",
+   "agrees": true,
+   "remark": "The coloured plate shows two woodpeckers with red crowns and black bodies clinging to one tree trunk: one upright in the middle, seen from behind, with white patches on wing and rump; one at the lower left, half behind the trunk, with a white breast streaked black. Every claim holds. It leaves out that the forehead and throat of both birds are pale yellow, not white, and that a vine with green leaves hangs around the trunk.",
+   "reader": "a second reader in a fresh context, who saw the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "cassin-plate2",
+   "kind": "credit",
+   "text": "Plate 2 of Cassin, 1853–55: drawn by Geo. G. White, put on stone by W. E. Hitchcock, printed and coloured by J. T. Bowen.",
+   "agrees": true,
+   "remark": "The lettering reads \"Geo.G.White,del\" at the left, \"Drawn on stone by W.E.Hitchcock\" in the middle and \"Lith.Printed & Col.d by J.T.Bowen,Philad.a\" at the right (the d and the a small and raised), with \"Cassin's Illustrations\" and \"Plate 2\" above the picture. The three names, their spelling and their roles are as the credit gives them.",
+   "reader": "a second reader in a fresh context, who saw the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "coues-fig409",
+   "kind": "alt",
+   "text": "An old black-and-white drawing of the head of a woodpecker, seen from the side.",
+   "agrees": true,
+   "remark": "The picture shows the head and neck of a bird in profile, facing right, with a long straight pointed bill, in black line work; nothing the text says is missing from the picture and nothing in it is wrong. That the bird is a woodpecker is borne out by the caption: “Fig. 409. — Californian Woodpecker, nat. size.” Small points only: the neck is shown as well as the head, and the paper behind the drawing looks cream, not white.",
+   "reader": "a second reader in a fresh context, who saw the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 2
+  },
+  {
+   "figure": "coues-fig409",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 596. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name.",
+   "agrees": true,
+   "remark": "The caption under the drawing reads: “FIG. 409. — Californian Woodpecker, nat. size. (Ad. nat. del. E. C. (Bill at a minimum.)”, with “E. C.” standing at the start of the second line and no written-out name of a drawer anywhere in it. The quoted words “Ad. nat. del. E. C.” are there letter for letter, and their meaning, the book, the year and the page follow from the facts taken as given. The text only says that the letters match the initials of Elliott Coues and that the caption gives no name; it does not state as certain that Coues made the drawing, so nothing goes beyond what is seen, read or given.",
+   "reader": "a second reader in a fresh context, who saw the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 3
+  },
+  {
+   "figure": "coues-fig316",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 469. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols.",
+   "agrees": true,
+   "remark": "The caption reads, letter by letter: “FIG. 316. — Marsh Blackbird, ♂, reduced. (Sheppard del. Nichols sc.)”, with the line broken after “del.”. The quoted words “Sheppard del. Nichols sc.” are exactly as printed, and “drawn by Sheppard, engraved by Nichols” is the plain meaning of del. and sc.; no maker is claimed beyond what the caption prints. The page number is taken as given.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering and the corners enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 1
+  },
+  {
+   "figure": "coues-fig265",
+   "kind": "alt",
+   "text": "An old black-and-white drawing: a small bird with a dark breast and a striped head, standing on the ground among low plants.",
+   "agrees": true,
+   "remark": "The picture is a soft grey-toned picture made with a brush in washes and printed as a halftone, not a line engraving; “drawing” is true in the wide sense, though “wash drawing” would be more exact. The bird stands in side view on a low mound of earth, with a grass tuft at the right and sprays of small paired leaflets behind and beside it; its breast and belly are black, and its head has a dark crown, a white stripe over the eye and a dark line behind the eye. “Small” is only probable, from the short thick bill and the grass blades beside it. Left out for a blind visitor: it faces right, the face and throat are pale, a grey band crosses the back of the neck, the back is streaked, and the dark of the breast runs down to the belly.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering and the corners enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 1
+  },
+  {
+   "figure": "coues-fig265",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 399. The caption names L. A. Fuertes.",
+   "agrees": true,
+   "remark": "The caption reads, letter by letter: “FIG. 265. — Chestnut-collared Longspur. (L. A. Fuertes.)”. The name L. A. Fuertes stands in brackets with no “del.” or other word of role, and the credit says only that the caption names him, which is true and claims no more than the caption prints. The page number is taken as given.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering and the corners enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 1
+  },
+  {
+   "figure": "coues-fig469",
+   "kind": "alt",
+   "text": "An old black-and-white engraving: a hawk-like bird perched on top of a wooden post.",
+   "agrees": true,
+   "remark": "The picture is a line engraving (the caption itself calls it “the cut”): a bird of prey with a hooked bill and a large eye, its head turned to the right, sits upright with its claws gripping the flat top of a thick wooden post that shows grain and a knot. Every claim is true. Left out for a blind visitor: the dark back and wings, a dark scaly band across the upper breast above a pale spotted and barred belly, a barred tail hanging down behind the post, a strap with three studs round the post holding a splintered branch stub at the right, and a background of plain horizontal lines.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering and the corners enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 1
+  },
+  {
+   "figure": "coues-fig469",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 688. The caption says “From Brehm”; it does not name who drew the picture.",
+   "agrees": true,
+   "remark": "The caption on the page reads: “FIG. 469. — Buteo vulgaris of Europe, [a small fraction, 1/6 or 1/8, too small for me to be sure] nat. size; not distinguishable in the cut from one of the plumages of B. swainsoni. (From Brehm.)”. The words “From Brehm” are as printed (with a full stop inside the bracket), and the caption names no draughtsman or engraver, so both claims are true and no maker is claimed. Not an untruth, but worth knowing: the credit leaves out that the caption says the cut shows Buteo vulgaris of Europe; I do not judge the species, I only report what the caption prints. The page number is taken as given.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering and the corners enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 1
+  },
+  {
+   "figure": "coues-fig316",
+   "kind": "alt",
+   "text": "An old black-and-white engraving: a dark bird with a pale patch at the shoulder of each wing, perched on a bent, jointed stalk among long leaves.",
+   "agrees": true,
+   "remark": "The picture is a monochrome line engraving in black ink on yellowed paper (fine hatching throughout; the caption on the book page says 'del.' and 'sc.', i.e. drawn and engraved), and the bird is dark all over. Two pale, scallop-edged patches are visible: a large one at the bend (shoulder) of the near wing and a smaller one above the back just behind the neck, which is the shoulder of the far wing; this second one is partly hidden by the body, so 'each wing' is true but only probably for the exact place of the far patch. Both feet grip a thick stalk that rises steeply from the lower left, has one clear ringed joint and changes direction there, so 'bent, jointed stalk' holds (only one joint is plainly visible), and long blade-like leaves stand behind and around the bird. Left out, and what a blind visitor would miss: the bird crouches forward with its body nearly level, head and sharp, pointed, cone-shaped bill pointing right, a pale-ringed eye, the wings held slightly away from the body, and the tail raised and fanned at the upper left; there is also a tiny engraver's mark at the lower left.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering and the corners enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 2
+  },
+  {
+   "figure": "coues-fig625",
+   "kind": "alt",
+   "text": "An old black-and-white picture from the book: three white swans on dark water, two large ones in front and a smaller one behind.",
+   "agrees": true,
+   "remark": "Every claim holds. Black-and-white: yes, a grey printed reproduction, black ink on cream paper. Three white swans: yes, I count three and no other bird. Dark water: yes, dark rippled water fills the picture. Two large ones in front: yes, they fill the right and middle, one overlapping the other, both with long upright necks, heads in profile turned to the right, bills dark. A smaller one behind: yes, drawn much smaller at upper left, further off, its neck curved and its bill pointed down. Left out, not misleading: the dark bills of the two large swans; a darker band (bank or reeds) along the top edge; a small dark lump at the water line under the tail of the front swan (probably a foot, I cannot tell for sure); and hand lettering in the lower left corner of the picture, which I read as 'D. G. Elliot' over 'and Edwin Sheppard.'",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 201
+  },
+  {
+   "figure": "coues-fig625",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 894. The book took the picture from “Wild Fowl of North America,” by D. G. Elliot.",
+   "agrees": false,
+   "remark": "What the text does say holds; I mark it as not agreeing because of what it leaves out. Page number: no printed page number is visible in any of the pictures I was given (the page view shows only the figure, its caption and a few lines of body text), so 'p. 894' cannot be checked by eye; I take it from the line given as fact. Caption: I read it as 'FIG. 625. — Trumpeter Swan. (From “Wild Fowl of North America,” by D. G. Elliot.)'. The quoted title matches letter by letter, with the comma inside the closing quotation marks, and 'D. G. Elliot' is spelled with one t and three full stops as in the credit. Left out: the picture itself carries hand lettering in its lower left corner, on two lines, which I read as 'D. G. Elliot' and under it 'and Edwin Sheppard.' (the first letters stand hard against the frame; the 'a' of 'and' is partly lost and I cannot be sure of the full stops after D and G, but 'Elliot', 'Edwin' and 'Sheppard' are plain in the full-size lower-left piece). This line is the one that tells a visitor who made the picture, and it gives only Elliot's name, and only as the writer of the other book; a second name that stands in the picture, Edwin Sheppard, is not mentioned. A reader is left to think Elliot alone stands behind the picture. That is misleading by omission for a credit.",
+   "better": "From Coues, 1903, p. 894. The caption says the picture is from “Wild Fowl of North America,” by D. G. Elliot. The picture is signed in its lower left corner: D. G. Elliot and Edwin Sheppard.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 201
+  },
+  {
+   "figure": "coues-fig314",
+   "kind": "alt",
+   "text": "An old black-and-white picture from the book: a bird with a black face and breast and a pale patch on the back of its head, perched on a stump among leafy twigs.",
+   "agrees": true,
+   "remark": "The claims hold, two of them loosely. Black-and-white: yes, an engraving in black line on cream paper, set in an oval of ruled lines. One bird: yes, seen from the side, facing left. Black face and breast: yes; the whole head, throat, breast and belly are black. Pale patch on the back of its head: there is a pale band right behind the black cap, across the nape where head and back meet; 'back of the neck' would be more exact, but it is where the text points. Perched on a stump: it grips a thick, upright, bark-covered stem that rises from the bottom edge and ends under the bird's belly, one foot on its top and one lower on its side; the base is cut off by the picture edge, so I cannot tell whether it is a tree stump or the broken stub of a thick branch, but 'stump' is fair. Among leafy twigs: yes, sprays of narrow leaves at lower left, lower right and behind the head. Left out, to be remarked: the pale band on the nape is not the only pale part; the shoulders and the lower back down to the rump are pale too, so the bird is black below and largely pale above, with dark wings and a dark tail of pointed feathers. The bill is thick and slightly open. Small initials stand in the picture: 'E.S.' at the foot of the stem and 'H.H.N.' at lower right. None of this makes the text untrue, but a blind visitor would get a truer picture if the pale shoulders and lower back were named.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 201
+  },
+  {
+   "figure": "coues-fig314",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 465. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols.",
+   "agrees": true,
+   "remark": "Holds. Page number: no printed page number is visible in the pictures I was given, so 'p. 465' cannot be checked by eye; I take it from the line given as fact. Caption: I read it as 'FIG. 314. — Bobolink, ♂, reduced. (Sheppard del. Nich-' and on the next line 'ols sc.)'. The quoted words match letter by letter: capital S, 'Sheppard' with two p, 'del.' with full stop, 'Nichols' (divided in print as 'Nich-ols' at the line end; joining it is right), 'sc.' with full stop. 'del.' and 'sc.' are the usual short forms for drew and engraved, so 'drawn by Sheppard, engraved by Nichols' is what the lettering says. The small initials in the picture agree with it: 'E.S.' at the foot of the stem, 'H.H.N.' at lower right. The credit does not mention these initials, nor the caption's words '♂, reduced'; that takes nothing away from its truth.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 201
+  },
+  {
+   "figure": "coues-fig195",
+   "kind": "alt",
+   "text": "An old black-and-white picture from the book: a bird with a dark back and a pale breast on a thin twig among large leaves, its bill open.",
+   "agrees": true,
+   "remark": "Every claim holds. Black-and-white: yes, a grey printed reproduction of a wash drawing. One bird: yes, seen from the side, facing right, its long tail pointing left. Dark back: yes, head, back, wings and tail are dark grey. Pale breast: yes, throat and breast are lighter than the back and the belly is white. On a thin twig: yes, both feet grip a thin slanting twig. Among large leaves: yes, five or six large leaves with toothed edges, behind, below and to the right of the bird. Bill open: yes, the dark, slightly curved bill is plainly open. Left out, not misleading: white round the eye with a white line running forward from it to the bill; a few small bristly fruits or buds hanging from the twig; and the hand-lettered signature 'L. A. Fuertes.' under the bird.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 201
+  },
+  {
+   "figure": "coues-fig195",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 339. The picture is signed L. A. Fuertes.",
+   "agrees": true,
+   "remark": "Holds. Page number: no printed page number is visible in the pictures I was given, so 'p. 339' cannot be checked by eye; I take it from the line given as fact. Signature: hand lettering stands inside the picture, below the bird and right of the twig; I read it letter by letter as 'L. A. Fuertes.' (written with points between the letters, 'L·A·Fuertes.', and a full stop at the end). The caption itself reads only 'FIG. 195. — Yellow-breasted Chat.' and gives no name; the credit rightly says the picture is signed and does not say the caption names anyone.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 201
+  },
+  {
+   "figure": "coues-fig196",
+   "kind": "alt",
+   "text": "An old black-and-white drawing of the head of a bird, seen from the side, with a white line above the eye and white round the eye.",
+   "agrees": true,
+   "remark": "The claims hold. Black-and-white drawing: yes, an engraving in black line on cream paper. Head of a bird, seen from the side: yes, head and upper neck only, in profile, facing left. White line above the eye: yes, a white stripe runs from the base of the bill back to the top of the eye; most of its length lies between bill and eye, and it ends over the front of the eye. White round the eye: yes, a white beaded ring round the eye and a white patch below it. Left out, not misleading: the rest of the head is dark; the bill is stout, curved and closed; a white stripe runs down from the corner of the bill, and the throat is pale with short dark flecks. No lettering inside the drawing.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 201
+  },
+  {
+   "figure": "coues-fig196",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 339. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name.",
+   "agrees": true,
+   "remark": "Holds. Page number: no printed page number is visible in the pictures I was given, so 'p. 339' cannot be checked by eye; I take it from the line given as fact. Caption: I read it as 'FIG. 196. — Yellow-breasted Chat, nat.' and on the next line 'size. (Ad. nat. del. E. C.)'. The quoted words match letter by letter: capital A, 'Ad.' 'nat.' 'del.' each with a full stop, then 'E.' and 'C.' each with a full stop, before the closing bracket. 'Ad nat. del.' is the usual short form for drew from nature, so 'drawn from nature by E. C.' is what the lettering says. E and C are the first letters of Elliott Coues, the writer named in the line given as fact. The caption gives initials only and no name, as the credit says. No signature or lettering inside the drawing.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 201
+  },
+  {
+   "figure": "coues-fig245",
+   "kind": "alt",
+   "text": "An old black-and-white picture from the book: two finches on a pine branch among long needles and cones; the tips of the nearer one’s bill cross.",
+   "agrees": true,
+   "remark": "The claims hold. Black-and-white: yes, an engraving in black line on cream paper, set in an oval of ruled lines. Two birds: yes, two stout small birds with short thick bills; the caption calls them 'Common Crossbill, ♂ ♀', and 'finches' fits their look. On a pine branch: the nearer bird's feet grip a thick, ringed-bark branch that slants up from the bottom edge; the further bird is half hidden behind it, so its feet are not seen. Long needles: yes, fans of long straight needles spread behind the birds to left and right, with tufts of shorter needles below. Cones: there are four or five small oval, scaly bodies on the twigs below the birds, which I take for small cones (they could be buds); they are small and easy to miss. Tips of the nearer one's bill cross: yes, in the full-size upper-left piece the upper tip hooks down and the lower tip rises past it. Left out, not misleading: the nearer bird faces left and shows its whole body with a darker wing and a forked tail; the further one faces right and only its head and shoulders show; its bill is hooked, and I cannot make out for sure whether its tips cross. Small initials in the picture: 'H.H.N.' at lower left and what looks like 'E.S.' beside the foot of a twig.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 201
+  },
+  {
+   "figure": "coues-fig245",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 385. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols.",
+   "agrees": true,
+   "remark": "Holds. Page number: no printed page number is visible in the pictures I was given, so 'p. 385' cannot be checked by eye; I take it from the line given as fact. Caption: I read it as 'FIG. 245. — Common Crossbill, ♂ ♀, reduced. (Sheppard del. Nichols sc.)', all on one line. The quoted words match letter by letter: 'Sheppard' with two p, 'del.' with full stop, 'Nichols', 'sc.' with full stop (the print has a wider gap between 'del.' and 'Nichols'). 'del.' and 'sc.' are the usual short forms for drew and engraved, so 'drawn by Sheppard, engraved by Nichols' is what the lettering says. The small initials in the picture agree: 'H.H.N.' at lower left is plain; the other, near the foot of a twig, is faint and I read it as 'E.S.' without being sure of the first letter.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 201
+  },
+  {
+   "figure": "coues-fig246",
+   "kind": "alt",
+   "text": "An old black-and-white drawing of the head of a crossbill, seen from the side; the tips of its bill cross.",
+   "agrees": true,
+   "remark": "Every claim holds. Black-and-white drawing: yes, a grey printed reproduction of a shaded drawing on cream paper. Head of a bird, seen from the side: yes, head and neck only, in profile, facing right. Crossbill: the caption reads 'American Red Crossbill.', and the bill shows it. Tips of its bill cross: yes, plainly; the upper tip curves down past the lower, the lower tip rises past the upper, and a light gap shows between the two halves behind the tips. Left out, not misleading: the head is shaded grey with a darker patch at the back and a darker cheek, the eye is dark with a small highlight, the bill is thick and strongly curved. No lettering inside the drawing.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 201
+  },
+  {
+   "figure": "coues-fig246",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 386. The caption names L. A. Fuertes.",
+   "agrees": true,
+   "remark": "Holds. Page number: no printed page number is visible in the pictures I was given, so 'p. 386' cannot be checked by eye; I take it from the line given as fact. Caption: I read it as 'FIG. 246. — American Red Crossbill. (L. A. Fuertes.)'. The name stands in brackets after the bird's name, letter by letter 'L. A. Fuertes.' with full stops after L and A and at the end. The caption does not say in words what he did (no 'del.' or 'drawn by'), and the credit rightly claims no more than that the caption names him. There is no signature inside the drawing itself.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 201
+  },
+  {
+   "figure": "coues-fig625",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 894. The caption says the picture is from “Wild Fowl of North America,” by D. G. Elliot. The picture is signed in its lower left corner: D. G. Elliot and Edwin Sheppard.",
+   "agrees": true,
+   "remark": "Caption, read letter by letter in the enlarged strip: FIG. 625. — Trumpeter Swan. (From “ Wild Fowl of North America,” by D. G. Elliot.) The credit's report of it holds: the title with its capitals W, F, N, A, the comma before the closing quote mark, and 'by D. G. Elliot' with one t and full stops after D and G. Signature: hand-lettered inside the picture, in its lower left corner, in two lines, the upper 'D. G. Elliot', the lower 'and Edwin Sheppard.' (Sheppard with two p; a full stop at the end). So the place and both names hold as the credit gives them. Hard to read but still legible: the 'G.' is thin and on its own could be taken for 'C.' (the caption's 'D. G. Elliot' supports G); the word 'and' lies in the dark left edge of the picture; the last letter of 'Edwin' is cramped against the S but reads as n. I found no other signature or initials in the other three corners. Left out, without misleading: that the signature is in two lines. Both names that stand in the picture are named, so the credit does not mislead about who made it. The page number is judged in the next record.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 202
+  },
+  {
+   "figure": "coues-fig625",
+   "kind": "page",
+   "text": "The picture stands on the printed page 894 of the book.",
+   "agrees": true,
+   "remark": "Top strip: the number stands at the left end of the running head and reads 8, 9, 4 = 894, followed by 'SYSTEMATIC SYNOPSIS. — LAMELLIROSTRES — ANSERES.' That is the number the text gives. Same page? I cannot prove it from the pictures: the strip's first line of text ('of authors), which is white except as said, and has the bill knobbed. Coscoroba coscoroba,') does not appear in the picture of the figure on its page, whose lines are 'end; culminal ridge at base about horizontal, very broad and flat or even excavated; sides of' above the figure and 'bill there nearly vertical. Nostrils near middle of bill, high up. Legs behind centre of equi-' below it. What speaks for it: both texts are about swans, the running head names the order of ducks, geese and swans, type and paper agree, and an even number at the left fits a left-hand page. For the rest I rely on the file being named as the top of the figure's page.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 202
+  },
+  {
+   "figure": "coues-fig314",
+   "kind": "alt",
+   "text": "An old black-and-white picture from the book: a bird that is black on the head, breast and belly and pale on the back of its neck, its shoulders and its lower back, perched on a stump among leafy twigs.",
+   "agrees": true,
+   "remark": "One bird, in a black-line engraving on cream paper, seen from the side, facing left, bill a little open. Holds: head (crown, face, throat) black; breast and belly black; a pale band across the back of the neck; a long pale patch on the shoulders above the wing; lower back and rump pale. Holds: leafy twigs with narrow leaves behind the neck, at lower left and at lower right. 'Perched on a stump': the bird grips with both feet, one above the other, an upright piece of wood with bark, about as thick as the bird's foot is long; the wood does not come out again above the bird, so it is a short broken-off upright stem — a stump in the sense of a stub, not a broad tree stump on the ground (no ground is shown, and the top of the wood is hidden behind the bird). I let it stand as true; 'upright broken-off stem' would be the more exact word, and this is the weakest point of the text. Left out, without misleading: the bird faces left with open bill; wings and tail are dark, the wing feathers pale-edged, the tail feathers pointed; fine ruled lines make an oval background; small initials 'E.S.' at the foot of the stem and 'H.H.N.' at lower right (a matter for the credit, not the alt). The caption calls the bird a male ('Bobolink, ♂, reduced.'), which the alt does not say.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 202
+  },
+  {
+   "figure": "coues-fig314",
+   "kind": "page",
+   "text": "The picture stands on the printed page 465 of the book.",
+   "agrees": true,
+   "remark": "Top strip: running head 'ICTERIDÆ — AGELÆINÆ: MARSH BLACKBIRDS.' and at its right end the number 4, 6, 5 = 465. That is the number the text gives. Same page? I cannot tell from the pictures: the strip shows the running head only, with no line of text to compare with the lines round the figure ('Southern States. ♂, in breeding plumage: Black;' above it, '“delirious song,” which has stimulated so many poets' below it). What speaks for it: the head names the family and group in which the book puts the Bobolink, type and paper agree, and an odd number at the right fits a right-hand page. For the rest I rely on the file being named as the top of the figure's page.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 202
+  },
+  {
+   "figure": "coues-fig195",
+   "kind": "page",
+   "text": "The picture stands on the printed page 339 of the book.",
+   "agrees": true,
+   "remark": "Top strip: running head 'MNIOTILTIDÆ: AMERICAN WARBLERS.' and at its right end the number 3, 3, 9 = 339 (the first two digits are alike, both open to the left, so 3 and not 8). That is the number the text gives. Same page: likely, by the running text. The strip's first line, cut through its lower half but readable, is 'superciliary line above and a short white maxillary line below; wings and tail unmarked'; the line right above the figure in the picture of the figure on its page is '…d with olive; bill blue-black; feet plumbeous. Length about 7.50; extent about' (its left end is cut off in the picture) — the same description of the bird going on. It is the following line, not the same line, so this is strong support and not proof.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 202
+  },
+  {
+   "figure": "coues-fig196",
+   "kind": "page",
+   "text": "The picture stands on the printed page 339 of the book.",
+   "agrees": true,
+   "remark": "Top strip (the same strip as for Fig. 195): running head 'MNIOTILTIDÆ: AMERICAN WARBLERS.' and at its right end the number 3, 3, 9 = 339. That is the number the text gives. Same page: Fig. 196 stands on the same page as Fig. 195, a little below it — the line right above Fig. 196 ('gray or white slashed with yellow, no') is the second line under the caption of Fig. 195 ('…ch bird; very young have the fore under parts gray or white slashed with yell…') as the pictures of Fig. 195 show it. Fig. 195 in turn is tied to the strip by the bird's description running on from the strip's first line ('… wings and tail unmarked') to the line above Fig. 195 ('…d with olive; bill blue-black; …'). Strong support and not proof, since no single line stands both in the strip and in a picture of the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 202
+  },
+  {
+   "figure": "coues-fig245",
+   "kind": "alt",
+   "text": "An old black-and-white picture from the book: two finches on a pine branch among long needles; the tips of the nearer one’s bill cross.",
+   "agrees": true,
+   "remark": "A black-line engraving on cream paper. Holds: two birds with thick finch bills. The nearer one stands upright in front, facing left, its feet gripping a thick ringed branch; the farther one is behind it, facing right, with only its head and shoulder showing and, at the left behind the needles, its wing tips and tail. Holds: pine — long needles spread in fans to the left and right of the birds; below are twigs with shorter needle tufts and small buds or cones. Holds: the nearer bird's bill is crossed at the tip — the upper half ends in a thin hook curving down past the lower half, whose tip turns up beside it. The farther bird's bill is hooked; a crossing is not plain there, and the alt claims none. Small limit: the farther bird's feet and perch are hidden, so 'on a pine branch' is seen for the nearer bird and follows from the setting for the other. Left out, without misleading: that the two birds face opposite ways; the nearer bird's dark wing with pale-edged feathers; that the caption calls them male and female ('Common Crossbill, ♂ ♀, reduced.'); the small initials 'H.H.N.' and 'E.S.' at the bottom of the picture (a matter for the credit).",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 202
+  },
+  {
+   "figure": "coues-fig245",
+   "kind": "page",
+   "text": "The picture stands on the printed page 385 of the book.",
+   "agrees": true,
+   "remark": "Top strip: running head 'FRINGILLIDÆ: FINCHES, BUNTINGS, SPARROWS.' and at its right end the number 3, 8, 5 = 385. That is the number the text gives. Same page? I cannot tell from the pictures: of the first line of text only the tips of the letters are in the strip, too little to read and compare with the line above the figure ('246.) AMERICAN RED CROSSBILL. Adult ♂: Red; wings and'). What speaks for it: the head names the finch family, to which the crossbill belongs; that line points on to Fig. 246, whose own strip shows the next number, 386; type and paper agree; an odd number at the right fits a right-hand page. For the rest I rely on the file being named as the top of the figure's page.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 202
+  },
+  {
+   "figure": "coues-fig246",
+   "kind": "page",
+   "text": "The picture stands on the printed page 386 of the book.",
+   "agrees": true,
+   "remark": "Top strip: the number stands at the left end of the running head and reads 3, 8, 6 = 386, followed by 'SYSTEMATIC SYNOPSIS. — PASSERES — OSCINES.' That is the number the text gives. Same page: likely, by the running text. The strip's first line is cut through its lower half; as far as I can read it, it ends '… depth at base 0.35; under mandible usually weaker than upper. ♀ and'. The line right above the figure in the picture of the figure on its page begins 'young: Dull greenish-olive, much mixed with' — the same sentence going on ('♀ and young: …'). It is the following line, not the same line, so this is strong support and not proof. An even number at the left fits a left-hand page.",
+   "reader": "a second reader in a fresh context, who saw the picture, the page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": 202
+  },
+  {
+   "figure": "saunders-p181",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird standing on a rough branch, seen from the side. It has a dark patch on its pale cheek and a dark throat.",
+   "agrees": true,
+   "remark": "The picture is a black-line engraving on cream paper: a small bird stands on a thick, rough, lichen-covered branch and is seen side-on, facing right. The cheek is pale with a solid dark patch in it, and the throat is dark, the dark running down onto the upper breast. Left out: the pale collar behind the cheek, the streaked back, the pale-edged wing feathers and a dark blotch on the tail. Nothing that is said is missing from the picture.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-1"
+  },
+  {
+   "figure": "saunders-p181",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 181, at the head of the bird’s account. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page reads 'FRINGILLINÆ.' and the number 181, and the picture stands at the top of the page above the heading 'THE TREE-SPARROW. PASSER MONTÁNUS (Linnæus).' and the first lines of the account. I searched the four enlarged quarters and read no name, initials or monogram. Two spots the builder may want to look at again: at the lowest tip of the branch (lower-right quarter, bottom left corner) two upright strokes followed by a tiny wavy scribble, something like 'Asw' or 'Mw', too small and loose for me to read as letters; and at the left end of the branch (lower-left quarter) a row of loop-shaped strokes that look like bark, not writing. The year 1899 cannot be seen on these pictures.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-1"
+  },
+  {
+   "figure": "saunders-p225",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird standing on rocky ground, seen from the side. It is white below, with dark feathers on its back and wings.",
+   "agrees": true,
+   "remark": "A black-line engraving of a small bird standing on hummocky ground with stones and tufts, a mass of rock behind it; it faces left and is seen from its left side, a little from behind. Throat, breast and belly are white, the back is dark with paler feather edges, and the wing has dark feathers. Left out, and it matters: a broad white panel runs along the wing, so the wing is not all dark. Also left out: the shaded crown and cheek patch, the pale bill with a dark tip, and the dark tail with white outer feathers.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-1"
+  },
+  {
+   "figure": "saunders-p225",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 225, at the head of the bird’s account. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page reads 'EMBERIZINÆ.' and the number 225, and the picture stands at the top of the page above 'THE SNOW-BUNTING. PLECTRÓPHENAX NIVÁLIS (Linnæus).' and the start of the account. I read no maker's name in any of the four quarters. One spot may be a mark: at the front edge of the ground, below and left of the bird's feet (lower-left quarter, bottom right corner), there is a knot of heavy black strokes, a rounded double-looped shape followed by slanting upright strokes, which could be a monogram (one could fancy a 'B' and an 'M' or 'A') or just a dark tuft or stone. I cannot read it as letters, so I let the line stand. The year 1899 cannot be seen on these pictures.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-1"
+  },
+  {
+   "figure": "saunders-p225",
+   "kind": "note",
+   "text": "The book says the bird is figured as it is in autumn.",
+   "agrees": true,
+   "remark": "In the book's words '(as figured)' follows directly on 'In autumn the bird', so the book itself says the figure shows the autumn bird; the line says that and nothing more (it does not repeat the chestnut edges or the bill). The picture does not contradict it: the feathers of the back are drawn dark with broad paler edges, the crown and cheek are shaded, and the bill is pale with a dark tip. Chestnut and yellow cannot be judged in a black-and-white engraving. The quoted words are on the next page, which is not among the pictures, so I could not check their wording.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-1"
+  },
+  {
+   "figure": "coues-fig132",
+   "kind": "alt",
+   "text": "An old drawing of a small bird clinging to a twig with its head turned downwards. It has a dark cap with a white stripe over the eye.",
+   "agrees": false,
+   "remark": "The picture is a shaded drawing printed in tone: a small bird clings with both feet to an upright twig, with a second twig crossing in front of its body, and it has a dark cap with a white stripe over the eye. But the head is not turned downwards: the crown is uppermost and the bill points to the right and a little upwards, at the twig between its feet. The bird hangs with its back down and its body curled below its feet, head bent up to the twig, tail to the right. Left out: the black throat, the white cheek, and the handwritten name in the lower left of the picture (the credit gives it).",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-1"
+  },
+  {
+   "figure": "coues-fig132",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 271. Signed in the picture: Louis A. Fuertes.",
+   "agrees": true,
+   "remark": "The top of the page reads 'PARIDÆ — PARINÆ: TITMICE.' and the number 271. In the lower left of the picture, under the crossing twig, there is a handwritten signature that I read letter by letter as L-o-u-i-s, then A with a dot, then F-u-e-r-t-e-s (the dot of the i is drawn like a small caret, the last s has a long tail): 'Louis A. Fuertes'. The printed caption under the picture reads only 'FIG. 132. — Mountain Chickadee.' and names no maker, so the name rests on the signature alone. Volume and year cannot be seen on these pictures.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-1"
+  },
+  {
+   "figure": "coues-fig131",
+   "kind": "alt",
+   "text": "An old black-and-white drawing of the head of a small bird, seen from the side, with a pale stripe over the eye.",
+   "agrees": true,
+   "remark": "A black-and-white line engraving of a bird's head only, cut off at the neck, in profile and facing right. A pale stripe runs over the eye, inside a dark cap. Left out: the dark cap and dark throat, the pale cheek, the short pointed bill with bristles at its base, and the ring of small dots drawn round the eye.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-1"
+  },
+  {
+   "figure": "coues-fig131",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 271. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name.",
+   "agrees": true,
+   "remark": "The top of the page reads the number 271. The caption of this figure reads 'FIG. 131. — Mountain Chickadee, nat. size. (Ad. nat. del. E. C.)', and the quoted part matches it mark for mark: A-d-stop, n-a-t-stop, d-e-l-stop, E-stop, C-stop. The caption gives only the letters E. C. and no name, and they are the initials of Elliott Coues, as the line says. In the four quarters of the picture itself I found no signature, initials or monogram. Volume and year cannot be seen on these pictures.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-1"
+  },
+  {
+   "figure": "coues-fig122",
+   "kind": "alt",
+   "text": "An old black-and-white drawing of the head of a small bird, seen from the side, with a short pointed bill.",
+   "agrees": true,
+   "remark": "A black-and-white line engraving of a bird's head and neck in profile, facing right, tapering to a point at the breast. The bill is straight, rather short and pointed. Left out: the large eye with a ring round it, the bristles at the base of the bill, the paler ear patch and the mottled feathering.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-1"
+  },
+  {
+   "figure": "coues-fig122",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 257. The caption says “Ad nat. del. E. C”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name.",
+   "agrees": true,
+   "remark": "The top of the page reads 'TURDIDÆ — TURDINÆ: BLUEBIRDS.' and the number 257. The caption reads 'FIG. 122. — Bluebird, nat. size. (Ad' and on the next line 'nat. del. E. C-)': no stop after 'Ad', stops after 'nat', 'del' and 'E', and after 'C' a short raised dash, not a stop, before the closing bracket. The quoted letters and stops match the print as far as the quote goes; it ends at 'C' and so leaves off that dash, which the builder should know. The caption gives only the letters E. C., which are the initials of Elliott Coues, and no name. In the four quarters of the picture itself I found no signature (the lower right quarter is blank paper); volume and year cannot be seen on these pictures.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-1"
+  },
+  {
+   "figure": "saunders-p225",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird standing on rocky ground, seen from the side. It is white below. Its back is dark, and its wing is dark with a broad white band along it.",
+   "agrees": true,
+   "remark": "Seen (picture as shown, whole page, page top, all four enlarged quarters, plus my own enlargements of the wing and the ground): a wood engraving in black line on paper yellowed to cream; in the book it is lettered below 'THE SNOW-BUNTING. Plectrophenax nivalis (Linnaeus)' (the lettering is not in the picture as shown). One finch-shaped bird with a short conical bill stands facing left, head in profile, turned slightly so that the back shows. Part by part: 'old black-and-white engraving' - holds (black line engraving, 1899 book). 'small bird' - holds (nothing gives scale, but it is a sparrow-shaped bird). 'standing' - holds: both legs straight, both feet with spread toes flat on the ground (lower-left quarter). 'on rocky ground' - holds as I read it: the footing is a rough, ledged hump with broken edges in the foreground and a grey crag-like mass behind; it is loosely drawn, with a dark tuft of moss or low plants at the left, but it reads as rock, not grass, snow or a branch. 'seen from the side' - holds (its left side). 'white below' - holds: chin, throat, breast, belly, flank and under the tail are left unshaded. 'its back is dark' - holds: mantle and shoulders are black with narrow paler feather edges (upper-left quarter). 'its wing is dark with a broad white band along it' - holds: the folded wing has blackish flight feathers with thin pale edges and a black patch at the bend, and a broad unshaded white band runs lengthwise from the shoulder to near the tips of the inner feathers, between the dark back and the dark quills. Nothing it says is wrong and the pose is not misdescribed. Left out (allowed; does not make a listener picture the bird wrongly): that it faces left; the head, which is pale with dusky streaking on crown, ear patch and nape (neither plain white nor plain dark); the tail, black in the middle with white outer feathers; the dark tuft at the left of the ground and the faint sky lines.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-2"
+  },
+  {
+   "figure": "coues-fig132",
+   "kind": "alt",
+   "text": "An old drawing of a small bird clinging to an upright twig, its body hanging below its feet. It has a dark cap with a white stripe over the eye, a pale cheek and a dark throat.",
+   "agrees": true,
+   "remark": "Seen (picture as shown, whole page, page top, four enlarged quarters, lettering band, plus my own enlargements of head/feet and lower body): a halftone of a wash drawing signed 'Louis A. Fuertes'; the book letters it 'Fig. 132. - Mountain Chickadee.' (the lettering is not in the picture as shown). A chickadee grips, with both feet one above the other, a thin twig that stands nearly upright (it leans roughly 15 degrees, top to the left) and rises from a slanting branch; that branch crosses in front of the bird's lower body from lower left to upper right. The trunk of the bird lies below and to the left of the feet, back downward, belly toward the twig, wing tip and tail pointing to the lower right; the head is curled up at the left, about level with the feet, bill pointing up at the twig. Part by part: 'old drawing' - holds (1903 book). 'small bird' - holds. 'clinging to an upright twig' - holds: both feet, toes and claws visible, are closed around the near-vertical twig (upper-right quarter). 'its body hanging below its feet' - holds for the body: the whole trunk is below the feet; only the head is drawn up level with them, which the text does not deny. 'a dark cap' - holds: black crown from bill to nape. 'a white stripe over the eye' - holds: a white streak lies between the cap and a dark line through the eye (upper-left quarter). 'a pale cheek' - holds: white below the eye. 'a dark throat' - holds: a black patch under the bill, running on as a dark streak below the cheek. Nothing it says is wrong. Left out (allowed, not misleading): the dark line through the eye; the grey flank, wing and tail; a round dark-grey spot on the side near the bend of the wing; the slanting branch across the body; that the head is raised level with the feet; the signature. For the builder (not part of the text judged): the picture as shown has a fully transparent rectangle in its upper right corner (189 x 253 px of 640 x 657, from x=451, y=0) where the book's printed text was cut away; no part of the drawing is lost, but the page background will show there next to the opaque cream paper.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, its quarters and its lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-05",
+   "round": "c-2"
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-import { ChangeDetectorRef, NO_ERRORS_SCHEMA } from '@angular/core'
+import { ChangeDetectorRef, ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
 import { TestBed } from '@angular/core/testing'
 import { Router } from '@angular/router'
 import { MAT_DIALOG_DATA, MatDialog } from '@angular/material/dialog'
@@ -40,6 +40,9 @@ describe('picture packs', () => {
                 { provide: ADDRESS_BAR, useValue: new FakeAddressBar() },
                 { provide: Router, useValue: { events: NEVER } },
                 { provide: ChangeDetectorRef, useValue: jasmine.createSpyObj('ChangeDetectorRef', ['markForCheck']) },
+                // The form is built here and not rendered, so there is no host element to inject. It looks
+                // in its host for the chip to focus after one is removed (search.component.ts).
+                { provide: ElementRef, useValue: new ElementRef(document.createElement('div')) },
                 // The lookup: the packs' names go through it.
                 TranslatePipe,
             ],

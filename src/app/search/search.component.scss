@@ -1,13 +1,56 @@
+// The rulings switch and the Fan Art Pack's are a symbol of the icon font and words, in one colour,
+// so the colour alone says whether they are on. Text needs 4.5 to 1 and a symbol 3 to 1, on the
+// panel's #f5f6f1 (it is white under 850px, where each has more): these are the lightest greys that
+// reach that, and switched on is as far from switched off as it was, 2.5 to 1 between the two.
+$switched-on: #333333;
+$switched-off: #707070;
+$switched-off-symbol: #8e8e8e;
+
 @media screen and (min-width: 850px) {
+    .search-area {
+        // The room kept under the panel for the background illustration. The row of chips stands in
+        // it rather than above it, so the cards do not move when the row appears. It is a least
+        // height, not a fixed one: chips that need more than the room (under the open filter panel,
+        // where the room is 100px and the rules link has its foot, already one row of them) push the
+        // cards down instead of covering them. What the row does with the room is in its own
+        // stylesheet (understood.component.scss): this one is at the size at which the build warns.
+        --room-below: 300px;
+    }
+
+    .search-area.expanded {
+        --room-below: 100px;
+    }
+
     mat-expansion-panel {
         max-width: 700px;
-        margin: 0 auto 300px auto;
+        margin: 0 auto;
         background-color: #f5f6f1;
     }
 
-    mat-expansion-panel.mat-expanded {
-        margin: 0 auto 100px auto;
+    // A first visit, with the panel closed: the cookie question stands in the room under the panel,
+    // 20px below it at the right edge of the window, where it stood before there was a row of chips.
+    // On a window narrower than about 1400px that place is partly under the panel's own column, which
+    // is the row's. So the two are columns of one grid: the row has the panel's column as far as the
+    // question's column leaves it, and the question's column is as wide as the question. A row that is
+    // narrower wraps its chips sooner; nothing here depends on how many there are or how long.
+    // The room is no least height then. It is as tall as the question, which is what it came to when
+    // the question was pulled up into it and the cards followed the question, or as the row where
+    // that is taller.
+    :host(.with-question) .search-area:not(.expanded) .below-panel {
+        display: grid;
+        // The panel's left margin, the panel's column, what is left over, the question.
+        grid-template-columns: calc((100% - 700px) / 2) minmax(0, 700px) minmax(8px, 1fr) max-content;
+        // 15px and the question's own 5px are the 20px it keeps from the panel.
+        grid-template-rows: 15px auto;
+        align-items: start;
     }
+}
+
+// The row of chips and, on a first visit, the cookie question that app.component.html hands in.
+// One box lays out both, so that they cannot share room: the question follows the row here, and
+// stands beside it in the grid above. A formatting context of its own keeps the question's margins.
+.below-panel {
+    display: flow-root;
 }
 
 mat-panel-title > mat-form-field {
@@ -63,7 +106,7 @@ mat-panel-title {
     align-items: center;
     font-family: Pangolin, sans-serif;
     font-size: 20px;
-    color: #666666;
+    color: $switched-on;
 
     mat-icon {
         font-size: 24px;
@@ -87,7 +130,7 @@ mat-panel-title {
     gap: 4px;
     font-family: Pangolin, sans-serif;
     font-size: 18px;
-    color: #666666;
+    color: $switched-on;
 
     mat-icon {
         font-size: 24px;
@@ -190,9 +233,18 @@ mat-select-trigger {
 }
 
 // `.mat-selected` is another v15 casualty. While it never matched, every option was dimmed --
-// including the selected ones this is meant to distinguish.
+// including the selected ones this is meant to distinguish. Only the picture is dimmed: the name
+// with it was 2 to 1. #666666 is the lightest grey that is 4.5 to 1 on the option the keyboard is
+// on, which is #e4e4e4. A selected name is $switched-on, 2.2 to 1 from that: the list has no
+// checkbox, and a picture that is pale by itself (the European owl) hardly shows that it is faded.
 .expansion-option:not(.mdc-list-item--selected) {
-    opacity: 0.5;
+    .option-icon {
+        opacity: 0.5;
+    }
+
+    .option-content {
+        color: #666666;
+    }
 }
 
 .expansion-option {
@@ -208,7 +260,7 @@ mat-select-trigger {
     .option-content {
         font-family: CardenioModernBold, AmaticSCBold, sans-serif;
         font-size: 16px;
-        color: #555555;
+        color: $switched-on;
     }
 
     .option-icon {
@@ -288,6 +340,17 @@ mat-select-trigger {
 
 .inactive {
   opacity: 0.5;
+}
+
+// Not for the two switches above: half strength is right for a picture and made their words 2 to 1.
+.rulings-toggle.inactive,
+.fan-art-toggle.inactive {
+    opacity: 1;
+    color: $switched-off;
+
+    mat-icon {
+        color: $switched-off-symbol;
+    }
 }
 
 .exclude {
@@ -469,10 +532,19 @@ button {
 // 0.8px to spare beside the 94px the field always had. So there the field asks for those 94px
 // and takes what the line has left, up to its 144px: the line does not break, and nothing else in
 // the panel moves. On a 390px screen that is the whole 144px.
+// While the toggle is not drawn (store/fan-art-filter.ts) the field keeps its 144px, and Reset stays
+// at the right end of whichever line it is on. Reset goes beside the promo packs where it fits there
+// and otherwise has a line of its own, or one the field starts; a lone item of this row stands at
+// the left, which is where Reset stood at some widths while the toggle was drawn.
 @media screen and (max-width: 460px) {
-    .assetPack-wrapper {
+    .fan-art-wrapper + .assetPack-wrapper {
         flex: 1 1 94px;
         width: auto;
+    }
+
+    .flex-column.justify-end > .flex-mgt10 + button,
+    .flex-column.justify-end > .flex-mgt10 + .assetPack-wrapper + button {
+        margin-left: auto;
     }
 }
 

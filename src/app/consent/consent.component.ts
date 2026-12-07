@@ -1,5 +1,7 @@
 import { Component, EventEmitter, Output, inject } from '@angular/core'
 import { AnalyticsService } from '../analytics.service'
+import { COUNT_WORDS, CountService, countLine } from '../count.service'
+import { TranslatePipe } from '../translate.pipe'
 
 @Component({
   standalone: false,
@@ -9,6 +11,8 @@ import { AnalyticsService } from '../analytics.service'
 })
 export class ConsentComponent {
   private analytics = inject(AnalyticsService)
+  private translate = inject(TranslatePipe)
+  private count = inject(CountService)
 
   @Output()
   consentChange = new EventEmitter<'granted' | 'denied'>()
@@ -21,5 +25,26 @@ export class ConsentComponent {
   decline() {
     this.analytics.decline()
     this.consentChange.emit('denied')
+  }
+
+  /** What is asked. With visits counted without cookies, only Google Analytics is left to ask about. */
+  heading(): string {
+    return this.t(this.count.countsVisits ? COUNT_WORDS.heading : 'May we count your visit?')
+  }
+
+  /** Visits are counted without cookies: the question has its line about that, and is wider for it. */
+  get counting(): boolean {
+    return this.count.countsVisits
+  }
+
+  /** What is counted whatever the answer, or nothing where nothing is. */
+  counted(): string {
+    return countLine(this.count, text => this.t(text))
+  }
+
+  // A method rather than the pure `translate` pipe, which would not re-run when the language
+  // file arrives while the banner is already on screen.
+  t(text: string): string {
+    return this.translate.transform(text)
   }
 }

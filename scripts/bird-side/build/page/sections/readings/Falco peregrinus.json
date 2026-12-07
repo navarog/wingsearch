@@ -1,0 +1,31 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of this bird’s page in sections, held to the very words read and the words they rest on.",
+ "readings": [
+  {
+   "bird": "Falco peregrinus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "In 1978 Canada counted the bird as endangered. Since December 2017 the national body that judges which wildlife is in danger there holds it to be no longer at risk.",
+   "key_sha256": "f9c6314e543084ed375f59b86470ea88c1a1de0a7125ef4b0ce8c3487fc00519",
+   "note": "The grounds say \"identified as endangered […]\" and that \"the Committee on […]\". The line gives the same, with the committee named in plainer words.",
+   "rests_on": [
+    "wp:Current_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "status-read-7",
+   "kind": "status",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c998143600280569c16b0a8b1ad0f9220854605deb4a3557ef4ef9ec322e2b48",
+   "note": "The sentence says the birds of the Canary Islands \"are considered endangered\". That speaks of one regional population, not the species as […], and it names no Red List (IUCN) and no year, so it states no other Red List status of the bird and no newer year.",
+   "rests_on": [
+    "wp:Barbary_falcon/p2/s2"
+   ]
+  }
+ ]
+}

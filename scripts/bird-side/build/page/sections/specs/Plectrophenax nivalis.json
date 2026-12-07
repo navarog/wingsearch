@@ -1,0 +1,803 @@
+{
+ "bird": "Plectrophenax nivalis",
+ "slug": "snow-bunting",
+ "name": "Snow Bunting",
+ "sources": {
+  "wikipedia": "Snow_bunting",
+  "wikidata": "Q26416"
+ },
+ "why": [
+  "The lead is how far north it goes: Wikipedia calls it the most northerly passerine on record, and the 1899 book has a nest found at 82° 33′ N, so that latitude stands as the page’s first figure, with the cold it arrives in.",
+  "The article is fullest on the Arctic year (arrival, song, nesting in rock), so those parts are the long ones; the look of the bird is short, because the book’s picture shows it."
+ ],
+ "hero": {
+  "figure": "saunders-p225",
+  "alt": "An old black-and-white engraving of a small bird standing on rocky ground, seen from the side. It is white below. Its back is dark, and its wing is dark with a broad white band along it.",
+  "credit": "From Saunders, 1899, p. 225, at the head of the bird’s account. No maker’s name was read on the picture.",
+  "note": "The book says the bird is figured as it is in autumn."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The most northerly passerine on record",
+   "tiles": [
+    {
+     "line": {
+      "id": "north1",
+      "say": "No passerine in the world has been recorded farther north. This bird is a specialist of the Arctic: its breeding range runs right round it.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Found nesting on Grinell Land, at",
+       "stat": {
+        "id": "north-fig",
+        "word": "north",
+        "from": "82° 33' N",
+        "to": "82° 33' N"
+       },
+       "whose": "By a Col. Feilden, an 1899 book says."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "north2",
+      "say": "The common raven aside, no passerine is able to winter so far north.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "north2b",
+      "say": "Its lower legs are feathered, which most passerines’ are not: a fit for the harsh cold it lives in.",
+      "on": [
+       "wp:Description/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "north3",
+      "say": "The males arrive first, at the start of April, when it can be as cold as −30 °C. The females come four to six weeks after them.",
+      "on": [
+       "wp:Migration/p1/s2",
+       "wp:Migration/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "15",
+        "unit": "cm",
+        "as": "15 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "32–38",
+        "unit": "cm",
+        "as": "32–38 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ],
+        "others": [
+         {
+          "id": "span-wd",
+          "wd": "P2050"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "30–40",
+        "unit": "g",
+        "as": "30 to 40 grams",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The breeding male is white, with a black back and black wingtips. The female’s wingtips are black too, but the black feathers of her back have brown edges.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is the tundra of the Arctic, very far to the north.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "To breed it looks for rocky places in the Arctic, and also for ground rich in plants: wet meadows of sedge, for one.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In winter it looks for open country, such as farms, bare fields and the shores of lakes.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/plant-seed",
+       "word": {
+        "id": "eat2",
+        "word": "food",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are an 1899 book’s. A beetle stands for “insects”, a sprouting seed for “seeds”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "From autumn to spring it eats weeds of many kinds and the seeds of grasses. In the snow it gathers seeds from the lower stems.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In summer its food includes animals without backbones, such as butterflies, flies, wasps and spiders. The nestlings are fed on such animals alone.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "eggs",
+        "from": "4–6",
+        "to": "4–6"
+       },
+       "whose": "From an 1899 book."
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "incub",
+        "fig": "12–13",
+        "unit": "days",
+        "as": "12–13 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Days until the eggs hatch"
+       },
+       {
+        "label": "Days more until the young can fly",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "12–14",
+         "unit": "days",
+         "as": "a further 12–14 days",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It hides its nest in a hole, such as a crack in rock: the tundra’s low plants give no cover from enemies.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: the nest is made of dry grass and moss, and lined with a few hairs and many feathers, above all the Ptarmigan’s.",
+      "on": [
+       "lining"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are blue-green with brown spots. It lays them as soon as the air is warmer than 0 °C.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalizations/p1/s1",
+      "from": "the song is a brief but loud warble",
+      "to": "hudidi feet feet feew hudidi"
+     },
+     "lead_in": "Its song, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male starts to sing as soon as he reaches the breeding grounds, and stops once he has found a mate. Females choose their mates by their rate of singing.",
+      "on": [
+       "wp:Vocalizations/p2/s3",
+       "wp:Vocalizations/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "call1",
+      "say": "Its call is a rippling whistle that sets it apart.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It lives on the ground: it walks, it runs, and when it must it can hop.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1899 book: it runs fast, and has often been seen perched on trees.",
+      "on": [
+       "runs"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In winter it gathers in moving flocks, which can be hundreds strong.",
+      "on": [
+       "wp:Migration/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "GBR",
+       "IRL"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "visitor",
+       "from": "a cold-weather visitor to the British Islands",
+       "to": "a cold-weather visitor to the British Islands"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "scotland",
+       "from": "on several of the higher mountains of the Scottish mainland, where they undoubtedly bred",
+       "to": "on several of the higher mountains of the Scottish mainland, where they undoubtedly bred"
+      }
+     },
+     {
+      "area": "FRO",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "north",
+       "from": "In the Færoes many Snow-Buntings breed",
+       "to": "in winter they are abundant there"
+      }
+     },
+     {
+      "area": "su-NSV",
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "arctic",
+       "from": "In Spitsbergen",
+       "to": "In Spitsbergen"
+      },
+      "why": {
+       "id": "map4w",
+       "quote": "nest",
+       "from": "in the Færoes, Spitsbergen, and the high north, the nest is often but little above sea-level",
+       "to": "in the Færoes, Spitsbergen, and the high north, the nest is often but little above sea-level"
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "arctic",
+       "from": "Siberia",
+       "to": "Siberia"
+      }
+     },
+     {
+      "area": "ISL",
+      "kind": "all-year",
+      "word": {
+       "id": "map6",
+       "word": "north",
+       "from": "throughout the year in Iceland",
+       "to": "throughout the year in Iceland"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "arctic",
+       "from": "Franz Josef Land",
+       "to": "Franz Josef Land"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "arctic",
+       "from": "Novaya Zemlya",
+       "to": "Novaya Zemlya"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "arctic",
+       "from": "the Arctic regions generally",
+       "to": "the Arctic regions generally"
+      },
+      "why": "a region of the world; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "north",
+       "from": "Grinell Land in 82° 33' N.",
+       "to": "Grinell Land in 82° 33' N."
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "visitor",
+       "from": "the Shetlands",
+       "to": "the Shetlands"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "arctic",
+       "from": "migrating southwards in winter to Georgia in North America",
+       "to": "Northern Africa"
+      },
+      "why": "limits (“southwards … to”): the book says how far south it goes in winter, not that it winters all through these lands"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "arctic",
+       "from": "occasionally to the Azores",
+       "to": "occasionally to the Azores"
+      },
+      "why": "a limit (“to”), reached only now and then (“occasionally”)"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "europe",
+       "from": "as far as the central portions of Europe",
+       "to": "as far as the central portions of Europe"
+      },
+      "why": "a limit (“as far as”): the book says how far its yearly visits reach"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "“Winters” is drawn for the book’s “cold-weather visitor”, and “Lives” in Siberia for “widely distributed in summer”. The British Islands are drawn as the United Kingdom and Ireland, Siberia as the part of Russia that lies in Asia. Scotland is filled whole for “several of the higher mountains of the Scottish mainland”. Scotland and the Færoes are drawn as “Breeds” only. The book also says that in winter the birds are plentiful in the Færoes, and that the bird comes to the British Islands mostly in cold weather. Scotland is part of the British Islands.",
+    "on": [
+     "visitor",
+     "arctic",
+     "scotland",
+     "north"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "NLD",
+      "DEU",
+      "POL",
+      "UKR"
+     ],
+     "kind": "winters",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "the Netherlands, Germany, Poland, Ukraine"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. For a sentence of Wikipedia’s the map adds four winter lands, the Netherlands, Germany, Poland and Ukraine, each filled whole. North America and Greenland, which the lines below name, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "map6",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found on the tundra of the high Arctic, in North America and on Ellesmere Island, in the north of Greenland, in Iceland, Norway, Russia and Siberia; Scotland’s higher mountains are on the list too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter it moves to the temperate lands of the north, right round the globe: southern Canada, the north of the United States, northern Europe’s coasts and plains, and eastwards as far as central Asia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A few small groups live cut off from the rest on the tops of high mountains that lie south of the Arctic, the Cairngorms in the middle of Scotland among them.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Several signs suggest that a changing climate could have an important effect on its numbers.",
+      "on": [
+       "wp:Effects_of_climate_change_on_snow_bunting_populations/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Warmer springs, studies have shown, make it breed early, out of step with the peak of its food, so that fewer hatchlings do well.",
+      "on": [
+       "wp:Effects_of_climate_change_on_snow_bunting_populations/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It catches spiders that lie basking by tossing stones about.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It migrates by night and can sense the Earth’s magnetic field to steer by.",
+      "on": [
+       "wp:Migration/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In spring it grows no new feathers, though many other passerines do. The brown edges of its feathers wear off, and the black middles that are left are its breeding colours.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Nivalis, the second half of its scientific name, means “snow-white” in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The first half, Plectrophenax, is from two Ancient Greek words, for “cock’s spur” and “imposter”.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, formally described it in 1758.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book says that in its autumn dress it has been called the “Tawny Bunting”.",
+      "on": [
+       "tawny",
+       "figured"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its bill is yellow and tipped with black as a rule, but the male’s turns wholly black for the summer.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "a detail of the look; the part already has the plumage of both sexes"
+  },
+  {
+   "say": "Before breeding its fat grows by 30% while its lean mass falls by 15%.",
+   "on": [
+    "wp:Physiological_adaptations/p1/s4"
+   ],
+   "why": "two figures that need “lean mass” explained to a child"
+  },
+  {
+   "say": "Females leave the Arctic first and tend to winter farther south than males.",
+   "on": [
+    "wp:Migration/p2/s3"
+   ],
+   "why": "true and plain, but the lead already tells who arrives first"
+  },
+  {
+   "say": "In the last ice age it was widespread across continental Europe.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "a fact about the past; the range part is full"
+  },
+  {
+   "say": "In the high north it may nest among the piles of drift-wood on the shores of the Arctic Sea.",
+   "on": [
+    "nest"
+   ],
+   "why": "a fun fact of the first layout; the nest lines here are Wikipedia’s rock cracks and the book’s lining"
+  },
+  {
+   "say": "There seems to be no northern limit to its range; in the south the length of the day sets it.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "needs daylight and breeding explained; the lead already says how far north it goes"
+  },
+  {
+   "say": "The male brings food to the sitting female, so that she can keep the eggs warm in the cold rock.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "good, but the nesting part is the longest already"
+  },
+  {
+   "say": "Higher temperatures will bring other species to the Arctic to compete with it.",
+   "on": [
+    "wp:Effects_of_climate_change_on_snow_bunting_populations/p1/s6"
+   ],
+   "why": "a forecast; one line on the climate is enough for a child"
+  },
+  {
+   "say": "In autumn and winter it does some damage to newly-sown corn, an 1899 book says.",
+   "on": [
+    "food"
+   ],
+   "why": "on the first layout’s page; here the food lines are Wikipedia’s"
+  },
+  {
+   "say": "In Iceland it is plentiful all through the year.",
+   "on": [
+    "north"
+   ],
+   "why": "drawn on the map (“All year”); not said again in a line"
+  },
+  {
+   "say": "Its song lasts 2 seconds.",
+   "on": [
+    "wp:Vocalizations/p2/s10"
+   ],
+   "why": "a bare figure; the block gives the song itself"
+  },
+  {
+   "say": "It is closely related to McKay’s bunting, and the two hybridise in Alaska.",
+   "on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2"
+   ],
+   "why": "about another bird as much as this one"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: Wikipedia’s article gives no number of eggs; the figure under “Eggs in a clutch” is the 1899 book’s own words (“4–6”), named as the book’s.",
+  "Length: Wikipedia says 15 cm; the 1899 book measures a male at 6·65 inches (16.9 cm). Wikipedia’s stands on the face, the book’s in its box.",
+  "Wingspan: Wikipedia gives a span of two figures; Wikidata gives 35 cm, with a web address of the British Trust for Ornithology as its reference, which was not read. Wikidata’s stands in the box of Wikipedia’s figure.",
+  "“Passerine” is kept as the source’s word: the sentences compare the bird with other passerines, and no source here says what the group is in plainer words.",
+  "Wikidata says “diel cycle: diurnality”; Wikipedia says the migration is by night. The Wikidata statement is not shown.",
+  "S1: the book’s map shows the British Islands, the Færoes, Spitsbergen, Iceland and Siberia. Added from Wikipedia: the Netherlands, Germany, Poland and Ukraine as “winters” (the sentence on winter names them, as lands in which northern Europe’s coasts and plains lie); each is filled whole. Norway and Russia were first filled as “lives” for the sentence that names both; the build then refused a fill of Wikipedia’s over the book’s Spitsbergen and Siberia, and when only Norway’s main part and Russia in Europe were filled a second reader doubted it (the sentence speaks of the high Arctic […] those lands, not of the lands whole), so that fill was taken out. Not added: North America (a continent’s tundra), Ellesmere Island (no area of the map), “North Greenland” (a part of a land), the south of Canada and the northern United States (parts).",
+  "The first layout’s line under the legend (which) is copied unchanged: it speaks of the book’s fills only and says nothing that the added fills make untrue.",
+  "“−30 °C” is the article’s figure for how cold it can be when the males arrive; it is said in a line, because the build has no unit word for degrees Celsius."
+ ],
+ "status_read": []
+}

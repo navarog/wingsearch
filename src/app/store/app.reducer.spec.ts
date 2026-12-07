@@ -5,6 +5,7 @@ import {
   englishOnly, isBonusCard, isBirdOrHummingbirdCard, isRulingCard
 } from './app.interfaces'
 import { bonusSearchMap } from './bonus-search-map'
+import { tryFanArtFilter } from './fan-art-filter'
 
 /**
  * Characterization tests for the search/filter/pagination reducer.
@@ -447,8 +448,13 @@ describe('appReducer', () => {
     })
   })
 
+  // The filter is hidden (fan-art-filter.ts). These hold what it does when the flag is set, so they
+  // run with it shown; what the reducer does while it is hidden is the describe after this one.
   describe('Fan Art Pack filter', () => {
     const fanArtBirds = (state: AppState) => allResults(state).filter(isBirdOrHummingbirdCard)
+
+    beforeEach(() => tryFanArtFilter(true))
+    afterEach(() => tryFanArtFilter())
 
     it('keeps everything while it is off, or absent from the query', () => {
       expect(allResults(search({ fanArt: false })).length).toBe(TOTAL_CARDS)
@@ -535,6 +541,61 @@ describe('appReducer', () => {
       } as any))
 
       expect(translated.displayedStats.birdCards).toBe(TOTAL_FAN_ART)
+    })
+  })
+
+  // No control and no address can ask for the filter while it is hidden. The reducer does not rely on
+  // that: a query that says `fanArt: true` all the same shows what it shows without it.
+  describe('Fan Art Pack filter, hidden', () => {
+    const ids = (state: AppState) => allResults(state).map(card => card.id)
+
+    beforeEach(() => tryFanArtFilter(false))
+    afterEach(() => tryFanArtFilter())
+
+    it('narrows nothing for a query that asks for it', () => {
+      const state = search({ fanArt: true })
+
+      expect(allResults(state).length).toBe(TOTAL_CARDS)
+      expect(ids(state)).toEqual(ids(search({ fanArt: false })))
+      expect(state.displayedStats).toEqual(search().displayedStats)
+      expect(state.displayedStats.hummingbirdCards).toBe(TOTAL_HUMMINGBIRDS)
+    })
+
+    it('leaves every other filter of such a query as it is', () => {
+      const others: SearchOverrides[] = [
+        { main: 'heron' },
+        { expansion: { ...noExpansions(), core: true }, promoPack: noPromoPacks() },
+        { expansion: { ...noExpansions(), americas: true } },
+        { bonus: [1000] },
+        { beak: { left: false, right: true } },
+        { stats: { habitat: { forest: 1, grassland: 0, wetland: 2 }, bonuses: false } },
+        { eggs: { min: 2, max: 4 }, nest: { bowl: true, cavity: false, ground: false, none: false, platform: true, wild: false } },
+        { stats: { rulings: true } },
+      ]
+
+      others.forEach(query => {
+        const without = search(query)
+
+        expect(allResults(without).length).withContext(JSON.stringify(query)).not.toBe(TOTAL_CARDS)
+        expect(ids(search({ ...query, fanArt: true }))).withContext(JSON.stringify(query)).toEqual(ids(without))
+        expect(search({ ...query, fanArt: true }).displayedStats).withContext(JSON.stringify(query)).toEqual(without.displayedStats)
+      })
+    })
+
+    it('narrows nothing after the filter was asked for, through a language change and back', () => {
+      const asked = search({ fanArt: true })
+      const translated = appReducer(asked, appActions.setLanguage({
+        payload: { birds: {}, bonuses: {}, other: {}, parameters: {} }, language: 'de', expansion: allExpansions(),
+      } as any))
+      const back = appReducer(translated, appActions.resetLanguage({ expansion: allExpansions() }))
+
+      expect(translated.displayedStats.birdCards).toBe(TOTAL_BIRDS)
+      expect(translated.displayedStats.hummingbirdCards).toBe(TOTAL_HUMMINGBIRDS)
+      expect(back.displayedStats).toEqual(search().displayedStats)
+    })
+
+    it('still counts the birds on display that have a Fan Art card, which nothing shows', () => {
+      expect(search({ fanArt: true }).displayedStats.fanArtCards).toBe(TOTAL_FAN_ART)
     })
   })
 

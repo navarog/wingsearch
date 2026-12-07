@@ -5,6 +5,7 @@ import { IconizePipe } from '../../iconize.pipe'
 import { TranslatePipe } from '../../translate.pipe'
 import { WORDS } from '../../words.directive'
 import { birdCards } from '../../store/card-data'
+import { POWER_TITLES } from '../../store/card-words'
 import { BirdCard } from '../../store/app.interfaces'
 
 const birds = birdCards as unknown as BirdCard[]
@@ -25,12 +26,14 @@ describe('CardTilesComponent', () => {
       .map(img => img.getAttribute('alt')),
   }))
 
-  const tiles = (card: BirdCard) => {
+  const render = (card: BirdCard) => {
     const fixture = TestBed.createComponent(CardTilesComponent)
     fixture.componentInstance.card = card
     fixture.detectChanges()
-    return read(fixture.nativeElement)
+    return { fixture, el: fixture.nativeElement as HTMLElement }
   }
+
+  const tiles = (card: BirdCard) => read(render(card).el)
 
   beforeEach(() => {
     TestBed.configureTestingModule({
@@ -98,5 +101,85 @@ describe('CardTilesComponent', () => {
     } } })
     fixture.detectChanges()
     expect(read(el)[BEAK].text).toBe('Schnabelrichtung: Keine')
+  })
+
+  // The power in words. The card's page has it here and nowhere else beside the drawn card: it used
+  // to stand in a box of its own under the tiles, where everyone saw it a second time.
+  describe('the power', () => {
+    const rows = (el: HTMLElement) => Array.from(el.querySelectorAll('.tiles > li'))
+    const said = (row: Element) => row.textContent.replace(/\s+/g, ' ').trim()
+    const symbols = (part: Element) => Array.from(part.querySelectorAll('img')).map(img => img.getAttribute('alt'))
+
+    it('is the last row, after the eight tiles, in the words of the card', () => {
+      const { el } = render(byName('Acorn Woodpecker'))
+      const row = rows(el)[8]
+
+      expect(rows(el).length).toBe(9)
+      expect(row).toBe(el.querySelector('.tiles').lastElementChild)
+      expect(row.classList).toContain('power')
+      // It is no tile: a tile is a quarter of the row, and this is the whole of it.
+      expect(row.classList).not.toContain('tile')
+      expect(el.querySelectorAll('.tile').length).toBe(8)
+      expect(el.querySelectorAll('.power').length).toBe(1)
+      expect(said(row)).toBe('WHEN ACTIVATED: Gain 1 from the birdfeeder, if available. You may cache it on this bird.')
+      // The symbol in the text is the card's own, with its name for a screen reader.
+      expect(symbols(row.querySelector('.power-text'))).toEqual(['seed'])
+    })
+
+    it('opens with the words that say what kind of power it is, for each of the five kinds', () => {
+      for (const [colour, title] of Object.entries(POWER_TITLES)) {
+        const card = birds.find(bird => bird.Color === colour && bird['Power text'])
+        const row = rows(render(card).el).pop()
+
+        expect(row.querySelector('.kind').textContent).withContext(colour).toBe(`${title}: `)
+        expect(row.querySelector('.kind').tagName).withContext(colour).toBe('STRONG')
+        expect(said(row).startsWith(`${title}: `)).withContext(card['Common name']).toBe(true)
+        // The row is drawn on the tiles' paper whatever the kind: the words say it, no colour does.
+        expect(Array.from(row.classList)).withContext(colour).toEqual(['power'])
+      }
+      expect(Object.keys(POWER_TITLES).sort()).toEqual(['brown', 'pink', 'teal', 'white', 'yellow'])
+    })
+
+    it('draws the symbols that stand beside a power on the card before its words', () => {
+      for (const [field, symbol] of [['Predator', 'predator'], ['Flocking', 'flocking'], ['Bonus card', 'bonus_cards']]) {
+        const row = rows(render(birds.find(bird => bird[field] && bird['Power text'])).el).pop()
+        expect(symbols(row.querySelector('.power-icons'))).withContext(field).toEqual([symbol])
+        expect(row.firstElementChild.classList).withContext(field).toContain('power-icons')
+      }
+      // A power with none of them has no place kept for them.
+      expect(rows(render(byName('Acorn Woodpecker')).el).pop().querySelector('.power-icons')).toBeNull()
+    })
+
+    it('is left out for a bird that has no power', () => {
+      const swan = byName('Trumpeter Swan')
+      expect(swan['Power text']).toBeFalsy()
+      const { el } = render(swan)
+
+      expect(rows(el).length).toBe(8)
+      expect(el.querySelector('.power')).toBeNull()
+    })
+
+    it('says every bird\'s power once, whole', () => {
+      const withPower = birds.filter(bird => bird.CardType === 'Bird' && bird.Color && bird['Power text'])
+      expect(withPower.length).toBeGreaterThan(600)
+      for (const card of withPower) {
+        const { el, fixture } = render(card)
+        // The card's text with its symbol markers taken out is what is left of the row beside its symbols.
+        const words = String(card['Power text']).replace(/\[[a-z_-]+\]/g, ' ').replace(/\s+/g, ' ').trim()
+        expect(el.querySelectorAll('.power').length).withContext(card['Common name']).toBe(1)
+        expect(said(el.querySelector('.power'))).withContext(card['Common name'])
+          .toBe(`${POWER_TITLES[card.Color]}: ${words}`.replace(/\s+/g, ' ').trim())
+        fixture.destroy()
+      }
+    })
+
+    it('takes its opening words from the Other sheet when it arrives after the row was drawn', () => {
+      const { el, fixture } = render(byName('Acorn Woodpecker'))
+      expect(el.querySelector('.power .kind').textContent).toBe('WHEN ACTIVATED: ')
+
+      store.setState({ app: { translatedContent: { 'WHEN ACTIVATED': { Translated: 'Bei Aktivierung' } } } })
+      fixture.detectChanges()
+      expect(el.querySelector('.power .kind').textContent).toBe('Bei Aktivierung: ')
+    })
   })
 })

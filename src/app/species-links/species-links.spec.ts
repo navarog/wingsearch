@@ -4,10 +4,12 @@ import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
+import { of } from 'rxjs'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { IconizePipe } from '../iconize.pipe'
 import { SafePipe } from '../safe.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
+import { CommunityArtService } from '../fan-art/community-art.service'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
@@ -117,6 +119,9 @@ describe('species links', () => {
           { provide: MAT_DIALOG_DATA, useValue: { card: bird } },
           // The lookup the page's words go through.
           TranslatePipe,
+          // The page also asks for the file of the players' pictures before it shows itself, which is
+          // not what is under test here: the only request these specs expect is the one for the links.
+          { provide: CommunityArtService, useValue: { art: () => of({ pictures: {} }) } },
         ],
         // The card art, Material and the icon registry are not what is under test here.
         schemas: [NO_ERRORS_SCHEMA],

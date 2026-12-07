@@ -6,6 +6,7 @@ import { Router } from '@angular/router'
 import { RouterTestingModule } from '@angular/router/testing'
 import { AppComponent } from './app.component'
 import { CookiesService } from './cookies.service'
+import { COUNT_WORDS, CountService } from './count.service'
 import { AnalyticsService, ConsentChoice } from './analytics.service'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { DAILY_TITLE, SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
@@ -104,6 +105,45 @@ describe('AppComponent', () => {
       fixture.detectChanges()
 
       expect(compiled.querySelector('app-consent')).toBeTruthy()
+    })
+
+    // The search form has a row of its own under the panel (how a sentence was read), where the question
+    // of a first visit used to be laid over it. The form can only hold the two apart if the question is
+    // its own content, and it lays the two out side by side only when told there is a question.
+    it('is handed to the search form on a first visit, which is told that it has it', () => {
+      fixture.detectChanges()
+      const compiled: HTMLElement = fixture.nativeElement
+
+      expect(compiled.querySelectorAll('app-consent').length).toBe(1)
+      expect(compiled.querySelector('app-search > app-consent')).toBeTruthy()
+      expect(compiled.querySelector('app-search').classList).toContain('with-question')
+      expect(compiled.querySelector('app-consent').classList).not.toContain('floating')
+    })
+
+    it('leaves the search form once it is answered', () => {
+      fixture.detectChanges()
+      const compiled: HTMLElement = fixture.nativeElement
+
+      // The answer, as the question reports it (the question itself is not rendered here).
+      compiled.querySelector('app-consent').dispatchEvent(new Event('consentChange'))
+      fixture.detectChanges()
+
+      expect(compiled.querySelector('app-consent')).toBeNull()
+      expect(compiled.querySelector('app-search').classList).not.toContain('with-question')
+    })
+
+    it('floats outside the search form when it comes back from the footer link', () => {
+      consent = 'denied'
+      fixture.detectChanges()
+      const compiled: HTMLElement = fixture.nativeElement
+
+      compiled.querySelector<HTMLButtonElement>('footer button.cookie-settings').click()
+      fixture.detectChanges()
+
+      expect(compiled.querySelectorAll('app-consent').length).toBe(1)
+      expect(compiled.querySelector('app-consent').classList).toContain('floating')
+      expect(compiled.querySelector('app-search app-consent')).toBeNull()
+      expect(compiled.querySelector('app-search').classList).not.toContain('with-question')
     })
   })
 
@@ -219,6 +259,133 @@ describe('AppComponent, started at an address', () => {
     expect(fixture.componentInstance.onDaily()).toBe(false)
     expect(TestBed.inject(Title).getTitle()).toBe('Osprey | Wingsearch')
     expect(load).not.toHaveBeenCalled()
+  })
+})
+
+// The count without cookies (CountService). The shell tells it the kind of page, one of four
+// words, when the page loads and whenever the router arrives somewhere; the address itself, with
+// whatever a visitor typed into it, is never handed over. And the footer says for good what the
+// question says once.
+describe('AppComponent and the count without cookies', () => {
+  const WORD = 'zzyzxq'
+
+  function startAt(path: string, countsVisits = true, countsViews = false) {
+    const count = jasmine.createSpyObj('CountService', ['visit', 'page', 'birdle'], { countsVisits, countsViews })
+    const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
+    Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
+    TestBed.configureTestingModule({
+      imports: [RouterTestingModule],
+      declarations: [AppComponent],
+      providers: [
+        { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
+        { provide: AnalyticsService, useValue: analytics },
+        { provide: CountService, useValue: count },
+        { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    TestBed.inject(Location).go(path)
+    spyOn(AppComponent.prototype, 'loadDaily')
+    const router = TestBed.inject(Router)
+    router.resetConfig([
+      { path: 'birdle', component: AppComponent },
+      { path: 'rulings', component: AppComponent },
+      { path: 'card/:id', component: AppComponent },
+    ])
+    const fixture = TestBed.createComponent(AppComponent)
+    fixture.detectChanges()
+    const told = () => [...count.visit.calls.allArgs(), ...count.page.calls.allArgs(), ...count.birdle.calls.allArgs()]
+    return { fixture, count, router, told, footer: fixture.nativeElement.querySelector('footer') as HTMLElement }
+  }
+
+  afterEach(() => TestBed.inject(Title).setTitle(HOME_TITLE))
+
+  for (const [path, kind] of [
+    ['', 'list'], [`/?find=${WORD}`, 'list'], ['/card/182', 'card'], [`/card/182?find=${WORD}`, 'card'],
+    [`/rulings?ask=${WORD}`, 'rulings'], ['/birdle', 'birdle'], [`/${WORD}`, 'list'],
+  ])
+    it(`counts the visit when it starts, as the kind of page the address is (${path || '/'}: ${kind})`, () => {
+      const { count } = startAt(path)
+
+      expect(count.visit.calls.allArgs()).toEqual([[kind]])
+    })
+
+  it('tells the count the kind of each page the router arrives at', async () => {
+    const { count, router } = startAt('')
+
+    for (const url of ['/', '/card/182', '/card/183', '/', '/rulings', '/card/5', '/rulings', '/birdle', '/'])
+      await router.navigateByUrl(url)
+
+    expect(count.page.calls.allArgs().map(([kind]) => kind))
+      .toEqual(['list', 'card', 'card', 'list', 'rulings', 'card', 'rulings', 'birdle', 'list'])
+  })
+
+  it('hands the count one of four words and never anything of the address', async () => {
+    const { router, told } = startAt(`/card/182?find=${WORD}&q=${WORD}&plain=${WORD}&other=${WORD}`)
+
+    for (const url of [`/?find=${WORD}`, `/card/182?find=${WORD}&other=${WORD}#${WORD}`, `/rulings?ask=${WORD}`, `/birdle?${WORD}`, '/'])
+      await router.navigateByUrl(url)
+
+    expect(told().length).toBe(6)
+    for (const words of told()) {
+      expect(words.length).toBe(1)
+      expect(['list', 'card', 'rulings', 'birdle']).toContain(words[0])
+    }
+  })
+
+  it('says in the footer what is counted of every visit, above the cookie settings, to a visitor who answered long ago', () => {
+    const { footer } = startAt('')
+    const line = footer.querySelector('.counted')
+
+    expect(line.textContent.trim()).toBe(COUNT_WORDS.visits)
+    expect(line.compareDocumentPosition(footer.querySelector('.cookie-settings')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+    expect(footer.textContent).not.toContain('kind of page')
+    expect(footer.textContent).not.toContain('Birdle')
+  })
+
+  it('adds the kinds of pages and Birdle\'s games to the footer\'s line only where they are counted', () => {
+    const { footer } = startAt('', true, true)
+
+    const views = 'It also counts the kind of page you open and each Birdle game started and finished.'
+    expect(footer.querySelector('.counted').textContent.trim()).toBe(`${COUNT_WORDS.visits} ${views}`)
+  })
+
+  it('has no such line where nothing is counted, and the footer is the one it was', () => {
+    const { footer } = startAt('', false, false)
+
+    expect(footer.querySelector('.counted')).toBeNull()
+    expect(footer.textContent).not.toContain('GoatCounter')
+    expect(footer.textContent).not.toContain('counted')
+    expect(footer.querySelector('.cookie-settings')).toBeTruthy()
+  })
+
+  it('says the same on Birdle\'s page, whose footer is the shell\'s', () => {
+    const { footer } = startAt('/birdle')
+
+    expect(footer.querySelector('.counted').textContent.trim()).toBe(COUNT_WORDS.visits)
+  })
+})
+
+describe('AppComponent with the real count service', () => {
+  it('shows no line about counting in the page the specs run in, which names no count address', () => {
+    const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
+    Object.defineProperty(analytics, 'consent', { get: () => null })
+    TestBed.configureTestingModule({
+      imports: [RouterTestingModule],
+      declarations: [AppComponent],
+      providers: [
+        { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
+        { provide: AnalyticsService, useValue: analytics },
+        { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    const asked = spyOn(window, 'fetch')
+    const fixture = TestBed.createComponent(AppComponent)
+    fixture.detectChanges()
+
+    expect(fixture.nativeElement.querySelector('footer .counted')).toBeNull()
+    expect(asked).not.toHaveBeenCalled()
   })
 })
 

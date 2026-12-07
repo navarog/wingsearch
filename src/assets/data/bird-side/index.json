@@ -1,0 +1,25 @@
+{
+ "about": "The birds whose page ends with the part about the bird itself, by scientific name, and the name of each one’s file in this folder. Written by scripts/bird-side/take-in.py.",
+ "birds": {
+  "Agelaius phoeniceus": "red-winged-blackbird",
+  "Anarhynchus frontalis": "wrybill",
+  "Anthus spragueii": "spragues-pipit",
+  "Batrachostomus moniliger": "sri-lanka-frogmouth",
+  "Buteo lineatus": "red-shouldered-hawk",
+  "Buteo swainsoni": "swainsons-hawk",
+  "Calcarius ornatus": "chestnut-collared-longspur",
+  "Cygnus buccinator": "trumpeter-swan",
+  "Dolichonyx oryzivorus": "bobolink",
+  "Falco peregrinus": "peregrine-falcon",
+  "Gallus gallus": "red-junglefowl",
+  "Icteria virens": "yellow-breasted-chat",
+  "Loxia curvirostra": "red-crossbill",
+  "Melanerpes formicivorus": "acorn-woodpecker",
+  "Meliphaga lewinii": "lewins-honeyeater",
+  "Passer montanus": "eurasian-tree-sparrow",
+  "Plectrophenax nivalis": "snow-bunting",
+  "Poecile gambeli": "mountain-chickadee",
+  "Sialia sialis": "eastern-bluebird",
+  "Tachycineta thalassina": "violet-green-swallow"
+ }
+}

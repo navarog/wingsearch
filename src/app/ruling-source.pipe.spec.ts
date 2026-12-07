@@ -1,7 +1,7 @@
 import { birdCards, generalRulings } from './store/card-data'
 import BonusCardsJson from '../assets/data/bonus.json'
 import HummingbirdCardsJson from '../assets/data/hummingbirds.json'
-import { rulingSourceName } from './ruling-source.pipe'
+import { isAddress, rulingSite, rulingSourceName } from './ruling-source.pipe'
 
 // The source links in the rulings show only an icon, so this name is all a screen reader says
 // about them. A site added to rulings.tsv that SITES does not know would be read out as a bare
@@ -27,5 +27,17 @@ describe('rulingSourceName', () => {
       .filter(source => !/^Ruling source: (Stonemaier Games|BoardGameGeek|Facebook|Discord)$/.test(rulingSourceName(source)))
       .map(source => new URL(source).hostname))
     expect([...hosts]).toEqual([])
+  })
+
+  // The note beside a ruling shows the same name as the words of its link, or as plain text for
+  // a source that is a document.
+  it('gives the note the site of a link and the name of a document', () => {
+    expect(rulingSite('https://www.boardgamegeek.com/thread/1')).toBe('BoardGameGeek')
+    expect(rulingSite('https://stonemaiergames.com/games/wingspan/faq/#comment-1')).toBe('Stonemaier Games')
+    expect(rulingSite('Oceania Expansion rulebook')).toBe('Oceania Expansion rulebook')
+    expect(isAddress('https://discord.com/channels/1')).toBe(true)
+    expect(isAddress('http://example.org/')).toBe(true)
+    expect(isAddress('Card update pack.')).toBe(false)
+    expect(isAddress('see https://example.org/')).toBe(false)
   })
 })

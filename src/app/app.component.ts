@@ -8,6 +8,7 @@ import { NavigationEnd, Router } from '@angular/router'
 import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
+import { CountService, countLine, pageKind } from './count.service'
 import { SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { DEFAULT_LANGUAGE, languageCode } from './store/languages'
@@ -22,6 +23,8 @@ import { TranslatePipe } from './translate.pipe'
 export class AppComponent implements OnInit {
   private cookies = inject(CookiesService)
   private analytics = inject(AnalyticsService)
+  private count = inject(CountService)
+  private translate = inject(TranslatePipe)
   private router = inject(Router)
   private dialog = inject(MatDialog)
   private tabTitle = inject(Title)
@@ -62,9 +65,16 @@ export class AppComponent implements OnInit {
       if (this.onDaily())
         this.tabTitle.setTitle(this.dailyTitle())
     })
+    // The visit is counted for the page this load opened, whether or not the router finds a route
+    // for the address; a page opened after that is a view. The count is told the kind of page,
+    // one of four words, and never the address.
+    this.count.visit(pageKind(inject(Location).path()))
     this.router.events
       .pipe(filter(event => event instanceof NavigationEnd), takeUntilDestroyed())
-      .subscribe((event: NavigationEnd) => this.showDaily(isDailyUrl(event.urlAfterRedirects)))
+      .subscribe((event: NavigationEnd) => {
+        this.showDaily(isDailyUrl(event.urlAfterRedirects))
+        this.count.page(pageKind(event.urlAfterRedirects))
+      })
   }
 
   /** The puzzle's title: its name and the site's, and between them the words as the site's language has them. */
@@ -117,4 +127,15 @@ export class AppComponent implements OnInit {
     this.consentFloating = true
   }
 
+  /**
+   * What is counted of every visit, in the footer for good: the cookie question says it too, but
+   * only to a visitor who has not answered yet. Nothing where nothing is counted.
+   */
+  counted(): string {
+    return countLine(this.count, text => this.t(text))
+  }
+
+  t(text: string): string {
+    return this.translate.transform(text)
+  }
 }

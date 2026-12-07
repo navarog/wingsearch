@@ -5217,88 +5217,88 @@
       "Name": "Vogelz\u00fcchter",
       "Condition": "V\u00f6gel mit vollen Nestern",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle die Anzahl deiner V\u00f6gel, auf denen die maximal m\u00f6gliche Anzahl an Eiern liegt (deren Ei-Limit voll ausgereizt ist).<br>V\u00f6gel, auf deren Karte keine Eier abgebildet sind (deren Ei-Limit 0 ist), z\u00e4hlen nicht f\u00fcr diese Bonuskarte. Sie haben kein volles Nest.",
-      "Note": null
+      "VP": null,
+      "Note": "Z\u00e4hle die Anzahl deiner V\u00f6gel, auf denen die maximal m\u00f6gliche Anzahl an Eiern liegt (deren Ei-Limit voll ausgereizt ist).<br>V\u00f6gel, auf deren Karte keine Eier abgebildet sind (deren Ei-Limit 0 ist), z\u00e4hlen nicht f\u00fcr diese Bonuskarte. Sie haben kein volles Nest."
     },
     "1040": {
       "English name": "Endangered Species Protector",
       "Name": "Bewahrer gef\u00e4hrdeter Arten",
-      "Condition": "V\u00f6gel, mit denen du Bonuskarten ziehen oder werten kannst.",
+      "Condition": "V\u00f6gel, mit denen du Bonuskarten ziehen oder werten kannst",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle, wie viele deiner gespielten V\u00f6gel das links gezeigte Symbol haben. Dies sind immer V\u00f6gel, die dir erlauben neue Bonuskarten zu ziehen oder Bonuskarten zu werten. In der Asienerweiterung sind dies:<br>Affenadler<br>Gro\u00dfer Adjutant<br>Indiengeier<br>Indische Trappe<br>L\u00f6ffelstrandl\u00e4ufer<br>Mandschurenkranich<br>Nipponibis<br>Wei\u00dfkopf-Ruderente",
-      "Note": null
+      "VP": "3[point] pro Vogel",
+      "Note": "Z\u00e4hle, wie viele deiner gespielten V\u00f6gel das links gezeigte Symbol haben. Dies sind immer V\u00f6gel, die dir erlauben neue Bonuskarten zu ziehen oder Bonuskarten zu werten. In der Asienerweiterung sind dies:<br>Affenadler<br>Gro\u00dfer Adjutant<br>Indiengeier<br>Indische Trappe<br>L\u00f6ffelstrandl\u00e4ufer<br>Mandschurenkranich<br>Nipponibis<br>Wei\u00dfkopf-Ruderente"
     },
     "1041": {
       "English name": "Forest Population Monitor",
       "Name": "Waldbestandsw\u00e4chter",
       "Condition": "Unterschiedliche Nestarten im [forest]",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle, wie viele V\u00f6gel mit unterschiedlichen Nestarten du in den entsprechenden Lebensraum gespielt hast.<br>Du darfst jedes Sternnest als einen der anderen Nesttypen z\u00e4hlen oder als eigenen 5. Nesttyp. Beispiel: Ein Schalennest, ein Plattformnest und 4 Sternnester z\u00e4hlen als 5 unterschiedliche Nesttypen.<br>V\u00f6gel ohne Nest z\u00e4hlen nicht als eigener Nesttyp.",
-      "Note": null
+      "VP": null,
+      "Note": "Z\u00e4hle, wie viele V\u00f6gel mit unterschiedlichen Nestarten du in den entsprechenden Lebensraum gespielt hast.<br>Du darfst jedes Sternnest als einen der anderen Nesttypen z\u00e4hlen oder als eigenen 5. Nesttyp. Beispiel: Ein Schalennest, ein Plattformnest und 4 Sternnester z\u00e4hlen als 5 unterschiedliche Nesttypen.<br>V\u00f6gel ohne Nest z\u00e4hlen nicht als eigener Nesttyp."
     },
     "1042": {
       "English name": "Forest Ranger",
       "Name": "Waldh\u00fcter",
       "Condition": "Benachbarte V\u00f6gel im [forest] mit auf- oder absteigenden Punkten",
       "Explanatory text": null,
-      "VP": "Innerhalb des entsprechenden Lebensraums geben dir diese Bonuskarten Punkte, wenn du eine Folge von V\u00f6geln hast, deren Punktewerte aufsteigend oder absteigend geordnet sind.<br><ul><li>Die V\u00f6gel der Folge m\u00fcssen alle direkt nebeneinander liegen. Es m\u00fcssen nicht alle V\u00f6gel des Lebensraums Teil der Folge sein und die Folge muss nicht beim ersten oder letzten Vogel des Lebensraums beginnen.</li><li>Die Punktewerte der V\u00f6gel m\u00fcssen nicht aufeinanderfolgend sein, solange sie auf- oder absteigend sind. (So hast du z. B. bei den Punktewerten 1 - 3 - 4 - 2 drei aufeinanderfolgende V\u00f6gel.)</li></ul>",
-      "Note": null
+      "VP": null,
+      "Note": "Innerhalb des entsprechenden Lebensraums geben dir diese Bonuskarten Punkte, wenn du eine Folge von V\u00f6geln hast, deren Punktewerte aufsteigend oder absteigend geordnet sind.<br><ul><li>Die V\u00f6gel der Folge m\u00fcssen alle direkt nebeneinander liegen. Es m\u00fcssen nicht alle V\u00f6gel des Lebensraums Teil der Folge sein und die Folge muss nicht beim ersten oder letzten Vogel des Lebensraums beginnen.</li><li>Die Punktewerte der V\u00f6gel m\u00fcssen nicht aufeinanderfolgend sein, solange sie auf- oder absteigend sind. (So hast du z. B. bei den Punktewerten 1 - 3 - 4 - 2 drei aufeinanderfolgende V\u00f6gel.)</li></ul>"
     },
     "1043": {
       "English name": "Grassland Population Monitor",
       "Name": "Graslandbestandsw\u00e4chter",
       "Condition": "Unterschiedliche Nestarten im [grassland]",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle, wie viele V\u00f6gel mit unterschiedlichen Nestarten du in den entsprechenden Lebensraum gespielt hast.<br>Du darfst jedes Sternnest als einen der anderen Nesttypen z\u00e4hlen oder als eigenen 5. Nesttyp. Beispiel: Ein Schalennest, ein Plattformnest und 4 Sternnester z\u00e4hlen als 5 unterschiedliche Nesttypen.<br>V\u00f6gel ohne Nest z\u00e4hlen nicht als eigener Nesttyp.",
-      "Note": null
+      "VP": null,
+      "Note": "Z\u00e4hle, wie viele V\u00f6gel mit unterschiedlichen Nestarten du in den entsprechenden Lebensraum gespielt hast.<br>Du darfst jedes Sternnest als einen der anderen Nesttypen z\u00e4hlen oder als eigenen 5. Nesttyp. Beispiel: Ein Schalennest, ein Plattformnest und 4 Sternnester z\u00e4hlen als 5 unterschiedliche Nesttypen.<br>V\u00f6gel ohne Nest z\u00e4hlen nicht als eigener Nesttyp."
     },
     "1044": {
       "English name": "Grassland Ranger",
       "Name": "Graslandh\u00fcter",
       "Condition": "Benachbarte V\u00f6gel im [grassland] mit auf- oder absteigenden Punkten",
       "Explanatory text": null,
-      "VP": "Innerhalb des entsprechenden Lebensraums geben dir diese Bonuskarten Punkte, wenn du eine Folge von V\u00f6geln hast, deren Punktewerte aufsteigend oder absteigend geordnet sind.<br><ul><li>Die V\u00f6gel der Folge m\u00fcssen alle direkt nebeneinander liegen. Es m\u00fcssen nicht alle V\u00f6gel des Lebensraums Teil der Folge sein und die Folge muss nicht beim ersten oder letzten Vogel des Lebensraums beginnen.</li><li>Die Punktewerte der V\u00f6gel m\u00fcssen nicht aufeinanderfolgend sein, solange sie auf- oder absteigend sind. (So hast du z. B. bei den Punktewerten 1 - 3 - 4 - 2 drei aufeinanderfolgende V\u00f6gel.)</li></ul>",
-      "Note": null
+      "VP": null,
+      "Note": "Innerhalb des entsprechenden Lebensraums geben dir diese Bonuskarten Punkte, wenn du eine Folge von V\u00f6geln hast, deren Punktewerte aufsteigend oder absteigend geordnet sind.<br><ul><li>Die V\u00f6gel der Folge m\u00fcssen alle direkt nebeneinander liegen. Es m\u00fcssen nicht alle V\u00f6gel des Lebensraums Teil der Folge sein und die Folge muss nicht beim ersten oder letzten Vogel des Lebensraums beginnen.</li><li>Die Punktewerte der V\u00f6gel m\u00fcssen nicht aufeinanderfolgend sein, solange sie auf- oder absteigend sind. (So hast du z. B. bei den Punktewerten 1 - 3 - 4 - 2 drei aufeinanderfolgende V\u00f6gel.)</li></ul>"
     },
     "1045": {
       "English name": "Pellet Dissector",
       "Name": "Gew\u00f6lleanalytiker",
-      "Condition": "Auf V\u00f6geln gelagerte Fisch- und Nager-Futtermarker",
+      "Condition": "Auf V\u00f6geln gelagerte [fish] und [rodent]",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle, wie viele Fisch- und Nager-Futtermarker du am Ende des Spiels auf V\u00f6geln gelagert hast.",
-      "Note": null
+      "VP": "2 - 3 gelagerte: 3[point]; 4+ gelagerte: 6[point]",
+      "Note": "Z\u00e4hle, wie viele Fisch- und Nager-Futtermarker du am Ende des Spiels auf V\u00f6geln gelagert hast."
     },
     "1046": {
       "English name": "Small Clutch Specialist",
       "Name": "Spezialist f\u00fcr kleine Gelege",
       "Condition": "V\u00f6gel mit einem Ei-Limit von 2 oder weniger",
       "Explanatory text": null,
-      "VP": "Pr\u00fcfe das Ei-Limit jeder deiner gespielten Vogelkarten und z\u00e4hle die V\u00f6gel, deren Ei-Limit 0 (keine Eier abgebildet), 1 oder 2 betr\u00e4gt.<br>F\u00fcr diese Karte spielt es keine Rolle, ob Eier auf den V\u00f6geln liegen.",
-      "Note": null
+      "VP": null,
+      "Note": "Pr\u00fcfe das Ei-Limit jeder deiner gespielten Vogelkarten und z\u00e4hle die V\u00f6gel, deren Ei-Limit 0 (keine Eier abgebildet), 1 oder 2 betr\u00e4gt.<br>F\u00fcr diese Karte spielt es keine Rolle, ob Eier auf den V\u00f6geln liegen."
     },
     "1047": {
       "English name": "Wetland Population Monitor",
       "Name": "Wasserbestandsw\u00e4chter",
       "Condition": "Unterschiedliche Nestarten im [wetland]",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle, wie viele V\u00f6gel mit unterschiedlichen Nestarten du in den entsprechenden Lebensraum gespielt hast.<br>Du darfst jedes Sternnest als einen der anderen Nesttypen z\u00e4hlen oder als eigenen 5. Nesttyp. Beispiel: Ein Schalennest, ein Plattformnest und 4 Sternnester z\u00e4hlen als 5 unterschiedliche Nesttypen.<br>V\u00f6gel ohne Nest z\u00e4hlen nicht als eigener Nesttyp.",
-      "Note": null
+      "VP": null,
+      "Note": "Z\u00e4hle, wie viele V\u00f6gel mit unterschiedlichen Nestarten du in den entsprechenden Lebensraum gespielt hast.<br>Du darfst jedes Sternnest als einen der anderen Nesttypen z\u00e4hlen oder als eigenen 5. Nesttyp. Beispiel: Ein Schalennest, ein Plattformnest und 4 Sternnester z\u00e4hlen als 5 unterschiedliche Nesttypen.<br>V\u00f6gel ohne Nest z\u00e4hlen nicht als eigener Nesttyp."
     },
     "1048": {
       "English name": "Wetland Ranger",
       "Name": "Gew\u00e4sserh\u00fcter",
       "Condition": "Benachbarte V\u00f6gel im [wetland] mit auf- oder absteigenden Punkten",
       "Explanatory text": null,
-      "VP": "Innerhalb des entsprechenden Lebensraums geben dir diese Bonuskarten Punkte, wenn du eine Folge von V\u00f6geln hast, deren Punktewerte aufsteigend oder absteigend geordnet sind.<br><ul><li>Die V\u00f6gel der Folge m\u00fcssen alle direkt nebeneinander liegen. Es m\u00fcssen nicht alle V\u00f6gel des Lebensraums Teil der Folge sein und die Folge muss nicht beim ersten oder letzten Vogel des Lebensraums beginnen.</li><li>Die Punktewerte der V\u00f6gel m\u00fcssen nicht aufeinanderfolgend sein, solange sie auf- oder absteigend sind. (So hast du z. B. bei den Punktewerten 1 - 3 - 4 - 2 drei aufeinanderfolgende V\u00f6gel.)</li></ul>",
-      "Note": null
+      "VP": null,
+      "Note": "Innerhalb des entsprechenden Lebensraums geben dir diese Bonuskarten Punkte, wenn du eine Folge von V\u00f6geln hast, deren Punktewerte aufsteigend oder absteigend geordnet sind.<br><ul><li>Die V\u00f6gel der Folge m\u00fcssen alle direkt nebeneinander liegen. Es m\u00fcssen nicht alle V\u00f6gel des Lebensraums Teil der Folge sein und die Folge muss nicht beim ersten oder letzten Vogel des Lebensraums beginnen.</li><li>Die Punktewerte der V\u00f6gel m\u00fcssen nicht aufeinanderfolgend sein, solange sie auf- oder absteigend sind. (So hast du z. B. bei den Punktewerten 1 - 3 - 4 - 2 drei aufeinanderfolgende V\u00f6gel.)</li></ul>"
     },
     "1049": {
       "English name": "Winter Feeder",
       "Name": "Winterf\u00fctterer",
       "Condition": "Futtermarker in deinem Vorrat am Spielende",
       "Explanatory text": null,
-      "VP": "Z\u00e4hle, wie viele Futtermarker du am Ende des Spiels noch in deinem Vorrat hast. Auf V\u00f6geln gelagertes Futter gilt nicht als in deinem Vorrat.",
-      "Note": null
+      "VP": null,
+      "Note": "Z\u00e4hle, wie viele Futtermarker du am Ende des Spiels noch in deinem Vorrat hast. Auf V\u00f6geln gelagertes Futter gilt nicht als in deinem Vorrat."
     },
     "1050": {
       "English name": "[automa] Avid Asian Avian Admirer",
@@ -5618,14 +5618,8 @@
     "The plate may face the other way than the printed card. The beak icon shows the printed direction.": {
       "Translated": "Die Tafel kann in die andere Richtung zeigen als die gedruckte Karte. Das Schnabelsymbol zeigt die gedruckte Richtung."
     },
-    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
-      "Translated": "Die Vogelbilder sind Tafeln aus alten Vogelb\u00fcchern und alle gemeinfrei. Jede wurde aus einem Scan auf das Kartenformat zugeschnitten und wird sonst so gezeigt, wie sie gezeichnet wurde."
-    },
     "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
       "Translated": "Die Scans sind Dateien von Wikimedia Commons oder Seiten von B\u00fcchern im Internet Archive. Wo die Seite einer Datei die Bibliothek, das Museum oder eine andere Stelle nennt, von der der Scan stammt, nennt sie auch der Nachweis; bei einem Buch im Internet Archive ist es die Bibliothek, die der Datensatz des Buches dort als beitragende Einrichtung nennt. Das Repository der Website f\u00fchrt jede Datei mit Adresse und Pr\u00fcfsumme auf, so wie sie am 4. oder 5. Dezember 2026 von einem Programm abgerufen wurde, das sich dem Server zu erkennen gibt."
-    },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
-      "Translated": "Eine Tafel wird zur\u00fcckgehalten, und ihr Vogel beh\u00e4lt seine Silhouette, wenn die Datei nach dem Scannen ver\u00e4ndert wurde, wenn die Datei einen neueren Urheberrechtsvermerk tr\u00e4gt, wenn ihre Seite eine Lizenz angibt, die diese Website noch nicht nachweisen kann, wenn ihre Seite sagt, dass die Tafel einen anderen Vogel zeigt, oder wenn beim Zuschneiden auf die Karte ein heller Vogel mit dem Papier verloren geht. Tafeln aus B\u00fcchern im Internet Archive, deren Vogel in einer gemalten Szene steht, werden vorerst zur\u00fcckgehalten."
     },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Gemeinfrei: Wer die Tafel schuf, starb vor mehr als 100 Jahren"
@@ -6005,6 +5999,519 @@
     "Start guessing": {
       "Translated": null
     },
+    "Filter understood": {
+      "Translated": null
+    },
+    "Remove": {
+      "Translated": null
+    },
+    "Searched for": {
+      "Translated": null
+    },
+    "Searched for any of": {
+      "Translated": null
+    },
+    "Not used": {
+      "Translated": null
+    },
+    "Forest": {
+      "Translated": null
+    },
+    "Grassland": {
+      "Translated": null
+    },
+    "Wetland": {
+      "Translated": null
+    },
+    "eats": {
+      "Translated": null
+    },
+    "no": {
+      "Translated": null
+    },
+    "not": {
+      "Translated": null
+    },
+    "only": {
+      "Translated": null
+    },
+    "wild food": {
+      "Translated": null
+    },
+    "platform nest": {
+      "Translated": null
+    },
+    "cavity nest": {
+      "Translated": null
+    },
+    "bowl nest": {
+      "Translated": null
+    },
+    "ground nest": {
+      "Translated": null
+    },
+    "star nest": {
+      "Translated": null
+    },
+    "brown power": {
+      "Translated": null
+    },
+    "pink power": {
+      "Translated": null
+    },
+    "white power": {
+      "Translated": null
+    },
+    "teal power": {
+      "Translated": null
+    },
+    "yellow power": {
+      "Translated": null
+    },
+    "predator": {
+      "Translated": null
+    },
+    "flocking": {
+      "Translated": null
+    },
+    "hummingbirds": {
+      "Translated": null
+    },
+    "beak facing left": {
+      "Translated": null
+    },
+    "beak facing right": {
+      "Translated": null
+    },
+    "points": {
+      "Translated": null
+    },
+    "eggs": {
+      "Translated": null
+    },
+    "food cost": {
+      "Translated": null
+    },
+    "Open the card of {bird}": {
+      "Translated": null
+    },
+    "Back to {name}": {
+      "Translated": null
+    },
+    "The bird": {
+      "Translated": null
+    },
+    "From old books:": {
+      "Translated": null
+    },
+    "Fun facts": {
+      "Translated": null
+    },
+    "What it eats": {
+      "Translated": null
+    },
+    "All it eats in a year": {
+      "Translated": null
+    },
+    "Each line is a share of the year\u2019s food. The three do not add up to all of it.": {
+      "Translated": null
+    },
+    "In the book\u2019s words": {
+      "Translated": null
+    },
+    "The same plain bird stands for Grouse and for Herons: we found no picture of either.": {
+      "Translated": null
+    },
+    "How it\u2019s built": {
+      "Translated": null
+    },
+    "How long": {
+      "Translated": null
+    },
+    "Wings spread": {
+      "Translated": null
+    },
+    "How heavy": {
+      "Translated": null
+    },
+    "Its bill, along the bend": {
+      "Translated": null
+    },
+    "Its wings, spread": {
+      "Translated": null
+    },
+    "A Wood-Pigeon": {
+      "Translated": null
+    },
+    "Each bar is a length from a book, set on one ruler.": {
+      "Translated": null
+    },
+    "Where it lives": {
+      "Translated": null
+    },
+    "Lives": {
+      "Translated": null
+    },
+    "Breeds": {
+      "Translated": null
+    },
+    "Winters": {
+      "Translated": null
+    },
+    "All year": {
+      "Translated": null
+    },
+    "What the words mean": {
+      "Translated": null
+    },
+    "Lives: the book says it is found there.": {
+      "Translated": null
+    },
+    "Breeds: it nests and raises its young there.": {
+      "Translated": null
+    },
+    "Winters: it spends the winter there.": {
+      "Translated": null
+    },
+    "All year: it stays there the whole year.": {
+      "Translated": null
+    },
+    "The name": {
+      "Translated": null
+    },
+    "Its English names in the book": {
+      "Translated": null
+    },
+    "Its names in the old books, by year": {
+      "Translated": null
+    },
+    "Its scientific names in the book\u2019s list, by year": {
+      "Translated": null
+    },
+    "Sources": {
+      "Translated": null
+    },
+    "For the Wood-Pigeon\u2019s length.": {
+      "Translated": null
+    },
+    "The scan": {
+      "Translated": null
+    },
+    "Picture:": {
+      "Translated": null
+    },
+    "The collection": {
+      "Translated": null
+    },
+    "The licence": {
+      "Translated": null
+    },
+    "Also read, for a weight and a wingspan: Wikidata (CC0). No statement under \u201cThe bird\u201d rests on it. What was found there is told behind the \u201ci\u201d where no book gives a figure.": {
+      "Translated": null
+    },
+    "Bars and rulers are drawn by code from the books\u2019 numbers. No picture under \u201cThe bird\u201d was made by a machine that draws.": {
+      "Translated": null
+    },
+    "Where this is from": {
+      "Translated": null
+    },
+    "The book\u2019s words": {
+      "Translated": null
+    },
+    "The book\u2019s heading": {
+      "Translated": null
+    },
+    "See the page in the scan": {
+      "Translated": null
+    },
+    "Read for it, and not found": {
+      "Translated": null
+    },
+    "What was measured:": {
+      "Translated": null
+    },
+    "Adapted (cut to the card) from a scan by {author} under {licence}.": {
+      "Translated": null
+    },
+    "This cut picture is offered under the same licence.": {
+      "Translated": null
+    },
+    "Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.": {
+      "Translated": null
+    },
+    "Fan art": {
+      "Translated": null
+    },
+    "adapted to fit the card": {
+      "Translated": null
+    },
+    "No fan art for this bird yet.": {
+      "Translated": null
+    },
+    "Submit your art": {
+      "Translated": null
+    },
+    "opens GitHub in a new tab": {
+      "Translated": null
+    },
+    "You need a GitHub account. The picture must be your own work and not made with AI.": {
+      "Translated": null
+    },
+    "{bird}, fan art by {artist}": {
+      "Translated": null
+    },
+    "Drawn by Robbie with the help from {name}": {
+      "Translated": null
+    },
+    "By {artist}": {
+      "Translated": null
+    },
+    "The picture is the artist's own and is used with permission": {
+      "Translated": null
+    },
+    "%": {
+      "Translated": null
+    },
+    "A place marked \u201cWikipedia\u201d in the list beside the map is filled, or left unfilled, for a sentence of Wikipedia\u2019s that names it; every other place is filled for an old book\u2019s words. Not here: the sentence says the bird is missing from that land, and the map leaves it plain.": {
+      "Translated": null
+    },
+    "About this map": {
+      "Translated": null
+    },
+    "All About Birds": {
+      "Translated": null
+    },
+    "Another source": {
+      "Translated": null
+    },
+    "Behaviour": {
+      "Translated": null
+    },
+    "Conservation": {
+      "Translated": null
+    },
+    "Facts from:": {
+      "Translated": null
+    },
+    "How the map is made": {
+      "Translated": null
+    },
+    "In the game": {
+      "Translated": null
+    },
+    "Its names": {
+      "Translated": null
+    },
+    "Its size": {
+      "Translated": null
+    },
+    "Least Concern: the Red List\u2019s name for a species that is not threatened, and not close to it.": {
+      "Translated": null
+    },
+    "Lives: the book says it is found there. Breeds: it nests and raises its young there. Winters: it spends the winter there. All year: it stays there the whole year.": {
+      "Translated": null
+    },
+    "Looked for, and not found:": {
+      "Translated": null
+    },
+    "Named in the book, not drawn": {
+      "Translated": null
+    },
+    "Near Threatened: the Red List\u2019s name for a species that is not threatened now, but close to it.": {
+      "Translated": null
+    },
+    "Nesting": {
+      "Translated": null
+    },
+    "Not here": {
+      "Translated": null
+    },
+    "Not shown:": {
+      "Translated": null
+    },
+    "On this page": {
+      "Translated": null
+    },
+    "One map of the world serves every bird. A place is drawn when the book says the bird is there and its words hold the name of an area of a fixed set, or an older name of it. The whole area is then filled, also where the book means a part of it; the legend keeps the book\u2019s own words. A word for the whole world fills the world. A limit (\u201csouth to \u2026\u201d), a direction, a river, or a place whose name is no area\u2019s name is listed here and not drawn, even where it lies inside an area. The picture is cut to a frame of a fixed list: the one made for what is filled, or else the smallest that holds it. Two birds found in the same stretch of the world get the same frame.": {
+      "Translated": null
+    },
+    "Range": {
+      "Translated": null
+    },
+    "Read for it, and not shown": {
+      "Translated": null
+    },
+    "Read from Wikidata alone, not from the Red List itself.": {
+      "Translated": null
+    },
+    "Read it in this revision": {
+      "Translated": null
+    },
+    "Red List status": {
+      "Translated": null
+    },
+    "See the item on Wikidata": {
+      "Translated": null
+    },
+    "See the pages in the scan:": {
+      "Translated": null
+    },
+    "The card, its numbers, its power, its bonus cards and the rulings stand here, as on the live page.": {
+      "Translated": null
+    },
+    "The game card": {
+      "Translated": null
+    },
+    "The item": {
+      "Translated": null
+    },
+    "The sentence is not copied here. Wikipedia\u2019s text is under CC BY-SA 4.0.": {
+      "Translated": null
+    },
+    "The status is read from Wikidata alone; this site has not read the Red List itself.": {
+      "Translated": null
+    },
+    "This frame:": {
+      "Translated": null
+    },
+    "This revision": {
+      "Translated": null
+    },
+    "Vulnerable: the Red List\u2019s name for a species at high risk of dying out in the wild.": {
+      "Translated": null
+    },
+    "What it is known for": {
+      "Translated": null
+    },
+    "What the game card prints is named as the card\u2019s; it is the game\u2019s, not a statement about the bird.": {
+      "Translated": null
+    },
+    "Where Wikipedia says it": {
+      "Translated": null
+    },
+    "Where a source gives two figures, the fainter end of a bar or a line shows the larger.": {
+      "Translated": null
+    },
+    "Wikidata\u2019s statement": {
+      "Translated": null
+    },
+    "Wikipedia": {
+      "Translated": null
+    },
+    "Wikipedia\u2019s article:": {
+      "Translated": null
+    },
+    "Wikipedia\u2019s words.": {
+      "Translated": null
+    },
+    "Words in a box marked \u201cWikipedia \u00b7 CC BY-SA 4.0\u201d are Wikipedia\u2019s own and stay under that licence; so do the few words of Wikipedia\u2019s quoted behind an \u201ci\u201d, in the map\u2019s legend or under a food picture. Words in quotation marks are an old book\u2019s own, unless the page marks them as Wikipedia\u2019s; the books are in the public domain. Every other line is this site\u2019s own wording of a fact. Wikipedia\u2019s sentences are not copied here: an \u201ci\u201d names the place in the article and links to it.": {
+      "Translated": null
+    },
+    "Words in quotation marks are an old book\u2019s own, unless the page marks them as Wikipedia\u2019s; the books are in the public domain. Every other line of this page is this site\u2019s own wording of a fact. Wikipedia\u2019s sentences are not copied here: an \u201ci\u201d names the place in the article and links to it. The few words of Wikipedia\u2019s quoted behind an \u201ci\u201d, in the map\u2019s legend or under a food picture are Wikipedia\u2019s own, under CC BY-SA 4.0.": {
+      "Translated": null
+    },
+    "birds": {
+      "Translated": null
+    },
+    "cm": {
+      "Translated": null
+    },
+    "days": {
+      "Translated": null
+    },
+    "eBird": {
+      "Translated": null
+    },
+    "g": {
+      "Translated": null
+    },
+    "i": {
+      "Translated": null
+    },
+    "kg": {
+      "Translated": null
+    },
+    "km/h": {
+      "Translated": null
+    },
+    "m": {
+      "Translated": null
+    },
+    "on the map:": {
+      "Translated": null
+    },
+    "per cent": {
+      "Translated": null
+    },
+    "this revision": {
+      "Translated": null
+    },
+    "weeks": {
+      "Translated": null
+    },
+    "years": {
+      "Translated": null
+    },
+    "\u00d7": {
+      "Translated": null
+    },
+    "May Google Analytics count your visit too?": {
+      "Translated": "Darf Google Analytics deinen Besuch auch z\u00e4hlen?"
+    },
+    "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
+      "Translated": "Jeder Besuch wird ohne Cookies von GoatCounter gez\u00e4hlt: die Website, von der du kommst, und dein Land."
+    },
+    "It also counts the kind of page you open and each {name} game started and finished.": {
+      "Translated": "Gez\u00e4hlt werden auch die Art der Seite, die du \u00f6ffnest, und jede begonnene und beendete {name}-Partie."
+    },
+    "Every game is counted without cookies at its start and its end, with the puzzle's number alone.": {
+      "Translated": null
+    },
+    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
+      "Translated": null
+    },
+    "Edited for Wingsearch: {what}": {
+      "Translated": null
+    },
+    "recut": {
+      "Translated": null
+    },
+    "frame removed": {
+      "Translated": null
+    },
+    "background removed": {
+      "Translated": null
+    },
+    "edges softened": {
+      "Translated": null
+    },
+    "Edited for Wingsearch: painted scene removed.": {
+      "Translated": null
+    },
+    "Where a credit says \"painted scene removed\", the bird stood in a painted scene and the scene around it was left out as the plate was cut to the card; no outline was marked for it.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
+      "Translated": null
+    },
+    "About this text": {
+      "Translated": null
+    },
+    "Summary": {
+      "Translated": null
+    },
+    "This text is the site's summary of the ruling.": {
+      "Translated": null
+    },
+    "It was drafted with a language model.": {
+      "Translated": null
+    },
+    "It was edited with a language model.": {
+      "Translated": null
+    },
+    "The original": {
+      "Translated": null
+    },
     "Created with \ud83d\udda4 by {name}": {
       "Translated": null
     },
@@ -6134,6 +6641,9 @@
     "{points} {point} on average": {
       "Translated": null
     },
+    "a daily Wingspan puzzle": {
+      "Translated": null
+    },
     "1 hint": {
       "Translated": null
     },
@@ -6164,19 +6674,7 @@
     "In plain words, in English. Name the card if it is about one.": {
       "Translated": null
     },
-    "Type a question about the rules of Wingspan. This page looks through the {total} rulings collected on this site and shows the closest ones, each with its cards and its source. It does not write an answer of its own.": {
-      "Translated": null
-    },
     "For example:": {
-      "Translated": null
-    },
-    "+{count} more cards": {
-      "Translated": null
-    },
-    "Show fewer cards": {
-      "Translated": null
-    },
-    "No ruling on this site is close to this question.": {
       "Translated": null
     },
     "The closest ruling.": {
@@ -6186,6 +6684,9 @@
       "Translated": null
     },
     "Rulings this site already holds, not an answer to your question. A ruling can be older than a newer reply from the publisher.": {
+      "Translated": null
+    },
+    "No ruling on this site is close to this question.": {
       "Translated": null
     },
     "This one is only the nearest by wording, and may be about something else.": {
@@ -6198,6 +6699,15 @@
       "Translated": null
     },
     "Try the words printed on the card, or name the card.": {
+      "Translated": null
+    },
+    "+{count} more cards": {
+      "Translated": null
+    },
+    "Show fewer cards": {
+      "Translated": null
+    },
+    "Type a question about the rules of Wingspan. This page looks through the {total} rulings collected on this site and shows the closest ones, each in this site's summary, with its cards and its source. It does not write an answer of its own.": {
       "Translated": null
     },
     "Your question names {card}. Its page has {count} rulings:": {
@@ -6239,9 +6749,6 @@
     "Many thanks in advance!": {
       "Translated": null
     },
-    "flocking": {
-      "Translated": null
-    },
     "Search birds and bonus cards": {
       "Translated": null
     },
@@ -6266,31 +6773,16 @@
     "Toggle brown power": {
       "Translated": null
     },
-    "brown power": {
-      "Translated": null
-    },
     "Toggle pink power": {
-      "Translated": null
-    },
-    "pink power": {
       "Translated": null
     },
     "Toggle white power": {
       "Translated": null
     },
-    "white power": {
-      "Translated": null
-    },
     "Toggle teal power": {
       "Translated": null
     },
-    "teal power": {
-      "Translated": null
-    },
     "Toggle yellow power": {
-      "Translated": null
-    },
-    "yellow power": {
       "Translated": null
     },
     "Toggle birds with a specific food cost": {
@@ -6375,9 +6867,6 @@
       "Translated": null
     },
     "Select wingspan": {
-      "Translated": null
-    },
-    "food cost": {
       "Translated": null
     },
     "Filter by food cost": {
@@ -6488,16 +6977,10 @@
     "Count in all hummingbirds": {
       "Translated": null
     },
-    "hummingbirds": {
-      "Translated": null
-    },
     "Filter out all birds": {
       "Translated": null
     },
     "Count in all birds": {
-      "Translated": null
-    },
-    "birds": {
       "Translated": null
     },
     "Filter birds that can live in a specific habitat": {
@@ -6554,13 +7037,7 @@
     "photographer": {
       "Translated": null
     },
-    "predator": {
-      "Translated": null
-    },
     "topaz": {
-      "Translated": null
-    },
-    "a daily Wingspan puzzle": {
       "Translated": null
     }
   },

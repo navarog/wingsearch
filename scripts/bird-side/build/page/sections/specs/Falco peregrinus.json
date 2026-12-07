@@ -1,0 +1,681 @@
+{
+ "bird": "Falco peregrinus",
+ "slug": "peregrine-falcon",
+ "name": "Peregrine Falcon",
+ "sources": {
+  "wikipedia": "Peregrine_falcon",
+  "wikidata": "Q30535"
+ },
+ "why": [
+  "The lead is the dive: it is what the bird is known for, and Wikipedia gives three speeds that do not agree, so the page sets all three on one ruler in place of one loud number.",
+  "Every part of the usual order has sourced lines, so none is merged or left out; the old book adds what it does best (prey as large as the bird, one measured female, its names), and the names get a part of their own because two sources tell their story."
+ ],
+ "hero": {
+  "figure": "coues-fig460",
+  "alt": "An old black-and-white picture from the book: two falcons on a rock, the nearer one facing us, the other behind it, seen from the side.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap460"
+  },
+  "credit": "From Coues, 1903, p. 669. The book took the cut from Brehm and does not name who drew it."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The dive",
+   "tiles": [
+    {
+     "line": {
+      "id": "dive",
+      "say": "It hunts by climbing high and then dropping steeply at great speed. The dive is called a stoop.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The highest reliably measured, other sources say",
+        "stat": {
+         "id": "v-radar",
+         "fig": "184",
+         "unit": "km/h",
+         "as": "184 km/h",
+         "on": [
+          "wp:Speed/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "What some sources say it can pass in a dive",
+        "stat": {
+         "id": "v-some",
+         "fig": "320",
+         "unit": "km/h",
+         "as": "over 320 km/h",
+         "on": [
+          "wp:Speed/p1/s2"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "One dive in 2005, as a television programme told it",
+        "stat": {
+         "id": "v-2005",
+         "fig": "389",
+         "unit": "km/h",
+         "as": "389 km/h",
+         "on": [
+          "wp:Speed/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Three figures that do not agree. Wikipedia gives all three, and so does this page."
+     }
+    },
+    {
+     "line": {
+      "id": "strike",
+      "say": "It usually strikes prey in mid-air, with a clenched foot; the blow stuns or kills.",
+      "on": [
+       "wp:Feeding/p4/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "34–58",
+        "unit": "cm",
+        "as": "34 to 58 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "74–120",
+        "unit": "cm",
+        "as": "74 to 120 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         },
+         {
+          "id": "span-wd",
+          "wd": "P2050"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy, a male",
+        "stat": {
+         "id": "w-m",
+         "fig": "330–1,000",
+         "unit": "g",
+         "as": "330 to 1,000 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "How heavy, a female",
+        "stat": {
+         "id": "w-f",
+         "fig": "700–1,500",
+         "unit": "g",
+         "as": "700 to 1,500 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bigger",
+      "say": "The female is the bigger bird, by as much as 30%.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Mountain ranges, river valleys and coasts are its usual country; more and more, cities too.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It needs open space to hunt, so it is often over open water, marsh, valleys, fields or tundra.",
+      "on": [
+       "wp:Feeding/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In towns, tall buildings serve it as nesting cliffs.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:Reproduction/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nearly all of its food is medium-sized birds.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Now and then it takes a small mammal, a reptile or an insect.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/dove",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "pigeons and doves"
+       }
+      },
+      {
+       "icon": "delapouite/duck",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "waterfowl"
+       }
+      }
+     ],
+     "tiles_note": "The bird in flight stands for “pigeons and doves”."
+    },
+    {
+     "line": {
+      "id": "food1c",
+      "say": "Other typical prey: songbirds, seabirds, waders, parrots and gamebirds.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2",
+      "say": "In cities, pigeons are most of what it eats.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It makes a habit of striking prey as big as itself, or bigger.",
+      "on": [
+       "prowess"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "An old book’s examples: grouse, ducks, herons and hares.",
+      "on": [
+       "prowess"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "Generally three to four eggs",
+        "on": [
+         "wp:Reproduction/p5/s3"
+        ],
+        "q": "usually",
+        "others": [
+         {
+          "id": "clutch-book",
+          "quote": "eggs"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "29–33",
+        "unit": "days",
+        "as": "29 to 33 days",
+        "on": [
+         "wp:Reproduction/p5/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds no nest. The female scrapes a shallow hollow, mostly on a cliff edge, and lays there.",
+      "on": [
+       "wp:Reproduction/p2/s1",
+       "wp:Reproduction/p2/s2",
+       "wp:Reproduction/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An old book adds hollows in high trees.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs: white or buff, marked in red or brown.",
+      "on": [
+       "wp:Reproduction/p5/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair stays together for life and comes back to its old nesting place each year.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It hunts mostly at dawn and dusk; in cities also by night.",
+      "on": [
+       "wp:Feeding/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "As a rule, only the breeders of Arctic climates travel far for the winter.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "world",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "cosmo",
+       "from": "cosmopolitan",
+       "to": "cosmopolitan"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "cosmo",
+       "from": "breeds S. to S. Carolina on the Atlantic side",
+       "to": "breeds S. to S. Carolina on the Atlantic side"
+      },
+      "why": "a limit (“S. to”): the book says how far south it breeds, not that it breeds all through that state"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "cosmo",
+       "from": "still farther S. in the West",
+       "to": "still farther S. in the West"
+      },
+      "why": "a direction, not a land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "cosmo",
+       "from": "universally but irregularly distributed in N. Am.",
+       "to": "universally but irregularly distributed in N. Am."
+      },
+      "why": "North America is inside the land already filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The map is filled for one word of the book, “cosmopolitan”: found all over the world, in one form or another.",
+    "on": [
+     "cosmo"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Almost the whole Earth has it. Missing: the coldest polar lands, the highest mountains and most rainforest of the tropics.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "New Zealand is the one large ice-free land without it.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1903 that calls the bird cosmopolitan. New Zealand is left plain for a sentence of Wikipedia’s; the other lands the first line below names as missing are not taken out.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZL",
+     "kind": "not-here",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s3",
+      "from": "New Zealand"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In 1978 Canada counted the bird as endangered. Since December 2017 the national body that judges which wildlife is in danger there holds it to be no longer at risk.",
+      "on": [
+       "wp:Current_status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "From the 1950s to the 1970s pesticides, above all DDT, thinned its eggshells. Fewer eggs hatched, and across a large part of its range it became endangered.",
+      "on": [
+       "wp:Decline_due_to_pesticides/p1/s1",
+       "wp:Decline_due_to_pesticides/p1/s2",
+       "wp:Decline_due_to_pesticides/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Since DDT was banned in the early 1970s its numbers have come back, helped by guarded nest sites and by releases.",
+      "on": [
+       "wp:lead/p4/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "The United States struck it from its endangered list in 1999, on 25 August.",
+      "on": [
+       "wp:Recovery_efforts/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The male hands prey to the female in the air; she turns upside-down in flight to take it.",
+      "on": [
+       "wp:Reproduction/p1/s4",
+       "wp:Reproduction/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "By one estimate it preys, somewhere in the world, on 1,500 to 2,000 kinds of bird: about a fifth of all there are.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Falconry with this bird is over 3,000 years old; it began among nomads of central Asia.",
+      "on": [
+       "wp:Use_in_falconry/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam0",
+      "say": "Its name means “wandering falcon”, in English and in Latin alike.",
+      "on": [
+       "wp:lead/p3/s2",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In the past it has also been called the duck hawk (North America) and the black-cheeked falcon (Australia).",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book of North American birds also calls it the Great-footed Hawk.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It preys on the widest range of bird […]: over 300.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "true of one continent; the world figure is the more surprising"
+  },
+  {
+   "say": "In the wild it can live up to 19 […].",
+   "on": [
+    "wp:Ecology_and_behavior/p5/s1"
+   ],
+   "why": "a record, not a habit; short of surprising"
+  },
+  {
+   "say": "Its upper bill is strongly toothed, and its lower bill deeply notched.",
+   "on": [
+    "tooth"
+   ],
+   "why": "true of falcons at large, and it needs a word explained"
+  },
+  {
+   "say": "Chicks are called eyases; the male a tiercel.",
+   "on": [
+    "wp:Reproduction/p6/s1",
+    "wp:Reproduction/p6/s2"
+   ],
+   "why": "words of falconry, not a fact about the bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The three speeds are of three kinds (a radar reading, what “some sources” state, one dive told by a television programme). The ruler’s row labels carry that; a reader who looks at the bars alone sees 389 as a plain measurement.",
+  "The book’s lines are of the American form, anatum; each box says so. Wikipedia’s are of the species.",
+  "Wikidata says “endemic to: Indonesia” of this bird and names no source. The page shows nothing of it (a statement without a source is never shown); it is a reason to keep that rule.",
+  "Wikidata’s four “main food source” statements (pigeon, gull, duck, passerines) name no source and are not shown.",
+  "The clutch: “usually 3–4” joins the book’s “usually” to Wikipedia’s “generally”; Wikipedia adds “sometimes as few […]”, which the page does not show.",
+  "The card prints a platform nest; Wikipedia says no nest is built. The page shows both and names the card’s as the card’s."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s3",
+   "why": "not a Red List status: the sentence says it became an endangered […]; the lines of this part on the pesticides say so"
+  },
+  {
+   "on": "wp:Use_in_falconry/p4/s2",
+   "why": "about a law of the United States and falconry, not a status of the species"
+  },
+  {
+   "on": "wp:Use_in_falconry/p4/s3",
+   "why": "the list of the United States, not the Red List"
+  },
+  {
+   "on": "wp:Decline_due_to_pesticides/p1/s1",
+   "why": "not a Red List status: endangered over much of […] in the 1950s to 1970s"
+  },
+  {
+   "on": "wp:Recovery_efforts/p2/s3",
+   "why": "the list of the United States, not the Red List"
+  },
+  {
+   "on": "wp:Cultural_significance/p4/s1",
+   "why": "about a television series"
+  },
+  {
+   "on": "wp:Barbary_falcon/p2/s2",
+   "why": "about the birds of the Canary Islands, “considered endangered” with no list named: not a Red List status of the species, and no year"
+  }
+ ]
+}

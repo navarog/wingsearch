@@ -1,8 +1,11 @@
-import { ChangeDetectorRef, Component, OnInit, ViewChild, computed, inject } from '@angular/core'
+import {
+  ChangeDetectorRef, Component, ElementRef, Injector, OnInit, ViewChild, afterNextRender, computed, inject
+} from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import { search, bonusCardSearch, changeLanguage, resetLanguage, changeAssetPack } from '../store/app.actions'
-import { AppState, BonusCard, SearchQuery, englishOnly } from '../store/app.interfaces'
+import { AppState, BonusCard, SearchQuery, Understood, englishOnly } from '../store/app.interfaces'
+import { stillTyped } from '../store/sentence-search'
 import { AddressView, RANGE_STEPS, defaultQuery } from '../store/view-address'
 import { LANGUAGES } from '../store/languages'
 import { ViewAddressService } from '../view-address.service'
@@ -18,13 +21,18 @@ import { LanguageDialogComponent } from './language-dialog/language-dialog.compo
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsService } from '../analytics.service'
 import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
+import { fanArtFilter } from '../store/fan-art-filter'
 import { TranslatePipe, phrase } from '../translate.pipe'
+import { showsRow } from './understood/understood.component'
 
 @Component({
   standalone: false,
   selector: 'app-search',
   templateUrl: './search.component.html',
-  styleUrls: ['./search.component.scss']
+  styleUrls: ['./search.component.scss'],
+  // While the row of chips shows anything, what follows the form follows the row: the page's shell
+  // does not pull the links up into the room under the panel then (app.component.scss).
+  host: { '[class.with-chips]': 'showsRow()' }
 })
 export class SearchComponent implements OnInit {
   private store = inject<Store<{
@@ -33,6 +41,8 @@ export class SearchComponent implements OnInit {
   private cookies = inject(CookiesService)
   dialog = inject(MatDialog)
   private analytics = inject(AnalyticsService)
+  private host: ElementRef<HTMLElement> = inject(ElementRef)
+  private injector = inject(Injector)
   private address = inject(ViewAddressService)
   private changeDetector = inject(ChangeDetectorRef)
   private translate = inject(TranslatePipe)
@@ -44,6 +54,7 @@ export class SearchComponent implements OnInit {
     this.bonusCards = this.store.select(({ app }) => app.bonusCards)
     this.rulingCards = this.store.select(({ app }) => app.displayedStats.rulingCards)
     this.fanArtCards = this.store.select(({ app }) => app.displayedStats.fanArtCards)
+    this.understood = this.store.select(({ app }) => app.understood)
     // The view the address asks for: on the plain address, nothing filtered and the sets and
     // language the visitor keeps in cookies.
     this.take(this.address.current)
@@ -85,6 +96,9 @@ export class SearchComponent implements OnInit {
   bonusCards: Observable<BonusCard[]>
   rulingCards: Observable<number>
   fanArtCards: Observable<number>
+  // How the reducer read the search box as a sentence, or null when it did not (see sentence-search.ts).
+  understood: Observable<Understood>
+  readonly showsRow = this.store.selectSignal(({ app }) => showsRow(app.understood))
 
   canFitStats: boolean
 
@@ -210,6 +224,13 @@ export class SearchComponent implements OnInit {
   }
 
   onQueryChange() {
+    // A removed chip stays plain text for as long as its words are in the box, and no longer:
+    // typed again later, or after the box was cleared, they are read as the filter again.
+    if (this.query.asText?.length) {
+      const asText = stillTyped(this.query.main, this.query.asText)
+      if (asText.length !== this.query.asText.length)
+        this.query = { ...this.query, asText }
+    }
     this.store.dispatch(search(this.query))
     this.address.show({ query: this.query, language: this.language })
   }
@@ -242,6 +263,27 @@ export class SearchComponent implements OnInit {
       this.store.dispatch(resetLanguage({ expansion: this.query.expansion }))
     else
       this.store.dispatch(changeLanguage({ language, expansion: this.query.expansion, promoPack: this.query.promoPack }))
+  }
+
+  /**
+   * Removes a chip: the words it was read from are searched as plain text from here on. The panel's
+   * own controls are not involved -- a sentence never sets them (see `searchSentence` in the reducer).
+   * `index` is the chip's place in the row, which is where the keyboard focus goes next. `touch` says a
+   * finger removed the chip.
+   */
+  readAsText(words: string, index: number, touch = false) {
+    this.query = { ...this.query, asText: [...(this.query.asText ?? []), words] }
+    this.onQueryChange()
+    // The button that had the focus is gone. Leaving the focus on nothing would send a keyboard or
+    // screen reader user back to the top of the page, so it goes to the chip now in that place, or
+    // to the search box after the last one. Not after a tap, though: a phone opens its keyboard for a
+    // focused text box, over the result the tap was made to see.
+    afterNextRender(() => {
+      const chips = this.host.nativeElement.querySelectorAll<HTMLElement>('.understood-chip')
+      const next = chips[Math.min(index, chips.length - 1)]
+        || (touch ? null : this.host.nativeElement.querySelector<HTMLElement>('input'))
+      next?.focus()
+    }, { injector: this.injector })
   }
 
   onBonusChange() {
@@ -287,6 +329,7 @@ export class SearchComponent implements OnInit {
 
   clearFilter() {
     // Everything but the sets, which say what the player owns rather than what they are looking for.
+    // The removed chips go with the text they were read from.
     this.take({
       query: { ...defaultQuery(), expansion: this.query.expansion, promoPack: this.query.promoPack },
       language: this.language,
@@ -372,7 +415,15 @@ export class SearchComponent implements OnInit {
     this.onQueryChange()
   }
 
+  // Whether the form has the Fan Art Pack switch at all (store/fan-art-filter.ts).
+  get hasFanArtFilter(): boolean {
+    return fanArtFilter()
+  }
+
   toggleFanArt() {
+    // The switch is the only thing that calls this, and it is not drawn while the filter is hidden.
+    if (!this.hasFanArtFilter)
+      return
     this.query = { ...this.query, fanArt: !this.query.fanArt }
     this.onQueryChange()
   }

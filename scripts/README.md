@@ -8,7 +8,8 @@ broken script here cannot break the site, and nothing here needs to be fast, her
 free. The one exception is `images/index-extra-assets.sh`, which CI runs into a temp file to
 check that it still reproduces the committed `extra-assets.json`. [bird-art/](bird-art/) is
 not run by a build either, but it is covered by the tests, which run it on pictures they draw
-themselves.
+themselves. And [bird-side/](bird-side/)
+has a check that CI runs, in plain Python, to hold a part of some birds' pages to its record.
 
 [docs/](docs/) is run by a data test as well, on the two guide files.
 
@@ -31,6 +32,7 @@ app imports. This is the only path by which card data changes.
 | `json-transformer.ipynb` | → `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `goals.json`, `parameters.json` |
 | `language-to-json.ipynb` | `i18n/*.xlsx` → `src/assets/data/i18n/<lang>.json` |
 | `sync-i18n-sheets.py` | brings `i18n/*.xlsx` back in line with the card data |
+| `de-asia-bonus-cards.py` | one correction of `i18n/de.xlsx`, kept as a script because a workbook cannot be merged: the eleven German bonus cards of the Asia expansion get their appendix entry in `Note` and a points line in `VP` only where one was read on a German card. Safe to run again; `--check` writes nothing |
 | `run.py` | runs a notebook's code cells without Jupyter |
 
 Open them in Jupyter to edit, or run them headless:
@@ -72,6 +74,10 @@ curate.py             a card's list   -> curation.json        (merge, reorder, r
 general_map.py        regex candidates for each general ruling; imported by the notebook
 corpus.py             shared reading of rulings.tsv and the comment threads
 refresh.sh            all of the above, in order, incrementally
+drafted.py            which rows a record shows to be drafted with a language model, and
+                      which to be edited with one; imported by the notebook, which writes
+                      them as `modelDrafted` and `modelEdited`
+add-strings.py        the words of the note beside a ruling -> the translation workbooks
 ```
 
 `rulings.tsv` is the corpus: no header, tab-separated, `id / general / specific / text /
@@ -88,6 +94,18 @@ scripts/rulings/refresh.sh               # do it; leaves the diff for you to rev
 Putting that command on a monthly cron is the one part of this repo where automation earns
 its keep — Stonemaier answers new FAQ comments continuously and nobody notices for months.
 [.github/AUTOMATION.md](../.github/AUTOMATION.md) §5 has the workflow, not installed.
+
+The site says beside every ruling that its text is a summary, and, where `drafted.py` finds a
+record that a language model worded the text, one sentence more: that it was drafted with a
+model, for a ruling that came with this pipeline, or that it was edited with one, for a
+ruling that stood in the file before it and whose words have changed since
+(`before-pipeline.json` is the record of that file, by ruling id). A row that `propose.py` or
+`curate.py` wrote is found from `proposals.json` and `curation.json`. A text edited
+afterwards in a commit that names a model as co-author is found only from
+`model-edits.json`, which `drafted.py --record` writes from git's history (the whole
+history, not a shallow clone); `drafted.py --check` fails, and `npm run test:data` with it,
+on a record whose text has changed since. The script's docstring has the three grounds and
+the rule for the two sentences.
 
 `proposals.json` and `curation.json` are review queues, not caches: anything the model was
 unsure of stays in them marked pending, so hedging can never silently publish or delete a
@@ -164,6 +182,7 @@ old bird books, one per bird that has one. [plates/README.md](plates/README.md) 
 | `import-plates.py` | checks every record and its picture and refuses a plate whose record lacks what its ground needs or the page's words for what it shows; writes `src/assets/data/plates.json`, then runs `images/index-extra-assets.sh`. Reads nothing but the record, the list of plates held back, the pictures and the card data. No network request |
 | `decisions.json` | `held`: the plates that have a record and are held back, each with the reason; the import takes their pictures out. And the hand review of the plates the plate survey proposed: plates left out and why, regrades, corrected credits, who each scan's Artist field names |
 | `strings.json`, `add-strings.py` | the feature's interface strings with the translations that came with them, and the script that adds both to the translation workbooks; safe to run again |
+| `plate-boxes.mjs`, `webp-alpha.mjs` | measures where the bird is in every picture of the pack, from the file's own bytes, and writes `src/assets/data/plate-boxes.json` and `src/app/page-plate/plate-frames.json`, with which a card's page frames the bird. Node only: no package, no browser, no network request. Run after the import; `test/plate-boxes.test.mjs` holds both files to the pictures |
 
 `test/plates.test.mjs` holds pictures, records, the fetch table, credits and index to each other in CI, and runs the import there.
 
@@ -219,6 +238,21 @@ the spec's floors to move with it.
 control query returned before suggestions existed, and is the reference the spec compares
 against. Regenerating it to make a failing spec pass defeats the point of it.
 
+## [bird-side/](bird-side/) — the bird itself, at the end of a card's page
+
+The part "The bird" at the end of some birds' pages: the bird itself in ten sections, each statement
+with what it rests on. The pages are made and checked where their pinned sources are (the articles of
+Wikipedia, the items of Wikidata, the scans of old books), which are never in a repository, and come in
+whole by one command: `take-in.py <hand-over>` copies the build, cuts every page into the pieces the
+site serves (`src/assets/data/bird-side/`, `src/assets/bird-side/`) and the record of every statement
+(`record/`), and no file it writes is changed by hand. `check.py` holds the pages to that record and
+`test_check.py` plants faults to see it fail; both run in CI, inside `npm run test:data`
+(`test/bird-side.test.mjs`), with plain Python, no package and no request. `site-maps.py` is run by the
+browser tests on pictures of each map. `with-sources.py` needs the pinned sources and is run by hand,
+and so is `add-labels.py`, which adds the fixed words of the pages to the translation workbooks and
+needs the spreadsheet packages. **Every statement needs its record**:
+[bird-side/README.md](bird-side/README.md) has the rule, the checks and where each runs.
+
 ## [bird-art/](bird-art/) — pictures players sent
 
 `bird-art.mjs` is the way a bird picture that a player sent through the issue form gets into
@@ -235,6 +269,22 @@ encodes the pictures: no Python, and no dependency the repository did not have. 
 works on local files and asks no server for anything. `test/bird-art.test.mjs` holds the pack's
 pictures, their records and the card data to each other, and `e2e/bird-art.spec.ts` runs the
 commands on shapes it draws when it runs.
+
+The form itself is `.github/ISSUE_TEMPLATE/bird-art.yml`. `form.mjs` reads the issues it makes,
+so the two are one contract (the fields' ids, labels, order and kinds, the two licences, the
+three boxes), and `test/bird-art-form.test.mjs` fails when one side changes without the other.
+`issue-form.mjs` is that test's reader of the form: the repository has no YAML library, so the
+form is written in a small part of YAML and the reader refuses the rest.
+
+## [fan-art/](fan-art/) — the words of a bird's "Fan art" part
+
+`add-strings.py` puts the strings of the "Fan art" part of a bird's page into the `Other` sheet
+of `i18n/template.xlsx`, has `transform/sync-i18n-sheets.py` copy them into every language's
+workbook and regenerates the language JSON; `--check` writes nothing and says what is missing.
+`list-strings.mjs` is where it gets them: what the part's template hands to the translation and
+the sentences of `src/app/fan-art/fan-art-words.ts`. It only adds rows and writes no
+translation. `test/fan-art-section.test.mjs` fails while a string has no row. Both need Node
+22.18 or newer, which runs the part's TypeScript as it is.
 
 ## [daily/](daily/) — the daily puzzle's schedule and words
 

@@ -10,7 +10,9 @@ npm run test:e2e                 # Playwright, Chromium, desktop 1280x800 and ph
 ```
 
 [smoke.spec.ts](smoke.spec.ts) checks that cards render;
-that a first visit shows the cookie banner and sends nothing to an analytics host while it waits;
+that a first visit shows the cookie banner,
+with the line that says what is counted of every visit where the build counts visits,
+and sends nothing to an analytics host while it waits;
 that accepting requests the GA4 tag exactly once (and once more on the next visit) and declining requests nothing,
 then or after a reload;
 that a search finds Osprey and clearing it restores the list,
@@ -26,9 +28,118 @@ Google's font hosts included;
 the only ones a page may even attempt are the analytics tag's after Accept,
 and the accept test asserts the tag really tried to load,
 so the block is what stopped it.
+The count without cookies is no exception to that:
+the site sends it under its published name alone,
+so a build served here asks the counter for nothing,
+and a test in which it did would fail as for any other host.
 
 [own-origin.spec.ts](own-origin.spec.ts) is about the fonts, which the site serves itself.
 On a first visit, with the filter panel open and then on a card's page, every request made while the cookie banner waits must be to the site.
+Its first test shows the build under the published name,
+as count.spec.ts does,
+because there one request does leave the site:
+the count of the visit,
+once for each page that is loaded,
+and nothing else to the counter or to any other host.
+What the count is follows the build's two count lines: with a views address also the view of each page, and with no visits address nothing.
+
+[count-lines.ts](count-lines.ts) is where the tests learn what the build under test counts.
+It reads the two lines of the build's `index.html` (`<meta name="count-visits">` and `<meta name="count-views">`),
+once,
+and says what a build with those lines asks the counter for and what its pages say:
+the heading of the cookie question (`QUESTION`),
+the line about the count in the question and the footer,
+whether Birdle's sheets have their sentence,
+and the requests of a page that is loaded,
+a page that is opened and a game of Birdle.
+Each line is a switch of the site,
+and the tests follow the lines as they follow the flag of the Fan Art Pack filter:
+**a test that looks for the cookie question takes its heading from there and never writes it out**,
+and a test of what the build itself sends or says asks there.
+So no test changes when a line does.
+To try a state the build does not have, change the line in `src/index.html`, build, and run the suite.
+
+[count.spec.ts](count.spec.ts) is about the count without cookies (`src/app/count.service.ts`):
+one request to the counter when a page is first seen,
+for every visitor,
+whatever they answered about Google Analytics.
+The site counts only under its published name,
+so [count-stand-in.ts](count-stand-in.ts) shows the build under that name:
+the browser asks for `https://navarog.github.io/wingsearch/…`,
+every such request is answered from the local server that serves the build,
+and a request to a count address is answered by the stand-in and written down with its method,
+its fields,
+every header and its body.
+The live site and the counter are never asked.
+The page is handed stand-in addresses in place of the two lines of the build (`<meta name="count-visits">` and `<meta name="count-views">`),
+so that a test can have the views address set,
+which the build ships empty;
+the tests of the build as it is leave the lines alone and hold the build to what count-lines.ts says of them.
+What is sent:
+a first visit is one `POST` to the visits address with the path `/` and the mark of an automated browser,
+with no body,
+no `Cookie` and no `Referer` header (a cookie for the counter's host is put into the browser first),
+and nothing is kept:
+the stand-in's answer tries to set a cookie,
+and a second test shows that the same answer does leave that cookie when a request asks for cookies to be kept.
+A visitor who declines and one who accepts are counted the same, field for field, with only the answer kept, and nothing of the count in what Google's tag is given.
+With a views address a walk through the list,
+cards,
+the rules question page and Birdle is exactly the views of the pages that were opened,
+and none for closing a card;
+seven cards opened within a quarter of a second leave no more than four requests in any second.
+The build as it is sends what its two lines say and nothing else,
+through a walk of every kind of page and a game of Birdle:
+with the visits address alone the visit,
+to the site's own address,
+and nothing for a page view or a game;
+every page it serves has the same two lines,
+each empty or the one address it is for,
+and a request to the real address is refused before it leaves where no stand-in answers for it.
+The title of that group says which state the build is in.
+Nothing is counted on a local address, under another name, inside a frame, with no visits address (the pages then say nothing of a count), or while the page is hidden.
+What is never sent:
+a made-up word in `find`,
+`q`,
+`plain`,
+`ask`,
+an unknown parameter,
+the fragment and an unknown path is in no request's address or headers;
+typing,
+filters,
+Back and Forward,
+a page shown again and the cookie question's answers add no request;
+and of the page a visitor came from the count holds the host,
+tried from a page of another site that hands on its whole address,
+from a sister site and from the site itself.
+A counter that refuses,
+answers with an error or with 429,
+or never answers leaves the page working,
+with no uncaught error and no rejection and nothing sent twice;
+the console holds exactly one "Failed to load resource" line for each refused or failed count and nothing else,
+which is the browser's own line and cannot be switched off,
+and none when the counter never answers.
+Two tests let the service worker register:
+the count then leaves through the worker with the same method,
+address and headers,
+and behind the worker a counter that cannot be reached is a 504 the worker answers with,
+one console line again.
+The last groups hold the words to what is sent (on the build as it is,
+handed a visits address alone,
+both addresses and none,
+in three of the translated languages,
+and no link to the counter anywhere) and the question on a first visit at 1280x800,
+1000x800 and 390x844:
+its buttons and the two links under it each take a press at their middle and near both ends,
+the question is inside the window,
+and its line about the count ends above the falcon.
+The footer's line is held to lines alike in length at 1280, 1000 and 720px, so that it does not end on one word alone.
+With a views address the how-to-play sheet of Birdle still shows all it says on the phone, with its sentence about the count on two lines.
+With no visits address the question is the box it always was at those three sizes:
+347 by 200px,
+its buttons and the links taking their presses,
+its four texts held to the picture under them,
+and the list where it was once the question is answered.
 Jost,
 Open Sans,
 Pangolin and Material Icons must each be declared by `@font-face` rules that name the site's own files,
@@ -122,7 +233,8 @@ one that has only what it fetched by itself:
 without a connection `/birdle` must be answered by the worker with status 200,
 the tab must have the puzzle's title (the worker answers with the list's page, whose title is the list's),
 and a game is played to its end.
-The pictures of the two guessed birds and of the reveal cannot arrive, and each must then not be drawn at all, with the picture's place in the reveal keeping its shape.
+The pictures of the two guessed birds cannot arrive, and each must then not be drawn at all.
+The reveal's card is a card of the list: it must have every one of its symbols, which the worker fetched by itself, and the shape of a card, with no bird on it.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid,
 follows a link in one of its rulings to another card and walks the history:
@@ -142,13 +254,37 @@ and with scripts switched off the summary is what stays;
 an address of no card gets `404.html` and the list.
 At 1280x800 and 1920x1080 the first screen must hold the card,
 the name,
-the eight tiles,
-the power and the first lines of the appendix entry,
+the closed fold over what the card says and the first lines of the appendix entry,
 with the text beside the card and no more than 80 characters to a line.
 A hummingbird card gets the same page without the numbers, and a bonus card its dialog.
-On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself, the bar must stay at the top, and the fold must open and close from the keyboard.
+At both sizes the fold over what the card says must be closed when the page opens and must open and close from the keyboard;
+open,
+it must hold the eight tiles and under them,
+as its last row,
+the power in words.
+The power must be on the page once beside the drawn card,
+in that row and out of sight until the fold is opened,
+with no box of its own,
+on a bird of a fan-designed pack as well,
+and in German the row must say what the German card says.
+On a first visit,
+with the cookie question unanswered and a card opened from the list,
+the fold's line must take a press at its middle and just inside each end,
+at 1280,
+1000 and 390px,
+and the press must open it;
+the card that is opened has a card in the Fan Art Pack whose beak faces the other way,
+and the line that says so must stand under the fold's line,
+whole in the window once it is brought there,
+with nothing lying over its middle or over the middle of any of its rows,
+with the fold closed and with it open;
+every link,
+button and fold line of the page,
+brought into view,
+must take a press at its middle too.
+On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself and the bar must stay at the top.
 The related rulings are under a fold of their own there, whose line is their heading and their number; on a wide screen they stand open.
-Nothing inside the page may move while it loads (the browser's own layout-shift entries, which must be none),
+Nothing inside the page may move while it loads,
 at 320,
 360,
 390,
@@ -157,10 +293,36 @@ at 320,
 900 and 1280px wide,
 for a bird with a long text beside its card,
 one with a short text,
-a hummingbird card and a bird that has no species links;
-the links' file is held back until the card is drawn,
-as a slow connection holds it,
-and the place kept for the links must be 74px before and after.
+a hummingbird card and a bird that has no species links.
+The symbols (for the first card),
+the fonts (for the second),
+both (for the others) and the links' file (for all) are held back as a slow connection holds them,
+so that the page is drawn before they come:
+in no frame may anything of what the sheet holds be drawn,
+nor "All cards" in the bar,
+while a symbol or a font is on its way (a page gives up waiting after three seconds, and frames later than that are not held to this rule: what moves then is found by the next two);
+while the page is held back nothing inside the sheet may be drawn at all;
+once the page shows what it holds,
+every element in it must keep its place and its size while the links arrive;
+the place kept for the links must be 74px before and after;
+and the browser's own layout-shift entries inside the page must be none (they are not enough alone:
+the browser leaves out the first move of an element that was first drawn as the dialog began to fade in).
+At the end of each load of a bird that has a power the test opens the fold over what the card says:
+the symbols of the power's row were waited for with the rest while the fold was closed,
+so every one of them must be there in the frame that first draws the row,
+nothing may be asked for a symbol or a font after that,
+and the row and its parts must be in the same place some frames later.
+The page writes the frames and the layout shifts down itself ([page-watch.ts](page-watch.ts), which the plates' test of a credit that arrives late reads too).
+A shift of something that is gone when the browser reports it counts as the page's only when it happened once the page was in the document:
+the summary a card's address is served with moves when the stylesheet arrives and is taken away when the app starts.
+A card opened from the list, with the fonts held back, is held to the same frames: the first card of a visit asks for one face the list has not loaded, the italic one.
+In another language the same card comes a second time,
+translated,
+when the language file has arrived:
+with a card's address opened in Polish,
+the language file held back until the page is shown and the faces the Polish words ask for held back after it,
+no frame may be without the sheet's content once the page is shown.
+When an open page moves to another card, the focus that was on "All cards" must be there afterwards, and the focus that was on a link of the sheet must still be in the page.
 The links themselves must be a title and one line inside the card's width, in English and with the longest line another language has.
 The bar names the card only once the page's heading has left the screen (on a phone, the name printed on the card), without moving anything, and without a transition when reduced motion is asked for.
 From the keyboard, Space, Shift+Space, End, Home and the arrows scroll the page, Tab reaches "All cards", and Enter there, Escape and Back each return to the list with the focus on the tile.
@@ -176,6 +338,7 @@ a card reached from such a card through a ruling's link must lead back to the qu
 and after a reload the same card must read "All cards" and lead to the list,
 where Back is the card again and then the question.
 The longer words must stand where "All cards" stands and be drawn like it, with the card's name and Close beside them inside the screen, at 320px wide too.
+A page's boxes are read only once the page has its size: a dialog opens at four fifths of its size and grows for 150 ms, and the file's `shown()` waits until it has.
 With the cookie question unanswered the way back and Close must each take their own press, at the middle and at both ends, at 1280, 1000 and 390px wide.
 Escape and a click beside the sheet return to the question and its rulings too;
 a click beside the sheet closes the page,
@@ -184,6 +347,94 @@ whether it began on the text or beside the sheet.
 The headings must come in order,
 a ruling's link must draw the next card anew,
 and for a visitor who has not chosen the historical plates the page of a bird that has a plate must show none and ask for none.
+
+[fan-art-section.spec.ts](fan-art-section.spec.ts) is about the "Fan art" part of that page.
+The players' pictures in it are made up:
+the pack has none,
+so the test answers the request for the players' file with records of its own and the requests for their pictures with a flat colour it makes when it runs.
+Four birds are opened,
+one with Robbie's drawing,
+one with a card in the Fan Art Pack and no picture,
+one with a made-up picture from a player and one with nothing,
+each with the silhouettes,
+with Robbie's birds and with the historical plates chosen as "Bird display":
+the part must hold the same pictures,
+credits,
+headings and link each time,
+and the card at the top must follow the choice.
+The bird with a card in the Fan Art Pack must say "No fan art for this bird yet." and nothing of the pack,
+because the site has no picture of the pack's cards and nothing in the part may stand under no picture;
+the beak of its pack card,
+which faces the other way,
+must be told under the fold over what the card says.
+The same must hold when the choice is changed in the select during the visit.
+A bird with Robbie's drawing and a player's picture must show both, Robbie's first, each in a place of its file's shape, and no heading or credit of its card in the Fan Art Pack.
+A hummingbird's page must have the part and a bonus card's dialog must not.
+A player's name that is written as markup must be shown as the letters it is.
+A made-up picture that is shown by its artist's permission must be credited with the name and the sentence that says so, and with no name of a licence and no link to one.
+The link's address is read letter for letter for a name with an apostrophe and for names with a letter outside the plain Latin ones,
+and must be the same in German,
+from a filtered list and with the plates chosen.
+Every link of the part is pressed with the stand-in for the analytics tag listening (the press is kept from opening anything), and the tag must hear of nothing.
+On a first visit,
+with the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844,
+every link of the part must take a press at the middle of each of its lines,
+and the link to the form must be 44px tall.
+At 320, 390, 768, 1280 and 1920px nothing of the part may lie on anything else of the page or reach out of the sheet, and the page's parts must stand in their order.
+The Acorn Woodpecker's page goes on with the part about the bird itself, which must come after the fan art, and after the plate where one is shown.
+With the pictures held back until the page is shown, nothing may move when they arrive: no layout shift, every element where it was, and the card's place is written into the report.
+That test opens the American Avocet, whose page ends with the fan art: the part about the bird itself puts a picture of its own in late, which [bird-side.spec.ts](bird-side.spec.ts) holds.
+The page must not be shown before the players' file has answered;
+with a file that never answers it must be shown after its three seconds,
+saying that the bird has no fan art yet,
+which is what the site has without the file.
+When the file then comes with nothing of the bird,
+nothing on the page may move,
+the part included;
+when it comes with a picture of the bird,
+the picture must take the sentence's place and nothing outside the part may move.
+With such a file the first card opened from the list must be held for those three seconds and the three cards opened after it for less than half of them,
+by the page's own clock,
+with one request for the file in the whole visit;
+each of those pages must show what the site has without the file,
+Robbie's drawing or the sentence;
+when the file then comes with nothing of the bird whose page is open,
+that page must stay as it is.
+After a file that could not be fetched,
+a page that goes on to another card by a ruling's link must ask for the file again and say what it holds on that card,
+and on the first card again after Back,
+with the part still the one the page was made with.
+A picture that does not arrive must leave its place and its credit standing and no broken picture.
+A picture of the part must be `loading="lazy"`,
+with its file's size written on it,
+and asked for once,
+also after the page was scrolled away from it and back;
+when the browser asks for it is not held (Chromium asks before any scrolling),
+and how far below the first screen its place begins is written into the report.
+On a card's own address that one request is the served page's,
+which has the drawing as a plain picture,
+so the test that holds the part's pictures back opens its card from the list,
+where the part asks for both itself.
+And the page a card's address is served with,
+with scripts switched off,
+must show the part with the same link:
+a credit with its picture drawn over it,
+the sentence on a bird without a picture,
+a bird with a card in the Fan Art Pack among them,
+nothing of the pack,
+and the beak of the pack's card once,
+before the part.
+The same page in a browser that runs the app is what a visitor is shown until the app has started,
+so one test holds the app's scripts back,
+and at first the stylesheet with them:
+the drawing must be there with its credit,
+220px wide as its own size says,
+with the page no wider than the window;
+with the stylesheet it must stand over its credit;
+and once the app has started and drawn its part,
+the drawing must have been asked for once in all.
 
 [card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a browser with its scrollbars drawn:
 Playwright starts Chromium with `--hide-scrollbars`,
@@ -196,18 +447,44 @@ after Escape the list must be at the same place with its scrollbar back and the 
 The same must hold for a page reached from a bonus card's dialog through a ruling's link, and a bonus card's dialog must leave the list's scrollbar standing as every dialog did.
 It runs on the desktop only: a phone draws its scrollbars over the page.
 
-[every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card, in English, at both sizes (on the phone with both folds open).
+[every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card,
+in English,
+at both sizes (with the fold over what the card says open, and on the phone the related rulings' fold too).
 On each page nothing may reach sideways past the sheet or past its own box (a tile,
 a bonus card's place,
-the power,
+the power's row,
 the appendix entry,
 the rulings and their fold,
 the links under the card,
-the Fan Art line),
+the line about the Fan Art card's beak,
+the fan art and each of its pictures with its credit),
 no picture may be broken,
 the bird's own included,
 no heading may be empty and no heading may have nothing under it.
+The "Fan art" part of every page is read with the part's own rule (`src/app/fan-art/part-rule.ts`, handed to the page as it stands):
+it may hold its heading,
+the pictures the build has of the bird,
+each drawn and with its credit under it,
+or else the sentence "No fan art for this bird yet.",
+then the link to the form and its note,
+and nothing else.
+So a heading, a credit or a note that stands under no picture fails with the card's name, and so does a bird without a picture whose part does not say so.
+The heading,
+the sentence,
+the link and the note are the lines that stand without a picture,
+and each must say its own words and hold nothing else (in the other languages, the words of the page's language):
+a credit that is written into one of them,
+or in the place of its words,
+fails too.
+The rule reads the whole part, the `app-fan-art` element, and not only the section its lines are in: a credit or a small heading that the part draws before that section or after it fails as well.
+One test plants such a credit in a copy of two pages' parts, beside the lines, inside them, after their section and, with a small heading, before it, and requires the rule to name each.
+The line about the beak of a Fan Art Pack card must be on the page of exactly the birds whose pack card has a beak that counts another way,
+which the test reads from the card data's two codes,
+under the fold's line and in sight,
+with both cards and what the beak filter uses.
+The power the drawn card shows must be in words once beside the card, as the last row under the fold, saying what the card says; a card without a power has no such row.
 The cards are opened one after another in one page, the way Back and Forward move between cards, and a failure names the card.
+A page that ends with the part about the bird itself is looked at with the part there and its pictures loaded: they are asked for when their places come near, so the test scrolls to each.
 Then,
 in each of the other eleven languages,
 the cards with the longest translated name,
@@ -242,7 +519,12 @@ and the plates with the longest credits at 320,
 1423,
 1424 and 1920px.
 Such a page has one part more,
-and beyond the checks above the plate's place must have a plate's shape,
+and beyond the checks above the plate's frame must have the shape of its bird:
+between twice as wide as tall and the picture's own shape,
+with the bird (the box of the picture's drawn pixels, from the build's `assets/data/plate-boxes.json`) in its middle,
+a margin of a twentieth of the frame's width on the two sides where the bird is nearest,
+and no more than that and half a step of the frame's height on the other two,
+unless the frame is the lowest or the tallest there is;
 its picture must load,
 its credit must stand under it with no empty line,
 and where the page holds a room for the credit the credit must fit it.
@@ -263,11 +545,21 @@ change only 350 ms or more after a letter;
 a result's card opens,
 and Back and closing it both return to the question,
 with the page pinned behind whichever dialog is open;
-a result followed straight after the last letter,
+a result pressed straight after the last letter,
 before the address has caught up,
-still leaves the whole question behind it (a tap on the phone),
-on a question that has rested once before its last word,
-because the first rest of a question moves the results down by the line it brings and a press that causes it can miss the link;
+opens its own card and leaves the whole question behind it,
+with a press that is held 60 ms (a finger on the phone) and the page's clock held by the test,
+so that the press comes before the question has rested by itself on any machine,
+on a question that has not rested,
+on one that rested on its first two words and on one that rested before its last word;
+nothing under the line above the results moves when the typing rests,
+whatever the line then says,
+looked at on every frame while questions are typed,
+rested and emptied,
+at both sizes and at 320,
+768 and 1920px wide;
+the lines that give the line's place its height are hidden from a screen reader,
+which finds the one line the page shows;
 the way back from a card finds the results as far down as they were,
 the card lists open and the focus on the link that was followed;
 Tab stays inside the dialog and Escape returns the focus to the link;
@@ -284,7 +576,54 @@ with the banner still unanswered,
 the point a press would hit at the middle and just inside each end of the link,
 of the banner's two buttons and of every control of the rules question page,
 empty and with a question's rulings,
-belongs to that control (the ends as well, because two things that overlap by a part can each still own their middle).
+belongs to that control (the ends as well, because two things that overlap by a part can each still own their middle),
+and the same for the line above the results,
+which is no control but has a place of its own.
+
+[ruling-note.spec.ts](ruling-note.spec.ts) covers the note beside a ruling,
+the small mark after a ruling's source that says its text is the site's summary,
+in the four places a ruling is shown (a bird's page, a bonus card's dialog, the list's panel and the rules question page),
+each on a first visit with the cookie banner unanswered:
+every ruling has one mark,
+closed and named "About this text",
+and its box says what the text is,
+adds that it was drafted with a language model,
+or that it was edited with one,
+for a ruling whose record shows the one or the other and for no other (on a bird's page and in a bonus card's dialog a ruling older than the rulings pipeline says "edited" and a newer one "drafted"),
+and gives the original as a link to the address the source's own icon has,
+or the document's name without a link;
+on a bird's page and on the rules question page the box opens under the mouse and stays while the mouse crosses to its link,
+opens on a tap inside the screen with a link 44px tall,
+and with the keyboard opens on Tab,
+closes on Escape with the page behind still open,
+is opened and closed by Enter and by Space,
+and with no box open Escape closes the page;
+Escape also closes a box,
+and not the page,
+while the focus is outside the note:
+a box the mouse opened,
+and a box opened by a press that left the focus where it was (the test cancels the mark's `mousedown`, which is what a browser that does not focus a pressed button amounts to);
+on a bird's page,
+Back from a card that was reached by a ruling's link,
+with the keyboard on a mark there,
+gives the focus back to the mark at the same place and opens no note,
+and the keyboard opens it afterwards;
+and at 1280x800,
+at 900px wide and at 390x844 every mark is at least 24px (44px where a finger presses),
+lies on no part of its source's control,
+takes a press at its middle,
+is inside the window,
+leaves every other control of the place its own middle,
+takes no press from a control of another ruling where its area reaches into one (a finger's mark reaches under its line,
+and in a bonus card's dialog into the link that begins the next ruling:
+the Cartographer's dialog is opened for that with a finger,
+and a press in the corner the two share has to be the link's),
+makes a ruling no taller than whole lines,
+and every box,
+opened in turn,
+is inside the window and clear of its mark with its link taking a press;
+on the list also with the banner answered.
+No link to a source is followed.
 
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered,
@@ -295,6 +634,53 @@ and with each control scrolled to the bottom of the screen.
 It also checks the banner can still be answered,
 that a first visit still shows a card on the first screen,
 and that reopened from the footer at the end of the full list (with cards still loading) it is on screen.
+
+[fan-art-filter.spec.ts](fan-art-filter.spec.ts) is about the Fan Art Pack filter, which is hidden behind one flag (`FAN_ART_FILTER` in `src/app/store/fan-art-filter.ts`).
+The spec imports the flag and runs the tests of the state the build has; the tests of the other state are skipped.
+Hidden:
+the open panel has no switch,
+no count and no word of the pack,
+in its text,
+in what a screen reader is given or in an attribute,
+at 320,
+390,
+768,
+1280 and 1920px wide,
+and Reset follows the promo packs with no room between them;
+at every fourth width from 320 to 460px,
+where the foot of the panel is a row that wraps,
+Reset stands at the right end of its line and takes a press at its middle,
+with nothing typed and with the "Bird display" field in the row,
+which keeps its 144px;
+Tab from the Expansions list goes to Reset (with the search text `images`, to the "Bird display" select and then to Reset);
+a link that asks for the filter opens as the same list as without it,
+and its address is put right where it stands,
+with no new entry in the history (the filter alone is the plain address for the test's visitor, who has every set);
+the rest of a long link is kept (the text, the sets, a slider, a nest, the language) and nothing of it is stored;
+a card's link opens the card,
+and closing it shows the list without the filter;
+Back and Forward to entries made while the site had the switch show those views without the filter and put the entries right,
+adding none (the test adds such entries to the tab's history itself, which the app does not hear of);
+`fan art`,
+`fan art pack` and `Fan Art Pack` typed into the search box show an empty list with no chip and no note,
+from a reload too;
+`wetland fan art` is read as Wetland and the words;
+Reset and the counts of the panel's header are those of the list without the filter;
+and on a first visit,
+with the cookie banner unanswered,
+every control of the panel's right-hand column and every slider handle takes a press at its middle,
+at 1280x800,
+1000x800 and 390x844.
+Shown:
+the switch stands in the panel with the count 255 and is the Tab stop between the Expansions list and Reset,
+pressing it narrows the list to those birds and writes `fanart=on`,
+a reload keeps it and Reset clears it,
+and `fan art` typed is the filter under a chip that can be removed.
+To run the tests of the filter shown, set the flag to `true`, build, and run the spec; CI builds the flag as it is committed, so it runs one of the two groups.
+Four other specs follow the flag where they met the switch:
+[icons.spec.ts](icons.spec.ts) (the switch's icon in the panel),
+[readable-text.spec.ts](readable-text.spec.ts),
+[plates.spec.ts](plates.spec.ts) (what the "Bird display" select stands beside) and [view-address.spec.ts](view-address.spec.ts) (two links that ask for the filter among other things).
 
 [keyboard-and-names.spec.ts](keyboard-and-names.spec.ts) uses the keyboard only:
 it types a card's name,
@@ -324,6 +710,21 @@ All About Birds and Wikipedia,
 each with its exact address and `target="_blank"` with `rel="noopener"`,
 and no request from the page to any of those three sites.
 
+[bonus-points.spec.ts](bonus-points.spec.ts) opens two bonus cards at their own addresses and reads the scoring lines the card draws,
+each number with its point symbol:
+Photographer's 3 points for 4 to 5 birds and 6 for 6+ birds,
+where the site said 7 until December 2026,
+and Anatomist's 3 and 7.
+Anatomist has two printings, and the last sentence of the note under its card says what the Asia expansion's printing pays.
+The test finds that sentence once,
+at the end of the note,
+and on a first visit,
+with the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844,
+it requires every line of the sentence to be on screen and a press at the line's middle to land on the note.
+`test/data-corrections.test.mjs` holds the same numbers in the card data and says where each was read.
+
 [fit-text.spec.ts](fit-text.spec.ts) opens five bonus cards (the longest explanation,
 the longest with a percentage,
 the shortest,
@@ -337,6 +738,49 @@ no text the fit shrank may still fit two pixels larger,
 and the explanation and percentage must be at least 10px,
 except Forest Population Monitor's percentage on a phone,
 which has 8px of card left.
+
+[de-bonus-cards.spec.ts](de-bonus-cards.spec.ts) opens three bonus cards of the Asia expansion in German,
+each from the list and at its own address:
+the two whose points line was read on a German card (Bewahrer gefährdeter Arten, Gewölleanalytiker) and Vogelzüchter,
+one of the nine that have no German line and show the English one.
+Each has to show its scoring lines and no other,
+every number with the point symbol,
+its condition with the symbols the card prints,
+the German appendix entry under "Appendix entry",
+whole and as the language file has it,
+and no line of text or symbol outside the card.
+The German file used to have the appendix entry where the points belong: on the build from before, what the Vogelzüchter's card holds ends 415px under the card at 1280px and 334px at 390px.
+
+[readable-text.spec.ts](readable-text.spec.ts) is about the page's own text standing out from its ground:
+4.5 to 1,
+and 3 to 1 for type of 24px and more (18.66px in bold) and for a symbol of the icon font.
+[contrast.ts](contrast.ts) is the reader: for every text its colour and the ground of each element it stands in, at the strength those elements give them.
+A switched-off filter used to be drawn at half strength, words and picture together, and a reading of `color` alone does not show that.
+The tests open the list on a first visit,
+a search that finds nothing,
+the filter panel with its switches off and on (also at 700px wide, and with the header darkened by the keyboard and by the pointer),
+the list of expansions with one switched off,
+a bonus card,
+a bird's page,
+and the page of a bird whose Fan Art Pack card faces another way (the line about that beak must be in the page's ink and its note in the page's soft brown),
+and fail on any text on a plain ground that is under its line.
+They also hold "off" to looking off:
+the picture of a count and of an expansion at half strength,
+and 2 to 1 between the off and the on colour of the rulings switch,
+of the Fan Art Pack's (while the site has that filter; hidden, the switch and its symbol must not be in the panel),
+and of an expansion's name.
+
+What it does not judge.
+The tests hold only the views they open: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
+The reader cannot work out a ground that is a picture, so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden): the cookie question.
+On a bird's page the test opens the folds, and the power in words, the last row under "The card in words", is on plain paper and is read like any other text.
+The footer's text is not looked at.
+The reader follows a text's own ancestors,
+so it does not see a ground that something else darkens:
+the layer Material lays over a chip while the keyboard is on it,
+or the shadow of an open list on what lies beside it.
+The faces of the cards are left out, because they follow the printed cards.
+Two places are known to be under 3 to 1 and are not in the test: the site's name over the background, and the white cross that closes a bonus card.
 
 [plates.spec.ts](plates.spec.ts) covers the historical plates,
 which are the last option of the "Bird display" select;
@@ -355,7 +799,7 @@ one line names the library the scan comes from and the source,
 whose name is the link to the scan,
 and the credit's button opens the list of every credit.
 The American Robin's credit, whose scan's page names nobody, has the source alone.
-Abbott's Booby, which has no plate, and the American Avocet, whose plate is held back, keep their silhouettes and their pages have no plate.
+Abbott's Booby, which has no plate, and the Black Vulture, whose plate is held back, keep their silhouettes and their pages have no plate.
 The note that opens when the plates are chosen says,
 in both languages,
 what the pictures are and how many birds have one,
@@ -373,6 +817,7 @@ at 1280,
 and with a long name chosen the Fan Art toggle,
 Reset and the panel stand where they stand with "Silhouettes".
 The field's box is as tall with two lines as it is on a 390px screen with one.
+While the Fan Art Pack filter is hidden its toggle is not in the row: the test then requires that, and on a phone holds the field to sharing its line with Reset.
 
 On a card's own address, with the language file held back until the credit is on screen, the credit's words follow it, on a plate whose page names a library and on one whose page names nobody.
 With the file of credits held back instead,
@@ -418,10 +863,24 @@ the Archive as the link to the leaf,
 and the ground with what it has beside it;
 the bird's row in the list must say the same.
 The Acorn Woodpecker's credit also follows a late language file, and its page is opened with nothing chosen, where it must have no plate.
+The American Coot's plate is one whose painted scene was left out:
+its credit must say "Edited for Wingsearch: painted scene removed." right under the artist,
+the work and the year,
+in letters no smaller than the line about the scan,
+on the page and in the bird's row of the list;
+the rows of the list that say it must be exactly the plates whose credit in the build's file says that the scene was left out,
+and no such plate may have the line of a plate that was edited after the cut as well.
+The Acorn Woodpecker's credit,
+which is of a plate that was edited after the cut,
+must have that line and not this one,
+and the American Robin's,
+which was cut from its paper and nothing else,
+must have neither.
 With the cookie question unanswered,
 at 1280x800,
 1000x800 and 390x844,
-every line of that credit,
+every line of the Acorn Woodpecker's credit and of the American Coot's,
+the line about the edit of each among them,
 its link and its button,
 and every line of the bird's row in the list are hit at their middle,
 line by line,
@@ -432,13 +891,315 @@ On the Coal Tit, which has six eggs, the beak marker touches neither the eggs, t
 On the Barn Owl, which faces neither way, it is both beak icons, faded, under a stroke at least 2px thick.
 The choice survives a reload of the whole list both ways once the cookie question has been answered and lasts for the visit only before that,
 it changes no search result and Reset leaves it alone,
-the credits list says where the scans come from and why a plate can be held back and has a row for every plate in the manifest,
+the credits list says where the scans come from,
+what the credit of a scan under a licence holds and why a plate can be held back,
+and has a row for every plate in the manifest,
 with its artist,
 who its scan comes from where the credit names one,
 its source and the link to its scan,
 and no row for a plate that is held back,
 `ngsw.json` lists no plate,
 and no test makes a request to a host of Wikimedia or of the Internet Archive.
+
+With the cookie question unanswered,
+one test walks everything the pack adds or moves,
+at 1280×800,
+900×800 and 390×844:
+the "Bird display" field with Reset beside it,
+the Fan Art toggle while the site has that filter (`FAN_ART_FILTER`; hidden, the walk requires that it is not in the panel),
+the three options,
+a pack's note with Close and "Plate credits",
+the list of credits with the links to the scans' pages in its first two rows,
+its first link to a licence's text and Close,
+the cards of the list's first page that show a plate and the printed-direction marker on each,
+the page's plate,
+the link to the scan's page and "Plate credits" under it,
+the link to the licence's text under the plate of the first of those cards whose scan is under a licence that asks for credit,
+and the question's own two buttons,
+under the open panel and again at the end.
+For each part it asks the browser what a press would land on,
+at the part's middle,
+4px inside its left end,
+its right end and its upper edge and 8px inside its lower edge,
+where the part stands and again scrolled to the lower edge of the window,
+and then presses the part at its middle,
+with the mouse or,
+on the phone,
+with a finger.
+The edges are asked about because two things that overlap by a part can each still own their middle:
+the question laid over a strip along the top of the first row of cards takes the presses there and none at a card's middle.
+8px and not 4px at the lower edge,
+because a button of Material's takes presses 6px above and below its own box:
+at the two wide sizes Reset stands right under the "Bird display" field,
+and the lowest 6px of the field's empty hint line are Reset's by that.
+A link in running text is asked about across each of its lines only.
+What the five points do not see is an overlap at a corner, which reaches the middle of no edge, and a strip along an edge that ends before the point there.
+The page itself says where each press landed, by a listener that hears a click before anything else does.
+A press on a link to a scan's page,
+on a link to a licence's text or on one of the question's buttons is stopped once it has been heard,
+because a link would open another site and a button would answer the question;
+every other press goes on to do what it does,
+and the test checks that it did.
+At the end no cookie is written, no second tab is open and the question is still there.
+The two wide sizes run in the desktop project and the phone's size in the phone project.
+The dialogs and the select's list are drawn in the browser's top layer,
+which the question is not in,
+so nothing done to the question's place in the page can lay it over them;
+there the walk guards against whatever is put into that layer after them.
+After a press with the mouse the test moves the mouse away:
+left on Reset it keeps Reset's tooltip up,
+and with Reset at the lower edge of the window that tooltip has no room under it,
+is drawn above it,
+over the "Bird display" field,
+and takes a press at the field's middle (known, and not mended).
+A tap brings a tooltip up as well,
+for a tenth of a second:
+the browser sends a mouse's events after a tap,
+and the tests' phone has a desktop's user agent,
+by which Material shows a tooltip to a mouse (with a phone's user agent a tap brings none).
+After either kind of press the walk goes on when no tooltip is left.
+With `E2E_PICTURES=<folder>` the walk leaves a picture of each of its states in that folder.
+
+[plates-licence.spec.ts](plates-licence.spec.ts) is about a plate whose scan is under a licence that asks for credit.
+With the plates chosen,
+the American Avocet's page has under its plate,
+between the line about the scan and the ground,
+a line that says the picture was cut to the card and names whom the licence asks to be named and the licence;
+the licence's name is a link to the licence's own address that opens a new tab,
+every line of the credit is inside it,
+the credit is under the plate and no taller than the room the page holds for it,
+and a press at the middle of each link lands on the link.
+The bird's row in the credits list has the same line,
+the list says above its rows what was done to such a picture,
+and every plate whose credit holds a licence has the line in its row,
+with that licence's address,
+and no other row has one.
+One test follows the link,
+under the plate and in the list,
+in a browser profile of its own where every address of another host is answered by the test:
+nothing leaves the site before the link is pressed,
+each press opens the licence's address in a new tab that cannot reach the page it came from,
+and no request reaches Creative Commons.
+One test serves a made-up plate that rests on a licence alone ([made-up-licensed-plate.mjs](made-up-licensed-plate.mjs); `test/plates.test.mjs` runs the import on its record):
+its credit and its row name no ground,
+and say that the cut picture is offered under the same licence,
+which that licence asks for.
+A licensed plate's credit has a line more than any other,
+so with the file of credits held back the pages of the bird and the hummingbird whose licensed credits are the tallest are measured before and after it arrives,
+at 1200 and 1424px:
+nothing may move,
+and the credit may not be taller than the room held for it.
+On a first visit,
+with the cookie question unanswered and the plates chosen in the "Bird display" list,
+at 1280,
+1000 and 390px,
+a press at the middle of the licence's link lands on it,
+under the plate and in the list,
+the question is still there and no cookie was written.
+With the silhouettes chosen, the Avocet's page has no plate and asks for no plate picture and no credits file.
+
+[plates-edited.spec.ts](plates-edited.spec.ts) is about the plates that this site edited after they were cut to the card (`scripts/plates/style/`).
+With the plates chosen,
+the page of each of the six that were edited first has under its plate,
+after the line about the scan and before the ground,
+the line "Edited for Wingsearch:" with what was done,
+which is what the build's file of credits says of that plate;
+the line lies inside the credit,
+and the card and the plate's place are painted with the pack's file of that bird.
+The three plates that were looked at with them and left as they are have no such line.
+The credits list has the line in the rows of those six,
+in as many rows as the build's file of credits has edited plates and in none of the three,
+and says above its rows what was done to some plates and how,
+and after that,
+in the same paragraph,
+that a painted scene was left out by the cut where a credit says "painted scene removed".
+The spec types no list of all edited plates, so a plate that is edited later changes nothing in it.
+In German, Polish and Japanese the line reads as the language file has it, under the plate and in the list, which is in English until a translator has the rows.
+With the silhouettes chosen, the page of an edited plate has no plate, says nothing of an edit and asks for nothing of the pack.
+That every line of such a credit takes a press at its middle on a first visit (at 1280, 1000 and 390px),
+that nothing moves when the credit arrives late,
+and that the room held for a credit is enough for the longest one,
+which is an edited plate's,
+is in [plates.spec.ts](plates.spec.ts),
+on the Acorn Woodpecker's plate.
+
+[plate-frame.spec.ts](plate-frame.spec.ts) is about the frame of the plate on a card's page, which has the shape of the bird and not of the picture (`src/app/page-plate/plate-frame.ts`).
+A browser reads every plate of the build and the box of its pixels that are not fully transparent has to be the box the build ships for it,
+which `scripts/plates/plate-boxes.mjs` measured from the file's bytes without a browser.
+At 1280x800,
+1000x800 and 390x844,
+for the three widest birds of the pack,
+the three narrowest,
+a wide one,
+a tall one and a hummingbird's,
+the frame must have the height the rule gives for the bird,
+the picture must be whole and in its own shape,
+and the bird must stand in the middle with its margin,
+by where the picture lies in the frame and again by the pixels of a screenshot of the frame that are not white;
+nothing may scroll sideways and the credit must begin right under the frame.
+The screenshot is read in the pixels of the device, of which the phone has three to a CSS pixel each way: scaled down to CSS pixels, a hard dark edge shows a row further out than it is drawn.
+One of the nine is a plate this site edited, whose perch fades where it was cut: by the pixels it ends where the fade is too faint to tell from the frame's white, which the spec says for that plate.
+A screenshot of an element begins at the whole pixel at or before the element's corner,
+and the frame's corner lies on whatever part of a pixel the text above it puts it,
+so the test counts that part of a pixel into where it looks for the bird;
+without it the test passed or failed by the height of a part of the page above the plate.
+With the file of boxes and the file of credits both held back,
+the frame must have its height before either is there,
+and nothing in the page may move when the first arrives,
+when the second does and when the picture is drawn,
+with the boxes last on two pages and the credits last on two.
+What a card on the page does inside itself is left out there: a card fits its own text when its symbols arrive, and `fit-text.spec.ts` and `card-page.spec.ts` hold that.
+The file of boxes is asked for once,
+with the credits,
+by the first page that shows a plate,
+and by no page of a visitor who has chosen nothing or another pack,
+nor by the list;
+a page whose boxes cannot be had has no plate and is whole without it.
+And with the cookie question unanswered,
+on the page of the widest plate,
+where everything under the frame has moved the most,
+every line of the credit,
+its link and its button take a tap at their middle at the same three sizes.
+
+[typo-search.spec.ts](typo-search.spec.ts) checks the note above the cards when a misspelt name is guessed.
+[sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:
+that each is a button named `Filter understood: Wetland. Remove.`,
+at least 44px tall on the phone and in view under the box;
+that removing one leaves the other,
+searches the removed words as plain text and moves the focus;
+that Delete removes one from the keyboard;
+and that a search which already finds cards gets no chips.
+Two tests are about where the row stands:
+on the wide screen the first row of cards is where it was before the chips appeared,
+on the phone it is below them;
+and twelve chips under the open filter panel,
+which need 140px where the panel leaves 100px,
+end above the cards instead of on them.
+Two more are the row beside the link to the rules question page,
+for a visitor who has answered the banner,
+at the project's size and at 900px wide:
+with the panel closed the link is under the row,
+and from 850px neither it nor the first card moves when chips appear;
+with the panel open twelve chips push the link and the cards down and the link stays 12px under the row;
+in both,
+every chip and the link take a press at the middle and just inside each end.
+One removes the last chip with a tap on the phone and with the mouse on the wide screen:
+the mouse leaves the focus in the search box,
+the tap does not,
+because a phone opens its keyboard for a focused text box.
+
+The second half of that file is the sentence beside the rest of the search form.
+In the address:
+typed letter by letter the sentence is one step of the history and is written as `find`,
+as it was typed,
+with no filter of the panel beside it;
+the copied address shows the same cards and the same chips in a second browser profile;
+a removed chip is written as `plain`,
+survives a reload,
+travels with the link,
+comes back with Back and goes again with Forward;
+and Back and Forward step through a sentence,
+a filter switched beside it and a card,
+with the chips following.
+Enter in the field leaves the chips, the list, the address and the filter panel as they were, and Space and Enter on a chip remove it without opening or closing the panel.
+A misspelt name alone is still guessed and gets no chips, from a link too, and beside a filter word the chip, the note and the card stand one above the other.
+A link with a sentence and panel filters shows the cards that fit both and sets no control, and a filter that contradicts the sentence leaves the list empty under the chips.
+The word `images` alone still shows the "Bird display" select and no chips.
+Two tests go from a sentence to the daily puzzle:
+by the link on the list,
+after a chip was removed,
+the puzzle's address holds nothing of the search and nothing a game types there is written to it,
+and Back finds the sentence,
+the chip that was kept,
+the removed one still removed and the same cards,
+at an address that names no bird of the game;
+and a link to the puzzle that carries a sentence opens the puzzle at its plain address,
+with no chip.
+What Analytics is told is in [view-address.spec.ts](view-address.spec.ts): two of its tests type or open a sentence with a removed chip and fail if a word of it reaches the stand-in for the tag.
+
+[chips-first-visit.spec.ts](chips-first-visit.spec.ts) is the chips on a first visit, with the cookie banner unanswered.
+From 850px wide the banner stands in the room under the closed panel, which is where the row of chips is, and it used to lie over the right end of the row.
+The file sets its own window sizes (850x800, 900x700, 1024x768, 1280x800, 1366x768, 1440x900 and 390x844) and runs each in both projects.
+It types a sentence of six chips,
+one of five,
+one with a note after the chips and one whose note holds a word too long for any row,
+and asks for each what a click at the middle and at the cross of every chip,
+at the middle of every note and at the middle of the banner's two buttons would hit;
+the row and the banner may share no room,
+and no chip or note may reach out of the row or of the window.
+Then it removes the last of six chips with a real click on its cross and answers the banner.
+A second test does the same with the filter panel open,
+each point scrolled to the lower edge of the window,
+and a third (from 850px) holds the banner,
+the rules link and the first card to where they were before the first chip appeared.
+A fourth is the link to the rules question page,
+which on a first visit follows the form instead of standing in the foot of its room:
+with each of those sentences and one of sixteen chips,
+and then with the panel open,
+it has to start below the row and below the banner,
+above the list,
+and take a press at its middle and just inside each end.
+The banner has to be whole inside the window as well: its buttons are at its left, and a row that kept its width would push its right half out while the buttons stayed in reach.
+
+[chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips beside the two links under the search panel, to the rules question page and to the daily puzzle.
+From 850px wide those links are pulled up into the foot of the room under the closed panel, which is where the chips stand; while the chips show anything the links follow the form in the flow instead.
+The file sets its own widths (320, 360, 390, 414, 600 and 760px in the phone project, 849, 850, 1000, 1199, 1280 and 1440px in the desktop one),
+each on a first visit and after the banner was declined.
+With nothing typed,
+one chip,
+six chips,
+a row that holds only notes (one of them "Not used") and sixteen chips,
+no chip,
+note,
+button of the banner or link may share room with another,
+no link with the row or with the banner,
+and the list and the first card start below them all.
+Every chip is pressed at its middle and at its cross,
+every note and each button of the banner at its middle,
+and each link at thirteen points:
+its middle,
+the middle of each edge,
+the four corners of its drawn shape and the four corners of its box.
+A link is a pill and a browser's hit test follows the rounding, so at the corners of the box the press has to land in the link's own element, which is to say on nothing that lies over it.
+While the row shows anything the row of links may have no negative margin.
+A second group (from 850px) holds the links and the first card to where they were with nothing typed,
+for the three sentences whose row fits the room,
+on a first visit and after Decline,
+and then opens the filter panel,
+where for a visitor who has answered one line of chips pushes the links and the list down and lies on neither.
+A last test makes the links stand one under the other at 850 and 1280px, as they do on a phone, and holds the same: the room the chips leave the links does not rest on their row being one line.
+
+[question-leaves.spec.ts](question-leaves.spec.ts) is the moment the banner leaves the search form:
+Accept,
+Decline,
+and the footer's "Cookie settings" before an answer,
+after which it floats in the corner.
+From 850px wide the room under the closed panel is then the 300px every other visitor has, with the two links in its foot, and the list has to be at its place in one step.
+For one build it slid there: the cards jumped up to the panel and came down again over 225 ms.
+The tests read where the list starts in every frame from the click until it has stood still for thirty frames,
+with nothing typed and with a sentence of six chips,
+at 1280x800,
+1024x768 and 1920x1080 (in the desktop project) and once on the phone.
+Every frame has to show the list where it was or where it rests,
+never above where it was on a wide window,
+with nothing animating on the row of chips;
+at rest it is 300px under the closed panel,
+and where a visitor who has answered finds it after a reload.
+After the footer's link, answering the floating banner must move nothing.
+On the site without the row of chips the first card does not move on a wide window (616px at 1280x800,
+613.1 at 1024x768,
+641.2 at 1920x1080:
+the banner and the link under it take what the room takes),
+and on the phone it goes from 373 to 152 in one step.
+That is the English banner, 200px tall.
+The German one is 240px,
+so on the German site the list starts 40px lower and goes up by that when the banner leaves,
+with and without the row of chips;
+the same is asked there at 1280x800,
+by the banner's own height:
+one step up,
+by exactly what it is taller,
+for the answer and for the footer's link.
 
 [languages.spec.ts](languages.spec.ts) is about the languages.
 The page says which one it is shown in:
@@ -544,30 +1305,24 @@ which is what the page says is shared,
 and no bird's name;
 until the game is over the address,
 the title,
-the page's text and every request must be free of the day's bird (its picture is asked for only by the solved page).
+the page's text and every request must be free of the day's bird (its picture and its card's symbols are asked for only by the solved page).
 A game is lost after eight guesses and one is given up; a reload in the middle brings back the same rows and hint, and what `localStorage` holds must not contain a word of five letters, so no name.
 The next day arrives while the page is open (the clock is moved past midnight): a new number, an empty board, and a second win makes a streak of two.
 Midnight is also passed at the end of the day the clocks go forward in the tests' zone,
 a day of 23 hours:
 the number changes at the visitor's midnight,
 which a count of 24-hour spans gets wrong for an hour.
-The list's link leads to the plain `/birdle` from a filtered list, the solved page's link opens the bird's card, and Back returns to each as it was left.
-The card is the bird's page,
-and the page's own ways out (the way back in its bar, Close, Escape and, in a window on a desk, a click beside the sheet) lead to the list,
-from where Back is the card again and then the solved puzzle.
-The click beside the sheet is at a place and not on an element,
-so it waits for nothing by itself:
-a dialog opens at four fifths of its size and grows,
-and the test waits until it has before it measures where the sheet begins.
+The list's link leads to the plain `/birdle` from a filtered list, the solved page's card opens the bird's page over the puzzle, and Back returns to each as it was left.
 The first day whose bird has a historical plate is played twice.
 By a visitor who chose no "Bird display":
 the reveal and the guesses are silhouettes,
 and from the first load to the bird's own page nothing is asked for under `assets/cards/birds-plates/` and `assets/data/plates.json` is not asked for.
 By a visitor who chose the historical plates:
-the reveal's picture is the plate's file,
+the reveal's card is painted with the plate's file,
 loaded,
+and prints the beak's direction under it as a tile of the list does,
 a guessed bird that has a plate is drawn with it and one that has none as a silhouette,
-and "See the whole card" leads to the page where the plate has its credit.
+and the reveal's card opens the page where the plate has its credit.
 With `localStorage` refused the game is played and the page says nothing can be kept.
 The question of "Clear my results" is answered with keys alone,
 and what has the focus (`document.activeElement`) is read after every key:
@@ -642,6 +1397,7 @@ the solved page,
 the results sheet and its question),
 and each state's controls must be exactly the ones the test names,
 so a control added to the page fails here until it is named.
+A row's button and the reveal's card are among them, and with a card open over the puzzle the two buttons of its bar are hit as well.
 
 Its last group is about Google Analytics, with the same stand-in, which hands on every parameter of an event (`epn.<name>` for a number, as the tag writes it).
 Nothing may be asked of an analytics host before a choice or after Decline, through a whole game.
@@ -656,7 +1412,133 @@ the two sheets,
 a hint and a second share add nothing.
 A game that began before Accept is not counted after it.
 The way from a filtered list to the puzzle, on to the bird's card and Back sends no hit and is not heard by the stand-in as a change of the address.
+A card opened over the puzzle is walked in each way a tag can hear of a page:
+the address the tag is given and the one it reads from the bar when it starts,
+the history entry the card adds and the steps Back and Forward over it,
+a page shown again from the back/forward cache (sent by hand, as in view-address.spec.ts),
+a page loaded again with the card open,
+and the referrer;
+it is opened from a row and from the reveal's card and closed by Escape,
+by Close,
+by the bar's way back and by Back.
+Every hit must name the puzzle's plain address and its title, the stand-in must have heard of no change of the address, and no hit may hold a bird's name or the mark of the card's history entry.
 Each of these ends by making the stand-in speak.
+
+The group after it is about the count without cookies, with the counter's stand-in of count.spec.ts and a views address set, which the build ships empty.
+For a visitor who has not answered and for one who declined,
+a game that is won is one `wingsearch-birdle-start-<number>` at the first guess and one `wingsearch-birdle-finish-<number>` at the end,
+with the number the page shows:
+none for opening the page,
+for typing,
+for the two sheets,
+for a later guess,
+a hint,
+a share,
+or for a page loaded again in the middle of the game or after it.
+A game lost after eight guesses and a game given up, on the next day with the page left open, are each one start and one finish, under the new day's number.
+Every request is the path or one of those fixed names with the two marks the counter reads,
+and holds no bird,
+no typed letter,
+no number of guesses and no result;
+the browser keeps the game and,
+where one was given,
+the answer about cookies,
+and the game's record has no mark of anything sent.
+After Accept Google's tag gets its events as before and the count the same two.
+With storage refused the game is played and counted;
+after "Clear my results" the day's game played again on the same page is no second start or finish,
+and a game whose results were cleared half-way and that is then played to its end is the one start and its finish;
+and two browsers with one name are two starts and two finishes,
+each marked as an event and none with `ns`.
+
+[daily-card.spec.ts](daily-card.spec.ts) is a bird's card opened over the puzzle.
+A guess's row has one button,
+which holds the bird's picture and is named "Open the card of" and the bird;
+a tap or click on the picture,
+a click on the name,
+Enter and Space each open the page the list opens for that bird,
+with "Back to Birdle" in its bar,
+and the address stays `/birdle`.
+The button must be at least 44px high and reach the row's edge,
+show a ring inside its box with the keyboard on it,
+and change no size under the pointer;
+at 320,
+390,
+768,
+1280 and 1920px the test takes the button out of the layout (`display: contents`) and requires every box of every row to be where it was,
+which is how "the button takes no room" is held without a second build.
+Every way out (Back, Escape, Close, the bar's way back and, in a window on a desk, a click beside the sheet) must end on the puzzle's history entry,
+which the test reads from the browser's Navigation API (the entry's index and how many entries there are),
+with the game,
+the letters typed in the box,
+the place the page was scrolled to and the focus on the row's button as they were;
+Forward opens the card again and one more Back leaves the puzzle for the list.
+The click beside the sheet is at a place and not on an element,
+so it waits for nothing by itself:
+a dialog opens at four fifths of its size and grows,
+and the test waits until it has before it measures where the sheet begins.
+A page loaded again with a card open shows the puzzle with that card open and the game whole, from a row and from the reveal.
+After a game the reveal's card opens the day's bird's page by tap or click,
+Enter and Space,
+and so does the row of the winning guess;
+the result,
+the countdown and the shared text are the same afterwards.
+What the card adds must tell nothing:
+the same bird's card is opened on two days with different birds and its drawn content,
+the address,
+the title and what the browser stores are compared;
+and before the game is over a history entry that names the day's bird and one that names a bird that was not guessed give the same page and the same requests,
+with no card,
+while after the end the first opens the card.
+The drawn content is the `innerHTML` of a copy of everything laid over the page, made with each tag's attributes in the order of their names, and not the page's own `innerHTML`.
+A browser writes a `style` that a script has set down as an attribute only when something first reads the element's attributes,
+so in `innerHTML` the dialog's `style` stood before its id and its role when the snapshot for Playwright's trace was taken before the page's next drawing,
+and after them otherwise,
+and the same card on two days then differed by that order and nothing else.
+A ruling's link in the card to another card leaves for that card's address,
+where the list's page shows it with the window held once;
+Back returns to the card over the puzzle and Back again to the puzzle,
+with nothing held.
+A promo bird and a bird without a wingspan open like any other.
+With the historical plates chosen the credit's button opens the list of plate credits over the card:
+Escape closes the list alone and gives the keyboard back to the button,
+and Back closes the list and the card.
+Every link of the page to another site must open a tab of its own.
+
+[daily-wingspan.spec.ts](daily-wingspan.spec.ts) is the number in the wingspan's tile.
+At 320,
+390 and 1280px,
+for each thing the tile can say (the same, close and larger, close and smaller, far and larger, far and smaller with a wingspan of three figures),
+the numbers of the wingspan's,
+the points' and the eggs' tiles must stand on one line and the three tiles be one height,
+to half a pixel,
+with the numbers one size and each on one line.
+A text's line is read with an empty inline box put after it, whose bottom edge is the baseline.
+
+[daily-reveal.spec.ts](daily-reveal.spec.ts) is the card in the reveal.
+A win, a loss and a give-up must share the text those games shared before the reveal drew a card, which the test holds as written out, with nothing of the bird in it.
+The card must be the list's card:
+the same parts,
+words,
+picture and symbols as the tile of the same bird in a second tab,
+whose tile is made as large as the reveal's card,
+and then every part at the same place,
+to half a pixel,
+and every symbol on the card.
+At 320,
+390,
+768 and 1280px,
+for a win and a give-up,
+the card must have its width (192, 234, 280 and 280px) and the shape of a card,
+be whole on the screen's width with nothing over it and over nothing,
+hold no text smaller than 7px or cut short,
+and the page must be no wider than the screen.
+Before the game is over the page must hold no card and ask for none of its files.
+The bird's name is looked for once the page has drawn the emptied guess box: it puts the list of the letters typed before away a moment after the key, not within it.
+While the reveal arrives every frame is read:
+nothing that is laid out may change its place after the first frame that shows the reveal,
+and for a visitor who asked for reduced motion nothing may animate.
+A finished game that is loaded again shows the same reveal, there at once.
 
 [daily-languages.spec.ts](daily-languages.spec.ts) plays the puzzle in German, a language that has none of its sentences yet.
 The tests answer the request for the German file themselves, with the build's own file and every row of the puzzle empty, so that they stay what they are on the day a translation arrives.
@@ -710,6 +1592,112 @@ That is `npm run build:ai-pack` with the base path these tests serve under.
 There the last entry must read "AI-made (Stable Diffusion)", its dialog must say so and link to the scripts, and the cards must show the pack's pictures.
 Without `E2E_AI_PACK` the same build fails every test of the file, as a public build that had the pack would.
 
+[bird-side.spec.ts](bird-side.spec.ts) is about "The bird", the part in sections that some birds' pages end with (see [scripts/bird-side](../scripts/bird-side/README.md)).
+A part is a page that was made, read and passed where its sources are, and comes into the repository with its record.
+The spec takes its birds from the list the site ships, so a bird that is added is tested without a line there.
+On every bird's page every statement must have exactly the words of its lines in `record/facts/<bird>.tsv` and every line must be shown,
+every other marked text (a passage, where it stands, a figure behind a number, a picture's lines, what the map says of a place) must be a line of `record/texts/<bird>.tsv`,
+the parts must come in their order with the row of their names above them and the sources at the end,
+every small "i" must be named after its statement and so must the box it opens,
+and nothing may reach past the sheet or be cut by its box.
+Three birds that differ stand for the others where a test is long:
+the Trumpeter Swan (the longest page),
+the Red Junglefowl (another continent, and a historical plate) and the Sri Lanka Frogmouth (the shortest).
+For those three **the part on the site must be the page that was passed,
+element for element**:
+the passed pages are put together again from the repository's pieces (`scripts/bird-side/check.py --pages`, each by its SHA-256, which needs `python3`),
+one is opened beside the site's page in a window that makes the part as wide,
+and every element must lie at the same place of the part,
+be as large and have the same style,
+at the widths where the layout changes from 320 to 1920px,
+with the historical plates chosen too,
+and so must three of the boxes.
+The site's sheet takes 28px more of the window than a passed page's own,
+which is what the part's break points are moved by;
+`passedWidth()` in the spec says which window of a passed page stands for a window of the site.
+One test changes a statement's letter spacing to see the comparison find it, and makes a statement reach out of the sheet and be cut to see the look at the sheet find both.
+One test starts a browser of its own with the reader's text size at 20px (`--blink-settings=defaultFontSize`, which a page cannot set) and holds the same comparison there, and a box inside the window.
+From the keyboard,
+Enter and Space on an "i" must open the box named after its statement,
+Tab must go to "Close" and to the box's links,
+which open a tab of their own,
+Escape must close the box and not the page,
+with the focus back on the "i",
+the longest box must be whole inside a low window with its text scrolling,
+and with no box open Escape must be the page's own again.
+On a first visit,
+with the cookie question unanswered,
+every "i",
+every name of the row at the top,
+the map's button and every outward link,
+brought to the foot of the screen,
+must be what lies at its own middle,
+each "i" must have a finger's area,
+and a box must open by a press,
+close by a press on "Close" and by a press beside it,
+at 1280,
+1000 and 390px.
+A press beside an open box that lands on the page's own ground must close the box and leave the page.
+(A card's page is drawn in the browser's top layer,
+because the CDK opens its overlay as a popover,
+so the question,
+which is part of the list behind,
+cannot lie over it whatever its `z-index`;
+the test is there for what is added to the page itself.
+For the same reason a test that looks for an element outside every box has to ask for `app-bird-side [popover]`: the page itself is inside an element that carries `popover`.)
+A name of the row at the top must bring its part under the page's bar and take the keyboard there, with the address and the history as they were.
+Each name's link must be the card's own address with the part's place, for a reader who opens it in a tab of its own.
+A guessed bird's card over the daily puzzle is the same page at the puzzle's address:
+there the part must be drawn,
+every name of the row must still be the card's address and not the puzzle's,
+a press on one must scroll the card and add no step to the history,
+and Back must close the card and leave the puzzle as it was.
+A picture and the lands of the map must be asked for only when their place comes near,
+each once,
+their place must have its size before,
+and the next bird of the same visit must ask for neither the lands nor the part's style sheet again.
+With the lands held back the map must show its sea and its list of places, and nothing may move when the lands arrive.
+**The map must draw no border,
+on the site's own page**:
+for every bird the browser must draw a stroke on the coast's paths and on no other and smooth no fill,
+and a picture of the map where it stands in the page is handed to the build's own measure (`scripts/bird-side/site-maps.py`, which needs `python3`),
+by which no pixel may have another colour than it must have along the edges two areas share and away from them.
+The test then gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
+In another language of the site the page above the part must speak that language,
+the part must say `lang="en"`,
+its fixed words must follow a translation that arrives after the part is drawn,
+and a title of the bird's own page must stay as it was passed.
+On a device that asks for a dark page the part must be as light as the page around it.
+A file with a script, a handler or a `javascript:` link planted in it must be refused whole: the page is the page without the part, and nothing ran.
+The part must ask for no font file that the same page asks for without it (the page is loaded once with the part's file refused) but the three files of its signs,
+and the browser must have drawn every sign of the part with a font of the site's;
+the test adds a snowman to a statement to see that look find a font of the device.
+With cookies accepted, nothing the part does may add a command for the analytics tag.
+With the historical plates chosen and the file of credits held back until the page is drawn,
+every part of the sheet must begin where it began once the credit is there:
+at the widths of each layout in English,
+and in every language on a screen 320px wide,
+where a credit is narrowest.
+Both tests open every bird that has the part and a plate, read from the part's index and the file of credits, so a plate that is added or held back needs no line there; their time follows that list.
+The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
+A card's page holds back what its sheet holds until its symbols and its fonts are here, and the part's file arrives before that moment or after it.
+With the symbols and the fonts held back, the page writes down every frame, and none may draw anything of the part while the page is held back.
+With the part's file held back until the page is shown and at rest,
+every element drawn before must be where it was and as wide once the part is there;
+only the sheet,
+and under 1200px the plate with its credit,
+may be taller,
+and the browser may report no layout shift inside the page.
+Every text of the part,
+and of every box behind a small "i",
+must reach the line the page's own text is held to (4.5 to 1 against its ground, 3 to 1 for large type; `contrast.ts`),
+and none may stand on a picture.
+For paper every picture and the lands must be asked for when the browser says that the page is about to be printed,
+and in `print` media the page must be let go of its scroller,
+so that a printer has all of it.
+And a bird without the part must have no element of it and ask for nothing of it.
+Run this file by itself in a tree: a second run of Playwright in the same folder empties `test-results` under the first, which then fails on a trace it cannot find.
+
 [bird-art.spec.ts](bird-art.spec.ts) is not about the site:
 it runs the maintainer's tool for bird pictures that players send,
 `scripts/bird-art/bird-art.mjs`,
@@ -726,6 +1714,11 @@ are a JPEG named `.png` or a broken file,
 are sent a second time after a resize and a re-save,
 carry metadata that must not reach the stored file,
 and come with a hostile name and link.
+One test makes the text of three issues from the form's own file (`.github/ISSUE_TEMPLATE/bird-art.yml`):
+a complete one is reviewed,
+also when it is written with the typographic apostrophe,
+and one with a box left open and one changed by hand are refused in a sentence,
+before the picture is opened.
 One test starts a server on the same machine and has the tool's browser ask it for something: the request must be refused, the server must hear nothing, and the tool must end with an error.
 One looks at the tool's browser among the machine's processes:
 where Chromium's sandbox starts it must run in it,
@@ -798,7 +1791,11 @@ A view that still differs is shot again, up to three times, and the closest pair
 Comparing a build with itself reports 0 of 12 views changed.
 
 Like the smoke tests, it refuses every request that leaves the site, so it reaches no other server.
-None of the twelve views accepts cookies, so a page has no reason to ask another host for anything, the analytics hosts included.
+None of the twelve views accepts cookies,
+and both builds are shown at a local address,
+where the count without cookies is not sent,
+so a page has no reason to ask another host for anything,
+the analytics hosts included.
 When a page of either build does,
 the request is named under its view in the report and in `summary.md`,
 and the script ends with an error once the report is written:

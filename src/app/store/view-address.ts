@@ -1,5 +1,7 @@
 import { Expansion, PromoPack, SearchQuery } from './app.interfaces'
+import { fanArtFilter } from './fan-art-filter'
 import { DEFAULT_LANGUAGE, languageCode } from './languages'
+import { stillTyped } from './sentence-search'
 import BonusCards from '../../assets/data/bonus.json'
 
 /**
@@ -111,7 +113,9 @@ export const defaultQuery = (): SearchQuery => ({
     },
     // Narrows rather than adds, and says nothing about which sets a player owns, so unlike the
     // expansions and promo packs it is not kept in a cookie and Reset clears it.
-    fanArt: false
+    fanArt: false,
+    // Phrases of the search text that are plain text because their chip was removed (sentence-search.ts).
+    asText: []
 })
 
 /** The values each slider can stand on, as the sliders in SearchComponent have them. */
@@ -123,6 +127,11 @@ export const RANGE_STEPS = {
 }
 
 type Names = { [key: string]: string }
+
+// The Fan Art Pack filter. While the filter is hidden (fan-art-filter.ts) this is still one of the view's
+// names, so that an address that has it is put right and not left saying something the list does not
+// show: it is read like any other parameter and the filter is then left off, and it is never written.
+const FAN_ART = 'fanart'
 
 // Filters whose values are each on or off: `where` finds the object in the query that holds them, and
 // `names` maps its keys to the words in the address. `on` is the default of every value in the group.
@@ -138,7 +147,7 @@ const SWITCHES: { param: string, on: boolean, where: (query: SearchQuery) => { [
         names: { bowl: 'bowl', cavity: 'cavity', ground: 'ground', platform: 'platform', wild: 'wild', none: 'none' },
     },
     { param: 'beak', on: true, where: query => query.beak, names: { left: 'left', right: 'right' } },
-    { param: 'fanart', on: false, where: query => query, names: { fanArt: 'on' } },
+    { param: FAN_ART, on: false, where: query => query, names: { fanArt: 'on' } },
     {
         param: 'expansion', on: true, where: query => query.expansion,
         names: { core: 'base', european: 'european', oceania: 'oceania', asia: 'asia', americas: 'americas' },
@@ -173,12 +182,16 @@ const RANGES: { param: string, field: keyof typeof RANGE_STEPS }[] = [
 // the visitor's search term, whatever page address it was given. No parameter of the view may have one of
 // those names (view-address.spec.ts holds the five), so that switching that setting on never sends a search.
 const TEXT = 'find'
+// The phrases of the search text whose chip was removed, so that they are searched as plain text and not
+// read as filters: `find=cheap%20wetland%20birds&plain=cheap`. They are words of the search text, so this
+// parameter is the visitor's search as much as `find` is, and is kept from Analytics the same way.
+const PLAIN = 'plain'
 const BONUS = 'bonus'
 const LANGUAGE = 'lang'
 
 /** The order of the parameters in the address. */
 const ORDER = [
-    TEXT, 'kind', 'rulings', 'habitat', 'food', 'power', 'nest', 'beak', 'eggs', 'points', 'wingspan', 'cost', BONUS, 'fanart',
+    TEXT, PLAIN, 'kind', 'rulings', 'habitat', 'food', 'power', 'nest', 'beak', 'eggs', 'points', 'wingspan', 'cost', BONUS, FAN_ART,
     'expansion', 'promo', LANGUAGE,
 ]
 
@@ -221,7 +234,9 @@ export const homeView = (home: Home): AddressView => ({
  * with it, and it is how a run of changes to one control is told from a new step.
  */
 export const changedFields = (a: AddressView, b: AddressView): string[] => {
-    const fields = Object.keys(defaultQuery()).filter(field => !same(a.query[field] ?? false, b.query[field] ?? false))
+    // A field a query does not have (the Fan Art filter, the removed chips) is that field's default.
+    const defaults = defaultQuery()
+    const fields = Object.keys(defaults).filter(field => !same(a.query[field] ?? defaults[field], b.query[field] ?? defaults[field]))
     return a.language === b.language ? fields : [...fields, 'language']
 }
 
@@ -233,10 +248,17 @@ const switchedOn = (names: Names, values: { [key: string]: any }) =>
 
 const range = ({ min, max }: { min: number, max: number }) => min === max ? `${min}` : `${min}-${max}`
 
+/** The removed chips that still count: a phrase is plain text only while its words are in the search text. */
+const removedChips = (query: SearchQuery, phrases: string[] = query.asText ?? []) =>
+    query.main && phrases.length ? stillTyped(query.main, Array.from(new Set(phrases))) : []
+
 /**
  * The parameters that say `view`, in the order they are written; none for the visitor's own home view.
  */
-export const toParams = (view: AddressView, home: Home): [string, string][] => {
+export const toParams = (asked: AddressView, home: Home): [string, string][] => {
+    // While the Fan Art Pack filter is hidden (fan-art-filter.ts) no address says it. A view that asks
+    // for it all the same is written as the view without it, so that the filter alone is the plain address.
+    const view = fanArtFilter() || !asked.query.fanArt ? asked : { ...asked, query: { ...asked.query, fanArt: false } }
     if (!changedFields(view, homeView(home)).length)
         return []
 
@@ -246,6 +268,9 @@ export const toParams = (view: AddressView, home: Home): [string, string][] => {
 
     if (query.main)
         params.set(TEXT, query.main)
+    const removed = removedChips(query)
+    if (removed.length)
+        params.set(PLAIN, removed.join(','))
     for (const { param, on, where, names } of SWITCHES) {
         if (Object.keys(names).some(key => !!where(query)[key] !== on))
             params.set(param, switchedOn(names, where(query)))
@@ -316,6 +341,9 @@ export const fromParams = (params: string | URLSearchParams, home: Home): Addres
         query.main = given.get(TEXT)
         said = true
     }
+    // Read only beside the search text it is about: a phrase that is not in the text names no chip.
+    if (given.has(PLAIN))
+        query.asText = removedChips(query, listed(given.get(PLAIN)))
     for (const { param, where, names } of SWITCHES) {
         if (!given.has(param))
             continue
@@ -353,6 +381,12 @@ export const fromParams = (params: string | URLSearchParams, home: Home): Addres
             said = true
         }
     }
+
+    // A link or a bookmark from when the site had the Fan Art Pack filter: the same view without the
+    // filter. The parameter still counts as something the address says, so the rest is read as it
+    // always was (the sets it does not name are all on), and what is written back leaves it out.
+    if (!fanArtFilter())
+        query.fanArt = false
 
     // By its code, or by a code the site once used for it: a link written when Danish was `dk` and
     // Japanese `jp` still opens in that language.

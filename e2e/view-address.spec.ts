@@ -1,6 +1,8 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { STAND_IN, Told, device, events, heard, leave, visitor } from './analytics-stand-in'
+import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, searchBox, tiles, birdTile, openFilters } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
 // link shows the same list, a reload keeps it and Back undoes the last change. These walk it the
@@ -12,7 +14,7 @@ const OSPREY = { id: 182, name: 'Osprey' }
 const AVOCET = { id: 3, name: 'American Avocet' }
 
 const dialog = (page: Page) => page.getByRole('dialog')
-const banner = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
+const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 
 /** The address without the site's own start: `?nest=bowl`, `card/182?nest=bowl`, or nothing. */
 const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')
@@ -315,6 +317,11 @@ test('an address that is broken or half right shows what it can, without an erro
 })
 
 test.describe('what the visitor has stored', () => {
+  // The two links below ask for the Fan Art Pack filter as well. While the site has that filter the
+  // address keeps saying so; while it is hidden (src/app/store/fan-art-filter.ts) the link opens
+  // without it and the address is put right, with the sets and the language as the link has them.
+  const FAN_ART = FAN_ART_FILTER ? 'fanart=on&' : ''
+
   const stored = async (page: Page) => Object.fromEntries((await page.context().cookies())
     .filter(cookie => /^(language|expansion\.)/.test(cookie.name)).map(cookie => [cookie.name, cookie.value]))
 
@@ -336,7 +343,7 @@ test.describe('what the visitor has stored', () => {
 
     // Someone's link: the base game alone, no promo packs, in French.
     await page.goto('./?fanart=on&expansion=base&promo=&lang=fr')
-    await settled(page, '?fanart=on&expansion=base&promo=&lang=fr')
+    await settled(page, `?${FAN_ART}expansion=base&promo=&lang=fr`)
     await expect(page.locator('.language-select img').first()).toHaveAttribute('alt', 'Français')
     expect(await figures(page)).not.toEqual(home.figures)
     expect(await stored(page)).toEqual(mine)
@@ -344,7 +351,7 @@ test.describe('what the visitor has stored', () => {
     // Switching one pack on in that view stores that one switch, not the link's other sets.
     await openFilters(page)
     await toggle(page, 'Birds of Canada')
-    await settled(page, '?fanart=on&expansion=base&promo=ca&lang=fr')
+    await settled(page, `?${FAN_ART}expansion=base&promo=ca&lang=fr`)
     expect(await stored(page)).toEqual(mine)
 
     await page.goto('./')
@@ -359,10 +366,10 @@ test.describe('what the visitor has stored', () => {
     // With the banner answered a preference could be stored. A link is not one.
     await banner(page).getByRole('button', { name: 'Decline' }).click()
     await page.goto('./?fanart=on&expansion=base&promo=&lang=de')
-    await settled(page, '?fanart=on&expansion=base&promo=&lang=de')
+    await settled(page, `?${FAN_ART}expansion=base&promo=&lang=de`)
     await expect(page.locator('.language-select img').first()).toHaveAttribute('alt', 'Deutsch')
     await page.reload()
-    await settled(page, '?fanart=on&expansion=base&promo=&lang=de')
+    await settled(page, `?${FAN_ART}expansion=base&promo=&lang=de`)
 
     expect(await stored(page)).toEqual({})
   })
@@ -424,7 +431,7 @@ test.describe('the language', () => {
 // given, or else the browser's), so nothing reaches Google.
 test.describe('what Analytics is told', () => {
   // The names the site keeps in the address: the view's, and the rules question's (`ask`).
-  const VIEW = /[?&](find|kind|rulings|habitat|food|power|nest|beak|eggs|points|wingspan|cost|bonus|fanart|expansion|promo|lang|ask)=/
+  const VIEW = /[?&](find|plain|kind|rulings|habitat|food|power|nest|beak|eggs|points|wingspan|cost|bonus|fanart|expansion|promo|lang|ask)=/
 
   /**
    * No request to an analytics host says anything of the view: not in its own address, not in the
@@ -673,6 +680,99 @@ test.describe('what Analytics is told', () => {
       await leave(told)
     })
 
+  // A search can be a whole sentence (sentence-search.spec.ts): it is read as filters, shown as chips
+  // under the search box, and a chip the visitor removes is written to the address beside the text, as
+  // `plain`. Both are the visitor's own words. No word of them may be in anything sent.
+  const SENTENCE = 'cheap wetland birds that tuck cards'
+  const SENTENCE_FIND = '?find=cheap%20wetland%20birds%20that%20tuck%20cards'
+  const WORDS = /cheap|wetland|tuck|plain/i
+
+  function expectNoWords(told: Told) {
+    for (const url of told.attempts) expect(decodeURIComponent(url), 'a request to an analytics host').not.toMatch(WORDS)
+    for (const hit of told.hits) {
+      for (const [key, value] of hit) expect(value, `${hit.get('en')} ${hit.get('ep.heard') || ''}: ${key}`).not.toMatch(WORDS)
+    }
+  }
+
+  test('after Accept, with a sentence typed and a chip removed from it, has no word of the search in it', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL)
+    const site = `${new URL(baseURL).protocol}//${new URL(baseURL).hostname}/wingsearch/`
+    const wetland = told.page.getByRole('button', { name: 'Filter understood: Wetland. Remove.', exact: true })
+    await told.page.goto('./')
+    await banner(told.page).getByRole('button', { name: 'Accept' }).click()
+    await expect.poll(() => events(told)).toContain('page_view')
+
+    // Typed with the tag on the page, letter by letter, then one chip removed and a filter switched.
+    await told.page.locator('mat-panel-title mat-form-field').click()
+    await told.page.keyboard.type(SENTENCE)
+    await expect(wetland).toBeVisible()
+    await settled(told.page, SENTENCE_FIND)
+    await expect.poll(() => events(told)).toContain('Main search')
+    await wetland.click()
+    await expect(wetland).toHaveCount(0)
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await openFilters(told.page)
+    await toggle(told.page, 'bowl')
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland&nest=cavity,ground,platform,wild,none`)
+    await expect.poll(() => events(told)).toContain('Toggle nest')
+
+    // A card, Back and Forward across the removed chip, a page shown again, a reload.
+    await birdTile(told.page, 'Common Teal').locator('mat-card').click()
+    await expect(dialog(told.page)).toHaveCount(1)
+    await told.page.goBack()
+    await expect(dialog(told.page)).toHaveCount(0)
+    await told.page.goBack()
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await told.page.goBack()
+    await settled(told.page, SENTENCE_FIND)
+    await expect(wetland).toBeVisible()
+    await told.page.goForward()
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await expect(wetland).toHaveCount(0)
+    expect(await shownAgain(told.page), 'the query string while the event was passed round').toBe('')
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await told.page.reload()
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await expect.poll(() => events(told).filter(name => name === 'page_view').length).toBe(3)
+
+    expectNoView(told)
+    expectNoWords(told)
+    for (const hit of told.hits) expect(new URL(hit.get('dl')).search, `${hit.get('en')}: the page address`).toBe('')
+    // The one change of the address the stand-in heard of by itself is the page shown again, and it
+    // read the plain address then.
+    expect(heard(told.hits)).toEqual([`bfcache ${new URL(baseURL).origin}/wingsearch/`])
+    expect(told.hits.filter(hit => hit.get('en') === 'page_view' && !hit.get('ep.heard')).map(hit => hit.get('dl'))).toEqual([site, site])
+    await speaks(told, baseURL)
+    await leave(told)
+  })
+
+  // As for any filtered list: the browser hands a tab opened from the list the list's whole address as
+  // the page it came from, here with the sentence and the removed chip in it.
+  test('after a ruling\'s card is opened in a new tab from a sentence\'s list has no word of the sentence as the page it came from',
+    async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL, 'granted')
+      const list = `${new URL(baseURL).origin}/wingsearch/`
+      await told.page.goto(`./${SENTENCE_FIND}&plain=wetland&rulings=on`)
+      const link = told.page.locator('app-ruling-card a[href*="/card/"]').first()
+      await expect(link).toBeVisible()
+      await expect.poll(() => events(told)).toContain('page_view')
+      const before = told.hits.length
+      const pageViews = () => told.hits.slice(before).filter(hit => hit.get('en') === 'page_view')
+
+      const [tab] = await Promise.all([told.context.waitForEvent('page'), link.click({ modifiers: ['ControlOrMeta'] })])
+      tab.on('pageerror', error => told.errors.push(error.message))
+      await expect(dialog(tab)).toHaveCount(1)
+      expect(await tab.evaluate(() => document.referrer)).toBe(`${list}${SENTENCE_FIND}&plain=wetland&rulings=on`)
+      await expect.poll(() => pageViews().length).toBe(1)
+
+      expectNoView(told)
+      expectNoWords(told)
+      expect(heard(told.hits), 'changes of the address the stand-in heard of by itself').toEqual([])
+      expect(pageViews().map(hit => hit.get('dr'))).toEqual([list])
+      await speaks(told, baseURL)
+      await leave(told)
+    })
+
   test('on a visit that filters nothing is given no page address: the tag reads the plain one itself', async ({ browser, baseURL }) => {
     const told = await visitor(browser, baseURL, 'granted')
     await told.page.goto('./')
@@ -772,12 +872,14 @@ test.describe('what Analytics is told', () => {
     await expect(cardPage.locator('.bar-name')).toBeVisible()
     await told.page.keyboard.press('Home')
     await expect(cardPage.locator('.bar-name')).toBeHidden()
-    // The folds, where the page has them: the one over the tiles and the one over the related rulings.
-    const fold = cardPage.locator('details.fold summary')
-    if (await fold.count()) {
-      await fold.click()
-      await expect(cardPage.locator('.fold .tile').first()).toBeVisible()
-      await cardPage.locator('details.related summary').click()
+    // The folds: the one over what the card says, and where the page has it (a phone) the one over
+    // the related rulings.
+    await cardPage.locator('details.fold summary').click()
+    await expect(cardPage.locator('.fold .tile').first()).toBeVisible()
+    await expect(cardPage.locator('.fold .power')).toBeVisible()
+    const related = cardPage.locator('details.related summary')
+    if (await related.count()) {
+      await related.click()
       await expect(cardPage.locator('.related .ruling').first()).toBeVisible()
     }
     // The row of bonus cards: a press on one, and the row scrolled.

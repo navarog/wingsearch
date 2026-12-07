@@ -1,0 +1,448 @@
+{
+ "bird": "Batrachostomus moniliger",
+ "slug": "sri-lanka-frogmouth",
+ "name": "Sri Lanka Frogmouth",
+ "sources": {
+  "wikipedia": "Sri_Lanka_frogmouth",
+  "wikidata": "Q1267780"
+ },
+ "why": [
+  "Thin sources: one short article (37 sentences), a status and nothing else on Wikidata, two pages of an 1895 book without one figure in a unit. The lead is what they are best on: how it hides.",
+  "Habitat and Range are one part under the map; size and look are one part with a single figure; Conservation is the status and one line. No part stands empty, and what was not found is said once, in the sources."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Hiding in plain sight",
+   "tiles": [
+    {
+     "line": {
+      "id": "hide1",
+      "say": "Its feathers have the colours of dried leaves, and it roosts quietly on a branch: hard to see.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "hide2",
+      "say": "If something alarms it, the head moves slowly until the bill points up; then the bird can easily be taken for a broken, jagged branch.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hide2b",
+      "say": "An 1895 book tells of one found asleep by day across a bamboo, its bill turned upwards and its eyes closed.",
+      "on": [
+       "sleep"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hide3",
+      "say": "For months, it regularly keeps to one roosting spot.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "23",
+        "unit": "cm",
+        "as": "reaches 23 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "up to",
+        "others": [
+         {
+          "id": "len-book",
+          "quote": "size",
+          "from": "Length about 9",
+          "to": "Length about 9"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Males are grey-brown, finely barred, the crown spotted; females are redder, a rufous or chestnut brown.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A large head, a wide hooked bill, and eyes that face forward.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s6",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It takes them on the wing, or picks them off the ground and off branches.",
+      "on": [
+       "wp:Behaviour/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "a single white egg",
+        "on": [
+         "wp:Behaviour/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The egg is pure white, smooth and without gloss; an 1895 book judged so from fragments of one.",
+      "on": [
+       "egg"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A small pad of moss makes the nest: down inside, lichen and bark outside.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1895 book describes one in the fork of a sapling, about 15 feet from the ground.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "By day the male often sits on the egg; at night the two parents take turns.",
+      "on": [
+       "wp:Behaviour/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a bird of the night, rarely seen by day except at its roost or when flushed.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Behaviour/p1/s8",
+      "from": "the call of the female being a loud, screechy \"shkeerauuw\" which drops in volume",
+      "to": "drops in volume"
+     },
+     "lead_in": "Its voice, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It may threaten by opening its mouth wide.",
+      "on": [
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Small songbirds sometimes mob it where it roosts by day.",
+      "on": [
+       "wp:Behaviour/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "dist",
+       "from": "Throughout Ceylon",
+       "to": "Throughout Ceylon"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "dist",
+       "from": "in Travancore",
+       "to": "in Travancore"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "dist",
+       "from": "doubtless in the Wynaad",
+       "to": "doubtless in the Wynaad"
+      },
+      "why": "the book supposes it (“doubtless”) and does not say the bird was found there; and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "“Ceylon” is drawn as Sri Lanka: the site’s own match of an old name.",
+    "on": [
+     "dist"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Two homes: Sri Lanka, and the Western Ghats in the south-west of India.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in tropical forest, mostly where the undergrowth is thick.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Now and then it turns up in more disturbed places, plantations among them.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1895 and shows Sri Lanka alone. The Western Ghats of India, named in the line below, are not drawn.",
+    "of": [
+     "map1",
+     "rng1"
+    ]
+   }
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It may be overlooked, being active at night and well hidden; two observers in an 1895 book thought it less rare than it seems.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s4",
+       "cry"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Once the chick has flown, the male wrecks the nest.",
+      "on": [
+       "wp:Behaviour/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The young bird may stay a couple of months longer, huddled between its parents where they roost.",
+      "on": [
+       "wp:Behaviour/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It also goes by Sri Lankan frogmouth and Ceylon frogmouth.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1895 book calls it the Ceylonese Frogmouth.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "On the same page stands another name, with Jerdon’s name after it: the Wynaad Frogmouth.",
+      "on": [
+       "wynaad",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The parents often […] nest after nest.",
+   "on": [
+    "wp:Behaviour/p2/s6"
+   ],
+   "why": "true, but less surprising than the wrecked nest it follows"
+  },
+  {
+   "say": "The breeding season is January to April in southern India and February to March in Sri Lanka.",
+   "on": [
+    "wp:Behaviour/p2/s1"
+   ],
+   "why": "a plain fact; left out of Nesting to keep that part to four tiles"
+  },
+  {
+   "say": "Both Legge and Bourdillon noticed a loud chuckling cry and put it down to this bird.",
+   "on": [
+    "cry"
+   ],
+   "why": "the book is not sure the cry was this bird’s"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Sri Lanka frogmouth”, the revision of 29 August 2026: no sentence gives one. Wikidata, item Q1267780, as it stood on 21 August 2026: no wingspan. Blanford, 1895, pp. 196–197: the only measure of a wing is “wing 4·75”; no spread of the wings is given."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Sri Lanka frogmouth”, the revision of 29 August 2026: no sentence gives one. Wikidata, item Q1267780, as it stood on 21 August 2026: no mass. Blanford, 1895, pp. 196–197: none."
+  }
+ ],
+ "doubts": [
+  "The map is the book’s: it fills Sri Lanka only. The book’s Travancore and Wynaad have no area of the map’s set, and Wikipedia’s Western Ghats stand in the line under the map and are not drawn. A reader sees India empty on the map and named in the text.",
+  "The one block of Wikipedia’s own words is the call: a transcription cannot be said in other words. The sentence it is cut from has a slip (“ends is a series”) just after the words shown.",
+  "The book’s “Length about 9” names no unit; it stands in the box of Wikipedia’s 23 cm as another source, in the book’s words.",
+  "No picture of this bird is in the book read, so the lead has none. The page says nothing about it; the first layout did (“no picture”).",
+  "Conservation is thin by honesty: the status and one line. The Red List’s own account was not read.",
+  "The card prints a bowl nest; Wikipedia describes a pad. Both stand on the page, the card’s named as the card’s."
+ ],
+ "status_read": []
+}

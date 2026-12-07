@@ -2,22 +2,33 @@ import { AfterViewInit, Component, ElementRef, Input, OnChanges, OnDestroy, View
 import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
 import { openPlateCredits } from '../plates/plate-credits-dialog.component'
-import { GROUND_TEXT, GroundFact, SCAN_VIA, creditLine, groundDetail, scanWords, shownGroundFacts } from '../plates/plates.service'
+import {
+  GROUND_TEXT, GroundFact, LICENCE_LINE, SAME_LICENCE, SCAN_VIA, creditLine, editedLine, groundDetail, licenceName, licenceWords,
+  scanWords, sceneWords, shownGroundFacts,
+} from '../plates/plates.service'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import { Plate } from './page-plates.service'
+import { STEPS, placing } from './plate-frame'
 
 /**
  * A card's plate on the card's page: the picture with its credit under it. The credit is the
- * artist, the work and the year, who the scan comes from where its page says, the source's name
- * as the link to the scan's page, and the ground on which the plate is in the public domain, with
- * the facts that ground has beside it for this plate.
+ * artist, the work and the year, that the plate's painted scene was left out where it was, who the
+ * scan comes from where its page says, the source's name as the link to the scan's page, the
+ * licence of the scan where its page states one that asks for credit, what this site did to the
+ * picture after the cut where it did anything, and the ground on which the plate is in the public
+ * domain, with the facts that ground has beside it for this plate.
  *
  * The picture is put in when its place comes into view and not before: on a phone it is at the
  * end of the page. While a page has a plate only for a visitor who chose the plates, the card
  * above it is painted with the same file, so this saves no download; it would on a page that
- * showed a plate to a visitor whose cards show silhouettes. The place has the picture's shape from
- * the start, so nothing moves when it arrives; it is held while the file of credits is still on
- * its way too, and no picture is put in until the credit is here.
+ * showed a plate to a visitor whose cards show silhouettes. The place has its shape from the
+ * start, so nothing moves when the picture arrives; it is held while the file of credits is still
+ * on its way too, and no picture is put in until the credit is here.
+ *
+ * The shape is the shape of what the plate shows (`plate-frame.ts`): a plate's picture is the
+ * card's picture box with the bird in a part of it, and drawn whole the bird stood small in a tall
+ * white frame. The frame's height comes with the plate from the first moment; where the bird is
+ * in the picture comes with the credit, and the picture is then laid so that the bird fills the frame.
  */
 @Component({
   standalone: false,
@@ -52,6 +63,29 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
     return creditLine(this.plate.credit)
   }
 
+  /**
+   * "Edited for Wingsearch: painted scene removed." for a plate whose painted scene was left out,
+   * in the reader's language; nothing for any other. (What was done to a plate after the cut is
+   * `edited`, a line of its own.)
+   */
+  get sceneRemoved(): string {
+    return sceneWords(this.plate.credit, text => this.words(text))
+  }
+
+  /** The frame's shape, as wide to tall. Nothing where the pack has none for it: the stylesheet's is the whole picture's. */
+  get shape(): string | null {
+    return this.plate.frame ? `${STEPS} / ${this.plate.frame.height}` : null
+  }
+
+  /** Where the picture lies in the frame, in percent of the frame. Nothing for a picture that is drawn whole. */
+  get placed(): Record<string, string> | null {
+    const frame = this.plate.frame
+    if (!frame?.box)
+      return null
+    const { left, top, width, height } = placing(frame.box, frame.height)
+    return { position: 'absolute', left: `${left}%`, top: `${top}%`, width: `${width}%`, height: `${height}%` }
+  }
+
   /** The words before and after the source's name in the line that names who the scan comes from. */
   get scan(): [string, string] {
     return scanWords(this.plate.credit, this.words(SCAN_VIA))
@@ -70,7 +104,22 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
     return this.translate.inEnglish('Scan') && this.translate.inEnglish(SCAN_VIA)
   }
 
-  /** Why the plate may be shown, in the reader's language; nothing for a ground the page has no words for. */
+  /** "CC BY 2.0", the words of the link to the text of the licence the scan is under. */
+  get licenceName(): string {
+    return licenceName(this.plate.credit.licence)
+  }
+
+  /** The words before and after that link: whom the licence asks to be named, and that the plate was cut. */
+  get licenceWords(): [string, string] {
+    return licenceWords(this.plate.credit.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE))
+  }
+
+  /** "Edited for Wingsearch: frame removed, edges softened" for a plate that was edited after the cut; nothing for the others. */
+  get edited(): string {
+    return editedLine(this.plate.credit, text => this.words(text))
+  }
+
+  /** Why the plate may be shown, in the reader's language; nothing for a plate that rests on its licence alone. */
   get ground(): string {
     const text = GROUND_TEXT[this.plate.credit.ground]
     return text ? this.words(text) + groundDetail(this.plate.credit) : ''

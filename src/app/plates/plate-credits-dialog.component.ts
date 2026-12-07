@@ -6,9 +6,29 @@ import { map } from 'rxjs/operators'
 import { AppState, englishOnly } from '../store/app.interfaces'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import {
-  GROUND_TEXT, GroundFact, PlateCredit, PlatesService, SCAN_VIA, creditLine, groundDetail, scanWords, shownGroundFacts,
+  GROUND_TEXT, GroundFact, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, creditLine, editedLine,
+  groundDetail, licenceName, licenceWords, scanWords, sceneWords, shownGroundFacts,
 } from './plates.service'
 import { TranslatePipe } from '../translate.pipe'
+
+/**
+ * The list's first paragraph, a key of the `Other` translation sheet: what the pictures are, and
+ * what this site did to some of them after they were cut to the card. Every part of it is a
+ * sentence about the pack, which `test/plate-style.test.mjs` holds the records to. Here and not in
+ * the template because it holds an apostrophe.
+ */
+export const ABOUT_THE_PICTURES = 'The bird pictures are plates from old bird books, all in the public domain. ' +
+  'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; ' +
+  'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code ' +
+  'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.'
+
+/**
+ * What follows it in the same paragraph, a key of its own: what "painted scene removed" in a credit
+ * means. Such a scene was left out by the cutter when the plate was cut to the card, which is
+ * another thing than the backgrounds the paragraph's sentence about a program speaks of.
+ */
+export const ABOUT_A_SCENE = 'Where a credit says "painted scene removed", the bird stood in a painted scene and the scene ' +
+  'around it was left out as the plate was cut to the card; no outline was marked for it.'
 
 export interface PlateCreditRow {
   id: number
@@ -18,26 +38,30 @@ export interface PlateCreditRow {
   english: boolean
   /** "John Gould · The Birds of Europe · 1837" */
   line: string
-  /** A key of the `Other` translation sheet */
-  ground: string
+  /** A key of the `Other` translation sheet; nothing for a plate that rests on its licence alone */
+  ground?: string
   /** " (Edward Lear, 1888)" or nothing */
   detail: string
-  /** The credit itself, for the sentences its ground has beside it */
+  /** The credit itself, for the sentences its ground has beside it and for what was done to an edited plate */
   credit: PlateCredit
   /** What the source is called, and the scan's page there */
   source: string
   page: string
   /** Who made the scan, where the scan's page says */
   scan?: string
+  /** The licence the scan's page states, where it states one that asks for credit */
+  licence?: PlateLicence
   also?: string[]
 }
 
 /**
- * The credits list, "Plate credits": every historical plate with its artist, work, year, who made
- * the scan where its page says, its source with a link to the scan's page, and the ground on which
- * it is public domain, with the facts that ground has beside it. Built from
- * `assets/data/plates.json`, the manifest `test/plates.test.mjs` holds to the pictures, so a plate
- * cannot ship without appearing here.
+ * The credits list, "Plate credits": every historical plate with its artist, work, year, that its
+ * painted scene was left out where it was, who made
+ * the scan where its page says, its source with a link to the scan's page, the licence of the scan
+ * where its page states one that asks for credit, what this site did to the picture after the cut
+ * where it did anything, and the ground on which it is public domain, with the facts that ground
+ * has beside it. Built from `assets/data/plates.json`, the manifest
+ * `test/plates.test.mjs` holds to the pictures, so a plate cannot ship without appearing here.
  */
 @Component({
   standalone: false,
@@ -49,6 +73,17 @@ export class PlateCreditsDialogComponent {
   private plates = inject(PlatesService)
   private store = inject<Store<{ app: AppState }>>(Store)
   private translate = inject(TranslatePipe)
+
+  readonly about = ABOUT_THE_PICTURES
+  readonly aboutAScene = ABOUT_A_SCENE
+
+  /**
+   * The words of the line that names the source, in the site's language. A method, as in the
+   * credit under a card, so that the line reads the same in both places whenever it is drawn.
+   */
+  words(text: string): string {
+    return this.translate.transform(text)
+  }
 
   /** The words before and after the source's name in the line that names who made the scan. */
   scan(row: PlateCreditRow): [string, string] {
@@ -63,6 +98,29 @@ export class PlateCreditsDialogComponent {
   /** Whether that line's words are English although the site is shown in another language. */
   get scanInEnglish(): boolean {
     return this.translate.inEnglish('Scan') && this.translate.inEnglish(SCAN_VIA)
+  }
+
+  /** That the painted scene of a row's plate was left out, in the words its credit under the plate has; nothing for any other. */
+  sceneRemoved(row: PlateCreditRow): string {
+    return sceneWords(row.credit, text => this.words(text))
+  }
+
+  /** "CC BY 2.0", the words of the link to a licence's text. */
+  licenceName(licence: PlateLicence): string {
+    return licenceName(licence)
+  }
+
+  /**
+   * The words before and after that link, as under a card's plate: whom the licence asks to be
+   * named, and that the picture was cut to the card.
+   */
+  licenceLine(row: PlateCreditRow): [string, string] {
+    return licenceWords(row.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE))
+  }
+
+  /** What this site did to a row's picture after the cut, as under a card's plate; nothing for a plate that was not edited. */
+  edited(row: PlateCreditRow): string {
+    return editedLine(row.credit, text => this.words(text))
   }
 
   /**
@@ -93,6 +151,7 @@ export class PlateCreditsDialogComponent {
           source: credit.source,
           page: credit.page,
           scan: credit.scan,
+          licence: credit.licence,
           also: credit.also,
         }
       })),

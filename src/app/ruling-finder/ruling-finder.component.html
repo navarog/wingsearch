@@ -26,13 +26,26 @@ as leaving it too. -->
   rulings that are only the nearest by wording when none is close. The first sentence is the status
   a screen reader is told when it changes, so it is always in the page, and it is short. The rulings
   follow the letters, but this line is about the question as it stood when the typing last rested:
-  while a letter is newer than that it is out of sight, and it keeps its words and its room, so that
-  nothing is told and nothing moves until there is something to say. -->
-  <p class="finder-status" [class.close]="verdict()?.close" [class.none]="verdict() && !verdict().close"
-    [class.waiting]="waiting()">
-    <strong role="status" [appWords]="outcome().words" [fill]="outcome().fill"></strong>
-    <span [appWords]="caveat().words" [fill]="caveat().fill" before=" "></span>
-  </p>
+  while a letter is newer than that it is out of sight, and it keeps its words, so that nothing is
+  told until there is something to say.
+
+  Its place has one height whatever it says, from the first letter in the box until the box is
+  empty, so that nothing under it moves when the typing rests. A press on a result is such a rest,
+  and a result that moved under the press was no longer under it when the press ended. Every line
+  the page can say lies in the place with it, out of sight and kept from a screen reader, and the
+  place is as tall as the tallest of them. Each is said through the lookup, as the line itself is,
+  so that the place is as tall as the tallest line of the language in use. -->
+  <div class="finder-line" [class.held]="!!result()">
+    <p class="finder-status" [class.close]="verdict()?.close" [class.none]="verdict() && !verdict().close"
+      [class.waiting]="waiting()">
+      <strong role="status" [appWords]="outcome().words" [fill]="outcome().fill"></strong>
+      <span [appWords]="caveat().words" [fill]="caveat().fill" before=" "></span>
+    </p>
+    @for (line of EVERY_LINE; track $index) {
+      <p class="finder-room" aria-hidden="true"><strong [appWords]="line.said.outcome.words" [fill]="line.said.outcome.fill"></strong><span
+        [appWords]="line.said.caveat.words" [fill]="line.said.caveat.fill" before=" "></span></p>
+    }
+  </div>
 
   @if (result(); as page) {
     @for (group of groups(); track group.card?.id) {
@@ -80,6 +93,8 @@ as leaving it too. -->
                     <mat-icon svgIcon="externalLink"></mat-icon>
                   </span>
                 }
+                <!-- What the text is. Its link is the same source, and is counted as the icon's is. -->
+                <app-ruling-note class="in-row" [ruling]="entry" [counted]="true"></app-ruling-note>
               </div>
               <div class="ruling-text" appEnglish [innerHTML]="entry.text | iconize | safe" appLinkWatcher></div>
               @if (entry.general && entry.cards.length) {
@@ -102,8 +117,9 @@ as leaving it too. -->
     }
   } @else {
     <div class="finder-intro">
-      <p appWords="Type a question about the rules of Wingspan. This page looks through the {total} rulings collected on this site and shows the closest ones, each with its cards and its source. It does not write an answer of its own."
-        [fill]="{ total: total }"></p>
+      <!-- "In this site's summary": a ruling's text is the site's summary of an answer, as the note
+      beside each ruling says, and this sentence used to read as if the answers themselves were shown. -->
+      <p [appWords]="intro" [fill]="{ total: total }"></p>
       <p class="examples-label" appWords="For example:"></p>
       <!-- The examples are questions to the rulings, which are English: they are asked as written. -->
       <ul class="examples">

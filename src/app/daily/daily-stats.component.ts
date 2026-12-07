@@ -3,6 +3,7 @@ import {
   viewChild,
 } from '@angular/core'
 import { WordsModule } from '../words.directive'
+import { CountService } from '../count.service'
 import { Stats } from './daily-progress'
 import { useWords } from './daily-translate'
 import { WORDS } from './daily-words'
@@ -28,6 +29,8 @@ export class DailyStatsComponent {
 
   readonly w = useWords()
   readonly words = WORDS
+  /** Whether every game is counted without cookies: the sheet says so only where it is. */
+  readonly countsGames = inject(CountService).countsViews
   readonly asking = signal(false)
   readonly done = signal(false)
   /** The longest bar is the most frequent number of guesses. */

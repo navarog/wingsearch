@@ -1,0 +1,778 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Icteria virens",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a strange, changeable mix of whistles, hoots, clucks and cackles.",
+   "key_sha256": "5c3f3363aceabb4d470250991f5d12fe166cd2bdaa03a60646f80051ae40a5d8",
+   "note": "The grounds say \"an odd, variable […]\". The line only reorders these and uses plainer words.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "shy1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a shy bird that keeps out of sight: people often hear it without seeing it.",
+   "key_sha256": "903c1facd6d95c5998f38e344405a33fd257d89e3645e56185b1de908cf61e46",
+   "note": "The grounds say \"a shy, skulking species… often being heard […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "show1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it is easiest to notice. Then it usually sings from places in plain view, and even flies out in the open, gurgling its song.",
+   "key_sha256": "18e2d8a49bc9362f00f06c697a98e69373631e9f8d5138e7926a2e2b8358784d",
+   "note": "The grounds say \"at their most conspicuous… usually sing from […]\". The line keeps \"usually\" and \"even\".",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "show1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it is oftener heard than seen, except in the mating season, when it performs the extravagant flights it is noted for.",
+   "key_sha256": "134411289622949f0d7b56673e07f6bbc4de8f85f7ced28c591de5b286f2ab24",
+   "note": "The grounds are Coues, Key to North American Birds, 1903, a book: \"oftener heard than seen, except during the mating season, when it performs the extravagant aërial evolutions for which… it is noted\". The line names the right kind of source and year.",
+   "rests_on": [
+    "open"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "mimic1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlike most warblers, it is known to imitate other birds’ calls.",
+   "key_sha256": "e3cdb10645e65cd3d42c7d0ea574c5a4e8f893f2b81e8991f64255d6903bfb52",
+   "note": "The grounds say \"Unlike most warblers […]\". \"Is known to imitate\" carries the same claim.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 17–19.1 cm",
+   "key_sha256": "a75e8bc012739cb3f512cd41e4fcf1d9391c50f2fdcc680d9967364fab0e299c",
+   "note": "The grounds say \"a total length […]\". The number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 23–27 cm",
+   "key_sha256": "334dc081c1a1b1569789c0edd03ba64eca3acf9b765813e078c4dccbc21c1e7a",
+   "note": "The grounds say \"a wingspan of […]\". The figure is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it can weigh: 20.2–33.8 g",
+   "key_sha256": "a261b1202b2408150d8726d99cd844b351702a713abc9ca4c7375d20f4047cfc",
+   "note": "The grounds say \"Body mass can […]\". \"Can weigh\" keeps the sense of a possible range.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: 6.9–8.6 cm",
+   "key_sha256": "1dd331b33f17fc3df944191312845251ff3f766838d55bb8cefb3be3cc3d544e",
+   "note": "The grounds say \"the elongated tail […]\". The figure is the tail's, not the wing chord's.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 1.3–1.6 cm",
+   "key_sha256": "2a5ac4b14f4226a447e112cc7b2233e1ea2b5dbfe88e8503c86b1620703dfb92",
+   "note": "The grounds say \"the relatively long […]\". The number and unit match.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is olive; its belly is white, its throat and breast bright yellow. Big white rings round the eyes and blackish legs also mark it out.",
+   "key_sha256": "0f5034aae66e072e7a7a751fc48c9a8bfac198564c36d446675ef8daf06a67a0",
+   "note": "Matches \"olive upper parts […]\" and \"large, white eye […]\" as signature features.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counted among the New World warblers, it was the largest of them. Its weight can often be more than double that of the others.",
+   "key_sha256": "fed67dafbf29b7f9f751022e6c214a51cd84dcfc67768eb62a6d39e6877a44f1",
+   "note": "\"When considered part […]\" and \"can often weigh […]\". The past tense and the hedge \"often\" are both kept.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found where dense shrubs are common.",
+   "key_sha256": "8a39a84b4ac2a83b80a42955c03cd5ee24a7bd91aec74936da03eb6cc16e6e84",
+   "note": "\"occurs in areas […]\" is restated plainly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today that is often farmland people have given up, and other country places where plants have grown wild.",
+   "key_sha256": "96bd7219c89eb0feecc55867469dc1cc39569685a716c394368323985faf91d3",
+   "note": "\"Today, its habitat […]\". The words \"today\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it an exclusive inhabitant of low tangled undergrowth.",
+   "key_sha256": "fc9d65ee22fc1c0ca3bd2bc541b7914b59a1728fb82b95d1ae4fa68a0d5439d3",
+   "note": "The source is Coues, Key to North American Birds, vol. 1, 1903, a book, and it says \"An exclusive inhabitant of low tangled undergrowth\".",
+   "rests_on": [
+    "open"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects and berries make up most of its food; blackberries and wild grapes are among them.",
+   "key_sha256": "6fe0cea8298d53b401149bc0c491532aa68e0ed7ce92bf04687ecdd0d9fd2569",
+   "note": "\"Mostly, this species […]\". \"Mostly\" is rendered as \"most of its food\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The insects it typically takes are of up to middling size: ants, bees, wasps, beetles, weevils, moths and grasshoppers among them.",
+   "key_sha256": "9cbcb8793d7c0ee4c1857f8a12fcefc11b4caa948a37ee006a2387bb42e7d34b",
+   "note": "\"Insects up to […], ... beetles, weevils, bees, wasps, ... ants, moths ... are typically preyed upon\". Every insect named is in the list, and \"typically\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Now and then it also eats spiders and other small animals without a backbone.",
+   "key_sha256": "272c741c56eacc1d10c7b50d0af8a735f3f1fe417af041552fc2321db877b0c1",
+   "note": "The grounds say \"Other invertebrates, including […]\". They do not say \"small\", so the line adds a size that the grounds do not carry.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "32954fd10ab4acdc6d9d08a0a0d41819b55fc01f7fb561c0e843de9bc35cb244",
+   "note": "\"The clutch is […]\" matches 3–5 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 11–12 days",
+   "key_sha256": "c02597505990ed3d35cd17cb628cca660d219e3b64a47e7e4c643cfb32011584",
+   "note": "\"incubated by the […]\" matches 11–12 days.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young fledge: 8–11 days",
+   "key_sha256": "76e24c98f070124623e4de11cccca19951188b9cb98de1373350418d84724c5c",
+   "note": "The ground says \"fledge in 8 […]\", so the number, the unit and the name of the figure all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a cup, and a bulky one, of leaves, grasses, bark strips and weed stems, with a lining of finer stuff.",
+   "key_sha256": "20c22d8f80cd488516913bebd8d506b630e3585a1b3b9790cbcd14e10b8b2b8b",
+   "note": "The ground says \"bulky cup made […]…\". \"Finer stuff\" is only a plainer summary of that lining.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sits in thick shrub, often only some 2.5 m up; a 1903 book says in the crotch of a bush near the ground.",
+   "key_sha256": "6434344ba0ba9604e7f780ffead4b6d899aa16d3f7f5695981b77cb2ebb927e1",
+   "note": "Wikipedia says \"placed in thick […]\", and the line keeps both \"often\" and the hedge (\"some\"). Coues 1903 says \"Nest in crotch of a bush near the ground\", which matches the year and kind of source the line names.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "nest"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are creamy white, blotched or speckled with reddish brown. The female sits on them.",
+   "key_sha256": "25b1d39d9fc9427a5cac4cfabdd4da3180f50047dce1efb706b7bac011c70e8f",
+   "note": "The grounds say \"creamy-white eggs […]\" and \"incubated by the female\". The line says nothing beyond these.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds them very variable in size and markings.",
+   "key_sha256": "f8d578f753565ea90059bceb6963aca590c419a4375ceb6b57b6ad532f2b1077",
+   "note": "Coues 1903 says \"very variable in size and markings\", which matches the line and its date.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents look after the young.",
+   "key_sha256": "b964ca133aa93bce64a324a1f5a63070d9e3860c5b721e0fb9becd8f65df0d70",
+   "note": "The ground says \"Both parents tend […] the line repeats in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are a harsh “chak”.",
+   "key_sha256": "616eab8ac2d5b6ff95ab3ed4546396d09b6c0d7d562b7573f2df2ba2bd21c2d1",
+   "note": "The ground says \"Their calls are […]\", which is the same as the line.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is less strictly true to one mate than other warblers are.",
+   "key_sha256": "3b78ff90a5816c1d7ec732f5b5213d9cfeca29dc718506ca41298a58de06d047",
+   "note": "The ground says \"not as monogamous […]\". \"Less strictly true to one mate\" is a fair plain rendering of that.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of 29 nestlings tested by their DNA in a central Kentucky study, 17% had a father other than the male of their pair.",
+   "key_sha256": "3321f6c808ac8dd394f3d4a8d08d37ede9fc1a56a6b0cb903794ae30ecefc61a",
+   "note": "The ground says \"In one study […]\". The figures, the place and the single study all match the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found all over North America. Its breeding range runs from Canada’s southern plains to the middle of Mexico.",
+   "key_sha256": "41a210760dbb95b1904aff7a6205a75c1967153b912777d642a98ad974d5e0df",
+   "note": "The grounds say \"found throughout North America\" and \"breeds from the […]\", which match both parts of the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mainly spends the winter in Central America and Mexico; some may stay on coasts farther north.",
+   "key_sha256": "f8caa753b99d0d77fd74fddbcdfddd4b7483831b6233423f02749c741afe671b",
+   "note": "The line matches the sentence and keeps both hedges: \"mainly migrates to […]\" and \"some may overwinter […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it winter through eastern Mexico to Central America.",
+   "key_sha256": "273eee09a927df350b1ee67b4c44e45ea9ff0513b555e9cba2617278caf56d3c",
+   "note": "Coues 1903, p. 339, says \"winters through E. Mexico to Central America\"; the line gives the source and year correctly.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its range as the eastern United States, north to Massachusetts, southern Minnesota and southern Ontario.",
+   "key_sha256": "34773052704d00ab7b0f5e1f53884a5ade48bb6553fcfa4ed44a284d0cdfe6a7",
+   "note": "Coues 1903 says \"Eastern U. S., N. to Massachusetts, S. Minnesota, and S. Ontario\". The line leaves out the breeding clause, which is allowed.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the east of North America its numbers are going down. Its habitat is lost or spoilt, as forests are cleared and towns grow.",
+   "key_sha256": "dbfeae24bdc6a093d9e0a0ba0c546dfd8cf1fe115637168ab04b39d1cd8d0f78",
+   "note": "The line restates \"declining in eastern […]\" in plainer words.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is still sometimes a victim of brown-headed cowbirds, which are brood parasites, though it is less at risk than other cup nesters.",
+   "key_sha256": "671f290788e6e38e30e8a47f581ca43f0ecc1161737691a82065bf81ab9d6630",
+   "note": "The line matches \"though less vulnerable […]\" and keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is still wide.",
+   "key_sha256": "f8ab5a7e1ef05dcb878b3c3aadd0b6fac175cf79d9c9b0ef93f33d488f6fd58e",
+   "note": "The line restates \"The species still […]\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before it eats, it now and then holds its food in its feet. That is unique among passerines as big as it is.",
+   "key_sha256": "1711ea35975637e637182c87deebbf1ce478efd96a9fc8a5fb61edd9029ea9b6",
+   "note": "The line matches \"Uniquely for a […]\"; \"now and then\" keeps \"occasionally\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists four more names for it: Polyglot, Clown, Charlatan and Mountebank.",
+   "key_sha256": "eacf59af34ac8f7b46656f39a64e5e66bd0ebf602999fe7380ef9636d2ebad89",
+   "note": "Coues 1903, p. 338, lists \"Yellow-breasted Chat. Polyglot. Clown. Charlatan. Mountebank.\", which is four names beside the main one.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2017, after studies of how birds are related, it was moved out of the New World warblers into a family all its own.",
+   "key_sha256": "a618320f7c4f2b07b68cd2f3c60f52d46ba757674a2d0b81e19da55e1c471ad6",
+   "note": "The grounds say it was \"formerly […]\" and \"following taxonomic studies ... transferred to the […]\". \"A family all its own\" renders \"monotypic\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also placed among the New World blackbirds instead, in a subfamily of its own.",
+   "key_sha256": "1e962da9322d6cc488865dc910f66fff0521c4a28d27569a7ecc6df118eece9f",
+   "note": "The grounds say it \"is placed either […]\". \"Also ... instead\" presents this as the other placement.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, the Swedish naturalist, described it in 1758. He put it with the thrushes and named it Turdus virens.",
+   "key_sha256": "3e37645cf9bfcccde5a36c53e36026403bfbe46637f46171990fac641a4d926b",
+   "note": "The grounds say \"formally described in […]\" and that he \"placed it […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains its names: Icteria from the Greek ikteros, the jaundice, hence yellowness, from the bird’s golden breast; virens, Latin for being green.",
+   "key_sha256": "971894f4a71827a99905ae4e8a213b2fb98acba30f924e6840f3e5f25337a5f0",
+   "note": "Coues 1903 gives \"Gr. ἴκτερος, ikteros, the jaundice; hence, yellowness; from the bird’s golden breast\" and \"Lat. virens, being green\". The line follows both, and the kind of source and the year are right.",
+   "rests_on": [
+    "H:g",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, Icteria, now holds this one species and no other.",
+   "key_sha256": "9817a558964d7b17d35723cfe0b6d88266b86261cae6a7dee780c8de4ed4f82f",
+   "note": "\"It is now […]\" carries \"now holds this one species and no other\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "31e60adcd7e6b9572ac331111a2f0659c4ca3311555db5679e1c038a6e9611dc",
+   "note": "The picture under “insects” was read as \"a scarab beetle ... wings spread\" and judged a stand-in, so saying that a beetle stands for “insects” is accurate.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States and Mexico are filled from a 1903 book; Central America is filled as a winter land for a sentence of Wikipedia’s. Each land is filled whole. Canada’s southern plains, where the first line below says it breeds too, are not drawn.",
+   "key_sha256": "3251f984c57926332eab41a6d6ed7f876e7f79de73702b1e204020bf6ee5a64b",
+   "note": "The map rule shows \"Breeds: United States (main part)\" and \"Winters: Mexico\" from Coues (\"winters through E. Mexico\"), and Central America from Wikipedia's \"migrates to Mexico […]\". The note admits that whole lands are filled, and Canada's southern plains are indeed not drawn.",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”.",
+   "key_sha256": "8a9d7fd2b7cf76387197efa4b1b28ba9d9805cbbe4eb98653782b5f00582e10b",
+   "note": "\"mainly migrates to […]\" says the bird winters in Central America. The \"mainly\" qualifies how many birds go there, not whether Central America is a winter land, so filling those lands under Winters is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6caded91edab18637aa6c5e9dabecde4d0fdc0304bcc9938fa1869aa98a012f1",
+   "note": "The sentence says only \"considered to be […]\". It names no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Heard, not seen",
+   "key_sha256": "1fa63b001a4c68b03e5733bc8ebd5298feca00ed8edb298b9220973ae7647f62",
+   "note": "The grounds hedge: \"often being heard […]\" and \"oftener heard than seen, except during the mating season\", and the section itself says chats are \"at […]\" in the breeding season. The bare title \"Heard, not seen\" drops that \"often\" and claims more than the lines under it.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Description/p3/s5",
+    "open",
+    "wp:Description/p3/s3",
+    "cap195"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "a8a657af51fad339fe7cb22dd8c1a0a302c4377c94325d52382b9b9f9a06ef62",
+   "note": "\"a total length […]\" is the figure shown, and \"Its length\" names it correctly.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "72e275b0a525b07c73ddbe5416ee0c6519867fb481056b4290b09781a0152f31",
+   "note": "\"a wingspan of […]\" is the figure shown, and \"Its wings, spread\" names the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4d79106b8e1c3841ad82ea4700b846487fa36ef89d56ec14e360ca37b419bd0a",
+   "note": "The title fits what stands under it: the length, wingspan, mass, tail and bill figures, the plumage ('olive upper parts […]'), and the size compared with other parulids. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "61942cd8ac2d00e49c328eef2290649e937ee57a196a6b9b595fd77f19dd997b",
+   "note": "The ground cites 'Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 339.' This is a book of 1903, as the line says.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The ground reads 'The game card: nest: bowl.' The line truly introduces what the game card prints for the nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "food2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Now and then it also eats spiders and other animals without a backbone.",
+   "key_sha256": "ecc2a043452cbe2b6a284ae3723192c078ac8eb99fd4a95e5a2b6e77cdf06dc9",
+   "note": "\"Other invertebrates, including […]\" carries \"now and then\" and \"animals without a backbone\"; the hedge is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Heard more often than seen",
+   "key_sha256": "34c8e12d8e3a1f7cb2ee66493b7a70964c3405c295c650e662133c82b6b5a9d4",
+   "note": "The 1903 book's \"oftener heard than seen\" and Wikipedia's \"often being heard […]\" carry the title. The part beneath gives the breeding-season exception, so the title claims no more than its grounds.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Description/p3/s5",
+    "open",
+    "wp:Description/p3/s3",
+    "cap195"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a heaped bowl for “berries”.",
+   "key_sha256": "8d0552116eb57029acba750cee5ff870fb104629b57b31cd4e73a9501bf0a9c1",
+   "note": "The pictures are described as a scarab beetle and \"a bowl heaped full of small round things\", both marked as stand-ins. The note says only that a beetle stands for \"insects\" and a heaped bowl for \"berries\", the two words the page shows from \"feeds on insects […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "The other placing is among the New World blackbirds, in a subfamily of its own.",
+   "key_sha256": "0ad8162438db546194faf1dd34252d73f2dfa45425e5d7c51b08809b36fdd482",
+   "note": "The grounds say it is placed 'either […]'. The line gives the subfamily option as the alternative placing and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

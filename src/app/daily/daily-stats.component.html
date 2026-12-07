@@ -20,6 +20,9 @@
     </ol>
 
     <p class="kept" [appEnglish]="w.english(kept() ? words.keptHere : words.notKept)">{{ w(kept() ? words.keptHere : words.notKept) }}</p>
+    @if (countsGames) {
+      <p class="counted counted-all">{{ w(words.countedAll) }}</p>
+    }
     <p class="counted" [appEnglish]="w.english(words.counted)">{{ w(words.counted) }}</p>
 
     <div class="actions" [attr.role]="asking() ? 'group' : null" [attr.aria-labelledby]="asking() ? 'daily-clear-sure' : null">

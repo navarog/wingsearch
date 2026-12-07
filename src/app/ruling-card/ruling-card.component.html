@@ -19,6 +19,8 @@
         <mat-icon svgIcon="externalLink"></mat-icon>
       </a>
     }
+    <!-- The link in the note is the same source, so it is counted as the icon's link is. -->
+    <app-ruling-note class="in-row" [ruling]="card" [counted]="true"></app-ruling-note>
   </div>
   <div class="ruling-text" appEnglish [innerHTML]="card.text | iconize | safe" appLinkWatcher></div>
   @if (card.cards.length) {

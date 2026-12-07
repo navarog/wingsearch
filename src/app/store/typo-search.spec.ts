@@ -293,16 +293,37 @@ describe('name suggestions', () => {
             expect(changed).toEqual([])
         })
 
-        it('shows a card for at most 2 of the control queries that used to find nothing', () => {
+        it('guesses a name for at most 2 of the control queries that used to find nothing', () => {
             // Measured: 2 of 45, both French: `forêt` (Chevêche forestière, Sterne de Forster) and `poisson`
             // (Pinson des arbres, Pinson du nord, Mésange buissonnière).
             const empty = Controls.results.filter(control => !control.ids.length)
             const guessed = empty
-                .filter(control => resultIds(searchIn(control.language, control.query)).length)
-                .map(control => `${control.language}:${control.query}`)
+                .map(control => ({ control, state: searchIn(control.language, control.query) }))
+                .filter(({ state }) => resultIds(state).length && !state.understood)
+                .map(({ control }) => `${control.language}:${control.query}`)
 
             expect(empty.length).toBe(45)
             expect(guessed.length).toBeLessThanOrEqual(2)
+        })
+
+        it('answers two more of them by reading them as a sentence, and says how it read them', () => {
+            // These found nothing when the snapshot was taken. Reading a query as a sentence comes after
+            // both the text search and the name guesses, so it can only ever fill such a page:
+            // `once between turns` is the pink power's title, `migrate` is the cards' `move`.
+            const read = Controls.results
+                .filter(control => !control.ids.length)
+                .map(control => ({ control, state: searchIn(control.language, control.query) }))
+                .filter(({ state }) => resultIds(state).length && state.understood)
+                .map(({ control, state }) => ({
+                    query: `${control.language}:${control.query}`,
+                    chips: state.understood.chips.map(chip => chip.words),
+                    text: state.understood.text,
+                }))
+
+            expect(read).toEqual([
+                { query: 'en:once between turns', chips: ['once between turns'], text: '' },
+                { query: 'en:migrate', chips: [], text: 'move' },
+            ])
         })
     })
 })
