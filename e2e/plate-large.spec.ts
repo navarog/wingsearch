@@ -801,86 +801,92 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 // upscaled plate in English, and in every other language the three whose English credit is tallest,
 // in each of the plate's two columns.
 //
-// One test for both columns and every language: which plates a language opens is found by the
-// English pass, so a language cannot be a test of its own. A language is one load: its first card by
-// the card's address, each next one inside the open page, the way Back and Forward go on to it, and
-// the other column in the same page with the window made the other size (open-page.ts says why
-// those are the same looks as a load for each).
+// Which plates a language opens is found by the English pass, so a language cannot be a test of its
+// own: a test is the English pass and then some of the languages, six at the most, so that a language
+// more makes no test longer than that. A language is one load: its first card by the card's address,
+// each next one inside the open page, the way Back and Forward go on to it, and the other column in
+// the same page with the window made the other size (open-page.ts says why those are the same looks
+// as a load for each).
 const COLUMNS = [[1200, 800, 270], [1424, 900, 320]]
+const OTHER_LANGUAGES = ['de', 'da', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
+const LANGUAGES_A_TEST = 6
 test.describe('a window with two device pixels to a CSS pixel', () => {
   test.use({ deviceScaleFactor: 2 })
 
-  test('the room held for a credit is enough for the credits that say "Upscaled for Wingsearch", in a column 270px and 320px wide', async ({
-    page, context, baseURL, isMobile,
-  }) => {
-    test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
-    const languages = ['de', 'da', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
-    // 4 s for each language's one load and half a second a look, which is a card in a column. On 7 Dec 2026
-    // the test took 30 s on a busy machine, beside the file's other tests, which took 1.4 times as long in
-    // the workflow as there: about 42 s there, then. The two tests it came from loaded a page for every
-    // look and took 85 s each on that machine and 156 to 168 s in the workflow.
-    test.setTimeout((1 + languages.length) * 4_000 + (ENLARGED.length + languages.length * 3) * COLUMNS.length * 500)
-    const found: string[] = []
-    /** The page of a card in a language: the first of the language by a load, each next one inside the open page. */
-    let open = 0
-    const show = async (id: number, language: string) => {
-      if (!open) {
-        await page.goto(`card/${id}`)
-        // The language's file arrives after the page is drawn, and the page says the language once its words are in.
-        await expect(page.locator('html')).toHaveAttribute('lang', language)
-        await shows(page, id, { plate: true })
-      } else if (open !== id) await goOnTo(page, id, { plate: true })
-      open = id
-      await expect(said(page)).toBeVisible()
-    }
-    /** The credit of the open card in the window as it is, held to its room. */
-    let window = 0
-    const look = async (id: number, language: string) => {
-      const column = COLUMNS[window][2]
-      const at = await credit(page).evaluate(caption => ({
-        held: parseFloat(getComputedStyle(caption).minHeight),
-        taken: caption.getBoundingClientRect().height,
-        lines: Math.max(...[...caption.children].map(line => line.getBoundingClientRect().bottom)) - caption.getBoundingClientRect().top,
-        column: caption.getBoundingClientRect().width,
-      }))
-      expect(at.column, `the width of the plate's column on the page of card ${id}`).toBe(column)
-      expect(at.held, `the room held for the credit of card ${id} in a column ${column}px wide`).toBeGreaterThan(100)
-      if (at.taken > at.held + 0.5 || at.lines > at.held + 0.5)
-        found.push(`card ${id} in ${language}, in a column ${column}px wide: a credit ${Math.round(at.lines)}px tall in ${at.held}px`)
-      return at.lines
-    }
-    const otherWindow = async () => {
-      window = 1 - window
-      await resizeTo(page, COLUMNS[window][0], COLUMNS[window][1])
-    }
+  for (let first = 0; first < OTHER_LANGUAGES.length; first += LANGUAGES_A_TEST) {
+    const languages = OTHER_LANGUAGES.slice(first, first + LANGUAGES_A_TEST)
+    const enough = 'the room held for a credit is enough for the credits that say "Upscaled for Wingsearch"'
+    test(`${enough}, in a column 270px and 320px wide (English, then ${languages.join(', ')})`, async ({
+      page, context, baseURL, isMobile,
+    }) => {
+      test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
+      // 5 s for each language's one load and a second a look, which is a card in a column. On 7 Dec 2026 a test
+      // took 23 to 26 s on a busy machine, 13 s of them the English pass. The two tests these came from loaded a
+      // page for every look and took 85 s each on that machine and 156 to 168 s in the workflow, 1.8 to 2 times
+      // as long.
+      test.setTimeout((1 + languages.length) * 5_000 + (ENLARGED.length + languages.length * 3) * COLUMNS.length * 1_000)
+      const found: string[] = []
+      /** The page of a card in a language: the first of the language by a load, each next one inside the open page. */
+      let open = 0
+      const show = async (id: number, language: string) => {
+        if (!open) {
+          await page.goto(`card/${id}`)
+          // The language's file arrives after the page is drawn, and the page says the language once its words are in.
+          await expect(page.locator('html')).toHaveAttribute('lang', language)
+          await shows(page, id, { plate: true })
+        } else if (open !== id) await goOnTo(page, id, { plate: true })
+        open = id
+        await expect(said(page)).toBeVisible()
+      }
+      /** The credit of the open card in the window as it is, held to its room. */
+      let window = 0
+      const look = async (id: number, language: string) => {
+        const column = COLUMNS[window][2]
+        const at = await credit(page).evaluate(caption => ({
+          held: parseFloat(getComputedStyle(caption).minHeight),
+          taken: caption.getBoundingClientRect().height,
+          lines: Math.max(...[...caption.children].map(line => line.getBoundingClientRect().bottom)) - caption.getBoundingClientRect().top,
+          column: caption.getBoundingClientRect().width,
+        }))
+        expect(at.column, `the width of the plate's column on the page of card ${id}`).toBe(column)
+        expect(at.held, `the room held for the credit of card ${id} in a column ${column}px wide`).toBeGreaterThan(100)
+        if (at.taken > at.held + 0.5 || at.lines > at.held + 0.5)
+          found.push(`card ${id} in ${language}, in a column ${column}px wide: a credit ${Math.round(at.lines)}px tall in ${at.held}px`)
+        return at.lines
+      }
+      const otherWindow = async () => {
+        window = 1 - window
+        await resizeTo(page, COLUMNS[window][0], COLUMNS[window][1])
+      }
 
-    // English: every upscaled plate in both columns. A card is first seen in the window the card before it was left in.
-    await page.setViewportSize({ width: COLUMNS[window][0], height: COLUMNS[window][1] })
-    await withPlates(context, baseURL)
-    const tall: [number, number][][] = COLUMNS.map(() => [])
-    for (const id of ENLARGED) {
-      await show(id, 'en')
-      tall[window].push([id, await look(id, 'en')])
-      await otherWindow()
-      tall[window].push([id, await look(id, 'en')])
-    }
-    const tallest = tall.map(column => column.sort((a, b) => b[1] - a[1]).slice(0, 3).map(([id]) => id))
+      // English: every upscaled plate in both columns. A card is first seen in the window the card before it was left in.
+      await page.setViewportSize({ width: COLUMNS[window][0], height: COLUMNS[window][1] })
+      await withPlates(context, baseURL)
+      const tall: [number, number][][] = COLUMNS.map(() => [])
+      for (const id of ENLARGED) {
+        await show(id, 'en')
+        tall[window].push([id, await look(id, 'en')])
+        await otherWindow()
+        tall[window].push([id, await look(id, 'en')])
+      }
+      const tallest = tall.map(column => column.sort((a, b) => b[1] - a[1]).slice(0, 3).map(([id]) => id))
 
-    // Every other language: in each column the three plates whose English credit is tallest there.
-    for (const language of languages) {
-      await context.clearCookies()
-      await withPlates(context, baseURL, language)
-      open = 0
-      for (const [nth] of COLUMNS.entries()) {
-        if (nth) await otherWindow()
-        for (const id of tallest[window]) {
-          await show(id, language)
-          await look(id, language)
+      // Every other language: in each column the three plates whose English credit is tallest there.
+      for (const language of languages) {
+        await context.clearCookies()
+        await withPlates(context, baseURL, language)
+        open = 0
+        for (const [nth] of COLUMNS.entries()) {
+          if (nth) await otherWindow()
+          for (const id of tallest[window]) {
+            await show(id, language)
+            await look(id, language)
+          }
         }
       }
-    }
-    expect(found).toEqual([])
-  })
+      expect(found).toEqual([])
+    })
+  }
 })
 
 // The larger pictures are for the pages that show them. The service worker fetches none of them by
