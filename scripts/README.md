@@ -11,7 +11,8 @@ not run by a build either, but it is covered by the tests, which run it on pictu
 themselves. And [bird-side/](bird-side/)
 has a check that CI runs, in plain Python, to hold a part of some birds' pages to its record.
 
-[docs/](docs/) is run by a data test as well, on the two guide files.
+[docs/](docs/) is run by a data test as well, on the two guide files, and [ci/](ci/) on the log
+of a run that the test makes up.
 
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
@@ -223,6 +224,23 @@ sentence of more than 200 characters one part a line, so that two pull requests 
 the same paragraph change different lines and git can merge both. It changes line breaks and
 nothing else: run it with `npm run docs:lines` after a change to either file.
 `test/docs-lines.test.mjs` runs it in CI and fails when it would change a file.
+
+## [ci/](ci/) — what a run of the workflow took
+
+`slow-browser-tests.mjs` lists the browser tests of a run of the workflow that took longest,
+from the run's log alone: no checkout of the run's commit, no build, no browser, no package.
+
+```bash
+gh run view <run id> --log > run.log
+node scripts/ci/slow-browser-tests.mjs run.log            # --over=<seconds> for another line than a minute
+```
+
+It prints each job's tests and their minutes, every test of a minute or more with its job, and
+each file's tests on one screen that came to two minutes or more together. Run it when a shard
+has become slow, after a pull request that adds a browser test with a loop in it, and before
+the number of shards is changed; `e2e/README.md` ("How long a test may take") says what to do
+about a slow test. The workflow never runs it. `test/slow-browser-tests.test.mjs` holds it to
+a log the test makes up.
 
 ## [search/](search/) — the typo set
 

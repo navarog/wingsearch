@@ -5,6 +5,7 @@ import { join } from 'node:path'
 import { Browser, BrowserContext, Page, chromium } from '@playwright/test'
 import { ZONE, answerOf, guess, openDaily, rows } from './daily'
 import { test, expect, expectPath, birdTile, searchBox } from './fixtures'
+import { goOnTo, resizeTo } from './open-page'
 import { type PaintedText, paintedTexts } from './contrast'
 import { type Shift, watchThePage } from './page-watch'
 
@@ -802,61 +803,112 @@ function measure(folder: string) {
   return { lines: said.filter(line => line.picture) as Measured[], sum, passed: run.status === 0 }
 }
 
-test('the map on the site draws the coast and no other line, and leaves no seam between two areas', async ({ page, context, baseURL }) => {
-  test.setTimeout(600_000)
-  await visitor(context, baseURL)
+/** How many paths the lands have: the coast's, and the areas'. */
+function landsOf() {
   const base = repo('src/assets/bird-side/map-base.svg')
   const pathsOf = (group: string) => (base.split(`<g class="${group}"`)[1].split('</g>')[0].match(/<path /g) ?? []).length
   const [coast, land, over] = ['coast', 'land', 'over'].map(pathsOf)
   expect(coast, 'the paths of the coast').toBeGreaterThan(100)
   expect(land + over, 'the areas').toBeGreaterThan(400)
+  return { coast, areas: land + over }
+}
+
+/** A window tall enough to hold the tallest map whole, under the page's bar. */
+async function tallWindow(page: Page) {
   const { width } = page.viewportSize()
-  // A window tall enough to hold the tallest map whole, under the page's bar.
   await page.setViewportSize({ width, height: 1400 })
-  const shots = mkdtempSync(join(tmpdir(), 'bird-side-maps-'))
-  for (const { id, name, slug } of BIRDS) {
-    await open(page, id)
-    await allArrives(page)
-    const map = side(page).locator('svg.rangemap')
-    await map.scrollIntoViewIfNeeded()
-    const lines = await map.evaluate(svg => {
-      const stroked = (el: Element) => { const style = getComputedStyle(el); return style.stroke !== 'none' && parseFloat(style.strokeWidth) > 0 }
-      const paths = Array.from(svg.querySelectorAll('g.rm-b path'))
-      const areas = paths.filter(path => !path.closest('.coast'))
-      return {
-        coast: paths.filter(path => path.closest('.coast') && stroked(path)).length,
-        paths: paths.length,
-        others: areas.filter(stroked).map(path => path.id),
-        smoothed: areas.filter(path => getComputedStyle(path).shapeRendering !== 'crispedges').map(path => path.id),
-        outlined: [svg, ...Array.from(svg.querySelectorAll('g, use'))].filter(el => {
-          const style = getComputedStyle(el)
-          return style.outlineStyle !== 'none' || style.filter !== 'none' || parseFloat(style.borderTopWidth) > 0 && el !== svg
-        }).length,
-      }
-    })
-    expect(lines.paths, `${name}: the paths of the map`).toBe(coast + land + over)
-    expect(lines.coast, `${name}: the coast is drawn with its line`).toBe(coast)
-    expect(lines.others, `${name}: paths that are not the coast and have a stroke`).toEqual([])
-    expect(lines.smoothed, `${name}: fills that are smoothed, so that a seam can show`).toEqual([])
-    expect(lines.outlined, `${name}: a line around a group of the map`).toBe(0)
+  return width
+}
 
-    await mapPicture(page, shots, `${slug}.${width}`)
-  }
+// A test for every five birds, in the order of the part's index, so a bird that gets the part adds a
+// map to the last test or a test, and no test grows with the list. The measure is the time: it takes
+// some 10 s before its first picture and 1 to 6 s a picture after that, most for a map of a whole
+// continent, where a bird's page and the picture of its map take a second. Fewer maps a test make
+// the tests little shorter and their sum longer: with four, the longest test took what the longest
+// of five took, and every test more is the measure's 10 s again.
+//
+// Each test hands the measure its own pictures, so the measure's floors (so many pixels compared
+// for each picture, on the sum) hold for the maps of each test together, where they held for the
+// maps of all the birds together: that asks more. A test whose maps are all of small islands could
+// fall under the floor where the whole list would not; of today's maps the five with the fewest
+// pixels pass together, and the fewer maps a test has the sooner that happens.
+//
+// A test loads its first bird from the card's address, and the page then goes on to each next bird
+// (e2e/open-page.ts). The pictures of all the maps were the same, byte for byte, taken either way
+// (7 Dec 2026, at both sizes of the window).
+const MAPS_A_TEST = 5
+for (let first = 0; first < BIRDS.length; first += MAPS_A_TEST) {
+  const birds = BIRDS.slice(first, first + MAPS_A_TEST)
+  const which = birds.length > 1 ? `${birds[0].name} to ${birds.at(-1).name}` : birds[0].name
+  const title = `the map on the site draws the coast and no other line, and leaves no seam between two areas (${which})`
+  test(title, async ({ page, context, baseURL }) => {
+    // 40 s for the first page and for the measure to begin, and 20 s a map. On 7 Dec 2026 a test of five took
+    // 21 to 39 s at the desktop's size and 24 to 42 s at the phone's, on a busy machine; in the workflow the one
+    // test of all the maps took 0.8 to 1.3 times what it took on that machine.
+    test.setTimeout(40_000 + birds.length * 20_000)
+    await visitor(context, baseURL)
+    const { coast, areas } = landsOf()
+    const width = await tallWindow(page)
+    const shots = mkdtempSync(join(tmpdir(), 'bird-side-maps-'))
+    for (const [n, { id, name, slug }] of birds.entries()) {
+      if (n) {
+        await goOnTo(page, id)
+        await expect(side(page).locator(`svg[id="map-${slug}"]`), `${name}: the part is this bird's`).toBeAttached()
+        await expect(side(page).locator('#sources')).toBeAttached()
+      } else await open(page, id)
+      await allArrives(page)
+      const map = side(page).locator('svg.rangemap')
+      await map.scrollIntoViewIfNeeded()
+      const lines = await map.evaluate(svg => {
+        const stroked = (el: Element) => { const style = getComputedStyle(el); return style.stroke !== 'none' && parseFloat(style.strokeWidth) > 0 }
+        const paths = Array.from(svg.querySelectorAll('g.rm-b path'))
+        const areas = paths.filter(path => !path.closest('.coast'))
+        return {
+          coast: paths.filter(path => path.closest('.coast') && stroked(path)).length,
+          paths: paths.length,
+          others: areas.filter(stroked).map(path => path.id),
+          smoothed: areas.filter(path => getComputedStyle(path).shapeRendering !== 'crispedges').map(path => path.id),
+          outlined: [svg, ...Array.from(svg.querySelectorAll('g, use'))].filter(el => {
+            const style = getComputedStyle(el)
+            return style.outlineStyle !== 'none' || style.filter !== 'none' || parseFloat(style.borderTopWidth) > 0 && el !== svg
+          }).length,
+        }
+      })
+      expect(lines.paths, `${name}: the paths of the map`).toBe(coast + areas)
+      expect(lines.coast, `${name}: the coast is drawn with its line`).toBe(coast)
+      expect(lines.others, `${name}: paths that are not the coast and have a stroke`).toEqual([])
+      expect(lines.smoothed, `${name}: fills that are smoothed, so that a seam can show`).toEqual([])
+      expect(lines.outlined, `${name}: a line around a group of the map`).toBe(0)
 
-  // No pixel of another colour than it must have, by the build's own measure.
-  const measured = measure(shots)
-  expect(measured.lines.filter(line => line.wrong).map(line => line.words), 'maps with a pixel of another colour').toEqual([])
-  expect(measured.sum.pictures).toBe(BIRDS.length)
-  expect(measured.sum.along_edges, 'pixels compared along the edges').toBeGreaterThan(300 * BIRDS.length)
-  expect(measured.sum.within, 'pixels compared away from the edges').toBeGreaterThan(20_000 * BIRDS.length)
-  expect(measured.passed, 'the measure passes').toBe(true)
+      await mapPicture(page, shots, `${slug}.${width}`)
+    }
 
-  // The measure sees what the site draws: with the land of one map a shade off its colour, it says so. (A shade
-  // of the land, and no line: a map with a border is drawn nowhere, not for a test either.)
-  rmSync(shots, { recursive: true, force: true })
-  const { slug } = BIRDS.at(-1)
+    // No pixel of another colour than it must have, by the build's own measure.
+    const measured = measure(shots)
+    rmSync(shots, { recursive: true, force: true })
+    expect(measured.lines.filter(line => line.wrong).map(line => line.words), 'maps with a pixel of another colour').toEqual([])
+    expect(measured.sum.pictures, `the pictures the measure read, of ${which}`).toBe(birds.length)
+    expect(measured.sum.along_edges, `pixels compared along the edges, in the maps of ${which} together`)
+      .toBeGreaterThan(300 * birds.length)
+    expect(measured.sum.within, `pixels compared away from the edges, in the maps of ${which} together`)
+      .toBeGreaterThan(20_000 * birds.length)
+    expect(measured.passed, 'the measure passes').toBe(true)
+  })
+}
+
+// The measure sees what the site draws: with the land of one map a shade off its colour, it says so. (A shade
+// of the land, and no line: a map with a border is drawn nowhere, not for a test either.)
+test('the measure of the map’s seams says so when the land of a map is a shade off its colour', async ({ page, context, baseURL }) => {
+  // On 7 Dec 2026 the test took 15 s on a busy machine, of which the measure of the one picture took 11 s.
+  test.setTimeout(60_000)
+  await visitor(context, baseURL)
+  await tallWindow(page)
+  const { id, slug } = BIRDS.at(-1)
+  await open(page, id)
+  await allArrives(page)
   await side(page).locator('svg.rangemap').evaluate((svg: SVGElement) => svg.style.setProperty('--map-land', '#e4e1d4'))
   await twoFrames(page)
+  const shots = mkdtempSync(join(tmpdir(), 'bird-side-maps-'))
   await mapPicture(page, shots, `${slug}.off`)
   const off = measure(shots)
   rmSync(shots, { recursive: true, force: true })
@@ -1244,6 +1296,7 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
       parts: Array.from(paper.children).map(el => `${el.tagName.toLowerCase()} at ${tenth(el.getBoundingClientRect().top - top)}`),
       room: parseFloat(getComputedStyle(caption).minHeight) || 0,
       lines: tenth(Math.max(box.top, ...Array.from(caption.children).map(line => line.getBoundingClientRect().bottom)) - box.top),
+      tall: tenth(box.height),
       wide: tenth(box.width),
       // The plate's place, the credit's place and the part, one under the other.
       apart: frame.bottom <= box.top + 0.5 && (box.bottom <= part.top + 0.5 || part.left >= box.right || part.bottom <= frame.top),
@@ -1251,8 +1304,8 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
       partWide: tenth(part.width),
     }
   })
-  /** The page of a bird as it is while the credit is still to come, then with the credit. */
-  const withAndWithout = async (id: number, width: number, height: number, language = 'en') => {
+  /** Loads the page of a bird and waits until it is complete but for the credit, which is still to come. */
+  const without = async (id: number, width: number, height: number, language = 'en') => {
     await page.setViewportSize({ width, height })
     // The species links are asked for in the language the page is in, so their file having come
     // says that the page has its language: a language's own file arrives after the page is drawn.
@@ -1268,63 +1321,137 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
     await expect.poll(() => file.held, 'the page has asked for the file of credits').toBe(true)
     await page.evaluate(() => document.fonts.ready)
     await twoFrames(page)
-    const before = await sheet()
+  }
+  /** Lets the file of credits go and waits for the credit under the plate. */
+  const arrives = async () => {
     file.arrive()
     await expect(plate.locator('figcaption .credit')).not.toBeEmpty()
     await page.evaluate(() => document.fonts.ready)
     await twoFrames(page)
+  }
+  /** The page of a bird as it is while the credit is still to come, then with the credit. */
+  const withAndWithout = async (id: number, width: number, height: number, language = 'en') => {
+    await without(id, width, height, language)
+    const before = await sheet()
+    await arrives()
     return { before, after: await sheet() }
   }
-  return { withAndWithout, inLanguage: (language: string) => cookie('language', language) }
+  return { sheet, without, arrives, withAndWithout, inLanguage: (language: string) => cookie('language', language) }
 }
 
-test('with the historical plates chosen, nothing under the plate of a bird’s page moves when the plate’s credit arrives', async ({
-  page, context, baseURL, isMobile,
-}) => {
-  const widths = isMobile ? [[320, 640], [390, 844], [760, 900]] : [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800], [1440, 800]]
-  // A page is opened for every bird at every width, and once more: the time follows the list.
-  test.setTimeout(60_000 + WITH_PLATE.length * (widths.length + 1) * 4_000)
-  expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
-  const { withAndWithout } = await plateWithLateCredit(page, context, baseURL)
-  for (const { id, name } of WITH_PLATE) {
+// A test a bird: the birds are read from the files the site ships, so a bird that gets the part and has
+// a plate adds a test, and no test gets longer.
+//
+// A bird's page is loaded once, with the file of credits held back, and is looked at at every width
+// before the credit and after it: the window is made each size in turn (e2e/open-page.ts says what
+// was measured of a page whose window changes against a page that is loaded at that size). The
+// credit itself arrives once, at one of the widths, which is another from bird to bird, so every
+// width has birds whose credit arrives there.
+const WIDTHS = {
+  desktop: [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800], [1440, 800]],
+  phone: [[320, 640], [390, 844], [760, 900]],
+}
+for (const [n, { id, name }] of WITH_PLATE.entries()) {
+  const moves = `nothing under the plate of a bird’s page moves when the plate’s credit arrives (${name})`
+  test(`with the historical plates chosen, ${moves}`, async ({ page, context, baseURL, isMobile }) => {
+    const widths = isMobile ? WIDTHS.phone : WIDTHS.desktop
+    // The plate's narrowest column is at 1200px, which a phone's widths do not have.
+    const looks = isMobile ? [[1200, 800], ...widths] : widths
+    // 20 s for the one load and the credit's arrival, and a second a look, of which each width has two. On
+    // 7 Dec 2026 a bird took 3 to 5 s on a busy machine; a load took 1.5 s there and a window made another size
+    // 0.1 s. In the workflow the test of all the birds took 0.9 to 1.6 times what it took on that machine.
+    test.setTimeout(20_000 + looks.length * 2 * 1_000)
+    expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
+    const { sheet, without, arrives } = await plateWithLateCredit(page, context, baseURL)
+    type Sheet = Awaited<ReturnType<typeof sheet>>
+    const [arrivesAt, tall] = widths[n % widths.length]
+    await without(id, arrivesAt, tall)
+    const before = new Map<number, Sheet>([[arrivesAt, await sheet()]])
+    for (const [width, height] of looks.filter(([width]) => width !== arrivesAt)) {
+      await resizeTo(page, width, height)
+      before.set(width, await sheet())
+    }
+    // Back at the width the page was loaded at, it is the page that was loaded.
+    await resizeTo(page, arrivesAt, tall)
+    expect(await sheet(), `${name} at ${arrivesAt}px: the page before the credit, with its window made other sizes and this size again`)
+      .toEqual(before.get(arrivesAt))
+    await arrives()
+    const after = new Map<number, Sheet>([[arrivesAt, await sheet()]])
+    for (const [width, height] of looks.filter(([width]) => width !== arrivesAt)) {
+      await resizeTo(page, width, height)
+      after.set(width, await sheet())
+    }
     // The plate's narrowest column, at 1200px: the room the page holds there, and how wide the credit is.
-    const column = (await withAndWithout(id, 1200, 800)).after
+    const column = after.get(1200)
     expect(column.room, `${name}: the room held for the credit in the plate's narrowest column`).toBeGreaterThan(100)
-    for (const [width, height] of widths) {
-      const { before, after } = await withAndWithout(id, width, height)
-      const at = `${name} at ${width}px`
-      expect(after.parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
-      expect(before.apart && after.apart, `${at}: the plate, its credit and the part stand clear of each other`).toBe(true)
-      expect(after.lines, `${at}: the credit is no taller than the room held for it`).toBeLessThanOrEqual(after.room + 0.5)
-      expect(after.partWide, `${at}: the part is no wider than a passed page’s`).toBeLessThanOrEqual(1064)
+    for (const [width] of widths) {
+      const at = `${name} at ${width}px${width === arrivesAt ? ', where the credit arrived' : ''}`
+      expect(after.get(width).parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.get(width).parts)
+      expect(before.get(width).apart && after.get(width).apart, `${at}: the plate, its credit and the part stand clear of each other`)
+        .toBe(true)
+      expect(after.get(width).lines, `${at}: the credit is no taller than the room held for it`)
+        .toBeLessThanOrEqual(after.get(width).room + 0.5)
+      expect(after.get(width).partWide, `${at}: the part is no wider than a passed page’s`).toBeLessThanOrEqual(1064)
       if (width < 1200) {
         // What makes that room enough for every credit: it is the narrowest column's, and the credit is no narrower here.
-        expect(after.room, `${at}: the room held is the room of the plate's narrowest column`).toBe(column.room)
-        expect(after.wide, `${at}: the credit is at least as wide as in that column`).toBeGreaterThanOrEqual(column.wide)
+        expect(after.get(width).room, `${at}: the room held is the room of the plate's narrowest column`).toBe(column.room)
+        expect(after.get(width).wide, `${at}: the credit is at least as wide as in that column`).toBeGreaterThanOrEqual(column.wide)
       }
     }
-  }
-})
+  })
+}
 
 // The same in every other language of the site, where the credit is narrowest of all: on a screen
 // 320px wide. From 761px a credit under a plate is 330px wide, wider than there and wider than in
 // the plate's own column, where e2e/plates.spec.ts holds the longest credits in every language.
-test('in every language, the credit of a plate that the part follows is inside the room held for it, and nothing moves', async ({
-  page, context, baseURL, isMobile,
-}) => {
-  test.skip(!isMobile, 'a phone: the narrowest credit is on its narrowest screen')
-  test.setTimeout(60_000 + WITH_PLATE.length * OTHER_LANGUAGES.length * 4_000)
-  const { withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)
-  for (const language of OTHER_LANGUAGES) {
+// A test a language, so a language more is a test more.
+//
+// The file of credits is fetched once a visit, so a visit has one credit that arrives late: that of
+// the bird whose page it loads. A language's test loads one bird, another from language to language,
+// and looks at its page before the credit and after it. The page then goes on to every other bird
+// (e2e/open-page.ts), where the credit is there with the page. Of those the test holds what decides
+// whether anything would have moved: the room is the room the loaded page held while its credit was
+// still to come, the credit's lines end inside it, and the credit's box is exactly as tall as it,
+// so that what stands under the credit stands where it stood under the empty room.
+for (const [n, language] of OTHER_LANGUAGES.entries()) {
+  const inside = 'the credit of a plate that the part follows is inside the room held for it, and nothing moves'
+  test(`in another language, ${inside} (${language})`, async ({ page, context, baseURL, isMobile }) => {
+    test.skip(!isMobile, 'a phone: the narrowest credit is on its narrowest screen')
+    // 20 s for the one load and the credit's arrival, and 2 s a bird. On 7 Dec 2026 a language took 6 to 10 s on
+    // a busy machine; a load took 1.5 s there and a page that goes on to the next bird half a second with what is
+    // waited for. In the workflow the test of every language took 0.9 to 1.4 times what it took on that machine.
+    test.setTimeout(20_000 + WITH_PLATE.length * 2_000)
+    // The tests of the widths are a test a bird, and would be none without a bird.
+    expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
+    const { sheet, withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)
     await inLanguage(language)
-    for (const { id, name } of WITH_PLATE) {
-      const { before, after } = await withAndWithout(id, 320, 640, language)
-      const at = `${name} at 320px in ${language}`
-      expect(after.parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
-      expect(after.lines, `${at}: the credit is no taller than the room held for it`).toBeLessThanOrEqual(after.room + 0.5)
+    const loaded = WITH_PLATE[n % WITH_PLATE.length]
+    const { before, after } = await withAndWithout(loaded.id, 320, 640, language)
+    const late = `${loaded.name} at 320px in ${language}, where the credit arrived`
+    expect(before.room, `${late}: the room held while the credit is still to come`).toBeGreaterThan(100)
+    expect(before.tall, `${late}: the empty place of the credit is as tall as the room held for it`).toBe(before.room)
+    // Every bird of the language is looked at before the test says what it found, so that it names them all.
+    expect.soft(after.parts, `${late}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
+    const found: string[] = []
+    const inRoom = (at: string, credit: typeof after) => {
+      if (credit.room !== before.room)
+        found.push(`${at}: a room of ${credit.room}px, where a page holds ${before.room}px before its credit comes`)
+      else if (credit.lines > credit.room + 0.5 || credit.tall !== credit.room)
+        found.push(`${at}: a credit ${credit.lines}px tall, in a box ${credit.tall}px tall, in a room of ${credit.room}px`)
+      if (!credit.apart) found.push(`${at}: the plate, its credit and the part do not stand clear of each other`)
     }
-  }
-})
+    inRoom(late, after)
+    for (const { id, name, slug } of WITH_PLATE.filter(bird => bird !== loaded)) {
+      await goOnTo(page, id, { plate: true })
+      await expect(side(page).locator(`[id^="p-${slug}-"]`).first(), `${name}: the part is this bird’s`).toBeAttached()
+      await expect(side(page).locator('#sources')).toBeAttached()
+      await page.evaluate(() => document.fonts.ready)
+      await twoFrames(page)
+      inRoom(`${name} at 320px in ${language}`, await sheet())
+    }
+    expect(found, 'credits that are not inside the room held for them, so that what is under them stands lower').toEqual([])
+  })
+}
 
 // ---- the page is shown once, whole ----
 
