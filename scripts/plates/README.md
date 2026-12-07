@@ -607,9 +607,9 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   Anhinga, 14, and the American Bittern, 4: "The edit", below); whether they were among the 22
   was not written down. Nobody has gone through all 391 for this. Those that were not edited are
   the plain cut, as they were, and their credits say nothing of an edit.
-  More plates of that kind have had their scene taken away after those three, the Snowy Owl's (224)
-  and the Wrybill's (357) among them: the table under "The edit" names every plate that was edited
-  and what was done.
+  More plates of that kind have had their scene taken away after those three, the Snowy Owl's (224),
+  the Wrybill's (357) and the American Oystercatcher's (9) among them: the table under "The edit"
+  names every plate that was edited and what was done.
 
 The five plates from books that came in last (the Bullfinch's, card 55, the Chestnut-Collared
 Longspur's, 70, the Dickcissel's, 98, the European Goldfinch's, 119, and the New Holland
@@ -733,6 +733,7 @@ masks:
 |---|---|---|
 | Acorn Woodpecker (2) | the trunk ended in a straight cut at the bottom of the picture: it fades | edges softened |
 | American Bittern (4) | cut again from a wider scan, in which no claw is cut ("The American Bittern's wider scan", below); the painted grass and water taken away, a soft patch of ground kept under the feet | recut, background removed, edges softened |
+| American Oystercatcher (9) | the bird stood in a painted vignette of sky, sea and beach, which the cut kept whole, with the painter's monogram at its lower left and the sand cut straight under the front foot: the vignette is taken away, and the bird stays by its mask on a soft patch of the sand under its feet | background removed, edges softened |
 | American White Pelican (12) | the plate was kept whole as a rectangle of painted sky and water with its border: the scene is taken away, a soft patch of ground kept under the feet | background removed, edges softened |
 | Anhinga (14) | the painted scene behind the two birds is taken away; the birds and the trunk they sit on stay, and the trunk fades where it was cut | background removed, edges softened |
 | Andean Condor (604) | the cut took the pale ruff and the pale wing feathers for paper, drawing and all, and left scan paper between the legs: the bird's own mask stands, so those parts show as the scan has them, and the rock fades where the plate's bottom line cut it | background removed, edges softened |
