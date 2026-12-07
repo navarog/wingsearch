@@ -4,7 +4,12 @@ import { MatIconModule } from '@angular/material/icon'
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { of } from 'rxjs'
+import { provideHttpClient } from '@angular/common/http'
+import { provideHttpClientTesting } from '@angular/common/http/testing'
+import Swan from '../assets/data/bird-side/trumpeter-swan.json'
 import { AnalyticsService } from './analytics.service'
+import { BirdSideComponent } from './bird-side/bird-side.component'
+import { BirdSide, PART_SHEET_LOADER } from './bird-side/bird-side.service'
 import { BonusCardDetailComponent } from './bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
 import { PackBeakComponent } from './bird-card/pack-beak/pack-beak.component'
@@ -35,7 +40,8 @@ import { WORDS } from './words.directive'
 // part, the note beside a ruling, the cookie question's lines about the count, the power in words
 // and the name of a ruling's source. Each is drawn here in a stand-in German that has a few of its
 // rows: what the language has carries no mark, what it lacks is marked `lang="en" dir="ltr"`, and
-// on the English site nothing is marked.
+// on the English site nothing is marked. The part about the bird is the other way round: it says
+// that it is English as a whole, and a word of the site's in it that the language has says so.
 
 const birds = initialState.birdCards as BirdCard[]
 const byName = (name: string) => birds.find(card => card['Common name'] === name)
@@ -510,6 +516,65 @@ describe('English inside another language, in the parts that say their texts thr
       fixture.detectChanges()
       expect(source().getAttribute('aria-label')).toMatch(/^Quelle der Regelauslegung: \S/)
       expect(unmarked(source())).toBe(true)
+    })
+  })
+  describe('the part about the bird', () => {
+    // The part watches for its pictures' places coming near; nothing comes near here.
+    class Still { observe() {} unobserve() {} disconnect() {} takeRecords(): IntersectionObserverEntry[] { return [] } }
+    const observer = window.IntersectionObserver
+
+    beforeEach(() => {
+      window.IntersectionObserver = Still as unknown as typeof IntersectionObserver
+      start({
+        declarations: [BirdSideComponent],
+        providers: [
+          provideMockStore({ initialState: site }), provideHttpClient(), provideHttpClientTesting(),
+          { provide: PART_SHEET_LOADER, useValue: () => of(true) },
+        ],
+      })
+    })
+    afterEach(() => window.IntersectionObserver = observer)
+
+    it('says that it is English, and a word of the site\'s that the language has says the site\'s language inside it', () => {
+      const fixture = TestBed.createComponent(BirdSideComponent)
+      const el: HTMLElement = fixture.nativeElement
+      const settle = () => {
+        fixture.detectChanges()
+        TestBed.tick()
+      }
+      fixture.componentRef.setInput('side', Swan as BirdSide)
+      settle()
+      const range = () => el.querySelector('#range h2')
+      const jump = () => el.querySelector('.sx-jump a[href$="#range"]')
+      const close = () => el.querySelector('[popover] button.shut')
+      const title = () => el.querySelector('#lead h2')
+      const own = (element: Element) => element.getAttribute('lang')
+      // On the English site the part says English, as in every language, and nothing in it says a language.
+      expect(el.getAttribute('lang')).toBe('en')
+      expect(el.querySelectorAll('[data-label][lang]').length).toBe(0)
+
+      // "Range" is a word of the site's, and this German has it: in the heading and in the row of names.
+      store.setState(german({ Range: 'Verbreitung', [text(title())]: 'NICHT' }))
+      settle()
+      expect(el.getAttribute('lang')).toBe('en')
+      expect([text(range()), own(range())]).toEqual(['Verbreitung', 'de'])
+      expect([text(jump()), own(jump())]).toEqual(['Verbreitung', 'de'])
+      // A word the language lacks is English like the part around it, and so is the page's own title,
+      // which carries the same mark in the file and is no word of the site's.
+      expect([text(close()), own(close())]).toEqual(['Close', null])
+      expect(own(title())).toBeNull()
+      expect(text(title())).not.toBe('NICHT')
+      expect(el.querySelectorAll('[data-label][lang]').length).toBe(el.querySelectorAll('[data-label][lang="de"]').length)
+
+      // Another language, and then a language without the word: the mark follows.
+      store.setState({ app: { language: 'pl', translatedContent: rows({ Range: 'Zasięg', Close: 'Zamknij' }) } })
+      settle()
+      expect([text(range()), own(range())]).toEqual(['Zasięg', 'pl'])
+      expect([text(close()), own(close())]).toEqual(['Zamknij', 'pl'])
+      store.setState(german())
+      settle()
+      expect([text(range()), own(range())]).toEqual(['Range', null])
+      expect(el.querySelectorAll('[data-label][lang]').length).toBe(0)
     })
   })
 })
