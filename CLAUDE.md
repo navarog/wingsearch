@@ -2511,8 +2511,8 @@ A bonus card keeps its dialog.
     Held, it was empty paper under the credit, and it made the plate with its credit too tall for what was left of a sheet on most pages.
     Of the fourteen pages that had the bird side and a plate on 6 December 2026,
     printed on Letter sheets without margins,
-    six had the plate across the end of a sheet and four more the credit on the next sheet or over two sheets.
-    With the two rules four plates stand where they stood, ten begin the next sheet, and one page takes a sheet more.
+    six had the plate across the end of a sheet and five more the credit on the next sheet or over two sheets.
+    With the two rules three plates stand where they stood, eleven begin the next sheet, and one page takes a sheet more.
     The same test holds it for each of those pages:
     the plate's picture once in every print,
     its frame (worked out from where the picture lies, by `plate-frame.ts`) inside its sheet,
