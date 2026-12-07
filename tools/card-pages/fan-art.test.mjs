@@ -27,9 +27,42 @@ const data = join(root, 'src', 'assets', 'data')
 const cards = loadCards(data)
 const art = loadFanArt(data)
 const named = name => cards.find(card => card['Common name'] === name)
-const escaped = text => text.replace(/&/g, '&amp;')
+// A text as a page writes it: the four characters the generator writes in another way, in a text
+// and in an address alike. A player's name is kept as it was typed, so it can hold any of them.
+const escaped = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+// How the piece of a picture from a player begins in a page: the picture, whose text names the bird
+// and the sender, and right under it the sender's name, as a link where the record has one. The
+// name is the record's letter for letter. It is looked for under the picture and not anywhere in
+// the piece, because the picture's own text holds the name too.
+const sentBy = (card, record) => {
+  const sender = record.link
+    ? `<a href="${escaped(record.link)}" target="_blank" rel="noopener noreferrer nofollow ugc">${escaped(record.name)}</a>`
+    : escaped(record.name)
+  return `<img src="assets/cards/birds-community/${card.id}.webp" alt="${escaped(`${card['Common name']}, fan art by ${record.name}`)}" `
+    + `width="220" height="330">By ${sender} · `
+}
 
-// A record as scripts/bird-art writes one, made up: the players' pack of the repository is empty.
+// ---- the birds the tests are tried on ----
+
+// A test that says what the part holds for a kind of bird is tried on every bird of that kind, and
+// finds them by what the repository has of them, in the files the site reads (`art`: the index of
+// Robbie's drawings and the players' records; and the card data), not by a name. A bird that has no
+// picture today has one the day a player's picture of it is taken in, and a test that named it as
+// its bird without a picture would fail in that very commit. This way a player's picture of any
+// bird can be taken in by one green commit.
+// Where the repository has no bird of a kind, the test of that kind is not run, and its line says
+// which kind it found none of. Today that is a bird with a picture from a player.
+const birds = cards.filter(card => card.CardType !== 'Bonus')
+const drawn = card => !!art.robbie[card.id]
+const sent = card => !!art.pictures[card.id]
+const bare = card => !drawn(card) && !sent(card)
+const inPack = card => !!card['Fan Art Pack?']
+const notTried = (t, kind) => t.skip(`not tried: the repository has no ${kind}`)
+
+// What a player's credit says is tried on records the tests make up (`withPicture`), so that it does
+// not wait for a player. The players' file such a test hands the generator holds that record and no
+// other: what the repository has from players does not reach it, and it names its bird.
+// A record as scripts/bird-art writes one, with a made-up name.
 const record = (card, more = {}) => ({
   bird: card['Common name'], scientific: card['Scientific name'], name: 'Jane Example', link: 'https://example.org/jane',
   licence: 'CC-BY-4.0', date: '2026-12-01', issue: 12, changes: 'resized, WebP', sha256: '0'.repeat(64), ...more,
@@ -103,38 +136,94 @@ function partFaults(html, has = () => true) {
 
 // ---- the generator ----
 
-test('a bird with nothing has the heading, the sentence that says so and the way to send a picture', () => {
-  const wigeon = named('Chiloé Wigeon')
-  assert.match(part(wigeon), new RegExp('^<h2>Fan art</h2>\n<p>No fan art for this bird yet\\.</p>\n' + SUBMIT))
-  assert.ok(part(wigeon).includes(`<a href="${escaped(submitArtUrl('Chiloé Wigeon', wigeon.id))}"`))
-  // A hummingbird card has the part too.
-  assert.match(part(named('Amethyst Woodstar')), new RegExp('^<h2>Fan art</h2>\n<p>No fan art for this bird yet\\.</p>\n' + SUBMIT))
+const NOTHING_YET = new RegExp('^<h2>Fan art</h2>\n<p>No fan art for this bird yet\\.</p>\n' + SUBMIT)
+const WITH_PICTURES = new RegExp('^<h2>Fan art</h2>\n<ul class="card-summary-art">.*</ul>\n' + SUBMIT)
+// A part's row of pictures, piece by piece.
+const pieces = html => html.split('\n')[1].slice('<ul class="card-summary-art">'.length, -'</ul>'.length).split(/(?=<li>)/)
+
+test('a bird with nothing has the heading, the sentence that says so and the way to send a picture', t => {
+  const nothing = birds.filter(card => card.CardType === 'Bird' && !inPack(card) && bare(card))
+  if (!nothing.length) return notTried(t, 'bird without a picture and without a card in the Fan Art Pack')
+  for (const card of nothing) {
+    assert.match(part(card), NOTHING_YET, card['Common name'])
+    assert.ok(part(card).includes(`<a href="${escaped(submitArtUrl(card['Common name'], card.id))}"`), card['Common name'])
+  }
+  t.diagnostic(`tried on ${nothing.length} birds, the first of them ${nothing[0]['Common name']}`)
 })
 
-test('a bird Robbie has drawn has his drawing with the site\'s credit for him under it, and no sentence that there is nothing', () => {
-  const redstart = named('American Redstart')
-  assert.equal(part(redstart).split('\n')[1], '<ul class="card-summary-art"><li>'
-    + picture('assets/cards/birds-robbie/10.webp', 'American Redstart, fan art by Robbie', ROBBIE_SIZE) + 'Drawn by Robbie with the help from '
-    + '<a href="https://github.com/nightpool" target="_blank" rel="noopener noreferrer">nightpool</a></li></ul>')
-  assert.match(part(redstart), new RegExp('^<h2>Fan art</h2>\n<ul class="card-summary-art">.*</ul>\n' + SUBMIT))
+// A hummingbird card has the part too.
+test('a hummingbird card with nothing has the same', t => {
+  const nothing = birds.filter(card => card.CardType === 'Hummingbird' && bare(card))
+  if (!nothing.length) return notTried(t, 'hummingbird card without a picture')
+  for (const card of nothing) {
+    assert.match(part(card), NOTHING_YET, card['Common name'])
+    assert.ok(part(card).includes(`<a href="${escaped(submitArtUrl(card['Common name'], card.id))}"`), card['Common name'])
+  }
+  t.diagnostic(`tried on ${nothing.length} hummingbird cards, the first of them ${nothing[0]['Common name']}`)
+})
+
+test('a bird Robbie has drawn has his drawing first, with the site\'s credit for him under it, and no sentence that there is nothing', t => {
   assert.deepEqual(Object.keys(art.robbie).map(Number).sort((a, b) => a - b), [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 102])
-  // The drawing is a file of the repository, at the size the page gives it.
-  assert.ok(existsSync(join(root, 'src', 'assets', 'cards', 'birds-robbie', '10.webp')))
+  const his = birds.filter(drawn)
+  assert.equal(his.length, 11)
+  for (const card of his) {
+    const name = card['Common name']
+    const drawing = '<li>' + picture(`assets/cards/birds-robbie/${card.id}.webp`, `${name}, fan art by Robbie`, ROBBIE_SIZE)
+      + 'Drawn by Robbie with the help from <a href="https://github.com/nightpool" target="_blank" rel="noopener noreferrer">nightpool</a></li>'
+    assert.equal(pieces(part(card))[0], drawing, name)
+    // His drawing is the part's one picture where the repository has none of the bird from a player.
+    assert.equal(pieces(part(card)).length, sent(card) ? 2 : 1, name)
+    assert.match(part(card), WITH_PICTURES, name)
+    // The drawing is a file of the repository, at the size the page gives it.
+    assert.ok(existsSync(join(root, 'src', 'assets', 'cards', 'birds-robbie', `${card.id}.webp`)), name)
+  }
+  t.diagnostic(`tried on ${his.length} birds, ${his.filter(card => !sent(card)).length} of them with his drawing alone`)
+})
+
+// What a player's credit says is tried further down on records the tests make up. This is for the
+// pictures the repository has: each stands in its bird's part, after Robbie's drawing where he has
+// drawn the bird, over the name of its record, and its file is there.
+test('a bird with a picture from a player in the repository has it in its part, over the name of its record, after Robbie\'s drawing', t => {
+  const from = birds.filter(sent)
+  if (!from.length) return notTried(t, 'picture from a player')
+  const has = src => existsSync(join(root, 'src', src))
+  for (const card of from) {
+    const name = card['Common name']
+    const html = part(card)
+    assert.deepEqual(pieces(html).map(piece => piece.match(/^<li><img src="([^"]+)"/)?.[1]),
+      [...(drawn(card) ? [`assets/cards/birds-robbie/${card.id}.webp`] : []), `assets/cards/birds-community/${card.id}.webp`], name)
+    const credit = pieces(html).at(-1)
+    assert.ok(credit.startsWith(`<li>${sentBy(card, art.pictures[card.id])}`), `${name}: the picture, and under it the name of its record`)
+    assert.match(credit, / · adapted to fit the card<\/li>$/, name)
+    assert.match(html, WITH_PICTURES, name)
+    assert.deepEqual(partFaults(html, has), [], name)
+  }
+  t.diagnostic(`tried on ${from.length} birds, ${from.filter(drawn).length} of them drawn by Robbie too, the first of them ${from[0]['Common name']}`)
 })
 
 // The part used to have, for a bird with a card in the publisher's Fan Art Pack, a heading and the
 // pack card's credit with no picture: the site has no picture of the pack's cards. On 245 birds
 // that was all the part held, with no sentence that there is nothing (reported by the site's
-// owner, 6 Dec 2026).
-test('a bird of the Fan Art Pack has nothing of the pack in the part: without a picture it has no fan art yet', () => {
-  for (const name of ['White-Crested Laughingthrush', 'Abbott\'s Booby']) {
-    const card = named(name)
-    assert.ok(card['Fan Art Pack?'] && card['Fan Art flavor text'], name)
-    assert.match(part(card), new RegExp('^<h2>Fan art</h2>\n<p>No fan art for this bird yet\\.</p>\n' + SUBMIT), name)
+// owner, 6 Dec 2026, of the White-Crested Laughingthrush).
+test('a bird of the Fan Art Pack has nothing of the pack in the part, or anywhere on its page', () => {
+  const ofThePack = birds.filter(inPack)
+  assert.equal(ofThePack.length, 255)
+  for (const card of ofThePack) {
+    const name = card['Common name']
+    assert.ok(card['Fan Art flavor text'], name)
     assert.ok(!renderSummary(describeCard(card, art)).includes(escaped(card['Fan Art flavor text'])), `${name}: the pack card's credit`)
     assert.doesNotMatch(renderSummary(describeCard(card, art)), /Fan Art Pack|<h3/, name)
   }
   assert.equal(named('White-Crested Laughingthrush')['Fan Art flavor text'], 'Illustrated by McKay Anderson (@geeksprout.gaming)')
+})
+
+test('a bird of the Fan Art Pack without a picture has no fan art yet, whichever way the beak of the pack\'s card faces', t => {
+  const without = birds.filter(card => inPack(card) && bare(card))
+  if (!without.length) return notTried(t, 'bird of the Fan Art Pack without a picture')
+  for (const card of without) assert.match(part(card), NOTHING_YET, card['Common name'])
+  const otherBeak = without.filter(card => describePackBeak(card))
+  t.diagnostic(`tried on ${without.length} birds, ${otherBeak.length} of them with another beak on the pack's card`
+    + (otherBeak.length ? `, the first of those ${otherBeak[0]['Common name']}` : ''))
 })
 
 // The beak of the pack's card is a fact of a card, not of a picture. It stands with the card's
@@ -304,7 +393,7 @@ test('in the build each picture with its credit and each "nothing yet" is where 
     assert.equal(text.includes(`<img src="assets/cards/birds-robbie/${card.id}.webp"`), !!shipped.robbie[card.id], `${name}: Robbie's drawing`)
     assert.equal(/<img [^>]*>By /.test(text), !!record, `${name}: a player's credit`)
     assert.equal(text.includes(`<img src="assets/cards/birds-community/${card.id}.webp"`), !!record, `${name}: a player's picture`)
-    if (record) assert.ok(text.includes(record.name.replace(/&/g, '&amp;').replace(/</g, '&lt;')), `${name}: the name of the record`)
+    if (record) assert.ok(text.includes(`<li>${sentBy(card, record)}`), `${name}: the picture, and under it the name of its record`)
     assert.equal(text.includes('No fan art for this bird yet.'), !shipped.robbie[card.id] && !record, `${name}: nothing yet`)
   }
 })
@@ -316,7 +405,6 @@ const inBuild = src => /^assets\/cards\/birds-(robbie|community)\/\d+\.webp$/.te
 
 test('on the page of every bird and hummingbird card the part is a picture with its credit or the sentence, the link, and nothing else', t => {
   assert.ok(built, `no build at ${dist}; run npm run build-pages first`)
-  const birds = cards.filter(card => card.CardType !== 'Bonus')
   const wrong = []
   const seen = { pages: 0, withPicture: 0, saysNone: 0, packBlock: 0, packBlockAlone: 0 }
   for (const card of birds) {
@@ -337,11 +425,12 @@ test('on the page of every bird and hummingbird card the part is a picture with 
   t.diagnostic(`${seen.pages} pages with the part: ${seen.withPicture} show a picture, ${seen.saysNone} say that the bird has no fan art, `
     + `${seen.packBlock} have a block of the Fan Art Pack (${seen.packBlockAlone} of them with no picture in the part)`)
   assert.equal(wrong.length, 0, `${wrong.length} of ${birds.length} pages, the first of them:\n${wrong.slice(0, 8).join('\n')}\n`)
-  // Every page is one or the other, and the run met both kinds.
+  // Every page is one or the other: a picture on as many as the repository has a picture of, and the sentence on the others.
   assert.equal(seen.pages, cards.length - cards.filter(card => card.CardType === 'Bonus').length)
   assert.equal(seen.withPicture + seen.saysNone, seen.pages)
   assert.equal(seen.withPicture, new Set([...Object.keys(art.robbie), ...Object.keys(art.pictures)]).size)
-  assert.ok(seen.withPicture > 0 && seen.saysNone > 0)
+  assert.equal(seen.saysNone, birds.filter(bare).length)
+  assert.ok(seen.withPicture > 0)
 })
 
 test('in the build the beak of the Fan Art Pack\'s card is with the card\'s facts on the birds where it counts another way, and on no other page', () => {
@@ -358,55 +447,45 @@ test('in the build the beak of the Fan Art Pack\'s card is with the card\'s fact
 })
 
 // The controls: the rule has to find each kind of fault when one is there. Each is planted in a
-// part the generator wrote right.
-test('the rule finds a fault of each kind that is planted in a part', () => {
-  const has = src => existsSync(join(root, 'src', src))
-  const nothing = part(named('White-Crested Laughingthrush')).split('\n')
-  const drawn = part(named('American Redstart')).split('\n')
+// part the generator wrote right, of a bird of the repository: of the first bird it has no picture
+// of, and of the first bird Robbie has drawn.
+const has = src => existsSync(join(root, 'src', src))
+const planted = (lines, change) => {
+  const copy = [...lines]
+  change(copy)
+  return partFaults(copy.join('\n'), has)
+}
+// A credit of the pack's card, as the part had one, and the same written as the note is written.
+const PACK_CREDIT = '<p class="card-summary-flavor">Illustrated by McKay Anderson (@geeksprout.gaming)</p>'
+const AS_NOTE = '<p class="card-summary-note">Illustrated by McKay Anderson (@geeksprout.gaming)</p>'
+const UNDER_NO_PICTURE = 'the text "Illustrated by McKay Anderson (@geeksprout.gaming)" stands under no picture'
+
+test('the rule finds a fault of each kind that is planted in the part of a bird without a picture', t => {
+  const card = birds.find(bare)
+  if (!card) return notTried(t, 'bird without a picture')
+  t.diagnostic(`planted in the part of ${card['Common name']}`)
+  const nothing = part(card).split('\n')
   assert.deepEqual(partFaults(nothing.join('\n'), has), [])
-  assert.deepEqual(partFaults(drawn.join('\n'), has), [])
-  const planted = (lines, change) => {
-    const copy = [...lines]
-    change(copy)
-    return partFaults(copy.join('\n'), has)
-  }
-  const credit = '<p class="card-summary-flavor">Illustrated by McKay Anderson (@geeksprout.gaming)</p>'
 
   // A small heading with no picture under it.
   assert.deepEqual(planted(nothing, lines => lines.splice(1, 0, '<h3>Fan Art Pack</h3>')),
     ['the heading "Fan Art Pack" stands under no picture'])
-  // What the part of this bird was: the pack's heading and credit, in the sentence's place.
-  assert.deepEqual(planted(nothing, lines => lines.splice(1, 1, '<h3>Fan Art Pack</h3>', credit)), [
+  // What the part of a bird of the pack was: the pack's heading and credit, in the sentence's place.
+  assert.deepEqual(planted(nothing, lines => lines.splice(1, 1, '<h3>Fan Art Pack</h3>', PACK_CREDIT)), [
     'the heading "Fan Art Pack" stands under no picture',
-    'the text "Illustrated by McKay Anderson (@geeksprout.gaming)" stands under no picture',
+    UNDER_NO_PICTURE,
     'the part has no picture and does not say that the bird has no fan art',
   ])
-  // The same after a picture, where the sentence is not owed.
-  assert.deepEqual(planted(drawn, lines => lines.splice(2, 0, '<h3>Fan Art Pack</h3>', credit)), [
-    'the heading "Fan Art Pack" stands under no picture',
-    'the text "Illustrated by McKay Anderson (@geeksprout.gaming)" stands under no picture',
-    'the pictures are not followed by the way to send a picture',
-  ])
-  // A credit with no picture over it, as the part was written before it had pictures.
-  assert.deepEqual(planted(drawn, lines => { lines[1] = lines[1].replace(/<img [^>]*>/, '') }),
-    ['the credit "Drawn by Robbie with the help from nightpool" stands under no picture'])
-  // A credit under a picture the site does not have.
-  assert.deepEqual(planted(drawn, lines => { lines[1] = lines[1].replace('birds-robbie/10.webp', 'birds-fanart/10.webp') }),
-    ['the credit "Drawn by Robbie with the help from nightpool" stands under assets/cards/birds-fanart/10.webp, which is no picture the site has'])
   // A note with no picture under it.
   assert.deepEqual(planted(nothing, lines => lines.splice(2, 0, '<p>Beak direction: Fan Art card right, regular card left.</p>')), [
     'the text "Beak direction: Fan Art card right, regular card left." stands under no picture',
     'the sentence that the bird has no fan art is not followed by the way to send a picture',
   ])
   // A credit written as the note is written, which stands without a picture: after the heading,
-  // under a picture's row, in the note's place and as a second note at the end.
-  const asNote = '<p class="card-summary-note">Illustrated by McKay Anderson (@geeksprout.gaming)</p>'
-  const underNoPicture = 'the text "Illustrated by McKay Anderson (@geeksprout.gaming)" stands under no picture'
-  assert.deepEqual(planted(nothing, lines => lines.splice(1, 0, asNote)), [underNoPicture])
-  assert.deepEqual(planted(drawn, lines => lines.splice(2, 0, asNote)), [underNoPicture, 'the pictures are not followed by the way to send a picture'])
-  assert.deepEqual(planted(nothing, lines => lines.splice(3, 1, asNote)), [underNoPicture, 'the way to send a picture is not followed by the note about it'])
-  assert.deepEqual(planted(nothing, lines => lines.push(asNote)), [underNoPicture])
-  assert.deepEqual(planted(drawn, lines => lines.push(asNote)), [underNoPicture])
+  // in the note's place and as a second note at the end.
+  assert.deepEqual(planted(nothing, lines => lines.splice(1, 0, AS_NOTE)), [UNDER_NO_PICTURE])
+  assert.deepEqual(planted(nothing, lines => lines.splice(3, 1, AS_NOTE)), [UNDER_NO_PICTURE, 'the way to send a picture is not followed by the note about it'])
+  assert.deepEqual(planted(nothing, lines => lines.push(AS_NOTE)), [UNDER_NO_PICTURE])
   // The note twice, and a credit in the heading or in the link's line.
   assert.deepEqual(planted(nothing, lines => lines.push(lines[3])), ['the note about sending a picture stands more than once'])
   assert.deepEqual(planted(nothing, lines => { lines[0] = '<h2>Fan art <small>Illustrated by McKay Anderson</small></h2>' }),
@@ -423,8 +502,33 @@ test('the rule finds a fault of each kind that is planted in a part', () => {
     'the sentence that the bird has no fan art is not followed by the way to send a picture',
     'the way to send a picture is not followed by the note about it',
   ])
+})
+
+test('the rule finds a fault of each kind that is planted in the part of a bird with a picture', t => {
+  // Robbie's drawing is the first picture of its part, whether or not a player's picture comes after it.
+  const card = birds.find(drawn)
+  t.diagnostic(`planted in the part of ${card['Common name']}`)
+  const withDrawing = part(card).split('\n')
+  assert.deepEqual(partFaults(withDrawing.join('\n'), has), [])
+
+  // The pack's heading and credit after a picture, where the sentence is not owed.
+  assert.deepEqual(planted(withDrawing, lines => lines.splice(2, 0, '<h3>Fan Art Pack</h3>', PACK_CREDIT)), [
+    'the heading "Fan Art Pack" stands under no picture',
+    UNDER_NO_PICTURE,
+    'the pictures are not followed by the way to send a picture',
+  ])
+  // A credit with no picture over it, as the part was written before it had pictures.
+  assert.deepEqual(planted(withDrawing, lines => { lines[1] = lines[1].replace(/<img [^>]*>/, '') }),
+    ['the credit "Drawn by Robbie with the help from nightpool" stands under no picture'])
+  // A credit under a picture the site does not have.
+  assert.ok(withDrawing[1].includes(`birds-robbie/${card.id}.webp`))
+  assert.deepEqual(planted(withDrawing, lines => { lines[1] = lines[1].replace(`birds-robbie/${card.id}.webp`, `birds-fanart/${card.id}.webp`) }),
+    [`the credit "Drawn by Robbie with the help from nightpool" stands under assets/cards/birds-fanart/${card.id}.webp, which is no picture the site has`])
+  // A credit written as the note is written: under the row of pictures and as a second note at the end.
+  assert.deepEqual(planted(withDrawing, lines => lines.splice(2, 0, AS_NOTE)), [UNDER_NO_PICTURE, 'the pictures are not followed by the way to send a picture'])
+  assert.deepEqual(planted(withDrawing, lines => lines.push(AS_NOTE)), [UNDER_NO_PICTURE])
   // The sentence beside a picture.
-  assert.deepEqual(planted(drawn, lines => lines.splice(2, 0, '<p>No fan art for this bird yet.</p>')), [
+  assert.deepEqual(planted(withDrawing, lines => lines.splice(2, 0, '<p>No fan art for this bird yet.</p>')), [
     'the part says that the bird has no fan art, and has a picture',
     'the pictures are not followed by the way to send a picture',
   ])
