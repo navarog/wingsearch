@@ -349,13 +349,17 @@ a ruling's link must draw the next card anew,
 and for a visitor who has not chosen the historical plates the page of a bird that has a plate must show none and ask for none.
 
 [fan-art-section.spec.ts](fan-art-section.spec.ts) is about the "Fan art" part of that page.
-The players' pictures in it are made up:
-the pack has none,
-so the test answers the request for the players' file with records of its own and the requests for their pictures with a flat colour it makes when it runs.
-Four birds are opened,
+Where a test is about what a player's credit says,
+the player's picture is made up:
+the test answers the request for the players' file with records of its own and the requests for their pictures with a flat colour it makes when it runs.
+A test that goes by the players' file of the build names no bird:
+it takes the first bird of its kind by what the build has of it,
+and where the build has no bird of the kind it is not run and its line says which kind (today a bird with a picture from a player).
+A bird of each kind is opened,
 one with Robbie's drawing,
 one with a card in the Fan Art Pack and no picture,
-one with a made-up picture from a player and one with nothing,
+one with a made-up picture from a player,
+one with a picture from a player that the build has and one with nothing,
 each with the silhouettes,
 with Robbie's birds and with the historical plates chosen as "Bird display":
 the part must hold the same pictures,
