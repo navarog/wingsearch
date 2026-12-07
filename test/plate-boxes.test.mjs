@@ -137,7 +137,7 @@ test('the script\'s check passes on the files as they are, and writes nothing', 
 
 // A pack of three of the plates in a folder of its own, with the two files the script writes for
 // it: the script is tried on these, so that a run reads three pictures and not all of them.
-const SOME = ['2', '140', '2023']
+const SOME = ['2', '229', '2023']
 function small() {
   const folder = mkdtempSync(join(tmpdir(), 'plate-boxes-'))
   for (const id of SOME) copyFileSync(join(root, PACK, `${id}.webp`), join(folder, `${id}.webp`))
@@ -157,7 +157,7 @@ test('the script measures a folder of pictures and writes the two files for it, 
     assert.deepEqual(JSON.parse(readFileSync(written, 'utf8')).boxes, Object.fromEntries(SOME.map(id => [id, boxes[id]])))
     assert.equal(JSON.parse(readFileSync(frames, 'utf8')).heights, SOME.map(id => heights[plates.indexOf(id)]).join(''))
     assert.deepEqual([read(BOXES), read(FRAMES)], before, 'the files of the site were written to')
-    assert.deepEqual(readdirSync(folder).sort(), ['140.webp', '2.webp', '2023.webp', 'README.md', 'boxes.json', 'frames.json'])
+    assert.deepEqual(readdirSync(folder).sort(), ['2.webp', '2023.webp', '229.webp', 'README.md', 'boxes.json', 'frames.json'])
     assert.equal(run('--check', ...paths).status, 0)
   } finally {
     rmSync(folder, { recursive: true })
@@ -174,12 +174,12 @@ test('the script\'s check fails on one changed number, and names the card', () =
     for (const place of [0, 1, 2, 3]) {
       for (const by of [1, -1]) {
         const file = JSON.parse(boxesAsWritten)
-        file.boxes['140'][place] += by
+        file.boxes['229'][place] += by
         writeFileSync(written, boxesText(file.boxes))
         const check = run('--check', ...paths)
-        assert.equal(check.status, 1, `number ${place} of card 140 changed by ${by} and the check passed`)
+        assert.equal(check.status, 1, `number ${place} of card 229 changed by ${by} and the check passed`)
         assert.match(check.stderr,
-          new RegExp(`^140: the box is ${quoted(file.boxes['140'])} in the file, and the picture's is ${quoted(boxes['140'])}$`, 'm'))
+          new RegExp(`^229: the box is ${quoted(file.boxes['229'])} in the file, and the picture's is ${quoted(boxes['229'])}$`, 'm'))
         assert.match(check.stderr, /^2 problem\(s\)\. Run node scripts\/plates\/plate-boxes\.mjs, which measures the pictures and writes both files\.$/m)
       }
     }
@@ -204,7 +204,7 @@ test('the script\'s check fails on one changed number, and names the card', () =
     rmSync(written)
     const none = run('--check', ...paths)
     assert.equal(none.status, 1)
-    assert.match(none.stderr, /^140: a picture and no box$/m)
+    assert.match(none.stderr, /^229: a picture and no box$/m)
   } finally {
     rmSync(folder, { recursive: true })
   }
