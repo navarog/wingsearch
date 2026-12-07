@@ -1,5 +1,6 @@
 import { Locator } from '@playwright/test'
 import { test, expect, tiles, birdTile, searchBox, openFilters } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // The languages, in a browser. The page says which language it is shown in (`<html lang>` and
 // `<html dir>`), and what is English inside another language says so of itself. A link and a cookie
@@ -27,7 +28,7 @@ test('the page says which language it is shown in, and marks what is English ins
   await expect(html).toHaveAttribute('lang', 'de')
   await expect(html).toHaveAttribute('dir', 'ltr')
   // What the German file has is German and unmarked: the cookie question and the cards' names.
-  await expect(page.locator('app-consent')).not.toContainText('May we count your visit?')
+  await expect(page.locator('app-consent')).not.toContainText(QUESTION)
   await expect(page.locator('app-consent [lang]')).toHaveCount(0)
   await expect(tiles(page).first().locator('app-bird-card .title')).not.toBeEmpty()
   await expect(tiles(page).first().locator('app-bird-card .title [lang]')).toHaveCount(0)
