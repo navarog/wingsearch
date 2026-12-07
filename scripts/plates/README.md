@@ -24,7 +24,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 488 plates: 452 birds and 36 hummingbirds; 409 are files of Wikimedia Commons and 79 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 22 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 5 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 263 credits name who the scan comes from.
+The pack holds 489 plates: 453 birds and 36 hummingbirds; 410 are files of Wikimedia Commons and 79 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 22 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 5 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 263 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -46,8 +46,8 @@ pages and renditions were fetched in the same way on 4 December 2026, one rendit
 each once, and their pictures were cut here on 5 December from those very files. One record, the
 American Bittern's (card 4), was of the first import and is now of another file, a wider scan of
 the same plate, fetched on 5 December ("The American Bittern's wider scan", below).
-One more file found by the bird's name came in on 7 December 2026, through an edit after the cut
-("One more file", in that section).
+Two more files found by the bird's name came in on 7 December 2026, each through an edit after the
+cut ("Two more files", in that section).
 
 **Leaves of books at the Internet Archive.** For each book the table has its record at the Archive
 (`https://archive.org/metadata/<item>`), for each plate the picture of its leaf from the Archive's
@@ -232,7 +232,7 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 419 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
+| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 420 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 18 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 27 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 18 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
@@ -740,6 +740,7 @@ masks:
 | Common Goldeneye (82) | the plate was held back: the cut took the drake's white breast, flank and belly and the female's white collar and belly for paper and kept the painted ground with its stone as a block. The birds' own mask stands, so those parts show as the scan has them; the scene is taken away, a soft patch of ground kept under the feet and the lying female | background removed, edges softened |
 | Tundra Swan (567) | the plate was held back: the cut took the white swan for paper (head, bill, neck and nearly the whole body) and kept the bank it stands on. The bird's own mask stands, so the swan shows as the scan has it; the bank with its stone and grass, the wash and the signature are taken away | background removed |
 | White-Headed Duck (443) | the plain cut kept the plate's whole painted scene (a tree, reeds, water, a far rock) and the painter's monogram as a block round the duck: the scene is taken away, the duck and the rock it stands on stay, and the rock fades where the painted water cut it | background removed, edges softened |
+| Yellow-Eyed Penguin (546) | the plain cut kept the painted scene as a block (cliffs with a colony, more penguins, the sea, the rock) and lost the front penguin's white throat, breast and belly with the paper: the front bird's own mask stands, so those parts show as the scan has them; the scene with the penguins behind is taken away, a soft patch of the rock kept under the feet | background removed, edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
@@ -1011,14 +1012,14 @@ not rely on it: a card that shows a plate always shows the printed direction bes
 
 ## The plates found by the bird's name
 
-Twenty records are of files of Wikimedia Commons that the survey did not pick. Nineteen came
+Twenty-one records are of files of Wikimedia Commons that the survey did not pick. Nineteen came
 first: 16 plates of
 the pack and three that are held back from the start (the Many-Colored Fruit-Dove's, card 312,
 whose page states CC BY 2.0 beside its public-domain mark, the Common Crane's, card 500, whose
 file carries a copyright notice, and Pesquet's Parrot's, card 322, whose file was uploaded a
 second time: "The file histories were read", below). They are for birds that had no plate.
-The other one came on 7 December 2026, through an edit after the cut ("One more file", below);
-until there, this section is about the nineteen.
+The other two came on 7 December 2026, each through an edit after the cut ("Two more files",
+below); until there, this section is about the nineteen.
 
 **How they were found.** By the bird's name, on 4 and 5 December 2026: the page of the category that
 Wikimedia Commons keeps under the card's scientific name (`Category:<Genus species>`) and under
@@ -1074,21 +1075,25 @@ white or pale parts, or a pale perch.
 the survey, and nobody made those readings for these plates. `grade` is the note made when the
 plate was found, in the survey's two words.
 
-**One more file.** One record of this kind came after the nineteen: the White-Headed Duck's (card
-443). It was found in the same search by the bird's name, and its file page and its rendition were
-fetched on 4 December 2026, each once; the table has them. The record quotes its own file page for
-the card's scientific name, and the file has one version. The plain cut, made on 7 December 2026 by
-`cut-plate.py` with the cutter's own numbers, was not fit to show: the bird stands in a painted
-scene, which the plain cut keeps as a block. The plate is in the pack through an edit after the cut
-("The edit", above): its record pins the plain cut as `picture` and the edited picture as
-`edit.picture`, and its row in the table there says what was done. The edited picture was looked at
-beside its scan by a verifier who had not made its mask. The search for paper kept as picture that
-is described above was not run on this picture: what shows of it is what the bird's mask and the
-perch's or the ground's keep. What the verifier saw and let pass as small: on the White-Headed
-Duck's picture a wedge of the plate's ground is kept between the two legs under the belly (some 2
-by 7 pixels of the card, inside the bird's mask) and a wedge of paper of 2 by 3 pixels between the
-tail's two feather tips, which show on a dark ground only, and the rock's right lower tip ends at
-about 60% of its strength and not in nothing.
+**Two more files.** Two records of this kind came after the nineteen: the White-Headed Duck's (card
+443) and the Yellow-Eyed Penguin's (546). They were found in the same search by the bird's name,
+and their file pages and renditions were fetched on 4 December 2026, each once; the table has them.
+Each record quotes its own file page for the card's scientific name, and each file has one version.
+The plain cuts, made on 7 December 2026 by `cut-plate.py` with the cutter's own numbers, were not
+fit to show: the White-Headed Duck (443) and the Yellow-Eyed Penguin (546) stand in a painted
+scene, which the plain cut keeps as a block. Each plate is in the pack through an edit after the
+cut ("The edit", above): its record pins the plain cut as `picture` and the edited picture as
+`edit.picture`, and its row in the table there says what was done. Each edited picture was looked
+at beside its scan by a verifier who had not made its mask. The search for paper kept as picture
+that is described above was not run on these pictures: what shows of them is what the bird's mask
+and the perch's or the ground's keep. What a verifier saw and let pass as small: on the
+White-Headed Duck's picture a wedge of the plate's ground is kept between the two legs under the
+belly (some 2 by 7 pixels of the card, inside the bird's mask) and a wedge of paper of 2 by 3
+pixels between the tail's two feather tips, which show on a dark ground only, and the rock's right
+lower tip ends at about 60% of its strength and not in nothing; on the Yellow-Eyed Penguin's
+picture three or four half-clear pixels at the breast's edge carry a faint olive or pink tint,
+where the head and the neck stripe of the penguin behind touch it, and hair-thin strokes under the
+tail's tip are left out.
 
 ## The American Bittern's wider scan
 
