@@ -68,7 +68,8 @@ async function guessAs(page: Page, name: string) {
  * The words of the puzzle's page that nothing says are English: every run of text with a letter
  * in it that stands in no element marked `lang`, so that it is read as the page's language. The
  * line told to a screen reader is left out: it is one sentence with a bird's name in it, and is
- * looked at by itself.
+ * looked at by itself. So is the card in the reveal, which is the list's own card and says of its
+ * texts what a card of the list says.
  */
 const unmarked = (page: Page) => page.evaluate(() => {
   const found = new Set<string>()
@@ -76,7 +77,7 @@ const unmarked = (page: Page) => page.evaluate(() => {
   while (walker.nextNode()) {
     const text = walker.currentNode.textContent.trim().replace(/\s+/g, ' ')
     const element = walker.currentNode.parentElement
-    if (/\p{L}/u.test(text) && !element.closest('app-daily-page [lang], .said')) found.add(text)
+    if (/\p{L}/u.test(text) && !element.closest('app-daily-page [lang], .said, app-daily-reveal .card')) found.add(text)
   }
   return [...found].sort()
 })
@@ -149,6 +150,16 @@ test(marked, async ({ page, context, baseURL }) => {
   await expect(page.locator('.said')).toHaveAttribute('lang', 'en')
   expect(await unmarked(page)).toEqual(['Birdle', inGerman(NAMED)].sort())
 
+  // A guessed bird's card, opened over the puzzle: the way back in its bar is the puzzle's sentence,
+  // handed to the card's page, and says that it is English like the page's own words.
+  await rows(page).first().locator('button.open').click()
+  const back = page.locator('.card-page-panel app-card-page-bar .back')
+  await expect(back).toHaveText('‹ Back to Birdle')
+  await expect(back.locator('span:not([aria-hidden])')).toHaveAttribute('lang', 'en')
+  await expect(back.locator('span:not([aria-hidden])')).toHaveAttribute('dir', 'ltr')
+  await back.click()
+  await expect(page.locator('.card-page-panel')).toHaveCount(0)
+
   // The results.
   await page.locator('.open-stats').click()
   const results = page.locator('app-daily-stats dialog')
@@ -166,9 +177,12 @@ test(marked, async ({ page, context, baseURL }) => {
   await expect(reveal(page).locator('.name')).toHaveText(inGerman(ANSWER))
   await expect(reveal(page).locator('.name')).not.toHaveAttribute('lang')
   await expect(reveal(page).locator('.flavour')).not.toHaveAttribute('lang')
-  for (const part of ['.result', '.kicker', '.share', '.card', '.results', '.says', '.next'])
+  for (const part of ['.result', '.kicker', '.share', '.results', '.says', '.next'])
     await expect(reveal(page).locator(part), part).toHaveAttribute('lang', 'en')
-  await expect(reveal(page).locator('.plate img')).toHaveAttribute('alt', `Picture of ${inGerman(ANSWER)}`)
+  // The bird's card is one button with the card in it: its name is English words round a German
+  // name, on an element with content of its own, so it carries no mark (the card inside has its own).
+  await expect(reveal(page).locator('.card')).toHaveAttribute('aria-label', `Open the card of ${inGerman(ANSWER)}`)
+  await expect(reveal(page).locator('.card')).not.toHaveAttribute('lang')
   // "X/8" is the score of a game that was not won: a mark and a figure, as in the text to share.
   expect(await unmarked(page)).toEqual(
     ['Birdle', inGerman(NAMED), inGerman(ANSWER), ANSWER['Scientific name'], inGerman(ANSWER, 'Flavor text'), 'X/8'].sort())
@@ -192,7 +206,8 @@ test('a sentence of the puzzle the language has is shown in it and is not called
   page, context, baseURL,
 }) => {
   await germanWith(context, {
-    [TITLE_WORDS]: 'ein tägliches Wingspan-Rätsel', [WORDS.guessButton]: 'Raten', [WORDS.guessNumber]: 'Versuch {n}', [WORDS.shareHint]: '1 Tipp',
+    [TITLE_WORDS]: 'ein tägliches Wingspan-Rätsel', [WORDS.guessButton]: 'Raten', [WORDS.guessNumber]: 'Versuch {n}',
+    [WORDS.shareHint]: '1 Tipp', [WORDS.backTo]: 'Zurück zu {name}',
   })
   await inGermanFor(page, baseURL)
   await refuseToCopy(page)
@@ -207,6 +222,14 @@ test('a sentence of the puzzle the language has is shown in it and is not called
   for (const bird of [UNNAMED, NAMED, THIRD]) await guessAs(page, inGerman(bird) || bird['Common name'])
   await expect(rows(page).first().locator('.label')).toHaveText('Versuch 3')
   await expect(rows(page).first().locator('.label')).not.toHaveAttribute('lang')
+
+  // The way back from a guessed bird's card is the puzzle's sentence with the puzzle's name in it.
+  await rows(page).first().locator('button.open').click()
+  const back = page.locator('.card-page-panel app-card-page-bar .back')
+  await expect(back).toHaveText('‹ Zurück zu Birdle')
+  await expect(back.locator('span:not([aria-hidden])')).not.toHaveAttribute('lang')
+  await back.click()
+  await expect(page.locator('.card-page-panel')).toHaveCount(0)
 
   await page.locator('button.hint').click()
   await expect(page.locator('.hints li')).toHaveCount(1)
