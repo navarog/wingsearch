@@ -274,6 +274,7 @@ a line that no cell has,
 a changed writer,
 the workbook's lines in another order or with other line ends,
 a language file changed by hand) and fails on a fault that is not found.
+A line that stands twice in a memory is refused by the memory's reader, which names its place, before the importer has anything to say of it.
 It holds the importer to giving a memory that was made elsewhere the file of its language in its first line, and to refusing a memory of another language.
 It holds `.gitattributes` to pinning the line ends of the memories.
 With a language that is made up and stands in no file of the repository it holds what the builder does with a line by who wrote it:
