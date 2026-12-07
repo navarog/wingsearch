@@ -25,7 +25,9 @@ order. A line that says other numbers than the English card is not one this scri
 
 The workbooks are binary and several branches edit them, so this is a script that can be run
 again and not a change made by hand: on a newer master, take master's workbooks, run this, and
-make the language files again. To align another line, add it to the record and run the script.
+make the language files again. To align another line, add it to the record and run the script. A
+line that was aligned before there was a record is on it too: the script finds it in the workbook
+and has nothing to change.
 
 It needs Python 3 and nothing else. Only the cells of the record are written, in the sheet's XML:
 saving a workbook through a spreadsheet library writes every part of it anew. Every other part of
@@ -210,6 +212,11 @@ def main():
     except Stop as stop:
         print(f'{os.path.relpath(args.record)}: {stop}', file=sys.stderr)
         return 2
+
+    if not lines:
+        # Every line of the record has been read on a printed card since, or none was ever aligned.
+        print(f'{os.path.relpath(args.record)}: the record lists no line, so there is nothing to write')
+        return 0
 
     # Every workbook is read and held to the record before one is written: a line in neither state
     # stops the script with all of them as they were.
