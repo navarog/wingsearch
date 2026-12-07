@@ -213,6 +213,9 @@ describe('RulingTexts', () => {
     expect(translations.filter(one => !one.fits).length).toBeGreaterThan(2)
     for (const one of translations)
       expect(fits(english, one.text)).withContext(one.what).toBe(one.fits)
+    // A tag is one `<` and the next `>`: a less-than sign before a tag is no part of the tag.
+    expect(fits('Zzz 3 < 5 <i>so</i>', 'Zzz 3 < 5 <i>so</i>')).toBe(false)
+    expect(fits('Zzz 3 &lt; 5 <i>so</i>', 'Zzz 3 &lt; 5 <i>so</i>')).toBe(true)
     // And through the file, as the page is given it: what does not fit is shown in English.
     start(site('zz', true))
     translations.forEach((one, at) => {

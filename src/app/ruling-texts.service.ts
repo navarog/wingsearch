@@ -24,7 +24,8 @@ export interface RulingsFile {
 type Part = keyof RulingsFile
 type Texts = { [part in Part]: ReadonlyMap<string, TranslatedRuling> }
 
-const TAG = /<[^>]*>/g
+// A tag: a `<`, the next `>`, and no other `<` between the two.
+const TAG = /<[^<>]*>/g
 const SYMBOL = /\[[^\]\s]+\]/g
 
 /**

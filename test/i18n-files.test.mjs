@@ -780,7 +780,10 @@ test('every English ruling and heading fits the rule as its own translation', ()
     .flatMap(card => card.rulings ?? [])].flatMap(ruling => [ruling.text, ruling.name]).filter(Boolean))
   assert.ok(texts.size > 400)
   assert.deepEqual([...texts].filter(text => unfit(text, text)), [])
-  assert.deepEqual([...texts].filter(text => text.replace(/<[^>]*>/g, '').includes('<')), [], 'an English ruling with a `<` that opens no tag')
+  assert.deepEqual([...texts].filter(text => text.replace(/<[^<>]*>/g, '').includes('<')), [], 'an English ruling with a `<` that opens no tag')
+  // Such a text would not fit, also where a tag follows the sign: a tag is one `<` and the next `>`.
+  assert.match(unfit('Zzz 3 < 5 <i>so</i>', 'Zzz 3 < 5 <i>so</i>'), /a `<` that is no part of a tag/)
+  assert.equal(unfit('Zzz 3 &lt; 5 <i>so</i>', 'Zzz 3 &lt; 5 <i>so</i>'), '')
 })
 
 test('the builder writes a language\'s rulings file, and the language file says that there is one', async t => {

@@ -27,7 +27,8 @@ export const HAS_RULINGS = 'Translated rulings'
 /** The kinds a line of a rulings memory can have, and the part of the file each is built into. */
 const PARTS = { ruling: 'rulings', 'ruling.general': 'rulings', 'ruling.heading': 'headings' }
 
-const TAG = /<[^>]*>/g
+// A tag: a `<`, the next `>`, and no other `<` between the two.
+const TAG = /<[^<>]*>/g
 const SYMBOL = /\[[^\]\s]+\]/g
 
 /**
