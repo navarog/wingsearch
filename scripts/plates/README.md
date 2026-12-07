@@ -602,11 +602,15 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. Three plates of that kind have had their scene taken away since (the
-  American White Pelican, card 12, which was kept whole as a rectangle with its border, the
-  Anhinga, 14, and the American Bittern, 4: "The edit", below); whether they were among the 22
-  was not written down. Nobody has gone through all 391 for this. Those that were not edited are
-  the plain cut, as they were, and their credits say nothing of an edit.
+  any plate was edited. Fourteen plates of that kind have had their scene taken away since ("The
+  edit", below). The first three were the American White Pelican, card 12, which was kept whole
+  as a rectangle with its border, the Anhinga, 14, and the American Bittern, 4; whether they
+  were among the 22 was not written down. The other eleven are the Common Swift (93), the Common
+  Teal (375), the Crested Tit (507), the European Greenfinch (554), the House Sparrow (152),
+  which is one of the seven named above, the Regent Bowerbird (334), the Scarlet Macaw (675),
+  the South Island Saddleback (539), the Taiwan Blue-Magpie (471), the Twite (438) and the
+  White-Throated Dipper (248). Nobody has gone through all 391 for this. Those that were not
+  edited are the plain cut, as they were, and their credits say nothing of an edit.
 
 The five plates from books that came in last (the Bullfinch's, card 55, the Chestnut-Collared
 Longspur's, 70, the Dickcissel's, 98, the European Goldfinch's, 119, and the New Holland
@@ -745,7 +749,7 @@ masks:
 | Twite (438) | the painted wash of yellow and green behind the bird was taken away; the bird and the branch it stands on stay with the leaves and twigs that are joined to the branch (a faint spray of pink leaves at the upper left went with the wash), and the white belly, which the cut had taken for paper, shows again as the scan has it | background removed |
 | White-Throated Dipper (248) | the painted hill, grass, water and stones round the bird were taken away, with the figure 3/4 lettered into them twice; the bird and the rock it stands on stay, and its white throat and breast, which the cut had taken for paper, come back from the scan | background removed |
 
-Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
+Three plates were looked at with the first six and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
 they were; `test/plate-style.test.mjs` holds that.
 
