@@ -14,7 +14,8 @@ import { test, expect } from './fixtures'
 // the longest credit of the pack.
 //
 // The plates this spec opens are the six that were edited first, which between them have every
-// word a credit can add. Which plates of a build were edited is not typed here: the build's file
+// word a credit can add, and the first plate that was only cut again, whose credit adds "recut"
+// and no other word. Which plates of a build were edited is not typed here: the build's file
 // of credits says it (test/plate-style.test.mjs holds that file to the records), so a plate that
 // is edited later changes nothing in this spec.
 const EDITED_LINE = 'Edited for Wingsearch: {what}'
@@ -25,12 +26,14 @@ const EDITED = [
   { id: 14, name: 'Anhinga', done: ['background removed', 'edges softened'] },
   { id: 359, name: 'Asian Koel', done: ['frame removed', 'edges softened'] },
   { id: 604, name: 'Andean Condor', done: ['background removed', 'edges softened'] },
+  { id: 146, name: 'Hermit Thrush', done: ['recut'] },
 ]
 // Looked at with them and good as they are: their files are the files they were.
 const AS_THEY_WERE = [{ id: 498, name: 'Alpine Swift' }, { id: 6, name: 'American Crow' }, { id: 11, name: 'American Robin' }]
 // The first paragraph of the list of all credits.
 const LIST_ABOUT = 'The bird pictures are plates from old bird books, all in the public domain. '
-  + 'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; '
+  + 'Each was cut to the card from a scan. '
+  + 'On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; '
   + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
   + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.'
 // The sentence that follows it in the same paragraph, a string of its own: it is about the plates whose
