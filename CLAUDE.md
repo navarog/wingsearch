@@ -938,11 +938,11 @@ the rulings in English,
 marked,
 without a connection,
 where the server has no such file and where the file is no rulings file;
+a rulings file with a tag that is opened and not closed,
+whose ruling stays English with nothing of the tag on the page;
 and,
 on the build as it is,
 that a language asks for a rulings file exactly when its language file says that it has one,
-a rulings file with a tag that is opened and not closed,
-whose ruling stays English with nothing of the tag on the page;
 which today is no language.
 `e2e/daily-languages.spec.ts` plays the daily puzzle in German:
 every sentence of the board,
