@@ -65,10 +65,13 @@ const BARBET = 376
 // species on the plate, a library's citation. And a hummingbird's, which has no sentence about a beak.
 // Of the plates from books: one of the six from the book with the longest title, whose credit also
 // has a sentence after its ground and is the longest of a bird's page, and one with the longest ground.
-// The last two are a bird and a hummingbird whose scan is under a licence that asks for credit,
+// The next two are a bird and a hummingbird whose scan is under a licence that asks for credit,
 // which is one line more (plates-licence.spec.ts holds what that line says): the hummingbird's is
 // the longest of a hummingbird's page.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 401, 269, 2017]
+// The last two have a sentence after their ground that came later: the longest ground with the
+// sentence that the source states no rights, and the sentence about a name that was first given to
+// another bird.
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 401, 269, 2017, 656, 99]
 // The languages that have words of their own for the credit.
 const WORDED = ['en', 'de', 'da', 'es', 'fr', 'ja', 'nl', 'pl', 'pt', 'uk']
 // The four of them whose words take the most room on a phone.
@@ -86,10 +89,13 @@ const ARCHIVE = 'Internet Archive'
 const RIGHTS_NONE = 'The source states no rights in its record of the book.'
 const RIGHTS_NOTICE = 'The source notes a copyright of {year} in its record of the book and says nothing else about rights.'
 const ARTIST_DIED = '{artist} died in {year}.'
+// And one sentence in the same place that is about the bird's name, not about the ground.
+const NAME_OF_ANOTHER = 'The book names this bird {name}, a name that was first given to another bird.'
 type Say = (text: string) => string
 // A sentence beside a ground, in the words of a language.
 type Fact = (say: Say) => string
 const noticeOf = (year: number): Fact => say => say(RIGHTS_NOTICE).replace('{year}', String(year))
+const namedAs = (name: string): Fact => say => say(NAME_OF_ANOTHER).replace('{name}', name)
 const inEnglish = (facts: Fact[]) => facts.map(fact => fact(text => text))
 // The artists are those the plate itself prints, and the one who died last did so more than 100 years ago.
 const OWL = {
@@ -132,6 +138,44 @@ const WOODPECKER = {
   facts: [noticeOf(1855)],
   edited: 'Edited for Wingsearch: edges softened',
   scan: 'https://archive.org/details/illustrationsofb00cass/page/n23/mode/1up',
+}
+// In print in 1841, in a volume whose record at the Archive has no field that speaks of rights: the
+// plate stands on the year, which is printed on the plate itself, and the credit says that the
+// source states no rights. The first plate of the pack with that sentence.
+const BUNTING = {
+  id: 656,
+  scientific: 'Passerina leclancherii',
+  credit: 'Prêtre · Magasin de Zoologie · 1841',
+  scanBy: 'Natural History Museum Library, London',
+  ground: 'Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago',
+  detail: '',
+  facts: [(say => say(RIGHTS_NONE)) as Fact],
+  scan: 'https://archive.org/details/magasindezoologi12pari/page/n126/mode/1up',
+}
+// Published in Washington in 1859, on a plate that letters no name of anyone: the credit says
+// "artist not named" where the artist's name stands, in every language, and the plate stands on
+// the year and the place.
+const FINCH = {
+  id: 65,
+  credit: 'artist not named · Reports of Explorations and Surveys · 1858–1859',
+  scanBy: 'MBLWHOI Library',
+  ground: 'Public domain: published in the United States before 1929',
+  detail: '',
+  facts: [] as Fact[],
+  scan: 'https://archive.org/details/reportsofexplora10unit/page/n636/mode/1up',
+}
+// Audubon's octavo edition heads this bird's account Phalacrocorax dilophus, a name that was first
+// given to another bird: a reader who looks the name up finds that one, so the credit says it,
+// after the ground.
+const CORMORANT = {
+  id: 99,
+  scientific: 'Phalacrocorax auritus',
+  credit: 'John James Audubon · The Birds of America · 1843',
+  scanBy: 'Smithsonian Libraries',
+  ground: 'Public domain: published in the United States before 1929',
+  detail: '',
+  facts: [namedAs('Phalacrocorax dilophus')],
+  scan: 'https://archive.org/details/birdsofamericafr06audu/page/n561/mode/1up',
 }
 // A plate from a book whose bird stood in a painted scene. The scene was left out when the plate was
 // cut to the card, which is an edit of the plate, and the credit says so in a line of its own, under
@@ -185,8 +229,8 @@ const LIST_ABOUT = [
   'The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names '
     + 'the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet '
     + 'Archive it is the library that the record of the book there names as its contributor. The repository of this '
-    + 'site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program '
-    + 'that names itself to the server.',
+    + 'site lists every file as it was fetched by a program that names itself to the server, with its address, '
+    + 'the time of the request and its checksum.',
   'Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, '
     + 'and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, '
     + 'and nothing in it was redrawn, recoloured, flipped or retouched.',
@@ -849,19 +893,22 @@ for (const language of ['en', 'de'] as const) {
 }
 
 // The plates from books at the Internet Archive, as the build ships them: one for each way such a
-// credit says why its plate is in the public domain. Under the plate on the bird's page and in the
-// bird's row of the list, the same words, in both languages.
+// credit says why its plate is in the public domain, one whose source states no rights, one whose
+// plate names no artist and one whose book gives the bird a name that was first another bird's.
+// Under the plate on the bird's page and in the bird's row of the list, the same words, in both
+// languages.
 for (const language of ['en', 'de'] as const) {
   test(`a plate from a book at the Internet Archive: its credit says why it is public domain, on its page and in the list (${language})`,
     async ({ page, context, baseURL, request }) => {
-      test.setTimeout(90_000)
+      test.setTimeout(180_000)
       const words = await wordsOf(request, language)
       if (language !== 'en')
-        for (const text of [CROW.ground, RIGHTS_NOTICE]) expect(words(text), `the German for "${text}"`).not.toBe(text)
+        for (const text of [CROW.ground, RIGHTS_NOTICE, RIGHTS_NONE, NAME_OF_ANOTHER])
+          expect(words(text), `the German for "${text}"`).not.toBe(text)
       const seen = watch(context)
       await withPlates(context, baseURL, language)
 
-      const birds = [OWL, CROW, WOODPECKER]
+      const birds = [OWL, CROW, WOODPECKER, BUNTING, FINCH, CORMORANT]
       for (const bird of birds) {
         const dialog = await openCard(page, bird.id)
         await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
@@ -898,7 +945,7 @@ for (const language of ['en', 'de'] as const) {
       }
 
       await page.waitForLoadState('networkidle')
-      // The list behind each page is painted with plates too, so these three are among those that were loaded.
+      // The list behind each page is painted with plates too, so these are among those that were loaded.
       expect(seen.loaded).toEqual(expect.arrayContaining(birds.map(bird => bird.id)))
       expect(seen.credits.length, 'the credits file is fetched once for each page that was loaded').toBe(birds.length)
       expect(seen.sources, 'requests the page made to the sources of the scans').toEqual([])
@@ -983,7 +1030,10 @@ test('a plate whose painted scene was left out says that it was edited, on its p
 // the way to the leaf of the book. A plate whose painted scene was left out adds one more line, which
 // says so, under the artist's line; a plate that was edited after the cut adds one that says what was
 // done, after the line where the scan is from. The Acorn Woodpecker's is of the second kind and the
-// American Coot's of the first. A visitor who has not answered the cookie question has the question on the page too, so
+// American Coot's of the first. Two more plates have a sentence after their ground that no plate of
+// the pack had before them: the Double-Crested Cormorant's, that the book's name for the bird was
+// first given to another bird, and the Orange-Breasted Bunting's, that the source states no rights.
+// A visitor who has not answered the cookie question has the question on the page too, so
 // each of them is tried there: at 1280x800, at a width between 850 and 1100px where the question is
 // pulled up under the closed panel, and at 390x844. Every line of the credit under the plate, its
 // link and its button, and the lines of the bird's row in the list are hit at their middle, line by
@@ -992,6 +1042,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   for (const bird of [
     { ...WOODPECKER, kind: '', scene: [] as string[], after: [WOODPECKER.edited] },
     { ...COOT, kind: ', on a plate whose painted scene was left out', scene: [SCENE_REMOVED], after: [] as string[] },
+    { ...CORMORANT, kind: ', on a plate whose book gives the bird another bird\'s name', scene: [] as string[], after: [] as string[] },
+    { ...BUNTING, kind: ', on a plate whose source states no rights', scene: [] as string[], after: [] as string[] },
   ]) {
     test(`with the cookie question unanswered, every line of a credit from a book takes a tap at its middle, ${width}px wide${bird.kind}`,
     async ({ page, context, isMobile }) => {
@@ -1013,6 +1065,9 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await expect(credit(dialog).locator('.edited')).toHaveText(bird.after)
       await expect(credit(dialog).locator('.scene-removed')).toHaveText(bird.scene)
       await page.evaluate(() => document.fonts.ready)
+      // A page holds back what it holds until its symbols and its fonts are there, and what is held
+      // back is not what a tap lands on: every line would be missed, and none of them by the page's doing.
+      await expect(page.locator('.card-page.arriving')).toHaveCount(0)
 
       /** The parts under `root` that match, each scrolled into view, with the lines of it that a tap at their middle would miss. */
       const missed = (root: Locator, selector: string) => root.evaluate((el, parts) => {
@@ -1034,7 +1089,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       }, selector)
 
       // The credit, that the scene was left out, the scan's line and its link, what was done after the cut, the ground and
-      // what it has beside it, the note, the button: eight parts under the Acorn Woodpecker's plate and seven under the American Coot's.
+      // what it has beside it, the note, the button: eight parts under the Acorn Woodpecker's plate, seven under the American
+      // Coot's, the Double-Crested Cormorant's and the Orange-Breasted Bunting's.
       const more = bird.facts.length + bird.scene.length + bird.after.length
       const under = await missed(credit(dialog), '.credit, .scene-removed, .source, .source a, .edited, .ground, .note, button.all')
       expect(under.length, 'the parts of the credit under the plate').toBe(6 + more)
@@ -1202,7 +1258,7 @@ for (const [width, height] of [[390, 844], [320, 568]]) {
           await page.evaluate(() => document.fonts.ready)
           await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
           if (id < 2000) await expect(credit(dialog).locator('.note')).toHaveText(words(BEAK_NOTE))
-          await expect(facts(dialog)).toHaveCount(manifest[id].rights ? 4 : 3)
+          await expect(facts(dialog)).toHaveCount(3 + (manifest[id].rights ? 1 : 0) + (manifest[id].nameOfAnother ? 1 : 0))
           await expect(credit(dialog).locator('.also')).toHaveCount(manifest[id].also ? 1 : 0)
           await credit(dialog).getByRole('button').scrollIntoViewIfNeeded()
 
@@ -1804,7 +1860,8 @@ test('the credits list names every plate, with its artist, who made its scan, it
     target: item.querySelector('a')?.getAttribute('target') ?? '',
   })))
   const written = Object.values(manifest) as {
-    artist: string, work?: string, year: string, source: string, scan?: string, page: string, rights?: string, noticeYear?: number
+    artist: string, work?: string, year: string, source: string, scan?: string, page: string, rights?: string, noticeYear?: number,
+    nameOfAnother?: string
   }[]
   expect(rows.filter(r => !r.bird)).toEqual([])
   expect(rows.map(r => r.credit).sort()).toEqual(written.map(c => [c.artist, c.work, c.year].filter(Boolean).join(' · ')).sort())
@@ -1822,8 +1879,13 @@ test('the credits list names every plate, with its artist, who made its scan, it
     .map(c => c.rights === 'notice' ? noticeOf(c.noticeYear)(text => text) : RIGHTS_NONE)
   expect(aboutRights.length, 'plates whose source gives no statement of rights').toBeGreaterThan(0)
   expect(aboutRights.join(' '), 'a notice without its year').not.toMatch(/[{}]|undefined/)
-  const said = (await dialog.locator('li .fact').allTextContents()).map(text => text.trim()).filter(text => / rights\.$/.test(text))
+  const sentences = (await dialog.locator('li .fact').allTextContents()).map(text => text.trim())
+  const said = sentences.filter(text => / rights\b/.test(text))
   expect(said.sort()).toEqual(aboutRights.sort())
+  // And the sentence that a book's name for the bird was first given to another bird, in the rows whose credit names such a name.
+  const otherNames = written.filter(c => c.nameOfAnother).map(c => namedAs(c.nameOfAnother)(text => text))
+  expect(otherNames.length, 'plates whose book gives the bird a name that was first another bird\'s').toBeGreaterThan(0)
+  expect(sentences.filter(text => / another bird\.$/.test(text)).sort()).toEqual(otherNames.sort())
   expect(rows.filter(r => !r.ground.startsWith('Public domain: '))).toEqual([])
   expect(rows.filter(r => !r.href.startsWith('https://') || r.target !== '_blank')).toEqual([])
   expect(new Set(rows.map(r => r.href)).size, 'one scan per bird').toBe(count)

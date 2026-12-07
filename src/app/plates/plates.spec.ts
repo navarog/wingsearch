@@ -19,7 +19,8 @@ import { PagePlateComponent } from '../page-plate/page-plate.component'
 import { PagePlates, Plate } from '../page-plate/page-plates.service'
 import { ABOUT_A_SCENE, ABOUT_THE_PICTURES, PlateCreditsDialogComponent } from './plate-credits-dialog.component'
 import {
-  ARTIST_DIED, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINE, PlateCredit, PlateCredits, PlateLicence, RIGHTS_NONE, RIGHTS_NOTICE,
+  ARTIST_DIED, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINE, NAME_OF_ANOTHER, PlateCredit, PlateCredits, PlateLicence, RIGHTS_NONE,
+  RIGHTS_NOTICE,
   SAME_LICENCE, SCAN_VIA, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, licenceName, licenceWords, scanWords, sceneWords,
   shownGroundFacts,
 } from './plates.service'
@@ -330,14 +331,49 @@ describe('historical plates', () => {
           .toEqual(['The source notes a copyright of 1855 in its record of the book and says nothing else about rights.'])
     })
 
+    // A book can give a bird a scientific name that was first given to another bird. A reader who
+    // looks the name up finds the other bird, so the credit says it, after everything about the
+    // ground.
+    it('says that the book\'s name for the bird was first given to another bird, where the credit names it', () => {
+      const named: PlateCredit = { ...published, nameOfAnother: 'Phalacrocorax dilophus' }
+      const sentence = 'The book names this bird Phalacrocorax dilophus, a name that was first given to another bird.'
+
+      expect(groundFacts(named, english)).toEqual([sentence])
+      expect(groundFacts({ ...named, rights: 'none' }, english))
+        .toEqual(['The source states no rights in its record of the book.', sentence])
+      expect(groundFacts({ ...named, ground: 'artist', last: 'Ben Example', died: 1890 }, english)).toEqual([sentence])
+      expect(groundFacts({ ...published, nameOfAnother: '' }, english)).toEqual([])
+    })
+
+    it('puts that name where a language wants it, and does not use a translation that has lost its place', () => {
+      const named: PlateCredit = { ...published, nameOfAnother: 'Phalacrocorax dilophus' }
+      const into = (translated: string) => groundFacts(named, words => words === NAME_OF_ANOTHER ? translated : words)
+
+      expect(into('Das Buch nennt diesen Vogel {name}; der Name galt zuerst einem anderen Vogel.'))
+        .toEqual(['Das Buch nennt diesen Vogel Phalacrocorax dilophus; der Name galt zuerst einem anderen Vogel.'])
+      for (const broken of ['Das Buch nennt diesen Vogel anders.', '{name} {name}', 'Das Buch nennt ihn {Name}.', ''])
+        expect(into(broken)).withContext(broken)
+          .toEqual(['The book names this bird Phalacrocorax dilophus, a name that was first given to another bird.'])
+      // A name is not a pattern.
+      expect(groundFacts({ ...published, nameOfAnother: '$& $1' }, english))
+        .toEqual(['The book names this bird $& $1, a name that was first given to another bird.'])
+    })
+
     // The credits the site ships: the six plates of the one book whose record says nothing about
-    // rights but "Copyright 1855 by John Cassin".
+    // rights but "Copyright 1855 by John Cassin", a plate whose source states no rights, and a
+    // plate whose book gives the bird a name that was first another bird's.
     it('has a sentence for the shipped plates whose credit has one, and for no other', () => {
       const withFact = Object.keys(credits).filter(id => groundFacts(credits[id], english).length)
 
       expect(withFact.length).toBeGreaterThan(0)
-      expect(withFact.filter(id => !credits[id].rights && !(credits[id].ground !== 'artist' && credits[id].died))).toEqual([])
-      expect(Object.keys(credits).filter(id => credits[id].rights && !withFact.includes(id))).toEqual([])
+      const diedLately = (id: string) => credits[id].ground !== 'artist' && credits[id].died
+      expect(withFact.filter(id => !credits[id].rights && !credits[id].nameOfAnother && !diedLately(id))).toEqual([])
+      expect(Object.keys(credits).filter(id => (credits[id].rights || credits[id].nameOfAnother) && !withFact.includes(id))).toEqual([])
+      const named = Object.keys(credits).filter(id => credits[id].nameOfAnother)
+      expect(named.length).toBeGreaterThan(0)
+      for (const id of named)
+        expect(groundFacts(credits[id], english).pop()).withContext(id)
+          .toBe(`The book names this bird ${credits[id].nameOfAnother}, a name that was first given to another bird.`)
       // Nothing stated about rights, or a notice alone, is said only of a plate that stands on
       // years that were read; a notice only beside a year of publication in the United States,
       // where a copyright of a year before 1929 has run out.
