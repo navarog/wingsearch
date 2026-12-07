@@ -1655,6 +1655,16 @@ the Magenta Petrel's (card 528),
 the Mute Swan's (card 173),
 the Philippine Eagle's (card 413)
 and the Sandwich Tern's (card 564).
+Seven more files of that search are in the pack through an edit after the cut and are told
+above, each where it came ("Three more files" and "More files found by the bird's name"):
+the White-Headed Duck's (card 443),
+the Yellow-Eyed Penguin's (card 546)
+and the Harpy Eagle's (card 634),
+and the Red-Crowned Crane's (card 418),
+the Jabiru's (card 639),
+the Southern Rough-Winged Swallow's (card 681)
+and the Sungrebe's (card 690).
+What follows, and what stands above in this section, is said of the six named first.
 What this section says of the nineteen holds for each of these records too: it quotes, under
 `read.name`, the words of its own file page that give the card's scientific name, its file
 history lists one version, and it has a `grade` and none of the survey's readings. The script
