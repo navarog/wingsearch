@@ -5,6 +5,7 @@ import { join } from 'node:path'
 import { Browser, BrowserContext, Page, chromium } from '@playwright/test'
 import { ZONE, answerOf, guess, openDaily, rows } from './daily'
 import { test, expect, expectPath, birdTile, searchBox } from './fixtures'
+import { fromOwnServer } from './own-server'
 import { goOnTo, resizeTo } from './open-page'
 import { type PaintedText, paintedTexts } from './contrast'
 import { type Shift, watchThePage } from './page-watch'
@@ -1208,7 +1209,8 @@ test('in another language of the site the part stays English, marked so for a sc
   let arrive = () => {}
   const held = new Promise<void>(done => { arrive = done })
   await page.route('**/assets/data/i18n/de.json', async route => {
-    const answer = await route.fetch()
+    const answer = await fromOwnServer(route)
+    if (!answer) return
     const file = await answer.json()
     const title = await side(page).locator('#lead h2').textContent()
     Object.assign(file.other, { Close: { Translated: 'Schließen' }, Range: { Translated: 'Verbreitung' }, [title]: { Translated: 'NICHT' } })
@@ -1298,7 +1300,8 @@ test('a file with a script, a handler or a link that runs one is refused whole, 
   for (const [markup, why] of planted) {
     await page.unroute('**/assets/data/bird-side/*.json')
     await page.route('**/assets/data/bird-side/*.json', async route => {
-      const answer = await route.fetch()
+      const answer = await fromOwnServer(route)
+      if (!answer) return
       const file = await answer.json()
       file.part = file.part.replace('</h2>', `</h2>${markup}`)
       await route.fulfill({ response: answer, json: file })

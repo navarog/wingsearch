@@ -1,6 +1,7 @@
 import { Browser, BrowserContext, BrowserContextOptions, Page, Route } from '@playwright/test'
 import { STAND_IN, TAG, device } from './analytics-stand-in'
 import { ANALYTICS, COUNTER, expect } from './fixtures'
+import { fromOwnServer } from './own-server'
 
 // A stand-in for the counter (GoatCounter), for the tests of the count without cookies.
 //
@@ -157,7 +158,8 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
     // The site's own files, from the local server that serves the build.
     if (url.origin === shown.origin && url.pathname.startsWith(shown.pathname.replace(/\/$/, ''))) {
       if (route.request().method() !== 'GET') told.written.push(`${route.request().method()} ${address}`)
-      const response = await route.fetch({ url: served.origin + url.pathname + url.search, maxRedirects: 0 })
+      const response = await fromOwnServer(route, { url: served.origin + url.pathname + url.search, maxRedirects: 0 })
+      if (!response) return
       const html = !asBuilt && (response.headers()['content-type'] || '').startsWith('text/html')
       return route.fulfill({ response, ...(html ? { body: withAddresses(await response.text(), visits, views) } : {}) })
     }
