@@ -433,6 +433,9 @@ for (const { name, answered } of VISITS) {
       await expect(searchField(page)).toHaveValue('')
       await expect.poll(() => counts(page), 'the whole list again').toEqual(everything)
       await expect(header(page), 'the cross did not close the panel').toHaveAttribute('aria-expanded', 'true')
+      // The cross is gone with the text, and the keyboard is in the field it cleared, where
+      // Material's field puts it at a click inside the field.
+      await expect(searchField(page), 'the keyboard after the cross').toBeFocused()
 
       await tabTo(page, bonusField(page))
       // The suggestions open with the keyboard on the first, and it has the ring.
@@ -452,6 +455,21 @@ for (const { name, answered } of VISITS) {
       await page.keyboard.press('Enter')
       await expect(chosen).toHaveCount(0)
       await expect.poll(() => counts(page), 'the whole list again').toEqual(everything)
+
+      // The field's own cross takes a chosen card and what is typed away at once. It is gone with
+      // them, and the keyboard is back in the field: with a chosen card it was left on nothing.
+      await tabTo(page, bonusField(page))
+      await page.keyboard.type('Anatom')
+      await expect(page.getByRole('option')).toHaveCount(1)
+      await page.keyboard.press('Enter')
+      await expect(chosen).toHaveCount(1)
+      const cross = page.locator('mat-form-field.long-field').getByRole('button', { name: 'Clear', exact: true })
+      await tabTo(page, cross)
+      await page.keyboard.press('Space')
+      await expect(chosen).toHaveCount(0)
+      await expect(cross).toHaveCount(0)
+      await expect.poll(() => counts(page), 'the whole list once more').toEqual(everything)
+      await expect(bonusField(page), 'the keyboard after the cross').toBeFocused()
     })
 
     test('the keyboard reaches the way back of every row, and Reset, and each puts the list back', async ({ page, baseURL }) => {

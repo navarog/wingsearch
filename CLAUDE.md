@@ -129,7 +129,11 @@ a food to the line that describes each of its three states,
 and the form to telling a press on a food or on a habitat's count,
 once,
 in the language's name for it and a line that says it is English,
-and the bonus cards field to saying whether the keyboard works it.
+and to telling nothing of it any more after Back or Forward,
+the bonus cards field to saying whether the keyboard works it,
+and the cross of that field to handing the keyboard to the field when a key pressed it,
+once the chosen card is gone,
+and to giving the field no focus of its own for a pointer.
 `src/app/stats/stats.component.spec.ts` holds the six counts of the list to being buttons named by their count and their picture,
 a count of a kind of card to saying whether it is pressed,
 a habitat's count to its three states,
@@ -729,6 +733,7 @@ the three states of a food and of a habitat's count,
 said and told,
 the ring read from the pixels,
 the ring on the option the keyboard is on in an open list and none after a press with a pointer,
+the keyboard in the field after the cross that cleared it,
 on a first visit and with the cookie question answered),
 and the view in the address (a reload,
 a copied address in a second browser,
@@ -4654,12 +4659,12 @@ the eight handles of the sliders,
 the rulings switch,
 the question mark beside the language,
 the two lists and Reset.
+The Fan Art Pack's switch is one more, between the promo packs and Reset, while the site has that filter (see "The Fan Art Pack").
 Tab reaches each of them, in the order of the screen, and each shows where the keyboard is.
 Eight were elements with a click on them until 8 December 2026: the six counts (`StatsComponent`), the rulings switch and the question mark.
 Tab passed them by, and a screen reader was told a number and nothing else.
 
 - **Those eight are `<button type="button">`.**
-The Fan Art Pack's switch is one more, between the promo packs and Reset, while the site has that filter (see "The Fan Art Pack").
   A browser gives a button the keyboard, clicks it at Enter and at Space and says that it is a button, so none of them has a `tabindex`, a `role="button"` or a handler that clicks.
   The one handler for a key is `enterOnce()` in [src/app/search/three-states.ts](src/app/search/three-states.ts):
   a browser clicks a button again at every repeat of an Enter that is held,
@@ -4742,6 +4747,18 @@ The Fan Art Pack's switch is one more, between the promo packs and Reset, while 
   a key or a pointer,
   which the CDK keeps (`InputModalityDetector`).
   A list is drawn outside the form, in a layer of the page's own, so the two rules begin at the page (`html:has(…)`, under `::ng-deep` in `keyboard.scss`).
+- **The cross of the bonus cards field hands the keyboard to the field, when it was pressed from the keyboard.**
+  The cross is gone with what it clears.
+  Material's field gives the focus to the first chosen card at a click inside the field,
+  and the cross has just taken that card away:
+  the keyboard was then on nothing (`document.activeElement` was the page's body),
+  and a screen reader had lost its place.
+  `backToField()` in `search.component.ts` gives the field the focus once the form is drawn again,
+  when the click came from a key,
+  which a browser says by a click that counts no press (`MouseEvent.detail` of 0).
+  The suggestions open then, as they do when Tab comes to the field.
+  A pointer's press is left as it was: with a chosen card it leaves the focus on nothing, and a text field with the focus opens a phone's keyboard over the list.
+  With a text and no chosen card Material's field puts the focus in the field itself, for a key and for a pointer, and so it does for the cross of the search box.
 - **A press on a count in the header is the count's.**
   The click stops at the count and the key stops at the header's title (see "The search field sits inside the filter panel's header"), so neither opens or closes the panel as well.
 - **Below 600px the counts stand in the panel, and from 600px in its header** (`canFitStats`), and they are made anew when a window crosses that width.
@@ -4755,6 +4772,9 @@ The Fan Art Pack's switch is one more, between the promo packs and Reset, while 
   says its state,
   and goes into `controls()` of `e2e/filters-keyboard.spec.ts` at its place in the order of the screen,
   where the walk fails until it has the keyboard and a ring.
+  That list reads the flag of the Fan Art Pack filter and has the switch while the build draws it,
+  and no test of the file names how many controls there are,
+  so a build with the flag set is held to its own panel by the same tests.
 
 ### Cookies, consent, and preferences
 
@@ -4772,9 +4792,6 @@ Google Analytics is not in `index.html`.
 until `consent=granted` it requests nothing from Google and pushes nothing to `dataLayer`,
 and on accept it loads the GA4 id `G-G2MRDF5R18` with the standard gtag snippet.
 The things worth knowing before touching it:
-  That list reads the flag of the Fan Art Pack filter and has the switch while the build draws it,
-  and no test of the file names how many controls there are,
-  so a build with the flag set is held to its own panel by the same tests.
 
 - **`consent=1` is not a yes.**
   It is what the old one-button "I understand" banner stored, which offered no way to decline, so those visitors are asked once more; it still counts as an answer for saving preferences.

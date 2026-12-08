@@ -54,8 +54,10 @@
         (focus)="bonusFocused()" (keydown)="bonusByKeys.set(true)" (pointerdown)="bonusByKeys.set(false)" (blur)="bonusByKeys.set(false)"
         (click)="openPanel()">
       @if (bonusControl.value || query.bonus.length) {
+        <!-- The cross goes with what it clears. Pressed from the keyboard, it hands the keyboard to
+             the field (backToField); a pointer's press is left as it was. -->
         <button mat-icon-button matSuffix appLabel="Clear"
-          (click)="bonusControl.setValue(''); bonusInput.value = ''; query.bonus=[]; onBonusChange(); onQueryChange()">
+          (click)="bonusControl.setValue(''); bonusInput.value = ''; query.bonus=[]; onBonusChange(); onQueryChange(); backToField(bonusInput, $event)">
           <mat-icon>close</mat-icon>
         </button>
       }

@@ -573,6 +573,21 @@ export class SearchComponent implements OnInit {
     first?.focus({ preventScroll: true })
   }
 
+  /**
+   * The cross of the bonus cards field goes with what it cleared. Material's field then gives the
+   * focus to the first chosen card, which the cross has just taken away, and the focus is left on
+   * nothing: a keyboard starts again at the top of the page, and a screen reader has lost its place.
+   * Pressed from the keyboard, the cross hands the keyboard to the field once the form is drawn
+   * again, as a way back hands it to its row. A browser's click from a key counts no press of a
+   * pointer (`detail` is 0). A press with a pointer is left as it was: the field opens its
+   * suggestions when it has the focus, and a text field with the focus opens a phone's keyboard.
+   */
+  backToField(field: HTMLElement, press: MouseEvent) {
+    if (press.detail === 0) {
+      afterNextRender(() => field.focus(), { injector: this.injector })
+    }
+  }
+
   // The buttons of the filter rows are spans, which a key does not press by itself. Enter and Space
   // click the button, so that the keyboard does everything a click does (Analytics is told by a
   // listener for clicks), once for each press: a key held down repeats.

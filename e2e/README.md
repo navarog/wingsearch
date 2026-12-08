@@ -895,8 +895,11 @@ the arrow keys on every handle of the sliders;
 the two lists,
 opened and picked in;
 a search typed and cleared,
-and a bonus card chosen and taken away by the cross of its chip,
-which is named "Remove";
+with the keyboard in the search box after its cross;
+a bonus card chosen and taken away by the cross of its chip,
+which is named "Remove",
+and chosen again and taken away by the field's own cross,
+with the keyboard in the field after it;
 the way back of every row and Reset.
 Each press reads the list's counts, the six of the bar and the rulings switch's: they have to be other counts after the first press and the counts of before after the last.
 Space goes first on one control and Enter on the next, so each key makes each step somewhere.

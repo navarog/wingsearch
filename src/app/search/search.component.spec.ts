@@ -1887,6 +1887,61 @@ describe('SearchComponent template', () => {
     })
   })
 
+  // The cross of the bonus cards field goes with what it cleared. Material's field then gives the
+  // focus to the first chosen card, which is gone as well, and the keyboard was left on nothing.
+  // Pressed from the keyboard, the cross hands the keyboard to the field once the form is drawn
+  // again. A pointer's press is left as it was: the field opens its suggestions when it has the
+  // focus, and a text field with the focus opens a phone's keyboard.
+  describe('the cross of the bonus cards field', () => {
+    const input = () => fixture.nativeElement.querySelector('.long-field input') as HTMLInputElement
+    const cross = () => fixture.nativeElement.querySelector('.long-field button[aria-label="Clear"]') as HTMLElement
+    const chosen = () => fixture.nativeElement.querySelectorAll('.long-field mat-chip-row').length
+    /** A chosen bonus card, which is what the cross takes away. */
+    const choose = () => {
+      fixture.componentInstance.query.bonus = [1000]
+      TestBed.inject(MockStore).setState({ app: {
+        activeBonusCards: [], bonusCards: [{ id: 1000, 'Bonus card': 'Anatomist' }], translatedContent: {},
+        displayedStats: { rulingCards: 0, fanArtCards: 255 },
+      } })
+      fixture.detectChanges()
+    }
+    /**
+     * A click on the cross. The one a browser makes of Enter or Space on a button counts no press
+     * of a pointer (`detail` is 0), and a pointer's click counts its one press.
+     */
+    const click = async (detail: 0 | 1) => {
+      cross().dispatchEvent(new MouseEvent('click', { bubbles: true, detail }))
+      fixture.detectChanges()
+      await fixture.whenStable()
+    }
+
+    it('hands the keyboard to the field when a key pressed it, once the chosen card is gone', async () => {
+      choose()
+      expect(chosen()).toBe(1)
+      const focus = spyOn(input(), 'focus').and.callFake(() => {
+        // Not before the form is drawn again: Material's field moves the focus at the click itself.
+        expect(chosen()).withContext('the chosen card when the field is given the focus').toBe(0)
+        expect(cross()).withContext('the cross when the field is given the focus').toBeNull()
+      })
+
+      await click(0)
+
+      expect(fixture.componentInstance.query.bonus).toEqual([])
+      expect(focus).toHaveBeenCalledTimes(1)
+    })
+
+    it('leaves a pointer\'s press as it was: the form gives the field no focus of its own', async () => {
+      choose()
+      const focus = spyOn(input(), 'focus')
+
+      await click(1)
+
+      expect(fixture.componentInstance.query.bonus).toEqual([])
+      expect(chosen()).toBe(0)
+      expect(focus).not.toHaveBeenCalled()
+    })
+  })
+
   describe('the chips of a sentence', () => {
     const CHEAP = { words: 'cheap', label: [{ key: 'food cost' }, { text: '≤ 1' }] }
     const WETLAND = { words: 'wetland', label: [{ key: 'Wetland' }] }
