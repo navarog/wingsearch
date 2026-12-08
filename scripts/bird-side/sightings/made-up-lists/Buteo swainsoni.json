@@ -1,0 +1,20 @@
+{
+ "bird": "Buteo swainsoni",
+ "fills": [
+  {
+   "area": "CAN"
+  },
+  {
+   "area": "su-USB"
+  },
+  {
+   "area": "su-USK"
+  },
+  {
+   "area": "ARG"
+  },
+  {
+   "area": "URY"
+  }
+ ]
+}
