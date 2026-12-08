@@ -454,28 +454,41 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     })
 }
 
-test('the file of boxes is asked for with the credits, once, by a visitor who has chosen the plates, and by nobody else', async ({
+// The page of a card that has a plate shows the plate to every visitor, so that page is what asks
+// for the two files, whatever was chosen as "Bird display"; the list never does, and neither does
+// the page of a card without a plate.
+test('the file of boxes is asked for with the credits, once a visit, by the first page that has a plate, whatever the visitor chose', async ({
   page, context, baseURL, guard,
 }) => {
   const asked = (address: RegExp) => guard.requests.filter(url => address.test(url)).length
   const { hostname } = new URL(baseURL)
+  const complete = async (name: string) => {
+    await expect(page.getByRole('dialog').locator('.rail.links-pending')).toHaveCount(0)
+    await expect(page.getByRole('dialog').locator('h1')).toHaveText(name)
+    await page.waitForLoadState('networkidle')
+  }
 
-  // Nothing chosen: a card that has a plate is a card without one, and its page asks for nothing of the pack.
+  // Nothing chosen. The list asks the pack for nothing, and neither does the page of a card that has no plate.
   await context.addCookies([{ name: 'consent', value: 'denied', domain: hostname, path: '/wingsearch' }])
-  await page.goto(`card/${ROADRUNNER.id}`)
-  await expect(page.getByRole('dialog').locator('.rail.links-pending')).toHaveCount(0)
-  await expect(page.getByRole('dialog').locator('h1')).toHaveText(ROADRUNNER.name)
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
   await page.waitForLoadState('networkidle')
+  await page.goto('card/263')
+  await complete('Abbott\'s Booby')
   await expect(pagePlate(page)).toHaveCount(0)
   expect([asked(BOXES), asked(CREDITS), asked(PLATE)]).toEqual([0, 0, 0])
+  // The page of a card that has one asks for both files.
+  await page.goto(`card/${ROADRUNNER.id}`)
+  await complete(ROADRUNNER.name)
+  await expect(credit(page).locator('.credit')).not.toBeEmpty()
+  expect([asked(BOXES), asked(CREDITS)]).toEqual([1, 1])
 
   // Another pack chosen: the same.
   await withPlates(context, baseURL, 'robbie')
   await page.goto(`card/${ROADRUNNER.id}`)
-  await expect(page.getByRole('dialog').locator('.rail.links-pending')).toHaveCount(0)
-  await page.waitForLoadState('networkidle')
-  await expect(pagePlate(page)).toHaveCount(0)
-  expect([asked(BOXES), asked(CREDITS), asked(PLATE)]).toEqual([0, 0, 0])
+  await complete(ROADRUNNER.name)
+  await expect(credit(page).locator('.credit')).not.toBeEmpty()
+  expect([asked(BOXES), asked(CREDITS)]).toEqual([2, 2])
 
   // The plates chosen: the list paints its cards with plates and asks for no box and no credit.
   await withPlates(context, baseURL)
@@ -483,21 +496,21 @@ test('the file of boxes is asked for with the credits, once, by a visitor who ha
   await expect(tiles(page)).toHaveCount(18)
   await expect(page.locator('.card-grid .content-wrapper[style*="birds-plates/"]').first()).toBeVisible()
   await page.waitForLoadState('networkidle')
-  expect([asked(BOXES), asked(CREDITS)]).toEqual([0, 0])
+  expect([asked(BOXES), asked(CREDITS)]).toEqual([2, 2])
 
   // A card's page asks for both, and the next card's page for neither: they are kept for the visit.
   await searchBox(page).fill('Geococcyx californianus')
   await expect(tiles(page)).toHaveCount(1)
   await tiles(page).first().click()
   await expect(credit(page).locator('.credit')).not.toBeEmpty()
-  expect([asked(BOXES), asked(CREDITS)]).toEqual([1, 1])
+  expect([asked(BOXES), asked(CREDITS)]).toEqual([3, 3])
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
   await searchBox(page).fill('Melanerpes formicivorus')
   await expect(tiles(page)).toHaveCount(1)
   await tiles(page).first().click()
   await expect(credit(page).locator('.credit')).toContainText('Illustrations of the Birds of California')
-  expect([asked(BOXES), asked(CREDITS)]).toEqual([1, 1])
+  expect([asked(BOXES), asked(CREDITS)]).toEqual([3, 3])
 })
 
 test('a page whose plate cannot be framed, because the file of boxes cannot be had, has no plate and is whole without it', async ({

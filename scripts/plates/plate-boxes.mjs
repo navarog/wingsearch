@@ -11,7 +11,8 @@
 //
 //   src/assets/data/plate-boxes.json        the box around every pixel of the picture that is not
 //                                           fully transparent: left, top, width, height. Fetched
-//                                           with the credits, by a visitor who chose the plates.
+//                                           with the credits, by the first page of a visit that
+//                                           has a plate, whatever the visitor chose for the cards.
 //   src/app/page-plate/plate-frames.json    the height of the plate's frame, which the page has to
 //                                           know before that file is there: one character for each
 //                                           plate, in the order of the card ids. In the bundle.

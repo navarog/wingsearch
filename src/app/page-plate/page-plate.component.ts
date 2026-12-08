@@ -20,11 +20,12 @@ import { PLATE_SCREEN } from './plate-screen'
  * domain, with the facts that ground has beside it for this plate.
  *
  * The picture is put in when its place comes into view and not before: on a phone it is at the
- * end of the page. While a page has a plate only for a visitor who chose the plates, the card
- * above it is painted with the same file, so this saves no download; it would on a page that
- * showed a plate to a visitor whose cards show silhouettes. The place has its shape from the
- * start, so nothing moves when the picture arrives; it is held while the file of credits is still
- * on its way too, and no picture is put in until the credit is here.
+ * end of the page. Every visitor is shown the plate, whatever they chose for the cards, and for
+ * most of them the card above it is painted with another file (a silhouette, a fan drawing), so
+ * the plate's picture is a download of its own: one that a visitor who never scrolls to the
+ * plate's place is spared. The place has its shape from the start, so nothing moves when the
+ * picture arrives; it is held while the file of credits is still on its way too, and no picture
+ * is put in until the credit is here.
  *
  * The shape is the shape of what the plate shows (`plate-frame.ts`): a plate's picture is the
  * card's picture box with the bird in a part of it, and drawn whole the bird stood small in a tall
