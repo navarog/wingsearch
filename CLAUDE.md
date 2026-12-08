@@ -474,7 +474,10 @@ a credit under a licence names one the site owner allowed,
 the address of its text and whom the page says to name,
 a person whom a record's own quotes name as the maker of the picture,
 with life dates,
-is counted in its ground,
+has a year of death in that record,
+the line about the artist ground names who died last of those the credit says drew the plate,
+in the records and in the site's file,
+and this file names the one plate whose record has a later year for someone that line does not count,
 a plate from a book that prints neither name of its card has a line that says what ties it to the bird,
 and quotes the name where the line says so,
 a file of Wikimedia Commons that was found later by the bird's name quotes the words of its own page that give the card's scientific name,
@@ -500,6 +503,8 @@ It also runs `scripts/plates/import-plates.py`,
 which is the rule:
 on the committed record,
 on records changed so that each rule in turn is broken (the message has to name the field),
+on the Southern Rough-Winged Swallow's record with the author of its book in the line about the ground,
+which is refused,
 on a record whose credit is changed to "artist not named",
 which is refused without the quoted lettering of its plate and beside the ground that rests on the artist and taken otherwise,
 on a record of a book whose only ground would be the words "No Known Copyright Issues",
@@ -5778,7 +5783,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     After the artist,
     the work and the year the credit says why this plate is in the public domain:
     one of five sentences (`GROUND_TEXT`),
-    with the artist who died last and the year after the `artist` ground.
+    with the one who died last of those who drew the plate,
+    and the year,
+    after the `artist` ground.
     Three things can be true of a plate that a reader of its ground should be told,
     and each is then a sentence of its own after the ground,
     under the plate and in the list (`groundFacts()` in `plates.service.ts`, from fields of the credit):
@@ -5956,7 +5963,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The Archive's page of that volume says "Plates illustrated by C.W. Wyatt" and gives his life dates,
   and the text of the volume's scan has his initials before "del" at the plate's caption,
   as a machine read them.
-  So the credit names Claude W. Wyatt, and the ground counts him and Sharpe, who died last and is named in the ground's line.
+  So the credit names Claude W. Wyatt, and so does the line about the ground; the record keeps Sharpe's year as it was read.
   Nobody has looked at the leaf itself.
   23 of the birds the review left out have a record after all,
   of another scan or another plate,
@@ -6568,16 +6575,37 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     its two rows of the fetch table and its credit are that file's,
     and the folder's README has a section on it.
 - **The grounds say what must be true, the record says where it was read.**
-  `artist`: everyone the source names as an artist died more than 100 years ago (1925 or earlier), not only the artist the credit prints.
-  **What is accounted for is the page's Artist field**,
+  `artist`: those who drew the plate died more than 100 years ago (1925 or earlier).
+  **The credit's line about this ground names the one who drew the plate.**
+  Where a record says who drew the plate, the line counts those who drew it, the names of the credit's first line, and names the one of them who died last, with the year.
+  Someone else a record has a year of death for,
+  the author of the plate's book where the scan's page names him as its author,
+  is counted only where the record names no one who drew the plate:
+  a credit that ends "and others" (the four plates of *Nederlandsche Vogelen*),
+  where the line counts everyone.
+  The line used to count everyone on every plate.
+  Under the Southern Rough-Winged Swallow's plate (card 681) it then named the author of the book,
+  "(Richard Bowdler Sharpe, 1909)",
+  where it now names the one who drew the plate,
+  "(Claude W. Wyatt, 1900)".
+  No other plate's line changed with the rule,
+  and `test/plates.test.mjs` names card 681 as the one plate whose record has a later year for someone the line does not count,
+  so that a second is looked at.
+  **A year that is too late still keeps a plate off this ground,
+  whoever's it is**:
+  the import refuses a record where anyone it has a year of death for died after 1925,
+  counted in the line or not,
+  so that nothing comes onto the ground by being left out of the line.
+  No record has such a year today; whether a plate may stand on this ground when only the author of its book died less than 100 years ago is the site owner's to rule on when it comes up.
+  **What a record accounts for is the page's Artist field**,
   and beyond it whoever the hand review names:
-  a person named elsewhere on the page (the author of the book in the Description of card 310) is not counted by the record itself.
+  a person named elsewhere on the page (the author of the book in the Description of card 310) has no year in the record itself.
   One such person mattered:
   the Toco Toucan's page (card 692) names John Gould in its Artist field and says in its Description that the illustration is by Edward Lear,
-  so the review credits Lear and counts both.
+  so the review credits Lear and the record has a year for both.
   `test/plates.test.mjs` now fails on a record whose own quotes name a maker of the picture,
   with life dates,
-  who is not counted;
+  and that has no year of death for them;
   it reads only what a record quotes,
   so a page that names an illustrator in words no record quotes is still for a reader to find.
   A page can also name no illustrator at all where its book has one, and no test can see that.
