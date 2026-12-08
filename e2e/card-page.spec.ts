@@ -177,17 +177,29 @@ for (const [width, height] of [[1280, 800], [1920, 1080]]) {
       expect(average, `characters to a line (${lines.join(', ')})`).toBeGreaterThan(55)
       expect(average, `characters to a line (${lines.join(', ')})`).toBeLessThanOrEqual(80)
 
-      // This visitor has not chosen the historical plates, so the page has no plate and the sheet
-      // has no column kept for one: the text column ends where the sheet's own padding begins.
-      await expect(sheet(page).locator('app-page-plate')).toHaveCount(0)
-      const columns = await sheet(page).evaluate(el => getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length)
-      expect(columns).toBe(2)
-      const paper = await sheet(page).evaluate(el => {
+      // The site has a historical plate for this bird, and its page shows the plate to every visitor,
+      // whatever they chose as "Bird display" (display-and-plate.spec.ts): the sheet has a third
+      // column for it, which begins beside the name, and the text column ends before it.
+      const columns = () => sheet(page).evaluate(el => getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length)
+      const paper = () => sheet(page).evaluate(el => {
         const rect = el.getBoundingClientRect()
         return { right: rect.right - parseFloat(getComputedStyle(el).paddingRight), width: rect.width }
       })
-      expect(Math.abs(numbers.x + numbers.width - paper.right), 'the fold reaches the sheet\'s right-hand edge').toBeLessThan(1)
-      expect(paper.width, 'the sheet').toBeLessThanOrEqual(width)
+      const plate = await box(sheet(page).locator('app-page-plate'))
+      expect(await columns()).toBe(3)
+      expect(numbers.x + numbers.width, 'the fold ends before the plate\'s column').toBeLessThan(plate.x)
+      expect(plate.y, 'the plate begins beside the name').toBeLessThan(name.y + name.height)
+      expect(Math.abs(plate.x + plate.width - (await paper()).right), 'the plate reaches the sheet\'s right-hand edge').toBeLessThan(1)
+      expect((await paper()).width, 'the sheet').toBeLessThanOrEqual(width)
+
+      // A bird the site has no plate for has no column kept for one: the text column ends where
+      // the sheet's own padding begins.
+      await open(page, BOOBY)
+      await expect(sheet(page).locator('app-page-plate')).toHaveCount(0)
+      expect(await columns()).toBe(2)
+      const alone = await box(sheet(page).locator('details.fold'))
+      expect(Math.abs(alone.x + alone.width - (await paper()).right), 'the fold reaches the sheet\'s right-hand edge').toBeLessThan(1)
+      expect((await paper()).width, 'the sheet').toBeLessThanOrEqual(width)
     })
 }
 
@@ -1126,7 +1138,11 @@ test('a click beside the sheet leaves the card, and a selection dragged across t
   test.skip(isMobile, 'on a phone the sheet is as wide as the screen')
   await open(page, WOODPECKER)
   const paper = await box(sheet(page))
-  expect(paper.x, 'there is room beside the sheet').toBeGreaterThan(40)
+  // The page of a bird with a plate has a wider sheet, for the plate's column: in a window 1280px
+  // wide the room beside it is the page's own margin, 24px. The presses beside the sheet are made
+  // in the middle of that room.
+  expect(paper.x, 'there is room beside the sheet').toBeGreaterThan(20)
+  const beside = paper.x / 2
   const entry = await box(sheet(page).locator('.note > div'))
   const selected = () => page.evaluate(() => getSelection().toString().length)
   // A page that closes is not gone at once: it leaves after its animation, and the address follows.
@@ -1140,7 +1156,7 @@ test('a click beside the sheet leaves the card, and a selection dragged across t
   // A selection of the appendix entry, dragged out of the sheet and let go beside it.
   await page.mouse.move(entry.x + 200, entry.y + 10)
   await page.mouse.down()
-  await page.mouse.move(paper.x + paper.width + 20, entry.y + 40, { steps: 5 })
+  await page.mouse.move(paper.x + paper.width + beside, entry.y + 40, { steps: 5 })
   await page.mouse.up()
   expect(await selected(), 'characters selected by the drag out of the sheet').toBeGreaterThan(20)
   await staysOpen()
@@ -1149,14 +1165,14 @@ test('a click beside the sheet leaves the card, and a selection dragged across t
   // selected, and let go on the text. The browser reports a click on the page for this one too.
   await page.mouse.click(entry.x + 5, entry.y + 5)
   expect(await selected()).toBe(0)
-  await page.mouse.move(paper.x - 30, entry.y + 10)
+  await page.mouse.move(paper.x - beside, entry.y + 10)
   await page.mouse.down()
   await page.mouse.move(entry.x + 300, entry.y + 60, { steps: 8 })
   await page.mouse.up()
   expect(await selected(), 'characters selected by the drag into the sheet').toBeGreaterThan(100)
   await staysOpen()
 
-  await page.mouse.click(paper.x / 2, 400)
+  await page.mouse.click(beside, 400)
   await expect(dialog(page)).toHaveCount(0)
   await expectPath(page, '')
 })
@@ -1223,15 +1239,6 @@ test('the keyboard focus stays in the page when the page moves to another card',
   }), 'where the focus is').toBe('in the page')
 })
 
-// The site has a historical plate for the Belted Kingfisher. It is on the page only for a visitor
-// who has chosen the plates in the "Bird display" list (plates.spec.ts); for everyone else the
-// page is the one it was, and nothing of the plates is asked for.
-test('a visitor who has not chosen the historical plates gets no plate on a card\'s page, and the page asks for none', async ({
-  page, guard,
-}) => {
-  await open(page, KINGFISHER)
-  await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
-  await page.waitForLoadState('networkidle')
-  await expect(page.locator('app-page-plate')).toHaveCount(0)
-  expect(guard.requests.filter(url => /plates/.test(url)), 'requests about plates').toEqual([])
-})
+// The plate of a bird's page has a file of its own: display-and-plate.spec.ts holds that the page of
+// a bird the site has a plate for shows it to a visitor who has not chosen the plates in the "Bird
+// display" list, and that the page of a bird without one asks for nothing of the plates.

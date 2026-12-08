@@ -311,8 +311,9 @@ test('every way out of the card ends on the puzzle\'s entry, with the game, the 
   ]
   // On a phone the sheet is as wide as the screen and there is nothing beside it to click on.
   if (!isMobile) ways.push(['a click beside the sheet', async () => {
+    // The page of a bird with a plate has a wider sheet, and the room beside it is then the page's own margin, 24px.
     const paper = await cardPage(page).locator('.sheet').boundingBox()
-    expect(paper.x, 'the room beside the sheet').toBeGreaterThan(40)
+    expect(paper.x, 'the room beside the sheet').toBeGreaterThan(20)
     await page.mouse.click(paper.x / 2, 400)
   }])
 

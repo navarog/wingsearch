@@ -1204,7 +1204,8 @@ describe('BirdCardDetailComponent', () => {
     // The choice of "Bird display" is about the cards. The plate stands on the page beside the card
     // for every visitor: one who chose nothing, one who chose another pack, one who chose the plates
     // and one whose stored choice is a pack the site no longer has.
-    it('stands at the end of the sheet with its credit whatever the visitor chose for the cards, for a bird and for a hummingbird card', () => {
+    it('stands at the end of the sheet with its credit whatever the visitor chose for the cards, '
+      + 'for a bird and for a hummingbird card', () => {
       for (const assetPack of ['silhouette', 'robbie', 'plates', 'a pack the site no longer has']) {
         TestBed.resetTestingModule()
         configure(STAND_IN, assetPack)
@@ -1217,7 +1218,8 @@ describe('BirdCardDetailComponent', () => {
           // that nothing moves when they arrive. The file is fetched once: the second card has its credit at once.
           expect(el.querySelector('.card-page').classList).withContext(of).toContain('with-plate')
           if (name === 'Acorn Woodpecker')
-            expect(part().properties['plate']).withContext(of).toEqual({ picture: `assets/cards/birds/${byName(name).id}.webp`, credit: null })
+            expect(part().properties['plate']).withContext(of)
+              .toEqual({ picture: `assets/cards/birds/${byName(name).id}.webp`, credit: null })
 
           http.match('stand-in/plates.json').forEach(request => request.flush(CREDITS))
           fixture.detectChanges()

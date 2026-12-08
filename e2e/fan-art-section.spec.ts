@@ -643,13 +643,17 @@ const linePressesMissed = (page: Page): Promise<{ tried: number, missed: string[
 })
 
 // The parts a bird's page has, in the page's order, and a hummingbird's. `how` is the appendix entry,
-// which the Acorn Woodpecker and Abbott's Booby have and the other birds here do not. With the plates
-// chosen the plate is one part more, after the fan art. The Acorn Woodpecker's page goes on with
+// which the Acorn Woodpecker and Abbott's Booby have and the other birds here do not. On the page
+// of a card the site has a historical plate for, the plate (`hero`) is one part more, after the fan
+// art, whatever the visitor chose as "Bird display". The Acorn Woodpecker's page goes on with
 // the part about the bird itself, `bird-side`, which is the last part of a page that has it.
 const BIRD_PARTS = ['rail', 'head', 'bonus', 'rulings', 'fan art']
 const WITH_ENTRY = ['rail', 'head', 'how', 'bonus', 'rulings', 'fan art']
 const HUMMINGBIRD_PARTS = ['rail', 'head', 'bonus', 'fan art']
 const BIRD_SIDE = 'bird-side'
+/** Those parts with the plate after them where the build has one for the card, and with the part about the bird itself last where the page has it. */
+const partsOf = (card: Card, parts: string[], side = false) =>
+  [...parts, ...(card.id in PLATES ? ['hero'] : []), ...(side ? [BIRD_SIDE] : [])]
 // A name of the longest kind the import takes, in one word: it has to break inside the picture's width.
 const LONG = { name: `${'Wilhelmina'.repeat(4)} ${'Featherstonehaugh'.repeat(3)}`.slice(0, 80), link: 'https://example.org/a-long-name' }
 
@@ -664,12 +668,15 @@ for (const width of [320, 390, 768, 1280, 1920]) {
       [WOODPECKER.id]: record(WOODPECKER, LONG), [KERERU.id]: record(KERERU, { licence: 'Wingsearch-only' }),
       [WOODSTAR.id]: record(WOODSTAR, LONG),
     })
+    // A page with a plate and a page without one are both among them.
+    expect([WOODPECKER, WOODSTAR, BOOBY].map(card => card.id in PLATES)).toEqual([true, true, false])
     const cases: [Card, string, string[]][] = [
-      [WOODPECKER, 'silhouette', [...WITH_ENTRY, BIRD_SIDE]], [REDSTART, 'silhouette', BIRD_PARTS], [BOOBY, 'silhouette', WITH_ENTRY],
-      [KERERU, 'silhouette', BIRD_PARTS], [WIGEON, 'silhouette', BIRD_PARTS], [WOODSTAR, 'silhouette', HUMMINGBIRD_PARTS],
-      // With a plate on the page as well.
-      [WOODPECKER, 'plates', [...WITH_ENTRY, 'hero', BIRD_SIDE]], [WOODSTAR, 'plates', [...HUMMINGBIRD_PARTS, 'hero']],
-      [REDSTART, 'robbie', BIRD_PARTS],
+      [WOODPECKER, 'silhouette', partsOf(WOODPECKER, WITH_ENTRY, true)], [REDSTART, 'silhouette', partsOf(REDSTART, BIRD_PARTS)],
+      [BOOBY, 'silhouette', partsOf(BOOBY, WITH_ENTRY)], [KERERU, 'silhouette', partsOf(KERERU, BIRD_PARTS)],
+      [WIGEON, 'silhouette', partsOf(WIGEON, BIRD_PARTS)], [WOODSTAR, 'silhouette', partsOf(WOODSTAR, HUMMINGBIRD_PARTS)],
+      // With the plates chosen, and with Robbie's birds: the cards are painted another way, and the pages have the same parts.
+      [WOODPECKER, 'plates', partsOf(WOODPECKER, WITH_ENTRY, true)], [WOODSTAR, 'plates', partsOf(WOODSTAR, HUMMINGBIRD_PARTS)],
+      [REDSTART, 'robbie', partsOf(REDSTART, BIRD_PARTS)],
     ]
     for (const [card, choice, parts] of cases) {
       await context.clearCookies()

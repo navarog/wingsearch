@@ -1,0 +1,616 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { BrowserContext, Locator, Page } from '@playwright/test'
+import { test, expect, expectPath, searchBox, tiles, ANALYTICS, COUNTER } from './fixtures'
+import { watchThePage } from './page-watch'
+import { QUESTION } from './count-lines'
+
+// The plate of a bird's page and the "Bird display" list (src/app/page-plate/, src/app/store/asset-packs.ts),
+// in the real build. The list says how the cards are painted, in the list of cards and on a card's
+// page. The plate of a bird's page is not a matter of that list: the page of a card the site has a
+// plate for shows the plate whole, with its credit under it, to every visitor, beside the card or
+// after what the card says and never in the card's place. A card without a plate has no place for
+// one and its page asks for nothing of the pack.
+//
+// The visitor of every test here has not chosen the historical plates: most have chosen nothing,
+// some of them have not answered the cookie question either. plates.spec.ts and the files beside
+// it hold the page of a visitor who has chosen the plates, and what the list does with the choice.
+
+const SITE = process.env.E2E_SITE || 'dist/wingsearch'
+const data = (file: string) => JSON.parse(readFileSync(`${SITE}/assets/data/${file}`, 'utf8'))
+
+interface Credit {
+  artist?: string, work?: string, year?: string, source: string, scan?: string, page: string, ground?: string,
+  last?: string, died?: number, rights?: string, noticeYear?: number, edited?: string[], scene?: string,
+  also?: string[], licence?: unknown, nameOfAnother?: string,
+}
+/** The credits of the build's plates, by card id: a card has a plate exactly when it has a credit. */
+const CREDITS_OF: Record<string, Credit> = data('plates.json').plates
+/** The birds whose page goes on with the part about the bird and has a plate, as the build lists both. */
+const WITH_THE_PART: { id: number, 'Common name': string }[] = (() => {
+  const parts: Record<string, string> = data('bird-side/index.json').birds
+  return data('master.json').filter((card: { id: number, 'Scientific name': string }) => parts[card['Scientific name']] && CREDITS_OF[card.id])
+})()
+/** The languages of the site beside English, as the repository lists them. */
+const LANGUAGES: string[] = JSON.parse(readFileSync(join(__dirname, '..', 'i18n', 'languages.json'), 'utf8'))
+  .map((language: { code: string }) => language.code).filter((code: string) => code !== 'en')
+
+// American Robin: a plate, and one of Robbie's drawings, so a visitor who chose those has another card.
+const ROBIN = { id: 11, name: 'American Robin', scientific: 'Turdus migratorius' }
+// Greater Roadrunner: the longest credit of a bird's page, of a plate that was edited after the cut.
+const ROADRUNNER = { id: 140, name: 'Greater Roadrunner', scientific: 'Geococcyx californianus' }
+// Ruff: the longest credit of the plates whose painted scene was left out.
+const RUFF = { id: 214, name: 'Ruff', scientific: 'Calidris pugnax' }
+// Abbott's Booby has no plate, and neither has the first hummingbird card the pack lacks.
+const BOOBY = { id: 263, name: 'Abbott\'s Booby' }
+const BARE_HUMMINGBIRD: { id: number, 'Common name': string } =
+  data('hummingbirds.json').find((card: { id: number }) => !CREDITS_OF[card.id])
+// The pages the tests of a late credit open, which are the ones plates.spec.ts opens for a visitor who chose
+// the plates: a short text beside the card, a long credit, the Acorn Woodpecker (a plate from a book, edited,
+// on a page that goes on with the part about the bird), a library named by a citation, a hummingbird, and
+// the Coppersmith Barbet, on whose page the plate's column is the tallest by the most.
+const LATE = [83, 497, 2, 692, 2000, 376]
+
+// The words of a credit, in English: rows of the translators' sheet.
+const CREDITS_NAME = 'Plate credits'
+const BEAK_NOTE = 'The plate may face the other way than the printed card. The beak icon shows the printed direction.'
+const SCAN_VIA = '{institution}, via {source}'
+const GROUNDS: Record<string, string> = {
+  artist: 'Public domain: the artist died more than 100 years ago',
+  'us-before-1929': 'Public domain: published in the United States before 1929',
+}
+const RIGHTS_NOTICE = 'The source notes a copyright of {year} in its record of the book and says nothing else about rights.'
+const EDITED_LINE = 'Edited for Wingsearch: {what}'
+const SCENE_REMOVED = 'Edited for Wingsearch: painted scene removed.'
+
+const CREDITS = /\/assets\/data\/plates\.json$/
+const BOXES = /\/assets\/data\/plate-boxes\.json$/
+const OF_THE_PACK = /\/assets\/(data\/plates\.json|data\/plate-boxes\.json|cards\/birds-plates\/)/
+const PICTURE = /\/assets\/cards\/birds-plates\/(?:large\/)?(\d+)\.webp$/
+// The scans are on Wikimedia Commons and at the Internet Archive, and the site asks neither for anything.
+const SOURCES = /(^|\.)(wikimedia\.org|wikipedia\.org|wikidata\.org|archive\.org)$/
+
+type Say = (text: string) => string
+const english: Say = text => text
+/** A language's words for the site's own texts, as the app reads them: a row without a translation is said in English. */
+function wordsOf(language: string): { say: Say, has: (text: string) => boolean } {
+  const other: Record<string, { Translated?: string }> = language === 'en' ? {} : data(`i18n/${language}.json`).other
+  return { say: text => other[text]?.Translated || text, has: text => language === 'en' || !!other[text]?.Translated }
+}
+
+/**
+ * The lines of a credit under a page's plate, in their order, as the page says them in a language.
+ * Only for the kinds of credit the tests here open: a credit with a line this has no words for stops the test.
+ */
+function linesOf(id: number, say: Say): string[] {
+  const credit = CREDITS_OF[id]
+  if (credit.licence || credit.nameOfAnother || credit.rights === 'none' || (credit.ground !== 'artist' && credit.died))
+    throw new Error(`the credit of card ${id} has a line these tests have no words for`)
+  const via = say(SCAN_VIA).split('{source}').length === 2 && say(SCAN_VIA).split('{institution}').length === 2 ? say(SCAN_VIA) : SCAN_VIA
+  return [
+    [credit.artist, credit.work, credit.year].filter(Boolean).join(' · '),
+    ...(credit.scene ? [say(SCENE_REMOVED)] : []),
+    credit.scan
+      ? `${say('Scan')}: ${via.replace('{institution}', credit.scan).replace('{source}', credit.source)}`
+      : `${say('Source')}: ${credit.source}`,
+    ...(credit.edited ? [say(EDITED_LINE).replace('{what}', credit.edited.map(say).join(', '))] : []),
+    say(GROUNDS[credit.ground]) + (credit.ground === 'artist' && credit.last ? ` (${credit.last}, ${credit.died})` : ''),
+    ...(credit.rights === 'notice' ? [say(RIGHTS_NOTICE).replace('{year}', String(credit.noticeYear))] : []),
+    ...(credit.also ? [`${say('Also on the plate')}: ${credit.also.join(', ')}`] : []),
+    ...(id < 2000 ? [say(BEAK_NOTE)] : []),
+  ]
+}
+
+const pagePlate = (page: Page) => page.locator('.card-page app-page-plate')
+const frameOf = (page: Page) => pagePlate(page).locator('.frame')
+const credit = (page: Page) => pagePlate(page).locator('figcaption')
+const sheet = (page: Page) => page.locator('.card-page .sheet')
+/**
+ * The lines of the credit as the page says them: each line's text, with its spaces made one. The
+ * arrow of a link that leaves the site is a drawing and no word, and is left out with the space it holds.
+ */
+const said = (page: Page) => credit(page).locator('> span').evaluateAll(lines => lines.map(line => {
+  const words = line.cloneNode(true) as Element
+  words.querySelectorAll('mat-icon').forEach(icon => icon.remove())
+  return words.textContent.replace(/\s+/g, ' ').trim()
+}))
+/** The picture the card on the page is painted with, as the address in its style. */
+const cardArt = (page: Page) => sheet(page).locator('.card-content .content-wrapper').first()
+/** How many columns the sheet has: two without a plate, and from 1200px three with one. */
+const columns = (page: Page) => sheet(page).evaluate(el => getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length)
+/** The part about the bird itself, which some birds' pages end with. */
+const theBird = (page: Page) => page.locator('.card-page app-bird-side')
+const twoFrames = (page: Page) => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+/** The list of every plate's credit. */
+const creditsList = (page: Page) => page.getByRole('dialog').filter({ has: page.locator('.plate-credits') })
+
+/** A visitor who has answered the cookie question, with what they chose and the language they read the site in. */
+async function returning(context: BrowserContext, baseURL: string, kept: Record<string, string> = {}) {
+  const { hostname } = new URL(baseURL)
+  await context.addCookies(Object.entries({ consent: 'denied', ...kept })
+    .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
+}
+
+/** The page of a card is open, whole and standing still; with `plate`, its plate's credit has arrived. */
+async function shown(page: Page, id: number, plate = true) {
+  await expectPath(page, `card/${id}`)
+  await expect(cardArt(page)).toHaveAttribute('style', new RegExp(`/${id}\\.webp`))
+  await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(0)
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+  await expect(page.locator('.mat-mdc-dialog-surface', { has: page.locator('.card-page') })).toHaveCSS('transform', 'none')
+  if (plate) await expect(credit(page).locator('.credit')).not.toBeEmpty()
+  await page.evaluate(() => document.fonts.ready)
+}
+
+/** Brings the plate's place into view and waits for its picture, which the page puts in only then. */
+async function drawn(page: Page) {
+  await frameOf(page).evaluate(frame => frame.scrollIntoView({ block: 'center', behavior: 'instant' }))
+  const picture = pagePlate(page).locator('img')
+  await expect.poll(() => picture.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0 ? img.currentSrc : '')
+    .catch(() => '')).toMatch(PICTURE)
+  return picture.evaluate((img: HTMLImageElement) => img.currentSrc)
+}
+
+// ---- whatever is chosen ----
+
+// The four visitors who have not chosen the plates. Each gets the plate on the bird's page, with its
+// credit, and the card beside it painted as the list paints it for them: the plate is never in the
+// card's place. The pack is asked for the two files of the page's plate and one picture, the bird's.
+const VISITORS = [
+  { who: 'has not answered the cookie question', kept: null as Record<string, string> | null, art: 'birds' },
+  { who: 'chose nothing', kept: {}, art: 'birds' },
+  { who: 'chose Robbie\'s birds', kept: { assetPack: 'robbie' }, art: 'birds-robbie' },
+  { who: 'has a pack stored that the site no longer has', kept: { assetPack: 'diffusion' }, art: 'birds' },
+]
+for (const visitor of VISITORS) {
+  test(`a visitor who ${visitor.who} gets the plate of a bird's page, with its credit, beside a card that is painted as they chose`,
+    async ({ page, context, baseURL, guard, isMobile }) => {
+      if (visitor.kept) await returning(context, baseURL, visitor.kept)
+      const ofThePack = () => guard.requests.filter(url => OF_THE_PACK.test(url)).map(url => url.replace(/^.*\/assets\//, ''))
+
+      await page.goto(`card/${ROBIN.id}`)
+      await shown(page, ROBIN.id)
+      // The plate with its credit: who made it, where the scan is from, why it may be shown, the note about the beak.
+      await expect(pagePlate(page)).toHaveCount(1)
+      expect(await said(page)).toEqual(linesOf(ROBIN.id, english))
+      const link = credit(page).locator('.source a')
+      await expect(link).toHaveAttribute('href', CREDITS_OF[ROBIN.id].page)
+      await expect(link).toHaveAttribute('target', '_blank')
+      await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
+      await expect(credit(page).getByRole('button')).toHaveText(CREDITS_NAME)
+      expect(await drawn(page)).toMatch(new RegExp(`/assets/cards/birds-plates/(large/)?${ROBIN.id}\\.webp$`))
+
+      // The card is the card of this visitor's choice, and the plate has a place of its own: beside
+      // the card from 1200px, and on a phone after what the card says.
+      await expect(cardArt(page)).toHaveAttribute('style', new RegExp(`assets/cards/${visitor.art}/${ROBIN.id}\\.webp`))
+      await expect(sheet(page).locator('.card-content .beak.printed')).toHaveCount(0)
+      await expect(sheet(page).locator('.card-content app-page-plate')).toHaveCount(0)
+      const [card, plate] = [await sheet(page).locator('.card-content').boundingBox(), await pagePlate(page).boundingBox()]
+      if (isMobile) expect(plate.y, 'the plate begins under the card').toBeGreaterThan(card.y + card.height)
+      else {
+        expect(await columns(page)).toBe(3)
+        expect(plate.x, 'the plate stands to the right of the card').toBeGreaterThan(card.x + card.width)
+      }
+
+      // The two files of the page's plate, once each, and one picture of the pack: this bird's.
+      await page.waitForLoadState('networkidle')
+      const asked = ofThePack()
+      expect(asked.filter(file => !/^cards\//.test(file)).sort()).toEqual(['data/plate-boxes.json', 'data/plates.json'])
+      expect(asked.filter(file => /^cards\//.test(file))).toEqual([expect.stringMatching(new RegExp(`^cards/birds-plates/(large/)?${ROBIN.id}\\.webp$`))])
+
+      // The list behind the page paints no card with a plate, and asks the pack for nothing more.
+      await page.keyboard.press('Escape')
+      await expect(page.getByRole('dialog')).toHaveCount(0)
+      await expect(tiles(page)).toHaveCount(18)
+      await expect(page.locator('.card-grid .content-wrapper[style*="birds-plates/"]')).toHaveCount(0)
+      const robbies = await page.locator('.card-grid .content-wrapper[style*="birds-robbie/"]').count()
+      expect(robbies > 0, 'cards of the list painted with Robbie\'s drawings').toBe(visitor.art === 'birds-robbie')
+      await page.waitForLoadState('networkidle')
+      expect(ofThePack()).toEqual(asked)
+      expect(guard.requests.filter(url => SOURCES.test(new URL(url).hostname)), 'requests to the sources of the scans').toEqual([])
+      // Nothing is kept for a visitor who has not answered, and the page's plate changed nobody's choice.
+      const cookies = Object.fromEntries((await context.cookies()).map(cookie => [cookie.name, cookie.value]))
+      if (!visitor.kept) expect(cookies).toEqual({})
+      else if (visitor.art === 'birds-robbie') expect(cookies.assetPack).toBe('robbie')
+      else expect(cookies.assetPack).not.toBe('plates')
+    })
+}
+
+test('a card the site has no plate for has no place for one: its page asks the pack for nothing and has two columns', async ({
+  page, guard, isMobile,
+}) => {
+  expect(CREDITS_OF[BOOBY.id], 'Abbott\'s Booby has no plate').toBeUndefined()
+  expect(BARE_HUMMINGBIRD, 'a hummingbird card without a plate').toBeTruthy()
+  for (const card of [BOOBY, { id: BARE_HUMMINGBIRD.id, name: BARE_HUMMINGBIRD['Common name'] }]) {
+    await page.goto(`card/${card.id}`)
+    await shown(page, card.id, false)
+    await expect(sheet(page).locator('h1')).toHaveText(card.name)
+    await page.locator('.card-page').evaluate(el => el.scrollTo(0, el.scrollHeight))
+    await page.waitForLoadState('networkidle')
+    await expect(pagePlate(page), card.name).toHaveCount(0)
+    await expect(page.locator('.card-page.with-plate'), card.name).toHaveCount(0)
+    if (!isMobile) expect(await columns(page), `columns of the sheet of ${card.name}`).toBe(2)
+  }
+  expect(guard.requests.filter(url => OF_THE_PACK.test(url)), 'requests about the plates').toEqual([])
+})
+
+// The place is held from the first moment and the credit comes with a file. Without the file there
+// is no credit, and a plate is never shown without one: the place is given up, and the page is the
+// page of a bird without a plate. The next page asks for the file again.
+test('when the credits cannot be fetched the plate\'s place is given up, for a visitor who chose nothing, and the next page asks again',
+  async ({ page, context, baseURL, guard, isMobile }) => {
+    await returning(context, baseURL)
+    guard.mayFail.push(CREDITS)
+    await page.route(CREDITS, route => route.fulfill({ status: 404, body: 'Not found' }))
+    await page.goto(`card/${ROADRUNNER.id}`)
+    await shown(page, ROADRUNNER.id, false)
+    await expect(sheet(page).locator('h1')).toHaveText(ROADRUNNER.name)
+    await expect(pagePlate(page)).toHaveCount(0)
+    await expect(page.locator('.card-page.with-plate')).toHaveCount(0)
+    if (!isMobile) expect(await columns(page)).toBe(2)
+    await expect(cardArt(page)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${ROADRUNNER.id}\\.webp`))
+    await page.locator('.card-page').evaluate(el => el.scrollTo(0, el.scrollHeight))
+    await page.waitForLoadState('networkidle')
+    expect(guard.requests.filter(url => PICTURE.test(url)), 'pictures of the pack asked for without a credit').toEqual([])
+    expect(guard.requests.filter(url => CREDITS.test(url)).length).toBe(1)
+
+    // The file is there again: the page that is opened next has its plate.
+    await page.unroute(CREDITS)
+    await page.goto(`card/${ROBIN.id}`)
+    await shown(page, ROBIN.id)
+    expect(await said(page)).toEqual(linesOf(ROBIN.id, english))
+    expect(guard.requests.filter(url => CREDITS.test(url)).length).toBe(2)
+  })
+
+// ---- nothing moves ----
+
+// The file of credits and the file of boxes are fetched when the first plate is shown, so on a
+// card's own address they arrive after the page is drawn. The plate's place is there from the
+// start, with its height, and where something stands under the plate the room of its credit is
+// held too. plates.spec.ts and plate-frame.spec.ts hold that for a visitor who chose the plates;
+// here it is the visitor who chose nothing, at the same sizes of the window and on the same pages,
+// once with the cookie question answered and once on a first visit, with the question unanswered
+// in the list behind the page. The two files are held back and let go one after the other, in
+// either order, and no part of the sheet may begin anywhere else after either.
+for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800], [1424, 900], [1920, 1080]]) {
+  for (const answered of [true, false]) {
+    test(`nothing in a bird's page moves when the credit of its plate arrives late, for a visitor who chose nothing, ${width}px wide`
+      + (answered ? '' : ', with the cookie question unanswered'), async ({ page, context, baseURL, isMobile }) => {
+      test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the others on the desktop')
+      await page.setViewportSize({ width, height })
+      if (answered) await returning(context, baseURL)
+      await page.addInitScript(watchThePage)
+      // Each of the two requests waits here until it is let go.
+      const late: { credits?: () => void, boxes?: () => void } = {}
+      await page.route(CREDITS, async route => {
+        await new Promise<void>(done => late.credits = done)
+        await route.continue()
+      })
+      await page.route(BOXES, async route => {
+        await new Promise<void>(done => late.boxes = done)
+        await route.continue()
+      })
+      /** Where every part of the sheet begins and how tall the plate's frame is, from the sheet's own top. */
+      const parts = () => sheet(page).evaluate(paper => {
+        const top = paper.getBoundingClientRect().top
+        const at = (el: Element) => Math.round((el.getBoundingClientRect().top - top) * 10) / 10
+        return {
+          parts: [...paper.children].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(part)]),
+          frame: paper.querySelector('app-page-plate .frame').getBoundingClientRect().height,
+        }
+      })
+      for (const [nth, id] of LATE.entries()) {
+        await page.goto(`card/${id}`)
+        // The page is complete but for the credit: the plate's place is held, with no picture in it.
+        await shown(page, id, false)
+        await expect(sheet(page).locator('app-bonus-strip li').first()).toBeVisible()
+        // A page that goes on with the part about the bird is whole when that part is there.
+        if (WITH_THE_PART.some(card => card.id === id)) await expect(theBird(page).locator('#sources')).toBeAttached()
+        await expect(frameOf(page)).toHaveCount(1)
+        await expect(credit(page)).toBeEmpty()
+        await expect(pagePlate(page).locator('img')).toHaveCount(0)
+        await expect.poll(() => !!late.credits && !!late.boxes, 'the page has asked for both files').toBe(true)
+        await twoFrames(page)
+        const before = await parts()
+
+        // One file, then the other: the credit is drawn when both are here.
+        const [first, second] = nth % 2 ? [BOXES, CREDITS] : [CREDITS, BOXES]
+        const letGo = (file: RegExp) => {
+          const [which] = file === CREDITS ? ['credits' as const] : ['boxes' as const]
+          late[which]()
+          late[which] = undefined
+        }
+        const here = page.waitForResponse(first)
+        letGo(first)
+        await here
+        await twoFrames(page)
+        expect(await parts(), `card ${id}: the page with one of the two files here`).toEqual(before)
+        letGo(second)
+        await expect(credit(page).locator('.credit')).not.toBeEmpty()
+        await twoFrames(page)
+        expect(await parts(), `card ${id}: where the parts of the page are once the credit is there`).toEqual(before)
+        const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
+        expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of card ${id}`).toEqual([])
+      }
+      if (!answered) expect(await context.cookies()).toEqual([])
+    })
+  }
+}
+
+// Below 1200px the plate stands after everything the card says, and on a page that goes on with
+// the part about the bird that part stands under it: there the room of the credit is held at every
+// width (bird-side.spec.ts holds it on every such bird for a visitor who chose the plates). For the
+// visitor who chose nothing, a test for every sixth of those birds, read from the build: a bird's
+// page is loaded once with the file of credits held back, at a width that is another from bird to
+// bird, so every width where the layout changes has birds whose credit arrives there.
+const UNDER_WIDTHS = {
+  desktop: [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800], [1440, 800]],
+  phone: [[320, 640], [390, 844], [760, 900]],
+}
+test('some birds have a plate and the part about the bird', () => {
+  expect(WITH_THE_PART.length).toBeGreaterThanOrEqual(6)
+})
+for (const [nth, card] of WITH_THE_PART.filter((_, n) => n % 6 === 0).entries()) {
+  test('nothing under the plate moves when its credit arrives late on a page that goes on with the part about the bird, '
+    + `for a visitor who chose nothing (${card['Common name']})`, async ({ page, context, baseURL, isMobile }) => {
+    const widths = isMobile ? UNDER_WIDTHS.phone : UNDER_WIDTHS.desktop
+    const [width, height] = widths[nth % widths.length]
+    await page.setViewportSize({ width, height })
+    await returning(context, baseURL)
+    const file: { arrive?: () => void } = {}
+    await page.route(CREDITS, async route => {
+      await new Promise<void>(done => file.arrive = done)
+      await route.continue()
+    })
+    /** Where every part of the sheet begins, from the sheet's own top, and the plate's credit: its room and its lines. */
+    const look = () => sheet(page).evaluate(paper => {
+      const top = paper.getBoundingClientRect().top
+      const tenth = (n: number) => Math.round(n * 10) / 10
+      const caption = paper.querySelector('app-page-plate figcaption')
+      const box = caption.getBoundingClientRect()
+      const frame = paper.querySelector('app-page-plate .frame').getBoundingClientRect()
+      const part = paper.querySelector('app-bird-side').getBoundingClientRect()
+      return {
+        parts: [...paper.children].map(el => `${el.tagName.toLowerCase()} at ${tenth(el.getBoundingClientRect().top - top)}`),
+        room: parseFloat(getComputedStyle(caption).minHeight) || 0,
+        lines: tenth(Math.max(box.top, ...[...caption.children].map(line => line.getBoundingClientRect().bottom)) - box.top),
+        // The plate's place, the credit's place and the part, one under the other or side by side.
+        apart: frame.bottom <= box.top + 0.5 && (box.bottom <= part.top + 0.5 || part.left >= box.right || part.bottom <= frame.top),
+      }
+    })
+
+    await page.goto(`card/${card.id}`)
+    // The page is complete but for the credit: the plate's place is there with no picture in it.
+    await shown(page, card.id, false)
+    await expect(theBird(page).locator('#sources')).toBeAttached()
+    await expect(cardArt(page)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${card.id}\\.webp`))
+    await expect(frameOf(page)).toHaveCount(1)
+    await expect(credit(page)).toBeEmpty()
+    await expect(pagePlate(page).locator('img')).toHaveCount(0)
+    await expect.poll(() => !!file.arrive, 'the page has asked for the file of credits').toBe(true)
+    await twoFrames(page)
+    const before = await look()
+
+    file.arrive()
+    await expect(credit(page).locator('.credit')).not.toBeEmpty()
+    await page.evaluate(() => document.fonts.ready)
+    await twoFrames(page)
+    const after = await look()
+    const at = `${card['Common name']} at ${width}px`
+    expect(after.parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
+    expect(before.room, `${at}: the room held for the credit`).toBeGreaterThan(100)
+    expect(after.lines, `${at}: the credit is no taller than the room held for it`).toBeLessThanOrEqual(after.room + 0.5)
+    expect(before.apart && after.apart, `${at}: the plate, its credit and the part stand clear of each other`).toBe(true)
+  })
+}
+
+// ---- a first visit ----
+
+/**
+ * What a press at the middle of each line of each part would hit instead of the part: every part
+ * among `selector` under `root`, brought into view, line by line.
+ */
+const missed = (root: Locator, selector: string) => root.evaluate((el, parts) => {
+  const found: { part: string, lines: number, missed: string[] }[] = []
+  for (const part of el.querySelectorAll(parts)) {
+    part.scrollIntoView({ block: 'center', behavior: 'instant' })
+    const lines = [...part.getClientRects()].filter(line => line.width > 0 && line.height > 0)
+    const missed = lines.map(line => {
+      const x = (line.left + line.right) / 2
+      const y = (line.top + line.bottom) / 2
+      const hit = document.elementFromPoint(x, y)
+      const on = hit && (part === hit || part.contains(hit))
+      return on && x >= 0 && y >= 0 && x < innerWidth && y < innerHeight
+        ? null : `${Math.round(x)},${Math.round(y)}: ${hit ? `${hit.tagName.toLowerCase()}.${hit.className}` : 'nothing'}`
+    }).filter(Boolean)
+    found.push({ part: part.textContent.replace(/\s+/g, ' ').trim().slice(0, 40), lines: lines.length, missed })
+  }
+  return found
+}, selector)
+
+// A visitor who comes for the first time has the cookie question on the page and has chosen
+// nothing. The page of a bird they open from the list has the bird's plate, which is new for them,
+// and with it two controls: the link to the scan's page and "Plate credits". Each is tried at
+// 1280x800, at a width between 850 and 1100px where the question stands under the closed panel,
+// and on a phone: a press at its middle has to land on it, and then it is pressed. The link leaves
+// the site, so the test opens a browser profile of its own in which every address of another host
+// is answered here: the press and the new tab are real, and no request reaches the scan's host.
+for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
+  test(`on a first visit, with the cookie question unanswered, the plate, the link to its scan and "Plate credits" take their press, at ${width}x${height}`,
+    async ({ browser, baseURL, isMobile }) => {
+      test.skip(isMobile !== width < 600, 'a phone\'s screen on the phone, the two wide ones on the desktop')
+      const { deviceScaleFactor, hasTouch } = test.info().project.use
+      const context = await browser.newContext({
+        viewport: { width, height }, deviceScaleFactor, isMobile, hasTouch, serviceWorkers: 'block', baseURL,
+      })
+      const leaves = (url: string) => /^https?:/.test(url) && !url.startsWith(new URL(baseURL).origin)
+      const left: string[] = []
+      const problems: string[] = []
+      await context.route(url => leaves(url.href), route => ANALYTICS.test(route.request().url()) || COUNTER.test(route.request().url())
+        ? route.abort('blockedbyclient')
+        : route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>A stand-in for another site</title>' }))
+      context.on('request', request => {
+        if (leaves(request.url())) left.push(request.url())
+      })
+      const page = await context.newPage()
+      page.on('pageerror', error => problems.push(`uncaught: ${error.message}`))
+      page.on('console', message => {
+        if (message.type() === 'error' && !/^Failed to load resource/.test(message.text())) problems.push(`console error: ${message.text()}`)
+      })
+      const press = (part: Locator) => hasTouch ? part.tap() : part.click()
+
+      await page.goto('./')
+      await expect(tiles(page)).toHaveCount(18)
+      const question = page.getByRole('region', { name: QUESTION })
+      await expect(question).toBeVisible()
+      await searchBox(page).fill(ROADRUNNER.scientific)
+      await expect(tiles(page)).toHaveCount(1)
+      // The tile is the silhouette: nothing was chosen.
+      await expect(tiles(page).first().locator('.content-wrapper').first())
+        .toHaveAttribute('style', new RegExp(`assets/cards/birds/${ROADRUNNER.id}\\.webp`))
+      await tiles(page).first().click()
+      await shown(page, ROADRUNNER.id)
+      expect(await said(page)).toEqual(linesOf(ROADRUNNER.id, english))
+      expect(await drawn(page)).toMatch(new RegExp(`/assets/cards/birds-plates/(large/)?${ROADRUNNER.id}\\.webp$`))
+
+      // The plate, every line of its credit, the link and the button: a press at the middle of each lands on it.
+      const under = await missed(pagePlate(page), '.frame, .credit, .source, .source a, .edited, .ground, .note, button.all')
+      expect(under.length, 'the plate and the parts of the credit under it').toBe(9)
+      expect(under.filter(part => !part.lines || part.missed.length), 'parts of the plate a press would miss').toEqual([])
+
+      // The plate itself is no control: a press on it leaves the page as it is.
+      await frameOf(page).scrollIntoViewIfNeeded()
+      await press(frameOf(page))
+      await expect(pagePlate(page)).toHaveCount(1)
+      await expectPath(page, `card/${ROADRUNNER.id}`)
+      await page.waitForLoadState('networkidle')
+      expect(left, 'requests to another host before the link was pressed').toEqual([])
+
+      // The link opens the scan's page in a tab of its own, which cannot reach the page it came from.
+      const link = credit(page).locator('.source a')
+      expect(await link.count()).toBe(1)
+      await link.scrollIntoViewIfNeeded()
+      const [tab] = await Promise.all([context.waitForEvent('page'), press(link)])
+      await tab.waitForLoadState()
+      expect(tab.url()).toBe(CREDITS_OF[ROADRUNNER.id].page)
+      expect(await tab.evaluate(() => window.opener)).toBeNull()
+      await tab.close()
+      await expectPath(page, `card/${ROADRUNNER.id}`)
+      expect(left).toEqual([CREDITS_OF[ROADRUNNER.id].page])
+
+      // "Plate credits" opens the list of every credit, which has this bird's row.
+      const button = credit(page).getByRole('button', { name: CREDITS_NAME })
+      expect(await button.count()).toBe(1)
+      await button.scrollIntoViewIfNeeded()
+      await press(button)
+      await expect(creditsList(page)).toBeVisible()
+      await expect(creditsList(page).locator(`li a[href="${CREDITS_OF[ROADRUNNER.id].page}"]`)).toHaveCount(1)
+      await creditsList(page).getByRole('button', { name: 'Close' }).click()
+      await expect(creditsList(page)).toHaveCount(0)
+
+      // The question is still there to answer once the page is left, and nothing was kept.
+      await page.keyboard.press('Escape')
+      await expect(page.locator('.card-page')).toHaveCount(0)
+      await expect(question).toBeVisible()
+      expect(await context.cookies()).toEqual([])
+      expect(problems, 'errors while the page was open').toEqual([])
+      await context.close()
+    })
+}
+
+// ---- every language ----
+
+/** What is wrong with where the credit and the plate stand: nothing wider than the plate's column, nothing cut, nothing on another thing. */
+const misplaced = (page: Page) => credit(page).evaluate(caption => {
+  const found: string[] = []
+  const plate = caption.closest('app-page-plate')
+  const paper = caption.closest('.sheet')
+  const whole = caption.closest('.card-page')
+  const [box, column, frame] = [caption, plate, plate.querySelector('.frame')].map(el => el.getBoundingClientRect())
+  const name = (el: Element) => `${el.tagName.toLowerCase()}${el.className && typeof el.className === 'string' ? '.' + el.className.trim() : ''}`
+  type Box = { left: number, right: number, top: number, bottom: number }
+  const over = (a: Box, b: Box) => a.left < b.right - 0.5 && b.left < a.right - 0.5 && a.top < b.bottom - 0.5 && b.top < a.bottom - 0.5
+
+  // The window and the page do not scroll sideways, and the plate with its credit is inside the sheet and the window.
+  if (document.documentElement.scrollWidth > innerWidth) found.push('the window scrolls sideways')
+  if (whole.scrollWidth > whole.clientWidth) found.push('the page scrolls sideways')
+  const sheetBox = paper.getBoundingClientRect()
+  if (column.left < sheetBox.left - 0.5 || column.right > sheetBox.right + 0.5) found.push('the plate reaches out of the sheet')
+  if (column.left < 0 || column.right > innerWidth) found.push('the plate reaches out of the window')
+  // The frame and the credit are as wide as the plate's column, the credit under the frame.
+  for (const [what, at] of [['frame', frame], ['credit', box]] as const)
+    if (Math.abs(at.left - column.left) > 1 || Math.abs(at.right - column.right) > 1) found.push(`the ${what} is not as wide as the plate's column`)
+  if (box.top < frame.bottom - 0.5) found.push('the credit lies on the plate')
+  // No line of the credit is wider than the credit or cut off, and none is empty.
+  const range = document.createRange()
+  for (const part of caption.querySelectorAll('span, a, button')) {
+    range.selectNodeContents(part)
+    if ([...range.getClientRects()].some(line => line.left < box.left - 0.5 || line.right > box.right + 0.5)
+      || part.scrollWidth > part.clientWidth + 1) found.push(`"${part.textContent.trim().slice(0, 30)}" is wider than the credit`)
+    if (!part.textContent.trim()) found.push(`an empty ${name(part)} in the credit`)
+  }
+  // The lines stand one under the other, inside the credit, and the credit is no taller than the room held for it.
+  const lines = [...caption.children].map(line => [line, line.getBoundingClientRect()] as const).filter(([, at]) => at.height > 0)
+  lines.forEach(([line, at], nth) => {
+    if (nth && at.top < lines[nth - 1][1].bottom - 0.5) found.push(`${name(line)} lies on the line above it`)
+    if (at.bottom > box.bottom + 0.5) found.push(`${name(line)} ends under the credit`)
+  })
+  const held = parseFloat(getComputedStyle(caption).minHeight) || 0
+  const taken = Math.max(...lines.map(([, at]) => at.bottom)) - box.top
+  if (held && taken > held + 0.5) found.push(`the credit is ${Math.round(taken)}px tall in the ${held}px held for it`)
+  // No part of the sheet lies on another: the plate has a place of its own.
+  const parts = [...paper.children].map(part => [part, part.getBoundingClientRect()] as const).filter(([, at]) => at.width > 0 && at.height > 0)
+  parts.forEach(([a, at], nth) => parts.slice(nth + 1).forEach(([b, other]) => {
+    if (over(at, other)) found.push(`${name(a)} lies on ${name(b)}`)
+  }))
+  return found
+})
+
+// The credit is said in the visitor's language, and the longest credits are the ones that could
+// break the page: the Greater Roadrunner's, of a plate that was edited after the cut, which is the
+// longest of a bird's page, and the Ruff's, the longest of the plates whose painted scene was left
+// out. In every language of the site beside English, for a visitor who chose nothing, at both
+// sizes: the credit's lines in the language's words (and marked as English where the language has
+// none), nothing wider than the plate's column, nothing cut, nothing on another thing, and every
+// line of the credit taking a press at its middle. A test a language, with two pages loaded.
+test('the site has eleven languages beside English, each with a language file in the build', () => {
+  expect(LANGUAGES.length).toBe(11)
+  for (const language of LANGUAGES) expect(Object.keys(data(`i18n/${language}.json`).other).length, language).toBeGreaterThan(0)
+  expect(CREDITS_OF[ROADRUNNER.id].edited, 'the Greater Roadrunner\'s plate was edited after the cut').toEqual(['background removed', 'edges softened'])
+  expect(CREDITS_OF[RUFF.id].scene, 'the Ruff\'s painted scene was left out').toBe('removed')
+})
+
+for (const language of LANGUAGES) {
+  test(`the longest credits under the plate of a bird's page, for a visitor who chose nothing (${language})`, async ({ page, context, baseURL }) => {
+    const { say, has } = wordsOf(language)
+    await returning(context, baseURL, { language })
+    for (const bird of [ROADRUNNER, RUFF]) {
+      await page.goto(`card/${bird.id}`)
+      await shown(page, bird.id)
+      // The language file has arrived once the page says which language it is in.
+      await expect(page.locator('html')).toHaveAttribute('lang', language)
+      await expect(cardArt(page)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${bird.id}\\.webp`))
+      await drawn(page)
+
+      // The credit in the language's words, and the button under it.
+      await expect.poll(() => said(page), `${bird.name} in ${language}`).toEqual(linesOf(bird.id, say))
+      await expect(credit(page).getByRole('button')).toHaveText(say(CREDITS_NAME))
+      // What is English inside another language says so: a line the language has no words for, and no other.
+      const marked = (line: string) => credit(page).locator(line).first().getAttribute('lang')
+      const ground = GROUNDS[CREDITS_OF[bird.id].ground]
+      expect({ note: await marked('.note'), button: await marked('button.all'), ground: await marked('.ground') }, `${bird.name} in ${language}`)
+        .toEqual({ note: has(BEAK_NOTE) ? null : 'en', button: has(CREDITS_NAME) ? null : 'en', ground: has(ground) ? null : 'en' })
+      // The line about an edit is put together from several rows, and is English where it came out as the English one.
+      const edit = (words: Say) => words(EDITED_LINE).replace('{what}', (CREDITS_OF[bird.id].edited ?? []).map(words).join(', '))
+      if (CREDITS_OF[bird.id].edited)
+        expect(await marked('.edited'), 'the line about the edit').toBe(edit(say) === edit(english) ? 'en' : null)
+      if (CREDITS_OF[bird.id].scene)
+        expect(await marked('.scene-removed'), 'the line about the painted scene').toBe(say(SCENE_REMOVED) === SCENE_REMOVED ? 'en' : null)
+
+      expect(await misplaced(page), `${bird.name} in ${language}`).toEqual([])
+      const pressed = await missed(pagePlate(page), '.frame, figcaption > span, .source a, button.all')
+      expect(pressed.length, 'the plate and the parts of its credit').toBe(linesOf(bird.id, say).length + 3)
+      expect(pressed.filter(part => !part.lines || part.missed.length), `${bird.name} in ${language}: parts a press would miss`).toEqual([])
+    }
+  })
+}

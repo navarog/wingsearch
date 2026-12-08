@@ -1903,7 +1903,9 @@ test('when the part arrives after its page is shown, nothing that was drawn is a
     await page.goto(`card/${id}`, { waitUntil: 'commit' })
     // The page is shown and complete, but for the part: its file has been asked for and has not come.
     await expect(page.locator('.card-page .sheet .card-content .title')).toHaveText(name)
-    if (plates) await expect(page.locator('.card-page app-page-plate figcaption .credit')).not.toBeEmpty()
+    // A bird that has a plate has it on its page whatever is chosen, and its credit has come before the look.
+    const plate = id in PLATES
+    if (plate) await expect(page.locator('.card-page app-page-plate figcaption .credit')).not.toBeEmpty()
     const before = await placesAtRest(page)
     const there = await side(page).evaluateAll(parts => parts.reduce((n, part) => n + part.childNodes.length, 0))
     expect(there, `${at}: the part is not there yet`).toBe(0)
@@ -1921,7 +1923,7 @@ test('when the part arrives after its page is shown, nothing that was drawn is a
     expect(elsewhere.map(({ was, is }) => say(was, is)), `${at}: what is at another place, or smaller, since the part came`).toEqual([])
     // What ends later: the sheet, and under 1200px the plate with its credit, for the room held under it.
     const taller = changed.filter(({ was, is }) => is.height > was.height)
-    const may = (kind: Place['kind']) => kind === 'sheet' || (kind === 'plate' && plates && width < 1200)
+    const may = (kind: Place['kind']) => kind === 'sheet' || (kind === 'plate' && plate && width < 1200)
     expect(taller.filter(({ was }) => !may(was.kind)).map(({ was, is }) => say(was, is)), `${at}: what is taller since the part came`).toEqual([])
     expect(taller.filter(({ was }) => was.kind === 'sheet'), `${at}: the sheet ends later`).toHaveLength(1)
 
