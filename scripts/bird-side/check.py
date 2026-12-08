@@ -64,6 +64,9 @@ CARDS = ('src/assets/data/master.json', 'src/assets/data/hummingbirds.json')
 
 # What a reading keeps in the place of a row of Wikipedia's words.
 CUT_OUT = '[…]'
+# How the record names the words before a second figure of Wikipedia's that stands under the first of a tile
+# (“On average:” under “How heavy”): the end of the key of its row among the titles and names (page/sections.py).
+SECOND_FIGURE = ': the words before a second figure'
 # How the first sentence of the box “About this map” begins, whoever's words fill the map.
 NO_BORDERS = 'This map draws no borders. '
 READ_IN_THE_FIRST_LAYOUT = 'read in the first layout (the map and its lines are that layout’s, unchanged)'
@@ -393,6 +396,10 @@ class Check:
         # the readings
         mine = [x for x in readings if x.get('bird') == name and x.get('verdict') == 'true']
         name_rows = [r['text'] for r in texts if r['mark'] == 'name']
+        # A second figure of Wikipedia's under the first of a tile was given to its reader under the two names together,
+        # the first figure's name and its own words (“How heavy On average:: 33.8 g”): the build names it so.
+        second_rows = [r['text'] for r in texts if r['mark'] == 'name' and r['key'].endswith(SECOND_FIGURE)]
+        read_under = name_rows + ['%s %s' % (over, own) for over in name_rows for own in second_rows]
         figures = [r['shown'] for r in facts if r['kind'] == 'fig']
         try:
             first_layout = says_under(repo.json('%s/%s.json' % (SPECS_FIRST, name)).get('lives', {}), 'say')
@@ -416,7 +423,7 @@ class Check:
             if r['kind'] == 'say':
                 ok = any(fits(x['line'], shown) for x in of_round)
             elif r['kind'] == 'fig':
-                ok = any(fits(x['line'], '%s: %s' % (n, shown)) for x in of_round for n in name_rows)
+                ok = any(fits(x['line'], '%s: %s' % (n, shown)) for x in of_round for n in read_under)
             else:
                 ok = any(fits(x['line'].split(' Read for it: ')[0], '%s %s' % (lead, shown)) for x in of_round for lead in (sections.NOT_SHOWN, sections.NOT_FOUND))
             if not ok:
@@ -425,6 +432,8 @@ class Check:
             ok = any(x.get('kind') in ('label', 'note') and fits(x['line'], text) for x in mine)
             ok = ok or any(x.get('kind') == 'fig' and (fits(x['line'], '%s: %s' % (text, f)) or (CUT_OUT not in x['line'] and x['line'].endswith(' %s: %s' % (text, f))))
                            for x in mine for f in figures)
+            ok = ok or (text in second_rows and any(x.get('kind') == 'fig' and fits(x['line'], '%s %s: %s' % (over, text, f))
+                                                    for x in mine for f in figures for over in name_rows))
             if not ok:
                 wrong('reading', 'a title or a name was read by no second reader on the words it has today: “%s”' % text[:100])
 
