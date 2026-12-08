@@ -182,18 +182,32 @@ for (const language of ['de', 'pl', 'ja']) {
   })
 }
 
-// With the silhouettes, which is what a visitor has who chose nothing, an edited plate is a plate
-// like any other: its bird keeps the silhouette, its page has no plate and says nothing of an edit.
-test('a visitor who has not chosen the plates gets nothing of an edited plate', async ({ page, context, baseURL, guard }) => {
+// With the silhouettes, which is what a visitor has who chose nothing, the card of such a bird
+// keeps its silhouette. The bird's page shows the plate all the same, as every bird's page does,
+// and the picture there is the edited one for every visitor: so every visitor is told that it was
+// edited and what was done, in the same line at the same place.
+test('a visitor who has not chosen the plates gets the edited plate on the bird\'s page, with the line that says what was done', async ({
+  page, context, baseURL, guard,
+}) => {
   const { hostname } = new URL(baseURL)
   await context.addCookies([{ name: 'consent', value: 'denied', domain: hostname, path: '/wingsearch' }])
-  for (const plate of [EDITED[1], EDITED[5]]) {
-    await page.goto(`card/${plate.id}`)
-    const dialog = page.getByRole('dialog')
+  const shown = [EDITED[1], EDITED[5]]
+  for (const plate of shown) {
+    const dialog = await openCard(page, plate.id)
     await expect(dialog.locator('app-bird-card .title').first()).toHaveText(plate.name)
-    await expect(dialog.locator('.rail.links-pending')).toHaveCount(0)
-    await expect(pagePlate(dialog)).toHaveCount(0)
-    await expect(dialog).not.toContainText('Edited for Wingsearch')
+    await expect(credit(dialog).locator('.edited'), plate.name).toHaveText(editedLine(text => text, plate.done))
+    const order = await credit(dialog).locator('> span').evaluateAll(lines => lines.map(found => found.className.split(' ')[0]))
+    expect(order.slice(0, 4), plate.name).toEqual(['credit', 'source', 'edited', 'ground'])
+    // The edited picture is the pack's file, drawn in the plate's place; the card is the silhouette.
+    await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
+    const whole = pagePlate(dialog).getByRole('img')
+    await expect(whole).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${plate.id}\\.webp$`))
+    await expect.poll(() => whole.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])).toEqual([446, 684])
+    await expect(dialog.locator('app-bird-card .content-wrapper').first())
+      .toHaveAttribute('style', new RegExp(`assets/cards/birds/${plate.id}\\.webp`))
   }
-  expect(guard.requests.filter(url => /birds-plates\/|plates\.json|plate-boxes\.json/.test(url))).toEqual([])
+  // Of the pack's pictures the two pages asked for their own two.
+  await page.waitForLoadState('networkidle')
+  expect(guard.requests.filter(url => /birds-plates\//.test(url)).map(url => url.replace(/^.*\/birds-plates\//, '')).sort())
+    .toEqual(shown.map(plate => `${plate.id}.webp`).sort())
 })

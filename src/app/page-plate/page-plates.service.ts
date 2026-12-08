@@ -1,11 +1,8 @@
 import { HttpClient } from '@angular/common/http'
 import { Injectable, inject } from '@angular/core'
-import { Store } from '@ngrx/store'
 import { Observable, combineLatest, of } from 'rxjs'
-import { catchError, distinctUntilChanged, map, shareReplay, startWith, switchMap } from 'rxjs/operators'
+import { catchError, map, shareReplay, startWith } from 'rxjs/operators'
 import { PLATE_PACK, PlateCredit, PlatesService } from '../plates/plates.service'
-import { AppState } from '../store/app.interfaces'
-import { pageShowsPlate } from '../store/asset-packs'
 import { PlateBox, heightAt } from './plate-frame'
 
 /**
@@ -43,16 +40,20 @@ export interface PlateFrame {
 type PlateBoxes = Record<string, PlateBox>
 
 /**
- * Whether a card's page shows a plate, and what its credit is: the one question the page asks.
- * The answer is `null` for a card the pack has no plate for and for a visitor who has not chosen
- * the plates (`pageShowsPlate`), at once and with no request. Otherwise it is the plate, first
- * without its credit and then, once the credits are here, with it, or `null` if the file has no
- * credit for the card or cannot be fetched. Where the pack frames its birds the same holds for
- * the file of boxes: it is asked for with the credits, and a plate without its box is no plate.
+ * Whether a card's page shows a plate, and what its credit is: the one question the page asks,
+ * and `plateOf()` is the one place that decides who is shown a plate there. It is every visitor,
+ * on the page of every card the pack has a plate for: the answer does not ask what is chosen as
+ * "Bird display", which is about how the cards themselves are painted (`showsPlate` and
+ * `cardArtUrl` in asset-packs.ts). The plate stands on the page beside the card, never in its place.
+ *
+ * The answer is `null` for a card the pack has no plate for, at once and with no request.
+ * Otherwise it is the plate, first without its credit and then, once the credits are here, with
+ * it, or `null` if the file has no credit for the card or cannot be fetched. Where the pack
+ * frames its birds the same holds for the file of boxes: it is asked for with the credits, and a
+ * plate without its box is no plate.
  */
 @Injectable({ providedIn: 'root' })
 export class PagePlates {
-  private store = inject<Store<{ app: AppState }>>(Store)
   private http = inject(HttpClient)
   private credits = inject(PlatesService)
   private pack = inject(PLATE_PACK)
@@ -65,17 +66,12 @@ export class PagePlates {
     const picture = this.pack.picture(id)
     const height = this.frameHeight(id)
     const framed = (box: PlateBox | null) => height === null ? {} : { frame: { height, box } }
-    return this.store.select(({ app }) => pageShowsPlate(app.assetPack)).pipe(
-      distinctUntilChanged(),
-      switchMap(shown => shown
-        ? combineLatest([this.credits.credits(), height === null ? of(null) : this.boxes()]).pipe(
-          map(([credits, boxes]): Plate | null =>
-            credits[id] && (!boxes || boxes[id])
-              ? { picture, ...this.larger(id, credits[id], boxes?.[id]), credit: credits[id], ...framed(boxes?.[id]) }
-              : null),
-          startWith<Plate | null>({ picture, credit: null, ...framed(null) }),
-        )
-        : of(null)),
+    return combineLatest([this.credits.credits(), height === null ? of(null) : this.boxes()]).pipe(
+      map(([credits, boxes]): Plate | null =>
+        credits[id] && (!boxes || boxes[id])
+          ? { picture, ...this.larger(id, credits[id], boxes?.[id]), credit: credits[id], ...framed(boxes?.[id]) }
+          : null),
+      startWith<Plate | null>({ picture, credit: null, ...framed(null) }),
     )
   }
 
