@@ -1143,7 +1143,7 @@ So no browser test changes when a line does, as none changes with the flag of th
 `e2e/own-origin.spec.ts` checks the fonts (a first visit asks no other host for anything while the banner waits,
 but,
 under the published name,
-the counter for the count of the visit,
+the counters for what the build's two count lines count of the visit (with a views address the view of each page that is loaded beside the visit itself),
 and each of Jost,
 Open Sans,
 Pangolin and Material Icons is drawn from a file the site served,
