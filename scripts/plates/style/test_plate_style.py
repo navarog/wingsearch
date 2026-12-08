@@ -61,9 +61,15 @@ def scan_pixels(scene=False, frame=False, at_edge=False, pale=False, small=False
 class Plate:
     """A folder with a scan, its masks and a record."""
 
-    def __init__(self, ops, outcome="fade", grow_bird=0, shrink_masks=0, **kind):
+    def __init__(self, ops, outcome="fade", grow_bird=0, shrink_masks=0, twice=False, half=False, **kind):
         self.folder = Path(tempfile.mkdtemp(prefix="plate-style-test-"))
         pixels, bird, trunk = scan_pixels(**kind)
+        if twice:
+            # a scan with twice the pixels: more than a card's page draws, so its larger picture is made smaller
+            pixels, bird, trunk = (part.repeat(2, axis=0).repeat(2, axis=1) for part in (pixels, bird, trunk))
+        if half:
+            # a scan with half the pixels: hardly more of the bird than the card's picture has
+            pixels, bird, trunk = (part[::2, ::2] for part in (pixels, bird, trunk))
         self.scan = self.folder / "scan.png"
         Image.fromarray(pixels).save(self.scan)
         if grow_bird:
@@ -502,6 +508,225 @@ class Paint(unittest.TestCase):
         self.assertTrue(numbers["ok"], numbers)
         self.assertEqual((numbers["opacity_off"], numbers["loss"], numbers["block"]), (0, 0.0, 0.0))
         self.assertEqual(ps.sha256(ps.measure(plate.record, plate.scan, plate.folder)[1]), ps.sha256(theirs))
+
+
+def laid(larger, box):
+    """A larger picture made small to a box of the card's picture (left, top, right, bottom), as a
+    card's page lays it: its opacity on the card."""
+    pixels = ps.decode(larger)
+    left, top, right, bottom = box
+    small = ps.scaled(pixels[..., :3], pixels[..., 3].astype(np.float32) / 255.0, (0, 0, pixels.shape[1], pixels.shape[0]), (right - left, bottom - top))
+    out = np.zeros((ps.CARD_H, ps.CARD_W), np.float32)
+    out[top:bottom, left:right] = small[..., 3]
+    return out
+
+
+def middle(opacity):
+    """Where a picture's opacity has its middle, across and down."""
+    ys, xs = np.mgrid[0:opacity.shape[0], 0:opacity.shape[1]]
+    return float((opacity * xs).sum() / opacity.sum()), float((opacity * ys).sum() / opacity.sum())
+
+
+def shown_on(card):
+    ys, xs = np.nonzero(card[..., 3] > 0)
+    return int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1
+
+
+class Larger(unittest.TestCase):
+    """The larger picture of an edited plate, for a card's page: the same edit at another size."""
+
+    def test_it_is_the_same_edit_at_the_size_the_packs_rule_gives_and_lies_where_the_cards_picture_has_the_bird(self):
+        for ops, kind in ((FADE, {}), (SCENE_OFF, {"scene": True})):
+            plate = Plate(ops, twice=True, **kind)
+            self.addCleanup(plate.close)
+            made = plate.make()
+            larger, plan, state = ps.make_large(plate.record, plate.scan, plate.folder, made)
+            picture = Image.open(io.BytesIO(larger))
+            # the cutter's rule: fitted into its box for a page, and never larger than that part of the scan
+            self.assertEqual(list(picture.size), plan["size"])
+            self.assertEqual(tuple(plan["size"]), ps.cutter.page_size(*plan["scan"]))
+            self.assertEqual(picture.mode, "RGBA")
+            self.assertLess(plan["size"][1], plan["scan"][1])
+            self.assertEqual(plan["quality"], ps.cutter.LARGE_QUALITY)          # made smaller than the scan has it
+            self.assertGreaterEqual(plan["size"][0], ps.cutter.WORTH * plan["card"][0])
+            self.assertEqual(ps.large_entry(larger, plan), {"size": plan["size"], "bytes": len(larger), "sha256": ps.sha256(larger), "scan": plan["scan"]})
+            # same scan, record and masks, same bytes; and on its own or with the card's picture, the same
+            self.assertEqual(ps.sha256(ps.make_large(plate.record, plate.scan, plate.folder)[0]), ps.sha256(larger))
+            # it holds the part of the plate the card's picture shows: the fade begins at nothing, so
+            # the card's picture begins inside the box the edit fitted, and so does this one
+            card = ps.decode(made[0])
+            box, part = state["box"], plan["box"]
+            self.assertTrue(box[0] <= part[0] < part[2] <= box[2] and box[1] <= part[1] < part[3] <= box[3])
+            self.assertLess(part[3], box[3])
+            left, top, right, bottom = shown_on(card)
+            self.assertEqual([right - left, bottom - top], plan["card"])
+            # laid into that box of the card's picture, as a page lays it, it is the card's picture
+            small = laid(larger, (left, top, right, bottom))
+            theirs = card[..., 3].astype(np.float32)
+            (ax, ay), (bx, by) = middle(small), middle(theirs)
+            self.assertLess(max(abs(ax - bx), abs(ay - by)), 0.25, ops)
+            self.assertLess(float(np.abs(small - theirs)[(small > 0) | (theirs > 0)].mean()), 2.5, ops)
+            # the planted fault: the whole box the edit fitted, laid into the same box, lies lower by the rows the fade hides
+            whole = ps.page_webp(ps.to_page(state["rgb"], state["alpha"], box, ps.cutter.page_size(box[2] - box[0], box[3] - box[1])), plan)
+            self.assertGreater(abs(middle(laid(whole, (left, top, right, bottom)))[1] - by), 0.25, ops)
+
+    def test_where_the_size_is_the_scans_own_nothing_is_scaled(self):
+        plate = Plate(SCENE_OFF, scene=True)
+        self.addCleanup(plate.close)
+        larger, plan, state = ps.make_large(plate.record, plate.scan, plate.folder)
+        self.assertEqual(plan["size"], plan["scan"])
+        self.assertEqual(plan["quality"], ps.cutter.WHOLE_QUALITY)
+        x0, y0, x1, y1 = plan["box"]
+        pixels = ps.to_page(state["rgb"], state["alpha"], plan["box"], plan["size"])
+        (ox, oy) = state["base"]["origin"]
+        file = np.asarray(Image.open(plate.scan).convert("RGB"))[oy + y0:oy + y1, ox + x0:ox + x1]
+        shows = pixels[..., 3] > 0
+        self.assertGreater(int(shows.sum()), 20000)
+        self.assertTrue(np.array_equal(pixels[..., :3][shows], file[shows]))            # the scan file's own pixels
+        self.assertTrue(np.array_equal(pixels[..., 3], np.round(state["alpha"][y0:y1, x0:x1] * 255).astype(np.uint8)))
+        self.assertTrue((pixels[..., :3][~shows] == 0).all())
+        self.assertEqual(list(Image.open(io.BytesIO(larger)).size), plan["size"])
+
+    def test_a_fade_covers_the_same_part_of_the_plate_in_both_pictures(self):
+        plate = Plate(FADE, twice=True)
+        self.addCleanup(plate.close)
+        made = plate.make()
+        larger, plan, state = ps.make_large(plate.record, plate.scan, plate.folder, made)
+        card, pixels = ps.decode(made[0]), ps.decode(larger)
+        times = plan["size"][1] / plan["card"][1]                 # pixels of the larger picture to a pixel of the card's
+        self.assertGreater(times, 2.5)
+        on_card = ps.fade_width(card[..., 3], "bottom", ps.mask_to_card(state["bird"], state["box"]))
+        on_page = ps.fade_width(pixels[..., 3], "bottom", ps.mask_to_page(state["bird"], plan["box"], plan["size"]))
+        # 24 card px in the record: the same stretch of the trunk in both, not 24 pixels of the larger picture
+        self.assertGreater(on_card, ps.FADE_MIN)
+        self.assertAlmostEqual(on_page / times, on_card, delta=1.5)
+        self.assertGreater(on_page, 2 * on_card)
+
+        # where the trunk is half faded, in pixels of the scan, read from each picture
+        def half_way(alpha, top, rows_of_the_scan):
+            column = alpha[:, alpha.shape[1] // 2].astype(np.float32)
+            below = np.flatnonzero(column >= 128)
+            return top + (below[-1] + 0.5) * rows_of_the_scan / alpha.shape[0]
+        left, top, right, bottom = shown_on(card)
+        x0, y0, x1, y1 = plan["box"]
+        from_card = half_way(card[top:bottom, left:right, 3], y0, y1 - y0)
+        from_page = half_way(pixels[..., 3], y0, y1 - y0)
+        self.assertLess(abs(from_card - from_page), (y1 - y0) / (bottom - top))        # within a pixel of the card
+
+    def test_a_scan_with_hardly_more_of_the_bird_than_the_card_gets_none(self):
+        plate = Plate(FADE, half=True)
+        self.addCleanup(plate.close)
+        larger, plan, _ = ps.make_large(plate.record, plate.scan, plate.folder)
+        self.assertIsNone(larger)
+        self.assertFalse(plan["worth"])
+        self.assertTrue(plan["small"])                                  # an upscaler's case, and none is run on an edited plate
+        self.assertLess(plan["size"][0], ps.cutter.WORTH * plan["card"][0])
+        self.assertEqual(ps.measure_large(plate.record, plate.scan, plate.folder), (None, None))
+        # a record that pins one all the same
+        entry = {"size": plan["size"], "bytes": 1, "sha256": "0" * 64, "scan": plan["scan"]}
+        faults = ps.large_faults(dict(plate.record, large=entry), plate.scan, plate.folder, plate.make(), plate.folder / "none.webp")
+        self.assertEqual(len(faults), 1)
+        self.assertIn("its record pins a larger picture, and the rule gives it none", faults[0])
+
+    def test_a_plate_that_is_left_as_it_is_has_no_larger_picture_of_this_tool(self):
+        plate = Plate([], outcome="no-change")
+        self.addCleanup(plate.close)
+        self.assertEqual(ps.make_large(plate.record, plate.scan, plate.folder), (None, None, None))
+
+
+def paper_mixed_into_the_page(true_to_page):
+    """The same fault as paper_mixed_in, planted in the step that scales to the page."""
+    def faulty(rgb, alpha, box, size, gain=None):
+        out = true_to_page(rgb, alpha, box, size, gain).astype(np.float32)
+        a = out[..., 3:4] / 255.0
+        out[..., :3] = out[..., :3] * a + np.array(ps.PAPER, np.float32) * (1.0 - a)
+        return np.round(out).astype(np.uint8)
+    return faulty
+
+
+class LargerChecks(unittest.TestCase):
+    """Nothing is painted at the larger size either: `colours` and `paint` on the larger picture,
+    against the scan file's own pixels under the record's opacity, with a fault planted for each."""
+
+    def setUp(self):
+        self.plate = Plate(SCENE_OFF, outcome="remove-background", scene=True, twice=True)
+        self.addCleanup(self.plate.close)
+        self.larger, self.plan, _ = ps.make_large(self.plate.record, self.plate.scan, self.plate.folder)
+
+    def measure(self, picture=None):
+        return ps.measure_large(self.plate.record, self.plate.scan, self.plate.folder, picture)[0]
+
+    def test_the_tools_own_larger_picture_passes(self):
+        numbers = self.measure(self.larger)
+        self.assertTrue(numbers["ok"], numbers)
+        self.assertEqual(numbers["size"]["picture"], self.plan["size"])
+        self.assertGreater(numbers["colours"]["pixels"], 50000)
+        self.assertEqual((numbers["colours"]["bias"], numbers["colours"]["block"]), ([0.0, 0.0, 0.0], 0.0))
+        self.assertGreater(numbers["paint"]["half_clear"], 5000)
+        self.assertEqual((numbers["paint"]["opacity_off"], numbers["paint"]["bias"], numbers["paint"]["block"]), (0, [0.0, 0.0, 0.0], 0.0))
+        self.assertEqual(self.measure(), numbers)                   # measured on the picture it makes itself, the same
+
+    def test_a_paper_tone_mixed_into_a_fade_fails(self):
+        with mock.patch.object(ps, "to_page", paper_mixed_into_the_page(ps.to_page)):       # the fault is in the tool itself
+            data = ps.make_large(self.plate.record, self.plate.scan, self.plate.folder)[0]
+            numbers = self.measure(data)
+        self.assertNotEqual(ps.sha256(data), ps.sha256(self.larger))
+        self.assertTrue(np.array_equal(ps.decode(data)[..., 3], ps.decode(self.larger)[..., 3]))    # the opacity is as it was
+        self.assertGreater(max(numbers["paint"]["bias"]), ps.PAINT_BIAS_MAX)
+        self.assertFalse(numbers["paint"]["ok"], numbers["paint"])
+        self.assertFalse(numbers["ok"])
+        self.assertTrue(numbers["colours"]["ok"])           # the bird's core does not see it
+
+    def test_a_tone_mixed_in_by_the_fade_itself_fails(self):
+        with mock.patch.object(ps, "edit", faulty_edit(tone_where_it_fades)):               # the fault is in an operation
+            data = ps.make_large(self.plate.record, self.plate.scan, self.plate.folder)[0]
+            numbers = self.measure(data)
+        self.assertNotEqual(ps.sha256(data), ps.sha256(self.larger))
+        self.assertFalse(numbers["paint"]["ok"], numbers["paint"])
+
+    def test_a_bird_made_a_little_darker_fails(self):
+        with mock.patch.object(ps, "edit", faulty_edit(darker_bird)):                       # the fault is in an operation
+            data = ps.make_large(self.plate.record, self.plate.scan, self.plate.folder)[0]
+            numbers = self.measure(data)
+        self.assertLess(max(numbers["colours"]["bias"]), -4.0, numbers["colours"])          # a tenth of a dark bird
+        self.assertFalse(numbers["colours"]["ok"])
+        self.assertFalse(numbers["ok"])
+        # and four levels, painted into the file
+        pixels = ps.decode(self.larger).copy()
+        pixels[..., :3] = np.clip(pixels[..., :3].astype(np.int32) + 4, 0, 255)
+        self.assertFalse(self.measure(ps.page_webp(pixels, self.plan))["colours"]["ok"])
+
+    def test_another_mask_fails(self):
+        other = Plate(SCENE_OFF, outcome="remove-background", scene=True, twice=True, grow_bird=8)
+        self.addCleanup(other.close)
+        # the picture that mask makes has a rim of the scene round the bird; where the rim makes the part
+        # the card shows another one, the picture is another size than the record's, and that alone is red
+        data, plan, state = ps.make_large(other.record, other.scan, other.folder)
+        numbers = self.measure(data)
+        self.assertFalse(numbers["ok"])
+        if plan["size"] != self.plan["size"]:
+            self.assertFalse(numbers["size"]["ok"])
+            self.assertEqual(numbers["size"]["rule"], self.plan["size"])
+        # the same part of the plate at the record's size, with that mask's opacity
+        same = ps.page_webp(ps.to_page(state["rgb"], state["alpha"], self.plan["box"], self.plan["size"]), self.plan)
+        numbers = self.measure(same)
+        self.assertTrue(numbers["size"]["ok"])
+        self.assertGreater(numbers["paint"]["opacity_off_share"], ps.OPACITY_OFF_MAX)
+        self.assertFalse(numbers["paint"]["ok"], numbers["paint"])
+        self.assertFalse(numbers["ok"])
+
+    def test_the_cutters_cut_out_alone_fails(self):
+        # the plate before its edit, as the cutter makes a larger picture of it: the scene is still behind the bird
+        ex, _ = ps.cutter.cut_out(self.plate.scan)
+        plain = ps.cutter.to_page(ex)
+        theirs = ps.cutter.webp_bytes(plain, ps.cutter.quality(plain.size, ps.cutter.bird(ex).size))
+        numbers = self.measure(theirs)
+        self.assertFalse(numbers["ok"], numbers)
+        # the cutter's own check says so of a record that pins it beside an edit, and passes the tool's own
+        record = {"edit": {"outcome": "remove-background"}, "large": ps.cutter.pinned(theirs, ex)}
+        self.assertIn("the picture is the cut-out alone, which is the plate before its edit", ps.cutter.large_problems(ex, record, None)[0])
+        self.assertEqual(ps.cutter.large_problems(ex, dict(record, large=ps.large_entry(self.larger, self.plan)), None), [])
+        self.assertIn("is made by style/plate_style.py", ps.cutter.large_problems(ex, dict(record, large=dict(record["large"], upscaled={})), None)[0])
 
 
 def faulty_edit(change):
@@ -958,6 +1183,132 @@ class Pack(unittest.TestCase):
         self.records.write_text(good)
         decisions.unlink()
         self.assertIn("the pack's picture is not the edited picture the record pins", self.check().stderr)
+
+    def large(self, *more):
+        return run("large", "--id", 7, "--scan", self.plate.scan, *self.where, *more)
+
+    def test_the_larger_picture_of_an_edit_is_pinned_and_the_pack_is_held_to_it(self):
+        self.apply()
+        self.assertEqual(self.pin().returncode, 0)
+        before = self.records.read_text()
+        file = self.pack / "large" / "7.webp"
+        # made, to be looked at: nothing of the pack changes
+        looked = self.large("--out", self.plate.folder / "larger")
+        self.assertEqual(looked.returncode, 0, looked.stderr)
+        self.assertIn('"large": {"size": [', looked.stdout)
+        self.assertIn("checks pass", looked.stdout)
+        data = (self.plate.folder / "larger" / "7.webp").read_bytes()
+        self.assertEqual((self.records.read_text(), file.exists()), (before, False))
+        # pinned: the file, and one line of the pack's record
+        pinned = self.large("--pin")
+        self.assertEqual(pinned.returncode, 0, pinned.stderr)
+        after = self.records.read_text()
+        self.assertEqual([i for i, (a, b) in enumerate(zip(before.split("\n"), after.split("\n"))) if a != b], [3])
+        plate = self.plates()["7"]
+        self.assertEqual(list(plate)[-2:], ["edit", "large"])           # at the plate's level, as every other plate's
+        entry = plate["large"]
+        self.assertEqual(sorted(entry), ["bytes", "scan", "sha256", "size"])
+        self.assertEqual((entry["bytes"], entry["sha256"]), (len(data), ps.sha256(data)))
+        self.assertEqual(tuple(entry["size"]), ps.cutter.page_size(*entry["scan"]))
+        self.assertEqual(file.read_bytes(), data)
+        self.assertEqual(plate["edit"], json.loads(before)["plates"]["7"]["edit"])
+        ok = self.check("--green")
+        self.assertEqual(ok.returncode, 0, ok.stderr)
+        self.assertIn("1 of them have a larger picture for a card's page: each is made again byte for byte", ok.stdout)
+        self.assertIn("its colours and its opacity are the scan file's own at that size", ok.stdout)
+        # a plate that was not edited has the cutter's larger picture, not this tool's
+        self.assertIn("was not edited after the cut", run("large", "--id", 8, "--scan", self.plate.scan, *self.where).stderr)
+
+        # the planted faults, one at a time
+        good = self.records.read_text()
+
+        def change(alter):
+            whole = json.loads(good)
+            alter(whole["plates"]["7"])
+            self.records.write_text(json.dumps(whole))
+
+        file.write_bytes(data + b"0")                                       # the pack's file is another picture
+        self.assertIn("7 Test Bird: the pack's larger picture is not the one the record pins", self.check().stderr)
+        file.unlink()                                                       # the file is gone
+        self.assertIn("the pack's larger picture is not the one the record pins", self.check().stderr)
+        # the cutter's cut-out alone, the plate before its edit, with its own pins in the record
+        ex, _ = ps.cutter.cut_out(self.plate.scan, {"threshold": 38})
+        plain = ps.cutter.to_page(ex)
+        theirs = ps.cutter.webp_bytes(plain, ps.cutter.quality(plain.size, ps.cutter.bird(ex).size))
+        self.assertNotEqual(theirs, data)
+        file.write_bytes(theirs)
+        change(lambda plate: plate.update(large=ps.cutter.pinned(theirs, ex)))
+        refused = self.check()
+        self.assertNotEqual(refused.returncode, 0)
+        # it holds the whole box of the cut where the edit's holds the part the card shows, so it is another
+        # size for other pixels of the scan; were it the same, it would be other bytes
+        self.assertTrue("7 Test Bird: its \"large\" is [" in refused.stderr
+                        or "7 Test Bird: the larger picture made now is not the one the record pins" in refused.stderr, refused.stderr)
+        # the edit's own size and pixels of the scan, with the cut-out's bytes
+        change(lambda plate: plate.update(large=dict(entry, bytes=len(theirs), sha256=ps.sha256(theirs))))
+        refused = self.check()
+        self.assertNotEqual(refused.returncode, 0)
+        self.assertIn("7 Test Bird: the larger picture made now is not the one the record pins", refused.stderr)
+        self.assertIn("the cutter's cut-out alone is the plate before its edit", refused.stderr)
+        file.write_bytes(data)
+        change(lambda plate: plate["large"].update(size=[entry["size"][0] - 1, entry["size"][1]]))      # a size the rule does not give
+        self.assertIn(f"its \"large\" is [{entry['size'][0] - 1}, {entry['size'][1]}]", self.check().stderr)
+        change(lambda plate: plate["large"].update(upscaled={"by": "an upscaler"}))
+        self.assertIn("its \"large\" names an upscaler", self.check().stderr)
+        change(lambda plate: plate.pop("large"))                            # a file that no record pins
+        self.assertIn("7 Test Bird: large/7.webp is in the pack, and the plate's record has no \"large\" that pins it", self.check().stderr)
+        change(lambda plate: plate["edit"]["ops"][0].update(width=30))      # an operation's number, and both pictures left as they were
+        both = self.check().stderr
+        self.assertIn("7 Test Bird: the picture made now is not the one the record pins", both)
+        self.assertIn("7 Test Bird: the larger picture made now is not the one the record pins", both)
+        self.records.write_text(good)
+        self.assertEqual(self.check().returncode, 0)
+        # another file given as the scan
+        other = self.plate.folder / "other.png"
+        Image.new("RGB", (40, 40), "white").save(other)
+        refused = run("large", "--id", 7, "--scan", other, "--pin", *self.where)
+        self.assertIn("the scan is not the file the pack's record names", refused.stderr)
+        self.assertEqual(self.records.read_text(), good)
+
+        # held back: the record keeps the larger picture's pins, and the pack has no file
+        decisions = self.records.with_name("decisions.json")
+        decisions.write_text(json.dumps({"held": {"about": "the plates that are held back", "7": {"why": "for this test"}}}))
+        (self.pack / "7.webp").unlink()
+        self.assertIn("7 Test Bird: the plate is held back, and the pack has a larger picture of it", self.check().stderr)
+        file.unlink()
+        self.assertEqual(self.check().returncode, 0)
+        decisions.unlink()
+        (self.pack / "7.webp").write_bytes((self.made / "7.webp").read_bytes())
+        file.write_bytes(data)
+
+        # taken out again: the file and the entry, and nothing else of the record
+        away = self.large("--take-out")
+        self.assertEqual(away.returncode, 0, away.stderr)
+        self.assertEqual((self.records.read_text(), file.exists()), (before, False))
+        ok = self.check()
+        self.assertEqual(ok.returncode, 0, ok.stderr)
+        self.assertIn("0 of them have a larger picture", ok.stdout)
+        self.assertIn("it has no larger picture", self.large("--take-out").stdout)
+
+    def test_an_edit_that_is_pinned_takes_the_larger_picture_of_the_plate_before_it_away(self):
+        # the plate had the cutter's larger picture while it was not edited
+        ex, _ = ps.cutter.cut_out(self.plate.scan, {"threshold": 38})
+        plain = ps.cutter.to_page(ex)
+        theirs = ps.cutter.webp_bytes(plain, ps.cutter.quality(plain.size, ps.cutter.bird(ex).size))
+        (self.pack / "large").mkdir()
+        (self.pack / "large" / "7.webp").write_bytes(theirs)
+        whole = json.loads(self.records.read_text())
+        whole["plates"]["7"]["large"] = ps.cutter.pinned(theirs, ex)
+        text = self.records.read_text().split("\n")
+        text[3] = ' "7": ' + json.dumps(whole["plates"]["7"], ensure_ascii=False) + ","
+        self.records.write_text("\n".join(text))
+        self.apply()
+        pinned = self.pin()
+        self.assertEqual(pinned.returncode, 0, pinned.stderr)
+        self.assertIn("Its larger picture was the plate before this edit and is taken out of the pack", pinned.stdout)
+        self.assertNotIn("large", self.plates()["7"])
+        self.assertFalse((self.pack / "large" / "7.webp").exists())
+        self.assertEqual(self.check().returncode, 0)
 
     def test_the_import_writes_the_same_words_as_the_tool(self):
         """The pack's import writes what a credit adds from the operations, by a table of its own:

@@ -5,6 +5,8 @@
     plate_style.py apply   --record <work folder>/<id>.json --scan <scan> --out <folder> [--write] [--base <pack picture>]
     plate_style.py measure --record <work folder>/<id>.json --scan <scan> [--picture <file.webp>]
     plate_style.py pin     --record <work folder>/<id>.json --scan <scan> --picture <folder>/<id>.webp
+    plate_style.py large   --id <id> --scan <scan> [--out <folder>] [--pin]
+    plate_style.py large   --id <id> --take-out
     plate_style.py check   --scans <folder> [--green]
     plate_style.py check   --records <work folder> --scans <folder> [--green]
 
@@ -29,14 +31,32 @@ pin      puts a decided edit into the pack: the plate's "edit" in scripts/plates
          the picture into the pack. It first makes the picture again and measures it: a picture
          that is not what the record makes, a red check, a record that is held, or a scan, a cut
          or a base picture that is not the pack's own is refused. A plate that is left as it is
-         has no "edit" and nothing to pin. Afterwards run scripts/plates/import-plates.py and
-         scripts/plates/plate-boxes.mjs, as after any change of a picture.
+         has no "edit" and nothing to pin. A larger picture that the plate's record pinned
+         until then is the plate before the edit, and goes with it. Afterwards run
+         scripts/plates/import-plates.py and scripts/plates/plate-boxes.mjs, as after any change
+         of a picture.
+large    the larger picture of an edited plate of the pack, for a card's page on a screen with more
+         device pixels than CSS pixels: the same edit (the scan, the operations and the masks the
+         record pins, run once), and then the part of the plate that the card's picture shows,
+         scaled to the size the pack's rule gives (the cutter's PAGE_BOX, never larger than that
+         part is in the scan, worth a file from the cutter's WORTH) where the card's picture is
+         scaled to the card. Scaled the same way, colours weighted by opacity, and not sharpened;
+         where the size is the scan's own, nothing is scaled. Written at the WebP quality of its
+         kind (the cutter's quality()). It says what the record's entry is, or why the plate gets
+         none. --out writes the picture into a folder, to be looked at; --pin puts it into the
+         pack (large/<id>.webp) and its entry into the plate's record ("large": the size, the
+         bytes, the SHA-256, and the size in the scan of the part it holds), after measuring
+         `colours` and `paint` on it at its own size; --take-out takes both away again.
 check    without --records: every plate of the pack's record that has an "edit". The picture is
          made again from the scan the record names, the operations and the masks in masks/, and
          compared, byte for byte, with what the record pins and with the pack's file; the credit
          must be the words the operations make; a bird's mask that a model made must have its
-         box-cut number; every file in masks/ must be one a record names. With --green every
-         plate is measured again as well, and a red check fails.
+         box-cut number; every file in masks/ must be one a record names. A larger picture
+         that such a plate's record pins is made again as well and compared the same way; one
+         that the rule does not give, one that is another picture (the cutter's cut-out alone,
+         which is the plate before its edit) and a file in large/ that the record does not pin
+         are named. With --green every plate is measured again as well, its larger picture at
+         that picture's own size, and a red check fails.
          With --records <work folder>: the same for the records of a work folder. There a
          "no-change" or "hold" record must pin the pack's own file, and a record whose stored
          checks are red is named and passed (a record may be kept to show a fault) unless
@@ -132,6 +152,7 @@ REPO = PLATES.parents[1]
 PACK_RECORDS = PLATES / "records.json"
 PACK = REPO / "src/assets/cards/birds-plates"
 MASKS = HERE / "masks"
+LARGE = "large"                                        # the pack's folder of larger pictures, and their entry in a plate's record
 
 
 def load_cutter():
@@ -381,24 +402,36 @@ def resize(channel, size):
     return np.asarray(Image.fromarray(np.ascontiguousarray(channel, dtype=np.float32), "F").resize(size, Image.LANCZOS))
 
 
-def to_card(rgb, alpha, box, gain=None):
-    """Scale the box to the card. Colours are weighted by opacity, so that a pixel that was left
-    out gives nothing to its neighbours."""
+def scaled(rgb, alpha, box, size, gain=None):
+    """A box of the cutter's window at a size, as RGBA. Colours are weighted by opacity, so that a
+    pixel that was left out gives nothing to its neighbours. Where the size is the box's own,
+    nothing is scaled: the pixels are the scan's, under the opacity."""
     x0, y0, x1, y1 = box
-    s, size, corner = fit(box)
     a = alpha[y0:y1, x0:x1]
     colours = rgb[y0:y1, x0:x1].astype(np.float32)
     if gain is not None:
         colours = np.clip(np.round(colours * gain), 0, 255)
+    out = np.zeros((size[1], size[0], 4), np.uint8)
+    if tuple(size) == (x1 - x0, y1 - y0):
+        level = np.round(np.clip(a, 0.0, 1.0) * 255).astype(np.uint8)
+        out[..., :3] = np.where(level[..., None] >= 1, np.clip(np.round(colours), 0, 255), 0).astype(np.uint8)
+        out[..., 3] = level
+        return out
     small_a = np.clip(resize(a, size), 0.0, 1.0)
-    out = np.zeros((CARD_H, CARD_W, 4), np.uint8)
-    region = (slice(corner[1], corner[1] + size[1]), slice(corner[0], corner[0] + size[0]))
     seen = small_a >= 0.5 / 255
     for c in range(3):
         weighted = resize(colours[..., c] * a, size)
         value = np.where(seen, weighted / np.maximum(small_a, 1e-6), 0.0)
-        out[region + (c,)] = np.clip(np.round(value), 0, 255).astype(np.uint8)
-    out[region + (3,)] = np.round(small_a * 255).astype(np.uint8)
+        out[..., c] = np.clip(np.round(value), 0, 255).astype(np.uint8)
+    out[..., 3] = np.round(small_a * 255).astype(np.uint8)
+    return out
+
+
+def to_card(rgb, alpha, box, gain=None):
+    """Scale the box to the card, and lay it where the cutter lays a cut-out."""
+    _, size, corner = fit(box)
+    out = np.zeros((CARD_H, CARD_W, 4), np.uint8)
+    out[corner[1]:corner[1] + size[1], corner[0]:corner[0] + size[0]] = scaled(rgb, alpha, box, size, gain)
     return out
 
 
@@ -422,6 +455,85 @@ def make(record, scan, folder):
     state = edit(record, scan, folder)
     pixels = to_card(state["rgb"], state["alpha"], state["box"], state["gain"])
     return webp(pixels), state
+
+
+# ----------------------------------------------------------------------------------------------
+# The larger picture of an edited plate, for a card's page on a screen with more device pixels than
+# CSS pixels (large/<id>.webp in the pack). It is the same edit: one edit(), and then the step that
+# scales to the card scales the same part of the plate to the page's size instead. So a mask, a
+# removed background and a fade are in both pictures at the same places of the plate: a fade is a
+# width in pixels of the scan once the edit has run, not a number of pixels of either picture.
+# The cutter's own larger picture of such a plate would be the cut-out alone, the plate before its
+# edit. The size, what is worth a file and the WebP quality are the cutter's rule and numbers.
+# ----------------------------------------------------------------------------------------------
+
+def shown_box(card, box):
+    """The part of the plate that the card's picture shows, in whole pixels of the cutter's window,
+    and its size on the card. It is the box the edit fitted to the card, less what lies outside the
+    card's first and last pixel that is not fully clear: a fade begins at nothing, so the card's
+    picture can begin a row or two inside the box. A card's page lays the larger picture into the
+    box round those pixels of the card's picture (plate-boxes.json), so this is the part of the
+    plate the larger picture holds. `card` is the card's picture, decoded."""
+    x0, y0, x1, y1 = box
+    _, (nw, nh), (cx, cy) = fit(box)
+    seen = card[cy:cy + nh, cx:cx + nw, 3] > 0
+    across, down = np.flatnonzero(seen.any(axis=0)), np.flatnonzero(seen.any(axis=1))
+    if len(across) == 0:
+        sys.exit("nothing is left of the picture")
+    left, right, top, bottom = int(across[0]), int(across[-1]) + 1, int(down[0]), int(down[-1]) + 1
+    kx, ky = (x1 - x0) / nw, (y1 - y0) / nh
+    part = (x0 + round(left * kx), y0 + round(top * ky), x0 + round(right * kx), y0 + round(bottom * ky))
+    return part, (right - left, bottom - top)
+
+
+def page_plan(state, card):
+    """Where a plate's larger picture comes from and how large it is, by the pack's rule: the part
+    of the plate the card shows, fitted into the cutter's PAGE_BOX and never larger than it is in
+    the scan; worth a file where it is at least WORTH times as wide as that part is on the card;
+    and the WebP quality of its kind."""
+    part, on_card = shown_box(card, state["box"])
+    cw, ch = part[2] - part[0], part[3] - part[1]
+    size = cutter.page_size(cw, ch)
+    worth = size[0] >= cutter.WORTH * on_card[0]
+    return {"box": [int(v) for v in part], "scan": [int(cw), int(ch)], "size": [int(v) for v in size], "card": [int(v) for v in on_card],
+            "worth": bool(worth), "small": bool(cutter.share(cw, ch) < cutter.UPSCALE_BELOW or not worth),
+            "quality": cutter.quality(tuple(size), (cw, ch))}
+
+
+def to_page(rgb, alpha, box, size, gain=None):
+    """The larger picture's pixels: the step that to_card is for the card, for the part of the plate
+    the card shows and at the page's size, with no canvas round it. Nothing is sharpened."""
+    return scaled(rgb, alpha, box, tuple(size), gain)
+
+
+def mask_to_page(mask, box, size):
+    """A mask of the cutter's window as a 0-to-1 picture at the larger picture's size."""
+    x0, y0, x1, y1 = box
+    return np.clip(resize(mask[y0:y1, x0:x1].astype(np.float32), tuple(size)), 0, 1)
+
+
+def page_webp(pixels, plan):
+    return cutter.webp_bytes(Image.fromarray(pixels, "RGBA"), plan["quality"])
+
+
+def large_entry(data, plan):
+    """The record's entry for a larger picture, as the cutter writes one: its size, its bytes and
+    its SHA-256, and the size in the scan of the part of the plate it holds."""
+    return {"size": list(plan["size"]), "bytes": len(data), "sha256": sha256(data), "scan": list(plan["scan"])}
+
+
+def make_large(record, scan, folder, made=None):
+    """The larger picture of a record, as WebP bytes (None where the pack's rule gives none), with
+    where it comes from and what the checks need to know. `made` is what make() returned, where the
+    card's picture was made already: the two pictures come from one edit."""
+    data, state = made if made is not None else make(record, scan, folder)
+    if state is None:
+        return None, None, None
+    plan = page_plan(state, decode(data))
+    if not plan["worth"]:
+        return None, plan, state
+    pixels = to_page(state["rgb"], state["alpha"], plan["box"], plan["size"], state["gain"])
+    return page_webp(pixels, plan), plan, state
 
 
 # ----------------------------------------------------------------------------------------------
@@ -556,14 +668,15 @@ def block_worst(difference, where, block=8):
     return float(np.abs(means[inside]).max())
 
 
-def colours_kept(picture, reference, where):
+def colours_kept(picture, reference, where, encode=webp):
     """How far the picture's colours are from the scan's inside `where`, and how far an encoding of
-    the scan's own colours under the same opacity is: the encoder's loss on the same content."""
+    the scan's own colours under the same opacity is: the encoder's loss on the same content.
+    `encode` is how the picture was written (a larger picture has a WebP quality of its own)."""
     if where.sum() < 64:
         return {"pixels": int(where.sum()), "ok": True, "note": "too few pixels to measure"}
     null = reference.copy()
     null[..., 3] = picture[..., 3]
-    null = decode(webp(null))
+    null = decode(encode(null))
     d_out = picture[..., :3].astype(np.float32) - reference[..., :3].astype(np.float32)
     d_null = null[..., :3].astype(np.float32) - reference[..., :3].astype(np.float32)
     apart = picture[..., :3].astype(np.float32) - null[..., :3].astype(np.float32)
@@ -596,7 +709,7 @@ def stated_gain(record):
     return min(max(target / white, 1 - LEVELS_LIMIT), 1 + LEVELS_LIMIT)
 
 
-def scan_under(state, colours, gain, edited=True):
+def scan_under(state, colours, gain, edited=True, page=None):
     """The picture the record's opacity makes of `colours`, a window of the scan (in measure: the
     scan file's own pixels, from scan_colours, and the record's stated levels factor). It takes the
     opacity and the box from the state and no colour, and it is worked out here and not by to_card,
@@ -604,9 +717,15 @@ def scan_under(state, colours, gain, edited=True):
     held to. An edited picture: every channel times the opacity, scaled, over the scaled opacity. A
     picture that was not edited is the pack's cutter's, and the cutter leaves the scaling to Pillow
     (an RGBA picture, resized in 8 bits); the two ways differ where a hard edge rings, so each kind
-    of picture is held to its own."""
-    x0, y0, x1, y1 = state["box"]
-    _, size, corner = fit(state["box"])
+    of picture is held to its own. `page` is a larger picture's plan: the same for the part of the
+    plate that picture holds, at its size and with no canvas round it."""
+    if page is not None:
+        x0, y0, x1, y1 = page["box"]
+        size, corner, canvas = tuple(page["size"]), (0, 0), (page["size"][1], page["size"][0])
+    else:
+        x0, y0, x1, y1 = state["box"]
+        _, size, corner = fit(state["box"])
+        canvas = (CARD_H, CARD_W)
     colours = colours[y0:y1, x0:x1].astype(np.float32)
     if gain is not None:
         colours = np.clip(np.round(colours * gain), 0, 255)
@@ -623,14 +742,15 @@ def scan_under(state, colours, gain, edited=True):
         whole = np.dstack([colours, np.round(opacity * 255)]).astype(np.uint8)
         small = np.asarray(Image.fromarray(whole, "RGBA").resize(size, Image.LANCZOS)).copy()
         small[small[..., 3] == 0] = 0       # as the cutter's composite leaves a clear pixel
-    out = np.zeros((CARD_H, CARD_W, 4), np.uint8)
+    out = np.zeros(canvas + (4,), np.uint8)
     out[corner[1]:corner[1] + size[1], corner[0]:corner[0] + size[0]] = small
     return out
 
 
-def nothing_painted(picture, expected):
+def nothing_painted(picture, expected, encode=webp):
     """Every pixel that shows at all, not only the bird: its opacity is the record's, and its colour
-    times its opacity is the scan file's (`expected`, from scan_under), encoded as the tool encodes.
+    times its opacity is the scan file's (`expected`, from scan_under), encoded as the tool encodes
+    (`encode`: a larger picture has a WebP quality of its own).
     Colour is weighted by opacity because that is what reaches the page: a tone mixed into a
     half-clear pixel shows as much as the pixel does."""
     a = picture[..., 3].astype(np.float32)
@@ -639,7 +759,7 @@ def nothing_painted(picture, expected):
     off_share = float(off.sum() / max(1, shown.sum()))
     null = expected.copy()
     null[..., 3] = picture[..., 3]
-    null = decode(webp(null))
+    null = decode(encode(null))
     apart = (picture[..., :3].astype(np.float32) - null[..., :3].astype(np.float32)) * (a[..., None] / 255.0)
     soft = (picture[..., 3] >= 1) & (picture[..., 3] < 250)
     out = {"pixels": int(shown.sum()), "opacity_off": int(off.sum()), "opacity_off_share": round(off_share, 4),
@@ -811,6 +931,34 @@ def measure(record, scan, folder, picture=None):
     return out, picture
 
 
+def measure_large(record, scan, folder, picture=None, made=None):
+    """The two checks that hold colour, on the larger picture of a record and at its own size:
+    `colours` and `paint` against the scan file's own pixels under the record's opacity, for the
+    part of the plate that picture holds, worked out apart from the tool's own scaling as they are
+    for the card. `picture` is a file's bytes that claim to be it; without it the picture is made
+    here. (None, None) where the pack's rule gives the record no larger picture."""
+    data, plan, state = make_large(record, scan, folder, made)
+    if data is None:
+        return None, None
+    picture = data if picture is None else picture
+    pixels = decode(picture)
+    size = [int(pixels.shape[1]), int(pixels.shape[0])]
+    out = {"size": {"picture": size, "rule": plan["size"], "of_the_scan": plan["scan"], "ok": size == plan["size"]}}
+    if size == plan["size"]:
+        def encode(p):
+            return page_webp(p, plan)
+        expected = scan_under(state, scan_colours(scan, state), stated_gain(record), page=plan)
+        alpha = pixels[..., 3]
+        if "bird" in state["masks"]:
+            where = ndimage.binary_erosion(mask_to_page(state["bird"], plan["box"], plan["size"]) >= 0.99, iterations=2) & (alpha >= 250)
+        else:
+            where = ndimage.binary_erosion(alpha >= 250, iterations=3)
+        out["colours"] = colours_kept(pixels, expected, where, encode)
+        out["paint"] = nothing_painted(pixels, expected, encode)
+    out["ok"] = all(part.get("ok", True) for part in out.values() if isinstance(part, dict))
+    return out, picture
+
+
 # ----------------------------------------------------------------------------------------------
 
 def find_scans(folder, records):
@@ -841,6 +989,8 @@ def of_the_pack(key, theirs):
     if theirs.get("cut"):
         record["cut"] = theirs["cut"]
     record.update({name: value for name, value in theirs["edit"].items() if name in EDIT_KEYS + ("held",)})
+    if theirs.get(LARGE) is not None:
+        record[LARGE] = theirs[LARGE]           # the plate's larger picture, pinned beside its "edit"
     return record
 
 
@@ -853,17 +1003,42 @@ def held_back(pack_records):
     return {key for key in json.loads(path.read_text()).get("held", {}) if key != "about"}
 
 
+def large_faults(record, scan, folder, made, file, held=False):
+    """What is wrong with an edited plate's larger picture, as its record pins it and as the pack
+    has it. `made` is what make() gave for the record; `file` is where the pack keeps the picture."""
+    entry = record.get(LARGE)
+    if entry is None:
+        return [f"{LARGE}/{file.name} is in the pack, and the plate's record has no \"{LARGE}\" that pins it"] if file.exists() else []
+    if not isinstance(entry, dict) or "upscaled" in entry:
+        return [f"its \"{LARGE}\" names an upscaler: the larger picture of an edited plate is made by this tool, from the scan's own pixels"]
+    data, plan, _ = make_large(record, scan, folder, made)
+    about = f"the part of the plate its card shows is {plan['scan'][0]} by {plan['scan'][1]} px of the scan and {plan['card'][0]} px wide on the card"
+    if data is None:
+        return [f"its record pins a larger picture, and the rule gives it none: {about}, and a larger picture would be "
+                f"{plan['size'][0]} px wide, under {cutter.WORTH} times that"]
+    if [entry.get("size"), entry.get("scan")] != [plan["size"], plan["scan"]]:
+        return [f"its \"{LARGE}\" is {entry.get('size')} for {entry.get('scan')} px of the scan, and the rule gives {plan['size']}: {about}"]
+    if large_entry(data, plan) != entry:
+        return ["the larger picture made now is not the one the record pins: it is the edit's picture at the page's size, "
+                "made from the same scan, operations and masks (the cutter's cut-out alone is the plate before its edit)"]
+    if held:
+        return ["the plate is held back, and the pack has a larger picture of it: run scripts/plates/import-plates.py"] if file.exists() else []
+    if not file.exists() or [file.stat().st_size, sha256(file)] != [entry["bytes"], entry["sha256"]]:
+        return ["the pack's larger picture is not the one the record pins"]
+    return []
+
+
 def check(records, scans, pack, green=False, of_pack=False, masks=MASKS, out=()):
     """`records` is a list of (record, the folder its masks are in). With `of_pack` they are the
     pack's edited plates, and the pack's file of each is held to the record as well; `out` are
     the plates the pack holds back, which have no file there."""
     found = find_scans(scans, [record for record, _ in records])
-    problems, red, held, by_hand = [], [], [], []
+    problems, red, held, by_hand, larger = [], [], [], [], 0
 
-    def checks_of(record, numbers):
+    def checks_of(record, numbers, of="", only=None):
         if numbers is None:
             return
-        failed = [key for key, part in numbers.items() if isinstance(part, dict) and not part.get("ok", True)]
+        failed = [of + key for key, part in numbers.items() if isinstance(part, dict) and not part.get("ok", True) and (only is None or key in only)]
         if failed:
             red.append(f"{record['id']} {record['bird']} ({', '.join(failed)})")
 
@@ -916,7 +1091,7 @@ def check(records, scans, pack, green=False, of_pack=False, masks=MASKS, out=())
         if missing:
             problems.append(f"{name}: not the mask the record pins: {', '.join(map(str, missing))}")
             continue
-        data, _ = make(record, scan, folder)
+        data, state = make(record, scan, folder)
         if data is None:
             problems.append(f"{name}: {record['outcome']} has no operations")
             continue
@@ -931,6 +1106,14 @@ def check(records, scans, pack, green=False, of_pack=False, masks=MASKS, out=())
             elif not file.exists() or [file.stat().st_size, sha256(file)] != pinned:
                 problems.append(f"{name}: the pack's picture is not the edited picture the record pins")
         checks_of(record, measure(record, scan, folder, data)[0] if green else record.get("checks"))
+        if of_pack:
+            # The larger picture of an edited plate is this tool's: the cutter's would be the plate before its edit.
+            wrong = large_faults(record, scan, folder, (data, state), Path(pack) / LARGE / f"{record['id']}.webp", str(record["id"]) in out)
+            problems += [f"{name}: {fault}" for fault in wrong]
+            if record.get(LARGE) is not None and not wrong:
+                larger += 1
+                if green:
+                    checks_of(record, measure_large(record, scan, folder, None, (data, state))[0], "the larger picture's ", ("size", "colours", "paint"))
     if of_pack:
         named = {entry.get("file") for record, _ in records for entry in (record.get("masks") or {}).values()}
         problems += [f"{path.name}: a file in {Path(masks).name}/ that no record names" for path in sorted(Path(masks).glob("*"))
@@ -950,6 +1133,9 @@ def check(records, scans, pack, green=False, of_pack=False, masks=MASKS, out=())
         print(f"{len(records)} edited plates: every picture is made again byte for byte from its scan, its operations and its masks, "
               f"is the pack's file{f' ({away} held back, with no file there)' if away else ''}, and its credit says what its operations did"
               + ("; every check is green." if green else "."))
+        print(f"{larger} of them have a larger picture for a card's page: each is made again byte for byte from the same scan, operations "
+              f"and masks, is the size the pack's rule gives for the part of the plate its card shows, and is the pack's file"
+              + ("; its colours and its opacity are the scan file's own at that size." if green else "."))
     else:
         print(f"{len(records)} records: every edited picture is made again byte for byte, every plate left as it is pins the pack's file, and every credit says what its operations did.")
 
@@ -1034,20 +1220,93 @@ def pin(path, scan, picture, pack_records, pack, masks):
 
     edit = {name_: record[name_] for name_ in EDIT_KEYS if record.get(name_)}
     theirs = dict(theirs, edit=edit)
-    # The pack's record has one plate a line; this plate's line is written again, and no other.
+    # A larger picture that the record pinned is the plate before this edit: it goes, and
+    # `large` makes the edit's own.
+    before = theirs.pop(LARGE, None)
+    Path(masks).mkdir(parents=True, exist_ok=True)
+    for entry in (record.get("masks") or {}).values():
+        (Path(masks) / entry["file"]).write_bytes((path.parent / entry["file"]).read_bytes())
+    write_plate(pack_records, text, key, theirs)
+    (Path(pack) / f"{key}.webp").write_bytes(data)
+    larger = Path(pack) / LARGE / f"{key}.webp"
+    if before is not None and larger.exists():
+        larger.unlink()
+    print(f"{name}: pinned. {made['bytes']} bytes, {record['credit']}. "
+          + ("Its larger picture was the plate before this edit and is taken out of the pack. " if before is not None else "")
+          + f"Now make its larger picture (plate_style.py large --id {key}), have it looked at and pin it, "
+          f"and run scripts/plates/import-plates.py and node scripts/plates/plate-boxes.mjs.")
+
+
+def write_plate(pack_records, text, key, theirs):
+    """The pack's record has one plate a line; this plate's line is written again, and no other."""
     lines = text.split("\n")
     at = [i for i, line in enumerate(lines) if line.startswith(f' "{key}": ')]
     if len(at) != 1:
         sys.exit(f"{pack_records}: plate {key} is not on one line of its own")
     comma = "," if lines[at[0]].endswith(",") else ""
     lines[at[0]] = f' "{key}": {json.dumps(theirs, ensure_ascii=False)}{comma}'
-    Path(masks).mkdir(parents=True, exist_ok=True)
-    for entry in (record.get("masks") or {}).values():
-        (Path(masks) / entry["file"]).write_bytes((path.parent / entry["file"]).read_bytes())
-    Path(pack_records).write_text("\n".join(lines))
-    (Path(pack) / f"{key}.webp").write_bytes(data)
-    print(f"{name}: pinned. {made['bytes']} bytes, {record['credit']}. "
-          f"Now run scripts/plates/import-plates.py and node scripts/plates/plate-boxes.mjs.")
+    # in one step, so that nothing that reads the record meanwhile finds half of it
+    whole = Path(pack_records).with_name(Path(pack_records).name + ".writing")
+    whole.write_text("\n".join(lines))
+    whole.replace(pack_records)
+
+
+def large(key, scan, pack_records, pack, masks, out=None, pin=False, take_out=False):
+    """The larger picture of an edited plate of the pack: made (and written into `out`, to be
+    looked at), pinned into the pack, or taken out of it."""
+    key = str(key)
+    text = Path(pack_records).read_text()
+    theirs = json.loads(text)["plates"].get(key)
+    if theirs is None:
+        sys.exit(f"{pack_records}: no plate {key}")
+    name, file = f"{key} {theirs['bird']}", Path(pack) / LARGE / f"{key}.webp"
+    if theirs.get("edit") is None:
+        sys.exit(f"{name}: the plate was not edited after the cut, so its larger picture is the cutter's (scripts/plates/cut-plate.py --large)")
+
+    def without():
+        if LARGE in theirs:
+            write_plate(pack_records, text, key, {name_: value for name_, value in theirs.items() if name_ != LARGE})
+        if file.exists():
+            file.unlink()
+
+    if take_out:
+        had = LARGE in theirs or file.exists()
+        without()
+        print(f"{name}: " + ("its larger picture is taken out of the pack and of its record. Now run scripts/plates/import-plates.py."
+                             if had else "it has no larger picture."))
+        return
+    if not scan:
+        sys.exit("--scan <the file the pack's record names>")
+    if sha256(scan) != theirs["fetched"]["rendition"]["sha256"]:
+        sys.exit(f"{name}: the scan is not the file the pack's record names (fetched.rendition)\nnothing written.")
+    record = of_the_pack(key, theirs)
+    made = make(record, scan, masks)
+    if made[0] is None or {"bytes": len(made[0]), "sha256": sha256(made[0])} != record.get("picture"):
+        sys.exit(f"{name}: the picture made now is not the edited picture the record pins: the larger picture is made from the same edit\nnothing written.")
+    data, plan, _ = make_large(record, scan, masks, made)
+    about = (f"the part of the plate its card shows is {plan['scan'][0]} by {plan['scan'][1]} px of the scan "
+             f"and {plan['card'][0]} by {plan['card'][1]} px of the card's picture")
+    if data is None:
+        if pin:
+            without()
+        print(f"{name}: no larger picture: {about}, and a picture of {plan['size'][0]} by {plan['size'][1]} is under {cutter.WORTH} times "
+              f"as wide as that{' (the scan is small: an upscaler is not run on an edited plate)' if plan['small'] else ''}."
+              + (" Its record pins none." if pin else ""))
+        return
+    numbers, _ = measure_large(record, scan, masks, data, made)
+    entry = large_entry(data, plan)
+    if out:
+        Path(out).mkdir(parents=True, exist_ok=True)
+        (Path(out) / f"{key}.webp").write_bytes(data)
+    print(f"{name}: {about}; WebP quality {plan['quality']}; checks {'pass' if numbers['ok'] else 'FAIL'}\n\"{LARGE}\": {json.dumps(entry)}")
+    if not numbers["ok"]:
+        failed = [check for check, part in numbers.items() if isinstance(part, dict) and not part.get("ok", True)]
+        sys.exit(f"{name}: red at the larger picture's size: {', '.join(failed)}\nnothing pinned.")
+    if pin:
+        file.parent.mkdir(parents=True, exist_ok=True)
+        file.write_bytes(data)
+        write_plate(pack_records, text, key, {**{name_: value for name_, value in theirs.items() if name_ != LARGE}, LARGE: entry})
+        print(f"{name}: its larger picture is pinned. Now run scripts/plates/import-plates.py.")
 
 
 def main():
@@ -1073,6 +1332,12 @@ def main():
     p.add_argument("--id", required=True)
     p.add_argument("--scan", required=True)
     p.add_argument("--out", required=True)
+    p = sub.add_parser("large")
+    p.add_argument("--id", required=True, help="an edited plate of the pack, by its card id")
+    p.add_argument("--scan", help="the file the pack's record names for the plate")
+    p.add_argument("--out", help="write the larger picture into this folder, to be looked at")
+    p.add_argument("--pin", action="store_true", help="put the larger picture into the pack and its entry into the plate's record")
+    p.add_argument("--take-out", action="store_true", dest="take_out", help="take the plate's larger picture out of the pack and of its record")
     for p in sub.choices.values():
         # Where the pack is. The tests point these at a pack of their own.
         p.add_argument("--pack-records", default=str(PACK_RECORDS), help="the pack's records.json (default: the repository's)")
@@ -1087,6 +1352,8 @@ def main():
         return new(args.id, args.pack_records, args.scan, args.pack, args.out)
     if args.command == "pin":
         return pin(args.record, args.scan, args.picture, args.pack_records, args.pack, args.masks)
+    if args.command == "large":
+        return large(args.id, args.scan, args.pack_records, args.pack, args.masks, args.out, args.pin, args.take_out)
     path = Path(args.record)
     record = json.loads(path.read_text())
     if sha256(args.scan) != record["scan"]["sha256"]:
