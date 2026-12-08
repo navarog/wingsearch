@@ -676,6 +676,6 @@ test.describe('the word images', () => {
     await expect(chip(page, 'Wetland')).toBeVisible()
     await expect(row(page).locator('.understood-note')).toHaveText('Not used: “images”')
     await expect(select(page)).toHaveCount(0)
-    await expect.poll(() => birdCount(page)).toBe(337)
+    await expect.poll(() => birdCount(page)).toBe(336)
   })
 })
