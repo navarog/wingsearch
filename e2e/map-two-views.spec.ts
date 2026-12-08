@@ -870,13 +870,20 @@ test('the map of a bird that is opened later in a visit is waited for as the fir
   // The list of the birds was asked for with this page. The next page opens when that is longer ago than a page waits.
   await page.waitForTimeout(3200)
   await page.keyboard.press('Escape')
-  await openFromList(page, next.id)
+  await expect(page.locator('.card-page')).toHaveCount(0)
+  // Opened as `openFromList()` opens a card, without waiting until the page is shown: the bird's file is asked for
+  // as the page opens, and its three seconds must not run out while a slow machine puts the page together.
+  await page.evaluate(path => {
+    history.pushState(null, '', path)
+    dispatchEvent(new PopStateEvent('popstate', { state: null }))
+  }, `card/${next.id}`)
   await expect.poll(() => asked).toBe(1)
   await page.waitForTimeout(600)
   await expect(side(page), 'the part is not drawn before the answer about its bird’s map').toHaveCount(0)
 
   arrive()
   await expect(frame(page)).toBeAttached()
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   expect(await state(page)).toEqual(SEEN_ON(next))
 })
 
