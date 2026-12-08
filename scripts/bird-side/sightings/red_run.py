@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""red_run.py: shows every test of test_sightings.py red, each with a fault planted for it.
+"""red_run.py: shows every test of test_sightings.py and of test_take_in.py red, each with a fault planted for it.
 
     BIRD_MAP_DIR=<the folder with base.svg, areas.json, frames.json> python3 -I red_run.py [-o TEST-RED.txt] [-j 3]
 
 For each fault: the tool is copied into a folder of its own, one piece of its text is changed (the fault), and
 the fault's one test is run there. The test must fail. Every test has a fault of its own; some have several.
 Then, to end, the whole of the tests is run on an unchanged copy and must pass. The tool's own files are never
-changed.
+changed. (The tests of the way in read the cards, the map and the site's check of markup from the repository
+this folder lies in, which BIRD_SITE names for the copies; they write into folders of their own.)
 
 A test without a fault, a test that stays green under a fault of its, or a fault whose text is no longer in the
 tool, ends the run with 1.
@@ -299,9 +300,136 @@ FAULTS = (
     ('TheFiles.test_no_file_names_a_place_on_a_machine_or_how_the_work_was_shared_out', 'sightings_words.py',
      'Standard library only. No request.\n"""', 'Standard library only. No request. See ' + '/ho' + 'me/someone/notes.\n"""',
      'a file names a folder of somebody\'s machine'),
+
+    # ---- the way in (test_take_in.py)
+    ('TheWayIn.test_a_run_of_a_download_is_taken_in_and_a_second_time_changes_nothing', 'sightings_take_in.py',
+     'if not os.path.isfile(site.kept(rel)) or _read(site.kept(rel)) != files[rel]]', 'if rel]',
+     'a second run writes every file again'),
+    ('TheWayIn.test_a_run_of_a_download_is_taken_in_and_a_second_time_changes_nothing', 'sightings_take_in.py',
+     "    if check:\n        return 1 if differ or gone else 0\n\n    for rel in differ:", "    for rel in differ:",
+     '--check writes the files'),
+    ('TheWayIn.test_a_run_of_a_download_is_taken_in_and_a_second_time_changes_nothing', 'sightings_site.py',
+     "return as_json({'bird': record['scientific'], 'slug': record['slug'], 'labels': labels_of(piece), 'piece': piece})",
+     "return as_json({'bird': record['scientific'], 'slug': record['slug'], 'labels': labels_of(piece), 'piece': piece.strip()})",
+     'the file the site serves holds the piece without its line end'),
+    ('TheWayIn.test_it_takes_out_what_an_earlier_run_of_its_own_left', 'sightings_take_in.py',
+     'gone = sorted(rel for rel in listed - set(files) if os.path.isfile(site.kept(rel)))', 'gone = []',
+     'the files of a bird that a later run gives no map stay'),
+    ('TheWayIn.test_made_up_counts_never_come_in', 'sightings_take_in.py',
+     '    if not_download:', '    if not_download and False:',
+     'a run whose table says its counts are made up is read on'),
+    ('TheWayIn.test_made_up_counts_never_come_in', 'sightings_site.py',
+     "if record.get('made_up') is not False:", "if record.get('made_up') is True:",
+     'a record that does not say whether its counts are made up is taken'),
+    ('TheWayIn.test_a_record_has_to_name_what_its_map_rests_on', 'sightings_site.py',
+     "if not isinstance(record.get('file_sha256'), str) or not _SHA.match(record['file_sha256']):", "if 'file_sha256' not in record:",
+     'whatever a record has as the SHA-256 of the file of counts is taken'),
+    ('TheWayIn.test_a_record_has_to_name_what_its_map_rests_on', 'sightings_site.py',
+     "if not isinstance(record.get('doi'), str) or not _DOI.match(record['doi']):", "if False:",
+     'a record without a DOI is not named for it'),
+    ('TheWayIn.test_a_record_has_to_name_what_its_map_rests_on', 'sightings_site.py',
+     "or sightings_download.licence_of(record['licence_address'])[0] != known[0]:", "or False:",
+     'the address of another licence beside a licence\'s name'),
+    ('TheWayIn.test_a_piece_has_to_be_what_its_record_makes_byte_for_byte', 'sightings_site.py',
+     '    if made != piece:', '    if made.strip() != piece.strip():',
+     'a piece with a line end more is taken for the record\'s'),
+    ('TheWayIn.test_a_bird_has_to_be_a_card_of_the_site', 'sightings_site.py',
+     '    if card is None:\n        no(', '    if card is None and scientific is None:\n        no(',
+     'a bird that is no card is taken'),
+    ('TheWayIn.test_the_run_has_to_be_whole_and_of_one_download', 'sightings_take_in.py',
+     '    if missing:', '    if missing and False:',
+     'a run of some of the cards is taken, and the other birds\' maps go'),
+    ('TheWayIn.test_the_run_has_to_be_whole_and_of_one_download', 'sightings_site.py',
+     '        if len(seen) > 1:', '        if len(seen) > 2:',
+     'records of two downloads are taken together'),
+    ('TheWayIn.test_a_bird_has_the_view_from_eight_hexagons_on', 'sightings_rule.py',
+     'MIN_HEXAGONS = 8', 'MIN_HEXAGONS = 7',
+     'a bird with seven hexagons gets the view'),
+    ('TheWayIn.test_a_bird_has_the_view_from_eight_hexagons_on', 'sightings_take_in.py',
+     'len(drawn) < sightings_rule.MIN_HEXAGONS or', 'len(drawn) < 6 or',
+     'a record of seven hexagons, of an earlier tool, is taken'),
+    ('TheWayIn.test_it_writes_its_own_files_and_stops_at_one_it_did_not_write', 'sightings_take_in.py',
+     '        if foreign:', '        if foreign and False:',
+     'a file somebody put into the sightings\' folders is passed over'),
+    ('TheWayIn.test_the_pieces_are_made_again_from_the_records_when_the_map_changes', 'sightings_check.py',
+     "        if any('is not what its record makes' in line for line in wrong):", "        if False:",
+     'the check does not say how the pieces are made again'),
+    ('TheWayIn.test_the_pieces_are_made_again_from_the_records_when_the_map_changes', 'sightings_take_in.py',
+     "        try:\n            piece = sightings.again(record, site.land)[1]\n        except Exception as e:\n            raise Refused('%s: no piece",
+     "        try:\n            piece = json.loads(_read(site.kept(rel.replace(RECORDS, SERVED))).decode('utf-8'))['piece']\n        except Exception as e:\n            raise Refused('%s: no piece",
+     '--again keeps the pieces as they are'),
+
+    ('TheCheck.test_the_repository_passes_as_it_stands_and_again_would_change_nothing', 'sightings_check.py',
+     '    elif argv:\n        print(__doc__)', '    elif argv and False:\n        print(__doc__)',
+     'the check passes whatever it is asked'),
+    ('TheCheck.test_every_file_is_held_to_the_hash_it_was_taken_in_with', 'sightings_check.py',
+     '        if sha256(data[rel]) != files[rel]:', '        if False:',
+     'a file changed by hand is not named'),
+    ('TheCheck.test_every_file_is_held_to_the_hash_it_was_taken_in_with', 'sightings_check.py',
+     '                if rel not in files:', '                if False:',
+     'a file somebody put into the sightings\' folders is not named'),
+    ('TheCheck.test_a_made_up_piece_planted_in_the_data_is_named', 'sightings_site.py',
+     "if record.get('made_up') is not False:", "if record.get('made_up') is None:",
+     'a record that says its counts are made up passes'),
+    ('TheCheck.test_a_made_up_piece_planted_in_the_data_is_named', 'sightings_site.py',
+     "            if name not in NAMED_TEXTS:", "            if name not in NAMED_TEXTS + ('made-up',):",
+     'the words "(made-up counts, not data)" are one of a map\'s own texts'),
+    ('TheCheck.test_what_a_piece_can_do_is_held_to_what_the_site_lets_in', 'sightings_site.py',
+     "    for wrong in site.markup_problems(piece, ''):", "    for wrong in []:",
+     'the markup of a piece is not held to the site\'s lists'),
+    ('TheCheck.test_what_a_piece_can_do_is_held_to_what_the_site_lets_in', 'sightings_site.py',
+     "    again = sorted(ids & site.part_ids(scientific)) if card is not None else []", "    again = []",
+     'a piece may bring an id of the bird\'s own part a second time'),
+    ('TheCheck.test_every_text_of_a_piece_is_a_fixed_word_or_a_named_text_of_its_record', 'sightings_site.py',
+     '            if text not in site.approved:', '            if False:',
+     'any text marked as a fixed word passes'),
+    ('TheCheck.test_every_text_of_a_piece_is_a_fixed_word_or_a_named_text_of_its_record', 'sightings_site.py',
+     "            elif text not in named.get(name, []):", "            elif False:",
+     'a text under a name is not held to the record'),
+    ('TheCheck.test_every_text_of_a_piece_is_a_fixed_word_or_a_named_text_of_its_record', 'sightings_site.py',
+     "    if named.get('credit') != [credit]:", "    if False:",
+     'the credit is not held to the fixed sentence with the record\'s values'),
+    ('TheCheck.test_every_text_of_a_piece_is_a_fixed_word_or_a_named_text_of_its_record', 'sightings_site.py',
+     "            no('“%s” is a text that nothing accounts for' % short.strip())", "            pass",
+     'a text outside every marked element passes'),
+    ('TheCheck.test_a_map_of_sightings_draws_no_line_but_the_coasts', 'sightings_site.py',
+     "    if stroked != ['.rm-b .coast path']:", "    if False:",
+     'a rule of the picture\'s style may give a stroke to a land'),
+    ('TheCheck.test_a_map_of_sightings_draws_no_line_but_the_coasts', 'sightings_site.py',
+     "        if tag not in ('svg', 'title', 'style', 'g', 'use', 'path'):", "        if tag not in ('svg', 'title', 'style', 'g', 'use', 'path', 'line', 'polyline'):",
+     'a line may be drawn into the picture'),
+    ('TheCheck.test_a_map_of_sightings_draws_no_line_but_the_coasts', 'sightings_site.py',
+     "        elif tag == 'path' and sorted(attrs) != ['class', 'd']:", "        elif False:",
+     'a hexagon may bring a stroke of its own'),
+    ('TheCheck.test_a_map_of_sightings_draws_no_line_but_the_coasts', 'sightings_draw.py',
+     "'.rm-b :is(.land,.over) path{fill:none}'", "'.rm-b :is(.land,.over) path{fill:none;stroke:#999}'",
+     'the tool draws the lands\' edges'),
+    ('TheCheck.test_the_served_files_and_the_list_are_what_the_records_give_and_nothing_else', 'sightings_check.py',
+     '        if whole is not None and whole != data[served]:', '        if False:',
+     'a served file may hold more than the piece and its fixed words'),
+    ('TheCheck.test_the_served_files_and_the_list_are_what_the_records_give_and_nothing_else', 'sightings_check.py',
+     '        if index != data[INDEX]:', '        if False:',
+     'the list may name a bird that has no record'),
+    ('TheCheck.test_the_served_files_and_the_list_are_what_the_records_give_and_nothing_else', 'sightings_check.py',
+     "    for rel in sorted(rel for rel in data if rel.startswith(SERVED + '/') and rel not in have):", "    for rel in []:",
+     'a served file without a record is not named'),
+    ('TheCheck.test_all_the_records_are_of_one_download', 'sightings_check.py',
+     '    bad += sightings_site.one_download(records)', '    bad += []',
+     'the check does not hold the records to one download'),
+
+    ('TheApprovedWords.test_the_list_is_the_frames_words_and_the_words_the_tool_writes', 'sightings_words.py',
+     "COUNTED_BY = 'Counted by half-degree square.'", "COUNTED_BY = 'Counted by square.'",
+     'the tool writes a fixed word that is not on the list'),
+    ('TheApprovedWords.test_the_list_is_the_frames_words_and_the_words_the_tool_writes', 'labels-approved.txt',
+     'Next map\n', 'Next map\nNext view\n',
+     'a line on the list that neither the frame nor a piece says'),
+    ('TheApprovedWords.test_a_run_whose_words_are_not_on_the_list_is_not_taken', 'labels-approved.txt',
+     'Coast: Natural Earth, public domain.\n', 'Coast: Natural Earth, public domain.\neBird’s records are not counted.\n',
+     'the sentence of a request without eBird is on the list'),
 )
 
 _COPIED = ('.py', '.tsv', '.cjs', '.md')
+TEST_FILES = ('test_sightings.py', 'test_take_in.py')
 
 
 def copy_of_the_tool(to):
@@ -309,14 +437,30 @@ def copy_of_the_tool(to):
     for folder in ('', 'sample', 'made-up-lists'):
         os.makedirs(os.path.join(to, folder), exist_ok=True)
         for name in sorted(os.listdir(os.path.join(HERE, folder))):
-            if name.endswith(_COPIED + (('.json',) if folder == 'made-up-lists' else ())) and os.path.isfile(os.path.join(HERE, folder, name)):
+            if (name.endswith(_COPIED + (('.json',) if folder == 'made-up-lists' else ())) or name == 'labels-approved.txt') \
+                    and os.path.isfile(os.path.join(HERE, folder, name)):
                 shutil.copy(os.path.join(HERE, folder, name), os.path.join(to, folder, name))
     return to
 
 
-def run_tests(folder, env, *names):
-    return subprocess.run([sys.executable, '-I', os.path.join(folder, 'test_sightings.py')] + list(names),
+def run_tests(folder, env, file, *names):
+    return subprocess.run([sys.executable, '-I', '-B', os.path.join(folder, file)] + list(names),
                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True, env=env)
+
+
+def tests_of(file):
+    """The tests there are, from a tests' own file."""
+    with open(os.path.join(HERE, file), encoding='utf-8') as f:
+        text = f.read()
+    tests, cls = [], None
+    for line in text.splitlines():
+        m = re.match(r'class (\w+)\(unittest\.TestCase\):', line)
+        if m:
+            cls = m.group(1)
+        m = re.match(r'    def (test_\w+)\(self\):', line)
+        if m and cls:
+            tests.append('%s.%s' % (cls, m.group(1)))
+    return tests
 
 
 def said(output):
@@ -327,7 +471,7 @@ def said(output):
     return line[:230] + (' ...' if len(line) > 230 else '')
 
 
-def one(fault, env):
+def one(fault, env, file):
     test, name, old, new, what = fault
     with tempfile.TemporaryDirectory(prefix='sightings-red-') as folder:
         copy_of_the_tool(folder)
@@ -338,7 +482,7 @@ def one(fault, env):
             return test, name, what, 'NO PLACE', 'the text of the fault stands %d times in %s' % (text.count(old), name)
         with open(path, 'w', encoding='utf-8') as f:
             f.write(text.replace(old, new))
-        run = run_tests(folder, env, test)
+        run = run_tests(folder, env, file, test)
     ran = re.search(r'^Ran (\d+) tests? in', run.stdout, re.M)
     if not ran or ran.group(1) != '1':
         return test, name, what, 'NOT RUN', said(run.stdout) or run.stdout.strip().splitlines()[-1][:200]
@@ -360,19 +504,16 @@ def main(argv):
     env.setdefault('BIRD_PAGE_CHECK', os.path.normpath(os.path.join(here_map, '..')))
     env.setdefault('BIRD_PAGE_DATA', os.path.normpath(os.path.join(here_map, '..', '..', '..', 'src', 'assets', 'data', 'bird-side')))
 
-    # the tests there are, from the tests' own file
-    with open(os.path.join(HERE, 'test_sightings.py'), encoding='utf-8') as f:
-        text = f.read()
-    tests, cls = [], None
-    for line in text.splitlines():
-        m = re.match(r'class (\w+)\(unittest\.TestCase\):', line)
-        if m:
-            cls = m.group(1)
-        m = re.match(r'    def (test_\w+)\(self\):', line)
-        if m and cls:
-            tests.append('%s.%s' % (cls, m.group(1)))
+    env.setdefault('BIRD_SITE', os.path.normpath(os.path.join(HERE, '..', '..', '..')))
+
+    # the tests there are, from the tests' own files
+    file_of = {}
+    for file in TEST_FILES:
+        for test in tests_of(file):
+            file_of[test] = file
+    tests = list(file_of)
     planted = [f[0] for f in FAULTS]
-    out = ['Every test of test_sightings.py, run with each fault planted for it.', '',
+    out = ['Every test of %s, run with each fault planted for it.' % ' and of '.join(TEST_FILES), '',
            'Python %s. Tests: %d. Faults: %d.' % (sys.version.split()[0], len(tests), len(FAULTS)), '']
     bad = 0
     for missing in [t for t in tests if t not in planted]:
@@ -382,7 +523,7 @@ def main(argv):
         out.append('NO TEST   %s' % unknown)
         bad += 1
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(4, args.jobs))) as pool:
-        results = list(pool.map(lambda fault: one(fault, env), FAULTS))
+        results = list(pool.map(lambda fault: one(fault, env, file_of.get(fault[0], TEST_FILES[0])), FAULTS))
     red, not_red = 0, set()
     for test, name, what, colour, line in results:
         out += ['%-8s  %s' % (colour, test), '          fault, in %s: %s' % (name, what), '          %s' % line, '']
@@ -392,17 +533,22 @@ def main(argv):
             bad += 1
             not_red.add(test)
     # and without a fault, everything passes
+    green, ran_all, failed = True, 0, ''
     with tempfile.TemporaryDirectory(prefix='sightings-red-') as folder:
         copy_of_the_tool(folder)
-        run = run_tests(folder, env)
-    ran = re.search(r'^Ran (\d+) tests? in', run.stdout, re.M)
-    green = run.returncode == 0 and ran and int(ran.group(1)) == len(tests)
+        for file in TEST_FILES:
+            run = run_tests(folder, env, file)
+            ran = re.search(r'^Ran (\d+) tests? in', run.stdout, re.M)
+            ran_all += int(ran.group(1)) if ran else 0
+            if run.returncode != 0:
+                green, failed = False, failed or said(run.stdout)
+    green = green and ran_all == len(tests)
     out.append('Faults planted: %d. Each turned its test red: %d.' % (len(FAULTS), red))
     out.append('Seen red with every fault of its own: %d of %d tests.' % (len([t for t in tests if t in planted and t not in not_red]), len(tests)))
     out.append('Without a fault: %s' % ('all %d tests pass.' % len(tests) if green else 'NOT ALL TESTS PASS.'))
     if not green:
         bad += 1
-        out += ['', said(run.stdout)]
+        out += ['', failed]
     account = '\n'.join(out) + '\n'
     sys.stdout.write(account)
     if args.out:
