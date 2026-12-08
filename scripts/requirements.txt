@@ -12,8 +12,10 @@
 # data change but is not. If you bump it, re-verify byte-identity before committing --
 # CLAUDE.md, "Data pipeline", says how.
 pandas==3.0.1
-openpyxl>=3.1          # pandas' .xlsx reader
-simplejson>=3.19       # language-to-json.ipynb only, for ignore_nan=True
+openpyxl>=3.1          # pandas' .xlsx reader, and what the scripts that write the workbooks use
+# language-to-json.ipynb needs none of these any more: it runs the two tools of scripts/i18n,
+# which need Node and no package (see scripts/README.md). simplejson, which only that notebook
+# used, is gone from this list.
 
 # --- rulings/ : official rulings pipeline --------------------------------------------
 # Needs AWS credentials for Bedrock; the fetch and corpus steps do not.

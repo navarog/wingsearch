@@ -22,7 +22,9 @@ What it does, each step a no-op when already done:
      language workbook;
   4. runs scripts/transform/run.py language-to-json, which regenerates src/assets/data/i18n/*.json.
 
-Needs the transform group of scripts/requirements.txt (openpyxl, pandas, simplejson).
+Needs openpyxl (the transform group of scripts/requirements.txt) and Node: the last step runs
+the two tools of scripts/i18n, which read the workbooks into the translation memory and build
+the language files from it.
 """
 
 import argparse
