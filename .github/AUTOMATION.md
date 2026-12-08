@@ -219,7 +219,7 @@ jobs:
       # Not the whole requirements.txt: its images group pulls OpenCV, which no
       # stage of the rulings pipeline touches. The pandas pin has to match,
       # though -- json-transformer.ipynb is byte-identity-verified against it.
-      - run: python3 -m pip install "pandas==3.0.1" openpyxl simplejson boto3
+      - run: python3 -m pip install "pandas==3.0.1" openpyxl boto3
 
       - uses: aws-actions/configure-aws-credentials@v4
         with:

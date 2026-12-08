@@ -14,12 +14,13 @@ import TrJson from '../../assets/data/i18n/tr.json'
 import UkJson from '../../assets/data/i18n/uk.json'
 
 /**
- * The contract between scripts/transform/language-to-json.ipynb and `setLanguage`.
+ * The contract between the builder of the language files (scripts/i18n/build.mjs, which makes them
+ * of the translation memory) and `setLanguage`.
  *
  * app.reducer.spec.ts covers the *behaviour* of a language change with a hand-written payload, which
  * is the right way to test the merge rules but says nothing about whether the eleven committed files
  * still have the shape those rules expect. That shape is not obvious: the spreadsheets carry columns
- * the app never reads and the notebook drops some of them, blank cells arrive as `null` rather than
+ * the app never reads and the builder drops some of them, blank cells arrive as `null` rather than
  * missing, and the app is expected to keep working for a language that has translated a tenth of the
  * cards. A file regenerated with a column renamed, or a `NaN` written where a `null` was expected,
  * would leave every spec in the suite passing and every card in that language English.
@@ -78,7 +79,7 @@ describe('the committed i18n files', () => {
             expect(untouched.every(card => card['Common name'] && !/^\s*$/.test(card['Common name']))).toBe(true)
         })
 
-        // Blank cells arrive as JSON `null` (simplejson's `ignore_nan`), and the merge skips them
+        // Blank cells arrive as JSON `null` (the builder writes a field without a text so), and the merge skips them
         // key by key -- so a bird with a translated name but no translated power text keeps the
         // English power text rather than losing it.
         it('falls back per field, not per card', () => {

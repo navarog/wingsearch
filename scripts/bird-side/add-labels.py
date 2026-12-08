@@ -24,7 +24,9 @@ A line nobody has translated is shown in English. A page's own texts, its statem
 the books' words, are no rows and are not translated: of what a page marks as a label the site hands
 to its translation only what the page's file names under "labels", which are lines of this list.
 
-Needs the transform group of scripts/requirements.txt (openpyxl, pandas, simplejson).
+Needs openpyxl (the transform group of scripts/requirements.txt) and Node: the last step runs
+the two tools of scripts/i18n, which read the workbooks into the translation memory and build
+the language files from it.
 """
 
 import argparse

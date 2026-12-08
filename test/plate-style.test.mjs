@@ -471,6 +471,32 @@ test('the plates the READMEs name as edited are the edited plates of the pack, e
         assert.match(section, new RegExp(`\\(${id}\\)`), `scripts/plates/README.md no longer names the plate ${id} that was left as it is`)
 })
 
+// The folder's README and CLAUDE.md say, in one sentence each, how many plates from Wikimedia Commons
+// whose bird stood in a painted scene have had that scene taken away since. Every batch of edits
+// moves that number and nothing else read it, so it is held to the records here: the edited plates
+// of the pack from that source from which a background was taken away. It is written as a word or
+// in figures.
+const SMALL = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen',
+    'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen']
+const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety']
+const inWords = n => n < 20 ? SMALL[n]
+    : n < 100 ? TENS[Math.floor(n / 10)] + (n % 10 ? `-${SMALL[n % 10]}` : '')
+    : `${SMALL[Math.floor(n / 100)]} hundred${n % 100 ? ` and ${inWords(n % 100)}` : ''}`
+
+test('the number of plates the notes say have had their painted scene taken away is the records\'', () => {
+    const taken = edited.filter(id => !now.held.includes(id) && now.records[id].source.name === 'Wikimedia Commons'
+        && now.records[id].edit.ops.some(op => op.op === 'remove-background'))
+    assert.ok(taken.length > 0 && taken.length < 1000, 'the sentence is about plates whose background was taken away, and the pack has none')
+    for (const file of ['scripts/plates/README.md', 'CLAUDE.md']) {
+        const said = [...read(file).replace(/\s+/g, ' ').matchAll(/([A-Za-z0-9 -]+) plates of that kind have had their scene taken away/g)]
+            .map(match => match[1].trim().toLowerCase())
+        assert.equal(said.length, 1, `${file}: one sentence says how many plates have had their scene taken away`)
+        assert.ok([inWords(taken.length), String(taken.length)].includes(said[0]),
+            `${file} says "${said[0]}" plates have had their scene taken away; ${taken.length} edited plates from Wikimedia Commons `
+            + `have had a background taken away (${taken.join(', ')})`)
+    }
+})
+
 // The rules' fade is 28 pixels of the card wide. A plate may have a wider one on an edge where 28 does
 // not give what the rules ask for, and its row of the README's table then names the width, so that a
 // reader of the table knows which plates depart from the rule, and by how much.

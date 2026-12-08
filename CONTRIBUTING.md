@@ -14,14 +14,14 @@ Hi there! I am thrilled that you'd like to contribute to this project. Your help
 
 The project is built using Angular 9 and NgRx 10. Check the official guides if you need help.
 
-To edit the data ([i18n](./i18n) or the [Wingspan card list](./scripts/transform/wingspan-card-list.xlsx)), python is required to transform it to the json files. Install the dependencies with `python3 -m pip install -r scripts/requirements.txt`, then run the notebook for the data you changed:
+To edit the [Wingspan card list](./scripts/transform/wingspan-card-list.xlsx), python is required to transform it to the json files. Install the dependencies with `python3 -m pip install -r scripts/requirements.txt`, then run the notebook. A translation ([i18n](./i18n)) needs Node only:
 
 ```bash
 scripts/transform/run.py json-transformer   # card list
-scripts/transform/run.py language-to-json   # i18n
+npm run i18n                                # i18n: the workbooks -> i18n/tm -> src/assets/data/i18n
 ```
 
-They write straight into [src/assets/data](./src/assets/data/) — commit that JSON alongside the spreadsheet change. Open the notebooks in Jupyter instead if you would rather step through them. See [scripts/README.md](./scripts/README.md) for what else lives there.
+They write straight into [src/assets/data](./src/assets/data/) (and, for a translation, into [i18n/tm](./i18n/tm)) — commit those files alongside the spreadsheet change. Open the notebooks in Jupyter instead if you would rather step through them. See [scripts/README.md](./scripts/README.md) for what else lives there.
 
 ## Bird pictures
 

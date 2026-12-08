@@ -1,0 +1,853 @@
+{"tm":1,"site":"wingsearch","language":"es","file":"src/assets/data/i18n/es.json","parameters":{"Show bonus cards match symbols":{"Value":true}}}
+{"kind":"bonus.condition","en":"Bird cards in hand at end of game","t":"Cartas de ave en la mano al final de la partida","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds in your habitat with the fewest birds.","t":"Aves en tu hábitat con menos aves.","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds named after a person","t":"Aves con el icono [historian]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that are worth 3 or 4 points","t":"Aves que valen 3 o 4 puntos","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that are worth 5, 6, or 7 points","t":"Aves que valen 5, 6 o 7 puntos","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that can only live in [forest]","t":"Aves que solo pueden vivir en [forest]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that can only live in [grassland]","t":"Aves que solo pueden vivir en [grassland]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that can only live in [wetland]","t":"Aves que solo pueden vivir en [wetland]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that eat [fish]","t":"Aves que comen [fish]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that eat [fruit]","t":"Aves que comen [fruit]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that eat [rodent]","t":"Aves que comen [rodent]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that eat [seed]","t":"Cualquier ave con un icono de [seed]. El ave puede comer también otros tipos de alimento.","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that eat [wild]","t":"Aves que comen [wild]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that eat only [invertebrate]","t":"Aves que solo comen [invertebrate]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that have at least 1 egg laid on them","t":"Aves que tienen 1 huevo o más sobre ellas","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds that have at least 4 eggs laid on them","t":"Aves que tienen 4 huevos o más sobre ellas","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds with [bowl] nests","t":"Aves con nidos de tipo [bowl]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds with [cavity] nests","t":"Aves con nidos de tipo [cavity]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds with [ground] nests","t":"Aves con nidos de tipo [ground]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds with [platform] nests","t":"Aves con nidos de tipo [platform]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds with a [flocking] power","t":"Aves con poder de tipo [flocking]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds with a [predator] power","t":"Aves con poder de tipo [predator]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds with body parts in their names","t":"Aves con el icono [anatomist]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds with colors in their names","t":"Aves con el icono [photographer]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds with geography terms in their name","t":"Aves con el icono [cartographer]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds with wingspans 30 cm or less","t":"Aves con envergadura de 30 cm o menos","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds with wingspans over 65 cm","t":"Aves con envergadura de más de 65 cm","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.condition","en":"Birds worth less than 4 points","t":"Aves que valen al menos 4 puntos","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"","ctx":"Fishery Manager","t":"Cualquier ave con un icono de [fish]. El ave puede comer también otros tipos de alimento.","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"","ctx":"Food Web Expert","t":"Cualquier ave que solo tenga el icono de [invertebrate] y ningún otro icono de alimento.","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"","ctx":"Forester","t":"Cualquier ave que solo tenga el icono de [forest] y ningún otro icono de hábitat.","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"","ctx":"Prairie Manager","t":"Cualquier ave que solo tenga el icono de [grassland] y ningún otro icono de hábitat.","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"","ctx":"Rodentologist","t":"Cualquier ave con un icono de [rodent]. El ave puede comer también otros tipos de alimento.","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"","ctx":"Viticulturalist","t":"Cualquier ave con un icono de [fruit]. El ave puede comer también otros tipos de alimento.","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"","ctx":"Wetland Scientist","t":"Cualquier ave que solo tenga el icono de [wetland] y ningún otro icono de hábitat.","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"","ctx":"[automa] Autwitcher","t":"(primero la de más valor)","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"Any bird that specifically has a [wild] symbol as part of its food cost.","t":"Cualquier ave que tenga específicamente el icono de [wild] como parte de su coste en alimento.","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"Any bird with an 's in its name.","t":"‎","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"Birds must have a [bowl] or [star] nest symbol.","t":"Las aves deben tener un icono de nido de tipo [bowl] o [star].","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"Birds must have a [cavity] or [star] nest symbol.","t":"Las aves deben tener un icono de nido de tipo [cavity] o [star].","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"Birds must have a [ground] or [star] nest symbol.","t":"Las aves deben tener un icono de nido de tipo [ground] o [star].","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"Birds must have a [platform] or [star] nest symbol.","t":"Las aves deben tener un icono de nido de tipo [platform] o [star].","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"Body parts include beak, belly, bill, breast, cap, chin, collar, crest, crown, eye, face, head, neck, rump, shoulder, tail, throat, wing","t":"‎","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"Colors include ash, black, blue, bronze, brown, cerulean, chestnut, ferruginous, gold, gray, green, indigo, lazuli, purple, red, rose, roseate, ruby, ruddy, rufous, snowy, violet, white, yellow","t":"‎","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"Terms include American, Atlantic, Baltimore, California, Canada, Carolina, Chihuahua, Eastern, Inca, Mississippi, Mountain, Northern, Prairie, Sandhill, Savannah, Western","t":"‎","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.explanatory","en":"Ties count.","t":"Los empates cuentan: si tienes 3 aves en cada hábitat, tú habitat con menos aves será de 3 aves.","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Anatomist","t":"Anatomista","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Backyard Birder","t":"Aficionado de jardín","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Bird Counter","t":"Contador de aves","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Bird Feeder","t":"Aves que comen [seed]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Breeding Manager","t":"Criador de aves","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Cartographer","t":"Cartógrafo","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Ecologist","t":"Ecologista","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Enclosure Builder","t":"Constructor de cercados","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Falconer","t":"Halconero","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Fishery Manager","t":"Piscicultor","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Food Web Expert","t":"Experto en red trófica","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Forester","t":"Silvicultor","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Historian","t":"Historiador","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Large Bird Specialist","t":"Especialista en grandes aves","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Nest Box Builder","t":"Constructor de cajas nido","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Omnivore Specialist","t":"Experto en omnívoros","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Oologist","t":"Oólogo","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Passerine Specialist","t":"Especialista en paseriformes","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Photographer","t":"Fotógrafo","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Platform Builder","t":"Constructor de plataformas","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Prairie Manager","t":"Pascicultor","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Rodentologist","t":"Rodentólogo","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Visionary Leader","t":"Líder visionario","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Viticulturalist","t":"Viticultor","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Wetland Scientist","t":"Experto en humedales","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"Wildlife Gardener","t":"Jardinero silvestre","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"[automa] Autwitcher","t":"[automa] AUTornitólogo","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.name","en":"[automa] RASPB Life Fellow","t":"[automa] colaborAUTDOr de la SEO","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.vp","en":"1[point] per bird","t":"1[point] por ave","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.vp","en":"2 to 3 birds: 3[point]; 4+ birds: 7[point]","t":"2 o 3 aves: 3[point]; 4 aves o más: 7[point]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.vp","en":"2 to 3 birds: 3[point]; 4+ birds: 8[point]","t":"2 o 3 aves: 3[point]; 4 aves o más: 8[point]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.vp","en":"2[point] per bird","t":"2[point] por ave","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.vp","en":"3 to 4 birds: 3[point]; 5 birds: 7[point]","t":"3 o 4 aves: 3[point]; 5 aves: 7[point]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.vp","en":"3 to 4 birds: 4[point]; 5 birds: 8[point]","t":"3 o 4 aves: 4[point]; 5 aves: 8[point]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.vp","en":"4 to 5 birds: 3[point]; 6+ birds: 6[point]","t":"4 o 5 aves: 3[point]; 6 aves o más: 6[point]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.vp","en":"4 to 5 birds: 4[point]; 6+ birds: 7[point]","t":"4 o 5 aves: 4[point]; 6 aves o más: 7[point]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player","on":["Enclosure Builder","Nest Box Builder","Platform Builder","Wildlife Gardener"]}
+{"kind":"bonus.vp","en":"5 to 6 birds: 3[point]; 6+ birds: 6[point]","t":"5 o 6 aves: 3[point]; 7 aves o más: 6[point]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.vp","en":"5 to 7 birds: 3[point]; 8+ birds: 7[point]","t":"De 5 a 7 aves: 3[point]; 8 aves o más: 7[point]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player","on":["Bird Feeder"]}
+{"kind":"bonus.vp","en":"5 to 7 birds: 4[point]; 8+ birds: 7[point]","t":"De 5 a 7 aves: 4[point]; 8 aves o más: 7[point]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.vp","en":"7 to 8 birds: 3[point]; 9+ birds: 6[point]","t":"7 o 8 aves: 3[point]; 9 aves o más: 6[point]","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.vp","en":"The automa keeps the highest valued one.","t":"El Automa se queda la de más valor","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"bonus.vp","en":"The automa keeps up to 2 of them (higher value first).","t":"El Automa se queda hasta 2 de ellas","from":"official","source":"i18n/es.xlsx, sheet Bonuses: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Ash-Throated Flycatcher","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Barrow's Goldeneye","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Black-Bellied Whistling-Duck","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Black-Billed Magpie","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Black-Chinned Hummingbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Black-Crowned Night-Heron","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Black-Headed Gull","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Black-Naped Oriole","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Black-Necked Stilt","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Black-Shouldered Kite","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Black-Tailed Godwit","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Black-Throated Diver","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Blue Grosbeak","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Blue-Winged Warbler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Bluethroat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Broad-Winged Hawk","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Brown-Headed Cowbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Canvasback","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Cedar Waxwing","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Chestnut-Collared Longspur","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Common Goldeneye","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Common Yellowthroat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Crested Ibis","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Crested Lark","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Crested Pigeon","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Dark-Eyed Junco","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Double-Crested Cormorant","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Eurasian Collared-Dove","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Goldcrest","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Golden-Headed Cisticola","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Gray Wagtail","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Great Crested Flycatcher","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Great Crested Grebe","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Great Hornbill","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Grey-Headed Mannikin","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Ibisbill","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Large-Billed Crow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Lesser Whitethroat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Loggerhead Shrike","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Long-Tailed Tit","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Masked Lapwing","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Olive-Backed Sunbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Orange-Footed Scrubfowl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Parrot Crossbill","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Pied-Billed Grebe","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Pink-Eared Duck","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red Crossbill","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red Wattlebird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Backed Fairywren","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Backed Shrike","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Bellied Woodpecker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Breasted Merganser","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Breasted Nuthatch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Capped Robin","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Crowned Crane","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Eyed Vireo","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Headed Woodpecker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Legged Partridge","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Necked Avocet","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Shouldered Hawk","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Tailed Hawk","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Vented Bulbul","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Wattled Lapwing","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Winged Blackbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Red-Winged Parrot","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Ring-Billed Gull","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Rose-Breasted Grosbeak","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Roseate Spoonbill","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Royal Spoonbill","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Ruby-Crowned Kinglet","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Ruby-Throated Hummingbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Scaly-Breasted Munia","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Scissor-Tailed Flycatcher","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Short-Toed Treecreeper","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Silvereye","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Spoon-Billed Sandpiper","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Stork-Billed Kingfisher","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Sulphur-Crested Cockatoo","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Tawny Frogmouth","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Wedge-Tailed Eagle","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White Wagtail","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Backed Woodpecker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Bellied Sea-Eagle","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Breasted Nuthatch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Breasted Woodswallow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Browed Tit-Warbler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Crested Laughingthrush","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Crowned Sparrow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Faced Heron","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Faced Ibis","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Headed Duck","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Throated Dipper","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Throated Kingfisher","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"White-Throated Swift","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Willie-Wagtail","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Wrybill","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Yellow-Bellied Sapsucker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Yellow-Billed Cuckoo","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Yellow-Breasted Chat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Yellow-Headed Blackbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Anatomist","ctx":"Yellow-Rumped Warbler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"American Avocet","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"American Bittern","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"American Coot","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"American Crow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"American Goldfinch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"American Kestrel","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"American Oystercatcher","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"American Redstart","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"American Robin","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"American White Pelican","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"American Woodcock","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Asian Emerald Dove","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Asian Koel","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Atlantic Puffin","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Australasian Pipit","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Australasian Shoveler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Australian Ibis","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Australian Magpie","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Australian Owlet-Nightjar","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Australian Raven","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Australian Reed Warbler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Australian Shelduck","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Australian Zebra Finch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Baltimore Oriole","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"California Condor","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"California Quail","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Canada Goose","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Carolina Chickadee","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Carolina Wren","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Chihuahuan Raven","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Common Moorhen","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Corsican Nuthatch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Desert Finch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Desert Wheatear","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eastern Bluebird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eastern Imperial Eagle","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eastern Kingbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eastern Phoebe","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eastern Rosella","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eastern Screech-Owl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eastern Whipbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Collared-Dove","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Coot","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Eagle-Owl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Golden Oriole","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Green Woodpecker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Hobby","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Hoopoe","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Jay","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Kestrel","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Magpie","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Marsh-Harrier","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Nutcracker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Nuthatch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Sparrowhawk","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Tree Sparrow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Eurasian Treecreeper","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"European Bee-Eater","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"European Goldfinch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"European Honey Buzzard","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"European Robin","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"European Roller","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"European Turtle Dove","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Forest Owlet","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Great Indian Bustard","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Greater Prairie-Chicken","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Himalayan Monal","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Inca Dove","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Indian Peafowl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Indian Vulture","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Malleefowl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Mississippi Kite","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Mountain Bluebird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Mountain Chickadee","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"New Holland Honeyeater","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"North Island Brown Kiwi","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Northern Bobwhite","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Northern Cardinal","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Northern Flicker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Northern Gannet","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Northern Goshawk","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Northern Harrier","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Northern Mockingbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Northern Shoveler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Orange-Footed Scrubfowl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Oriental Bay-Owl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Oriental Magpie-Robin","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Pacific Black Duck","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Philippine Eagle","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Plains-Wanderer","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Red Junglefowl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Sandhill Crane","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Savannah Sparrow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"South Island Robin","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Southern Cassowary","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Sri Lanka Blue-Magpie","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Sri Lanka Frogmouth","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Western Meadowlark","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"Western Tanager","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Cartographer","ctx":"White-Bellied Sea-Eagle","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Abbott's Booby","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Anhinga","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Atlantic Puffin","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Barred Owl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Barrow's Goldeneye","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Belted Kingfisher","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Bluethroat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Blyth's Hornbill","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Bobolink","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Brant","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Carrion Crow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Cassin's Finch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Cerulean Warbler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Chipping Sparrow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Clark's Grebe","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Common Yellowthroat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Corsican Nuthatch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Count Raggi's Bird-of-Paradise","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Fish Crow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Forster's Tern","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Gould's Finch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Horned Lark","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Horsfield's Bronze-Cuckoo","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Horsfield's Bushlark","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Lesser Whitethroat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Lewin's Honeyeater","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Major Mitchell's Cockatoo","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Moltoni's Warbler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Peregrine Falcon","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Pesquet's Parrot","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Princess Stephanie's Astrapia","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Savannah Sparrow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Savi's Warbler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Spotted Towhee","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Squacco Heron","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Turkey Vulture","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Historian","ctx":"Wilson's Snipe","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"American Goldfinch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"American Redstart","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"American White Pelican","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Ash-Throated Flycatcher","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Asian Emerald Dove","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Azure Tit","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Barrow's Goldeneye","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black Drongo","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black Noddy","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black Redstart","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black Skimmer","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black Stork","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black Swan","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black Tern","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black Vulture","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black Woodpecker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black-Bellied Whistling-Duck","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black-Billed Magpie","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black-Chinned Hummingbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black-Crowned Night-Heron","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black-Headed Gull","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black-Naped Oriole","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black-Necked Stilt","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black-Shouldered Kite","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black-Tailed Godwit","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Black-Throated Diver","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Blue Grosbeak","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Blue Jay","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Blue Rock-Thrush","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Blue-Gray Gnatcatcher","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Blue-Winged Warbler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Bluethroat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Brewer's Blackbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Bronzed Cowbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Brown Falcon","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Brown Pelican","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Brown Shrike","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Brown-Headed Cowbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Cerulean Warbler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Chestnut-Collared Longspur","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Coal Tit","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Common Blackbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Common Goldeneye","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Common Green Magpie","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Common Teal","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Common Yellowthroat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Crimson Chat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Eastern Bluebird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Eastern Rosella","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Eurasian Golden Oriole","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Eurasian Green Woodpecker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"European Goldfinch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Ferruginous Hawk","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Fire-Fronted Serin","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Goldcrest","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Golden Eagle","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Golden Pheasant","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Golden-Headed Cisticola","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Gray Catbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Gray Wagtail","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Great Blue Heron","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Green Bee-Eater","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Green Heron","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Green Pheasant","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Green Pygmy-Goose","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Grey Butcherbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Grey Heron","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Grey Shrikethrush","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Grey Teal","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Grey Warbler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Grey-Headed Mannikin","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Greylag Goose","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Horsfield's Bronze-Cuckoo","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Indigo Bunting","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Lazuli Bunting","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Lesser Whitethroat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Mountain Bluebird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"North Island Brown Kiwi","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Northern Bobwhite","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Olive-Backed Sunbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Orange-Footed Scrubfowl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Pacific Black Duck","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Painted Whitestart","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Pink-Eared Duck","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Plumbeous Redstart","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Purple Gallinule","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Purple Heron","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Purple Martin","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red Avadavat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red Crossbill","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red Junglefowl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red Kite","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red Knot","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red Wattlebird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Backed Fairywren","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Backed Shrike","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Bellied Woodpecker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Breasted Merganser","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Breasted Nuthatch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Capped Robin","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Cockaded Woodpecker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Crowned Crane","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Eyed Vireo","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Headed Woodpecker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Legged Partridge","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Necked Avocet","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Shouldered Hawk","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Tailed Hawk","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Vented Bulbul","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Wattled Lapwing","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Winged Blackbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Red-Winged Parrot","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Rose-Breasted Grosbeak","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Rose-Ringed Parakeet","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Roseate Spoonbill","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Rosy Starling","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Ruby-Crowned Kinglet","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Ruby-Throated Hummingbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Ruddy Duck","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Ruddy Shelduck","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Rufous Night-Heron","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Rufous Owl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Rufous-Banded Honeyeater","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Silvereye","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Snowy Egret","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Snowy Owl","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Sri Lanka Blue-Magpie","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Sulphur-Crested Cockatoo","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Tawny Frogmouth","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Verditer Flycatcher","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Violet Cuckoo","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Violet-Green Swallow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White Stork","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White Wagtail","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Backed Woodpecker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Bellied Sea-Eagle","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Breasted Nuthatch","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Breasted Woodswallow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Browed Tit-Warbler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Crested Laughingthrush","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Crowned Sparrow","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Faced Heron","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Faced Ibis","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Headed Duck","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Throated Dipper","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Throated Kingfisher","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"White-Throated Swift","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Yellow Bittern","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Yellow-Bellied Sapsucker","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Yellow-Billed Cuckoo","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Yellow-Breasted Chat","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Yellow-Headed Blackbird","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Yellow-Rumped Warbler","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"flag","en":"Photographer","ctx":"Yellowhammer","t":"X","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Acorn Woodpecker","t":"Carpintero bellotero","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"American Avocet","t":"Avoceta americana","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"American Bittern","t":"Avetoro lentiginoso","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"American Coot","t":"Focha americana","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"American Crow","t":"Cuervo americano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"American Goldfinch","t":"Jilguero norteamericano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"American Kestrel","t":"Cernícalo americano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"American Oystercatcher","t":"Ostrero pío americano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"American Redstart","t":"Candelita norteña","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"American Robin","t":"Zorzal robín","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"American White Pelican","t":"Pelícano norteamericano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"American Woodcock","t":"Agachadiza americana","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Anhinga","t":"Aninga americana","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Anna's Hummingbird","t":"Colibrí de Ana","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Ash-Throated Flycatcher","t":"Copetón cenizo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Atlantic Puffin","t":"Frailecillo atlántico","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Audouin's Gull","t":"Gaviota de Audouin","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Baird's Sparrow","t":"Chingolo de Baird","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Bald Eagle","t":"Águila calva","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Baltimore Oriole","t":"Turpial de Baltimore","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Barn Owl","t":"Lechuza común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Barn Swallow","t":"Golondrina común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Barred Owl","t":"Cárabo norteamericano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Barrow's Goldeneye","t":"Porrón islándico","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Bell's Vireo","t":"Vireo de Bell","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Belted Kingfisher","t":"Martín gigante norteamericano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Bewick's Wren","t":"Cucarachero colinegro","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black Redstart","t":"Colirrojo tizón","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black Skimmer","t":"Rayador americano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black Tern","t":"Fumarel común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black Vulture","t":"Zopilote negro","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black Woodpecker","t":"Picamaderos negro","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black-Bellied Whistling-Duck","t":"Suirirí piquirrojo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black-Billed Magpie","t":"Urraca de Hudson","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black-Chinned Hummingbird","t":"Colibrí gorjinegro","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black-Crowned Night-Heron","t":"Martinete común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black-Headed Gull","t":"Gaviota reidora","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black-Necked Stilt","t":"Cigüeñuela cuellinegra","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black-Tailed Godwit","t":"Aguja colinegra","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Black-Throated Diver","t":"Colimbo ártico","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Blue Grosbeak","t":"Azulillo grande","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Blue Jay","t":"Chara azul","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Blue-Gray Gnatcatcher","t":"Perlita grisilla","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Blue-Winged Warbler","t":"Reinita aliazul","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Bluethroat","t":"Ruiseñor pechiazul","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Bobolink","t":"Tordo charlatán","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Bonelli's Eagle","t":"Águila perdicera","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Brant","t":"Barnacla carinegra","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Brewer's Blackbird","t":"Zanate de Brewer","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Broad-Winged Hawk","t":"Busardo aliancho","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Bronzed Cowbird","t":"Tordo ojirrojo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Brown Pelican","t":"Pelícano alcatraz","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Brown-Headed Cowbird","t":"Tordo cabecipardo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Bullfinch","t":"Camachuelo común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Burrowing Owl","t":"Mochuelo de madriguera","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Bushtit","t":"Mito sastrecillo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"California Condor","t":"Cóndor californiano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"California Quail","t":"Codorniz californiana","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Canada Goose","t":"Barnacla canadiense","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Canvasback","t":"Porrón coacoxtle","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Carolina Chickadee","t":"Carbonero de Carolina","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Carolina Wren","t":"Cucarachero de Carolina","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Carrion Crow","t":"Corneja negra","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Cassin's Finch","t":"Camachuelo de Cassin","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Cassin's Sparrow","t":"Chingolo de Cassin","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Cedar Waxwing","t":"Ampelis americano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Cerulean Warbler","t":"Reinita cerúlea","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Cetti's Warbler","t":"Cetia ruiseñor","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Chestnut-Collared Longspur","t":"Escribano collarejo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Chihuahuan Raven","t":"Cuervo llanero","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Chimney Swift","t":"Vencejo de chimenea","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Chipping Sparrow","t":"Chingolo cejiblanco","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Clark's Grebe","t":"Achichilique de Clark","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Clark's Nutcracker","t":"Cascanueces americano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Coal Tit","t":"Carbonero garrapinos","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Blackbird","t":"Mirlo común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Buzzard","t":"Busardo ratonero","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Chaffinch","t":"Pinzón vulgar","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Chiffchaff","t":"Mosquitero común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Cuckoo","t":"Cuco común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Goldeneye","t":"Porrón osculado","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Grackle","t":"Zanate común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Kingfisher","t":"Martín pescador común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Little Bittern","t":"Avetorillo común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Loon","t":"Colimbo grande","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Merganser","t":"Serreta grande","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Moorhen","t":"Gallineta común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Nighthawk","t":"Añapero yanqui","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Nightingale","t":"Ruiseñor común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Raven","t":"Cuervo grande","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Starling","t":"Estornino pinto","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Swift","t":"Vencejo común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Common Yellowthroat","t":"Mascarita común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Cooper's Hawk","t":"Gavilán de Cooper","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Corsican Nuthatch","t":"Trepador corso","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Dark-Eyed Junco","t":"Junco pizarroso","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Dickcissel","t":"Arrocero","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Double-Crested Cormorant","t":"Cormorán orejudo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Downy Woodpecker","t":"Pico pubescente","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Dunnock","t":"Acentor común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eastern Bluebird","t":"Azulejo oriental","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eastern Imperial Eagle","t":"Águila imperial oriental","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eastern Kingbird","t":"Tirano oriental","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eastern Phoebe","t":"Mosquero fibí","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eastern Screech-Owl","t":"Autillo yanqui","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eleonora's Falcon","t":"Halcón de Eleonora","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eurasian Collared-Dove","t":"Tórtola turca","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eurasian Golden Oriole","t":"Oropéndola europea","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eurasian Green Woodpecker","t":"Carpintero verde europeo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eurasian Hobby","t":"Alcotán europeo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eurasian Jay","t":"Arrendajo euroasiático","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eurasian Magpie","t":"Urraca común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eurasian Nutcracker","t":"Cascanueces común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eurasian Nuthatch","t":"Trepador azul","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eurasian Sparrowhawk","t":"Gavilán común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Eurasian Tree Sparrow","t":"Gorrión molinero","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"European Bee-Eater","t":"Abejaruco europeo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"European Goldfinch","t":"Jilguero europeo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"European Honey Buzzard","t":"Abejero europeo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"European Robin","t":"Petirrojo europeo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"European Roller","t":"Carraca europea","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"European Turtle Dove","t":"Tórtola europea","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Ferruginous Hawk","t":"Busardo herrumbroso","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Fish Crow","t":"Cuervo pescador","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Forster's Tern","t":"Charrán de Forster","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Franklin's Gull","t":"Gaviota de Franklin","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Goldcrest","t":"Reyezuelo sencillo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Golden Eagle","t":"Águila real","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Grasshopper Sparrow","t":"Chingolo saltamontes","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Gray Catbird","t":"Pájaro-gato gris","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Great Blue Heron","t":"Garza azulada","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Great Crested Flycatcher","t":"Copetón viajero","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Great Crested Grebe","t":"Somormujo lavanco","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Great Egret","t":"Garceta grande","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Great Horned Owl","t":"Búho americano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Great Tit","t":"Carbonero común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Greater Flamingo","t":"Flamenco común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Greater Prairie-Chicken","t":"Gallo de las praderas grande","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Greater Roadrunner","t":"Correcaminos grande","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Green Heron","t":"Garcita verdosa","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Grey Heron","t":"Garza real","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Greylag Goose","t":"Ánsar común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Griffon Vulture","t":"Buitre leonado","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Hawfinch","t":"Picogordo común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Hermit Thrush","t":"Zorzalito colirrufo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Hooded Crow","t":"Corneja cenicienta","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Hooded Merganser","t":"Serreta capuchona","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Hooded Warbler","t":"Reinita encapuchada","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Horned Lark","t":"Alondra cornuda","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"House Finch","t":"Camachuelo mejicano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"House Sparrow","t":"Gorrión común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"House Wren","t":"Chochín criollo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Inca Dove","t":"Tortolita mexicana","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Indigo Bunting","t":"Azulillo índigo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Juniper Titmouse","t":"Herrerillo de Ridgway","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Killdeer","t":"Chorlitejo culirrojo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"King Rail","t":"Rascón elegante","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Lazuli Bunting","t":"Azulillo lapislázuli","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Lesser Whitethroat","t":"Curruca zarcerilla","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Lincoln's Sparrow","t":"Chingolo de Lincoln","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Little Bustard","t":"Sisón común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Little Owl","t":"Mochuelo europeo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Loggerhead Shrike","t":"Alcaudón americano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Long-Tailed Tit","t":"Mito común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Mallard","t":"Ánade azulón","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Mississippi Kite","t":"Elanio del Mississippi","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Moltoni's Warbler","t":"Curruca subalpina","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Montagu's Harrier","t":"Aguilucho cenizo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Mountain Bluebird","t":"Azulejo claro","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Mountain Chickadee","t":"Carbonero montañés","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Mourning Dove","t":"Zenaida huilota","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Mute Swan","t":"Cisne blanco","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Northern Bobwhite","t":"Colín de Virginia","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Northern Cardinal","t":"Cardenal norteño","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Northern Flicker","t":"Carpintero escapulario","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Northern Gannet","t":"Alcatraz común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Northern Goshawk","t":"Azor común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Northern Harrier","t":"Aguilucho pálido","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Northern Mockingbird","t":"Sinsonte norteño","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Northern Shoveler","t":"Cuchara común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Osprey","t":"Águila pescadora","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Painted Bunting","t":"Azulillo sietecolores","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Painted Whitestart","t":"Candelita aliblanca","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Parrot Crossbill","t":"Piquituerto lorito","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Peregrine Falcon","t":"Halcón peregrino","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Pied-Billed Grebe","t":"Zampullín picogrueso","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Pileated Woodpecker","t":"Picamaderos norteamericano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Pine Siskin","t":"Jilguero de los pinos","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Prothonotary Warbler","t":"Reinita protonotaria","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Purple Gallinule","t":"Calamoncillo americano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Purple Martin","t":"Golondrina purpúrea","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Pygmy Nuthatch","t":"Trepador enano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red Crossbill","t":"Piquituerto común","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red Kite","t":"Milano real","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red Knot","t":"Correlimos gordo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red-Backed Shrike","t":"Alcaudón dorsirrojo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red-Bellied Woodpecker","t":"Carpintero de Carolina","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red-Breasted Merganser","t":"Serreta mediana","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red-Breasted Nuthatch","t":"Trepador canadiense","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red-Cockaded Woodpecker","t":"Pico de Florida","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red-Eyed Vireo","t":"Vireo chiví","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red-Headed Woodpecker","t":"Carpintero cabecirrojo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red-Legged Partridge","t":"Perdiz roja","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red-Shouldered Hawk","t":"Busardo hombrorrojo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red-Tailed Hawk","t":"Busardo colirrojo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Red-Winged Blackbird","t":"Sargento alirrojo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Ring-Billed Gull","t":"Gaviota de Delaware","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Rose-Breasted Grosbeak","t":"Picogrueso pechirrosado","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Roseate Spoonbill","t":"Espátula rosada","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Ruby-Crowned Kinglet","t":"Reyezuelo rubí","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Ruby-Throated Hummingbird","t":"Colibrí gorgirrubí","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Ruddy Duck","t":"Malvasía canela","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Ruff","t":"Combatiente","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Sandhill Crane","t":"Grulla canadiense","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Savannah Sparrow","t":"Chingolo sabanero","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Savi's Warbler","t":"Buscarla unicolor","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Say's Phoebe","t":"Mosquero llanero","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Scaled Quail","t":"Colín escamado","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Scissor-Tailed Flycatcher","t":"Tijereta rosada","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Short-Toed Treecreeper","t":"Agateador europeo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Snow Bunting","t":"Escribano nival","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Snowy Egret","t":"Garceta nívea","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Snowy Owl","t":"Búho nival","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Song Sparrow","t":"Chingolo cantor","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Spotted Owl","t":"Cárabo californiano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Spotted Sandpiper","t":"Andarríos maculado","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Spotted Towhee","t":"Toquí moteado","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Sprague's Pipit","t":"Bisbita llanero","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Squacco Heron","t":"Garcilla cangrejera","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Steller's Jay","t":"Chara de Steller","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Swainson's Hawk","t":"Busardo chapulinero","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Thekla's Lark","t":"Cogujada montesina","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Tree Swallow","t":"Golondrina bicolor","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Trumpeter Swan","t":"Cisne trompetero","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Tufted Titmouse","t":"Herrerillo bicolor","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Turkey Vulture","t":"Aura gallipavo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Vaux's Swift","t":"Vencejo de Vaux","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Violet-Green Swallow","t":"Golondrina verdemar","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Western Meadowlark","t":"Pradero occidental","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Western Tanager","t":"Piranga carirroja","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"White Stork","t":"Cigüeña blanca","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"White Wagtail","t":"Lavandera blanca","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"White-Backed Woodpecker","t":"Pico dorsiblanco","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"White-Breasted Nuthatch","t":"Trepador pechiblanco","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"White-Crowned Sparrow","t":"Chingolo coroniblanco","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"White-Faced Ibis","t":"Morito cariblanco","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"White-Throated Dipper","t":"Mirlo acuático europeo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"White-Throated Swift","t":"Vencejo gorjiblanco","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Whooping Crane","t":"Grulla trompetera","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Wild Turkey","t":"Pavo salvaje","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Willet","t":"Playero aliblanco","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Wilson's Snipe","t":"Agachadiza de Wilson","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Wilson's Storm Petrel","t":"Paíño de Wilson","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Wood Duck","t":"Pato joyuyo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Wood Stork","t":"Tántalo americano","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Yellow-Bellied Sapsucker","t":"Chupasavia norteño","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Yellow-Billed Cuckoo","t":"Cuclillo piquigualdo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Yellow-Breasted Chat","t":"Reinita grande","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Yellow-Headed Blackbird","t":"Tordo cabeciamarillo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Yellow-Rumped Warbler","t":"Reinita coronada","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"name","en":"Yellowhammer","t":"Escribano cerillo","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"All players draw 1 [card] from the deck.","t":"Todos los jugadores roban 1 [card] del mazo.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"All players gain 1 [fish] from the supply.","t":"Todos los jugadores obtienen 1 [fish] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"All players gain 1 [fruit] from the supply.","t":"Todos los jugadores obtienen 1 [fruit] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"All players gain 1 [invertebrate] from the supply.","t":"Todos los jugadores obtienen 1 [invertebrate] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"All players gain 1 [seed] from the supply.","t":"Todos los jugadores obtienen 1 [seed] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"All players lay 1 [egg] on any 1 [bowl] bird. You may lay 1 [egg] on 1 additional [bowl] bird.","t":"Todos los jugadores ponen 1 [egg] en 1 ave [bowl] cualquiera. Puedes poner 1 [egg] en 1 ave [bowl] adicional.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"All players lay 1 [egg] on any 1 [cavity] bird. You may lay 1 [egg] on 1 additional [cavity] bird.","t":"Todos los jugadores ponen 1 [egg] en 1 ave [cavity] cualquiera. Puedes poner 1 [egg] en 1 ave [cavity] adicional.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"All players lay 1 [egg] on any 1 [ground] bird. You may lay 1 [egg] on 1 additional [ground] bird.","t":"Todos los jugadores ponen 1 [egg] en 1 ave [ground] cualquiera. Puedes poner 1 [egg] en 1 ave [ground] adicional.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Cache 1 [seed] from the supply on this bird.","t":"Obtén 1 [seed] del suministro y almacénalo en esta carta.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Cache 1 [seed] from the supply on this bird.","ctx":"White-Breasted Nuthatch","t":"Obten 1 [seed] del suministro y almacénalo en esta carta.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Choose any 1 player (including yourself). Cache 1 [rodent] from the supply on this bird for each [predator] that player has.","t":"Elige a 1 jugadar (puedes ser tú). Coloca 1 [rodent] del suministro en esta ave por cada [predator] que tenga ese jugador.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player","on":["Griffon Vulture"]}
+{"kind":"power","en":"Discard 1 [egg] from any of your other birds to gain 1 [wild] from the supply.","t":"Descarta 1 [egg] de cualquiera de tus otras aves para obtener 1 [wild] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Discard 1 [egg] from any of your other birds to gain 2 [wild] from the supply.","t":"Descarta 1 [egg] de cualquiera de tus otras aves para obtener 2 [wild] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Discard 1 [egg] to draw 2 [card].","t":"Descarta 1 [egg] para robar 2 [card].","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Discard 1 [fish] to tuck 2 [card] from the deck behind this bird.","t":"Descarta 1 [fish] para solapar 2 [card] del mazo bajo esta ave.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Discard 1 [seed] to tuck 2 [card] from the deck behind this bird.","t":"Descarta 1 [seed] para solapar 2 [card] del mazo bajo esta ave.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Discard 1 [seed] to tuck 2 [card] from the deck behind this bird.","ctx":"Sandhill Crane","t":"Decarta 1 [seed] para solapar 2 [card] del mazo bajo esta ave.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Draw 1 [card].","t":"Roba 1 [card].","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Draw 1 [card]. If you do, discard 1 [card] from your hand at the end of your turn.","t":"Roba 1 [card]. Si lo haces, descarta 1 [card] de tu mano al final del turno.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Draw 2 [card].","t":"Roba 2 [card].","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Draw 2 [card]. If you do, discard 1 [card] from your hand at the end of your turn.","t":"Roba 2 [card]. Si lo haces, descarta 1 [card] de tu mano al final de tu turno.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Draw 2 new bonus cards and keep 1.","t":"Roba 2 nuevas cartas de bonificación y quédate 1.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Draw [card] equal to the number of players +1. Starting with you and proceeding clockwise, each player selects 1 of those cards and places it in their hand. You keep the extra card.","t":"Roba tantas [card] como el número de jugadores +1. Empezando por ti y en el sentido de las agujas del reloj, cada jugador elige 1 de ellas y la pone en su mano. Tú te quedas la carta extra.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Draw the 3 face-up [card] in the bird tray.","t":"Roba las 3 [card] bocarriba de la bandeja de aves.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Each player gains 1 [die] from the birdfeeder, starting with the player of your choice.","t":"Cada jugador obtiene 1 [die] del comedero, empezando por el jugador que elijas.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Gain 1 [die] from the birdfeeder.","t":"Obten 1 [wild] del comedero.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player","on":["American Redstart"]}
+{"kind":"power","en":"Gain 1 [fruit] from the supply.","t":"Obtén 1 [fruit] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Gain 1 [invertebrate] from the birdfeeder, if available.","t":"Obtén 1 [invertebrate] del comedero, si lo hay.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Gain 1 [invertebrate] from the supply.","t":"Obten 1 [invertebrate] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player","on":["Blue-Gray Gnatcatcher","Painted Whitestart"]}
+{"kind":"power","en":"Gain 1 [invertebrate] from the supply.","ctx":"Yellow-Bellied Sapsucker","t":"Obtén 1 [invertebrate] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Gain 1 [invertebrate] or [fruit] from the birdfeeder, if available.","t":"Obtén 1 [invertebrate] o [fruit] del comedero, si lo hay.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Gain 1 [invertebrate] or [fruit] from the birdfeeder, if available.","ctx":"Western Tanager","t":"Obtén 1 [invertebrate] o 1 [fruit] del comedero si lo hay.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Gain 1 [seed] from the birdfeeder, if available. You may cache it on this bird.","t":"Obtén 1 [seed] (si lo hay) del comedero. Puedes almacenarlo en esta carta.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Gain 1 [seed] from the supply.","t":"Obten 1 [seed] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Gain 1 [seed] or [fruit] from the birdfeeder, if available.","t":"Obtén 1 [seed] o 1 [fruit] del comedero si lo hay.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Gain 3 [fish] from the supply.","t":"Obtén 3 [fish] del suministo.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Gain 3 [seed] from the supply.","t":"Obtén 3 [seed] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Gain all [fish] that are in the birdfeeder.","t":"Obtén todos los [fish] que haya en el comedero.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Gain all [invertebrate] that are in the birdfeeder.","t":"Obtén todos los [invertebrate] que haya en el comedero.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player","on":["Northern Flicker"]}
+{"kind":"power","en":"If this bird is to the right of all other birds in its habitat, move it to another habitat.","t":"Si esta ave está a la derecha del resto de aves de su hábitat, muévela a otro hábitat.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"If you used all 4 types of actions this round, play another bird. Pay its normal food and egg cost.","t":"Si usaste los 4 tipos de acciones en esta ronda, juega otra ave. Paga su coste normal en comida y huevas.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Lay 1 [egg] on any bird.","t":"Pon 1 [egg] en cualquier ave.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Lay 1 [egg] on each of your birds with a [bowl] nest.","t":"Pon 1 [egg] en cada una de tus aves con un nido [bowl]","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Lay 1 [egg] on each of your birds with a [cavity] nest.","t":"Pon 1 [egg] en cada una de tus aves con un nido [cavity].","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Lay 1 [egg] on each of your birds with a [ground] nest.","t":"Pon 1 [egg] en cada una de tus aves con un nido [ground].","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Lay 1 [egg] on each of your birds with a [platform] nest.","t":"Pon 1 [egg] en cada una de tus aves con un nido [platform].","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Lay 1 [egg] on this bird.","t":"Pon 1 [egg] en esta ave.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Look at a [card] from the deck. If less than 100cm, tuck it behind this bird. If not, discard it.","t":"Mira una [card] del mazo. Si su envergadura es inferior a 100 cm, solápala bajo esta carta. De lo contrario, descártala.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Look at a [card] from the deck. If less than 50cm, tuck it behind this bird. If not, discard it.","t":"Mira una [card] del mazo. Si su envergadura es inferior a 50 cm, solápala bajo esta carta. De lo contrario, descártala.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Look at a [card] from the deck. If less than 75cm, tuck it behind this bird. If not, discard it.","t":"Mira una [card] del mazo. Si su envergadura es inferior a 75 cm, solápala bajo esta carta. De lo contrario, descártala.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Play an additional bird in this bird's habitat. Pay its normal cost.","t":"Juega una segunda ave en tu [grassland] o en tu [forest]. Paga su coste normal.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Play an additional bird in your [forest]. Pay its normal cost.","t":"Juega una segunda ave en tu [forest]. Paga su coste normal.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Play an additional bird in your [grassland]. Pay its normal cost.","t":"Juega una segunda ave en tu [grassland]. Paga su coste normal.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Play an additional bird in your [wetland]. Pay its normal cost.","t":"Juega una segunda ave en tu [wetland]. Paga su coste normal.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Player(s) with the fewest birds in their [forest] gain 1 [die] from birdfeeder.","t":"Los jugadores con menos aves en su hábitat [forest] obtienen 1 [die] del comedero.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Player(s) with the fewest birds in their [wetland] draw 1 [card].","t":"Los jugadores con menos aves en su hábitat [wetland] roban 1 [card]","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Player(s) with the fewest birds in their [wetland] draw 1 [card].","ctx":"Common Loon","t":"Los jugadores con menos aves en su hábitat [wetland] obtienen 1 [card] del comedero.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Repeat 1 [predator] power in this habitat.","t":"Repite un poder [predator] en este hábitat.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Repeat a brown power on another bird in this habitat.","t":"Repite un poder marrón de otra ave de este hábitat.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Roll all dice not in birdfeeder. If any are [fish], cache 1 [fish] from the supply on this bird.","t":"Tira todos los datos que no estén en el comedero. Si en alguno sale [fish], obtén 1 [fish] y almacénalo en esta carta.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Roll all dice not in birdfeeder. If any are [rodent], cache 1 [rodent] from the supply on this bird.","t":"Tira todos los datos que no estén en el comedero. Si en alguno sale [rodent], obtén 1 [rodent] y almacénalo en esta carta.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Trade 1 [wild] for any other type from the supply.","t":"Cambia 1 [wild] por cualquier otro [wild] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].","t":"Solapa una [card] de tu mano bajo esta ave. Si lo haces, roba 1 [card].","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [fruit] from the supply.","t":"Solapa una [card] de tu mano bajo esta ave. Si lo haces, obtén 1 [fruit] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [invertebrate] from the supply.","t":"Solapa una [card] de tu mano bajo esta ave. Si lo haces, obtén 1 [invertebrate] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [invertebrate] or [seed] from the supply.","t":"Solapa una [card] de tu mano bajo esta ave. Si lo haces, obtén 1 [invertebrate] o 1 [seed] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [seed] from the supply.","t":"Solapa una [card] de tu mano bajo esta ave. Si lo haces, obtén 1 [seed] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Tuck 1 [card] from your hand behind this bird. If you do, lay 1 [egg] on any bird.","t":"Solapa una [card] de tu mano bajo esta ave. Si lo haces, pon 1 [egg] en cualquier ave.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.","t":"Solapa una [card] de tu mano bajo esta ave. Si lo haces, pon también 1 [egg] en esta ave.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"When another player plays a bird in their [forest], gain 1 [invertebrate] from the supply.","t":"Cuando otro jugador juegue un ave en [forest], obtienes 1 [invertebrate] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"When another player plays a bird in their [grassland], tuck 1 [card] from your hand behind this bird.","t":"Cuando otro jugador juegue un ave en [grassland], solapa 1 [card] de tu mano bajo esta ave.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"When another player plays a bird in their [wetland], gain 1 [fish] from the supply.","t":"Cuando otro jugador juegue un ave en [wetland], obtienes 1 [fish] del suministro.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"When another player takes the “gain food” action, if they gain any number of [rodent], cache 1 [rodent] from the supply on this bird.","t":"Cuando otro jugador realice la acción de obtener alimento, si obtiene cualquier número de [rodent], obtienes 1 [rodent] del suministro y lo almacenas en esta carta.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"When another player takes the “lay eggs” action, lay 1 [egg] on a bird with a [bowl] nest.","t":"Cuando otro jugador realice la acción de poner huevos, esta ave pone 1 [egg] en otra ave con un nido [bowl].","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"When another player takes the “lay eggs” action, lay 1 [egg] on another bird with a [cavity] nest.","t":"Cuando otro jugador realice la acción de poner huevos, esta ave pone 1 [egg] en otra ave con un nido [cavity].","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"When another player takes the “lay eggs” action, lay 1 [egg] on another bird with a [ground] nest.","t":"Cuando otro jugador realice la acción de poner huevos, esta ave pone 1 [egg] en otra ave con un nido [ground].","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"power","en":"When another player's [predator] succeeds, gain 1 [die] from the birdfeeder.","t":"Cuando otro jugador tenga éxito en su [predator], obtienes 1 [die] del comedero.","from":"official","source":"i18n/es.xlsx, sheet Birds: printed edition, typed in by a player"}
+{"kind":"ui","en":"Accept","t":"Aceptar","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"Also on the plate","t":"También en la lámina","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"Cookie settings","t":"Configuración de cookies","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"Decline","t":"Rechazar","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"Every visit is counted without cookies by GoatCounter: the site you came from and your country.","t":"Cada visita se cuenta sin cookies con GoatCounter: el sitio desde el que llegaste y tu país.","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"GAME END","t":"FIN DE LA PARTIDA","from":"official","source":"i18n/es.xlsx, sheet Other: printed edition, typed in by a player"}
+{"kind":"ui","en":"Historical plates","t":"Láminas históricas","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Si aceptas, Google Analytics cuenta las visitas y qué funciones se usan. Tus ajustes de idioma y expansiones se guardan en cookies en este dispositivo en cualquier caso.","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"It also counts the kind of page you open and each {name} game started and finished.","t":"También se cuenta el tipo de página que abres y cada partida de {name} empezada y terminada.","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"May Google Analytics count your visit too?","t":"¿Puede Google Analytics contar también tu visita?","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"May we count your visit?","t":"¿Podemos contar tu visita?","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"ONCE BETWEEN TURNS","t":"UNA VEZ ENTRE TURNOS","from":"official","source":"i18n/es.xlsx, sheet Other: printed edition, typed in by a player"}
+{"kind":"ui","en":"Plate credits","t":"Créditos de las láminas","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"Public domain: made before 1870, and the source states that its artist died more than 100 years ago","t":"Dominio público: hecha antes de 1870, y la fuente indica que quien la hizo murió hace más de 100 años","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago","t":"Dominio público: impresa a más tardar en 1849, así que quien la hizo no pudo morir después de 1955, es decir, hace más de 70 años","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"Public domain: published in the United States before 1929","t":"Dominio público: publicada en Estados Unidos antes de 1929","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago","t":"Dominio público: publicada hace más de 140 años, y la fuente indica que su autor murió hace más de 70 años","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"Public domain: the artist died more than 100 years ago","t":"Dominio público: quien hizo la lámina murió hace más de 100 años","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"ROUND END","t":"FIN DE LA RONDA","from":"official","source":"i18n/es.xlsx, sheet Other: printed edition, typed in by a player"}
+{"kind":"ui","en":"Scan","t":"Escaneado","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"Source","t":"Fuente","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"The book names this bird {name}, a name that was first given to another bird.","t":"El libro llama a esta ave {name}, un nombre que se dio primero a otra ave.","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"The card in words","t":"La carta en palabras","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"The plate may face the other way than the printed card. The beak icon shows the printed direction.","t":"La lámina puede mirar hacia el lado contrario al de la carta impresa. El icono del pico muestra la dirección impresa.","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file as it was fetched by a program that names itself to the server, with its address, the time of the request and its checksum.","t":"Los escaneados son archivos de Wikimedia Commons o páginas de libros de Internet Archive. Cuando la página de un archivo nombra la biblioteca, el museo u otra entidad de la que procede el escaneado, el crédito también la nombra; en un libro de Internet Archive es la biblioteca que el registro del libro nombra allí como contribuidora. El repositorio del sitio recoge cada archivo tal como se descargó con un programa que se identifica ante el servidor, con su dirección, la hora de la descarga y su suma de verificación.","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"The source notes a copyright of {year} in its record of the book and says nothing else about rights.","t":"La fuente anota un copyright de {year} en su registro del libro y no indica nada más sobre derechos.","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"The source states no rights in its record of the book.","t":"La fuente no indica derechos en su registro del libro.","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"These pictures are plates from old bird books, all in the public domain. Open a bird to see its plate whole, with its credit under it.","t":"Estas imágenes son láminas de libros antiguos de aves, todas de dominio público. Abre un ave para ver su lámina entera, con el crédito debajo.","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"WHEN ACTIVATED","t":"AL ACTIVARLA","from":"official","source":"i18n/es.xlsx, sheet Other: printed edition, typed in by a player"}
+{"kind":"ui","en":"WHEN PLAYED","t":"AL JUGARLA","from":"official","source":"i18n/es.xlsx, sheet Other: printed edition, typed in by a player"}
+{"kind":"ui","en":"of cards","t":"de las cartas","from":"official","source":"i18n/es.xlsx, sheet Other: printed edition, typed in by a player"}
+{"kind":"ui","en":"{artist} died in {year}.","t":"{artist} murió en {year}.","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"{institution}, via {source}","t":"{institution}, vía {source}","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
+{"kind":"ui","en":"{plates} of the {birds} birds have a plate. The others keep their silhouette.","t":"{plates} de las {birds} aves tienen lámina. Las demás conservan su silueta.","from":"community","source":"i18n/es.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}

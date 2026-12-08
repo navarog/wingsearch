@@ -27,7 +27,9 @@ site shows no more, is listed under `retired` and leaves by step 0: a sentence t
 gets a new key, and the old key's translations, which say the old thing, go with its row.
 
 A string nobody has translated is shown in English, so the site works in every language at once.
-Needs the transform group of scripts/requirements.txt (openpyxl, pandas, simplejson).
+Needs openpyxl (the transform group of scripts/requirements.txt) and Node: the last step runs
+the two tools of scripts/i18n, which read the workbooks into the translation memory and build
+the language files from it.
 """
 
 import argparse

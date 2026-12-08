@@ -18,8 +18,9 @@
 //     line, and it does not go into the workbook as if it were one;
 //   * the two conditions that were read on the same cards say what the card prints.
 //
-// The language file is made from i18n/de.xlsx by language-to-json.ipynb. A failure here is
-// corrected in the workbook and the file is made again, never by editing the JSON.
+// The language file is made from i18n/de.xlsx by `npm run i18n` (scripts/i18n: the workbook is
+// read into the translation memory, and the file is built from it). A failure here is corrected
+// in the workbook and the file is made again, never by editing the JSON.
 // scripts/transform/de-asia-bonus-cards.py is how the workbook was changed, and can be run again
 // on a workbook that is as it was (after a merge that brings one).
 import { test } from 'node:test'
