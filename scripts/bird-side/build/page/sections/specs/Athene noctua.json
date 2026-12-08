@@ -1,0 +1,918 @@
+{
+ "bird": "Athene noctua",
+ "slug": "little-owl",
+ "name": "Little Owl",
+ "sources": {
+  "wikipedia": "Little_owl",
+  "wikidata": "Q129958"
+ },
+ "why": [
+  "The lead is the owl of Athena: Wikipedia ties the bird to the goddess and to wisdom, shows it on a Greek coin of 500 BC and reads the same story in its scientific name, and the 1899 book keeps the genus name for the goddess’s sake.",
+  "Where the sources give numbers they are drawn: length against wingspan and the 1899 book’s male against its female, the heights it lives at, the shares of its food in a study of pellets, and the two figures the article gives for its life. The page has no picture (the packet names no figure of the book), and its map is filled for sentences of Wikipedia’s alone: the book names no land in a way the rule of names can fill."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The owl of Athena",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is also known by two other names: the owl of Athena and the owl of Minerva. It is closely linked with both goddesses, the first Greek and the second Roman, and so it stands for wisdom and knowledge.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:In_human_culture/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "coin1",
+      "say": "A tetradrachm, a Greek coin of 500 BC, shows a little owl together with an olive branch. Greece’s one-euro coin of today carries a copy.",
+      "on": [
+       "wp:In_human_culture/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its scientific name tells the same story. Athene honours the goddess Athena; noctua is a Latin name, for an owl that was sacred to Minerva.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "22",
+        "unit": "cm",
+        "as": "usually 22 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Wings spread, usually",
+       "stat": {
+        "id": "span",
+        "fig": "56",
+        "unit": "cm",
+        "as": "a wingspan of 56 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "180",
+        "unit": "g",
+        "as": "about 180 g",
+        "on": [
+         "wp:Description/p1/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Length of a male, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "len-m",
+         "number": "number3"
+        }
+       },
+       {
+        "label": "Length of a female, in the same book",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "number": "number4"
+        }
+       }
+      ],
+      "note": "In the 1899 book the female is the longer; it gives its lengths in inches."
+     }
+    },
+    {
+     "line": {
+      "id": "look-a",
+      "say": "Its head looks flat on top, its body is plump and compact, and its tail is short. The feathers are greyish-brown, with white spots, streaks and bars.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-b",
+      "say": "Its eyes are yellow, and white “eyebrows” make it look stern. Above the eyes the disc of the face is flattened, so the owl seems to frown.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It does not migrate. It lives in open country of a great many kinds: orchards, parks and gardens, farmland with trees and hedgerows, the edges of woods, stony semi-deserts and steppes.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It also lives where there are no trees, in dunes for example, and near quarries, ruins and rocky outcrops. Sometimes it comes into suburbs and villages.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3",
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "United Kingdom: usually found below",
+        "stat": {
+         "id": "alt-uk",
+         "fig": "500",
+         "unit": "m",
+         "as": "usually occurs below 500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s5"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "One bird in Tibet was recorded at",
+        "other": true,
+        "stat": {
+         "id": "alt-tibet",
+         "fig": "3,600",
+         "unit": "m",
+         "as": "3,600 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s6"
+         ]
+        }
+       }
+      ],
+      "note": "In Asia and on the mainland of Europe the owl may live much higher up."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "small mammals",
+        "to": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a rat for “small mammals”. Both are an 1899 book’s words."
+    },
+    {
+     "line": {
+      "id": "prey1",
+      "say": "Earthworms and insects are among its prey, and so are small animals with backbones: birds, mammals, reptiles and amphibians.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "prey1b",
+      "say": "An 1899 book was told that it visits lawns in the evening to collect earthworms, and in winter catches birds at their roost.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Mammals, by a pellet study",
+        "stat": {
+         "id": "diet-mam",
+         "fig": "20–50",
+         "unit": "%",
+         "as": "20–50%",
+         "on": [
+          "wp:Behaviour_and_ecology/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Insects, same study",
+        "other": true,
+        "stat": {
+         "id": "diet-ins",
+         "fig": "24–49",
+         "unit": "%",
+         "as": "24 to 49%",
+         "on": [
+          "wp:Behaviour_and_ecology/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Shares of its diet. Pellets are what the birds cannot digest and bring up again."
+     }
+    },
+    {
+     "line": {
+      "id": "game1",
+      "say": "People believed these owls preyed on game-bird chicks, and game breeders tried to wipe them out. A study of their diet, begun in 1935, found they live almost wholly on small mammals, insects and other invertebrates.",
+      "on": [
+       "wp:In_human_culture/p2/s4",
+       "wp:In_human_culture/p2/s5",
+       "wp:In_human_culture/p2/s6",
+       "wp:In_human_culture/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "3–5 white eggs",
+         "to": "3–5 white eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "28–29",
+        "unit": "days",
+        "as": "28 or 29 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Age on leaving the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "7",
+        "unit": "weeks",
+        "as": "about 7 weeks",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hole1",
+      "say": "Where the nest is depends on the habitat. Nests are found in tree holes, in walls and old buildings, in quarries and cliffs, in rabbit burrows and river banks.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hole1b",
+      "say": "An 1899 book names ruins and farm out-houses too, and has the eggs laid in April or May.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, without gloss, and broadly oval; one measures about 35.5 mm by 29.5 mm. Occasionally a clutch has only two eggs, or as many as eight.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sit1",
+      "say": "The female sits on the eggs, sometimes from the first egg on. While she sits, the male brings her food.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It usually perches somewhere high, ready to swoop on any little creature it spots. It may also chase prey over the ground, and hides spare food in holes and other hiding places.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "day1",
+      "say": "It is partly a bird of the day, and often perches boldly in plain sight by daylight.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "terr1",
+      "say": "A little owl holds a territory, and a male normally keeps to one territory all his life.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "terr1b",
+      "say": "It knows familiar birds by voice, as has been shown, and defends its territory more actively against a strange male than against a male it knows from the territory next door.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s10"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p3/s1",
+      "from": "a querulous kiew, kiew",
+      "to": "a querulous kiew, kiew"
+     },
+     "lead_in": "Its call, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Europe, Asia and Northern Africa are each filled whole, for a sentence that has the bird widespread there. Mauritania is filled as an end of the range in Africa.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-europe",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Europe"
+     }
+    },
+    {
+     "area": "con-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Asia"
+     }
+    },
+    {
+     "area": "sub-northern-africa",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "North Africa"
+     }
+    },
+    {
+     "area": "MRT",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Mauritania"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled for Wikipedia’s sentences alone. In Asia the first line below takes the range only as far as China and the Himalayas. New Zealand, where the bird was brought in, is not filled; the United Kingdom lies inside the fill of Europe.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is widespread in Europe, in Asia and in North Africa. From Denmark and the Iberian Peninsula its range runs east as far as China and south as far as the Himalayas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The owls of the United Kingdom were brought there by people, during the 19th century. They now live over much of England and in all of Wales.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In New Zealand it was set free in Otago in 1906 and in Canterbury a little later. Now it is widespread in the east and north of the South Island.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book has it in Europe as a resident south of latitude 56°, an exception in Sweden, and not yet recorded from Scotland or Ireland.",
+      "on": [
+       "nest1",
+       "range9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is extremely large, and its numbers are believed to be stable.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "By one estimate Europe has 560 thousand to 1.3 million pairs that breed. For the whole world that may mean 5 to 15 million birds.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Life expectancy, as Wikipedia gives it",
+        "stat": {
+         "id": "life",
+         "fig": "16",
+         "unit": "years",
+         "as": "about 16 years",
+         "on": [
+          "wp:Behaviour_and_ecology/p3/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The average life may be about",
+        "other": true,
+        "stat": {
+         "id": "life-avg",
+         "fig": "3",
+         "unit": "years",
+         "as": "may be on the order of 3 years",
+         "on": [
+          "wp:Behaviour_and_ecology/p3/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Many of the birds never grow up: some die in severe winters, and road traffic kills others at night."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In Italy people used to keep tamed little owls about the house and garden, to hunt insects and rodents there.",
+      "on": [
+       "wp:In_human_culture/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "An 1899 book: being rather a day bird, it is apt to be mobbed by small birds, so bird-catchers on the Continent often use it as a lure.",
+      "on": [
+       "habits0"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It ducks down and then draws itself up to its full height, by turns. An 1899 book calls this habit “extremely grotesque”.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It was thought that a little owl’s call had announced Julius Caesar’s murder.",
+      "on": [
+       "wp:In_human_culture/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Giovanni Antonio Scopoli, an Italian naturalist, described it formally in 1769. He named it Strix noctua.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "By the strict rules of naming, an 1899 book says, Athene should give way to Carine, because Athene had already been used in the study of insects. The book keeps Athene all the same, to keep the tie with Pallas Athene, to whom the bird was sacred.",
+      "on": [
+       "name1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A bronze statue of the 5th century BC has Athena with the owl held in one hand.",
+   "on": [
+    "wp:In_human_culture/p1/s3"
+   ],
+   "why": "the coin is the better known of the two; the lead keeps to three tiles"
+  },
+  {
+   "say": "An 1899 book: the male’s wing measures 6 inches, the female’s 6·5.",
+   "on": [
+    "number1",
+    "number2"
+   ],
+   "why": "a folded wing reads like a wingspan to a child; the ruler keeps the book’s two lengths"
+  },
+  {
+   "say": "An 1899 book counts four bands of dull white on the tail and finds hairy bristles on the toes.",
+   "on": [
+    "look1"
+   ],
+   "why": "the page passed 60 statements; the look has two lines from the article"
+  },
+  {
+   "say": "The underside is pale with darker streaks; young birds are duller and have no white spots on the crown.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Its flight goes in bounds, as a woodpecker’s does.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "Up to 5% of the food in the pellet study was plant matter, perhaps swallowed by chance.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s8"
+   ],
+   "why": "a small share that the article itself doubts; the ruler keeps mammals and insects"
+  },
+  {
+   "say": "The mammals it takes run from mice and voles to moles and rabbits; the insects include beetles, moths, flies and earwigs.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s7"
+   ],
+   "why": "two lists; the article names the insects by their orders in Latin, and the page would have to put its own English for them"
+  },
+  {
+   "say": "An 1899 book was told that in winter it devours a large number of thrushes.",
+   "on": [
+    "food1"
+   ],
+   "why": "the small line under the prey says it catches birds at their roost; one man’s report to the book’s writer"
+  },
+  {
+   "say": "At first the female broods the chicks and shares out what the male brings; later both parents hunt for them.",
+   "on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "the page passed 60 statements; Nesting has four tiles"
+  },
+  {
+   "say": "There is usually one brood in a year; with plenty of food there may be two.",
+   "on": [
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "Nesting has four tiles"
+  },
+  {
+   "say": "An 1899 book was told that the eggs are sat on for twenty-eight days.",
+   "on": [
+    "food1"
+   ],
+   "why": "agrees with the article’s 28 or 29 days, which stand as the figure"
+  },
+  {
+   "say": "Young owls that leave seldom go farther than about 20 km.",
+   "on": [
+    "wp:Breeding/p1/s13"
+   ],
+   "why": "the page passed 60 statements; Habitat says that the bird stays in one place"
+  },
+  {
+   "say": "A pair often stays together the whole year, and may do so until one of the two dies.",
+   "on": [
+    "wp:Breeding/p1/s14"
+   ],
+   "why": "the page ran long; Behaviour keeps the male’s territory for life"
+  },
+  {
+   "say": "When a strange male comes into a territory the owner goes up to him calling, then flies at him, and at last strikes with its claws.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s6",
+    "wp:Behaviour_and_ecology/p2/s7",
+    "wp:Behaviour_and_ecology/p2/s8"
+   ],
+   "why": "three sentences for one fight; the small line on voices says the more surprising thing"
+  },
+  {
+   "say": "Where it finds many kinds of habitat close together it hunts over less than 2 hectares; in plain farmland over more than 12.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ],
+   "why": "the sentence is hard to read with certainty (it sets the owls, not their home ranges, against each other), and a hectare needs explaining"
+  },
+  {
+   "say": "Where many people are about, the owls may get used to them and stay perched in view.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ],
+   "why": "the page ran long; the line on the bird by day says it perches boldly"
+  },
+  {
+   "say": "An 1899 book: early in spring the male is very noisy and repeats a note of cu, or sometimes cu-cu, and does so again in autumn.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the book writes the call otherwise than the article; the block shows the article’s, and the doubts say so"
+  },
+  {
+   "say": "Besides its usual call it whistles and trills, less often; the two birds of a pair may sing a duet when breeding, and it yelps, chatters or barks near the nest.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ],
+   "why": "Behaviour has four tiles; the call itself is shown"
+  },
+  {
+   "say": "An 1899 book says the bird is not much given to migration in the countries where it lives.",
+   "on": [
+    "range1"
+   ],
+   "why": "the first line of Habitat says that it stays in one place, from the article"
+  },
+  {
+   "say": "An 1899 book: Waterton set five free near Wakefield in May 1843, brought from Italy the year before; Lord Lilford founded a colony in Northamptonshire in 1888.",
+   "on": [
+    "intro2"
+   ],
+   "why": "names and years of one country’s story; Range says in one line that people brought the bird to the United Kingdom, and “About this map” shows the book’s counties"
+  },
+  {
+   "say": "Waterton’s owls of 1843 did not take hold; the later releases in Northamptonshire and Kent did, and by 1900 the bird was abundant.",
+   "on": [
+    "wp:In_human_culture/p2/s1",
+    "wp:In_human_culture/p2/s2",
+    "wp:In_human_culture/p2/s3"
+   ],
+   "why": "the same story from the article; left out for the same reason"
+  },
+  {
+   "say": "In New Zealand it has some protection by law, which most birds brought into that country have not.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "a point of one country’s law; the small line on New Zealand is long enough"
+  },
+  {
+   "say": "In Italy little owls were used to draw other birds to the hunter, mainly skylarks; they were sold each 29 September at Crespina, a town not far from Pisa.",
+   "on": [
+    "wp:In_human_culture/p4/s1",
+    "wp:In_human_culture/p4/s4",
+    "wp:In_human_culture/p4/s5",
+    "wp:In_human_culture/p4/s6"
+   ],
+   "why": "the 1899 book says the same of the lure in one sentence, which stands among the fun facts"
+  },
+  {
+   "say": "In 1992 it was the watermark of a Dutch banknote of 100 guilders.",
+   "on": [
+    "wp:In_human_culture/p5/s1"
+   ],
+   "why": "a child of today has not seen a guilder; three fun facts stand already"
+  },
+  {
+   "say": "Thirteen subspecies are recognised; a paper of 2009 would make the south-eastern ones a species of their own, Lilith’s owl.",
+   "on": [
+    "wp:Subspecies/p2/s1",
+    "wp:Taxonomy/p3/s4"
+   ],
+   "why": "needs “subspecies” and “species” explained; not for a child of ten"
+  },
+  {
+   "say": "Its nearest relative is probably the spotted owlet.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a name without a picture; Its names has two tiles on the name itself"
+  },
+  {
+   "say": "Its range in Africa runs from Mauritania to Egypt and the Red Sea, and on to Arabia.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page passed 60 statements; the map shows Northern Africa and Mauritania, and the line under its legend names the end"
+  },
+  {
+   "say": "Friedrich Boie, a German zoologist, set up the genus Athene in 1822; the bird is placed in it now.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page passed 60 statements; Its names keeps the first name and the 1899 book’s remark on Athene"
+  },
+  {
+   "say": "An 1899 book: Mr. St. Quentin in Yorkshire and Mr. Meade-Waldo in Hampshire set free many more, which bred at large.",
+   "on": [
+    "intro2"
+   ],
+   "why": "counties of England where the bird was introduced; “About this map” keeps to the book’s line on England"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia has “usually 22 cm” for the bird; the 1899 book measures a male at 9 inches (22.9 cm) and a female at 9·5 (24.1 cm). All three stand on one ruler. The article’s words “for both sexes” stand after the wingspan; the page does not say that the sexes are alike in length.",
+  "The wingspan: the article’s 56 cm stands; the word “usually” stands before the length in the same sentence and is read here as covering the wingspan too, so the name over the figure keeps it. Wikidata’s 56 centimetres (its source: the British Trust for Ornithology’s BirdFacts) and the card’s 56 agree and are not shown a second time.",
+  "The clutch: the article’s Breeding section has three to five eggs, occasionally two to eight; its opening says about four; the 1899 book 3–5. Wikidata’s “litter size” is 4.2, by its look a mean: not shown.",
+  "The eggs’ days: the article says 28 or 29 days; the 1899 book was told twenty-eight. The page shows the article’s as 28–29 days.",
+  "The life span: the article gives an expected life of some 16 years and, in the next sentence, an average that may be near 3 years. The page shows both on one ruler, each named in the article’s terms, and cannot say from its sources how the two fit together.",
+  "The call: the article writes kiew, kiew; the 1899 book writes cu, or sometimes cu-cu, for the male in early spring. The block shows the article’s; the book’s is among the candidates.",
+  "When it came to Britain: the article’s opening says the late 1800s, its Distribution section only the century, its culture section 1843 (a release that failed) and later releases; the 1899 book has 1843 and a colony of 1888, and could not say whether any bird caught in England was wild. The page names the century and no year.",
+  "The map has no fill from the book. Its one statement of where the bird lives names Europe, but only south of latitude 56°, and the same sentence sets Sweden apart as a land of exceptional occurrence; Scotland and Ireland, which the map’s Europe holds, had no record. Such a part of a continent, bounded by a line of latitude, is not filled (as on the Tree Sparrow’s page for Asia south of 58°). England is named for birds brought in and set free and is not filled either. Not listed under “About this map”: the three English counties of the releases (introduced birds, and no area has their names), and Holland and Italy, which the book names only as the lands that caged or released birds were brought from.",
+  "The map’s fills are four places from two sentences of the article: Europe and Asia, and North Africa (clause “named” for the three; the area of the third is the set’s Northern Africa) and Mauritania (clause “end”: it is one end of the range in Africa and touches the filled Northern Africa). Asia is filled whole though the range reaches only to China and the Himalayas; the line under the map says so. Not added: Denmark, the Iberian Peninsula, China and Egypt (inside the three fills); Korea (two areas of the set, and inside Asia); Arabia (no area has that name); the United Kingdom and New Zealand’s Otago, Canterbury and South Island (introduced birds are not filled; the United Kingdom lies inside Europe all the same); Tibet (one bird at a great height).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same twice and names no year.",
+  "The game-bird story: the article does not say in which country the breeders and the study were; the sentences follow the releases in England. The page names no country, and leaves out the names of the Trust and of the naturalist who led the study.",
+  "Food pictures: only “insects” and “small mammals” have a picture a reader has held; earthworms and birds, which both sources name, are said in lines.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,841 @@
+{
+ "bird": "Cisticola exilis",
+ "slug": "golden-headed-cisticola",
+ "name": "Golden-Headed Cisticola",
+ "sources": {
+  "wikipedia": "Golden-headed_cisticola",
+  "wikidata": "Q795503"
+ },
+ "why": [
+  "The article’s opening has one thing nobody else is known for: this bird sews. So the lead is the nest stitched with spider threads, who does which part of the work, and the mix-up with the tailorbirds. The page has no picture, because the packet names no figure of the book.",
+  "Where the sources give numbers they are drawn: the bird’s weight beside a hatchling’s, the days on the eggs beside the days in the nest, and how many birds share a hectare. The 1865 book stands beside the article where its writer saw the bird himself (the grass, the song, the bird that will hardly fly up); the map is his two colonies, with the lands one sentence of the article names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bird that sews its nest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It has been called the finest tailor among birds, for the way it makes its nest: it often stitches the nest together with spider threads.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "It has also been named a tailorbird, though the 13 species known by that name are no close relatives of it.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The Maitland Mercury tells how it builds: it makes holes, threads cobweb silk through, and last of all pulls the whole construction together.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Male and female build the nest together. He gives her spider-web threads, and she does the stitching.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "9–11.5",
+        "unit": "cm",
+        "as": "9–11.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "6–10",
+        "unit": "g",
+        "as": "6–10 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight, by Wikipedia"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In the breeding season the male looks different: his body turns golden, his head golden-orange and his chin dull, and his tail is much shorter.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Males with shorter tails have been found to breed with more success, which may be the reason.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Females, and males outside the breeding season, look alike: brown above with black or dark brown streaks, cream below, and golden on the head.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1865 book’s writer dissected every one he shot: male and female had perfectly similar plumage, and the female was only somewhat smaller.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It can live on grassy hills and savannas, in woodland and scrub, by rivers, in wetlands or on irrigated farmland: in places where the grass grows tall and thick.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1865 book’s writer saw it in plenty among the thick beds of grasses of valleys and open plains.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It mostly likes to keep close to the ground, though not in the breeding season.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”; the seeds meant are grass seeds."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both animals and plants: mainly animals without a backbone, insects and small slugs for example, but grass seeds too.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It usually looks for its food on the ground. It moves slowly, and keeps hidden from its prey among plants such as grass.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "Three or four eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Eggs that hatch",
+       "stat": {
+        "id": "hatch",
+        "fig": "32",
+        "unit": "%",
+        "as": "32%",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "11",
+         "unit": "days",
+         "as": "11 days",
+         "on": [
+          "wp:Breeding/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "The young stay in the nest",
+        "other": true,
+        "stat": {
+         "id": "nestling",
+         "fig": "11–13",
+         "unit": "days",
+         "as": "11–13 days",
+         "on": [
+          "wp:Breeding/p3/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is round, with its way in at the side. It is built of grass, green leaves and soft down from plants, used so that it is hard to see.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It sits in a shrub, a tussock of grass or some other plant, at most 3 m above the ground.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female sits on the eggs. Later she feeds the chicks, while the male guards the nest and chases off animals that come close.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the breeding season a male sometimes flies and calls for display. He climbs straight up, spirals to cruising height and circles, singing, for as long as 5 minutes; then he drops steeply to just over the ground.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "His cruising height in display",
+       "stat": {
+        "id": "disp-h",
+        "fig": "50",
+        "unit": "m",
+        "as": "about 50 m",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "A male’s territory, in Queensland",
+       "stat": {
+        "id": "terr",
+        "fig": "0.2–1.4",
+        "unit": "ha",
+        "as": "0.2–1.4 ha",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It often makes a variety of sounds, unlike those of other birds. When it calls, a crest shows on its head.",
+      "on": [
+       "wp:Description/p2/s7",
+       "wp:Description/p2/s8",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1865 book: in spring the male grows somewhat bolder, and early in the morning will often perch on the highest of the grasses to pour out a pretty but feeble song.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p2/s7",
+      "from": "\"teewip\"",
+      "to": "whit-whit\""
+     },
+     "lead_in": "Its sounds run, as Wikipedia quotes the Sunshine Coast Council, from a"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "AU-NSW",
+       "AU-SA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Its natural habitat is New South Wales and South Australia",
+       "to": "Its natural habitat is New South Wales and South Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "I have never received it from either of the other colonies",
+       "to": "I have never received it from either of the other colonies"
+      },
+      "why": "the book says its writer never had the bird from them, and it names none of them"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The two states are filled whole for an 1865 book, whose writer had never received the bird from the other colonies.",
+    "on": [
+     "habitat1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Australia"
+     }
+    },
+    {
+     "area": [
+      "NPL",
+      "KHM",
+      "MMR",
+      "CHN",
+      "LAO",
+      "IND",
+      "IDN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Cambodia",
+      "to": "Nepal"
+     }
+    },
+    {
+     "area": [
+      "VNM",
+      "PNG",
+      "THA",
+      "PHL",
+      "TLS",
+      "TWN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Papua New Guinea",
+      "to": "Vietnam"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New South Wales and South Australia are filled from a book of 1865; Australia and thirteen more countries, each whole, for one sentence of Wikipedia’s.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Of all the cisticolas it is the commonest in Australia, and also between India and the Philippines.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It usually stays in one place all its life, though changes to its habitat sometimes make it move.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Both its range and its numbers are very large, and the numbers are thought to be going up.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Birds to a hectare, most areas",
+        "stat": {
+         "id": "dens",
+         "fig": "2–6",
+         "unit": "birds",
+         "as": "about 2–6 birds",
+         "on": [
+          "wp:Status/p1/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Birds to a hectare, the Kimberley",
+        "other": true,
+        "stat": {
+         "id": "dens-max",
+         "fig": "27",
+         "unit": "birds",
+         "as": "as many as 27 birds",
+         "on": [
+          "wp:Status/p1/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "The Kimberley is in Western Australia."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "While the young are in the nest, their droppings are swallowed by the female.",
+      "on": [
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1865 book calls it very retiring: it generally creeps about among the grasses, and will almost let itself be trodden on before it rises and flies.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its mating time is usually the rainy season, which differs between countries: its breeding season is May to July in China, but December to March in New Guinea.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "In the north of Australia it can breed at any time of year.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Two naturalists, Thomas Horsfield and Nicholas Vigors, described it in 1827 and named it Malurus exilis. In Latin, exilis means “thin”, “slender” or “small”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1865 book heads its account “Exile Grass-Warbler”, and says Latham appears to have noticed the bird first, as the Exile Warbler.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "it names the IUCN for its belief that the numbers are rising; it states no status and no year"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its range is very large: Australia and thirteen countries of Asia, among them India, China, Indonesia and the Philippines.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "cut for length: the legend of the map lists all fourteen lands in the article’s own words, and Conservation says that the range is very large"
+  },
+  {
+   "say": "In Tasmania and New Guinea, records show it as a wanderer; in China it possibly migrates in part.",
+   "on": [
+    "wp:Behaviour/p1/s4"
+   ],
+   "why": "cut for length; the line before it, that the bird usually stays in one place, is kept"
+  },
+  {
+   "say": "The IUCN believes the numbers are rising across the world, going by reports of how many there are in single countries.",
+   "on": [
+    "wp:Status/p1/s1"
+   ],
+   "why": "cut for length; the line above it already says the numbers are thought to be going up, and rests on this sentence too"
+  },
+  {
+   "say": "After a display flight he can start again at once, or first move to a different part of his territory.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "cut for length; the flight itself and its two figures are shown"
+  },
+  {
+   "say": "Grassland in northern Australia can catch fire; because of such fires it sometimes lives at the edge of forest.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "A male is a little heavier than a female.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "cut for length; the 1865 book’s line says the female is somewhat smaller"
+  },
+  {
+   "say": "Wikidata has a weight of 8.5 g, marked as an adult weight.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "it lies inside Wikipedia’s span, which is the figure"
+  },
+  {
+   "say": "Other English names it has had: fan-tail warbler, exile warbler, and several that end in “cisticola” (bright-capped, yellow-headed and more).",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:lead/p1/s1"
+   ],
+   "why": "cut for length; the 1865 book’s two old names are on the page"
+  },
+  {
+   "say": "One science journal puts it at 1,200 m or lower; another source lets it live as high as 1,500 m (in China) or 1,800 m (on Lombok).",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "left out for length; the two sources differ, and the second is a handbook this site links and never names on a page"
+  },
+  {
+   "say": "A young bird looks like a grown one, only lighter in colour.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "left out for length; Size and look has its four tiles"
+  },
+  {
+   "say": "A white throat, a dull gold nape, and black wings with buff edges.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ],
+   "why": "the line on the look outside the breeding season is long enough"
+  },
+  {
+   "say": "It is like the black-backed cisticola and the zitting cisticola; the first has a longer tail in the breeding season, the second lacks the rich golden head.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ],
+   "why": "two other birds a child of ten does not know; left out for length"
+  },
+  {
+   "say": "It is mostly met alone or in small flocks; outside the breeding season the groups can be larger.",
+   "on": [
+    "wp:Behaviour/p1/s6"
+   ],
+   "why": "Behaviour has its four tiles: the display, its figures, the voice and the call"
+  },
+  {
+   "say": "It is often hard to find outside the breeding season, so its travels are hard to study.",
+   "on": [
+    "wp:Behaviour/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "From area to area it may keep one mate or several (the article’s words are monogamous and polygamous).",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "two hard words, and the sentence does not say which sex has several mates"
+  },
+  {
+   "say": "Breeding months elsewhere: April to August in India, September to March in the Moluccas and Sulawesi, April to September in southeast Asia; west Australia from January to May, the east from October to April.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "a list of months; the fun fact keeps two lands that show how far apart the seasons lie"
+  },
+  {
+   "say": "In southeast Australia it usually breeds in September and October, and wears its breeding plumage before that, from July or August.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "When rain falls at another time of year, it can breed then as well.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the fun fact on the rainy season says enough"
+  },
+  {
+   "say": "Today its genus is Cisticola; Johann Jakob Kaup, a German naturalist, set that genus up in 1829.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a detail of naming; the 1865 book says otherwise (see the doubts), and Its names keeps to who described the bird and what it was called"
+  },
+  {
+   "say": "Twelve subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs “subspecies” explained; the figure would also cost two more of Wikipedia’s own words"
+  },
+  {
+   "say": "An 1865 book describes the plumage: crown, back and tail brownish black, each feather edged with buff; the under surface sandy buff, fading into white on the throat; bill and feet flesh-brown.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s description stands on the face; a second description in old words would make Size and look too long"
+  },
+  {
+   "say": "An 1865 book says the male’s song is like that of the Maluri.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the page cannot say from its sources what the Maluri are"
+  },
+  {
+   "say": "An 1865 book says the other colonies are all inhabited by nearly allied species.",
+   "on": [
+    "range2"
+   ],
+   "why": "about other birds; the line under the legend says that the writer never had this bird from those colonies"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; a page may not show it"
+  },
+  {
+   "say": "Wikidata has a mass of 0.99 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "taken out in the second pass of 7 Dec 2026: the second reading found that the figure fits the weight of an egg and not of a chick, and Wikidata does not say which; the pages that landed before show no such figure"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Golden-headed cisticola”, the revision of 8 February 2026: no sentence, list, caption or box gives one. Wikidata, item Q795503: no wingspan. The passages of Gould, 1865, that this build holds (from pp. 350–351 of vol. 1): none gives a measure of the wings."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The lead: the article’s opening and its section on breeding both give the bird’s fame as a tailor; the golden head that names it stands under Size and look.",
+  "The map, the book: Gould (1865) gives New South Wales and South Australia as its home and says he never had it from the other colonies; both states are filled as “Lives” for his words. The other colonies are in not_drawn: he names none of them.",
+  "The map, the article: one sentence lists Australia and thirteen more countries as the range. All fourteen are filled whole (clause “named”), in three places of the legend, because a row of lands may hold at most 20 of Wikipedia’s words and this list has 21. That is more than the guide’s “about six areas”; six of fourteen would have been a choice with no ground, and a map with half of south-east Asia left plain would mislead. The first twenty have such a page already (the Red Junglefowl). A reader may rule otherwise.",
+  "The map, Australia: the country is filled whole for the article’s word, Tasmania with it, though the article only says of Tasmania that records there show a wandering bird. The area of China is the People’s Republic; Taiwan is named by itself and filled by itself; Laos stands for the long name the sentence uses, East Timor for Timor-Leste.",
+  "The range, book against article: the book has the bird in two colonies only; the article has it across Australia (north, west, east and south-east are each named for a breeding season). Both are shown: the book’s in the legend and the line under it, the article’s in the fills marked “Wikipedia”.",
+  "The sexes: the 1865 book’s writer dissected his birds and found male and female alike in plumage; the article says the male looks different in the breeding season and that the two look alike outside it. Both stand in Size and look, each as its source’s. The book does not say at what time of year its birds were shot.",
+  "Who described it: the article says Vigors and Horsfield described it in 1827 as Malurus exilis and that the genus Cisticola dates from 1829 (Kaup). The book says Latham appears to have noticed it first, as the Exile Warbler, and that Vigors and Horsfield then placed it in Cisticola. The page gives the article’s account in one line and the book’s first notice in another, as the book’s; who placed it in Cisticola is not said on the page.",
+  "Weights: Wikipedia’s 6–10 g stands as the figure. Wikidata’s 0.99 g (marked birth weight) is not shown: by all signs it is an egg’s weight, and Wikidata does not say which (second pass, 7 Dec 2026). Wikidata’s 8.5 g (marked adult weight) lies inside Wikipedia’s span and is a candidate.",
+  "The clutch: Wikipedia’s three or four is the figure. Wikidata’s “litter size” of 3.2 has a fraction and may not be shown. Wikidata’s 11 days on the eggs cites a handbook this site links and never copies; Wikipedia’s own 11 days is shown.",
+  "The nest’s height: the sentence gives 3 m as the most. It stands in a line (“at most 3 m”), not as a figure: the generator reads the words “more than” before a figure as the hedge “over”, which would turn the sense round.",
+  "The display flight’s 5 minutes stand in a line: the build has no unit word for minutes.",
+  "The extent of the range: the article gives 36,800,000 with the unit of a length (and miles in brackets), plainly garbled for an area; it is not used.",
+  "The heights it lives at: the article sets a journal’s 1,200 m or less against a handbook’s 1,500 m (China) and 1,800 m (Lombok). Not shown (a candidate): the page was long, and the handbook is one whose name may stand on no page.",
+  "The line on the shorter tail: the article says the tail may be so through sexual selection, since males whose tails are shorter were shown to do better at breeding. The page says only that such males were found to breed with more success and that this may be the reason.",
+  "S3: two sentences of the article speak of the IUCN. One gives the same status as Wikidata’s and no year; the other gives only the belief that numbers are rising. Neither stands beside the status; both are in status_read.",
+  "Food pictures: “insects” under the beetle (a stand-in) and “seeds” under the grain were both read before; no new pair. The article’s word is “grass seeds”; the note under the pictures says so.",
+  "The game card prints a wingspan of 15 cm; only the card’s nest type is shown. No source in hand gives a wingspan (not_found).",
+  "Length: the first build had 57 statements and 1,288 words on the face. Six statements were cut and many lines shortened; what went stands under candidates.",
+  "Wikipedia’s own words: 60 of the 62 the page may show; the legend’s three rows of lands take 21 of them and the call 6."
+ ]
+}

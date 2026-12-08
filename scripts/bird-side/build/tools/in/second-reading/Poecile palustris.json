@@ -1,0 +1,75 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with hyphen and full stop; second line in small capitals with large initial P only, acute on the U of PALUSTRIS clearly printed, comma before Linnaeus, ligature printed as one sort, closing full stop present.",
+   "words": "THE MARSH-TITMOUSE. Parus palústris, Linnæus."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The Marsh-Titmouse is another of our resident species; but with the exception of the Crested Titmouse it is the least plentiful and the most local of the genus."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Its name is somewhat misleading, for the bird may often be seen in orchards and gardens, and even in pine-woods; but it is partial to the vicinity of rivers, and to the alders and pollarded willows which flourish on swampy ground."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "1893 clear; commas after Forth and after 1893 as in the words.",
+   "words": "In England, and in suitable parts of Wales, it is fairly common; but in Scotland it is local, and was not known to breed to the north of the valley of the Forth, until in 1893, Mr. W. Evans found it nesting in Strathspey."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Acute accents printed on Granada (second a) and Cordova (first o), as in the words; 'throughout' is divided through-/out at a line end; comma after Spain present.",
+   "words": "The typical form is distributed throughout Central and most of Western Europe down to the Pyrenees; but in Portugal it has not yet been identified, and in Spain, I only observed it at Granáda and Córdova, as did the late Lord Lilford at Santander; while it is rare in Southern Italy and Greece."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The long dash after 'trees' is printed slightly broken but is one long dash.",
+   "words": "From the middle of April to May the Marsh-Titmouse makes its nest in holes in trees—especially willows and alders, in decayed stumps near the ground, or behind loose bark, or in burrows made by rats and mice in banks."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The bird has been observed to hew out its own abode, carefully removing in its bill the chips of wood that would otherwise betray the site, and leaving a very narrow entrance, although the hole is often of considerable size inside."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Apostrophe after rabbits is curly as in the words; the comma after 'wool' is lightly printed but there; both decimal points are raised points; 'measurements' is divided measure-/ments at a line end.",
+   "words": "The nest itself is composed of moss, wool, rabbits’ fur and hair felted together, and is often lined with willow-down; the 5–8 eggs are white, spotted with dull red—sometimes almost liver-colour: measurements ·61 by ·47 in."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The notes tay and sis, see are in italics (not counted).",
+   "words": "The alarm-note is a rapidly uttered tay, tay, tay, tay, much more metallic than in other species; the song being a simple sis, sis, sis, see."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'sun-flower' has its hyphen in mid-line; no comma before 'however' in the print, as in the words.",
+   "words": "The food consists largely of insects, in pursuit of which the bird has been seen to thrust its bill under the scales of the rough bark of a Scotch fir, and to prize them off with a forcible jerk; in the autumn and winter however, seeds (especially those of the sun-flower), beech-mast and berries are consumed; the bird holding them in its claw like a parrot, while getting out the edible parts."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "Its habits during the breeding-season are more retiring than those of other Tits."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Adult: upper part of head and nape glossy black; cheeks dull white, turning to buff on the sides of the neck; back olive-brown, inclining to grey in Continental specimens; rump rather browner olive; quills and tail ash-brown with the outer margins paler; chin and throat black; remaining under parts dull white, turning to buff on the flanks; bill black; legs and feet lead-colour."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in 4.5 and 2.45; long dash between 4th and 5th; semicolon after 'in.'.",
+   "words": "Length 4·5 in.; wing to the tips of the 4th—5th, and longest quills 2·45 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 4.5.",
+   "words": "Length 4·5 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Long dash between 4th and 5th; raised point in 2.45.",
+   "words": "wing to the tips of the 4th—5th, and longest quills 2·45 in."
+  }
+ }
+}

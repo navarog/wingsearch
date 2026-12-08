@@ -1,0 +1,26 @@
+{
+ "bird": "Lophophanes cristatus",
+ "files": {
+  "sections/wikipedia/Crested_tit.html": {
+   "url": "https://en.wikipedia.org/wiki/Crested_tit",
+   "fetched": "2026-12-06T15:13:30Z",
+   "bytes": 167985,
+   "sha256": "b0d1976a5da2c1395a1c204899465e5416f85d853ee5e6466d7f9db936b71c4c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q207831.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q207831.json",
+   "fetched": "2026-12-05T05:44:18Z",
+   "bytes": 165499,
+   "sha256": "dcd547e9433519c46d6e0b444a0a2896eb0bd3cd1c7987c76f2a3762b4e88ddd",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q207831.html": {
+   "url": "https://www.wikidata.org/wiki/Q207831",
+   "fetched": "2026-12-06T15:13:40Z",
+   "bytes": 580485,
+   "sha256": "25b1eaa8bc5b0828c7dbcc193555eaef803f65de55ba4722e1ec5cd872b228ef",
+   "licence": "CC0 1.0"
+  }
+ }
+}

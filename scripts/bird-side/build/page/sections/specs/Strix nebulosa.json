@@ -1,0 +1,961 @@
+{
+ "bird": "Strix nebulosa",
+ "slug": "great-grey-owl",
+ "name": "Great Grey Owl",
+ "sources": {
+  "wikipedia": "Great_grey_owl",
+  "wikidata": "Q200724"
+ },
+ "why": [
+  "The lead is the owl’s length: Wikipedia opens with it as the largest owl in the world by that measure, and the 1903 book calls it immense. The page has no picture, so the lead carries a ruler: the bird’s length against its spread wings, each as the article and as the book give it.",
+  "The article says the size is mostly feathers, so Size and look shows the weights. The book knew the bird south of Canada only as a winter stray; the article has it breeding there, and the map and the lines of Range are laid out to show that. The snow-plunge is the first fun fact."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The longest owl",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Measured by length, this is the largest kind of owl in the world.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "In length it is believed to beat both Blakiston’s fish owl and the Eurasian eagle-owl. Those two species weigh more, and so do several others.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "61–84",
+         "unit": "cm",
+         "as": "61 to 84 cm",
+         "on": [
+          "wp:Description/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "label": "Wings spread, females on average",
+        "stat": {
+         "id": "span",
+         "fig": "142",
+         "unit": "cm",
+         "as": "142 cm",
+         "on": [
+          "wp:Description/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "Wings spread, a 1903 book’s “extent”",
+        "stat": {
+         "id": "span-book",
+         "number": "ext"
+        },
+        "other": true
+       }
+      ],
+      "note": "Wikipedia’s article adds that the wingspan can be more than 152 cm."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its body is lighter than most other big owls’ bodies. It looks so large because of fluffy feathers, a big head and a tail longer than any other living owl has.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A 1903 book calls it an immense owl, one of the largest of all.",
+      "on": [
+       "immense"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "No raptor has a larger facial disc, and this owl has no ear tufts.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A 1903 book describes the great disc as ringed with dark brown and light grey around each eye, with a ragged white collar below.",
+      "on": [
+       "disc"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown bird’s weight",
+        "stat": {
+         "id": "wt",
+         "fig": "580–1,900",
+         "unit": "g",
+         "as": "580 to 1,900 g",
+         "on": [
+          "wp:Description/p2/s6"
+         ]
+        }
+       },
+       {
+        "label": "Females, on average",
+        "stat": {
+         "id": "wtf",
+         "fig": "1,290",
+         "unit": "g",
+         "as": "1,290 g",
+         "on": [
+          "wp:Description/p2/s6"
+         ]
+        }
+       },
+       {
+        "label": "Males, on average",
+        "stat": {
+         "id": "wtm",
+         "fig": "1,000",
+         "unit": "g",
+         "as": "1,000 g",
+         "on": [
+          "wp:Description/p2/s6"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird has a big, round head and a grey face. Its yellow eyes have darker circles round them, and just under the beak sits a white collar, the “bow-tie”.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book notes a yellow bill and yellow eyes, and feet feathered right down to the claws.",
+      "on": [
+       "feet"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In the north it often breeds in thick conifer forest of the taiga, close to open ground such as bogs or meadows. It has also been found to nest in woods of mixed oak, in California and Oregon.",
+      "on": [
+       "wp:Habitat/p1/s1",
+       "wp:Habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A 1903 book calls it a wood owl: common in the wooded regions of Alaska and the fur countries, but not frequenting the barren grounds.",
+      "on": [
+       "wood",
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "People once believed this owl needed a cold climate. Today we know it survives in a small number of areas where summer temperatures climb above 38 °C.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "title": "Food and hunting",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p3/s1",
+        "from": "rodents"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents”, which are nearly all of its food."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It lives almost wholly on small rodents, unlike the more adaptable eagle owls and horned owls. In northern Canada it eats mainly lemmings; in the Sierra Nevada of California, in its dry parts, mostly pocket gophers.",
+      "on": [
+       "wp:Feeding/p3/s1",
+       "wp:Feeding/p3/s3",
+       "wp:Feeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Other prey is taken in some places and usually makes up less than 20% of its food: hares, squirrels, weasels, grouse, ducks, frogs and big beetles among them.",
+      "on": [
+       "wp:Feeding/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "A 1903 book says its prowess lets it prey on creatures up to the size of grouse and hares.",
+      "on": [
+       "prey"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It hunts by waiting, listening and watching, then swooping down; it may also fly low over open ground, looking for prey.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "2-5 eggs",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "2, 3, or 4",
+         "to": "2, 3, or 4"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "30",
+        "unit": "days",
+        "as": "about 30 days",
+        "on": [
+         "wp:Breeding/p1/s9"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds no nest of its own. Typically it takes over an old nest of some large bird, a raptor for example. It also nests on trees with broken tops and in hollows of big trees.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book puts the nest in trees and has it made of sticks, mosses and feathers.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "How much food there is usually affects how many eggs a female lays. In years with very few small mammals the owl may not try to nest at all.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Nesting may happen from March to May. A 1903 book has the eggs laid from April to July, and calls them rather small for the bird’s apparent size.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "season",
+       "eggslook"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "When 3 to 4 weeks old, the young leave the nest by jumping or falling; flying begins 1 to 2 weeks later. Straight away the fuzzy white young must climb back up into trees with beak and feet.",
+      "on": [
+       "wp:Breeding/p1/s11",
+       "wp:Breeding/p1/s12"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is less aggressive than most other top predators, and guards no large nesting territory.",
+      "on": [
+       "wp:Territorial_behavior/p1/s1",
+       "wp:Territorial_behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Females are the exception: they are aggressive in guarding eggs and owlets, above all when the young have just left the nest and cannot fly yet.",
+      "on": [
+       "wp:Territorial_behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is hard to find: it often ignores a recording of its own call, and often stays still even with a person close by.",
+      "on": [
+       "wp:Territorial_behavior/p2/s1",
+       "wp:Territorial_behavior/p2/s2",
+       "wp:Territorial_behavior/p2/s3",
+       "wp:Territorial_behavior/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The grown bird’s call is a row of rhythmic “who” notes, very deep, usually heard in matters of territory or with its young. The young may hiss, shriek or chatter.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-AK",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "common in wooded regions of the fur countries and Alaska",
+       "to": "common in wooded regions of the fur countries and Alaska"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "inhabiting Northern N. Am.",
+       "to": "inhabiting Northern N. Am."
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "straying irregularly south into the U. S. in winter",
+       "to": "northern California"
+      },
+      "why": "the book has the bird straying to these lands irregularly, in winter; a stray’s place is not filled for the book"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "the fur countries",
+       "to": "the fur countries"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book Alaska alone is filled, and whole, though the book speaks of its wooded regions. What else the book names is not drawn for it; “About this map” lists it.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "NOR",
+      "SWE",
+      "FIN",
+      "su-RUE"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Range/p1/s3",
+      "from": "Norway",
+      "to": "Russia"
+     }
+    },
+    {
+     "area": [
+      "CA-QC",
+      "CA-ON"
+     ],
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range/p7/s1",
+      "from": "southern Quebec and Ontario"
+     }
+    },
+    {
+     "area": [
+      "US-ID",
+      "US-MT",
+      "US-WY"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Range/p6/s1",
+      "from": "Idaho, Montana, and Wyoming"
+     }
+    },
+    {
+     "area": [
+      "US-CA",
+      "US-OR",
+      "US-WA"
+     ],
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Range/p2/s1",
+      "from": "California, Oregon, and Washington"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Alaska is filled from a book of 1903. The other lands are filled, each whole, for sentences of Wikipedia’s that name them; for “Russia” the map fills Russia in Europe. The first line below gives a wider breeding range, as far as the Pacific coast and across the north of Asia; where it names no land of the map, nothing is drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in North America from Quebec in the east to Alaska and the Pacific coast, and from Finland across the north of Asia. In Europe it breeds in Sweden and Norway, and in greater numbers through Russia and Finland.",
+      "on": [
+       "wp:Range/p1/s1",
+       "wp:Range/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It does not migrate, but when food runs short northern birds may shift to the south and south-east.",
+      "on": [
+       "wp:Range/p1/s2",
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is found all year in the south of Quebec and Ontario. In the west of the United States it breeds in Wyoming, Montana and Idaho, and populations that stay put live in Washington, Oregon and California.",
+      "on": [
+       "wp:Range/p7/s1",
+       "wp:Range/p6/s1",
+       "wp:Range/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book has it straying irregularly south into the United States in winter, to states from southern New England across to Oregon and northern California.",
+      "on": [
+       "range"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Perhaps the biggest danger to this owl is the felling of trees for timber where it lives.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "More intensive forestry typically leaves fewer big trees, living or dead, for nesting, and fewer leaning trees where young birds roost before they can fly.",
+      "on": [
+       "wp:Threats/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Other dangers include the West Nile virus, crashes with vehicles and poisons put out for rodents.",
+      "on": [
+       "wp:Threats/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "By hearing alone it may find prey moving in tunnels under 60 cm of snow, and catch it.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "To grab the prey it can crash into the snow, to a depth of roughly its own body size. “Snow-plunging” like this is known only from this species and, less often, from other fairly large owls of the genus Strix.",
+      "on": [
+       "wp:Feeding/p2/s2",
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Guarding a nest, these owls are known to have driven off animals as big as black bears.",
+      "on": [
+       "wp:Threats/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A study of Yosemite’s owls shows that they have been cut off, in their genes, from the owls of Oregon and the lands north of it for over 25,000 years. In 1914 a nest was found at Yosemite, the first one south of Canada.",
+      "on": [
+       "wp:Range/p4/s6",
+       "wp:Range/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "American English spells it “great gray owl”. Its scientific name is Strix nebulosa.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book lists it under another scientific name, S. cinerea, as the Great Gray Owl or Spectral Owl, and gives cinerea as Latin for ashy.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Manitoba, in Canada, has this owl as its provincial bird.",
+      "on": [
+       "wp:Provincial_bird/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Range/p4/s2",
+   "why": "a listing under one state’s law (California), not the Red List; it names no Red List status and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The oldest wild owl on record was around 19 years old; in captivity they reach about 27 years, and at least one is said to have lived to 40.",
+   "on": [
+    "wp:Lifespan/p1/s2",
+    "wp:Lifespan/p1/s3"
+   ],
+   "why": "the article’s first sentence on the life span gives 10 to 20 years in the wild and yet an average of seven, which do not fit together; and a record by itself is no fun fact"
+  },
+  {
+   "say": "Males average 67 cm in length and 140 cm across the wings; females 72 cm and 142 cm.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ],
+   "why": "the weights show the difference between the sexes more plainly, and the page was at 60 statements"
+  },
+  {
+   "say": "As with most owls, the male is usually the smaller.",
+   "on": [
+    "wp:Description/p2/s7"
+   ],
+   "why": "the two average weights on the ruler say it of this owl"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 1.37 metre, from a leaflet of Alaska’s Department of Fish and Game.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "a third figure for the wingspan, below both of the article’s averages; the ruler already sets the article beside the book"
+  },
+  {
+   "say": "Since the 1980s it has nested in Oregon on platforms that people put up; Robert Nero first tried such platforms in the 1970s, in the middle of Canada.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "Nesting has four tiles; the card’s nest type stands as the card’s alone, and the page draws no link from one to the other"
+  },
+  {
+   "say": "As a rule it is the male that hunts for the female and the young all through nesting; when the young can fly the female typically leaves, and he feeds them into the autumn.",
+   "on": [
+    "wp:Breeding/p1/s15",
+    "wp:Breeding/p1/s16",
+    "wp:Feeding/p3/s8"
+   ],
+   "why": "Nesting has four tiles and the page was at 60 statements"
+  },
+  {
+   "say": "An egg averages 53.5 mm by 42.7 mm. The 1903 book gives about 2.15 × 1.70 and names no unit there.",
+   "on": [
+    "wp:Breeding/p1/s8",
+    "eggslook"
+   ],
+   "why": "the book’s measure stands inside a sentence without its unit, so the two cannot be set side by side with a source; the clutch and the days are shown"
+  },
+  {
+   "say": "The eggs are sat on for 28 to 36 days.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "the figure shown is the sentence’s “about 30 days”"
+  },
+  {
+   "say": "The young stay near the place where they hatched for many months; by winter they have gone their own way.",
+   "on": [
+    "wp:Breeding/p1/s14",
+    "wp:Breeding/p1/s17"
+   ],
+   "why": "the page was at 60 statements"
+  },
+  {
+   "say": "It may also skip nesting in a year of drought.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the line on food and eggs says the main thing"
+  },
+  {
+   "say": "It does not predictably come back to the same nest site year after year.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the page was at 60 statements"
+  },
+  {
+   "say": "Grown birds have one known predator, the Eurasian eagle-owl, now and then, in parts of Europe. Young birds have been taken by black bears, great horned owls and small carnivores.",
+   "on": [
+    "wp:Threats/p3/s2",
+    "wp:Threats/p3/s3"
+   ],
+   "why": "the page was at 60 statements; the bears stand among the fun facts"
+  },
+  {
+   "say": "Deaths from the West Nile virus are confirmed from Ontario and from north-eastern Oregon.",
+   "on": [
+    "wp:Threats/p2/s2"
+   ],
+   "why": "a detail of a danger the page already names"
+  },
+  {
+   "say": "Grazing by livestock in meadows harms it too, by leaving less habitat for the prey it prefers.",
+   "on": [
+    "wp:Threats/p1/s5"
+   ],
+   "why": "cut for length; logging, which the article calls perhaps the greatest threat, has two lines"
+  },
+  {
+   "say": "Where clearcuts are left without perches it cannot readily hunt, and it is far more common where logging is kept out.",
+   "on": [
+    "wp:Threats/p1/s3",
+    "wp:Threats/p1/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "A study of 2015 put the birds of California at fewer than 300, and that state’s own law lists the owl as endangered.",
+   "on": [
+    "wp:Range/p4/s1",
+    "wp:Range/p4/s2"
+   ],
+   "why": "the listing of one state, which by the rules is at most an ordinary line; cut for length, and named in status_read"
+  },
+  {
+   "say": "Two subspecies are recognised. The biologists who studied the Yosemite owls suggest counting those as one more, S. n. yosemitensis.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Range/p4/s7"
+   ],
+   "why": "needs “subspecies” explained; the fun fact on Yosemite says what a child can follow"
+  },
+  {
+   "say": "No other owl of the genus Strix lives in the Eastern Hemisphere and in the Western as well.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the map and the first line of Range show the two halves of the world"
+  },
+  {
+   "say": "Wikipedia has the upper parts grey with pale bars and the underparts light, streaked dark; the 1903 book has the upper parts dark brown, mottled with greyish white.",
+   "on": [
+    "wp:Description/p1/s2",
+    "above"
+   ],
+   "why": "the two differ on the colour above and neither can be checked here; Size and look keeps to the face, which both describe alike. Told in the doubts"
+  },
+  {
+   "say": "The long tail narrows to a rounded tip.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "a detail; the lead has the tail as the longest of any living owl"
+  },
+  {
+   "say": "Its listening post is often a low one: a road sign, a fence post, a stump or a low branch.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The big discs of the face focus sound, and ears set unevenly help it find prey in the dim hours when it hunts.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the page was at 60 statements; the fun fact tells what the hearing can do"
+  },
+  {
+   "say": "On its nesting grounds it hunts mainly by night and around dawn and dusk.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "It is not known to eat carrion or to rob other hunters.",
+   "on": [
+    "wp:Feeding/p3/s7"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Voles are the main prey in some areas.",
+   "on": [
+    "wp:Feeding/p3/s5"
+   ],
+   "why": "cut for length; lemmings and pocket gophers are named with their places"
+  },
+  {
+   "say": "Canada jays, mountain quail, thrushes, small hawks, moles and shrews are among the other prey too.",
+   "on": [
+    "wp:Feeding/p3/s6"
+   ],
+   "why": "the line names seven of the thirteen and says “among them”"
+  },
+  {
+   "say": "At times, in winter, some birds of the north-east go on into New England and New York, it seems after more plentiful prey; sightings in Pennsylvania and on Long Island are rare.",
+   "on": [
+    "wp:Range/p7/s1",
+    "wp:Range/p7/s2"
+   ],
+   "why": "cut for length; the book’s line on winter strays stands under the map"
+  },
+  {
+   "say": "In winter the birds of the Pacific states stay close, though they may go downhill to get out of deep snow.",
+   "on": [
+    "wp:Range/p2/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Tame owls may hoot at a higher pitch when people feed them.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "about tame birds"
+  },
+  {
+   "say": "Zoos in Europe very commonly keep the Eurasian subspecies; a few injured wild birds live in care in Oregon, California and Alaska.",
+   "on": [
+    "wp:Captivity/p1/s1",
+    "wp:Captivity/p2/s1",
+    "wp:Captivity/p3/s1",
+    "wp:Captivity/p4/s1"
+   ],
+   "why": "about birds that people keep, not about the bird in the wild"
+  },
+  {
+   "say": "The cover of a record album of 2003 shows one of these owls with the hands of a person.",
+   "on": [
+    "wp:In_art/p1/s1"
+   ],
+   "why": "about a record cover, not about the bird"
+  },
+  {
+   "say": "Science first came to know this owl from a bird found in Canada, late in the 1700s.",
+   "on": [
+    "wp:Range/p1/s4"
+   ],
+   "why": "Its names has three tiles; the sentence names no describer and no year"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The names: the card and the article call the bird Strix nebulosa; the 1903 book’s account is headed S. cinerea, “Great Gray Owl” or “Spectral Owl”. The builder’s note says that in that book the name S. nebulosa belongs to another owl. The packet holds no passage that says so, and the page does not say it: Its names gives each name with its source, and nothing on the page is taken from the book’s account of the other owl.",
+  "The largest owl: the article’s opening says flatly that it is the largest owl by length; its Description says it “is believed” to pass two other owls in length. The big line rests on the opening, the small line under it keeps the hedge.",
+  "The length: Wikipedia has 61 to 84 cm, the 1903 book “2 feet or more”, shown as 61.0 cm or more. The two agree at the lower end; both stand on the lead’s ruler.",
+  "The wingspan: the article says it can exceed 152 cm and averages 142 cm in females and 140 cm in males; the book’s “extent” is about 5 feet, shown as about 152.4 cm; Wikidata has 1.37 metre; the card prints 142. The ruler shows the females’ average and the book’s figure, and the note under it gives the article’s 152 cm. The males’ average and Wikidata’s figure are among the candidates.",
+  "“Extent”: the book’s word is taken for the spread of the wings, as on the other pages made from this book; the row’s name keeps the book’s word in quotation marks.",
+  "The clutch: Wikipedia has 2 to 5 eggs, the book 2, 3 or 4; both are shown. Wikidata’s “litter size” is 4.2: a number with a fraction, by its look a mean, which the rules do not let a page show as a count.",
+  "The nest: the article says the owl builds none and takes over old nests of large birds; the 1903 book has a “nest in trees, of sticks, mosses, and feathers” and does not say who built it. Both are shown, one under the other.",
+  "The season: the article has nesting from March to May (with “may”), the book has the eggs laid from April to July. Both stand in one small line.",
+  "The book’s egg measure, about 2.15 × 1.70, stands in its sentence without a unit (the book’s measures of this kind are inches, but the passage does not say so). It is not shown; the article’s egg size in millimetres is among the candidates.",
+  "The colour above: the article says grey with pale bars, the book dark brown mottled with greyish white. Neither is shown; the page describes the face, on which the two agree (rings round the eyes, a white collar, yellow eyes).",
+  "Food: the article’s sentence on lemmings names northern Canada and then “other parts of Scandinavia”, which does not fit together. The page takes northern Canada from it and leaves Scandinavia out.",
+  "The life span: the article’s three sentences do not fit together (10 to 20 years in the wild with an average of seven; about 27 years in captivity; one bird of 40; the oldest wild bird around 19). Nothing of it is shown.",
+  "The map, the book: only Alaska is filled for the book. “Northern N. Am.” is a part of a continent told by a direction, and no area has that name: filling the continent would fill lands the book’s words do not cover, down to Panama. “The fur countries” is no area of the set. The states from New England to northern California are places the book has the bird straying to in winter, and a stray’s place is not filled. The barren grounds, which the book says the bird does not frequent, are not listed among the places not drawn: the book names them as a place where the bird is not.",
+  "The map, Wikipedia: twelve areas are filled for four sentences, more than the guide’s six or so. The book gives the map one land, and each of the twelve is a country, a province or a state that a sentence names outright as a place where the bird breeds or stays: Norway, Sweden, Finland and Russia (breeds); Quebec and Ontario (found all year; the sentence says “southern”, so the clause is “part”); Idaho, Montana and Wyoming (breeds); California, Oregon and Washington (all year, for the sentence’s “sedentary populations”).",
+  "The map, Russia: the sentence that names Russia begins “In Europe”, so the area filled is Russia in Europe, the smallest area that the words carry. The article’s “northern Asia” names no area of the set and is not drawn; the line under the map says so.",
+  "The map, California: the article says elsewhere that the owls of Yosemite are cut off from those farther north and that the state had fewer than 300 birds in 2015. The sentence the fill rests on names California with Oregon and Washington for populations that stay, part of the state’s birds belong to the Oregon population, and the state joins the other fills; so it is filled whole. A reader who takes California’s owls for a cut-off population would leave it plain.",
+  "The map, not filled for the article: Estonia (named as an end of the range; left out to keep the legend to what matters, and the line under the map does not name it either), northern Asia and the Pacific coast (no area), Canada as a whole (named only in passing: where the first bird known to science was found, where lemmings are eaten, whose province has it as its bird), Manitoba (a provincial bird is no statement of where the bird lives), New England and New York (some birds, at times, in winter), Pennsylvania, Long Island, Maine, Iowa, Wisconsin, the Dakotas and Utah (rare sightings or single winters).",
+  "The book and the article on the United States: in 1903 the book knew the bird there as an irregular stray in winter; the article has it breeding in Wyoming, Montana and Idaho and resident in the Pacific states, and dates the first nest found south of Canada to 1914. The third line of Range gives the book’s account as the book’s, beside the article’s.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status. Its one sentence on a status is the listing under California’s state law, which is named in status_read and is not shown on the page.",
+  "The bears: the sentence says that “owls” have fended off animals of a black bear’s size at their nests. It stands in this bird’s article, under Threats, and the fun fact takes it as said of this owl.",
+  "“Raptor” is kept as the article’s word for the largest facial disc; a second reader could not be shown that it means every bird of prey.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s), the wingspan (among the candidates) and the litter size (above).",
+  "Length: 60 statements and about 1,340 words on the face, above the guide’s aim; the map’s legend with its thirteen lands and the two rulers take a good part of them. The cuts made for length are among the candidates. One food picture only (a rat for “rodents”, a pair already read): the article has the owl living almost wholly on small rodents, and the other prey is said in a line."
+ ]
+}

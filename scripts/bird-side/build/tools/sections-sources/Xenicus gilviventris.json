@@ -1,0 +1,26 @@
+{
+ "bird": "Xenicus gilviventris",
+ "files": {
+  "sections/wikipedia/New_Zealand_rock_wren.html": {
+   "url": "https://en.wikipedia.org/wiki/New_Zealand_rock_wren",
+   "fetched": "2026-12-06T16:55:51Z",
+   "bytes": 218639,
+   "sha256": "39fbb5d3851a3718590e44e943d389c59c1120b40d9982bc837755058aa120c4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q135589.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q135589.json",
+   "fetched": "2026-12-05T05:49:07Z",
+   "bytes": 137059,
+   "sha256": "eb514afcd36ab1a6dffea3a755aec124560d66edaf276850b99fdba258e52f46",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q135589.html": {
+   "url": "https://www.wikidata.org/wiki/Q135589",
+   "fetched": "2026-12-06T16:56:06Z",
+   "bytes": 487932,
+   "sha256": "3a58bf39e287b73a155b28fe80e3809ffcacba77288a98f655c2408ecdb11c65",
+   "licence": "CC0 1.0"
+  }
+ }
+}

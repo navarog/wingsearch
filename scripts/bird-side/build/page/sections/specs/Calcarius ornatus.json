@@ -134,7 +134,7 @@
     {
      "tiles": [
       {
-       "icon": "delapouite/plant-seed",
+       "icon": "delapouite/grain",
        "word": {
         "id": "eat1",
         "wpw": "wp:Diet_and_foraging/p2/s1",
@@ -158,7 +158,7 @@
        }
       }
      ],
-     "tiles_note": "The words under the pictures are Wikipedia’s. A sprouting seed stands for “seeds”, a scarab beetle for “beetles”."
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”."
     },
     {
      "line": {

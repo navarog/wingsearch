@@ -1,0 +1,26 @@
+{
+ "bird": "Mergellus albellus",
+ "files": {
+  "sections/wikipedia/Smew.html": {
+   "url": "https://en.wikipedia.org/wiki/Smew",
+   "fetched": "2026-12-06T17:03:54Z",
+   "bytes": 199232,
+   "sha256": "f74a1188dd8296aa40d34be6172b308d4363652697d0c5a71f2a53f510947f70",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q200646.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q200646.json",
+   "fetched": "2026-12-05T05:28:00Z",
+   "bytes": 190030,
+   "sha256": "ed1ff5c2aa8c344e8d11e74c8eff1a04ae78e0d5d1333d4b3e1da8bbc6711583",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q200646.html": {
+   "url": "https://www.wikidata.org/wiki/Q200646",
+   "fetched": "2026-12-06T17:04:10Z",
+   "bytes": 687342,
+   "sha256": "eb5ffb2a3e372774f86acb49d961a591ac994497732e000025c645bbd49511e8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,949 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pica nuttallii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This magpie’s bill is bright yellow. A small patch of bare skin round each eye is yellow too.",
+   "key_sha256": "31683068ab25ffad0a70aafdcb9412aaec23061bdfabe2cb246e859ddedba843",
+   "note": "Grounds: \"The bill is […].\" The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is almost exactly like the black-billed magpie. Only the yellow, and a slightly smaller size, set it apart.",
+   "key_sha256": "754c307df0845f996d171f34a0157e75faa7732180e0d34d848ce5f202d806d6",
+   "note": "\"Virtually identical to […]\" apart from the yellow bill, the yellow streak around […]\". The line matches, since its \"the yellow\" covers both yellow features.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the same: bill and bare space about the eye yellow, and the bird smaller.",
+   "key_sha256": "471cc00e1f20252414fb9b22eeaffa773c96e4187aa4f0ba5ffef693b14c7f35",
+   "note": "Coues, Key to North American Birds, vol. 1, 1903: \"Bill and bare space about eye yellow. Smaller.\" The kind of source and the year are right.",
+   "rests_on": [
+    "bill"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Studies of DNA indicate that the black-billed magpie is a close relative of this bird.",
+   "key_sha256": "50674b40fb2784c63f1b478f415aea045f30199ebfb70126e03b8f5b04a80847",
+   "note": "The grounds name \"mtDNA sequence analysis\" in the singular. The line's plural \"Studies of DNA\" is not carried by them. The claim of a close relationship itself is supported.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 43–54 cm",
+   "key_sha256": "bf75ac0d52b15551c40fafecb1825ca02abeec953998ada92e7892a952fb255b",
+   "note": "\"at 43–54 […]\" is this bird's length. Number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "len-bb",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Black-billed magpie: 45–60 cm",
+   "key_sha256": "77d561d9bc2e57e89b974ca18d45658f42d111261bc2c9428f0cf5c8525cdfc5",
+   "note": "\"the black-billed […]\" is that bird's length. Number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a male: 151–189 g",
+   "key_sha256": "5bbc1767ff6fd68fafc3549657a2df9974cf3bbba47b9bfff41345fe29c0870b",
+   "note": "\"weights of 151 […]\" puts 151–189 g with the males. The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a female: 126–158 g",
+   "key_sha256": "8967cebeb57cb284f9c6aed425434c7a18ec7a17c90c4167937f774f634d2f35",
+   "note": "\"weights of 151 […]\" puts 126–158 g with the females. The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plumage is pied, as in the other magpies of the genus Pica: white shoulders and belly; black head, back, wings and tail.",
+   "key_sha256": "83ebb2d82b8006546c4e0091be5cea7b5895b5c7b6fb1f936f7673496eb61221",
+   "note": "\"Like other magpies […].\" The line leaves out the rump and vent, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight a white patch shows on the outer wing. It cannot be seen on a perched bird.",
+   "key_sha256": "49d8c13cf102cdfe700e08b67219ccfb10b98cb44393940a78d2466034af7004",
+   "note": "\"this is not […].\" The line matches this.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In good light the black feathers have a shifting gloss: green, blue, purple or bronze, depending on how the light falls. Tail and wing feathers show it most of all.",
+   "key_sha256": "f77de37dc282e6205cd1e8c444ead296a25a58bb272658f4f1edf7b2e1642385",
+   "note": "Source: \"glossed iridescent in […]\". The line keeps this, with \"particularly\" as \"most of all\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of magpies that the tail is extremely long: when fully developed, it makes up more than half the total length.",
+   "key_sha256": "d49423a45408304b98f709bf65596e9cde19087a201f4e7a87bb8f4abf79f878",
+   "note": "Coues 1903, of the genus Pica: \"Tail extremely long, when fully developed forming more than ½ the total length\". The line says it of magpies and names the book and year rightly.",
+   "rests_on": [
+    "g_tail"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes groves of tall trees best: beside rivers, with open country near.",
+   "key_sha256": "461b46424b64943d0c5f04f2c86d06bf2e2859d51d2c4ebcee4da61370794bc1",
+   "note": "\"prefers groves of […]\" is plainly restated.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some cities it has begun nesting in weedy places too, such as empty lots.",
+   "key_sha256": "02bdd1d01cc01b71cfa5546952b75c6f121d5f19ccead4b599721f1268ca0921",
+   "note": "\"in some cities […]\" is matched, with the hedge \"some cities\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Summers in California’s Central Valley are hot, and this magpie is adapted to them. The black-billed magpie suffers more stress from heat.",
+   "key_sha256": "2ebe97dc976988d92133867b74257a27c420e804d6138b50fd454f771bf88d4e",
+   "note": "\"adapted to the […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Behavior/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says magpies live in trees and somewhat on the ground.",
+   "key_sha256": "7d68804d440ab45cdd120bb8a7d457bfecb217730db303c90032bb76d526b3dc",
+   "note": "Coues 1903, of the genus: \"Habits arboreal and somewhat terrestrial\". The line keeps \"somewhat\" and says it of magpies.",
+   "rests_on": [
+    "g_habits"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of food and looks for it on the ground. Mainly it eats insects, grasshoppers above all.",
+   "key_sha256": "e7ae7f35f3b29e64679b7182d95a93bcf9ad6d87874c335a6eaec1a0d50b797a",
+   "note": "\"omnivorous birds forage […]\" is restated with the hedge \"mainly\" kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In fall and winter it also eats fruit, acorns and carrion: animals found dead.",
+   "key_sha256": "68ae77cf438b78c90a8b63459c03b9add20933ee77cfebbbea3844952d614334",
+   "note": "In \"but also carrion […]\", it is unclear whether \"in fall and winter\" covers all three foods or only fruit. The line ties all three to fall and winter.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On ranches and farms it is drawn to carcasses that were butchered a short while before.",
+   "key_sha256": "c5a8cb7deff600861d6394af4ce8a5add75f008e0840fcbc010714349e943d94",
+   "note": "\"attracted to recently […]\" is matched.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It picks through rubbish at landfills and dumps, and sometimes hunts rodents.",
+   "key_sha256": "a668580a675cedd635b1d8072a516cd98bb374efe871beed1c0001a57c75290a",
+   "note": "\"pick through garbage […]\" is matched, with \"sometimes\" kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 5–7 eggs",
+   "key_sha256": "8a856082da79e572f837e0344b4ff3e5ef3f60fbab26a2c44d5c6ea14ecd752c",
+   "note": "The ground says \"The clutch contains […]\". The number, the span and the name all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 16–18 days",
+   "key_sha256": "dd5d780d514db90f6b739410f413b761954e8189f3632f9b2bea0aa9c121f102",
+   "note": "The ground says the eggs \"are incubated by […]\". The span and the unit match, and \"sat on\" is a plain word for incubated.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young fledge: 30 days",
+   "key_sha256": "edc5eb46fcd481116ca570a3aee5f4be37947dad478ae620925f5dee57e4dc8a",
+   "note": "The ground says \"until fledging occurs […]\". The figure and the unit match, and the source gives it with no hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair builds its nest on a high branch: a dome made of sticks and mud.",
+   "key_sha256": "363bfd46a31b10ebe2fae76b38fbe28aba3b038503eea853ae4399d3b7bfeefb",
+   "note": "The ground says \"A pair of […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests may be 14 metres above the ground. Some sit far out along a long branch, so that predators cannot get to them.",
+   "key_sha256": "e0f2c5a19d7f94e6aac12cce5daa0430b575d9ce9e5c55ec70daedb7c8a2faaa",
+   "note": "The ground's \"Nests maybe 14 […]\" is kept as \"may be\", so the hedge stays. \"Sometimes built far […]\" is fairly rendered as \"Some sit far out\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs. The nestlings are fed by both parents, mostly on insects.",
+   "key_sha256": "eed0344b8a83068fe17f337c0f7522c45b1c66d5ae712b600aca77858a51d24a",
+   "note": "The grounds say the eggs \"are incubated by […]\" and \"Both parents feed […]\". The hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds its nest and eggs the same as those of “the other species”.",
+   "key_sha256": "61eff735dc8b76a7a485dc79c71a710239cea2e3c296fa3df61bbc29f7dc9125",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says \"nest, and eggs the same as those of the other species\". The kind of source, the year and the quoted words are right; leaving out \"General habits\" is no fault.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "col1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting is done in small colonies; occasionally a pair nests alone.",
+   "key_sha256": "67be27874941affd979140087b49e47af7c4162c006357159ee24740e10bb326",
+   "note": "The ground says \"They nest in […]\". The line keeps \"occasionally\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sociable bird and roosts in company.",
+   "key_sha256": "0e3f820a1a045447f60cc05dd6571efd751b4f92d7ad850c2f922504f007fcea",
+   "note": "The ground says the bird \"is gregarious and […]\". \"Sociable\" and \"in company\" are plain words for these.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A general area may hold a cluster of such roosts: a central one with many birds, and several farther out with fewer.",
+   "key_sha256": "83db3e8d86286a669ae4b19d0b2e1d82d4fe1b65fd3ff1d1c754d8baa547e6d2",
+   "note": "The ground says \"There may be […]\". The line keeps the hedge \"may\" and says the same.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "calls",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are like the black-billed magpie’s, only marginally higher in pitch.",
+   "key_sha256": "5ea090c631a16fa98adf4f426ed1b1d4764c56acbf6f6de174db0f84603ceac8",
+   "note": "The grounds say the calls are […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "guard",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After mating, the male guards his mate: until she lays her first egg, he stops her from mating with any other male.",
+   "key_sha256": "ba11a126ab1c2c1724078b05f09b02c278215b7e401acf8821dd17b3817d49bf",
+   "note": "The grounds say \"a male will […]\". The line keeps this, including the time limit.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "California is filled whole, though the book calls the bird common west of the Sierras Nevadas. Those mountains are not drawn.",
+   "key_sha256": "e571f723f811a87a0cd23de1a0a8adfbcca314c41c55e76436da7176c4687820",
+   "note": "The book says \"California, common W. of the Sierras Nevadas\", and the map fills California whole and leaves the mountains undrawn. The note states this accurately and claims nothing more.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives only in California: in the Central Valley, and in the chaparral foothills and mountains next to it.",
+   "key_sha256": "14b4fea24e19d67c8f750bde98b9350659e8b574a2207d513bc5458fb33206a0",
+   "note": "\"Endemic to California's […]\" supports \"lives only in California\" and the places the line names.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it common west of the Sierra Nevada.",
+   "key_sha256": "d492702c1b6b1935135300fae472ab81adbc824c5878a279eb61ae32383733a5",
+   "note": "The grounds read \"California, common W. of the Sierras Nevadas\" and cite Coues, Key to North American Birds, 1903. The line names a 1903 book and gives the mountains' plainer name.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays the whole year, and does not usually stray far outside the range it breeds in.",
+   "key_sha256": "393e0548f272753fc7e55555c3f1a0271c15ca81483cd2925ee31a95becff983",
+   "note": "The grounds say \"permanent residents and […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is small, but within it the bird is widespread and, in many places, still common.",
+   "key_sha256": "388ca67af36d58b62817af0f9c2b106865bf9c9a5d9ed77d25994237540433b6",
+   "note": "The grounds say \"limited area of […]\". The line keeps \"in many places\" and \"still\".",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird falls victim to West Nile virus extremely easily.",
+   "key_sha256": "f342c2345912b1a940329dc896df37424f45c1accf3f40b075dafc02fff11a54",
+   "note": "The grounds say \"extremely susceptible to […]\"; \"falls victim extremely easily\" is a plain rewording of that.",
+   "rests_on": [
+    "wp:Diseases/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to roost near rivers and other water, so mosquitoes often reach it.",
+   "key_sha256": "7d731f3f1469fb5a19b108d7d9f837041ff912f4a0aaf46d5f61d627ed952e41",
+   "note": "The grounds say \"tends to roost […]\". The line keeps both \"tends\" and \"often\".",
+   "rests_on": [
+    "wp:Diseases/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "wnv",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated share that died of the virus, 2004–2006: 50%",
+   "key_sha256": "585fb52c7c2b83425cab5a47fc9c2cdc29cf8b1416a94ffc35a6fe05231c0c50",
+   "note": "The grounds say \"Between 2004 and […]\". The figure's name keeps the hedge \"estimated\" and the span 2004–2006.",
+   "rests_on": [
+    "wp:Diseases/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other threats are the loss of its habitat and rodent poison. It also risks lead poisoning, mainly by swallowing bits of spent lead ammunition in carrion or in game animals that were thrown away.",
+   "key_sha256": "cfa41fc1cae9398a27dccbabfae97f613c155478fdf91e545d811f8286e1173a",
+   "note": "The grounds say 'Besides West Nile […]' and 'primarily due to […]'. The line keeps 'mainly' for 'primarily' and adds nothing.",
+   "rests_on": [
+    "wp:Conservation/p1/s3",
+    "wp:Diseases/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several groups work to protect it: they restore habitat, keep watch on its numbers and teach people why the species should be kept safe.",
+   "key_sha256": "0b5e188f7973cb5f9cc2dee6a9a7218d5e6ab46d2bb2148e74158c8348d0657e",
+   "note": "The grounds say 'several organizations… are actively engaged […] those efforts 'include habitat […]'. The line leaves out the named groups and adds nothing.",
+   "rests_on": [
+    "wp:Conservation/p5/s1",
+    "wp:Conservation/p5/s2"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flocks of these magpies are known to hold something like a funeral for their dead.",
+   "key_sha256": "6d78a26b655d5a12e37c38f8d5cfc53b9caa3d70595af63be9a8192c68092f2f",
+   "note": "The grounds say flocks 'are known […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When one dies, others gather round the body and keep up loud calls for 10–15 minutes.",
+   "key_sha256": "5da57d7284fc772195f70cd1ecfb46b22488f7b1bd2ff5ac0ee1bb048fd03a62",
+   "note": "The grounds say 'a gathering of […]'. The figure and its span match.",
+   "rests_on": [
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls this bird “a perpetuated accident” of the magpie it describes just before it.",
+   "key_sha256": "37115c9743431fc24575d2eae851add19f69eea83ccba6c0fa82463faf7fc9ce",
+   "note": "The grounds give Coues, Key to North American Birds, 1903: 'Otherwise like the last, of which it is a perpetuated accident!' 'The last' is the species described just before it, and the book and year are right.",
+   "rests_on": [
+    "bill"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that the European Magpie sometimes shows the same thing.",
+   "key_sha256": "4581479aff7465028b1e0e1e05368c39a2d6931aa91aefb3e5d2f51f6ea402ad",
+   "note": "The grounds say 'The European Magpie sometimes shows the same thing', following the passage on the yellow bill. The line keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "european",
+    "bill"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Quite soon after magpies first settled North America, the ancestors of this bird were cut off in California, the evidence indicates.",
+   "key_sha256": "d2fe62c8e5f531ff789eb160f693350cdea19ff008c9dcacdd0dfa896477f0d6",
+   "note": "The grounds say the evidence 'indicates that the […]'. The line keeps 'quite soon' and the 'indicates' hedge.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cause was the early ice ages, together with the Sierra Nevada mountains, which were still rising.",
+   "key_sha256": "8c016bc2cc9e935d79e453ce1bd8facb23bf07b490f3faafd04d484d2078957c",
+   "note": "The grounds say 'due to early […]'. 'Still rising' is a plain rendering of 'ongoing uplift'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name honours Thomas Nuttall, an English naturalist.",
+   "key_sha256": "37d0e5ef8e779651df65ee01f0b58a66b877b335c20c689647689b99f6b7d731",
+   "note": "The grounds say 'The scientific name […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species got its name from Audubon in 1837. He wrote “nutallii”, a misspelling of Nuttall’s name.",
+   "key_sha256": "ae046fd066367bffe4c6126c444bc50d88efe585eeba4f1bafbfdfb61fd8db7b",
+   "note": "The grounds say 'Audubon first named […]\"' and call this a 'mis-spelling of […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Later writers soon corrected it. Yet most recent writing has “nuttalli”, which is wrong too: the right spelling is nuttallii.",
+   "key_sha256": "2a024e11a9e93ff82808889e05747cc053a3ed1d276308d0277bc75693f7cdb8",
+   "note": "The grounds say \"soon corrected by […]\". The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the California magpie.",
+   "key_sha256": "899727c1554ab779cba608d17ab1a63a14be5cfaa4d91f27b734836ac006bd9f",
+   "note": "The grounds say \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Yellow-billed magpie”, the revision of 10 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q1144421, as it stood on 3 November 2026: no wingspan. The passages of Coues, 1903, that this build holds (vol. 1, pp. 493–494): no measure of the wings.",
+   "key_sha256": "f36e5d83dd7a9745c5b675f7d34700181debbaaae830d551cca6792adf30040a",
+   "note": "No sentence, box row, list or caption of the article gives a wingspan. Wikidata has no P2050 statement, and the Coues passages give only the tail as a share of total length, no wing measure."
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average it is slightly the smaller of the two, though their sizes overlap.",
+   "key_sha256": "6c37fac3b36cd28ea5139ecab4322ccc0243d8b4cb4b7b2fa64085fd315cf4aa",
+   "note": "The sentence says \"averaging slightly smaller […] … but overlapping with it\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female wear the same plumage; on average the male is slightly the heavier.",
+   "key_sha256": "4d99cdb2aae361963a0b2f83be1a9f605320438876f0f68e095d5f1962460b41",
+   "note": "The sentence says \"The sexes are […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "862102b8e749c4e548519f6daf465d6e953d4b5e8cb90f53929f4975df3a8c3c",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a stand-in, so saying a beetle stands for insects is right.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “common W. of the Sierras Nevadas”, and the map does not draw it: a direction from a range of mountains (“W. of”): it tells in which part of California the bird is common; no area of the map’s set has that name.",
+   "key_sha256": "5c64365925548ffb0ce443ece2dcd5bec8a50901f1819f3c2665fcce6d9ffcb2",
+   "note": "The book's words \"common W. of the Sierras Nevadas\" are a direction from a mountain range inside the California entry. No area of the map's set has that name.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903, and fills California whole. The first line below names a smaller home inside that state: its Central Valley, with the foothills and mountains beside it.",
+   "key_sha256": "77177469a00b1d7c9c86017b575aeab2b9133f43830da5677869b562ff6fcfa8",
+   "note": "The map follows Coues 1903 (\"California\") and fills California whole. The article's lead names the Central Valley and […] as the narrower home.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2f7b644121f683a08e17ca71b02539130755f306ec1d9f19f75ae51e1552043f",
+   "note": "The book names \"California\" as where the bird is found, which carries \"Lives\". The book means mainly the part west of the Sierra Nevada, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a54f869d22145b42a4b7e7276bf2d4fb4f675307c5a0a2f69e453ba84eacd10d",
+   "note": "The sentence \"The IUCN classifies […]\" gives the same status and no year, so nothing newer or different.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1b7e008083b3f3a1f6213a458c90e3e3c5ca67af2ee59a0f68b6ba89353601df",
+   "note": "\"The Nature Conservancy […]\" gives a Nature Conservancy rating, not an IUCN Red List status. It names no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "002ceeda32d11f3ad170a6cb444a5c9ba072a475e4f11b8efc088139a73ba6c4",
+   "note": "The sentence speaks only of lead poisoning from \"spent lead ammunition fragments\". It states no Red List status or year at all.",
+   "rests_on": [
+    "wp:Diseases/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The yellow bill",
+   "key_sha256": "968ab87210c70ebf76b517a290c945768b6474ff3518f467d28ecf885cb4970a",
+   "note": "Everything under the title turns on the bill: \"The bill is […]\", the near-likeness to the black […] the related DNA lines. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s2",
+    "bill",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0b9e2153799967eca0add3cf31bf80e5d07d05b507c032e2d217c25a7b5b639a",
+   "note": "What stands under it is lengths (\"43–54 centimeters\", with the black-billed […] as comparison), weights of males and females, and plumage (\"pied plumage\", wing patch, iridescent gloss, the 1903 tail note). All of this is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "g_tail"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The ground \"The game card: nest: wild.\" is exactly what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An analysis of DNA indicates that the black-billed magpie is a close relative of this bird.",
+   "key_sha256": "8187f0151fe759d2eb5941b8cb0caec7c6d542131d3363ea0c6006d85448cc43",
+   "note": "The source says \"mtDNA sequence analysis […]\". \"An analysis of DNA\" is a plainer word for mtDNA analysis, and the verb \"indicates\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "It also eats carrion (animals found dead) and acorns and, in fall and winter, fruit.",
+   "key_sha256": "b88a0efe83c4d32e7c609346fb1fdb3010bea5b1426ccccca43bed63f4dd30c7",
+   "note": "In \"but also carrion […]\", \"in fall and winter\" may cover all three foods or only fruit. The line ties the season to fruit alone, which is one reading the source does not settle.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The yellow bill",
+   "key_sha256": "98516592a2b00a6f1391d459f45b1acc32af85fb26afb0568ad2104cc83f662b",
+   "note": "The title \"The yellow bill\" stands over lines about the bright yellow bill and the yellow eye skin, which the grounds call the mark that sets it apart (\"Apart from its […]...\"). It claims nothing more than they say.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s2",
+    "bill",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Also on its menu: carrion (animals found dead), acorns and fruit in the fall and winter months.",
+   "key_sha256": "daf845c9a5cf19c2fc8e7c39117ab07240ad0658b99a9babc673debcb7c9d795",
+   "note": "The source says \"but also carrion […]\". The line keeps the same items and the same season phrase in the same order, and the gloss \"animals found dead\" only explains \"carrion\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "doubt",
+   "line": "A 1903 book finds its nest and eggs the same as those of “the other species”, the magpie it describes just before this one.",
+   "key_sha256": "7102bfc724929673f38d8170a42a1fb744a4cd826f7f7535492849c3ca14addb",
+   "note": "The grounds say \"nest, and eggs the same as those of the other species\" and, separately, \"Otherwise like the last.\" They do not say that \"the other species\" is \"the last\" one described, or name it a magpie. The link is likely but is not stated.",
+   "rests_on": [
+    "nest1",
+    "bill"
+   ]
+  },
+  {
+   "bird": "Pica nuttallii",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book adds that the European Magpie sometimes has a yellow bill too.",
+   "key_sha256": "1d3ed421f307b716a83e140f276e60fbe52d86004dd1a788bb3a3f6807f3ae2c",
+   "note": "\"The European Magpie sometimes shows the same thing\" sits beside \"the bill is indifferently black or yellow\" and \"Bill... yellow\", so the same thing is a yellow bill. The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "european",
+    "bill"
+   ]
+  }
+ ]
+}

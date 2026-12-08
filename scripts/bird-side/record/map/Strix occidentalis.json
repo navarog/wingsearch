@@ -1,0 +1,80 @@
+{
+ "bird": "Strix occidentalis",
+ "fills": [
+  {
+   "area": "US-CO",
+   "kind": "lives",
+   "words": "Colorado, New Mexico, Arizona, California",
+   "fact": "map1"
+  },
+  {
+   "area": "US-NM",
+   "kind": "lives",
+   "words": "Colorado, New Mexico, Arizona, California",
+   "fact": "map1"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "lives",
+   "words": "Colorado, New Mexico, Arizona, California",
+   "fact": "map1"
+  },
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "Colorado, New Mexico, Arizona, California",
+   "fact": "map1"
+  },
+  {
+   "area": "MX-BCN",
+   "kind": "lives",
+   "words": "Lower California",
+   "fact": "map2"
+  },
+  {
+   "area": "MX-BCS",
+   "kind": "lives",
+   "words": "Lower California",
+   "fact": "map2"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "some parts of Mexico",
+   "fact": "map3"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "lives",
+   "words": "British Columbia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-WA",
+   "kind": "lives",
+   "words": "Washington and Oregon",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-OR",
+   "kind": "lives",
+   "words": "Washington and Oregon",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Western U. S., southerly",
+   "why": "a part of a country, told by two directions (western, southerly)",
+   "fact": "nd1"
+  },
+  {
+   "words": "original specimen from Fort Tejon",
+   "why": "the place one specimen came from; no area of the map’s set has that name, and the book sets it under California, which is filled",
+   "fact": "nd2"
+  }
+ ]
+}

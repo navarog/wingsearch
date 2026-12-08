@@ -1,0 +1,25 @@
+{
+ "bird": "Poecile palustris",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf247",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird perched on a bare twig, seen from the side, with its head raised towards a small insect in the top corner. The top of its head is black and its cheek and underside are pale; behind it are grassy ground and, far off, trees and buildings with a tower.",
+   "agrees": true,
+   "remark": "The figure is an oval black-and-white engraved vignette of a small bird seen from the side, both feet gripping a leafless twig, its bill tilted up towards a small winged insect in the top left corner; the cap is black down to the eye and nape, the cheek, throat and belly are white, and behind are grass tufts and a distant group of trees and buildings with a square tower. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the bird faces left, that its back, wings and tail are a darker grey tone, that the twig is forked with a rough broken end, and that the distance also holds a fence, a tall chimney and a cloudy sky. A small curled mark just left of the insect may be a second tiny insect or part of the first; I could not tell which.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf247",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 107, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page shows the running head PARIDÆ and the printed page number 107, and the figure fills the upper part of the page, above the heading THE MARSH-TITMOUSE, so the page number and the place are right. I searched all four quarters and read no name, initials or monogram: the only letter-like marks are a short zigzag of strokes on the water under the grass tuft at the bottom left (quarter 3), which look like reed reflections and cannot be read as a spelled name. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "bird": "Calidris pygmaea",
+ "fills": [
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "Asia, especially India",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "breeding on the eastern Arctic coast of Siberia, and also on the Arctic coast of Alaska",
+   "fact": "map2"
+  },
+  {
+   "area": "su-USK",
+   "kind": "breeds",
+   "words": "breeding on the eastern Arctic coast of Siberia, and also on the Arctic coast of Alaska",
+   "fact": "map2"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "India, Bangladesh, Sri Lanka, Burma, Thailand, Vietnam, the Philippines",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "winters",
+   "words": "India, Bangladesh, Sri Lanka, Burma, Thailand, Vietnam, the Philippines",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LKA",
+   "kind": "winters",
+   "words": "India, Bangladesh, Sri Lanka, Burma, Thailand, Vietnam, the Philippines",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "winters",
+   "words": "India, Bangladesh, Sri Lanka, Burma, Thailand, Vietnam, the Philippines",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "winters",
+   "words": "India, Bangladesh, Sri Lanka, Burma, Thailand, Vietnam, the Philippines",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VNM",
+   "kind": "winters",
+   "words": "India, Bangladesh, Sri Lanka, Burma, Thailand, Vietnam, the Philippines",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PHL",
+   "kind": "winters",
+   "words": "India, Bangladesh, Sri Lanka, Burma, Thailand, Vietnam, the Philippines",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MYS",
+   "kind": "winters",
+   "words": "Peninsular Malaysia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SGP",
+   "kind": "winters",
+   "words": "Singapore",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

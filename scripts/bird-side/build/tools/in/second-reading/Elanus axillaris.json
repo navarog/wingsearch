@@ -1,0 +1,56 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: 'Sp. 23.' then 'ELANUS AXILLARIS.' in capitals; the English name on the next line in small capitals with large B and K only ('BLACK-SHOULDERED KITE.'), taken as type style. A pencil tick stands under the heading.",
+   "words": "Sp. 23. ELANUS AXILLARIS. Black-shouldered Kite."
+  },
+  "g-1": {
+   "same": true,
+   "note": "'ELANUS' in bold capitals, 'Savigny.' in italics.",
+   "words": "Genus ELANUS, Savigny."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The Elanus axillaris is a summer visitant to the southern portions of the Australian continent, over which it is very widely but thinly dispersed, being found at Swan River on"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "the west coast, at Moreton Bay on the east, and over all the intervening country."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'Falconidæ' is printed with the ligature, as the words have it.",
+   "words": "In its disposition it is much less courageous than the other members of the Australian Falconidæ, and, as its feeble bill and legs would indicate, lives more on insects and reptiles than on birds or quadrupeds."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "I very often observed it flying above the tops of the highest trees, and where it appeared to be hawking about for insects; it was also seen perched upon the dead and leafless branches of the Eucalypti, particularly such as were isolated from the other trees of the forest, whence it could survey all around."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'re-specting' is divided at a line end.",
+   "words": "While under the Liverpool range I shot a young bird of this species which had not long left the nest; it is probable, therefore, that it had been bred within the colony of New South Wales; but I could never obtain any information respecting the nest and eggs."
+  },
+  "young-1": {
+   "same": true,
+   "words": "The sexes closely assimilate to each other in colouring. The young differ in having the feathers of the upper surface tipped with buffy brown."
+  },
+  "look-1": {
+   "same": true,
+   "note": "The print goes on after 'wing' with a semicolon and further words, which are outside the words given.",
+   "words": "The adults have the eye encircled by a narrow ring of black; forehead, sides of the face, and under surface of the body pure white; back of the neck, back, scapularies, and upper tail-coverts delicate grey; a jet-black mark commences at the shoulders and extends over the greater portion of the wing"
+  },
+  "name-1": {
+   "same": true,
+   "note": "A small speck stands just before 'myself' and a thin scratch runs through the 'd' of 'reduced'; both look like marks on the page, the letters are clear. 'desig-nation' is divided at a line end.",
+   "words": "On reference to the synonymy given above, it will be seen that neither Mr. Vigors nor myself had sufficiently studied the Australian Raptorial Birds described by the venerable Latham to be aware that he had assigned the specific designation of axillaris to this Kite; the terms melanopterus of Vigors, and notatus of myself, must therefore be reduced to synonyms."
+  },
+  "g_two-1": {
+   "same": true,
+   "note": "'mark-ings' is divided at a line end. The words given begin in the middle of the first line shown.",
+   "words": "Australia is tenanted by two others (E. axillaris and E. scriptus), which appear to perform very important offices in the parts of the country they frequent: both are denizens of the warmer parts of Australia, and consequently do not proceed so far south as Tasmania. They hawk for insects in the air, and are truly beautiful when seen from beneath, their silvery-white under surface offering a pleasing contrast to the conspicuous markings of jet-black."
+  }
+ }
+}

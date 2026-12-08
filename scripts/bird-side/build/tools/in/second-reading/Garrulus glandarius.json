@@ -1,0 +1,80 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Line 1 is in capitals, 'THE JAY.'; line 2 has the Latin name in capitals and small capitals with an acute accent on the first A of GÁRRULUS and on the second A of GLANDÁRIUS, then '(Linnæus).' in brackets with the æ ligature and a full stop.",
+   "words": "THE JAY. Gárrulus glandárius (Linnæus)."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'dis-like' is divided at a line end; 'egg-stealing' and 'wing-feathers' are hyphened within the line.",
+   "words": "The Jay is less abundant than formerly, owing chiefly to the dislike entertained for it on account of its egg-stealing proclivities, but partly to the esteem in which its blue wing-feathers are held for making artificial flies."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Being, however, an inhabitant of woodlands, and a wary as well as a wandering bird, it manages to hold its own, and is still tolerably common throughout England and Wales."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In Scotland the Jay is very local, and its numbers have decreased, though its range has extended northward with the spread of plantations, and now reaches to Glengarry, Inverness-shire."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In Ireland it is very local, and almost confined to the eastern and southern districts."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The last printed line ends 'through-': the word 'throughout' is divided there (the rest, 'out', is not in this picture). The words stop at 'through' without the hyphen; I treated this as a line-end division and not as a difference. '63°' has the degree sign, 'N. lat.' has both full stops.",
+   "words": "South of the Arctic circle in Scandinavia, and of about 63° N. lat. in Russia as far east as the valley of the Volga, the Jay is found through"
+  },
+  "habitat2-2": {
+   "same": true,
+   "note": "Begins with 'out', the second half of the divided 'through-out'; 'Mediter-ranean' is divided at a line end.",
+   "words": "out the suitable wooded portions of Europe, down to the Mediterranean and Black Seas."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'con-cealed' is divided at a line end; semicolon after 'grasses'.",
+   "words": "The nest, often commenced early in April, and fairly well concealed, is an open, cup-shaped structure of short twigs, neatly lined with fine roots and grasses; it is usually not more than twenty feet above the ground, in the branches or the outgrowth of the side of a tree, or in some high bush."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Print reads: The 5–6 eggs are greenish-grey, (old-style figures; a comma follows greenish-grey, after the last word given, so not compared). The mark between 5 and 6 is a short rule that looks a little longer than the hyphen of greenish-grey on the same line, so it reads as an en rule as in the words; at this size the difference in length from a hyphen is small and I could not measure it for certain.",
+   "words": "The 5–6 eggs are greenish-grey"
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food of the Jay consists chiefly of worms, insects, berries, nuts, beechmast, acorns and fruit, but also to some extent of the eggs and young of other birds."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The natural note is a harsh screech, but, as is well known, the bird possesses considerable imitative powers."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All twelve semicolons and the commas stand as in the words; hyphens in ear-coverts, vinous-brown, tail-feathers, wing-coverts, buffish-white, horn-colour, bluish-madder all within the line.",
+   "words": "The adult male has the head covered with a whitish crest, each feather tipped or striped with black; ear-coverts, nape and back light vinous-brown; rump white; tail-feathers black, the exterior pair brownish; primaries dull black with white margins to the outer webs; secondaries deep black with long white basal patches, the innermost rich chestnut tipped with black; wing-coverts barred alternately with black, white and pale blue; chin pale buff; from the base of the bill backwards a black streak; under parts buffish-white, turning to rufous on the flanks; bill dark horn-colour; iris bluish-madder; legs and feet pale brown."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Raised points in '14·25' and '7·25'; semicolon after the first 'in.'.",
+   "words": "Length about 14·25 in.; wing 7·25 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in '14·25'; the words run over two lines of the picture.",
+   "words": "Length about 14·25 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in '7·25'.",
+   "words": "wing 7·25 in."
+  },
+  "nest2-2": {
+   "same": true,
+   "note": "Print reads: measure- / ment 1·2 by ·9 in. The word measurement is divided at the line end with a hyphen (one word). Both points stand raised, at about the top of the small letters, not on the line: a raised point before the 2 and a raised point before the 9, as in the words. The 1 is an old-style figure that looks like a small capital I.",
+   "words": "measurement 1·2 by ·9 in."
+  }
+ }
+}

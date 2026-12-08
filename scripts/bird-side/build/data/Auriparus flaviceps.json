@@ -1,0 +1,409 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Auriparus flaviceps",
+ "common": "Verdin",
+ "card": {
+  "id": 700,
+  "common": "Verdin",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 11,
+  "egg_limit": 6.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These little birds mostly eat insects but will also drink from flowers and hummingbird feeders.",
+  "power": "Discard 1 [invertebrate] to take 1 hummingbird action.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 331,
+   "page": "275",
+   "lines": [
+    [
+     331,
+     32
+    ],
+    [
+     331,
+     33
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "275",
+     "text_layer": "A. flav'iceps. (Lat. flaviceps, yellow-head.) Gold-tit. Verdin. Yellow-headed TiT.MOUSE.",
+     "text": "A. flav'iceps. (Lat. flaviceps, yellow-head.) Gold-tit. Verdin. Yellow-headed Titmouse.",
+     "differences": [
+      {
+       "text_layer": "TiT.MOUSE.",
+       "scan": "Titmouse."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. flaviceps, “Gold-tit”, “Verdin”, “Yellow-headed Titmouse”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “flav” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in the build, and the readings of the other such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "flav'iceps (a straight upright apostrophe after flav)",
+        "picture_has": "flav′iceps (a short slanting stress stroke, like a prime, after flav)",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark stands at the same place in both, after 'flav'; only its form differs: the print has a short slanting stroke, thicker at the top and not comma-shaped, where the words show a straight apostrophe. At this size the exact shape of the stroke cannot be read for certain. All letters, stops, brackets and hyphens otherwise agree; the common names are set in capitals and small capitals (GOLD-TIT. VERDIN. YELLOW-HEADED TITMOUSE.), the Latin flaviceps in italics.",
+      "words": "A. flav'iceps. (Lat. flaviceps, yellow-head.) Gold-tit. Verdin. Yellow-headed Titmouse.",
+      "then": "kept: the mark after “flav” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in the build, and the readings of the other such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 331,
+   "page": "275",
+   "lines": [
+    [
+     331,
+     35
+    ],
+    [
+     331,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "275",
+     "text_layer": "Length 4.00-4.25; wing 2.00; tail 2.25.",
+     "text": "Length 4.00–4.25; wing 2.00; tail 2.25.",
+     "differences": [
+      {
+       "text_layer": "4.00-4.25",
+       "scan": "4.00–4.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 331,
+   "page": "275",
+   "lines": [
+    [
+     331,
+     38
+    ],
+    [
+     331,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "275",
+     "text_layer": "Valleys of the Rio Grande and Colorado, N. to S. Nevada and S. W. Utah, S. extensively in Mexico; resident in most of its range; abundant in chaparral, building in bushes a great globular or purse-like nest c)f twigs, lined with down and feathers; eggs 4-6, 0.60 X 0.45, pale bluish speckled with brown.",
+     "text": "Valleys of the Rio Grande and Colorado, N. to S. Nevada and S. W. Utah, S. extensively in Mexico; resident in most of its range; abundant in chaparral, building in bushes a great globular or purse-like nest of twigs, lined with down and feathers; eggs 4–6, 0.60 × 0.45, pale bluish speckled with brown.",
+     "differences": [
+      {
+       "text_layer": "nest c)f twigs",
+       "scan": "nest of twigs"
+      },
+      {
+       "text_layer": "0.60 X 0.45",
+       "scan": "0.60 × 0.45"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 331,
+   "page": "275",
+   "lines": [
+    [
+     331,
+     33
+    ],
+    [
+     331,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "275",
+     "text_layer": "Upper parts ashy; under parts whitish; wings and tail dusky, with lioary edging. Whole head rich yellow. Lesser wing-coverts chestnut-red.",
+     "text": "Upper parts ashy; under parts whitish; wings and tail dusky, with hoary edging. Whole head rich yellow. Lesser wing-coverts chestnut-red.",
+     "differences": [
+      {
+       "text_layer": "lioary",
+       "scan": "hoary"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len1",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 331,
+   "page": "275",
+   "lines": [
+    [
+     331,
+     35
+    ],
+    [
+     331,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "275",
+     "text_layer": "Length 4.00-4.25",
+     "text": "Length 4.00–4.25",
+     "differences": [
+      {
+       "text_layer": "4.00-4.25",
+       "scan": "4.00–4.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up"
+   ],
+   "label": "Length",
+   "value": "4.00–4.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "10.2–10.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing1",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 331,
+   "page": "275",
+   "lines": [
+    [
+     331,
+     35
+    ],
+    [
+     331,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "275",
+     "text_layer": "wing 2.00",
+     "text": "wing 2.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "2.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "5.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tail1",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 331,
+   "page": "275",
+   "lines": [
+    [
+     331,
+     35
+    ],
+    [
+     331,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "275",
+     "text_layer": "wing 2.00; tail 2.25",
+     "text": "wing 2.00; tail 2.25",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n328/mode/1up"
+   ],
+   "label": "Tail",
+   "value": "2.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "5.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "nest1",
+     "look1",
+     "len1",
+     "wing1",
+     "tail1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 331,
+   "parts": [
+    "Bill dark plum- Im'ous; feet plumbeous."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "nest1",
+  "look1",
+  "len1",
+  "wing1",
+  "tail1"
+ ]
+}

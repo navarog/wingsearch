@@ -1,0 +1,1098 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Falco vespertinus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This falcon builds no nest. It tends to use old nests that other birds have left: those of the rook, the hooded crow and the magpie, for example.",
+   "key_sha256": "7f7752dd314f133262f31ddbf0cc24e7139169b87e9b170eb4ccd79fd6e0ee8a",
+   "note": "\"They do not […]\" carries \"builds no nest\". \"tend to use […]\" carries the rest, with its hedge kept.",
+   "rests_on": [
+    "wp:Carpathian_Basin/p1/s5",
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding is usually in colonies, inside rookeries, since these falcons tend to keep together in groups.",
+   "key_sha256": "2c3071e295f4b38063fae9e684d6e4bbfc21ac91ac5ddca90e4f27bc9927ae4d",
+   "note": "\"usually breeding occurs […]\" is kept with both hedges.",
+   "rests_on": [
+    "wp:Habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: five or six nests taken over like this may be found in one tree.",
+   "key_sha256": "4cc8c0cf47e337735f1bf59b03faeff60b8e220f59e114134d34dc26c711cbf5",
+   "note": "Saunders 1899: \"Five or six nests so occupied may be found in one tree\". \"So occupied\" refers to the appropriated old nests, and the \"may\" is kept.",
+   "rests_on": [
+    "nest2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "nest-high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up its nests tend to […]",
+   "key_sha256": "fa260ff5fcb3e805d336104da9ac85fffe1de18d9d7adaf874d6d5bf52193f2a",
+   "note": "\"the nests tend […]\" matches the figure, the unit and the hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "nest-top",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Distance from the tree top, at most: 3–4 m",
+   "key_sha256": "986dac291f6e3a4aea22ac585580fcd609e0c9c796236dfcf49dc3f9174c9958",
+   "note": "\"within 3–4 m of the tree top\" fits \"at most\", but the sentence's \"tend to be\" also governs this figure and the line drops it.",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It relies on the nests that rooks build. As rooks have grown fewer, so have the rookeries fit for its colonies.",
+   "key_sha256": "64f191f4b83ee348d411dd4a51bad134e149307af4bd12ca2fd16a7e5ac42283",
+   "note": "\"relies on the […]\" carries the line.",
+   "rests_on": [
+    "wp:Habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Hungary rooks were heavily poisoned from 1980 to 1999. The falcons had to change the way they choose nest sites, and big colonies have almost vanished there.",
+   "key_sha256": "447982e8de1d98fef8553fb3269ac73104dd061ff9fa271a430aeccd3b09f39d",
+   "note": "\"From 1980 to […]\" carries the line.",
+   "rests_on": [
+    "wp:Threats/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 28–34 cm",
+   "key_sha256": "513f7e0053b57804b275893b967062c49372252be1bdf3bb7a4f6ee1249dca6f",
+   "note": "\"28–34 cm […]\" matches.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 65–75 cm",
+   "key_sha256": "29405d55ede0ca56cbf8c36951b7486b4445637d3e4992bd0926f94590748f88",
+   "note": "\"a wingspan of […]\" matches, and it is said of the wingspan.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, on average: 155 g",
+   "key_sha256": "1b69d56751d86d4f220de4b71bd355a79fc4b800b1072a4d08e4fa6f1fcd66a7",
+   "note": "\"The average mass […]\" matches.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male is blue-grey all over, but for his red legs and the red under his tail. On the female, back and wings are grey, head and underside orange, and the face white, with an eye stripe and moustaches that are black.",
+   "key_sha256": "0cce8febbe386d7b7ead22901e9d9dfa0c3910d34356c851c6a4c7984d4da4f8",
+   "note": "The grounds give 'all blue-grey […]' for the male, and 'grey back and […]' for the female. The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has the female’s face pattern; it is brown above, and buff with dark streaks below.",
+   "key_sha256": "49402221f0e28a739622e06b733b4bef1c08547f25c63c3f4dfa05b135931870",
+   "note": "The grounds say young birds are […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to live in typical steppe country, which reaches from Eastern Europe to Central Asia, as far as Lake Baikal.",
+   "key_sha256": "2c2f3d84f88d4085dd93ac3cec39476d85a22b7d78e57b2fc5677246950b8b80",
+   "note": "The grounds say 'tends to reside […]'. The hedge 'tends' is kept and the span is the same.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active by day, a bird of open country that has some trees, and is often near water.",
+   "key_sha256": "8dfa0114a5abd0bdfe8c06b9332e0552a7d7dafcf00232820114b550b80df7f3",
+   "note": "The grounds say 'diurnal bird of […]'. The hedges 'some' and 'often' are kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of insects; the great green bush-cricket is one. It also takes spadefoot toads, sand lizards, common voles and the nestlings of birds.",
+   "key_sha256": "ce57f3a51a3da2461909097971bb3a536882f0aaa46343abefd7dd51d7c42975",
+   "note": "The grounds say 'a variety of insects … such as great […]'. Every example in the line is in the source.",
+   "rests_on": [
+    "wp:Dietary_habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: its food is chiefly insects, among them dragonflies, large moths, beetles and grasshoppers; lizards, shrews and field-mice as well.",
+   "key_sha256": "e99ae9a0e0503de7ca24f9a6db75f98db03b1e535a479bd818bbd4573a5aa104",
+   "note": "Saunders 1899 says 'chiefly of dragonflies, large moths, beetles, grasshoppers and other insects; also of lizards, shrews and field-mice'. The source kind, the year and the hedge 'chiefly' all match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "043b1e439a250efc33cc6895ebeb437360d2fa460af819ccf84b4118f13edd1a",
+   "note": "The grounds say 'It lays two […]', which matches 2–4 eggs.",
+   "rests_on": [
+    "wp:Breeding_and_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in May or June it takes for its own the old nest of a crow, a magpie or a rook.",
+   "key_sha256": "a44c7f9a46de2e2cc80f7cc16913735a452c1a8dbd736527fbbffb6f06b33e47",
+   "note": "Saunders 1899 says 'In May or June this species appropriates the old nest of a Crow, Magpie or Rook'. The line matches.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the eggs a yellower red than the kestrel’s, and smaller.",
+   "key_sha256": "638c3d95f39bf0743c2140e120f5b8d1b393d2b1d7d3b49aea7ec67525f0aed6",
+   "note": "Saunders 1899 says the eggs are 'of a yellower red than those of the Kestrel and smaller in size'. The line matches.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "sit-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Female on the eggs: 59%",
+   "key_sha256": "d4273762b3dd0e3b238d083645bbcd46149f4a302f9f85b74ba2879a6cdc73db",
+   "note": "The grounds say 'In 59% of […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Serbia/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "sit-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male on the eggs: 41%",
+   "key_sha256": "e709e2d7ce09c86e6d923ff4e50b2b3e5392bf27cae18d74f1b4510219459910",
+   "note": "\"in 41% it […]\": the figure and what it is of match.",
+   "rests_on": [
+    "wp:Serbia/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It regularly hovers while it searches the ground below, and then drops on its target in a short, steep dive. The common kestrel hunts in the same way.",
+   "key_sha256": "10e946ffb6c428b84e327ed02b4cb6e5a58fa16c000e1994e9cf8323c33e4fa1",
+   "note": "\"It regularly hovers […]\" and \"method of hunting […]\" carry the line.",
+   "rests_on": [
+    "wp:Dietary_habits/p1/s2",
+    "wp:Dietary_habits/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its note, in an 1899 book: a clear, shrill “ki”, often repeated.",
+   "key_sha256": "fcb41204843f02b6d633cd0b730f93ca09524ab2535d3b4eff730d6f5bff9a02",
+   "note": "The 1899 Saunders manual says \"the note is a clear, shrill ki, often repeated\". The book and year match, and the hedge \"often\" is kept.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it remarkably gregarious in its general habits: numbers of them roost close together.",
+   "key_sha256": "221482fa1234252b7857a1eb241f7b8ad9c86ab5c0785534c285f38f03c33b1d",
+   "note": "The 1899 book says \"in its general habits this Falcon is remarkably gregarious, numbers roosting close together\", which the line follows closely.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Russia in Europe is filled whole, though the book names only its northern provinces. Turkey is filled for the book’s Asia Minor, the Siberian region of Russia for its Siberia, and Africa whole, though the book gives an end in the south. “About this map” lists what is not drawn.",
+   "key_sha256": "f2a93eab72656258b168b66c7381abd53122452635016fb9f9063e52177af269",
+   "note": "The legend fills Russia (in Europe) from the book's \"northern provinces of Russia\", Turkey from \"Asia Minor\", Siberian (Russia) from \"Siberia\" and Africa from \"Africa down to Damara Land\". The page lists the undrawn names under \"Named in the book, not drawn\", so the line describes the map accurately.",
+   "rests_on": [
+    "range4",
+    "range5",
+    "habitat1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe its main areas are southern Russia and Ukraine. Hungary, Romania and Serbia have it in large numbers.",
+   "key_sha256": "ea9b706bb664c449e25a3b51c7bc2053676b2da2b5d6d07cc79449ac470bb719",
+   "note": "\"main areas of […]\" and \"occurs in large […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Asia its breeding places form a fairly narrow band a little south of the taiga, running east as far as the upper Lena.",
+   "key_sha256": "3e76d1e7fcce3915002f833e49e86c74feaaff8b092a7fa6fe7097d5a9f9e996",
+   "note": "\"breeding occurrences run […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant: it spends the winter in the south and east of Africa.",
+   "key_sha256": "6799cf6332a7154fca371badff262cd2bfa1187682fa27d4fd3d321bfe8783be",
+   "note": "\"It is migratory […]\" and \"winters in southern […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution/p1/s11"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "According to researchers it cites, the bird’s official listing is near-threatened, a result of breeding numbers that fell drastically over past decades. The sentence names no year.",
+   "key_sha256": "62d98745c76680812f08dd13347db7e3fcc3232f379426b02a9bf42ce8954666",
+   "note": "The sentence reads \"According to the […]\" and gives no year. \"Researchers it cites\" is a reasonable reading of \"the researchers\", though the ground does not itself show a citation.",
+   "rests_on": [
+    "wp:Carpathian_Basin/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in the world, an estimate: 300,000–800,000 birds",
+   "key_sha256": "7d066096ac17096f3534fb07c7b65f4d7ed176199f661cc8e3727c191af537c0",
+   "note": "\"global population ... is estimated to […]\": the number, the unit and the hedge \"estimated\" are kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are falling fast, through hunting and the loss of habitat.",
+   "key_sha256": "c4f6180d7412f9df62139a13e970f53e6cef8712b33cfefb93e939c03de868de",
+   "note": "The line matches \"its numbers are […]\"; \"falling fast\" is a plain rendering of \"dwindling rapidly\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Vojvodina, in northern Serbia, 308 pairs were counted in 1990 and 124 in 1991. Ten years on there were 116 in 2000, and only 61 in 2001.",
+   "key_sha256": "3fcab4df30dec476d720485db5de8eb5db0472deaad62b53646d74f71b6a96d1",
+   "note": "The counts match \"308 and 124 […]\" for 1990–1991 and \"116, and in […]\". \"Northern Serbia\" is carried by the second ground, \"(Vojvodina, northern Serbia)\".",
+   "rests_on": [
+    "wp:Serbia/p2/s4",
+    "wp:Serbia/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A major blow to its numbers is that natural nest sites are lost or spoiled. Rookeries and their rooks come under attack regularly: nests are shot into, birds killed, and the trees they lived in cut down for wood.",
+   "key_sha256": "3b4ea267f1ec34eed950f16595b1aef57c1c156a439062c76e69fff3951a0600",
+   "note": "The line follows \"A major impact... is loss and […]\" and \"Rooks and rookeries […]... for the wood\".",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pesticides too are a huge threat: they make its natural food scarcer. And its habit of perching on power lines means more deaths by electric shock.",
+   "key_sha256": "6f6bd7749be6766a667b64a61629b9497216791d707ba911062ebf701d21397e",
+   "note": "The line rests on \"Pesticides are also […]\" and \"increased mortality caused […]\"; dropping \"making food competitive\" is an allowed omission.",
+   "rests_on": [
+    "wp:Threats/p1/s3",
+    "wp:Threats/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It wanders regularly into western Europe. In August 2004 one turned up on Martha’s Vineyard, an island of Massachusetts: the first red-footed falcon ever found in North America.",
+   "key_sha256": "d3fd056a4c7cf67dfadd5b0c05f8f3610f87c9defe29d55c92504fd7fb50b6f2",
+   "note": "The line rests on \"a regular wanderer […]\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Vespertinus, its species name, means “of evening” in Latin.",
+   "key_sha256": "6e849cdf2a3b9e46cfb37a9cab08e8a962c73d016ffbd025b3474543f2c13a8e",
+   "note": "The line matches \"The species name […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it calls most of all towards evening, the time when it usually looks for prey.",
+   "key_sha256": "bee9588b8b0ed007f5da1807cf00d0b53c704785ded5698c9fcb103d87abd678",
+   "note": "The 1899 book says the note is \"often repeated, especially towards evening, at which time the bird usually seeks its prey\". \"Most of all\" renders \"especially\", and the hedge \"usually\" is kept; the book's kind and year are right.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To make more places for it to nest, a conservation project built colonies of nest boxes, and it is known to use such man-made colonies.",
+   "key_sha256": "82c9f38dcba8529e022b6197ffadd2a7657c88769897f7ace5e3b5e3a9d72455",
+   "note": "The line rests on \"developed a method […]\" and \"Red-footed falcons […]\".",
+   "rests_on": [
+    "wp:Conservation_in_the_Pannonian_Region/p1/s1",
+    "wp:Conservation_in_the_Pannonian_Region/p1/s2",
+    "wp:Conservation_in_the_Pannonian_Region/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it is sometimes misnamed the Orange-legged Hobby, though it is nearer akin to the kestrel.",
+   "key_sha256": "6e4ebda00740042ac235ddb01d067ad1556e788e8e52bb4a3f2948030d78abc7",
+   "note": "The 1899 book says \"sometimes misnamed the Orange-legged Hobby, though it is more nearly akin to the Kestrel\"; the line keeps the hedge \"sometimes\" and names the right source and year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives the grown male reddish legs and feet, with claws nearly white.",
+   "key_sha256": "dbbedb759daf8f6e00ede94dcbf17f95bff67353d5e31c0f7b97c6da530ebd2b",
+   "note": "The 1899 book says of \"The adult male\": \"legs and feet reddish; claws nearly white\"; \"grown male\" is a plain word for \"adult male\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Falco, its genus name, is from a Late Latin word for a sickle; the name points to the bird’s claws.",
+   "key_sha256": "b290e4146fa42e800dff40043b10364a4667d89bcbf341255e6fecf442d3c0c8",
+   "note": "The ground says Falco is \"from […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to pick nests that sit higher than most of the others.",
+   "key_sha256": "ed1ecc192b8907a822687977df0e708df43336bb0219cdd99b65f38b71cb3499",
+   "note": "The ground reads \"The nests that […] line keeps the hedge \"tend\".",
+   "rests_on": [
+    "wp:Habitat/p1/s5",
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”, an 1899 book’s word; a frog for “amphibians”, Wikipedia’s word.",
+   "key_sha256": "dc715422b06f4bbfc99f59a5bbe3d3fd8849fda658c996ca0759380f47acace3",
+   "note": "\"beetles\" stands in Saunders's 1899 Manual and \"amphibians\" in the Wikipedia sentence. The pictures are a beetle with spread wings and a frog, both held as stand-ins.",
+   "rests_on": [
+    "food1",
+    "wp:Dietary_habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “merely a summer-visitor to Europe, in the eastern portions of which it has an extensive northerly range, though in the west its appearance is irregular”, and the map does not draw it: the book parts the continent: a wide range in its eastern portions, an irregular appearance in the west. A side of a continent, told by a direction, is no area of the map’s set, and the whole is not filled for one side.",
+   "key_sha256": "d69c9178fd5aa038ca91d2eae15250f9b5251447a577b8d66ca93683860dc90b",
+   "note": "The book parts Europe into \"eastern portions\" with \"an extensive northerly range\" and \"the west\" where \"its appearance is irregular\". The line gives that split rightly as the reason for not drawing it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It has been found in the south of Sweden, and as far north as lat. 65° in Finland”, and the map does not draw it: the book says only that it has been found there, and for Finland gives a limit (“as far north as”).",
+   "key_sha256": "1efc8be79f02284372d44eeb0678a5746e877f0c0473fd6d6e8207571336a285",
+   "note": "The book says \"It has been found in the south of Sweden, and as far north as lat. 65° in Finland\": a bare finding and a limit, as the line says.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far as Yeneseisk and even Lake Baikal”, and the map does not draw it: a limit (“as far as”): a town and a lake that say how far east it breeds in Siberia.",
+   "key_sha256": "473d01ecc19631dc3435dfcb6dcb68a95080d874893a8f2d39466a87f8133b72",
+   "note": "The book says \"breeds in Siberia as far as Yeneseisk and even Lake Baikal\": a town and a lake marking how far east it breeds.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “South-eastern Europe; while in the Danubian provinces”, and the map does not draw it: a part of a continent told by a direction, and provinces named for a river; no area of the map’s set has either name.",
+   "key_sha256": "0f2b1e9bee8330c966e8a82280a76f9e1f902ce8b3ac8b1bd5c6229fd3f55265",
+   "note": "\"South-eastern Europe\" is a part of a continent told by a direction, and \"Danubian provinces\" are named for the Danube. Neither is an area name.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “westward it is only a straggler, and in Spain it is rare, though it has visited the Canaries in spring”, and the map does not draw it: a direction in which the book calls it only a straggler; of the two lands named there, it is rare in one and has visited the other.",
+   "key_sha256": "cffd7d6329ab08894d2c929a60384cc8c5b541f9938eabf0d9e2e030a3cc0b5f",
+   "note": "The book says \"westward it is only a straggler, and in Spain it is rare, though it has visited the Canaries in spring\": rare in Spain and a visit to the Canaries, as the line says.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to Damara Land”, and the map does not draw it: a limit (“down to”): how far south in Africa it is found in winter.",
+   "key_sha256": "66045ed69d0912f2aad82e09ef35313708a7b8cabb78ef1c295029a1523448c5",
+   "note": "The book says \"In winter it is found in Africa down to Damara Land\": a southern limit for its winter range in Africa.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; two sentences of Wikipedia’s add Ukraine, Romania and Vojvodina as breeding lands. Africa is filled whole, where the last line below has the bird winter in its south and east. Of Serbia, named in the first line, only Vojvodina is filled.",
+   "key_sha256": "f59d56be5be1e618bce4537a4a77354287b378de13015daa2f2081640675042d",
+   "note": "Wikipedia's \"also breeds in […]\" and \"population breeding in Voivodina\" add the breeding fills, and \"winters in southern […]\" stands below. Serbia is named in \"Hungary, Romania […]\", and the map fills only Vojvodina.",
+   "rests_on": [
+    "range5",
+    "habitat1",
+    "range4",
+    "range5",
+    "range6",
+    "wp:Conservation/p1/s2",
+    "wp:Serbia/p2/s5",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Distribution/p1/s11"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Hungary” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Hungary it breeds in considerable numbers”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9869c85233a8095643784bb5157a9fa72b8d259ea0efb3dc1aef6fa1388e7e6b",
+   "note": "The book says \"in the Danubian provinces and Hungary it breeds in considerable numbers\", so it names Hungary as a breeding land.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Siberian (Russia)” (a region of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds in Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "894ac1db3d753c1b20c69180844e7dc15057e164d0be998a42241579933db6d8",
+   "note": "The book says \"breeds in Siberia as far as Yeneseisk and even Lake Baikal\", which names Siberia as a breeding land. The book means only the western part as far as Baikal, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it has only extended its migration to the northern provinces of Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1d3c48b0d33da1a23317650e8e0a65392dce258d2face3409aaf48023a23e329",
+   "note": "The words \"Dr. Menzbier thinks that it has only extended its migration to the northern provinces of Russia\" are one man's opinion and are chiefly about when the range spread. They say only that the bird reaches the northern provinces on migration, which is a weak ground for filling all of European Russia as \"Lives\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “On migration our species is found in Asia Minor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8ba9734b8d08e8d20061a5b397155b7c7b28afafe18429ec49411bbf9b28f14a",
+   "note": "The book says \"On migration our species is found in Asia Minor\". Asia Minor is an older name for Anatolia, the main part of Turkey, and \"found\" fits \"Lives\". The book means only the Asian part, which the rule allows.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Winters”, for these words of the book: “In winter it is found in Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "62f34a88278195aea324c86e89f9d87cfc8acab0038f7dca8ad45aff791bbbd4",
+   "note": "The book says \"in Africa down to Damara Land\". That limit sets apart the lands further south which the area holds, such as South Africa, Lesotho and Eswatini, so filling all of Africa claims more than the book.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Ukraine” and “Romania” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Ukraine, Romania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "325236dd75a1862cbe22f8ef2621d0cb03c4617fbb6ccd50e1ec93bcf502a57c",
+   "note": "The sentence says \"a significant amount […]\", with no hedge on breeding in those lands.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Vojvodina” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Voivodina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "598b5f3fddf1264cb177e05d9f3c3503119e31663f02082f94491753848fb210",
+   "note": "The words \"the red-footed […]\" name Vojvodina as a breeding land. \"Declining tendency\" speaks of the trend, not of whether the bird breeds there.",
+   "rests_on": [
+    "wp:Serbia/p2/s5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0dc2707350c30e33a658604ad7376d180c97e0bc6c698ba0bdd11d1972988e2e",
+   "note": "\"Identifying key nesting […]\" speaks of endangered species in general. It states no Red List status of this bird and no year.",
+   "rests_on": [
+    "wp:Carpathian_Basin/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The borrowed nest",
+   "key_sha256": "ccb94a83f6dead3c65f51418004a680b63a7876bba351a5a4ba0f8e06f27c6f0",
+   "note": "The grounds say \"They do not […]\" and that the bird uses \"abandoned nests made […]\". The 1899 book says it \"appropriates the old nest\". This carries the title \"The borrowed nest\".",
+   "rests_on": [
+    "wp:Carpathian_Basin/p1/s5",
+    "wp:Habitat/p1/s4",
+    "wp:Habitat/p1/s7",
+    "nest2",
+    "nest3",
+    "wp:Habitat/p1/s5",
+    "wp:Habitat/p1/s5",
+    "wp:Habitat/p1/s9",
+    "wp:Threats/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "fb7572ed884e289c93b5e6c194473b6d511c5b900fd451afebfe32a9e9cf813a",
+   "note": "The sentence says \"28–34 cm […]\", so the row name \"Its length\" fits the figure.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "06291efd109fd27f022cff2816c5614a6410702eaba6e5ecb9702226a81c8aaf",
+   "note": "The row stands over 65–75 cm, which the sentence names as the wingspan: \"with a wingspan […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7a10f7b1501fa4b35e672f7310acdccb7cfe059799d66b120af6e122eac4b377",
+   "note": "The part holds length, wingspan, average mass (\"The average mass […]\") and plumage descriptions, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "26c9946569fc0f945ce15bf7df0f48a6b06b00497e19b349a5378ade47516457",
+   "note": "The quoted words come from \"Howard Saunders, An Illustrated Manual of British Birds, 1899\". That is a book of 1899, and it says \"deposits 4–6 eggs\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the page shows \"wild\" under this label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "253a2844a7a0b7295855d8526c525b6cb07ff9bd98f8f128a24ed632a16be443",
+   "note": "The part holds the hunting method (\"regularly hovers… short steep dive\"), the note (\"a clear, shrill ki, often repeated\") and the gregarious habits (\"numbers roosting close together\"). These are behaviour and voice.",
+   "rests_on": [
+    "wp:Dietary_habits/p1/s2",
+    "wp:Dietary_habits/p1/s3",
+    "food2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "nest-top",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How far from the tree top they tend to be, at most: 3–4 m",
+   "key_sha256": "61f4dadc124d4c9245c215692aaa81f82c112adbf4b6d3b61c5816f736c57836",
+   "note": "The source says the nests \"tend […] … within 3–4 m … of the tree top\". \"Within\" carries \"at most\", and the hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Turkey is filled for the book’s Asia Minor, and the Siberian region of Russia for its Siberia. The book’s Africa, which has an end in the south, is not filled for the book: the winter lands are drawn for a sentence of Wikipedia’s. “About this map” lists what is not drawn.",
+   "key_sha256": "d3c612ba13f78a2c67e3138dc13a044f5e581d265f1998a7893399f755caec03",
+   "note": "The book says the bird \"is found in Asia Minor\" (Turkey, Lives) and \"breeds in Siberia\" (Siberian Russia, Breeds). Its Africa is limited by \"down to Damara Land\" and is not drawn. The winter fill rests on Wikipedia's \"winters in southern […]\", and the not-drawn list holds the rest. Asia Minor is only a part of Turkey, which the rule allows.",
+   "rests_on": [
+    "range5",
+    "habitat1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "It tends to pick nests that sit higher than most of the others.",
+   "key_sha256": "404abfe6e7dad3ce5f33a356416a3f9c7ca13e9ef4c1ff7777971138b41d96ea",
+   "note": "The source says \"The nests that […]\", and the line keeps the hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s5",
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “It has been found in the south of Sweden, and as far north as lat. 65° in Finland; but Dr. Menzbier thinks that it has only extended its migration to the northern provinces of Russia within the last fifty years”, and the map does not draw it: of Sweden and Finland the book says only that it has been found there, with a limit for Finland (“as far north as”); of Russia it gives one man’s opinion of when the bird’s migration reached the northern provinces.",
+   "key_sha256": "c6bd67cb54e4e92ddf18ef0901d0f9618b67e25094a2b89c88b8c509f269898b",
+   "note": "The book's words: \"has been found in the south of Sweden, and as far north as lat. 65° in Finland\" and \"Dr. Menzbier thinks that it has only extended its migration…\". The note describes them accurately.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “In winter it is found in Africa down to Damara Land”, and the map does not draw it: the book gives the continent an end (“down to”): filled whole, Africa would hold the lands south of that end, which the book’s words set apart.",
+   "key_sha256": "519451c6c48d4ffef6b61f8f4a8ab5fefeedc926d7711641f4209cd9460e56bc",
+   "note": "The book's \"in Africa down to Damara Land\" is a limit that sets apart the lands south of it, so leaving Africa unfilled is correctly explained.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Hungary, Turkey and the Siberian region of Russia are filled from a book of 1899; sentences of Wikipedia’s add the rest. Russia in Europe is filled whole, though the first line below names its south, and Serbia, named there too, is not filled.",
+   "key_sha256": "b8a0e400f926156c4cfac3203cface2b881df86f6ac549262d5c807834f879e5",
+   "note": "The legend fills Hungary, Siberian Russia and Turkey from the 1899 book. The page line \"In Europe its main areas are southern Russia and Ukraine. Hungary, Romania and Serbia have it…\" names Russia's south and Serbia, and the map lists Russia (in Europe) whole and no Serbia.",
+   "rests_on": [
+    "range5",
+    "habitat1",
+    "range5",
+    "wp:Distribution/p1/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Distribution/p1/s11",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Distribution/p1/s11"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Russia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6e29a77d64c32b99f94c0b46c3e95ec44305f42c4e0cbc479ad9ed250a6f7059",
+   "note": "The sentence reads \"The main areas […]\", so the bird lives there. It names only the south, and under the stated clause a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Southern Africa” and “Eastern Africa” are filled and listed under “Winters”, for these words of Wikipedia’s: “southern and eastern Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "17b0082414c4e34379ab7410c300716c286ff90871eac76d67ab549e9a6197c0",
+   "note": "The sentence reads \"The red-footed […]\", with no hedge, so it carries Winters for both areas.",
+   "rests_on": [
+    "wp:Distribution/p1/s11"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "An 1899 book says it takes over an old nest in May or June.",
+   "key_sha256": "e7483a1bbddaeed90565cf67d3c8c80ae33f9862a249ee2df0577f79ce2a0f3a",
+   "note": "The 1899 Saunders book says \"In May or June this species appropriates the old nest of a Crow, Magpie or Rook\"; the kind of source and the year match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "sit",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Four nests near a village in northern Serbia were checked every day in 1991. In 59% of cases the female was the one sitting on the eggs, in 41% the male.",
+   "key_sha256": "141e3d757df9d969c916219e47b1d612eec7d8962cc85109620e5dc1354225b6",
+   "note": "The grounds give nests \"Near the village […])\" in 1991, \"four nests were […]\", and \"59% … the female… 41% … the male\" sitting on the eggs. The year comes from the sentence just before the four-nest sentence, which plainly refers back to those nests.",
+   "rests_on": [
+    "wp:Serbia/p1/s1",
+    "wp:Serbia/p1/s2",
+    "wp:Serbia/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Russia in Asia is filled whole for the book’s Siberia, though the book takes the bird there only as far as Lake Baikal. Its Asia Minor, a land of passage, and its Africa, which has an end in the south, are not filled for the book; the winter lands are drawn for a sentence of Wikipedia’s. “About this map” lists what is not drawn.",
+   "key_sha256": "dda46f7051cfdfdfec2c2fc9f90344782f32e0233c926ee6840d7c908f40881d",
+   "note": "The book has \"breeds in Siberia as far as Yeneseisk and even Lake Baikal\", Asia Minor only \"On migration\", and Africa only \"down to Damara Land\", which is a limit. The legend fills the winter lands from Wikipedia's \"southern and eastern Africa\", and the map lists the unfilled names under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range5",
+    "habitat1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The book names “On migration our species is found in Asia Minor”, and the map does not draw it: the book has the bird there on migration: a land it passes through, and the map has no colour for that.",
+   "key_sha256": "6dc04cfb254c986400919b4eddb692f45806db23d77c138e5efc350d170219e4",
+   "note": "The book says \"On migration our species is found in Asia Minor\", so it is a land of passage, and the legend has no kind for passage.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "Hungary and Russia in Asia are filled from a book of 1899; sentences of Wikipedia’s add the rest. Russia in Europe is filled whole, though the first line below names its south, and Serbia, named there too, is not filled.",
+   "key_sha256": "59488d306351b73409ec9efe98c3e9b1f18c609c0337548e19dc8411caa0cc60",
+   "note": "The legend fills Hungary and Russia (in Asia) from the book's words and the rest from Wikipedia's. The page line names \"southern Russia\" and \"Serbia\", Russia (in Europe) is filled under Lives, and Serbia is absent from the map.",
+   "rests_on": [
+    "range5",
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Distribution/p1/s11",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Distribution/p1/s11"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds in Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ed5ce589647419657e7f7eb317f78f76b930b2c756053bc54c29ddb1d3993bfd",
+   "note": "\"breeds in Siberia\" uses the common name for Asian Russia, and the book says the bird breeds there. Under the rule it is no fault that the book means only the part as far as Lake Baikal, with F. amurensis to the east.",
+   "rests_on": [
+    "habitat1"
+   ]
+  }
+ ]
+}

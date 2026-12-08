@@ -1,0 +1,26 @@
+{
+ "bird": "Anthornis melanura",
+ "files": {
+  "sections/wikipedia/New_Zealand_bellbird.html": {
+   "url": "https://en.wikipedia.org/wiki/New_Zealand_bellbird",
+   "fetched": "2026-12-06T17:00:11Z",
+   "bytes": 611154,
+   "sha256": "22516dd1a52bd198332e0c79934452b95d710f2dfbc518260087da1b7d51dc6a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q394708.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q394708.json",
+   "fetched": "2026-12-05T03:03:09Z",
+   "bytes": 125526,
+   "sha256": "71d3baf8b389e10c2ef86c02a656e1ab2eab72c6dbf8394a1dc440e5a99f1536",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q394708.html": {
+   "url": "https://www.wikidata.org/wiki/Q394708",
+   "fetched": "2026-12-06T17:00:37Z",
+   "bytes": 453501,
+   "sha256": "11c54b49f57128e09cde2bef4737567d247783d52c751a256dd4cf55613c674f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

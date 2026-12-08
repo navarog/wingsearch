@@ -422,7 +422,7 @@ test('every Latin and Cyrillic letter of every language has a glyph in Jost, Ope
 // fonts for a few signs (Bird Side Signs), then in Open Sans, as the component's stylesheet says.
 // These are the characters of its pages that none of the three has in any file, so that a browser
 // takes them from a font of the device. There are none. Before the sign fonts came with the pages
-// there were four, and with the twenty pages there would have been five.
+// there were four, and with the first twenty pages in sections there would have been five.
 const BIRD_SIDE_NO_GLYPH = '';
 const BIRD_SIDE_SHEET = 'src/app/bird-side/bird-side.component.scss';
 

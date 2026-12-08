@@ -1,0 +1,1111 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sula nebouxii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird of the sea is easy to recognise by its bright blue feet.",
+   "key_sha256": "62b13dab934feb3e3e3a139b126c1a78a05aeba5af60e703ea2c7275b5982089",
+   "note": "\"species of marine bird\" and \"easily recognizable by […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says this large booby resembles “cyanops” in some respects and “piscator” in others, but is easily distinguished by the blue feet.",
+   "key_sha256": "21e3da9e377a3f1d4c03d4336e16879e323d5df5ec1f88422b343a6f48a0786e",
+   "note": "Coues, Key to North American Birds, 1903, is a 1903 book. It says \"A large Booby resembling cyanops in some respects and piscator in others, but easily distinguished by the blue feet\".",
+   "rests_on": [
+    "like"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In courtship the male dances to impress the female. He begins by strutting in front of her and showing his blue feet, which he lifts up and down; then he presents nest material, and he ends with one last show of his feet.",
+   "key_sha256": "254d0896c803fcd7d6a32b712d2b187525b95f61866c26c3bed5f7cbb5d295ce",
+   "note": "The grounds give \"dancing to impress […]\", and \"presents nest materials […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Part of the dance is “sky-pointing”: he points bill and head up at the sky, with tail and wings held raised.",
+   "key_sha256": "2ef387b7369d07eb9d7dc831a7a17b98508683f5cf473c1fbcf2f846197180c8",
+   "note": "The grounds say \"pointing his head […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue of the webbed feet comes from the skin: collagens in it lie lined up in a way that makes it look blue. Carotenoid pigments, which the bird gets from the fresh fish it eats, alter that colour.",
+   "key_sha256": "e4dfab1807e9c6344d3075d303bd3006d24b729c5e9ff407714cb7131c0c1471",
+   "note": "The grounds give \"aligned collagens in […]\" and \"arranged in a […]\".",
+   "rests_on": [
+    "wp:Foot_pigmentation/p1/s1",
+    "wp:Foot_pigmentation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The colour underneath: a flat, purplish blue. In healthy birds carotenoids change it to aquamarine.",
+   "key_sha256": "4e134c487976a9578ddef85f7fa73991bf0b6a30d9a57ba608dc5387db26b25b",
+   "note": "The grounds say \"underlying color is […]'\" and \"modified by carotenoids […]\".",
+   "rests_on": [
+    "wp:Foot_pigmentation/p1/s3",
+    "wp:Foot_pigmentation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The feet tell quickly and honestly how well fed a booby is. In an experiment, boobies kept without food for 48 hours had less bright feet.",
+   "key_sha256": "84fc26085ddcb2a8a3d3f3d96a8a59cf7e59ef58dfb4d9686e81e136a4d816a0",
+   "note": "The grounds say \"experimentally food-deprived […]\" and \"rapid and honest […]\".",
+   "rests_on": [
+    "wp:Foot_pigmentation/p1/s7",
+    "wp:Foot_pigmentation/p1/s8"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females tend to choose younger males as mates: their feet are brighter, for the brightness fades with age.",
+   "key_sha256": "d987721bbfaa3ef74fc701c4a088975db6e9ac571a10d90c202fea4c57c000cb",
+   "note": "The grounds say \"brightness of the […]\". The hedge \"tend\" is kept.",
+   "rests_on": [
+    "wp:Female_selection/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, on average: 81 cm",
+   "key_sha256": "bb87c8b58d570ea891b68682c43f278a5729f57f4c026df8bc0ae0096d14447d",
+   "note": "The sentence says \"on average 81 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, on average: 1.5 kg",
+   "key_sha256": "188e83467241e567f9558006cc68155ac2908fad2d2bfea7a29aaa0d05103e45",
+   "note": "The sentence says \"on average ... weighs 1.5 kg\". The \"on average\" covers both figures.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s wings, spread: up to 1.5 m",
+   "key_sha256": "8880daa4ae8349b34c0bb93e982b1afc5687ca7163011fa98e611b3d9523de49",
+   "note": "The grounds say females have 'a wingspan up […]'. The line keeps the 'up to', the figure, the unit and the female subject.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "flen",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length: up to 90 cm",
+   "key_sha256": "ab399350ac10012c0c7a6513c4ec4aa54114c5d8d3a4924cbdd163430bbb5630",
+   "note": "The grounds say females 'can measure up […]'. The line matches the figure and the hedge, and says it of the female.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wings are brown, long and pointed. Head and neck are light brown, streaked with white; the belly and the rest of the underside are pure white. The eyes are yellow, and the male’s irises hold more yellow than the female’s.",
+   "key_sha256": "9ab48d17ecf9e103eb578406f90a3d788a0a1b6bb657289994d7a5746acee0e4",
+   "note": "The line follows 'long, pointed, and brown', 'light brown with […]' and 'the male having […]' without adding anything.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives grown birds of both sexes a dull olivaceous blue bill, a slaty-blue sac and face, a yellow iris and bright blue feet. It calls the plumage white, plain below, with head and neck streaked with brown or dark grey, and back and scapulars dusky with only whitish tips.",
+   "key_sha256": "4d3d4aa1cc5ae742b4e357493bcc2e74e09d3c84072f3136d1ce663eb4c3ffbd",
+   "note": "The book (Coues, Key to North American Birds, 1903) gives 'Adult ♂ ♀' the bill, sac, face, iris and feet colours and the plumage as the line states them, including 'only whitish tips'. The kind of source and the year are right.",
+   "rests_on": [
+    "look",
+    "plumage"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a specialist at eating fish. Its prey is small fish that swim in schools, such as flying fish, mackerel, anchovies and sardines; squid and offal are taken as well.",
+   "key_sha256": "ac1de584fb6ab8f56407948381579972e02302f7b361ea21c52e4d44451dc6e5",
+   "note": "The line rewords 'specialized fish eater […]' and 'also takes squid […]'. The 'such as' is kept.",
+   "rests_on": [
+    "wp:Hunting_and_feeding/p1/s1",
+    "wp:Hunting_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To hunt, it dives into the ocean after its prey, sometimes from very high up, and it can chase prey by swimming under water, too. It usually eats its prey while it is still below the surface.",
+   "key_sha256": "92b72e22426f7f509f80f737bd45d158d7584f2246ab500ea1fdcf8fa3a2013c",
+   "note": "The line keeps 'sometimes from a […]' and 'usually eaten while […]' with their hedges.",
+   "rests_on": [
+    "wp:Hunting_and_feeding/p1/s3",
+    "wp:Hunting_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "dive",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Plunges can start from: 10–30.5 m",
+   "key_sha256": "f86e59120069649810bd4e9e8a68c0d4c8c27daf0e9bab653e25ced8b609343b",
+   "note": "The grounds say 'Plunge diving can […]'. The line has the same span and unit, and its name fits a starting height.",
+   "rests_on": [
+    "wp:Hunting_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "dive-top",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "… and even from: up to 100 m",
+   "key_sha256": "704307b5784e61462b145828033cd04b62cb81f1003a134013eb749ea998a5ee",
+   "note": "The grounds say 'and even up […])'. The line keeps 'even' and 'up to'.",
+   "rests_on": [
+    "wp:Hunting_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep it can go: 25 m",
+   "key_sha256": "2d1fab7f7d8ec5db0423382a7a4b49b8c429f9017f5e2198c1aabb8f64b0381c",
+   "note": "The grounds say birds 'can go down […]'. The name 'How deep it can go' matches.",
+   "rests_on": [
+    "wp:Hunting_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hits the water at: about 97 km/h",
+   "key_sha256": "e46c54587d02458b6a765e87a4c2d8e07dc1ccf89f6ea8a48ff67743bf90ade2",
+   "note": "The grounds say birds 'hit the […]'. The line's 'about' keeps the hedge of 'around'.",
+   "rests_on": [
+    "wp:Hunting_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 1–3 eggs",
+   "key_sha256": "229dce22538562a27301ae7b96ec7a809dd3e5eb1a808f7cda28a1dd8ea9aab4",
+   "note": "The source says \"usually lays one […]\"; the figure keeps \"usually\" and the 1–3 span.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 41–45 days",
+   "key_sha256": "ad32d77ed9b79251cfc903949cfd00cf5f049ddc09ebb6931e91391d9ef66911",
+   "note": "The source says \"The incubation period […]\"; the number, span and unit all match.",
+   "rests_on": [
+    "wp:Rearing_young/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a small dip in the ground, on bare black lava. One bird may use two or three such sites and defend them, and comes to prefer one of them a few weeks ahead of laying.",
+   "key_sha256": "21f8abe8530124f0dfc387d8d40c6498bd0ad03bf53d5f89409f668f50fcbcfc",
+   "note": "The source says \"may use and […]\" and \"develop a preference […]\". The line keeps the \"may\" and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the egg laid on bare rock, in April and May. It calls the egg long ovate, “2.40 × 1.60”, its colour “as usual” but generally stained with guano.",
+   "key_sha256": "5d487be90cd0a5b75290823fb26e1132f955b77a2cbaff5f6feedabf3b1104b4",
+   "note": "Coues 1903 gives \"2.40 × 1.60, long ovate, color as usual, but generally stained with guano; laid on bare rock, April, May\". The line quotes this rightly and names the right kind of source and year; leaving out \"Egg single\" is no fault.",
+   "rests_on": [
+    "egg"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has no brood patch: the eggs are kept warm with the feet instead. Male and female sit by turns, and the one that is not sitting keeps watch.",
+   "key_sha256": "10c534e1b0e9ff412b7bc4a064af71ad10fb3ae26b11815f3f49e4ed3ae52489",
+   "note": "The source says \"does not have […]\" and \"Both male and […]\".",
+   "rests_on": [
+    "wp:Rearing_young/p1/s4",
+    "wp:Rearing_young/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first egg is sat on as soon as it is laid, so the chicks hatch at different times. The first chick is out four days before the next, which gives it four days’ head start in growing.",
+   "key_sha256": "8b301ce6cfc70ea99fe21db714534843971a87b509acdceeb1f9707aaec5db94",
+   "note": "The source says the first egg \"is immediately incubated […]\" and \"The first chick […]\".",
+   "rests_on": [
+    "wp:Brood_hierarchy_due_to_asynchronous_hatching/p1/s3",
+    "wp:Brood_hierarchy_due_to_asynchronous_hatching/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "chick1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick has a black beak, black feet and a coat of soft white down. A 1903 book calls the downy young pure white.",
+   "key_sha256": "7c439058c9af485afc755839f907e6cf8c539ccd623ba3f236a682193287d2f9",
+   "note": "The source says \"black beaks and […]\", and Coues 1903 says \"Downy young pure white\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "downy"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually hunts in a group, at times alone or in a pair. Groups of about 12 head for water where small fish gather in large schools.",
+   "key_sha256": "9617f167a1ef6a8b82a91834a1c7a1b874df571be2d818f2cc4eb26021ddce9e",
+   "note": "The source says \"sometimes hunts alone […]\" and \"parties of about […]\". The hedges \"usually\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:lead/p2/s5",
+    "wp:Hunting_and_feeding/p1/s4",
+    "wp:Hunting_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shoal is spotted by the bird in front, which signals the rest; then the whole group dives at once, each body pointed down like an arrow.",
+   "key_sha256": "8524486533a98774fb10f957d624d249560401170d95d2568825ce4f9e1ddaf9",
+   "note": "The source says \"When the lead […]\".",
+   "rests_on": [
+    "wp:Hunting_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If food is short, the first-hatched chick will kill its younger sibling. In lean times it may peck hard at it, or simply drag it out of the nest by the neck.",
+   "key_sha256": "6e2163b96f77f18d9899f4db809c260cf33deec02b6f2cfead5a623541bbf27a",
+   "note": "The source says \"will kill the […]\" and \"During lean times […] ... by pecking ... vigorously, or it […]\". The \"may\" is kept.",
+   "rests_on": [
+    "wp:Facultative_siblicide/p1/s2",
+    "wp:Facultative_siblicide/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The parents do not step in, even when one chick kills the other. But the nests they make have steep sides, which serve to hinder the older chick from throwing the younger one out early.",
+   "key_sha256": "9bb85d105047eb83c08fa947fac2c567cd03490917cdc67ea3bcfd62802efc5d",
+   "note": "Matches \"They do not intervene… even at the […]\" and \"steep-sided nests […]\".",
+   "rests_on": [
+    "wp:Parental_role_in_siblicide/p1/s2",
+    "wp:Parental_role_in_siblicide/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are grunts or shouts, raucous or of many syllables, and thin whistling noises. Male and female alike can pick out the call of their mate.",
+   "key_sha256": "d8bd22d9d08164784c5e7e945d91b6eb7235e65fbe4a1fa1cce437d428d4ea64",
+   "note": "Matches \"raucous or polysyllabic […]\" and \"Both males and […]\".",
+   "rests_on": [
+    "wp:Communication/p1/s1",
+    "wp:Communication/p2/s1",
+    "wp:Communication/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Galápagos Islands are filled as a place where pairs nest. Peru and the main part of Ecuador are filled whole, though their sentence names only waters: those of northern Peru and those of southern Ecuador. Nothing is drawn for what the 1903 book names; “About this map” lists it.",
+   "key_sha256": "f509014d8d8a8bf64e95119466aa32ef8854871e5c6d30db49e01ea691a1e218",
+   "note": "The line describes the map as the legend gives it: Galapagos under Breeds, and Peru and Ecuador (main part) under Lives. It rightly says the sentence names only \"the waters of […]\" and that the book's places are \"Named in the book, not drawn\".",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Description/p2/s2",
+    "range",
+    "breeds"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range begins at the Gulf of California. From there the bird can be found southward down the west coasts of Central America and South America, as far as Peru.",
+   "key_sha256": "588434ca928121d5b9e1c353ae85e84044f928fef018dce4db66d22732186e97",
+   "note": "Matches \"from the Gulf […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives it the Gulf of California, and south to the Galapagos and “Chili”. It says the bird breeds in profusion on San Pedro Martir Island, in the Gulf near latitude 28°, and on the Tres Marias Islands.",
+   "key_sha256": "850c49036b9e103a7c02dd2883ca38c7a23365d9babac1d91778c4125eabb22d",
+   "note": "Matches Coues 1903, p. 955: \"Gulf of California and S. to the Galapagos and Chili\" and \"breeds in profusion on San Pedro Martir Island in the Gulf near lat. 28°, and on Tres Marias Islands\".",
+   "rests_on": [
+    "range",
+    "breeds"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is strictly a bird of the sea. Land it needs only for breeding and for raising its young, on rocky shores in the east of the Pacific.",
+   "key_sha256": "9f0edbdd26243f696955094eec47c33ade5b8bab6cc4c9dbd2cd0026e9588581",
+   "note": "Matches \"strictly a marine bird\" and \"Its only need […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the pairs that breed, about half have their nests on the Galápagos Islands.",
+   "key_sha256": "939243e7952a59520f728c1f7969d2a9e3816fa2596a9810caff5d40d864834e",
+   "note": "Keeps the hedge of \"About half of […]\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Galápagos Islands, worry that the boobies were growing fewer led to a research project into the cause. The project was finished in April 2014 and confirmed the decline. The population appears to have trouble breeding, and so is slowly going down.",
+   "key_sha256": "2dddcb19555c69f61b3e4e7ad5e22b0e2078282f06e8c6ead21897e49df2163b",
+   "note": "Matches \"prompted a research […]\" and \"appears to be […]\".",
+   "rests_on": [
+    "wp:Population_decline/p1/s1",
+    "wp:Population_decline/p1/s2",
+    "wp:Population_decline/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Problems with food may be why the birds were seen not even to try to breed: sardines, an important part of what the boobies eat, have declined. No sign was found of other possible causes, such as effects of people, introduced predators or disease.",
+   "key_sha256": "1af0122a7ef38b55a6581d017eaecf3aaa3f7e68babcdfba293db47e8655a172",
+   "note": "Keeps \"may be the […]\". The sardine decline is \"related to\" this, and \"No evidence was […]\".",
+   "rests_on": [
+    "wp:Population_decline/p2/s1",
+    "wp:Population_decline/p2/s2",
+    "wp:Population_decline/p2/s6"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nostrils are closed for good, because it catches fish by diving head first into the water. It must breathe through the mouth, at its corners.",
+   "key_sha256": "24243c2a7d61dd90b24ecc156967b371feebedfb746bfef5bf116e6dd33d98c3",
+   "note": "Matches \"Since… diving headlong into […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its skull holds special air sacs. They shield the brain against enormous pressure.",
+   "key_sha256": "391ea98d03bdfc541637d388cd9bb7c2099eed23d5c204fd60a07fa00ae30aa1",
+   "note": "The ground says 'skulls contain special […]'. The line restates this plainly.",
+   "rests_on": [
+    "wp:Hunting_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one experiment make-up was used to dull the feet of males whose mates already had one egg in the nest. The second eggs, laid a few days later, were smaller.",
+   "key_sha256": "3582deff4bbd4e56ab4942fe6772ee05d9955b8af175f4a80806568948053167",
+   "note": "The grounds say 'males whose partners […]' and 'laid smaller second […]'. The line matches both.",
+   "rests_on": [
+    "wp:Female_selection/p1/s4",
+    "wp:Female_selection/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nesting female keeps turning to face the sun all day long, and so droppings come to lie all round the nest.",
+   "key_sha256": "9c17a6f71b9d25bdec869962065fa6742e406c3ef15c1e380488d722a67ded05",
+   "note": "The ground says 'the female turns […]'. 'All day long' and 'all round the nest' carry this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Booby” goes back to bobo, a Spanish word for “stupid”, “foolish” or “clown”: on land these birds are clumsy, as other seabirds are. People also think them foolish because they seem to have no fear of humans.",
+   "key_sha256": "5b6837055fb3684491f2bb42d049f8868c16670f7346598ecfcd66edfbc9b508",
+   "note": "The grounds give 'bobo (\"stupid\", \"foolish […]' and 'regarded as foolish […]'. The line keeps the hedge in 'seem to have no fear'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alphonse Milne-Edwards, a French naturalist, described the bird in 1882 as Sula nebouxii, the name it still has. The second word was chosen to honour Adolphe-Simon Neboux, a surgeon, naturalist and explorer who lived from 1806 to 1844.",
+   "key_sha256": "d40b2121493bcf902f53998dde13ecad26937d3b609042687b9833de8667eb1f",
+   "note": "The grounds give Milne-Edwards, French naturalist, 1882, 'current binomial name […]', and the epithet honouring Adolphe-Simon Neboux […]) as surgeon, naturalist and explorer. All of these match the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account with three English names: Blue-footed Booby, Neboux’s Booby and Goss’ Booby.",
+   "key_sha256": "00cd48885f14b21cc977f1697b87e5b902f8ee0d29f086053bd50b6317dbe8c1",
+   "note": "The ground is Coues, Key to North American Birds, 1903, p. 955. It heads the account 'Blue-footed Booby. Neboux’s Booby. Goss’ Booby.', so the kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Peruvian booby is its nearest relative. It looks similar, but its feet are grey, its head and neck whiter, and its wing coverts spotted with white.",
+   "key_sha256": "b89d3f7e0c3e7229753b3924ef29494641184abf93e253e025aabf7762c86db5",
+   "note": "The grounds say 'closest relative is […]' and 'similar in appearance […]'. The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Gulf of California”, and the map does not draw it: a gulf of the sea, not a land; no area of the map’s set has that name.",
+   "key_sha256": "6f4fcc69e9f3cf145291b044eacc7eb339ffbc523633c044420b73bdcd573a2e",
+   "note": "The book's words 'Gulf of California' name a gulf of the sea, not a land, so the map does not fill it.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. to the Galapagos and Chili”, and the map does not draw it: a limit (“S. to”): the book gives the two as the southern ends of the range, not as places of their own.",
+   "key_sha256": "39dbd0caa5fcc99b4535fbb9e4b8f7590c2907b5ea2e0e2cf6332f84f617da0d",
+   "note": "In 'and S. to the Galapagos and Chili' the two names are a direction and limit of the range. They are not said to be places where the bird is found in its own right.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “San Pedro Martir Island in the Gulf near lat. 28°, and on Tres Marias Islands”, and the map does not draw it: one island in the Gulf and one group of islands; no area of the map’s set has either name.",
+   "key_sha256": "5f1a30fb87ad5e693fe3acfa75cf70d8e715b0b762ff8fd208a0cc2b90fa16be",
+   "note": "'San Pedro Martir Island' is a single island and 'Tres Marias Islands' is a group of islands, and the note's claim that neither is an area of the map's set is plausible. That set is not among the grounds here, so it could not be checked directly.",
+   "rests_on": [
+    "breeds"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for two sentences of Wikipedia’s: the Galápagos Islands, where about half the pairs nest, and Peru and the main part of Ecuador, each filled whole. The first line below also names the Gulf of California and the west coasts of Central America and of South America: a gulf is no land of the map, and the two wide regions are not filled whole for a coast. Nothing is filled for the 1903 book’s words.",
+   "key_sha256": "1f2e975e75f33a650170db7ef049f7130930adf9705f40796614f0c469f0b2af",
+   "note": "The note matches the map as given: 'Lives: Peru, Ecuador (main part). Breeds: Galapagos Islands' and 'Named in the book, not drawn'. It rightly says the Gulf of California and the two coasts are not filled.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:lead/p2/s2",
+    "range",
+    "breeds",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Galapagos Islands” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Galápagos Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9e07a41495386c54f6a6b2c3dbec4e46ead0fd65fd88271ec7ccd9627aa41ef0",
+   "note": "'About half of […]' says the bird breeds in that area, with no hedge on the place itself.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c70122d7c3d7ea8da4c2fa08da96d4a8879b0a8495082f2a9512a2e661521d7a",
+   "note": "The sentence speaks of 'the waters of […]', the sea, and of where the ranges of two species overlap. It does not plainly say the bird lives in the land Peru, so it is unclear that it carries a 'Lives' fill.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Ecuador (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bcfff07c22fe8e0eb3e3e489163e87b4d1fcd0de4ba56c28f3f7e2c4c07e8c3b",
+   "note": "The sentence names only 'the waters of … southern Ecuador', where two ranges overlap. That is sea, said in passing about the overlap, so it may not carry a 'Lives' fill of the land.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue feet",
+   "key_sha256": "3dabbbe68604b8d91440d6115c1ac3bb4634f23b3b2f1a70b27fb757e3e0644b",
+   "note": "The part is about the feet: 'easily recognizable by […]', the courtship display of the feet, and the colour of the feet.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "like",
+    "wp:lead/p1/s4",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6",
+    "wp:Foot_pigmentation/p1/s1",
+    "wp:Foot_pigmentation/p1/s2",
+    "wp:Foot_pigmentation/p1/s3",
+    "wp:Foot_pigmentation/p1/s4",
+    "wp:Foot_pigmentation/p1/s7",
+    "wp:Foot_pigmentation/p1/s8",
+    "wp:Female_selection/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average length",
+   "key_sha256": "ecc7a0bb2fb9e43f8a9e0c5eda9664c2e574bb9e011aa48a6bf156529d1adc91",
+   "note": "'on average 81 […]' carries 'Average length'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in a 1903 book",
+   "key_sha256": "8d0d374f91a2af373d4d0c0793a415f7c0c2ba833cd4767887dafc01254952f3",
+   "note": "Coues 1903 gives 'Length 34.00'. Read as inches, that is 86.4 cm, and the label names the right kind of source and year.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, in the 1903 book",
+   "key_sha256": "b6e87c85959bfd3bab4bcdf7370ee7e2578ec2915a32addad192241157638a19",
+   "note": "Coues 1903 gives 'extent 62.00–66.00'. Extent is the spread of the wings, and in inches that is 157.5–167.6 cm.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult male weighs",
+   "key_sha256": "ec346d702610638d18b05cdc3202ffc1a433d4c610a8afe04c0a54a1da3b0a9a",
+   "note": "Wikidata gives 'mass: 1.283 kilogram; sex or gender: male organism; … adult weight'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "b8394e6c661384c0ad9414464d94465a908abd0ada4b25f62354a83c328a15d1",
+   "note": "The figure 1.283 kg is Wikidata's statement on Q457267, as the line says.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult female weighs",
+   "key_sha256": "e0759fe24802f9b4ac86902eb728f35c7ff1cf378183207744cd9460d6eaac44",
+   "note": "Wikidata gives mass 1.801 kilogram, marked female organism, with the role 'adult weight', so 'An adult female weighs' fits the figure.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "8678fa182ae1dff5273077b56772311445c25931d54e36e4a5d154687bc2104b",
+   "note": "The 1.801 kg figure is Wikidata's statement on Q457267, so 'Wikidata's figure.' is right.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "35e29464657b586bba05347e7606c7d8b9bdd4ded613356a99f30dbf2b094044",
+   "note": "Everything under the title is a length, wingspan or weight figure, or a description of plumage, eyes, bill and feet, so 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "len",
+    "ext",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "look",
+    "plumage"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food and diving",
+   "key_sha256": "a67aab4841d03eb25e5bd4a942a2ef7b7f4449b1bac9d7f057a1ca3c29d904d0",
+   "note": "The part covers what it eats ('specialized fish eater', squid, offal) and how it dives (plunge heights, entry speed, depth), which matches 'Food and diving'.",
+   "rests_on": [
+    "wp:Hunting_and_feeding/p1/s1",
+    "wp:Hunting_and_feeding/p1/s2",
+    "wp:Hunting_and_feeding/p1/s3",
+    "wp:Hunting_and_feeding/p2/s4",
+    "wp:Hunting_and_feeding/p2/s1",
+    "wp:Hunting_and_feeding/p2/s1",
+    "wp:Hunting_and_feeding/p2/s2",
+    "wp:Hunting_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "f032b17ee1fdbf321cd10be391a5f9da85e0edb35165f417b78361aa2e5a36f9",
+   "note": "The words that follow, 'Egg single', are cited to Elliott Coues, Key to North American Birds, vol. 2, 1903, so 'A 1903 book' is the right kind of source and year.",
+   "rests_on": [
+    "eggone"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which is what stands under the line.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "78ede7ac9e117498552ae6ea191ffd80bf9816244e71e3f81aa2c3a76ed18b41",
+   "note": "The part covers hunting in groups, the siblicide of chicks, parental behaviour and calls ('grunts or shouts', 'whistling noises'), so 'Behaviour and voice' fits.",
+   "rests_on": [
+    "wp:lead/p2/s5",
+    "wp:Hunting_and_feeding/p1/s4",
+    "wp:Hunting_and_feeding/p1/s5",
+    "wp:Hunting_and_feeding/p1/s6",
+    "wp:Facultative_siblicide/p1/s2",
+    "wp:Facultative_siblicide/p1/s4",
+    "wp:Parental_role_in_siblicide/p1/s2",
+    "wp:Parental_role_in_siblicide/p2/s3",
+    "wp:Communication/p1/s1",
+    "wp:Communication/p2/s1",
+    "wp:Communication/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "5e5c8ce10b72efbf8d82723fbac21c6c9becbf568654bd8990fe86b54d9523a0",
+   "note": "Everything under the title concerns range, habitat and nesting places (Gulf of California to Peru, Galápagos, 'strictly a marine bird'), so 'Where it lives' claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:lead/p2/s3",
+    "range",
+    "range",
+    "breeds",
+    "wp:lead/p2/s3",
+    "wp:Description/p2/s2",
+    "range",
+    "breeds",
+    "wp:lead/p2/s2",
+    "range",
+    "breeds",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "two",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Nests with two eggs: 80%",
+   "key_sha256": "78fa82acf948ed30c7fa75c22ff62654e54ea94cd4dc490e3b9f1b83317a29e3",
+   "note": "The source says \"80% of nests […]\". The line gives the same figure for the same thing.",
+   "rests_on": [
+    "wp:Brood_hierarchy_due_to_asynchronous_hatching/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Galápagos Islands are filled whole, as a place where pairs nest. The 1903 book’s words fill nothing; “About this map” lists what it names.",
+   "key_sha256": "34135b74614979050f59a9c1e4dbb8ed02a080e8689ddd635de3853aed1f627e",
+   "note": "Wikipedia says \"About half of […]\", which carries Breeds for that land. The map description puts the book's places under \"Named in the book, not drawn\", so the book's words fill nothing.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "range",
+    "breeds"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map shows the Galápagos Islands alone, filled for a sentence of Wikipedia’s: about half the pairs nest there. The first line below names more, and none of it is drawn: the Gulf of California, which is no land of the map; the west coasts of Central America and of South America, two wide regions that are not filled whole for a coast; and Peru, an end of the range that would stand apart on the map. Nothing is filled for the 1903 book’s words.",
+   "key_sha256": "205242d3e347c1873267a5c42da1d48a76ca776dadfe45466ac0fcd170d6fcb9",
+   "note": "The map shows only \"Breeds: Galapagos Islands\", filled for \"About half of […]\". The range sentence names the Gulf of California, the western coasts […], and Peru, and none of these are drawn. Nothing is filled from the 1903 book.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s2",
+    "range",
+    "breeds",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "7a76bf69793b5121bb05544d67c692144970e1b5fe23a4d76ba42e175b5c3081",
+   "note": "The title stands over the range, the breeding places and the habitat (\"strictly a marine bird\", \"rocky coasts of […]\"). All of these are about where the bird lives, and the title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "range",
+    "range",
+    "breeds",
+    "wp:lead/p2/s3",
+    "range",
+    "breeds",
+    "wp:lead/p2/s2",
+    "range",
+    "breeds",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "which",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "The Galápagos Islands are filled whole, as a place where pairs nest. The 1903 book’s words fill nothing.",
+   "key_sha256": "cd6404d4aed5c75dcc146fbfa20ede18171f327000dbf56d1152457bbd75d9f9",
+   "note": "\"About half of […]\" carries filling the Galápagos as a breeding place. The map as given shows only \"Breeds: Galapagos Islands\", so nothing is filled for Coues 1903.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "range",
+    "breeds"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The map shows the Galápagos Islands alone, filled for a sentence of Wikipedia’s: about half the pairs nest there. The first line below names more, and none of it is drawn: the Gulf of California, which is no land of the map; the west coasts of Central America and of South America, two wide regions that are not filled whole for a coast; and Peru, an end of the range that would stand apart on the map. Nothing is filled for the 1903 book’s words.",
+   "key_sha256": "8507275496b2727e332efaa87713306ff9c29d1b542e06569adc2c319bfcc7fb",
+   "note": "The map shows only the Galápagos, for \"About half of […]\" there. The places of the range sentence (Gulf of California, western coasts of […], Peru) are not drawn, nor is anything for the 1903 book. The grounds do not list the map's areas, so the reasons given for leaving these out could not be checked, but nothing in them goes against the grounds.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s2",
+    "range",
+    "breeds",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "9552b30973d3bf99d2031b3a1544912cbc3b915c9205cdd69a1642f4d357e350",
+   "note": "The title stands over the range sentence (\"from the Gulf […] ... to Peru\"), \"strictly a marine bird\", breeding \"along the rocky […]\" and the Galápagos nesting. \"Where it lives\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "range",
+    "breeds",
+    "wp:lead/p2/s2",
+    "range",
+    "breeds",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s3"
+   ]
+  }
+ ]
+}

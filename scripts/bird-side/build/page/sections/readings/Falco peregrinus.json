@@ -1,5 +1,5 @@
 {
- "about": "A second reader’s verdict on every line, note, title and name of this bird’s page in sections, held to the very words read and the words they rest on.",
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
  "readings": [
   {
    "bird": "Falco peregrinus",
@@ -25,6 +25,32 @@
    "note": "The sentence says the birds of the Canary Islands \"are considered endangered\". That speaks of one regional population, not the species as […], and it names no Red List (IUCN) and no year, so it states no other Red List status of the bird and no newer year.",
    "rests_on": [
     "wp:Barbary_falcon/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It was named endangered in Canada in 1978. Since December 2017 the national body that judges which wildlife is in danger there holds it to be no longer at risk.",
+   "key_sha256": "2015beba339199ae34a0ba23ddb1b7a6cbbb0d281f6d43a649e1575543ed7b73",
+   "note": "The grounds say peregrines were \"identified […]\" and that COSEWIC \"declared the species […]\", and the paraphrase of the committee is fair. But \"Since December 2017 … holds it\" says the status still stands today, and the grounds give only the 2017 declaration.",
+   "rests_on": [
+    "wp:Current_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It was named endangered in Canada in 1978. In December 2017 the national body that judges which wildlife is in danger there declared it no longer at risk.",
+   "key_sha256": "af54ef7e51c397db6ce00047ae66e0bc073ec279d57b81c2a9aed64a3f8aef7c",
+   "note": "The grounds say \"identified as endangered […]\" and that \"the Committee on […]\". The line's \"national body that judges which wildlife is in danger\" is a fair plain rendering of that committee.",
+   "rests_on": [
+    "wp:Current_status/p1/s5"
    ]
   }
  ]

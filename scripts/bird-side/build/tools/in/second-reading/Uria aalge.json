@@ -1,0 +1,104 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "NEWTON and the common names are set in small capitals with larger initials; the three joining words or are small letters in the print, as in the words. Ice-/lander and MAR-/ROCK are divided at line ends. The stress mark after troi is a short slanted stroke in the print; the words give it as a straight apostrophe. Double curly quotation marks round the Newton quotation, as in the words.",
+   "words": "U. troi'le. (Nom. propr. of uncertain reference. “Possibly a compliment to Troil, the Icelander.” Newton. Figs. 742, 743, 746.) Common or Foolish Guillemot, Guillem or Gwilym. Common Murre. Tinker or Tinkershire. Kiddaw or Skiddaw. Marrock. Willock. Scuttock. Scout. Strany. Lavy. Frowl."
+  },
+  "shared-1": {
+   "same": true,
+   "words": "(Several of these"
+  },
+  "shared-2": {
+   "same": true,
+   "words": "local British names shared with other Murres, and with the Razor-billed Auk.)"
+  },
+  "look-1": {
+   "same": true,
+   "note": "maroon brown is two words without a hyphen in the print, as in the words; slaty-brown and grayish-brown have hyphens.",
+   "words": "Adult ♂ ♀, in summer: Head and neck all around rich dark maroon brown, changing on upper parts into dark slaty-brown, nearly uniform, but most feathers of back and rump with slightly lighter, more grayish-brown, edges."
+  },
+  "under-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in summer:"
+  },
+  "under-2": {
+   "same": true,
+   "words": "Under parts from throat pure white; sides and flanks marked with dusky or slaty; lining of wings varied with white and dusky."
+  },
+  "soft-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in summer:"
+  },
+  "soft-2": {
+   "same": true,
+   "words": "Bill black; mouth yellow; eyes brown; feet blackish."
+  },
+  "bridled-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in summer:"
+  },
+  "bridled-2": {
+   "same": true,
+   "note": "consist-/ing is divided at the line end. Double curly quotation marks round eye-glass with the comma inside, as in the words.",
+   "words": "In some cases, not in most, a white “eye-glass,” consisting of a rim around eye and handle back of eye in the furrow of the plumage (such birds, which are of either sex, being the so-called Ringed or Bridled Guillemot, U. ringvia)."
+  },
+  "winter-1": {
+   "same": true,
+   "words": "In winter: White of under parts reaching bill, on sides of head to level of commissure, farther around on sides of neck, leaving only a narrow isthmus of dark color; the two colors shading without distinct line of demarcation; usually a spur of dark color in the furrow behind eye."
+  },
+  "fledge-1": {
+   "same": true,
+   "words": "Fledglings dusky brownish, with white breast and belly, and whitish about head and neck."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 17.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 30.00"
+  },
+  "avg-1": {
+   "same": true,
+   "note": "aver-/ages is divided at the line end. The print has an opening bracket before The; it stands before the first word given and was not compared.",
+   "words": "The figures are averages of adults; total range of variation 15.00–18.00 in length,"
+  },
+  "range-1": {
+   "same": true,
+   "words": "European and American coasts and islands of the North Atlantic, to or beyond lat. 80° N.; on the American side breeding from Gulf of St. Lawrence northward; in winter S. to New England."
+  },
+  "colony-1": {
+   "same": true,
+   "words": "Myriads of Murres congregate to breed on rocky islands, incubating their single eggs as closely together as they can find standing-room on the shelves of the cliffs; their ranks serried on ledge after ledge, and clouds of birds whirling through the air."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "The eggs, so numerous as to have commercial value, are notorious for their variability in coloration."
+  },
+  "eggsize-1": {
+   "same": true,
+   "words": "The size is great for that of the bird, averaging 3.25 × 2.00, running unusually from 3.00 to 3.50, with half as much variation in breadth."
+  },
+  "ground-1": {
+   "same": true,
+   "words": "The ground color ranges from creamy to pure white, then through earthy, grayish, bluish, or greenish-white to sea-green and every darker shade of green."
+  },
+  "green-1": {
+   "same": true,
+   "note": "in-/extricably is divided at the line end.",
+   "words": "The green eggs are endlessly varied, in pattern of the markings, but are normally more streaked in sharp angular zigzag lines, inextricably confused, reminding one of Chinese literature."
+  },
+  "cap742-1": {
+   "same": true,
+   "note": "FIG. is set in small capitals after a large F. The print has Elliott with two t, as in the words.",
+   "words": "Fig. 742. — Common Guillemot, or Murre, nearly nat. size. (From Elliott.)"
+  },
+  "cap743-1": {
+   "same": true,
+   "note": "FIG. is set in small capitals after a large F.",
+   "words": "Fig. 743. — Common Guillemot, nat. size."
+  }
+ }
+}

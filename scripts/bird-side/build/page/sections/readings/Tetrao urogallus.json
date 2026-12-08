@@ -1,0 +1,1214 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This forest grouse is famous for its courtship display. The cock fans out his raised tail, stretches his neck straight up, points his beak at the sky, droops his held-out wings and starts to sing, to impress the females.",
+   "key_sha256": "71d3fa29a859065b22bbc63195e8265f69d3c8833e104af17a33570037365e7f",
+   "note": "Matches 'renowned for its […]' and 'raised and fanned […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Courting_and_reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The typical song of the display starts with double clicks, like a dropped ping-pong ball. Bit by bit they speed up into a pop, like a cork leaving a champagne bottle; scraping sounds follow.",
+   "key_sha256": "a59e789717f42ee52c832477a0970aaf8dae9b9872377167bfbf182819c9826c",
+   "note": "Follows 'a series of […]'.",
+   "rests_on": [
+    "wp:Courting_and_reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the male’s love-song as “peller, peller, peller”, and says the performance is known as his “play” or “spel”.",
+   "key_sha256": "0ac4072341cc3d1420d74d6b32121388b36ca6972dddc699d820a9ced0fbe957",
+   "note": "The grounds give Saunders, An Illustrated Manual of British Birds, 1899, with 'love-song of peller, peller, peller' and 'a proceeding known as his “play” or “spel”'. The book is the right kind of source and the year is right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The courting begins in a look-out tree, on a thick branch, at the very start of dawn. Late in the season the hens come to the courting ground, also called a “lek”, Swedish for “play”; there the cocks carry on, down on the ground.",
+   "key_sha256": "1423a0ec980ba7b920d5ba57bc6eca8732bf327e60f7f214f78b3bfc4649531c",
+   "note": "Follows 'At the very […]\"' and 'The cocks continue […]'.",
+   "rests_on": [
+    "wp:Courting_and_reproduction/p2/s1",
+    "wp:Courting_and_reproduction/p3/s1",
+    "wp:Courting_and_reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No grouse alive today is larger, and it is a heavy bird. A male is almost double the size of a female.",
+   "key_sha256": "37dd3fd4367b05cd8e731a43dd00d8bc10c161ea0e99095c8eef373554ff28ca",
+   "note": "'largest of all […]' carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cock’s length: usually 74–85 cm",
+   "key_sha256": "c31b862f53df6d5cf4ff488407e6264c3855145c15376eb2e92ee95fa7fd4696",
+   "note": "'Cocks (males) typically […] ... in length'. 'Usually' keeps the hedge 'typically'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hen’s length: about 54–64 cm",
+   "key_sha256": "75c6090d2c72238b34b6d3f5112ac62cb88e3deab3e3970bec64ef8f54088f1e",
+   "note": "'hen's body from […] ... long'. 'About' keeps the hedge 'approximately'.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "span-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cock’s wings spread, typically: 90–125 cm",
+   "key_sha256": "5cea379e3dcf698edc7613c4bde855c657563795d9045834de10ee35c6e77f44",
+   "note": "'Cocks ... typically range ... with wingspan of […]'. The figure is the cock's wingspan.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "span-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hen’s wings, spread: 70 cm",
+   "key_sha256": "d2dce8f5def34368c22cf1d0eb9ddf00962db3462486627b8a50e714d6ffafd0",
+   "note": "'the wingspan is […]' is said of the hen.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cock’s weight, on average: 4.1 kg",
+   "key_sha256": "13a19b3f961f2e11787c46eff59bcc51ba777aef5dbf609bd927cd7825c9cf2a",
+   "note": "'an average weight […]' is said of cocks.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hen’s weight, on average: 1.8 kg",
+   "key_sha256": "105b5765b1fb0e1e118e42bc09efa89297fe9ca626e9841cecd942927aaacba9",
+   "note": "The ground says the hen \"weighs 1.5–2.5 kg … with an average […]\". The line gives the average and keeps the right sex.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "w-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The biggest wild cocks reach: 6.7 kg",
+   "key_sha256": "b1653f8fa5339bd492d1f4d029d431a07e16fe4f5aa50c52f988886c4920f3f0",
+   "note": "The ground says \"The largest wild […] … weight of 6.7 kg\". \"Reach\" matches \"can attain\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female are easy to tell apart by size and colour. An 1899 book gives the grown male a strong hooked bill, upper feathers chiefly dark slate-grey, a dark glossy-green chest and almost black underparts.",
+   "key_sha256": "9d0184f947fcf2c07d2df03e1df4900fdb2fd6f2ae4ad6bf2a590a279874d15b",
+   "note": "The first sentence matches \"can easily be […]\". The 1899 book (Saunders, 1899) gives \"strong hooked bill; upper plumage chiefly dark slate-grey; chest dark glossy-green; lower parts almost black\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is adapted to old conifer forests with a light canopy, a rich structure inside and a thick ground growth of Vaccinium plants. As a habitat specialist it hardly uses forests of other types.",
+   "key_sha256": "57bfab30c4488d4cbd9fd2e61664a5f9aa0c0eccd9a35e6e227894f7ba34e790",
+   "note": "The ground says \"old coniferous forests […]\". It also says \"As habitat specialists […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forest that is dense and young it avoids: it finds no food and no cover there, and so large a bird has great trouble flying in it.",
+   "key_sha256": "7bff50ad9948538c846978f39d9bdd2f642a7b53a42813ee669c50f9e5ae8b1f",
+   "note": "The ground says \"Dense and young […]\". The line keeps all three reasons.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of food: berries, buds, leaves, grasses and insects among them, and in winter mostly conifer needles. Vaccinium plants, bilberry above all, are its main food.",
+   "key_sha256": "966eb5a54ea1aa9c827f8cba313bb58c326b5d3cde75a3da8a4fb294f4294aa4",
+   "note": "The ground lists \"buds, leaves, berries […]\". It also says \"mainly feed on […]\", and the line keeps \"mostly\" and \"mainly\".",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When deep winter snow covers the plants on the ground, it stays in the trees nearly all day and night. There it eats needles of fir, pine and spruce, and buds of beech and rowan.",
+   "key_sha256": "ec060e7161bd83a52a27bd1ee13bf63fca8869782d863fea26df5391fb1b0bb0",
+   "note": "The ground says \"when a high […]\".",
+   "rests_on": [
+    "wp:Diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 26–28 days",
+   "key_sha256": "247503f4e1b99a1546997e064f400bcc17946f80522a31d36a69ada902a4ff23",
+   "note": "The ground says \"Brooding lasts about […]\". The hedge and span are kept, and leaving out \"according to weather […]\" is an allowed omission.",
+   "rests_on": [
+    "wp:Egg-laying/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "nst1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hen breeds on the ground and stays on the nest at night. The nest is usually hidden by a young tree’s low branches or by a tree’s broken crown.",
+   "key_sha256": "832309487bb3c15ef3d5bbe1ed9914be9280b9a34e89e5926e20843109853825",
+   "note": "The ground says \"ground breeders and […]\" and \"usually hidden under […]\". The line keeps \"usually\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p8/s1",
+    "wp:Egg-laying/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "nst1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the nest is a hollow scraped in the ground, under a tree or bush.",
+   "key_sha256": "2fc215fc04e7677659eedd6ed27b0b79345ede03224fcba891b8bcc701aebaa5",
+   "note": "Saunders, 1899, says \"The nest is a hollow scraped in the ground under a tree or bush\". The source kind and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "egg1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In size and shape the eggs are about like a chicken’s, but they have more brown speckles.",
+   "key_sha256": "289589538315cd4a6c5e12aaaffa1bd88000f6d4fadbf7f85cc098bbb1a3aceb",
+   "note": "Matches \"about the same […].\"",
+   "rests_on": [
+    "wp:Description/p7/s4"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "egg1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: pale reddish-yellow eggs with brown spots and blotches, sat on for about a month.",
+   "key_sha256": "3f2c9e0427259cdc308affff8d52ada95c1bbac25f3c9019b3b9da264e60258b",
+   "note": "Saunders 1899 gives \"pale reddish-yellow, with brown spots and blotches\" and \"Incubation lasts about a month\"; the line keeps the source's year and its \"about\".",
+   "rests_on": [
+    "nest1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is no elegant flier: its body is heavy and its wings are short and rounded. As it takes off it makes a sudden noise like thunder, which puts predators off.",
+   "key_sha256": "fd23820a147ef4748e2f56d22d922656ce6ecceb46d4643af47c6ac5e7e1f540",
+   "note": "Matches \"not elegant fliers […]\" and \"a sudden thundering […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active only in the hours of daylight. At night it sleeps in old trees that have horizontal branches, the same ones for several nights.",
+   "key_sha256": "cc46df65bd3e859d08fea9c68da18c18a2f8324e19eefdb1a6ae804705c920de",
+   "note": "\"Their activity is […]\" and \"used for several nights\" carry every part of the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p7/s1",
+    "wp:Behaviour_and_ecology/p7/s2",
+    "wp:Behaviour_and_ecology/p7/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the hens seldom come down to the ground; most of the tracks left in the snow are those of cocks.",
+   "key_sha256": "16b5fa4aaf54d99ddae4645a15461955ce119567da4d408d168df455ef8f0a3d",
+   "note": "Matches \"the hens rarely […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p8/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Russia, Poland and Germany are each filled whole, though the book speaks of their conifer woods and, in Germany, of the north and the centre. The book’s Scandinavia is no area of the map’s set; Norway and Sweden are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "eecb032a85bbedc33efed95c8b03e656707f2697345f4539680ca4c7ffcfaa00",
+   "note": "The book speaks of \"the conifers of Russia\" and of \"those of Poland, Northern and Central Germany\"; under the rule, naming only part of an area is no fault. The map's notes list \"the pine-forests of Scandinavia\" as named in the book but not drawn, and its legend fills Norway and Sweden for Wikipedia's words.",
+   "rests_on": [
+    "range2",
+    "habitat2",
+    "range1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The taiga, from Fennoscandia to Siberia, and the highlands and mountain ridges of temperate Europe offer it the best habitat. Russia, Romania, Finland, Sweden and Norway have large populations.",
+   "key_sha256": "5309ae3e0e4fbaeb3387956d33b63a2dcc7b4f346698e7f17196cede709457ab",
+   "note": "The source says these forests offer \"optimal habitats for […]\". The line drops the condition \"without human influence\" and states \"best habitat\" without it.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s2",
+    "wp:Distribution_and_habitat/p2/s9"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Switzerland it lives in the Jura, and in the Swiss Alps too. The Pyrenees hold the biggest population of France. The Alps of Austria and Italy have it too, but in the French Alps it is extinct.",
+   "key_sha256": "7dc863617568f41e75c7354ac8fdba1869de9f576b2cee31d19c41453f371829",
+   "note": "Matches \"found in the […]\", and \"extinct in the […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s7"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird died out in Scotland, and was brought back from Sweden’s population. An 1899 book dates the return to 1837, in Perthshire, and says the bird had since spread over the central districts.",
+   "key_sha256": "271dc618b48f0a7c49b3a640c24984d2959677a2f6a9613de81f943f7ef9532e",
+   "note": "Wikipedia says the Scottish population […]\". Saunders 1899 says \"In 1837 its re-introduction from Sweden was successfully accomplished in Perthshire\" and that it \"has now spread over the central districts\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Germany the “Red List” names it as a species that extinction threatens.",
+   "key_sha256": "624996f5cad76a04493c6ceae5f3828c0b1c98d788fe56631455b6cc4ee577b6",
+   "note": "Matches \"In Germany it […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its most serious threats are the spoiling of its habitat, above all where varied native forest becomes timber plantations, often of a single kind of tree, and deer fences around young plantations, which birds fly into.",
+   "key_sha256": "4b04c1d5b65cd0d3875afef3c68c26643b5d3863d53da96ac0f27400c0254283",
+   "note": "The line follows 'habitat degradation, particularly […]'. It keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since the 1960s Scotland’s population has shrunk greatly. It stood then as high as 10,000 pairs; by 2025 it was 532 in the wild.",
+   "key_sha256": "e34d14c0e54df5b86ee4d12994bbaedbd551c719247d637b792e054af4dae0b1",
+   "note": "Both parts are in the grounds: 'declined greatly since […]' and 'from a high […]'. Like the source, the line does not say whether 532 counts birds or pairs.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe alone has 1.5 to 2 million of these birds. Some evidence points to falling numbers, and in central Europe the populations are in decline and split up, or possibly gone.",
+   "key_sha256": "28da3cfcacd941cb3cec6921de8fa6f4b9f909be06fc38b7cffb2a331b9c3362",
+   "note": "The source says 'an estimated range ... and a population […]'. 'Estimated' may cover the population too, and the line states the figure flatly. The rest ('some evidence of […]') is carried.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Scandinavia and Scotland the males are well known as fighters in the mating season. Sometimes one will even challenge people who walk into his territory, and chase them off.",
+   "key_sha256": "8cb5a081319aff74fd2689084b73ea4e09e26bd858c2edb4cc5322d876e0b8db",
+   "note": "The source says the males are 'well-known […]'. The line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Courting_and_reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To digest its coarse winter food it searches for small stones and swallows them. In its very muscular stomach they work like a mill, grinding buds and needles small.",
+   "key_sha256": "89b52247f37028a0c99d541fc4c52849267ac299c3b2f5ea7277ccc39c56d804",
+   "note": "The grounds say the birds need 'small stones ... which they actively […]', and that in 'very muscular stomachs […]'.",
+   "rests_on": [
+    "wp:Diet/p4/s1",
+    "wp:Diet/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rows of small, long horn pegs along its toes work like snowshoes.",
+   "key_sha256": "fe85500264df5637d71e6e51e9357b3e2902eb5e75f4b658bc0beab2c2a29d11",
+   "note": "The source has 'toe rows of […]'. The line leaves out the German name, which is allowed.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the male’s legs are covered with hair-like brown feathers, short in summer but overhanging the toes in winter.",
+   "key_sha256": "9713e065b5900f1c322539bfdd7152c4dc9c4479db3f194bc17de6e8b3a9c47f",
+   "note": "The book's words for the adult male are 'legs covered with hair-like brown feathers, short in summer, but overhanging the toes in winter'. The source is Saunders, 1899, as the line says.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name capercaillie is a worn-down form of capall coille, Scottish Gaelic for “horse of the woodland”.",
+   "key_sha256": "7028b8feb5202b6f1499d9df4c13da6229875f1f89097108e1cb7774b6656473",
+   "note": "The source says 'a corruption of […]\"'. 'Worn-down form' is a plain rendering of 'corruption'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book believed it came from Celtic words for a goat and a wood, ‘goat of the wood’; some authorities, it adds, preferred an old man or a horse.",
+   "key_sha256": "a9f547ff4cb099913f085b7ae8b9c5507318703cc86c88c6a2bd4e31d5d648c8",
+   "note": "The book says 'I believe, derived from the Celtic gabur a goat ... and coille a wood: i.e., goat of the wood; but some authorities prefer cabhar an old man, or gobur a horse'. That is the 1899 book, as the line says.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are cock-of-the-woods, heather cock, wood grouse and Eurasian capercaillie. An 1899 book has Wood-Grouse too, and Cock-of-the-wood for the male.",
+   "key_sha256": "f967aa3424c066da161bdac5684cb3f544627a5eb25f275f4301145fd949d2d1",
+   "note": "Wikipedia gives 'Eurasian capercaillie, wood […]'. Saunders 1899 gives 'Wood-Grouse, and the male as the Cock-of-the-wood'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scots spells it capercailzie, with a z that is silent. In 1843 William Yarrell made today’s spelling the standard.",
+   "key_sha256": "07560508217543d5ee1308b2e342d3e4d55aecc1264d28d61b9540f69d1662af",
+   "note": "The grounds say the Scots spelling is \"capercailzie\" and that its z \"is silent\". They also say \"The current spelling […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild cock of the largest size can also be 100 cm long.",
+   "key_sha256": "716ddbd64e9f2ae298407c68ebbefdadb38ad9f16fc38247566bcc3cbe61c45d",
+   "note": "The grounds say \"The largest wild […]\". The \"also\" sets this beside the 6.7 kg shown on the page.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which young chicks mainly prey on. Both words are Wikipedia’s.",
+   "key_sha256": "4711a3a8d921781ee837374d5957881f665e12a6366f1c03c09f1e035deb5928",
+   "note": "The grounds say \"The young chicks ... mainly prey on insects\", and both \"berries\" and \"insects\" stand in Wikipedia sentences. The picture under \"insects\" is a scarab beetle, judged a stand-in.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “formerly an inhabitant of the pine-forests of the British Islands”, and the map does not draw it: the book speaks of the past here: it goes on to say that the bird became extinct in England and Wales, and that the same appears to have happened in Scotland and Ireland.",
+   "key_sha256": "6b7426afde5e0a9092d755aabd6478012de1dd31bd218a95d3c9ab79542d7e70",
+   "note": "The book says \"formerly an inhabitant\" and that the bird \"became extinct in England and Wales\". It says the same fate \"appears to have overtaken it\" in Scotland and Ireland, and the line keeps that hedge.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Perthshire, and from that county, Forfarshire, and some other centres of distribution, it has now spread over the central districts as far as Loch Lomond, East Stirlingshire and Fife”, and the map does not draw it: places named for the bird’s return in 1837 and its spread since, the last three after “as far as”, a limit; no area of the map’s set has one of these names.",
+   "key_sha256": "48130783c937da63da3962c52c027135b79dfda54a416739b8d7178523babef5",
+   "note": "The book says \"In 1837 its re-introduction ... in Perthshire\" and \"it has now spread ... as far as Loch Lomond, East Stirlingshire and Fife\", the last three after a limit. The map's set is not given here, but the map lists none of these names.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the pine-forests of Scandinavia up to lat. 70°”, and the map does not draw it: the book writes only “Scandinavia” here and names no country of it; “up to lat. 70°” is a limit.",
+   "key_sha256": "f414d5e39fc31fafd9fed6fa449d1d01753ebb4f45de4b7b1c346a32390c0a1e",
+   "note": "The book writes only \"the pine-forests of Scandinavia up to lat. 70°\" and names no single country. \"up to lat. 70°\" is a limit.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Denmark its remains are found in the kitchen-middens of the prehistoric races”, and the map does not draw it: the book tells only of the bird’s remains from prehistoric times there, not of living birds.",
+   "key_sha256": "71802e778a71c650e2eed706c27d52c0b99cded388d14f8799b0bc184a56995d",
+   "note": "The book says \"in Denmark its remains are found in the kitchen-middens of the prehistoric races\". That speaks only of remains, not of living birds.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the various branches of the Alps and Carpathians, the Balkans, the Pyrenees, and the Cantabrian range”, and the map does not draw it: ranges of mountains; no area of the map’s set has one of these names.",
+   "key_sha256": "64a4a67031180caac9d1fa32bdc6eb4c175fa857afd8e8bf1d08d2b02301350e",
+   "note": "\"the various branches of the Alps and Carpathians, the Balkans, the Pyrenees, and the Cantabrian range\" are mountain ranges, with \"the Balkans\" read as the range in this list. Even read as a region, the Balkans would cover several lands.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Russia, Poland and Germany are filled from a book of 1899, the lands marked “Wikipedia” from sentences of the article, each whole. The Alps of Austria and Italy, named below, are not drawn.",
+   "key_sha256": "203dff40c4cd6a2d4a7396df9e6f44423ac2be5eac7693b41d3d8d528c91eae7",
+   "note": "Russia, Poland and Germany are filled from the 1899 book's \"still abundant among the conifers of Russia\" and \"decreasing in those of Poland, Northern and Central Germany\", the latter filled whole under the rule. The map's Lives list has no Austria or Italy, which fits \"present in the […]\" being undrawn.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Subspecies/p3/s2",
+    "wp:Behaviour_and_ecology/p4/s2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “still abundant among the conifers of Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a19d23ff08e52fa32dafeb192a28754e437c8cc5134a35cd54f4b2216a162113",
+   "note": "The book says the bird is \"still abundant among the conifers of Russia\". It names the area and says the bird is found there, which fits \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Poland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “decreasing in those of Poland, Northern and Central Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0106ffa063168d7b265ca903f8f8799f37e1504b6d71f48a81e5eae36a7fd6fd",
+   "note": "The book says the bird \"is decreasing in those [conifers] of Poland\". That means it is still found there, which carries \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “decreasing in those of Poland, Northern and Central Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1d0ff7ab3ea462fb2da4684bbc762db7af4a2dd00058d45eea63a85df6f2fa85",
+   "note": "The book says the bird is \"decreasing in those of ... Northern and Central Germany\", so it is found there. The book means only part of Germany, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Norway”, “Sweden”, “Finland” and “Romania” are filled and listed under “Lives”, for these words of Wikipedia’s: “Norway, Sweden, Finland, Russia and Romania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7ec37894d70f2ec170559a3247636ab91d8d01980c67ccbf2ae42942b3f7b1df",
+   "note": "The sentence says \"In Norway, Sweden […]\". It has no hedge, so it carries \"Lives\" for each of the four lands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s9"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Switzerland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Switzerland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2fb1a937cbe0e59568533f8ac8b21a8123c96a4914affff89db93b76204f99b6",
+   "note": "The sentence says \"In Switzerland, they […]\", naming the land as a place of the bird with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France” is filled and listed under “Lives”, for these words of Wikipedia’s: “France”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3b57187cd3f34146de254e8d3205f5426fa251398654af91a8ad8f529b5a8a53",
+   "note": "The sentence says \"In France, the […]\" and that small populations are in the Jura […]. Both state that the bird lives in France.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Scotland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f6908aa03b84a4a024fbf18ec3ecf43b961510e6827966bdd0c0942e6453f51f",
+   "note": "The sentence says \"The western capercaillie […]\". The bird is found there; being introduced does not take away \"Lives\".",
+   "rests_on": [
+    "wp:Subspecies/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d055d945534954e5115a23ce08458a1ed31136a409980093964c0188f73a68fe",
+   "note": "The sentence names only \"least concern\" under […], with no year. \"Declining and fragmented […]\" describes regional populations and is not a Red List status.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "eb2c2baffbdfd8bd4ec0b337d65563ebfb1f92a621dc8b249fea2028853f0324",
+   "note": "The sentence speaks of the Red List threshold being not approached and states no status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4b60131b74342807047d8f39b833e69271f7d1f2b73cf3aa9ef522cfb159e397",
+   "note": "The sentence says \"evaluated as least concern\", which is the same status, and gives no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "174a695303cab8325caea7a9afd0bc07cfb79799167dcfe3536e0a865ad71ce4",
+   "note": "The sentence speaks only of extirpation in Ireland and states no Red List status or year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "612817890889bf6de06b02c7b6342638d67e898a5c3e61857d1771a7646e259e",
+   "note": "The sentence says the bird was \"declared as […]\". It does not tie this to the IUCN Red List, \"extremely vulnerable\" is not a Red List category, and it gives no year, so it states no other Red List status or newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cock’s display",
+   "key_sha256": "4b5d642981c77a121da1d187b4640b2c76d8cc930e1d73c58a15ddb7c1610f6a",
+   "note": "Everything under the title is about the courtship display: the cock's posture with \"raised and […]\", his song, the 1899 book's \"love-song\" and \"play\", and the courting at the lek. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Courting_and_reproduction/p2/s2",
+    "wp:Courting_and_reproduction/p2/s3",
+    "voice1",
+    "wp:Courting_and_reproduction/p2/s1",
+    "wp:Courting_and_reproduction/p3/s1",
+    "wp:Courting_and_reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average length in an 1899 book",
+   "key_sha256": "9e6dd04399d1bcdbefbdd93804ff1402a2d2afbc34592117633a0eaf9606b459",
+   "note": "The 1899 book says \"average length 35 in.\", which is 88.9 cm, and Saunders 1899 is given as the source. The row name matches what stands under it.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a71af4fe2f603c104dd345e3746e44e78882bb3268c0b788f671989bd04ae2aa",
+   "note": "The part gives the bird's size (\"largest of all […]\", the lengths, wingspans and weights) and its look (\"differentiated by their […]\", the 1899 plumage description). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "number1",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "12bf196e612e9c1fb1074a1cf780ea09e5ae653040f3e3ad95ed9212694b0229",
+   "note": "The figure is from \"The average clutch […]\", so the name \"Eggs in a clutch\" is what the sentence says the figure is.",
+   "rests_on": [
+    "wp:Egg-laying/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eight is the average. Rarely there are only four or five.",
+   "key_sha256": "cc7044ff19107e64c5976ae213920e8183dd7a95ee637db8812b39f655421eeb",
+   "note": "The source says \"The average clutch […].\" The line keeps both the average and the hedge \"rarely\".",
+   "rests_on": [
+    "wp:Egg-laying/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "e3ea2896f52bdc3ca53bc687c895ce129ad8bc38c280524352bf895f6b82f357",
+   "note": "The grounds cite \"Howard Saunders, An Illustrated Manual of British Birds, 1899\" for \"the 6–12 eggs\", so \"An 1899 book\" names the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground.\", which is exactly what stands under the words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The taiga, from Fennoscandia to Siberia, and the highlands and mountain ridges of temperate Europe offer it the best habitat without any human influence: the harsh climate keeps the forests there open. Russia, Romania, Finland, Sweden and Norway have large populations.",
+   "key_sha256": "3118d46e2adcc9eca9d1957571952dbea4483d92c5105b86a396b7a24fb46325",
+   "note": "The grounds say the forests 'show this […]' in the taiga 'from Fennoscandia to Siberia' and the highlands and ridges of temperate Europe. They also say 'In Norway, Sweden […]'; the line carries both without adding anything.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s2",
+    "wp:Distribution_and_habitat/p2/s9"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its population is put at 1.5 to 2 million birds in Europe alone. Some evidence points to falling numbers, and in central Europe the populations are in decline and split up, or possibly gone.",
+   "key_sha256": "8e94000ee06c0c4e3b6c1af4ea621814af24a6453286fe7fb951ed9e4c9faf38",
+   "note": "'a population of […]' is given as an estimate, and 'put at' keeps that. 'There is some […]' and 'populations of central […]' are rendered with their hedges intact.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Russia, Poland and Germany are filled from a book of 1899, the lands marked “Wikipedia” from sentences of the article, each whole. The Alps of Austria and Italy, named below, are not drawn.",
+   "key_sha256": "d1bced346efb87584603beec56df98ece99cffde2ad0f8e5b20e3d4420d5599b",
+   "note": "The map's Lives list has Russia, Poland and Germany, which rest on the 1899 book ('abundant among the conifers of Russia', 'decreasing in those of Poland, Northern and Central Germany'); the book names only part of Germany, which the rule allows. Austria and Italy are named in 'present in the […]' but are not in the Lives list, so 'not drawn' holds. Russia also has a Wikipedia ground, which does not make the note wrong.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Subspecies/p3/s2",
+    "wp:Behaviour_and_ecology/p4/s2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "which",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Russia, Poland and Germany are each filled whole, though the book speaks of their conifer woods and, in Germany, of the north and the centre. The book’s Scandinavia is no area of the map’s set; Norway and Sweden are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "8c4694332102e5b05ddda2fd5cede7f465c5000c13e066f7c6bfdec57b7f9b22",
+   "note": "The book names \"the conifers of Russia\" and \"those of Poland, Northern and Central Germany\", and the legend fills these three whole. The map lists \"the pine-forests of Scandinavia\" as named in the book but not drawn, and fills Norway and Sweden for Wikipedia's \"Norway, Sweden, Finland […]\".",
+   "rests_on": [
+    "range2",
+    "habitat2",
+    "range1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "Russia, Poland and Germany are filled from a book of 1899, the lands marked “Wikipedia” from sentences of the article, each whole. The Alps of Austria and Italy, named below, are not drawn. Neither is Scotland, where the bird died out and was brought back.",
+   "key_sha256": "b4c74008fa102676506c7da7dde9f51aefa6f9beaa7dc39768d05e431de28840",
+   "note": "The legend fills Russia, Poland and Germany from the 1899 book and the rest from Wikipedia sentences. Austria and Italy, given below in \"present in the […]\", are not among the filled lands, and neither is any part of Britain. The page backs \"The Scottish population […]\".",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Behaviour_and_ecology/p4/s2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "A male is almost double the size of a female.",
+   "key_sha256": "cc3de0b7b652e4048d84becf3f77fdbf1ca044e5372c9fa60a8994de67ac817b",
+   "note": "The grounds say \"males nearly twice […]\". \"Almost double\" keeps that hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book believed the name capercaillie came from Celtic words for a goat and a wood, ‘goat of the wood’; some authorities, it adds, preferred an old man or a horse.",
+   "key_sha256": "1c4d0f4d7dede9f863ca11804540ce13007b4e97b418a99762deba6372147771",
+   "note": "The 1899 Saunders manual says \"I believe, derived from the Celtic gabur a goat… and coille a wood: i.e., 'goat of the wood'; but some authorities prefer cabhar an old man, or gobur a horse\". The line keeps the book's belief and its alternatives.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book also calls it the Wood-Grouse, and the male the Cock-of-the-wood.",
+   "key_sha256": "0d8a07945d75d4505cb0542eec38153f09b29c93a52d48d96c50d88550f4a732",
+   "note": "The 1899 manual says \"also known as the Wood-Grouse, and the male as the Cock-of-the-wood\".",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a7963d7ea33f2f9e7f9c13680082c99b2585bef891b936b9327de8051d32ae8e",
+   "note": "Everything under the title is size figures (lengths, wingspans, weights), sex dimorphism, or plumage and bill description. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "number1",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Russia, Poland and Germany are each filled whole, though the book speaks of their conifer woods and, in Germany, of the north and the centre. The book’s Scandinavia is no area of the map’s set; Norway and Sweden are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "5934e613970adb39c5fb5e47d6a497422168f24ecbaba603dc8fde42b8d5669a",
+   "note": "The book says \"conifers of Russia\" and \"Poland, Northern and Central Germany\", and the legend fills all three whole. \"Scandinavia\" is listed under \"Named in the book, not drawn\", and Norway and Sweden are filled for Wikipedia's \"Norway, Sweden, Finland […]\".",
+   "rests_on": [
+    "range2",
+    "habitat2",
+    "range1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "Russia, Poland and Germany are filled from a book of 1899, the lands marked “Wikipedia” from sentences of the article; France and Norway are drawn as their main parts, in Europe. The Alps of Austria and Italy, named below, are not drawn. Neither is Scotland, where the bird died out and was brought back.",
+   "key_sha256": "a272fa070436c2f9b626555a40c128e263535256c8ea5483c575963d133cdcd7",
+   "note": "The legend puts Russia, Poland and Germany on the 1899 book and the rest on Wikipedia sentences, and shows \"France (main part)\" and \"Norway (main part)\". The grounds do not themselves say \"in Europe\", but it only glosses \"main part\". Austria, Italy and Scotland are not among the filled lands, and the grounds say the Scottish population […]\".",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Behaviour_and_ecology/p4/s2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)”, “Sweden”, “Finland” and “Romania” are filled and listed under “Lives”, for these words of Wikipedia’s: “Norway, Sweden, Finland, Russia and Romania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "155c1d44aaf199b81d3d31d922eb876ae877dc16d8ced739bd8859a45e466327",
+   "note": "\"In Norway, Sweden […]\" names each land as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s9"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “France”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c01642e0d52f1ca84405ac9aa273a1bec7088ae1a52f294f3d66d049dfd075c6",
+   "note": "\"In France, the […]\" says the bird lives in France.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "641",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "392744e528fcfb5fc4eecb6d8851c49129d2e73bd1fb28f6f6f66fed917331bb",
+   "note": "The title stands over lengths, wingspans and weights of both sexes and over the line that they \"can easily be […]\", with the book's plumage description. It claims nothing more than these.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "644",
+   "verdict": "doubt",
+   "line": "Russia, Poland and Germany are filled from a book of 1899, the lands marked “Wikipedia” from sentences of the article, each whole; France is filled with its lands overseas. The Alps of Austria and Italy, named below, are not drawn. Neither is Scotland, where the bird died out and was brought back.",
+   "key_sha256": "43628e5a9286e3425e53b0ab90394a1edb83c65512de46c27a5c18576f5cedda",
+   "note": "Most of the note is carried by the grounds: the 1899 book says the bird is 'still abundant' in Russia and 'decreasing' in Poland and Northern and Central Germany; the Wikipedia sentences name Switzerland and France and say it is 'present in the […]', which the map does not fill; and Scotland's population 'became extinct […]'. Two parts are unclear: nothing in the grounds shows that France is filled 'with its lands overseas', and Russia is also named in a Wikipedia sentence, so it is not clear that it is filled from the book.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Behaviour_and_ecology/p4/s2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "bird": "Hirundo rustica",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "its breeding-range extends over Europe, Asia (north, as a rule, of the great mountain ranges), and Northern Africa",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "breeds",
+   "words": "its breeding-range extends over Europe, Asia (north, as a rule, of the great mountain ranges), and Northern Africa",
+   "fact": "map1"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "Asia (north, as a rule, of the great mountain ranges)",
+   "fact": "map3",
+   "why": "“during winter it is found throughout the Indian region”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "con-africa",
+   "kind": "winters",
+   "words": "all over Africa",
+   "fact": "map2",
+   "why": "“during winter it is found”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "con-north-america",
+   "kind": "breeds",
+   "words": "North America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "winters",
+   "words": "central Argentina",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in Scandinavia up to 70° N. lat., but not quite as far as the Arctic circle in Russia",
+   "why": "two limits of how far north it nests (“up to”, “not quite as far as”); no area of the map’s set is called Scandinavia, and Russia gets no fill of its own",
+   "fact": "nd1"
+  },
+  {
+   "words": "throughout the Indian region as far east as Burma and the Malay peninsula",
+   "why": "no area of the map’s set is called the Indian region; Burma and the Malay peninsula are named as its eastern limit (“as far east as”)",
+   "fact": "nd2"
+  },
+  {
+   "words": "in the southern portions of our islands",
+   "why": "“our islands” is no name of a land; no area of the map’s set has it",
+   "fact": "nd3"
+  },
+  {
+   "words": "at Masham, Yorkshire",
+   "why": "a town and its county, named for one bird that lived through one winter; no area of the map’s set has either name",
+   "fact": "nd4"
+  }
+ ]
+}

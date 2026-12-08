@@ -1,0 +1,26 @@
+{
+ "bird": "Melospiza melodia",
+ "files": {
+  "sections/wikipedia/Song_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/Song_sparrow",
+   "fetched": "2026-12-06T15:20:10Z",
+   "bytes": 247556,
+   "sha256": "53f61218c032fad369f5a6141caedc10e1125abe2f1101dcbcb5f4df6d44148c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q842599.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q842599.json",
+   "fetched": "2026-12-05T02:47:03Z",
+   "bytes": 154063,
+   "sha256": "8d73f05736ccc253766e0aaa63fe5686038ce6c4fe4a6a57565a7dd40e934f52",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q842599.html": {
+   "url": "https://www.wikidata.org/wiki/Q842599",
+   "fetched": "2026-12-06T15:20:15Z",
+   "bytes": 564411,
+   "sha256": "1df43216fea7e9c0c3079d670040e251790fe3919b2ff727e26e1411c73cb1a9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

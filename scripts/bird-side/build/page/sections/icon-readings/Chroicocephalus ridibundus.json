@@ -1,0 +1,14 @@
+{
+ "bird": "Chroicocephalus ridibundus",
+ "readings": [
+  {
+   "icon": "lorc/maggot",
+   "word": "grubs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a lumpy, cloud-like arc open at the bottom; on a closer look most likely a fat grub (beetle larva) curled into a C and seen from the side: a bumpy ringed back, a few short legs on the inner side near the top, and at the right end an oval head with a curved jaw below it (could also be: a head of broccoli or cauliflower, a tree crown or a curly wig; the curled grub is likelier on a close look, but at small size the lumpy outline is easily taken for a plant)",
+   "verdict": "fits",
+   "note": "On a closer look the picture is a fat grub curled into a C with ringed back, short legs near an oval head and a jaw, which is the thing named, though without the word under it the lumpy outline is hard to read and can be taken for broccoli at a glance.",
+   "round": "icons-701"
+  }
+ ]
+}

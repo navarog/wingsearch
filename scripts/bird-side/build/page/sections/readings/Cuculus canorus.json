@@ -1,0 +1,1092 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cuculus canorus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cuckoo is a brood parasite: its eggs are laid in other birds’ nests, above all those of reed warblers, meadow pipits and dunnocks.",
+   "key_sha256": "4789cf7e686882ebb0d112554bc3e337d4b23733953f3f4cbffdea9b81023160",
+   "note": "The grounds say 'lays eggs in […]'. 'Above all' fairly renders 'particularly', and changing the order of the hosts is no fault.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "hosts",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kinds of birds recorded as hosts: over 100 species",
+   "key_sha256": "72112ee1795507bfd1c1a3e8179a1e45926b91b976c053fdcdbb74fe88e037fa",
+   "note": "The grounds say 'More than 100 […]'. 'Over 100 species' keeps the number and the word 'recorded'.",
+   "rests_on": [
+    "wp:Egg_mimicry/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "visits",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests one female may visit in a season: up to 50 nests",
+   "key_sha256": "8ad5790244094fa04e020197a4f49fa776dbef3e6db6018e3cdbd4d5d9fd8c3a",
+   "note": "The grounds say 'A female may […]'. The line keeps both 'may' and 'up to'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hatched cuckoo chick sets its back against the hosts’ eggs and rolls them over the rim of the nest. Host chicks that hatched first go the same way.",
+   "key_sha256": "881495161536fce245995cb56373e908c2055c843c4ebed87d117f93bca58a9c",
+   "note": "The grounds say 'roll the other […]'. They also say that if the host's […] first, the cuckoo chick […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Chicks/p1/s4",
+    "wp:Chicks/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book on the birds of British India tells of its eggs found there in the nests of pipits, bush-chats and the magpie-robin.",
+   "key_sha256": "23939e86f332ae30fe3ad0970b705cda42c31d1064b5f7d10d7a96906defc377",
+   "note": "The grounds are Blanford's 1895 Fauna of British India: Birds, which says eggs 'have been found in the nests of Pipits ..., Bush-Chats ..., and the Magpie-Robin' 'in India'. The kind of source, the year and the hosts all match.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 32–34 cm",
+   "key_sha256": "1015d147a024c6e869bcaf7720545ed6465b4f496526b66c78cd23f11d810736",
+   "note": "The grounds say '32–34 centimetres ... long from bill […]'. The number, the unit and the measure all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 55–60 cm",
+   "key_sha256": "b1145139f63e204d04941817aaf56a7a5cc86023485ba1f7409d1d0c280d40e2",
+   "note": "The grounds say 'a wingspan of […]'. The line gives the wingspan, not the wing or the tail.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: about 130 g",
+   "key_sha256": "286ad2326396656c3df68c415109d1f7152c8a65803c7d790a70d00fb291ec92",
+   "note": "The grounds say 'Males weigh around […]'. 'About' keeps the hedge, and the figure is said of the male.",
+   "rests_on": [
+    "wp:Description/p5/s2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight, roughly: 110 g",
+   "key_sha256": "46625e0d6a41f5c93d66a0a2061ed712538d3f94989eab97b23a83f529e109d4",
+   "note": "The grounds say 'Males weigh around […] ... and females 110 grams'. The 'around' reads as covering both figures, so 'roughly' is warranted and claims no more than the source.",
+   "rests_on": [
+    "wp:Description/p5/s2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every grown male is slate-grey. On his breast the grey stops sharply where barred underparts begin. His iris, the ring round the eye, his feet and the bill’s base are yellow.",
+   "key_sha256": "dda9a004622afb748eda612aeea40daf3cb0d2de94c5508fcc674fd4ac9f4858",
+   "note": "The grounds say 'All adult males […]' and 'The iris, orbital […]'. Leaving out the throat is only an omission, and 'ring round the eye' is a plainer word for 'orbital ring'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is insects. Hairy caterpillars, which many birds find distasteful, are its special favourite.",
+   "key_sha256": "03345b5af057f0098e1de22ac428e276ccbf91583e819c8a7c10cadb825c8d22",
+   "note": "\"diet consists of […]\" carries both sentences, and \"special favourite\" is a plain rendering.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book lists its food as caterpillars, grubs, worms and soft-bodied insects.",
+   "key_sha256": "46c8d234507e53aa24e3de3cbe49056c8a5ffb8a1a06cf36ee72c57b08bc47b0",
+   "note": "Blanford 1895 says \"caterpillars, grubs, worms, and soft-bodied insects\", and the line gives the right kind of source and year.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the chick hatches: 11–13 days",
+   "key_sha256": "6a2254276b7c42846fc20ce9b16b3562442816fd26867c64cbfc571663e7e28b",
+   "note": "\"The naked, altricial […]\" matches the number, the unit and the span.",
+   "rests_on": [
+    "wp:Chicks/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cuckoo chick, hatching to fledging: about 17–21 days",
+   "key_sha256": "afbaca2cd0370beaccd701fc8a7e3686fc234308ed0e83009be05fe3720d14d7",
+   "note": "\"fledge about 17 […]\" matches, and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Chicks/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "rw-fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Eurasian reed warbler chick, hatching to fledging: 12–13 days",
+   "key_sha256": "2bb7c40d0e22bbc064810e842f87b5ede29af58035569519d205d43df4a041af",
+   "note": "\"compared to 12 […]\" gives this figure for the reed warbler, from hatching to fledging.",
+   "rests_on": [
+    "wp:Chicks/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In each kind of host nest the cuckoo’s eggs look like the host’s own, though they are bigger.",
+   "key_sha256": "e3d3bb3bcf6fa8ba0a176b41c879225bb25a6f841c7dcb03e2e48b4cc324fc2f",
+   "note": "\"Although its eggs […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book finds the eggs very varied in colour: the ground white to pink, with spots, streaks and mottling of brownish or yellowish red and pale purple.",
+   "key_sha256": "26651b4f46c8c67500fc825d8db8f377dc6e4a69e856d3c9f5d4e205e5a2553f",
+   "note": "\"vary greatly in colour… ground-colour varies from white to pink, spotted, streaked, and mottled with brownish or yellowish red and pale purple\" matches Blanford 1895; leaving out \"some are much pinker\" is no fault.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cuckoo tends to lay in a host’s nest on the very day the host begins its clutch, or the day before.",
+   "key_sha256": "0b672e0e054e82c50818a6fcb936010fc10b01a58b9f5850525329cc3a0c8637",
+   "note": "\"tend to lay […]\" matches, and the hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:Egg_mimicry/p5/s5"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a hen cuckoo’s timing does not fit the eggs that Eurasian reed warblers have already laid, she eats the lot. The hosts must then begin a new brood.",
+   "key_sha256": "2fe8e9b2904a3b789124bfa055414663cf0c3fbf5505934f67757effba87fafc",
+   "note": "\"If the hen […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Chicks/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown cuckoo mimics the sparrowhawk, a hunter of grown birds: both have barred underparts. The likeness wins a female time to lay without being attacked.",
+   "key_sha256": "262b67cfd2580f5858101317e59e36a91227bd785db4c69dd4f91b0c019fbba6",
+   "note": "\"The adult too […]… of the sparrowhawk\" and \"barred underparts… resemble those of […]\" carry the likeness. \"gives the female […]\" carries the last sentence.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Mimicry_in_adults/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says its swift flight is singularly like a hawk’s.",
+   "key_sha256": "4259c1f89922ff92a12de7bd0de9d9013a70aa61b5c95f3a02d4c4ff797be306",
+   "note": "\"The flight is swift and singularly like that of a Hawk\" (Blanford, 1895) carries the line, and the source and year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male sings “goo-ko”, usually from a perch out in the open. The female’s call is loud and bubbling.",
+   "key_sha256": "474d74189209ca00f2b64d409b3ec26698a867018e10071349485079389abc01",
+   "note": "\"goo-ko, is […]\" keeps its hedge \"usually\", and \"The female has […]\" is given as the source says.",
+   "rests_on": [
+    "wp:Voice_and_courting/p1/s1",
+    "wp:Voice_and_courting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says this two-syllable call gives the bird its name in many languages, and is heard only in the breeding season, only from the male.",
+   "key_sha256": "c352099ce34dafe59d8e9b4a1971df0267656cd3d1e22b1418077020608b5780",
+   "note": "\"bisyllabic call, from which the bird derives its name in many languages, is only heard in the breeding-season, and is peculiar to the male bird\" carries both \"only\"s, and the 1895 book is named rightly.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book finds the bird rare towards the south and names only the hills of Afghanistan. “About this map” lists the places it names that are not drawn.",
+   "key_sha256": "af1b285c9a20820ca03de4ef49337eb1b9a0889c96aa749c77382041a64f43ca",
+   "note": "\"but to the southward is of rare occurrence\" and \"the hills of Afghanistan\" match the line. The map text lists \"Named in the book, not drawn: ...\", which carries the \"About this map\" part.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It winters in Africa. For the summer it migrates to Europe and Asia, where it is widespread; in Europe the birds come in April and leave again in September.",
+   "key_sha256": "2b393585e0aee22d60564079d99968f92a924a55e1aebfa33d3e62083185c428",
+   "note": "\"widespread summer migrant […]\" and \"arrive in Europe […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "vag",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Vagrants have strayed to Iceland, the Faroe Islands, Greenland, the United States and Barbados, among other countries.",
+   "key_sha256": "fd61e6c24051f0d6d967e42ae7a22434c860f38d4a9b346a63e66b5a365cbc5a",
+   "note": "\"occurred as a […]...\" names all five lands, and \"among other countries\" keeps the hedge of \"including\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is essentially an open-country bird.",
+   "key_sha256": "eb7f668d459f4153f2fc4254db6b3373a9a8cd2f45e387a3cdb89df76ad3a4be",
+   "note": "\"Essentially a bird […]\" says the same as the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book finds it common all through the Himalayas in May and June, the breeding season, and says that from July to April it may be met in almost any part of India.",
+   "key_sha256": "c87e1a94180b6dded22c9e68e2951ac481c19c7dbc9166d049b736ea8ce731db",
+   "note": "\"common throughout the Himalayas ... in the breeding-season, May and June\" and \"from July to April, may be found in almost any part of India\" carry the line, and the 1895 book is named rightly.",
+   "rests_on": [
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the world its numbers appear to be going down.",
+   "key_sha256": "70631197cc9dc8c29fe2f26a1746cd8d9cecdc1180ad972614dd7938b9fb4ba3",
+   "note": "\"global population appears […]\" keeps its hedge \"appears\" in the line.",
+   "rests_on": [
+    "wp:Lifespan_and_demography/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe’s breeding birds are put at around 12.6 to 25.8 million, out of an estimated 25 to 100 million in the world.",
+   "key_sha256": "17376785ed6cf80703e1869cbb2999e20fd5318ea5278e21d1918d71948c0821",
+   "note": "\"estimated ... between 25 million […]\" matches the figures and keeps the hedges \"estimated\" and \"around\".",
+   "rests_on": [
+    "wp:Lifespan_and_demography/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "eng",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Decline in England, 1995 to 2015: 69%",
+   "key_sha256": "e3f62f07eeacd893d04cdacc3cd54adc66a6174e5b91bf5f2036011f29c2f5aa",
+   "note": "The ground says \"a decline by […] figure, span and place all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "sct",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Increase in Scotland, 1995 to 2015: 33%",
+   "key_sha256": "c9200e1253230942b515ddcda6dfa25ae232d8689f7ca0b1ae1d33c635b272cc",
+   "note": "The ground says \"an increase by […] figure, span and place all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two weeks after hatching, a young cuckoo is about three times as big as a grown Eurasian reed warbler.",
+   "key_sha256": "31dcda793162849c5df4fdf1db23a8b38f24019b72f0f35bee8d274c0f231226",
+   "note": "\"At 14 days old … about three times […]\" is restated plainly, and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Chicks/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It begs fast: experiments showed that its call sounds like a whole nestful of the hosts’ own chicks, which persuades them to feed it.",
+   "key_sha256": "c32fc5acc283a2f1ea568b0db1dbe8eb201fd154379b543495597986cd65f53d",
+   "note": "The ground says \"Experiments have shown … rapid begging call […]'\" and that this persuades the hosts to feed it. The line matches.",
+   "rests_on": [
+    "wp:Chicks/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female can keep an egg in her body 24 hours longer before laying it. Her chick can then hatch ahead of the hosts’ chicks and throw out their unhatched eggs.",
+   "key_sha256": "84c1cea9950790b0af6d4bbdbc241872a5f15e2975ff3aa258c6fa073705a18f",
+   "note": "The grounds give \"keep its egg […]\" and say the chick \"can hatch […]\". The line keeps \"can\".",
+   "rests_on": [
+    "wp:Egg_mimicry/p7/s2",
+    "wp:Egg_mimicry/p7/s3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An old tale said cuckoos turn into hawks in winter, which explained why none were seen outside the summer.",
+   "key_sha256": "a751e3773ce011d40c621fbfe7791647df1e44c45c62a985e6cfef403d749605",
+   "note": "The grounds say \"the old tale […]\" and that it \"was an explanation […]\". The line matches.",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Aristotle would not have it: cuckoos, he noted, lack the talons and the hooked bills that such predators have.",
+   "key_sha256": "83bf850a048517c5d4760cc4f92870ae1ebe06ce6a47626df35d2ca378f96e3d",
+   "note": "The ground says \"Aristotle rejected the […]\". The line matches.",
+   "rests_on": [
+    "wp:In_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name copies the male’s call; so does its genus name. Cuculus is Latin for the cuckoo, canorus for melodious (from canere, to sing).",
+   "key_sha256": "d01b4f6af4f9ce49fb2a9313ef794c895fc52d365d7b22af914ad2eb33e153b2",
+   "note": "The grounds say \"common name and […]\" and give \"cuculus (the cuckoo […] … 'to sing')\". The ground speaks of the family's name, but the common name and the genus Cuculus are the same words, so the line holds.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word reached English from Old French, in which it was cucu. A song of around 1240, “Sumer Is Icumen In”, is the oldest record of it in English.",
+   "key_sha256": "e06b020a3f128e9c6aea34e05cfb8a9c0bee5f6ba39a8ee38c9a0e6c0255d081",
+   "note": "The ground says \"comes from the […] hedge \"around\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book heads its account “The Cuckoo”. Among the names it lists are Phuphu, Kupwah, Kukku and Akku.",
+   "key_sha256": "e3fae1d82556a95c62100f2c5f36b78eebbf5e691315d8ae2e5f3664709ef1f5",
+   "note": "Blanford's Fauna of British India, 1895, p. 205, heads the account \"Cuculus canorus. The Cuckoo.\" and lists \"Phuphu … Kupwah … Kukku … Akku\". The book and year are correct.",
+   "rests_on": [
+    "H:s",
+    "names"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the number of eggs in a clutch. Wikipedia says “clutch” only of the hosts’ eggs; of the cuckoo’s it counts the eggs found in single host nests, and that is no clutch. Read for it: Wikipedia, “Common cuckoo”, the revision of 6 December 2026: the word “clutch” stands in two sentences and one caption, each time of a host’s eggs; one sentence counts the cuckoo eggs found in single nests of the great reed warbler (one to four), and nothing says how many eggs one female lays. Wikidata, item Q18845, as it stood on 3 December 2026: a “litter size” of 9.2, which is no whole number, so this page does not show it. The passages of Blanford, 1895, that this build holds (pp. 205–207): no number of eggs.",
+   "key_sha256": "eff5999265347ea76e4f130282495fa9d5546bd337de5a8296129189e8f97ad0",
+   "note": "The article uses “clutch” in two sentences (“host clutch initiation day”, “out-of-phase […]”) and one caption (“Four clutches of reed warbler eggs”), each time of host eggs. The only count is cuckoo eggs per great reed warbler nest (one to four), and “up to 50 nests” counts nests visited, not eggs; Wikidata's litter size is 9.2 and the book passages give no egg number."
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Caterpillars” is an 1895 book’s word; “insects” is Wikipedia’s word.",
+   "key_sha256": "ff9c90425ec931324ffb35c0812b1c843c823c9c4dfa92df35f3ee2655104ad0",
+   "note": "The book prints “caterpillars” and Wikipedia's sentence says “diet consists of insects”. The picture under “insects” is a flying beetle, judged a stand-in, so a beetle does stand for “insects”.",
+   "rests_on": [
+    "food2",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout the greater part of the Old World”, and the map does not draw it: no area of the map’s set has that name, and the book speaks only of the greater part of it.",
+   "key_sha256": "1007dc291e21bec63a9598cf9fe6c816e116756a003348540874e9e3150bec3f",
+   "note": "The book says “throughout the greater part of the Old World”, which names no single area of the map's set, and it speaks only of the greater part.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout the Himalayas”, and the map does not draw it: a range of mountains.",
+   "key_sha256": "1c29c40cf6613b7fa3b53c2dc25bed13e202bd3e808755e0b74db0861402d90b",
+   "note": "“Throughout the Himalayas” names a range of mountains, which the map does not fill.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Baluchistan”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "3b11857dc5101930431849927362357f57d25250427bfb166ca0c076e1749704",
+   "note": "The book names Baluchistan (“the hills of Afghanistan and Baluchistan”). The map's list of areas is not among the grounds, but the page's map line lists Baluchistan as not drawn, which agrees with the note.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the forest country between Chutia Nagpur and the Godávari”, and the map does not draw it: a stretch of country told by its two ends (“between … and …”); no area of the map’s set has either name.",
+   "key_sha256": "b8d1cc5868f09273f30cecfedfe147e6e7004ccb65bc1d4ab65d2811f0ca2401",
+   "note": "“In the forest country between Chutia Nagpur and the Godávari” gives a stretch of country by its two ends, and the book only says the bird “probably breeds there”.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “common in Karennee in March, and Oates shot a very young bird in Pegu”, and the map does not draw it: no area of the map’s set has either name, Karennee or Pegu.",
+   "key_sha256": "33b7d968fce910894601165e17ee9a01f568911c08a22f5b3f674408fd167f3d",
+   "note": "The book names Karennee and Pegu (“so it probably breeds in the Burmese hills”). The page's map line lists them as not drawn, which agrees with the note.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1895, but for Europe and Africa (Wikipedia’s). Europe is filled whole, though the bird only strays to Iceland and the Faroe Islands. The rest of Asia, named in the first line below, is not drawn; no line names Australia.",
+   "key_sha256": "b6d6b740bf8a53f7c2b7e3509249427c8ae52d16dc75327f0955bb9d77896fed",
+   "note": "The map fills Europe (breeds) and Africa (winters) from Wikipedia's sentences and the other areas from the book. Iceland and the Faroe Islands appear in Wikipedia only as vagrant countries, and Asia, named in “migrates to Europe and Asia”, is not drawn as a whole. Australia is filled from “and even in Australia”, but none of the page's lines names it.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in almost any part of India, Ceylon, or Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "24de9bcc6ee8766dc33526271c3adcc6143f32bb499195f83d054e753e232c89",
+   "note": "The book says “may be found in almost any part of India” (July to April), so the bird is found there. It means only part of India and part of the year, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in almost any part of India, Ceylon, or Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "87f2b7f04cbeca8f0c6453ba4f941d2618b765b2857d90c9780cbb30371fe7ab",
+   "note": "Ceylon is named in “may be found in almost any part of India, Ceylon, or Burma”, but the same sentence goes on “but to the southward is of rare occurrence”. That can be read to cover Ceylon, making the bird rare there, close to the rule's straggler exclusion.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in almost any part of India, Ceylon, or Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "45457ad4791b8bd52b1b47fd2b565999293b5c2d81218aaf0718bbf2e9911485",
+   "note": "\"may be found in almost any part of India, Ceylon, or Burma\": Burma is the older name of Myanmar, and \"found\" fits Lives. The \"rare to the southward\" clause does not take Burma out.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Afghanistan” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the hills of Afghanistan”. The legend’s word rests on: “in the breeding-season, May and June”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8c543bfef7fbb541c0771b1dcab806b1ec07a4bab5259f3230257df7ca0b7745",
+   "note": "\"common throughout ... the hills of Afghanistan ... in the breeding-season, May and June\" says the bird is there in the breeding season. It does not say in so many words that it nests there; that is only implied by \"so that it probably breeds there\" said of another place. The book also means only the hills, a part of the area.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “and even in Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1722be0d805bf02214466f605710ca72caf0b17dc5f84d95221baa13fa0c0fe4",
+   "note": "\"found at one season or another ... and even in Australia\" says the bird is found there, which fits Lives. The book gives no part of the land, so the whole area is in line with the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b9da9a4ec42708c3dd331fe299ec3415eae31bb45d3b9d094240a807d6a79271",
+   "note": "\"around 12.6 million […]\" names Europe as a breeding place. The hedge \"around\" is on the number, not on the place.",
+   "rests_on": [
+    "wp:Lifespan_and_demography/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Winters”, for these words of Wikipedia’s: “Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e098b97976092fae24eab7e10b09f3d66f5b85585c405c04b14f7afac6d2e115",
+   "note": "\"winters in Africa\" carries Winters without a hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7f8073de0ee29dc498695b2fbfe431b659b371f44c3c98ddcac46c465e3e36b6",
+   "note": "\"classified of being […]\" gives no other status and no year. \"Appears to be declining\" is a trend, not a status.",
+   "rests_on": [
+    "wp:Lifespan_and_demography/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in other birds’ nests",
+   "key_sha256": "4852c3bb6a0fed44b8d23ad308d60f4d7620ed4cdcc6b8529de812b0e9d729d5",
+   "note": "\"lays eggs in […]\" carries the title over the brood-parasite lines beneath it.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Egg_mimicry/p1/s1",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s2",
+    "wp:Chicks/p1/s4",
+    "wp:Chicks/p1/s5",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "b584da423bcda4cb46e71ba614b87bf9ca64e138430d0c9a35bf0f1b1c83f61d",
+   "note": "\"32–34 centimetres ... long from bill […]\" is the length, as the row's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "524c473b5a5a70be0d7e464a054c5c9bf3148440952fce3a4648ba8c2413dcb3",
+   "note": "\"a wingspan of […]\" is the span of the spread wings, which the row's name fits.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f50bfc46f04bc9e7dbdfb437e1f1e3bc396fe4eb40f185502f60ba2c420f74c2",
+   "note": "The part holds the length, the wingspan and the weights (\"Males weigh around […]\") and the plumage and colour lines (\"slate-grey\", \"yellow\"). All of these are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p5/s2",
+    "wp:Description/p5/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The card prints \"nest: none\". The label \"On the game card, the nest is:\" only introduces that and claims nothing beyond it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b7acb1a081316dbb6d4a8743785c75fb1e47dd50d1d928b8841c4ef5743b7acf",
+   "note": "Under this title stand the adult's mimicry of the sparrowhawk, the hawk-like flight, the male's \"goo-ko\" song and the female's bubbling call, all drawn from the grounds. \"Behaviour and voice\" claims nothing more than these.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Mimicry_in_adults/p1/s1",
+    "voice1",
+    "wp:Voice_and_courting/p1/s1",
+    "wp:Voice_and_courting/p1/s3",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "3330c35950738d14b5d86e047291d67e0c6bfdbbe58c7e17ca111b2237b85927",
+   "note": "Under it stand where the bird is found, breeds, winters and strays, from Wikipedia (\"summer migrant to […]\") and the 1895 Blanford book. \"Where it lives\" is a fair title over a range section and claims nothing beyond these lines.",
+   "rests_on": [
+    "range2",
+    "range1",
+    "nest1",
+    "nest1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "range1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "range3",
+    "range1",
+    "range2",
+    "nest1",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In modern English, in Wikipedia’s words",
+   "key_sha256": "5007b8f6a000e5434e26f06d8a702a67f221f06f2698d0b54d843a1167eb4c57",
+   "note": "Wikipedia says \"In modern English […]!'\", and the page shows exactly those words under the label.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "India, Myanmar (the book’s Burma) and Afghanistan are filled whole, though of Afghanistan the book names only the hills. Sri Lanka (its Ceylon) is left plain: the book finds the bird rare towards the south. “About this map” lists what else is not drawn.",
+   "key_sha256": "63f283dd3032099b5a0d892c3b7045f5dc370658da56ea0200f777ac140015f0",
+   "note": "The book does say it may be found in 'almost any part of India, Ceylon, or Burma' and names only 'the hills of Afghanistan'. But 'to the southward is of rare occurrence' does not name Ceylon, so the grounds do not show that this is why Ceylon is left plain.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1895 book finds it common all through the Himalayas and in the hills of Afghanistan in May and June, the breeding season, and says that from July to April it may be met in almost any part of India.",
+   "key_sha256": "13b0165623ac35313335544f857a312b1a993da4d40d7f47a9b831e9d1930ba8",
+   "note": "The 1895 book says 'common throughout the Himalayas and the hills of Afghanistan … in the breeding-season, May and June' and 'from July to April, may be found in almost any part of India'. The line keeps the hedge 'may'.",
+   "rests_on": [
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "false",
+   "line": "The book names “Ceylon”, and the map does not draw it: the book says in the same sentence that the bird is of rare occurrence to the southward, and Ceylon is the most southern of the three lands it names there.",
+   "key_sha256": "15e1a6b01e6e1a1035baaf558f2c895660c3df74eb8b7bb136653f4a08ad2533",
+   "note": "The book says 'to the southward is of rare occurrence' but does not say that Ceylon is the most southern of the three lands or that the rarity means Ceylon. That geographic claim is added.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1895, but for Europe and Africa (Wikipedia’s). Europe is filled whole, though the bird only strays to Iceland and the Faroe Islands. The rest of Asia, named in the first line below, is not drawn; no line names Australia.",
+   "key_sha256": "db3118718f6aefc2f99cf9c56ca9e7d7066190b90fcf6c2c58a79db5532a3409",
+   "note": "The grounds say the bird 'occurred as a […] … the Faroe Islands, Iceland', but they do not carry 'only strays' or that these lands lie in Europe. 'No line names Australia' holds only for the Wikipedia lines, since the book line 'and even in Australia' is on the page and fills Australia.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the hills of Afghanistan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4c9a693996665afeb90ef100d4f1b93905ba8baf6a39ce7b98382e1bb2fbcc5a",
+   "note": "The book says the bird is 'common throughout … the hills of Afghanistan' in the breeding season, so it is found there (Lives). The book means only the hills, a part of the area, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "cbbe008d3ac64cdb1c8ea42fa1bc688124d635a16dab9dcd213a8c48168cb14d",
+   "note": "The title 'Where it lives' stands over the range statements: India, Ceylon, Burma, Afghanistan, Australia, 'breeding in Europe', 'winters in Africa', and vagrants. It claims nothing beyond them.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "range2",
+    "range1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "range3",
+    "range1",
+    "range2",
+    "nest1",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "India, Myanmar (the book’s Burma) and Afghanistan are filled whole, though of Afghanistan the book names only the hills. Sri Lanka (its Ceylon) is left plain, since the book’s “to the southward is of rare occurrence” can be read of it. “About this map” lists what else is not drawn.",
+   "key_sha256": "f8fdfb9773f361a88c0046e3a0992d9293c38f4866b6cd20b4fcb0f47e1c9622",
+   "note": "The map grounds list India, Myanmar and Afghanistan as filled under Lives, and Ceylon under 'Named in the book, not drawn'. The book's 'but to the southward is of rare occurrence' does follow 'India, Ceylon, or Burma', and 'the hills of Afghanistan' is the book's only mention of that land, so the line describes the map fairly.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Ceylon”, and the map does not draw it: the book goes on to say that to the southward the bird is of rare occurrence, and those words can be read of Ceylon; the page leaves a land in such doubt unfilled.",
+   "key_sha256": "b6181c42333e515c80f21bbc8a7f8b7e558bcd0cdff998b37d4f332e7bf40896",
+   "note": "The book names Ceylon in 'almost any part of India, Ceylon, or Burma, but to the southward is of rare occurrence', and the map grounds list Ceylon as not drawn. The note says only that the hedge can be read of Ceylon, which the sentence allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1895, but for Europe and Africa (Wikipedia’s). Europe is filled whole; the second line below names Iceland and the Faroe Islands for vagrants. The rest of Asia, named in the first line below, is not drawn. Australia is filled for the book’s words; no line below names it.",
+   "key_sha256": "70542aaeda797b04ecbc97dff4dfd03e62fa07ef43eb39df70b0c6af6008b071",
+   "note": "The legend gives Europe and Africa as Wikipedia's words and the other lands as the 1895 book's. The second line below names Iceland and the Faroe Islands as vagrant places, and the first line names Asia, which is not drawn. Australia rests on the book's 'and even in Australia', and none of the lines below names it.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "da5d4cca3c102b0c4d9a4a871304f947042374c83e9a11c1f294ca032e8637c1",
+   "note": "The title stands over the range map (lives, breeds, winters), the book's places and the vagrant line. As the name of a range section it claims nothing beyond those grounds.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "range2",
+    "range1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "range3",
+    "range1",
+    "range2",
+    "nest1",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  }
+ ]
+}

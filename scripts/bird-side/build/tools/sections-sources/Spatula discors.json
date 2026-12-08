@@ -1,0 +1,26 @@
+{
+ "bird": "Spatula discors",
+ "files": {
+  "sections/wikipedia/Blue-winged_teal.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue-winged_teal",
+   "fetched": "2026-12-06T17:04:57Z",
+   "bytes": 249747,
+   "sha256": "2477009fcd71e0b7067b1e533f2c3ea00c6c2451f0b6164e184afa49820842e1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28106778.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28106778.json",
+   "fetched": "2026-12-05T05:42:50Z",
+   "bytes": 107708,
+   "sha256": "fd57507761b667ac195e0998d9c8275e74a7b0689b4e1cc3b885854eb8d74680",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28106778.html": {
+   "url": "https://www.wikidata.org/wiki/Q28106778",
+   "fetched": "2026-12-06T17:05:12Z",
+   "bytes": 423740,
+   "sha256": "b0ed3716885161a2547ac6cb6313fb475c79c91052e5eacdc967818e02a331a5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

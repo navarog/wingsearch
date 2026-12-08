@@ -28,13 +28,18 @@ read on its present words. With the fixed words of the pages changed it says so:
 then adds the new rows to the translation workbooks.
 
 A file of the hand-over that is neither taken (TAKE) nor known to be left (LEFT) stops the tool before it writes
-anything: somebody has to say which it is.
+anything: somebody has to say which it is. The rule the two lists go by: the repository keeps what the generator,
+its checker, the checker's planted faults and the map's tests read, so that where the pinned sources are every page
+can be made again from the repository alone and held to the page that was taken in (with-sources.py does that). It
+leaves what only the making of a new page reads: the tools of a batch, the writers' and readers' workshop, the
+choice of a book's passages, the lists of the batches. A name in a list takes the files of one folder; only `**`
+reaches into the folders below, so a new kind of file in a new folder is on neither list until somebody puts it there.
 
 Standard library only. No request.
 """
-import fnmatch
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -43,76 +48,124 @@ sys.path.insert(0, HERE)
 import pieces  # noqa: E402
 from pieces import Refused, sha256  # noqa: E402
 
-# The files of a hand-over that the repository keeps, as they are. A name with a star takes what the folder holds.
+# The files of a hand-over that the repository keeps, as they are. `*` is any part of one name, so a name with a star
+# takes what one folder holds; `**` is any folders and names below.
 TAKE = (
     'RULES-SECTIONS.md',                              # the rule of a page in sections, in full
     'borders.json',                                   # how the map base fills each place where maps differ
     'map/base.svg', 'map/areas.json', 'map/frames.json', 'map/RULE.md',
+    'map/ruled-words.json',                           # the words of a book that the map fills by a ruling: the map's rule reads it
     'build/README.md', 'build/README-SECTIONS.md',
     'build/data/*', 'build/data/wikidata/*',          # the passages of the books, proved against the scans; what was read of Wikidata for six birds
     'build/figures/*',                                # the pictures cut from the books' pages, and their record
+    'build/figures/made/*.json',                      # what was cut for each later picture, a file a picture, with the picture's ground
     # the generator, the first layout's generator it stands on, and their reader of a page
     'build/page/sections.py', 'build/page/make.py', 'build/page/test_facts.py',
     # the checker, its test of the fonts' list, the checker on changed copies
     'build/page/test_sections.py', 'build/page/test_sections_fonts.py', 'build/page/red_run_sections.py',
     'build/page/page.css', 'build/page/page-fit.css', 'build/page/page-lines.css', 'build/page/sections.css',
     'build/page/icons.json', 'build/page/icons/*', 'build/page/pictures-read.json',
+    'build/page/pictures-read/*.json',                # a second reader's verdicts on the lines about a later bird's picture, a file a bird
     'build/page/wikidata-figures.json', 'build/page/wikidata-records.json',
     'build/page/fonts/*',
     'build/page/specs/*',                             # the books' lines of each page, as the first layout wrote them
     'build/page/sections/*', 'build/page/sections/specs/*', 'build/page/sections/readings/*', 'build/page/sections/fonts/*',
+    # what a later bird adds beside the shared lists of the first twenty, a file a bird: its links out, the readings of its food pictures
+    'build/page/sections/links/*.json', 'build/page/sections/icon-readings/*.json',
+    'build/page/sections/landed/*.sha256',            # the SHA-256 of every page that has landed, a list a batch: the checker holds each page to it
     # the tools the generator, the checker and the map's tests load
     'build/tools/booktext.py', 'build/tools/map_rule.py', 'build/tools/overlap.py', 'build/tools/proof.py',
+    'build/tools/lists.py',                           # the build's lists, each read as the shared list with what later birds added
     'build/tools/wikidata_entity.py', 'build/tools/wikidata_figures.py', 'build/tools/wikidata_hold.py',
     'build/tools/wikidata_read.py', 'build/tools/wikipedia_read.py',
     'build/tools/sections_readings.py', 'build/tools/sections_scrub.py', 'build/tools/sections_handover.py',
     'build/tools/sections_fonts.py',
+    'build/tools/sections_texts.py',                  # the texts of the pages by what a translation would take: the checker loads it
     'build/tools/map_borders.py', 'build/tools/map_build.py', 'build/tools/map_fit.py', 'build/tools/map_seams.py',
     'build/tools/page_maps.py', 'build/tools/test_map.py', 'build/tools/test_borders.py', 'build/tools/test_page_maps.py',
     'build/tools/books.json', 'build/tools/works.json', 'build/tools/sources.json', 'build/tools/sections-sources.json',
+    'build/tools/sections-sources/*.json',            # where and when each pinned file of a later bird was fetched, with its SHA-256: a file a bird
     'build/tools/fonts/*',                            # where the build's font files come from, and their licences
+    # of the build's working lists, the ones the generator and the checker read through tools/lists.py
+    'build/tools/in/figures.json',                    # where each picture of the first twenty stands on its page scan, and who made it
+    'build/tools/in/scans/*/*.json',                  # the record of each page picture among the sources (address, time, SHA-256): never the picture
+    'build/tools/in/second-reading/*.json',           # a second reader's answers on the passages of a book, a file a bird: the checker reads them
 )
 
 # What a hand-over holds beside that, and why the repository does not keep it. Asked after TAKE.
 LEFT = (
-    ('build/sources/*', 'the pinned files (the articles, the items, the books’ scans): never in a repository'),
-    ('build/natural-earth/*', 'the layers the map base was built from: 49 MB, pinned in map/areas.json and map/RULE.md'),
-    ('build/second*/*', 'what the second readers were given: it holds the grounds, sentences of Wikipedia’s among them'),
-    ('build/page/sections/second*/*', 'the same'),
-    ('build/red/*', 'the records of the hand-over’s own runs'),
-    ('build/tools/.index/*', 'the books’ text layers, indexed; the proof makes them anew'),
-    ('build/tools/in/*', 'working lists of the hand-over'),
-    ('*/__pycache__/*', 'Python’s own'),
+    ('build/sources/**', 'the pinned files (the articles, the items, the books’ scans): never in a repository'),
+    ('build/natural-earth/**', 'the layers the map base was built from: 49 MB, pinned in map/areas.json and map/RULE.md'),
+    ('build/second*/**', 'what the second readers were given: it holds the grounds, sentences of Wikipedia’s among them'),
+    ('build/page/sections/second*/**', 'the same'),
+    ('build/red/**', 'the records of the hand-over’s own runs'),
+    ('build/tmp/**', 'the browsers’ own folders while a test of the hand-over runs'),
+    ('build/tools/.index/**', 'the books’ text layers, indexed; the proof makes them anew'),
+    ('build/tools/in/*', 'working lists of the hand-over that no page is made from: candidates, pointers, the site’s cards as they were read'),
+    ('build/tools/in/cards/*', 'each later bird’s card as the site’s data had it when its page was begun: the page is made from the data file'),
+    ('build/tools/in/picks/*', 'which passages of a book were chosen for a bird: the proved data holds what was chosen'),
+    ('build/tools/in/figures/*', 'a picture’s box on its page scan, set by eye: build/figures/made holds what was cut'),
+    ('build/tools/in/people/*', 'a maker or a writer a batch added, with the year of death: read when a picture is cut, not when a page is made'),
+    ('build/tools/in/works/*', 'a book a batch added: read when its passages are proved'),
+    ('build/tools/in/volumes/*', 'a volume a batch added: read when its passages are proved'),
+    ('build/tools/in/second-then/*', 'a round of second readings as it was handed out'),
+    ('build/tools/in/wikidata/*', 'a round of readings of Wikidata as it was handed out'),
+    ('build/workshop/**', 'what the writers and the readers of a new page work with: guides, the packet, the merge of a reading'),
+    ('build/look/*', 'what a look at a book found for a bird before its page was begun: a step of making a page'),
+    ('build/lists/*', 'the lists of the batches: which bird is of which batch, and which is in hand'),
+    ('build/tools/frozen-files.txt', 'the files a batch may not change in its copy of the build; the repository’s copy is held by taken-in.json'),
+    ('**/__pycache__/**', 'Python’s own'),
     ('build/tools/*.mjs', 'the hand-over’s browser tools; the site has browser tests of its own'),
     ('build/tools/*.sh', 'the hand-over’s browser tools; the site has browser tests of its own'),
-    ('build/tools/*.py', 'a tool of the first layout, of building the base or of a round of readings, which nothing here runs'),
+    ('build/tools/*.py', 'a tool of a batch, of the first layout, of building the base or of a round of readings, which nothing here runs'),
     ('build/page/*.py', 'a suite of the first layout’s pages, which are not in the repository'),
     ('build/page/*.json', 'a working list of the first layout'),
     ('build/page/*.css', 'a style sheet no page in sections carries'),
     ('build/page/labels-*.txt', 'the first layout’s labels'),
+    ('build/*.md', 'how a batch of pages is made, and the rule of a page a second time (RULES-SECTIONS.md is kept from the hand-over’s top)'),
     ('map/*', 'counts and notes of building the base'),
-    ('first-layout/*', 'the first layout’s pages'),
-    ('shots/*', 'pictures of the hand-over’s report'),
+    ('first-layout/**', 'the first layout’s pages'),
+    ('shots/**', 'pictures of the hand-over’s report'),
+    ('proofs/**', 'the records of the hand-over’s own proofs'),
     ('sections/measures.json', 'how close each line is to its article: made anew where the sources are'),
     ('*.md', 'the hand-over’s reports'),
     ('REQUESTS.tsv', 'what the hand-over fetched'),
     ('TEXTS-TO-TRANSLATE.tsv', 'the texts for a translation, which is not in the repository yet'),
+    ('BIRDS-DONE.tsv', 'the table of a batch’s birds (statements, words, minutes): a report'),
+    ('SET-ASIDE.tsv', 'the birds a batch set aside, each with the reason: a report'),
+    ('FROZEN.sha256', 'the hashes a batch holds its copy of the build to; the repository’s copy is held by taken-in.json'),
 )
 
 # What is read and cut, not copied.
 CUT = ('FACTS.tsv', 'PAGE-TEXTS.tsv', 'sections/*.html', 'sections/map/*.json')
 
-# Never, whatever a list says: a scan, a text layer, a pinned article.
-NEVER = ('*_djvu.xml', '*_scandata.xml', '*_w[0-9]*.jpg', '*/sources/*', '*.geojson')
+# Never, whatever a list says: a scan, a text layer, a pinned article, a layer of the map's source.
+NEVER = ('**/*_djvu.xml', '**/*_scandata.xml', '**/*_w[0-9]*.jpg', '**/sources/**', '**/*.geojson')
+
+_PATTERNS = {}
 
 
 def matches(rel, pattern):
-    """A star takes what one folder holds; a pattern that ends in /* under LEFT takes the folder with all in it."""
-    return fnmatch.fnmatchcase(rel, pattern) and (rel.count('/') == pattern.count('/'))
+    """Whether a file of the hand-over is one a name of a list takes.
 
-
-def under(rel, pattern):
-    return fnmatch.fnmatchcase(rel, pattern)
+    `*` is any part of one name and never a slash, so `build/data/*` takes what that folder holds and nothing below it;
+    `**` is any folders and names below (`build/sources/**`), or, at the head of a name, any folders above (`**/x`)."""
+    if pattern not in _PATTERNS:
+        made, i = '', 0
+        while i < len(pattern):
+            if pattern.startswith('**/', i):
+                made, i = made + '(?:[^/]+/)*', i + 3
+            elif pattern.startswith('**', i):
+                made, i = made + '.+', i + 2
+            elif pattern[i] == '*':
+                made, i = made + '[^/]*', i + 1
+            elif pattern[i] == '[' and ']' in pattern[i:]:
+                j = pattern.index(']', i)
+                made, i = made + pattern[i:j + 1], j + 1
+            else:
+                made, i = made + re.escape(pattern[i]), i + 1
+        _PATTERNS[pattern] = re.compile(made)
+    return _PATTERNS[pattern].fullmatch(rel) is not None
 
 
 def read(path):
@@ -130,10 +183,10 @@ def sort_out(handover):
             if any(matches(rel, p) for p in CUT):
                 cut.append(rel)
             elif any(matches(rel, p) for p in TAKE):
-                if any(under(rel, p) for p in NEVER):
+                if any(matches(rel, p) for p in NEVER):
                     raise Refused('%s is on the list of what is taken, and is a file that never goes into a repository' % rel)
                 taken.append(rel)
-            elif any(under(rel, p) for p, _ in LEFT):
+            elif any(matches(rel, p) for p, _ in LEFT):
                 left.append(rel)
             else:
                 unknown.append(rel)

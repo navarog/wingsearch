@@ -1,0 +1,26 @@
+{
+ "bird": "Hirundo rustica",
+ "files": {
+  "sections/wikipedia/Barn_swallow.html": {
+   "url": "https://en.wikipedia.org/wiki/Barn_swallow",
+   "fetched": "2026-12-06T15:14:26Z",
+   "bytes": 595161,
+   "sha256": "1d63863138686a59420beab69ec3f742b5c2553c811d1241b241320edfa518eb",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25429.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25429.json",
+   "fetched": "2026-12-05T02:36:39Z",
+   "bytes": 230577,
+   "sha256": "aabe1508b7a22845b9f3fd19bac8db97183f2cd88424c5124a220eccb5dd4af4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25429.html": {
+   "url": "https://www.wikidata.org/wiki/Q25429",
+   "fetched": "2026-12-06T15:14:37Z",
+   "bytes": 833739,
+   "sha256": "58e6e4c7e6d5f462084fbb4a4dccd352bb78b76d13ae69486a3b7a764e439b50",
+   "licence": "CC0 1.0"
+  }
+ }
+}

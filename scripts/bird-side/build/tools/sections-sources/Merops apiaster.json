@@ -1,0 +1,26 @@
+{
+ "bird": "Merops apiaster",
+ "files": {
+  "sections/wikipedia/European_bee-eater.html": {
+   "url": "https://en.wikipedia.org/wiki/European_bee-eater",
+   "fetched": "2026-12-06T15:11:51Z",
+   "bytes": 225828,
+   "sha256": "e0ef45c2127ad3f890e22ac46d25070ca1ecaac8d43880da4b10f98b5070fcbd",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q170718.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q170718.json",
+   "fetched": "2026-12-05T02:52:45Z",
+   "bytes": 218606,
+   "sha256": "cf06916a527aef83b7113e0c12bda3c8609e480bcf3a8fa98faf3d0a1befce73",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q170718.html": {
+   "url": "https://www.wikidata.org/wiki/Q170718",
+   "fetched": "2026-12-06T15:11:56Z",
+   "bytes": 779048,
+   "sha256": "bf4fb9853ff26b036d2f18bde6a3d6d219d5014522d427aa0fbcc2b73f2ac5c1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

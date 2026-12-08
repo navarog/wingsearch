@@ -1,0 +1,26 @@
+{
+ "bird": "Coracias garrulus",
+ "files": {
+  "sections/wikipedia/European_roller.html": {
+   "url": "https://en.wikipedia.org/wiki/European_roller",
+   "fetched": "2026-12-06T15:19:49Z",
+   "bytes": 279137,
+   "sha256": "3d27c98a02163c78851e6bc1a3a23bfa99c9876ffce059136019abb8024bec55",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q179367.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q179367.json",
+   "fetched": "2026-12-05T02:53:00Z",
+   "bytes": 194336,
+   "sha256": "c403af5694c93d56d1f6c0e76d2ea559a81c66db20fe7237ecbf1cbc55a8d210",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q179367.html": {
+   "url": "https://www.wikidata.org/wiki/Q179367",
+   "fetched": "2026-12-06T15:19:54Z",
+   "bytes": 676658,
+   "sha256": "c64f48e1fbe8e1af7f894e59a41c2d941fcacf97df279348249dd3a7c632722c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

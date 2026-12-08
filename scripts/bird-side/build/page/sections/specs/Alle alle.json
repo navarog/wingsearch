@@ -1,0 +1,740 @@
+{
+ "bird": "Alle alle",
+ "slug": "dovekie",
+ "name": "Dovekie",
+ "sources": {
+  "wikipedia": "Little_auk",
+  "wikidata": "Q26470"
+ },
+ "why": [
+  "The lead is the crowd of a small bird: the article opens with a small auk whose colonies in the high Arctic are huge, and the 1903 book calls it very abundant on its breeding grounds and one of the most boreal of birds. The page opens with the book’s outline drawing of the head.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, a bird of 150 g against the dry food it needs in a day, the days on the egg against the age at which the young leave. Habitat has no part of its own: the cliffs of the colonies stand in the lead, the shore where it feeds under Conservation. The 1903 book names no land that the map can fill, so the map is filled for one sentence of the article."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf560",
+  "alt": "An outline drawing of a bird’s head, seen from the side and facing left, in thin dark lines on pale paper. It has a short, thick bill with a small oval mark near its base, and its eye is a plain ring.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap740"
+  },
+  "credit": "From Coues, 1903, vol. 2, p. 1080, in the lower part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A small auk, in huge numbers",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The Dovekie is a small auk. Huge numbers breed on islands of the North Atlantic, far up in the high Arctic.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Its large colonies are on slopes of scree, on cliffs by the sea.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book finds it very abundant on its breeding grounds in the far North, and calls it one of the most boreal, or northern, of birds.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is the only auk of the Atlantic that is this size: half as big as an Atlantic puffin.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "19–21",
+        "unit": "cm",
+        "as": "19–21 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "34–38",
+        "unit": "cm",
+        "as": "34–38 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "span-wd",
+         "wd": "P2050"
+        }
+       }
+      },
+      {
+       "kicker": "How heavy an adult is",
+       "stat": {
+        "id": "weight",
+        "fig": "130–200",
+        "unit": "g",
+        "as": "130–200 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In breeding plumage it is black on its back and wings, its head and its neck, and pure white underneath.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its bill is stubby and short. Its tail is black, small and rounded.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look3",
+      "say": "In winter plumage the lower part of the face and the front of the neck turn white.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “crustaceans”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main food is crustaceans, copepods above all. It also eats small animals without a backbone, mollusks for example, and small fish.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A bird of 150 g needs about 60,000 copepods a day.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The weight of that bird",
+        "stat": {
+         "id": "bird150",
+         "fig": "150",
+         "unit": "g",
+         "as": "150 g",
+         "on": [
+          "wp:Food_and_feeding/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Its food for one day, weighed dry",
+        "other": true,
+        "stat": {
+         "id": "dry30",
+         "fig": "30",
+         "unit": "g",
+         "as": "30 g",
+         "on": [
+          "wp:Food_and_feeding/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Like other auks it looks for food by swimming under water. Recent evidence suggests that it does not filter its prey from the water: guided by sight, it sucks them in.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "a single egg",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the egg is sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28–31",
+        "unit": "days",
+        "as": "roughly a month (28–31 days)",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Sitting on the egg"
+       },
+       {
+        "label": "Age when the young leave the nest",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "26–29",
+         "unit": "days",
+         "as": "26–29 days",
+         "on": [
+          "wp:Breeding/p1/s7"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in a crevice or under a large rock. The birds may carry in small pebbles, or old grass and lichen, or both, to make a rough nest.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A pair often nests in one and the same cavity year after year.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The one egg is pale greenish blue. A 1903 book adds that it is unmarked.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Both parents generally sit on it, in equal shares.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "fly1",
+      "say": "It flies fast and straight. Because its wings are short, they beat quickly and whirr.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "At the colonies it twitters and cackles in many ways. Out at sea it tends to be silent.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "storm1",
+      "say": "Storms late in autumn may sweep them into the North Sea, or further south than they normally winter.",
+      "on": [
+       "wp:Winter/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "storm1b",
+      "say": "A 1903 book: caught by storms, this little bird is not seldom blown inland, to Michigan for instance.",
+      "on": [
+       "storms"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pred1",
+      "say": "At the colonies the Arctic fox and the glaucous gull are its main predators. Other gulls and birds of prey hunt it too.",
+      "on": [
+       "wp:Winter/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "pred1b",
+      "say": "Polar bears, too, have in some cases been reported eating its eggs.",
+      "on": [
+       "wp:Winter/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "which": {
+    "id": "which",
+    "say": "Greenland and Svalbard are each filled whole, for a sentence of Wikipedia’s that has the bird breed there.",
+    "on": [
+     "wp:lead/p1/s3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "GRL",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Greenland"
+     }
+    },
+    {
+     "area": "su-NSV",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Svalbard"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled only for a sentence of Wikipedia’s. Novaya Zemlya and Franz Josef Land, named in the first line below, are not drawn; neither are Nova Scotia and Great Britain, named in the second.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "One of its two subspecies breeds in Greenland, on Svalbard and on Novaya Zemlya; the other on Franz Josef Land.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter they scatter far over the North Atlantic and the Arctic Ocean. The numbers are largest near the edge of the Arctic pack ice. Smaller numbers go south as far as Nova Scotia in the west and the north of Great Britain in the east.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book gives its home as the North Atlantic, on both coasts, and the Polar seas. In North America it has the bird come south in winter to the Middle States or beyond.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers seem to be going down. The fall is not thought, for now, quick enough to worry about over the medium term.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Summer and winter alike, it feeds near the shore. That has made it an important food for Inuit in Labrador, on Baffin Island and in Greenland.",
+      "on": [
+       "wp:Interaction_with_humans/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Kiviaq, an Inuit food of Greenland, is a seal skin stuffed with 300 to 500 of these birds.",
+      "on": [
+       "wp:Interaction_with_humans/p2/s1",
+       "wp:Interaction_with_humans/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The full, airtight skin is closed with seal fat. Then it lies under a heap of rocks while the birds ferment, anything from 3 months to 18.",
+      "on": [
+       "wp:Interaction_with_humans/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Britain’s record count comes from the Farne Islands, from 9 to 11 November 2007, after strong gales from the north: 28,803 flew north on the 11th, and 18,381 on the 9th.",
+      "on": [
+       "wp:Winter/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Usually it is at night that the young leave their nests, and they go at the same time as others of their colony.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Europe it is called the little auk, in North America the dovekie. Its genus, Alle, has no other member.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, described it in 1758 and named it Alca alle.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The word alle is from the Sami name of another bird, the long-tailed duck, and copies the call of that duck’s male. It seems that Linnaeus mixed up the two birds.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Among its old names are sea dove, bullbird, rotch and rotche.",
+      "on": [
+       "wp:Etymology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book spells Dovekie as Dovekey or Dovekee too, and has Rotges beside Rotch and Rotche.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book has the summer adult glossy blue-black above and sooty brown on the throat, with touches of white about the eyes.",
+   "on": [
+    "summer"
+   ],
+   "why": "the line on the breeding plumage says much the same in plainer words, and the page ran long"
+  },
+  {
+   "say": "A 1903 book measures the wing at 4.75 to 5.25 inches, the tail at 1.50 and the tarsus at 0.80.",
+   "on": [
+    "size3"
+   ],
+   "why": "measures of parts in inches; the book’s length and extent stand behind the two figures"
+  },
+  {
+   "say": "A hatchling generally weighs about 21 g; Wikidata has 28 g, marked as a birth weight.",
+   "on": [
+    "wp:Breeding/p1/s6",
+    "wd:P2067"
+   ],
+   "why": "the two sources differ and nothing ranks them; the page ran long, so neither is shown, and the doubts say so"
+  },
+  {
+   "say": "A hatchling cannot keep itself warm and is brooded for about 5 days; after that the parents come only to feed it.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "a third row of days on the ruler, and a hard word to explain; the page ran long"
+  },
+  {
+   "say": "In the Bering Strait a few also breed, on the island of Little Diomede; more are thought to breed on four islands or island groups of the Bering Sea.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "cut for length when the page stood at 1084 words: a small number of birds far from the rest, and the second half is hedged by the article itself"
+  },
+  {
+   "say": "In the breeding season it finds its food near the shore; in winter, by coasts and at the edges of the ice.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "cut for length when the page stood at 1084 words: the line on the Inuit already has it feeding near the shore in summer and winter"
+  },
+  {
+   "say": "A 1903 book heads its account with Little Auk, Sea-dove, Rotch and Rotche as well.",
+   "on": [
+    "H:s"
+   ],
+   "why": "cut for length: the article’s line has these names already, and the caption of the drawing shows “Sea-dove”"
+  },
+  {
+   "say": "The bird’s numbers across the world generally shift a good deal, which is one more reason why the fall is not thought a worry.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "cut for length; the line keeps the fall and what is thought of it"
+  },
+  {
+   "say": "It used to breed on Grímsey, an island a little north of Iceland, and has died out there.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "Where it lives has its four tiles; a place where the bird no longer is"
+  },
+  {
+   "say": "The Norwegian Sea is another water where it is common.",
+   "on": [
+    "wp:Winter/p1/s2"
+   ],
+   "why": "the winter line already tells where the largest and the smaller numbers are"
+  },
+  {
+   "say": "It has been shown to cope with swings in its prey that come with a changing climate by changing how it forages, which probably makes its state harder to judge.",
+   "on": [
+    "wp:Conservation/p1/s2"
+   ],
+   "why": "hard for a child of ten; Conservation keeps the line on its numbers"
+  },
+  {
+   "say": "Newfoundland’s fisher people once hunted it as a last food against starving in winter, stuffed and baked.",
+   "on": [
+    "wp:Interaction_with_humans/p3/s2",
+    "wp:Interaction_with_humans/p3/s3"
+   ],
+   "why": "the page ran long; the Inuit of the line above and the kiviaq among the fun facts tell of the bird as food"
+  },
+  {
+   "say": "In the south of Newfoundland, along the coast, people call it the bull bird, the bully bird or the ice bird.",
+   "on": [
+    "wp:Interaction_with_humans/p3/s1"
+   ],
+   "why": "Its names has three tiles with five lines already"
+  },
+  {
+   "say": "The name sea dove is sometimes used for the black guillemot, a bird related to it.",
+   "on": [
+    "wp:Etymology/p1/s3"
+   ],
+   "why": "a note on another bird"
+  },
+  {
+   "say": "The death of the explorer Knud Rasmussen is put down to food poisoning from kiviaq.",
+   "on": [
+    "wp:Interaction_with_humans/p2/s5"
+   ],
+   "why": "about a person, not about the bird, and no fact for a child’s page"
+  },
+  {
+   "say": "It was once placed in a genus named Plautus; that name was suppressed in 1973.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a matter of naming rules; Its names keeps to the names people used"
+  },
+  {
+   "say": "The birds of Franz Josef Land are a little larger than the others.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "a detail of one subspecies; the article gives no figure for it"
+  },
+  {
+   "say": "A 1903 book measures the egg at 1.60–1.85 by 1.10–1.25 inches.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a measure in inches that is no figure of the proved data; the line on the egg keeps its colour"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 19–21 cm, the 1903 book 8.50 inches, which is 21.6 cm and lies just above Wikipedia’s span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wingspan: Wikipedia gives 34–38 cm, Wikidata 0.32 metre (its source is a paper on the flight muscles of the Atlantic puffin), the 1903 book an extent of 15.50 inches, which is 39.4 cm; the game card prints 40. No two agree. Wikipedia’s stands on the face, Wikidata’s right under it, the book’s behind the “i”.",
+  "The weight: Wikipedia’s 130–200 g is the adult’s; the bird of 150 g in the sentence on food lies inside it. Wikidata’s only mass is 28 gram, marked “birth weight”; the article has hatchlings at about 21 g. The two differ and neither is shown.",
+  "The clutch: the article and the 1903 book both have one egg. The article’s stands as the figure; the book is cited in the line on the egg for its word “unmarked”.",
+  "Days on the egg: the article’s sentence gives a span of 28 to 31 days, which it calls roughly a month, and then has the first chicks out of the egg at about day 25, which does not fit. The page shows the span the sentence gives for the sitting and leaves the 25 out.",
+  "“Boreal”: the lead adds “or northern” to the book’s word, as its plain meaning; no source in hand explains the word.",
+  "The lead’s third line: the article says no other auk of the Atlantic has this bird’s size, and sets it at half a puffin’s; the page does not say “the smallest”, which the sentence does not carry.",
+  "The food’s 60,000: the article writes the figure with a tilde; the page says “about”. The build has no unit for copepods, so the figure stands in a line (a request is written).",
+  "The map: the 1903 book names no land that the rule of names fills. Its “North Atlantic, both coasts, and Polar seas” is water; “in North America S. in winter to the Middle States or beyond” is a limit, and filling the continent as a winter land would say far more than the book; Michigan is where storms blow the bird. All three are listed as not drawn.",
+  "The map, from the article: Greenland and Svalbard are filled as “Breeds” for the opening’s sentence on the subspecies (clause “named”). Novaya Zemlya and Franz Josef Land are not filled: the set has no area of those names (both belong to its Arkhangel’sk, which filled whole would mislead). Great Britain and Nova Scotia are ends of the winter range that would stand apart from the two fills. Little Diomede Island is named for a small number of birds; Grímsey for birds that are gone; Newfoundland for birds blown ashore; Baffin Island, Labrador and eastern Canada in a sentence about people’s food.",
+  "Winter: one sentence of the article has all the birds move south for the winter into the northern North Atlantic; the opening has the greatest numbers wintering in the Arctic, by the pack ice. The page follows the opening, which says more.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s part on conservation names no status and no year; it says the numbers appear to fall, which the page tells.",
+  "The picture: an outline of the head, lettered “Sea-dove, nat. size” in the book. Its description and credit are written from the cut and are still to be read by a reader of pictures.",
+  "The food picture: “crustaceans” under the shrimp is a new pair, still to be read by a reader of pictures; a shrimp was read before as a stand-in for “minute crustaceans”. The build has no picture of a fish or a mollusk.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and the mass marked as a birth weight (above).",
+  "The record count: a first wording set “the record for Britain” right after the figure of the 9th, and a second reader doubted which figure was meant. The fun fact now calls the count of 9 to 11 November the record, as the article’s sentence does, and gives the two days’ figures after it.",
+  "Habitat has no part: the article has two sentences for it. The scree slopes of the colonies stand in the lead; that it feeds near the shore stands in the line on the Inuit; the ice edges of winter are among the candidates.",
+  "Length: 54 statements and 1000 words on the face. The first build had 56 statements and 1084 words; two lines of Where it lives were cut, and seven lines and notes were shortened. What was cut is among the candidates."
+ ],
+ "status_read": []
+}

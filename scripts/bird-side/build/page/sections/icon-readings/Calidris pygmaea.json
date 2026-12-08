@@ -1,0 +1,14 @@
+{
+ "bird": "Calidris pygmaea",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "shrimp",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled, with a ringed (segmented) back, a round eye, a pointed head spike, long feelers swept back, small legs under the body and a tail fan (could also be: a crayfish or small lobster (less likely: no big claws are drawn))",
+   "verdict": "fits",
+   "note": "The picture is a shrimp, with curled ringed body, long feelers, small legs and tail fan and no big claws.",
+   "round": "icons-701"
+  }
+ ]
+}

@@ -135,8 +135,9 @@ def items_of(bird):
     refs_of = lambda ids: [r for fid in ids for r in bird.fact(fid)['refs']]
     for n, note in enumerate(bird.notes, 1):
         out.append({'id': 'note-%d' % n, 'kind': 'note', 'part': note['part'], 'line': note['text'], 'grounds': sections.note_grounds(bird, note), 'rests_on': refs_of(note['of'])})
-    for n, m in enumerate(bird.map_reads, 1):      # a place of the map that rests on a sentence of Wikipedia's is read like a book's line (S1)
-        out.append({'id': 'map-%d' % n, 'kind': 'map', 'part': 'range', 'line': m['text'], 'grounds': [bird.ground(m['on'])], 'rests_on': [m['on']]})
+    for n, m in enumerate(bird.map_reads, 1):      # a place of the map that rests on a sentence of Wikipedia's is read like a book's line (S1);
+        out.append({'id': 'map-%d' % n, 'kind': 'map', 'part': 'range', 'line': m['text'],     # and, for a bird after the twenty, a place its book fills
+                    'grounds': [bird.ground(m['on'])] + m.get('more', []), 'rests_on': [m['on']]})
     for n, m in enumerate(bird.status_reads, 1):   # a sentence that speaks of a status and is not shown beside Wikidata's: does it state another status, or a newer year? (S3)
         out.append({'id': 'status-read-%d' % n, 'kind': 'status', 'part': 'conservation', 'line': m['text'], 'grounds': [bird.ground(m['on'])], 'rests_on': [m['on']]})
     for n, said in enumerate(bird.said, 1):        # a title or a name that says something of the bird is read like a line

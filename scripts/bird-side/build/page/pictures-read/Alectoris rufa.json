@@ -1,0 +1,25 @@
+{
+ "bird": "Alectoris rufa",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf783",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one plump bird seen from the side, crouching low with its head stretched forward to the right. It has a short bill, a dark band that runs from the eye round a pale throat, and bold curved bars on its flank; leafy plants stand behind it and grass at its feet.",
+   "agrees": true,
+   "remark": "The figure is an uncoloured wood engraving of one plump partridge in side view, its body sloping down from a raised tail at the upper left to a lowered, forward-held head at the right, the legs bent in a stooping, crouched stance. The short curved bill, the dark band that runs from the bill through the eye and down round a white throat, and the bold curved bars on the flank are all there, with broad-leaved plants behind and a tuft of grass by the rear foot. It leaves out the speckled dark collar that spreads below the throat band over the neck and breast, the pale stripe above the eye, the raised tail and the scaly, clawed feet; a visitor might also want to hear that the print has no colour, so the red legs and bill of the bird named beneath it (THE RED-LEGGED PARTRIDGE) do not show.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf783",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 503, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page prints 503 at the right, beside the running head PHASIANIDAE, and the figure fills the upper half of the page above the heading THE RED-LEGGED PARTRIDGE, so the page number and the place given are right. I searched all four quarters and found no readable name, initials or monogram, only hatching strokes and plant and ground squiggles along the lower edge, so the statement that no maker's name was read holds. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

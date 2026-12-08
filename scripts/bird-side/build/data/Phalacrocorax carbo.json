@@ -1,0 +1,888 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phalacrocorax carbo",
+ "common": "Great Cormorant",
+ "card": {
+  "id": 393,
+  "common": "Great Cormorant",
+  "set": "asia",
+  "points": 6.0,
+  "wingspan_cm": 145,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "People in China and Japan have used cormorants to fish for over 2000 years.",
+  "power": "You may move 1 [fish] from this bird to your supply. Then, roll any 2 [die]. If any are [fish], cache 1 [fish] on this bird from the supply.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 589,
+   "page": "361",
+   "lines": [
+    [
+     589,
+     2
+    ],
+    [
+     589,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "361",
+     "text_layer": "THE COMMON CORMORANT. Phalacrocorax carbo (Linnceus).",
+     "text": "THE COMMON CORMORANT. Phalacrócorax cárbo (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Phalacrocorax carbo (Linnceus)",
+       "scan": "Phalacrócorax cárbo (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Common Cormorant”, Phalacrócorax cárbo (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n588/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 589,
+   "page": "361",
+   "lines": [
+    [
+     589,
+     4
+    ],
+    [
+     589,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "361",
+     "text_layer": "The Great, or Black Cormorant, as it is sometimes called to distinguish it from the smaller Green Cormorant or Shag, is common and generally distributed along the greater part of the British coast-line, and until 1825-27 some 50 or 60 pairs used to nest on the trees at Fritton, Suffolk.",
+     "text": "The Great, or Black Cormorant, as it is sometimes called to distinguish it from the smaller Green Cormorant or Shag, is common and generally distributed along the greater part of the British coast-line, and until 1825–27 some 50 or 60 pairs used to nest on the trees at Fritton, Suffolk.",
+     "differences": [
+      {
+       "text_layer": "1825-27",
+       "scan": "1825–27"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n588/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n588/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 589,
+   "page": "361",
+   "lines": [
+    [
+     589,
+     14
+    ],
+    [
+     589,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "361",
+     "text_layer": "Apart from the sea-coast, the Cormorant not infrequently nests inland: notably on the bold rock near Towyn known as Craig-yderyn, and on several lakes in Ireland, sometimes breeding in company with Herons on trees.",
+     "text": "Apart from the sea-coast, the Cormorant not infrequently nests inland: notably on the bold rock near Towyn known as Craig-y-deryn, and on several lakes in Ireland, sometimes breeding in company with Herons on trees.",
+     "differences": [
+      {
+       "text_layer": "Craig-yderyn",
+       "scan": "Craig-y-deryn"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n588/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n588/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     1
+    ],
+    [
+     590,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "This species is found in tlie Faeroes, Iceland, and Greenland up to about 70° N. lat.; while it is generally distributed over Europe, and breeding-colonies are to be found in situations widely different in character, such as ledges of cliffs, the swampy meres of Holland, and the inundated forests of the valley of the Danube.",
+     "text": "This species is found in the Færoes, Iceland, and Greenland up to about 70° N. lat.; while it is generally distributed over Europe, and breeding-colonies are to be found in situations widely different in character, such as ledges of cliffs, the swampy meres of Holland, and the inundated forests of the valley of the Danube.",
+     "differences": [
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      },
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     5
+    ],
+    [
+     590,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "It is found all over Asia",
+     "text": "It is found all over Asia",
+     "differences": []
+    },
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "except in the high north — and usually nests on trees; while in Australia and New Zealand the representative is a doubtfully distinct form, P. novcE-hollandiiT:.",
+     "text": "except in the high north—and usually nests on trees; while in Australia and New Zealand the representative is a doubtfully distinct form, P. novæ-hollandiæ.",
+     "differences": [
+      {
+       "text_layer": "north — and",
+       "scan": "north—and"
+      },
+      {
+       "text_layer": "novcE-hollandiiT:.",
+       "scan": "novæ-hollandiæ."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     8
+    ],
+    [
+     590,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "Our bird is said to have occurred in South Africa, and is common in the north of that continent.",
+     "text": "Our bird is said to have occurred in South Africa, and is common in the north of that continent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     10
+    ],
+    [
+     590,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "In America it inhabits the Atlantic coast, from Hudson Bay to New Jersey, but it has not yet been noticed on the Pacific.",
+     "text": "In America it inhabits the Atlantic coast, from Hudson Bay to New Jersey, but it has not yet been noticed on the Pacific.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     12
+    ],
+    [
+     590,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "The nest is a large structure composed of sticks and grass or waterplants, mixed, when near the coast, with masses of sea-weed; the eggs, laid in this country in the latter half of April or in May, and 3-5 in number, are oblong, rough in texture, and have a pale blue under-shell with a chalky-white coating: measurements 275 by I '6 in.",
+     "text": "The nest is a large structure composed of sticks and grass or water-plants, mixed, when near the coast, with masses of sea-weed; the eggs, laid in this country in the latter half of April or in May, and 3–5 in number, are oblong, rough in texture, and have a pale blue under-shell with a chalky-white coating: measurements 2·75 by 1·6 in.",
+     "differences": [
+      {
+       "text_layer": "waterplants",
+       "scan": "water-plants"
+      },
+      {
+       "text_layer": "275 by I '6",
+       "scan": "2·75 by 1·6"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     17
+    ],
+    [
+     590,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "Many birds usually congregate at the breeding-places, which, as already indicated, are to be found on high cliffs, low islets, bushes or trees.",
+     "text": "Many birds usually congregate at the breeding-places, which, as already indicated, are to be found on high cliffs, low islets, bushes or trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     19
+    ],
+    [
+     590,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "In 1882 a pair hatched two young in the Zoological Society Gardens, Regent's Park, and it was observed that after the male had been fed and retained the fish for about an hour, he mounted the side of the nest and opened his capacious mouth, which the young bird entered as far as its outstretched wings would allow, and helped itself to the macerated food in the old one's crop.",
+     "text": "In 1882 a pair hatched two young in the Zoological Society Gardens, Regent’s Park, and it was observed that after the male had been fed and retained the fish for about an hour, he mounted the side of the nest and opened his capacious mouth, which the young bird entered as far as its outstretched wings would allow, and helped itself to the macerated food in the old one’s crop.",
+     "differences": [
+      {
+       "text_layer": "Regent's",
+       "scan": "Regent’s"
+      },
+      {
+       "text_layer": "one's",
+       "scan": "one’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     25
+    ],
+    [
+     590,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "The parents had been trained by Capt. F. H. Salvin for catching fish: a practice pursued as a sport in this country since the time of the Stuart sovereigns; while, as a business, it has been followed in China and Japan from time immemorial.",
+     "text": "The parents had been trained by Capt. F. H. Salvin for catching fish: a practice pursued as a sport in this country since the time of the Stuart sovereigns; while, as a business, it has been followed in China and Japan from time immemorial.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     37
+    ],
+    [
+     590,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "Length about 36 in.; wing 14-5 in.",
+     "text": "Length about 36 in.; wing 14·5 in.",
+     "differences": [
+      {
+       "text_layer": "14-5",
+       "scan": "14·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     37
+    ],
+    [
+     590,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "Length about 36 in.",
+     "text": "Length about 36 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "label": "Length",
+   "value": "36",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "91.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     37
+    ],
+    [
+     590,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "wing 14-5 in.",
+     "text": "wing 14·5 in.",
+     "differences": [
+      {
+       "text_layer": "14-5",
+       "scan": "14·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "14·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "36.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     28
+    ],
+    [
+     590,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "The nestlings are blind for a fortnight or more after being hatched.",
+     "text": "The nestlings are blind for a fortnight or more after being hatched.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     30
+    ],
+    [
+     590,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "The adult has the upper head and neck black, with many hairlike white feathers, and those on the occiput lengthen and form a crest in spring; throat white \\ gular pouch yellow; mantle bronze-brown and black; quills, and the tail of fourteen feathers, black; under parts rich bluish-black, except a white patch on the thigh, which is assumed very early in spring and lost in summer; irides emeraldgreen.",
+     "text": "The adult has the upper head and neck black, with many hair-like white feathers, and those on the occiput lengthen and form a crest in spring; throat white; gular pouch yellow; mantle bronze-brown and black; quills, and the tail of fourteen feathers, black; under parts rich bluish-black, except a white patch on the thigh, which is assumed very early in spring and lost in summer; irides emerald-green.",
+     "differences": [
+      {
+       "text_layer": "hairlike",
+       "scan": "hair-like"
+      },
+      {
+       "text_layer": "white \\ gular",
+       "scan": "white; gular"
+      },
+      {
+       "text_layer": "emeraldgreen",
+       "scan": "emerald-green"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 590,
+   "page": "362",
+   "lines": [
+    [
+     590,
+     36
+    ],
+    [
+     590,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 590,
+     "page": "362",
+     "text_layer": "The sexes are alike in plumage, but the male is larger, brighter in colour, and has the longer crest.",
+     "text": "The sexes are alike in plumage, but the male is larger, brighter in colour, and has the longer crest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "nest2",
+     "nest3",
+     "nest4",
+     "range2",
+     "range3",
+     "nest5",
+     "nest6",
+     "food1",
+     "food2",
+     "size1",
+     "number1",
+     "number2",
+     "nest7",
+     "look1",
+     "look2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 589,
+   "parts": [
+    [
+     "From Flamborough northward",
+     "Shag predominates."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 590,
+   "parts": [
+    [
+     "The young bird",
+     "second year."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 590,
+   "parts": [
+    [
+     "There are records",
+     "and feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "nest2",
+  "nest3",
+  "nest4",
+  "range2",
+  "range3",
+  "nest5",
+  "nest6",
+  "food1",
+  "food2",
+  "size1",
+  "number1",
+  "number2",
+  "nest7",
+  "look1",
+  "look2"
+ ]
+}

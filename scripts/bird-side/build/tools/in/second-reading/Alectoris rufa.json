@@ -1,0 +1,87 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line is set in full capitals, as the words give it. Second line is in capitals and small capitals (type style) with the acute accents on the A and the U and the ligature in Linnæus, all as given.",
+   "words": "THE RED-LEGGED PARTRIDGE. Cáccabis rúfa (Linnæus)."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "This species—often called the French Partridge—belongs to a well-defined group; the members of which resemble each other in their partiality for dry or mountainous districts, their main pattern of coloration, the similarity of the sexes in plumage, and the presence of blunt spurs on the legs of the males."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Par-tridge is divided at a line end; 1770 is in old-style figures.",
+   "words": "The Red-legged Partridge was successfully acclimatized in England about 1770, when large numbers of eggs were hatched under domestic fowls on two estates in Suffolk; and as the result of this and subsequent introductions it is now thoroughly established, not only in the above county, but also in Norfolk, Lincolnshire, Cambridgeshire, Essex, some of the Midlands, and on dry ground along both sides of the Thames valley."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In the centre, east, and south of France it is generally distributed, and it is the only red-legged species indigenous to the Spanish Peninsula."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "The Red-legged Partridge is also found in the Azores, Madeira, and on the island of Gran Canaria: probably introduced by the early settlers."
+  },
+  "range4-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "the Apennines its progress",
+     "picture_has": "the Apennines. its progress",
+     "class": "punctuation"
+    }
+   ],
+   "note": "UNCERTAIN, not a firm reading. Directly after 'Apennines', on the baseline, the picture shows a small round dot where the words have nothing. It is smaller and greyer than the full stops of the same line (for instance the one after 'settlers') and may be a speck in the paper or a worn point or comma; I cannot tell which from the picture. Everything else agrees, including the semicolons and the single curly quotation marks round French.",
+   "words": "In the Alps and the Apennines its progress eastward is barred by the presence of the larger and stronger C. saxatilis, which also occupies Sicily; Sardinia is held by the Barbary Partridge; but the Balearic Islands, Elba, Corsica, and part of North-western Italy are left to the ‘French’ bird.",
+   "then": "kept: enlarged to 400 %, the dot after “Apennines” is a pale speck, far smaller and paler than the points over the letters i beside it; a small-letter “its” follows in the same sentence; it is read as a speck of the paper and no stop"
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Few species bear confinement better, for thousands of birds are carried about in cages during the greater part of their lives, owing to the southern practice of using them to lure their wild relatives within shot."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The print divides brush- / wood at a line end, so it does not show whether the word has a hyphen of its own; the words give brushwood (taken as one word by the line-end rule). mea- / surements is also divided. The en rule in 15–18 and the raised points in 1·6 and 1·25 are as given.",
+   "words": "The scanty nest is usually on grassy banks, often in thick brushwood, and not infrequently in the side or on the top of a stack; the 15–18 eggs are yellowish-white, speckled with rufous-brown: measurements 1·6 by 1·25 in."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists of leaves, seeds and insects, obtained chiefly on waste land of a drier and more open nature than that frequented by the Grey Partridge."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "The Red-legged Partridge occasionally perches on trees, and may often be seen on gates and palings."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "The note is a grating chuk, chuk, chukar."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised points in 13·5 and 6·25; the print has a thin space before the semicolon (width of space only).",
+   "words": "Length 13·5 in.; wing 6·25 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 13·5 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 6·25 in."
+  },
+  "incub1-1": {
+   "same": true,
+   "words": "Incubation lasts 23 days."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "spur- / knobs falls at a line end in the print, so the hyphen the words give cannot be told apart from a line-end division; the hyphen itself is printed. All semicolons and the other hyphens (hair-brown, tail-feathers, pearl-grey, fawn-colour) agree.",
+   "words": "The adult male has the bill red; crown grey; a black streak from each eye backwards and downwards to a gorget of the same colour; general upper parts hair-brown; tail-feathers chestnut; throat white; breast pearl-grey; belly fawn-colour; flanks greyish, handsomely barred with black and chestnut; legs red, with rudimentary spur-knobs."
+  },
+  "female1-1": {
+   "same": true,
+   "words": "The female is rather smaller and duller in colour, without any knobs on her legs."
+  }
+ }
+}

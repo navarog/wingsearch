@@ -1,0 +1,871 @@
+{
+ "bird": "Spatula discors",
+ "slug": "blue-winged-teal",
+ "name": "Blue-Winged Teal",
+ "sources": {
+  "wikipedia": "Blue-winged_teal",
+  "wikidata": "Q28106778"
+ },
+ "why": [
+  "The lead is the wing the bird is named for: Wikipedia gives both sexes sky-blue wing coverts, and the 1903 book says the female keeps that blue and is told by it among the ducks it treats. The male’s white crescent, behind one of the book’s names, stands beside it.",
+  "The book’s account is short, so each of its ten passages is used: the look, two measures on a ruler beside Wikipedia’s, the range (the map), the nest and eggs, and the note on the Garganey. Wikipedia carries the habitat, the food and the calendar of the year. The page has no picture: the packet names no figure of the book for this bird."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The sky-blue wing",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Male and female alike have wing coverts of sky-blue. Both have a green speculum too, and yellow legs.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book on the grown male: the wing coverts are sky-blue, and so are the outer webs of some of the scapulars. The speculum is rich green, set between white tips of the greater coverts and the secondaries.",
+      "on": [
+       "wing"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The 1903 book says the female keeps the sky-blue on her wing coverts, and much of the other wing markings. So she is easy to tell among “our Ducks”, it adds, except from the female of the one it calls cyanoptera.",
+      "on": [
+       "female"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A grown male’s head is greyish blue, with a white crescent on the face.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "The 1903 book: “a large, white, black-edged crescent in front of eye”. White-faced Teal is one of the names it lists for the bird.",
+      "on": [
+       "head",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "40",
+        "unit": "cm",
+        "as": "40 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "58",
+        "unit": "cm",
+        "as": "58 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "370",
+        "unit": "g",
+        "as": "370 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "Its wingspan",
+        "kind": "span"
+       },
+       {
+        "label": "“Extent” in the 1903 book",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        },
+        "kind": "span"
+       }
+      ],
+      "note": "Wikipedia’s length lies inside the span of the 1903 book. The book’s “extent” is a larger figure than Wikipedia’s wingspan."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male’s body is light brown and his tail black; near the rear he has a white patch. The brown of a grown female is mottled, and she is whitish where her bill begins.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The 1903 book on the grown male: head deep leaden-grey with a purplish gloss, blackening on top; bill greyish-black; feet dingy yellow, with dusky webs and claws; iris brown.",
+      "on": [
+       "head",
+       "bare"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives along the shore more often than out on open water. It prefers water that is calm, or a sluggish current, to fast water.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Inland, its waters are marshes, ponds, pools, lakes and shallow streams, thick with plants that stand up out of the water.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is found above all on prairies and parklands of the north. On the Dakotas’ mixed-grass prairies, and on those of Canada’s prairie provinces, it is the duck that is most abundant.",
+      "on": [
+       "wp:Habitat/p4/s1",
+       "wp:Habitat/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "A 1903 book: like the Pintail and the Shoveller, it nests abundantly in North Dakota.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Nests are built on dry ground where grass grows: in hayfields, sedge meadows and bluegrass meadows, for example. Open water is generally no more than several hundred yards off, though nests have been found up to 1.61 km from it.",
+      "on": [
+       "wp:Habitat/p2/s2",
+       "wp:Habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "For a rest it uses a mud flat, a bare stretch of shore, a fallen tree’s trunk or limbs, a muskrat house, or a rock that sticks out above the water.",
+      "on": [
+       "wp:Habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_habits/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_habits/p1/s4",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_habits/p1/s4",
+        "from": "crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a shrimp for “crustaceans”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is plant matter: the seeds, or the leaves and stems, of muskgrass, widgeongrass, duckweed, smartweed, pondweed, grass and sedge.",
+      "on": [
+       "wp:Food_habits/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A quarter of its food is animal matter: insects, crustaceans and mollusks, for example.",
+      "on": [
+       "wp:Food_habits/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It feeds at the surface, dabbling where the water is shallow, at the edge of a marsh or of open water. The feeding places it prefers are fields, mud flats, and shallows with floating plants, plants just under the surface, and plenty of small water animals.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Food_habits/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "10–12",
+        "unit": "eggs",
+        "as": "generally lay 10 to 12 eggs",
+        "on": [
+         "wp:Reproduction/p3/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "8–10 or more",
+         "to": "8–10 or more"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "21–27",
+        "unit": "days",
+        "as": "21 to 27 days",
+        "on": [
+         "wp:Reproduction/p3/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An egg’s length",
+        "stat": {
+         "id": "egg-len",
+         "fig": "3.8–5.2",
+         "unit": "cm",
+         "as": "3.8–5.2 cm",
+         "on": [
+          "wp:Reproduction/p3/s5"
+         ]
+        }
+       },
+       {
+        "label": "An egg’s width",
+        "stat": {
+         "id": "egg-wid",
+         "fig": "2.9–3.7",
+         "unit": "cm",
+         "as": "2.9–3.7 cm",
+         "on": [
+          "wp:Reproduction/p3/s5"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it has a shallow hollow in the ground, with a lining of down and grass. Plants usually stand all round it.",
+      "on": [
+       "wp:Reproduction/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has the nest on the ground, made of weeds, grass and down.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The 1903 book calls the eggs pale buff or creamy. For their measures it prints “1.75–1.90 × 1.30–1.40”, and names no unit there.",
+      "on": [
+       "nest"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Late nests and second attempts have much smaller clutches: five to six eggs on average. Yearling hens, too, tend to have smaller clutches.",
+      "on": [
+       "wp:Reproduction/p3/s2",
+       "wp:Reproduction/p3/s3",
+       "wp:Reproduction/p3/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the fall it is generally the first duck to go south; in spring, generally the last to come back north.",
+      "on": [
+       "wp:Behavior/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Grown males leave the breeding grounds well ahead of the grown females and the young birds. After mid-September, most of the flocks seen are largely females and young.",
+      "on": [
+       "wp:Behavior/p2/s2",
+       "wp:Behavior/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It travels in flocks, to winter south of where it breeds. On the way, some birds may fly a long way over the open ocean.",
+      "on": [
+       "wp:Distribution/p3/s1",
+       "wp:Distribution/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A male calls with a short whistle, a female with a soft quack.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "North America",
+       "to": "North America"
+      }
+     },
+     {
+      "area": "USA",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "also breeds indefinitely in its U. S. range",
+       "to": "also breeds indefinitely in its U. S. range"
+      }
+     },
+     {
+      "area": "US-ND",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range",
+       "from": "nests abundantly in N. Dakota",
+       "to": "nests abundantly in N. Dakota"
+      }
+     },
+     {
+      "area": [
+       "sub-caribbean",
+       "con-south-america"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map4",
+       "word": "range",
+       "from": "winters S. and to West Indies and northern South America",
+       "to": "winters S. and to West Indies and northern South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "chiefly E. of the Rocky Mts.",
+       "to": "scarce on the Pacific coast"
+      },
+      "why": "a range of mountains and a coast, and no area of the map’s set has either name; North America is filled whole for other words of the book"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "abundant in the U. S. southerly in winter",
+       "to": "abundant in the U. S. southerly in winter"
+      },
+      "why": "the United States are filled as “Breeds” for other words of the book, and the book does not say which states it means by “southerly”; so no land is turned into a winter land for these words"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "casual in Europe",
+       "to": "casual in Europe"
+      },
+      "why": "the book says the bird is only casual there, a stray visitor"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole, though the book says chiefly east of the Rocky Mountains. The United States are marked “Breeds” as a whole country, though the book speaks only of the bird’s range within them; three of the states are then marked “Winters” for a sentence of Wikipedia’s. The West Indies are drawn as the Caribbean, and South America is filled whole, though the book names only its north.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-FL",
+      "US-LA",
+      "US-TX"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Behavior/p2/s6",
+      "from": "Florida, Louisiana, and Texas"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1903, but for two sentences of Wikipedia’s: they mark Florida, Louisiana and Texas, and the seven lands of Central America from Belize to Panama, as winter lands. The far north that the first line below leaves out of the range is filled all the same. Texas is all “Winters”, though that line has the bird breed in its north; California stays “Breeds”, though the second line has it winter in the south of that state.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds between southern Alaska and Nova Scotia, and as far south as northern Texas. North America is its range, all but western and northern Alaska, the north of Yukon and of the Northwest Territories, and the north-east of Canada.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "On the west coast and in the desert southwest it is rare. A 1903 book has it chiefly east of the Rocky Mountains and scarce on the Pacific coast.",
+      "on": [
+       "wp:Distribution/p1/s2",
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter it lives from southern California to the west and south of Texas, on the Gulf Coast and the Atlantic Coast, in the Caribbean, and southward into Central America and South America. Often it is seen wintering far to the south, in Brazil and in central Chile.",
+      "on": [
+       "wp:Distribution/p3/s4",
+       "wp:Distribution/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Now and then a stray reaches Europe; in Britain and Ireland strays have come every year in recent years. The 1903 book called it “casual in Europe”.",
+      "on": [
+       "wp:Distribution/p3/s3",
+       "range"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and enemies",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its common predators include badgers, skunks, minks, weasels, raccoons, foxes, coyotes, magpies, crows, cats, dogs, snapping turtles, snakes and people.",
+      "on": [
+       "wp:Predators/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Within 12 hours of hatching, a duckling is able to walk to the water. It does not fledge before 6 to 7 weeks.",
+      "on": [
+       "wp:Reproduction/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "While the eggs are being sat on, the male leaves his mate. He moves to cover that suits molting, and there he is unable to fly for 3 to 4 weeks.",
+      "on": [
+       "wp:Reproduction/p3/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says its eggs cannot be told from the European Garganey’s, and calls this bird the Garganey’s American representative.",
+      "on": [
+       "nest",
+       "garganey"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, was the first to describe it formally. That was in 1766, in his Systema Naturae’s twelfth edition, and the name he made for it was Anas discors.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In Latin, discors means “different” or “at variance”; a 1903 book puts it as “discordant”. Spatula, the genus it was later moved into, means “spoon” or “spatula” in that language.",
+      "on": [
+       "wp:Taxonomy/p1/s7",
+       "H:s",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book lists it as Q. discors and gives it four English names: Blue-winged Teal, Blue-wing, White-faced Teal and Summer Teal.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It avidly eats seeds of mud-flat plants such as millet, nutgrass, smartweed and rice cut-grass.",
+   "on": [
+    "wp:Food_habits/p1/s3"
+   ],
+   "why": "a second list of plants; the page was over sixty statements, and Food keeps to one list"
+  },
+  {
+   "say": "It nests late, too: it is one of the last of the dabbling ducks to do so, generally from April 15 to May 15.",
+   "on": [
+    "wp:Reproduction/p2/s1"
+   ],
+   "why": "the page was over sixty statements; Behaviour keeps the fall and the spring of its calendar"
+  },
+  {
+   "say": "Hardly any nest is begun once the middle of July is past.",
+   "on": [
+    "wp:Reproduction/p2/s2"
+   ],
+   "why": "a detail of the calendar that went with the line above"
+  },
+  {
+   "say": "In one study, mammals were behind about half of the nests that failed, and two-thirds of those losses were the work of striped and spotted skunks. Every nest lost to a bird was put down to crows or to magpies.",
+   "on": [
+    "wp:Predators/p2/s1",
+    "wp:Predators/p2/s2",
+    "wp:Predators/p2/s3"
+   ],
+   "why": "one study; the page was over sixty statements, and the line on predators names the animals"
+  },
+  {
+   "say": "Nests on grazed land succeeded 47% of the time, on ungrazed land 14%; Erik Fritzell reported that nests in light or sparse cover did better than nests in heavy cover.",
+   "on": [
+    "wp:Habitat/p3/s3",
+    "wp:Habitat/p3/s4"
+   ],
+   "why": "one report, and the two shares say little without the study’s setting; weighed as a ruler and left out"
+  },
+  {
+   "say": "The down that lines a Garganey’s nest is said to have white tips, the 1903 book goes on, and that of another teal, N. crecca, none. The writer thought it “very likely” that the down of the Blue-wing and of the Green-wing differ in the same way.",
+   "on": [
+    "garganey"
+   ],
+   "why": "an old writer’s guess about nest down, hard for a child of ten; the passage is used in the fun fact on the eggs"
+  },
+  {
+   "say": "A 1903 book has it winter southward, and on to the West Indies and northern South America; in winter it is abundant “in the U. S. southerly”.",
+   "on": [
+    "range"
+   ],
+   "why": "the map’s legend shows these words of the book, and the list of what is not drawn the rest"
+  },
+  {
+   "say": "After a DNA study published in 2009, the genus Anas was split into four; this bird was one of ten species moved to Spatula, a genus brought back into use, which Friedrich Boie had first proposed in 1822.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "needs “genus” explained to a child of ten; Its names keeps what the word Spatula means"
+  },
+  {
+   "say": "In good habitat they nest communally.",
+   "on": [
+    "wp:Habitat/p2/s5"
+   ],
+   "why": "one short sentence that the article does not explain; Habitat has four tiles"
+  },
+  {
+   "say": "Winter finds it on shallow freshwater marshes inland, and on marshes of brackish and salt water.",
+   "on": [
+    "wp:Habitat/p2/s1"
+   ],
+   "why": "Habitat has four tiles; the winter lands stand under Range"
+  },
+  {
+   "say": "Heavy stands of cattails and bulrushes often serve it as cover to escape into, and while molting it often stays among wide beds of them.",
+   "on": [
+    "wp:Habitat/p3/s1",
+    "wp:Habitat/p5/s2"
+   ],
+   "why": "Habitat has four tiles"
+  },
+  {
+   "say": "It molts twice a year, and a third time in its first year.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "says little to a child without what a molt is; Size and look has three tiles of figures and looks"
+  },
+  {
+   "say": "Young birds often start to court late in January or early in February. On the spring journey, before they reach the breeding grounds, they court more actively than most other ducks do.",
+   "on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "the page was over sixty statements; Behaviour keeps the journeys and the voice"
+  },
+  {
+   "say": "In September large numbers turn up on the wintering grounds of Texas, Louisiana and Florida.",
+   "on": [
+    "wp:Behavior/p2/s6"
+   ],
+   "why": "the map marks the three states for this sentence, and its legend names them"
+  },
+  {
+   "say": "In Europe its yellow legs tell it from other small ducks, such as the common teal and the garganey.",
+   "on": [
+    "wp:Distribution/p3/s3"
+   ],
+   "why": "the lead gives the yellow legs already; Range keeps the strays"
+  },
+  {
+   "say": "It can breed once its first winter is over.",
+   "on": [
+    "wp:Reproduction/p3/s7"
+   ],
+   "why": "a bare fact of age; Nesting is full"
+  },
+  {
+   "say": "In the north its numbers fall steadily from early September into early November. Farther south, on the middle stretch of the journey, the birds tend to stay through September and thin out fast in October; a few are left until December.",
+   "on": [
+    "wp:Behavior/p2/s4",
+    "wp:Behavior/p2/s5"
+   ],
+   "why": "a calendar by regions that the article does not name; the line on who leaves first says more of the bird"
+  },
+  {
+   "say": "At Delta Marshes in Manitoba, unusually cold weather put nesting back by a week in 1950.",
+   "on": [
+    "wp:Reproduction/p2/s3",
+    "wp:Reproduction/p2/s4"
+   ],
+   "why": "one marsh in one year"
+  },
+  {
+   "say": "It commonly lives in wetlands where bulrush, cattail, pondweed, sedges and widgeongrass are the main plants, and it favours bluegrass for nesting.",
+   "on": [
+    "wp:Habitat/p5/s1",
+    "wp:Habitat/p5/s3"
+   ],
+   "why": "a list of plants; the line on where nests are built names the meadows"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: Wikipedia gives 58 cm (the card prints 58 too). The 1903 book’s “extent” is 26.00–30.00 inches, 66.0–76.2 cm: its lower end is 8 cm above Wikipedia’s figure. Both stand on one ruler, and the note under it says that the book’s figure is the larger. The passage does not say what “extent” measures; the page takes it for the spread of the wings and keeps the book’s word in the row’s name.",
+  "The length: Wikipedia’s 40 cm lies inside the book’s 15.00–16.00 inches (38.1–40.6 cm). No disagreement.",
+  "Whose measures the book’s are: its length and extent follow the female’s description with no mark that says whose they are. The page names them as the book’s, never as a male’s or a female’s.",
+  "The clutch: Wikipedia has 10 to 12 with “generally”; the 1903 book “8–10 or more”. Both are shown, Wikipedia’s on the face and the book’s right under it.",
+  "The eggs’ size: Wikipedia gives a length and a width in centimetres (the ruler). The book prints “1.75–1.90 × 1.30–1.40” with no unit in the passage; its other measures are inches, and as inches these would lie inside Wikipedia’s spans, but the page does not turn them into metric: it shows the book’s figures and says that no unit is named.",
+  "The passage on the Garganey begins “They”: read as the eggs, which the passage before it (the nest) ends on. The fun fact rests on both passages so that its reader sees the two together.",
+  "The book’s “cyanoptera” is a Latin name alone; no source in hand says in English which duck it is, so the lead keeps the book’s word.",
+  "The book’s heading prints the name with a stress mark (Q. dis'cors); the page writes Q. discors, without quotation marks. The heading does not spell out “Q.”, and the page does not either.",
+  "The meaning of discors: Wikipedia has it as different or at variance, the 1903 book as discordant. Both are given in one line.",
+  "The most abundant duck: the article’s sentence can be read two ways: the prairies of mixed grass lie in both lands it names (the Dakotas, and Canada’s prairie provinces), or in the Dakotas alone. The page reads it the first way, which claims less land.",
+  "The predators: the line names fourteen of the article’s eighteen, each by its kind (crows for American crows, foxes for the red and the gray), in another order, and says “people” for humans. The muskellunge, a fish, and the ground squirrels are left out.",
+  "The article’s sentence on how the birds travel (Distribution, third paragraph, first sentence) is garbled in its middle; the page takes from it that they migrate in flocks and winter south of where they breed.",
+  "The map, the book’s fills: “North America” fills the continent, from Greenland to Panama with the Caribbean, though the book says chiefly east of the Rocky Mountains. “Breeds … in its U. S. range” fills the United States as the whole country of the map’s set, so Alaska and Hawaii are coloured “Breeds” too; the book does not name its far parts by themselves, and the rule then takes the whole land. Nothing in hand says the bird breeds in Hawaii; the line under the legend says that the book speaks only of the bird’s range within the country. North Dakota is listed as a place of its own (“nests abundantly”), inside the filled United States. “Winters S. and to West Indies and northern South America” is read as two places where the bird winters, not as limits: the Caribbean, and South America filled whole for its north.",
+  "The map, not drawn for the book: the Rocky Mountains and the Pacific coast (no area has either name); “abundant in the U. S. southerly in winter” (the country is filled as “Breeds”, and the book names no state); Europe (casual). The book’s “in summer N. to high latitudes” names no land at all and is not listed.",
+  "The map, Wikipedia’s places: Florida, Louisiana and Texas are marked “Winters” for the sentence on the wintering grounds where large numbers appear in September (clause “named”). So Texas and Louisiana show as winter lands only, though other sentences have the bird breed in northern Texas and as far as central Louisiana; the line under the map says so of Texas. Central America is marked “Winters” for the opening’s sentence on where it winters (clause “named”): the seven countries from Belize and Guatemala to Panama, not the set’s area “Central America”, which also holds Mexico. Mexico stays “Lives”: no sentence names it.",
+  "The map, not added from Wikipedia: California (named for its south as one end of the winter range, and for its north-east as one end of the breeding range); Nova Scotia, New Brunswick, Quebec and Newfoundland (ends of ranges; one province marked alone would mislead); Brazil and Chile (ends, and inside the South America the book fills); the Dakotas (inside the United States, already “Breeds”); Canada’s prairie provinces (no area of that name); Manitoba (one marsh, in a sentence about a late season); Britain and Ireland (vagrants). No land is taken out for the far north that the article leaves out of the range: it names parts of Alaska, of Yukon and of the Northwest Territories, not whole areas.",
+  "The status: Wikidata’s Least Concern, with the Red List’s edition 2021.3 as its source. The article has no sentence on a status, a listing or a threat to the species as a whole, so nothing stands beside it and status_read is empty. Conservation holds the predators instead, under a title that says so.",
+  "Food pictures: grain under “seeds” and a beetle under “insects” are pairs a reader of pictures has held. A shrimp under “crustaceans” is a new pair, to be read after this writer. “Mollusks” has no picture and is said in a line.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Not used: the article’s sentence on a “western” form whose home lies to the west of the Appalachians. It names one form and no other, and nothing in hand explains it.",
+  "Length: 60 statements and about 1,400 words on the face. The map with its legend and lines takes over 300 of them. What was cut to get from 67 statements to 60 is among the candidates."
+ ],
+ "status_read": []
+}

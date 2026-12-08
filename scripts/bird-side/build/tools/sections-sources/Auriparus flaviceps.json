@@ -1,0 +1,26 @@
+{
+ "bird": "Auriparus flaviceps",
+ "files": {
+  "sections/wikipedia/Verdin.html": {
+   "url": "https://en.wikipedia.org/wiki/Verdin",
+   "fetched": "2026-12-06T17:00:52Z",
+   "bytes": 236923,
+   "sha256": "38ca205bc0b34aa89bd79efc5e2939114ebab934a889bb329ef5a83d08d7e435",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1300274.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1300274.json",
+   "fetched": "2026-12-05T05:37:26Z",
+   "bytes": 128650,
+   "sha256": "1fbae68bf031afb0e49fa3ff60e19f8fa04c028a67bbdfb5603fe82a127aff3e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1300274.html": {
+   "url": "https://www.wikidata.org/wiki/Q1300274",
+   "fetched": "2026-12-06T17:01:19Z",
+   "bytes": 470572,
+   "sha256": "81132c697555052f4748a1dfef1ee4fed6e106563d562f6ff606b30758ed3ba2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

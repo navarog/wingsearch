@@ -1,0 +1,1129 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird lives on fish, and it dives to catch them.",
+   "key_sha256": "98fb63599ebc08d1189f3c0d68dda345bc74bd2874f4a6cf838b8cc258e9d5d1",
+   "note": "\"feeds on fish […]\" carries both halves of the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep it dives: up to 9.5 m",
+   "key_sha256": "e2339adf9e49ce25a07483fa9e07f66fbdb8632fdf95f9fce1674a7d01066466",
+   "note": "\"diving to depths […]\": the number, the unit and the \"up to\" hedge are all kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It dives by pushing itself along with its feet, and it catches prey with its beak. A dive lasts between 1 and 3 minutes.",
+   "key_sha256": "4c90655aa9a93a1c9e9122dfe191b9b3b755b81ae3534f3749c84315aaf1bdc7",
+   "note": "\"foot-propelled diving […]\" and \"dives varies from […]\" match the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People fish with cormorants in China, in Japan and in other parts of the world.",
+   "key_sha256": "c6d700db3d23b69557f8a4641939e77ea76044a749c0a90662d3a0f4752b3438",
+   "note": "\"practised in China […]\" matches the line.",
+   "rests_on": [
+    "wp:Relationships_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says catching fish with trained cormorants was a sport in its own country since the time of the Stuart sovereigns, and a business in China and Japan from time immemorial.",
+   "key_sha256": "f3634fb5d308331f0f8168d2d1ccb9378861f04d3665d10d3650f2f62ee991ba",
+   "note": "The grounds cite Saunders' Illustrated Manual of British Birds, 1899, which says \"a sport in this country since the time of the Stuart sovereigns\" and \"as a business ... in China and Japan from time immemorial\". The source kind and year match.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 70–102 cm",
+   "key_sha256": "d707faa521f991b0f89bc5abb7220d977eda9bab792f965d48753b5880cbfb78",
+   "note": "\"Length can vary […]\" gives the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 121–160 cm",
+   "key_sha256": "3c0ed5f3f5001e89278068b2ff7276cbddaf67a615905867585e3e69d40bd11f",
+   "note": "\"wingspan from 121 […]\" is given correctly as the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "wlow",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lightest weight reported: 1.5 kg",
+   "key_sha256": "ef905b1dbee8c49833586baebe53ff850ed19b47db672541256811fe576b3e4e",
+   "note": "\"Weight is reported […]\": the line keeps \"reported\" and the lower bound.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "whigh",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Heaviest weight reported: 5.3 kg",
+   "key_sha256": "3faa46252066a67148a91cd1e1d2f9b81f5a083f987cc29fa1c32538384984b2",
+   "note": "\"Weight is reported […] ... to 5.3 kg\": the line keeps \"reported\" and the upper bound.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "wdem",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males in Germany, average: 2.28 kg",
+   "key_sha256": "62b5068f1b1f3448797a56d1a72acc7534eea804ca16cb3653e81495ae110f1a",
+   "note": "\"in Germany ... 36 males averaged […]\": the figure is the males' average in Germany, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "wdef",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females in Germany, average: 1.94 kg",
+   "key_sha256": "e59742d9cc4b6fcbb5ac445502730569b1271b40026ca0d383814f58e370e114",
+   "note": "The ground says '17 females averaged […]' in Germany. The number, unit and 'average' all match.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "wpem",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males on Prince Edward Island, average: 3.68 kg",
+   "key_sha256": "654fd4581b3aed28eea18339bf3fc936f63cd207205df93cf559f08df522cca0",
+   "note": "The ground says '11 males averaged […]' on Prince Edward Island. The figure, unit and sex match.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "wpef",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females on Prince Edward Island, average: 2.94 kg",
+   "key_sha256": "ec7357496d6a67781e68ff64fbba9c40138e5e928e0740f0a0242691157e3088",
+   "note": "The ground says '11 females averaged […]' on Prince Edward Island. The figure, unit and sex match.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are mostly black. They shine purple on the body, and bronze to greenish on the tail and wings.",
+   "key_sha256": "76cbbc2ae125bb28a0080607f24a874ae91acab2b479e483c536d033f36c2d71",
+   "note": "The ground says 'largely black', 'bronze to greenish […]'. 'Mostly' keeps the hedge of 'largely', and 'shine' plainly renders 'iridescence'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult birds wear white patches on head, upper neck and thighs in the breeding season. In winter those white feathers are shed.",
+   "key_sha256": "688538c5b98881c699c2a7fae98708259513c562848d037b987e99be570653ff",
+   "note": "The ground says 'adults have white […]' in the breeding season, and 'In winter... the white filoplumes […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feeding places are rivers and lakes of fresh water, estuaries, and the sea close to the shore.",
+   "key_sha256": "0e883679b566d07c6748ae3eba06c12c7677758bd93e2444c7875d3e903f1c2f",
+   "note": "The ground says 'feeds at sea […]'. The line covers all four places and adds nothing.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its colonies stand close to rivers, wetlands, or sheltered water just off the shore.",
+   "key_sha256": "f0e18b0ebdd7a2bd7ceda22adbf3b6a26d69fd4f70d5b4f9e1d10c403aeb83ee",
+   "note": "The ground says 'nests in colonies […]'. 'Sheltered water just off the shore' plainly renders 'sheltered inshore waters'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the Chausey Islands the fish they eat are mainly wrasses; flathead, common soles and sand smelt are taken too.",
+   "key_sha256": "feda15ab6a48163659d014397f75d2ab28e3793864059fa06907999299d6973c",
+   "note": "The ground says birds at the […]'. 'Mainly' keeps 'primarily', and 'fish' rests on 'feeds on fish'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it eats every fish of a fitting size that it is able to catch. In winter it clearly picks out larger fish, mostly ones shaped like a torpedo.",
+   "key_sha256": "21d9f8f824f2c41d20d358d185cdfcf5279c54149c420c8d69f1fcb065147077",
+   "note": "The ground says 'consume all fish […]'. The hedges 'mostly' and 'noticeably/clearly' are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The colder the air and the water, the heavier the average fish it takes.",
+   "key_sha256": "989daafcc6f33d952f5041cfff73fcc4ac29b1073ef56879e6d34820358d4444",
+   "note": "The ground says 'average weight of […]'. The line states the same relation.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "584a143094dda6a38b654bb24dacdbebd582d060c5362d4a861966155ab59fb1",
+   "note": "The grounds say \"a clutch of […]\", which matches 3–5 eggs with no hedge lost.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 28–31 days",
+   "key_sha256": "4bd911c59b490561ce9ea42ce40ab458d38747b0d8245094e1435546b111eb5d",
+   "note": "The grounds say \"incubated for a […]\". The span and the hedge \"about\" are both kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is made of sticks. It may stand in a tree, on a cliff ledge, or on the ground of a rocky island where there are no predators.",
+   "key_sha256": "d3c111f109f7a38e206d6ef26b9e4bd274e01f6fafcfe7486de10c1feacbfd2c",
+   "note": "The grounds say \"made from sticks […]\". The line's \"may\" adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: a large nest of sticks with grass or water-plants, and near the coast with masses of seaweed mixed in.",
+   "key_sha256": "e3fbcf445b1c9f05d2127937ce4e88dda478028ecbf813266ee3b954be21d6ff",
+   "note": "The grounds say \"a large structure composed of sticks and grass or water-plants, mixed, when near the coast, with masses of sea-weed\". Saunders, 1899, is a book, as the line says.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale blue or green; some have a chalky white layer over them. An average egg measures 63 by 41 millimetres.",
+   "key_sha256": "2560fc9387124a6cfa94b2348e2c17d3b78aba07fa7020831389ab95999182c1",
+   "note": "The grounds say \"pale blue or […]\" and \"63 by 41 millimetres … on average\". The line's \"some have\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Year after year, a pair breeds again at the nest site it used before.",
+   "key_sha256": "a2232f79fc953b4cb0ea412422dfe2f60595d697e3163b9c2da66177520fe153",
+   "note": "The grounds say \"Pairs will use […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "pair1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the nestlings are blind for a fortnight (two weeks) or more after they hatch.",
+   "key_sha256": "041e632cfbfb44efa163718ec3e74f58527f452ecee25021657b7bca1717deb3",
+   "note": "The grounds say \"The nestlings are blind for a fortnight or more after being hatched\", from Saunders, 1899. \"Two weeks\" is only a gloss of \"fortnight\".",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly silent, but at its breeding colonies it makes guttural noises of various kinds.",
+   "key_sha256": "5cb65a2a27f4fc6fc1914f94119cdbfa6bd8fd1d84a6bcdd77bf593f0f02cbad",
+   "note": "The grounds say \"mostly silent, but […]\".",
+   "rests_on": [
+    "wp:Description/p2/s10"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Studies suggest that its hearing has evolved to work under water, which may help it to find fish. The cost: in air it hears less well.",
+   "key_sha256": "9a2a6f2f5f0d42d5718e8cf1b019e91ce9f59fc696adf1951ee2c13e3894526d",
+   "note": "The grounds say \"Studies suggest … evolved for underwater […]\" and \"a cost on […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s4",
+    "wp:Food_and_feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe, Asia and Greenland are each filled whole, though the book leaves out Asia’s high north and sets a limit at about 70° N. for Greenland. The British coast-line is drawn as the United Kingdom, Holland as the Netherlands. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "9830ad9270c37f74cb44912563121501a25569072ac1e60951b77e3d0222b403",
+   "note": "The mappings themselves hold: Asia \"except in the high north\", Greenland \"up to about 70° N.\", British coast-line as United Kingdom and Holland as Netherlands, and partial areas are no fault under the rule. But the line says \"About this map\" lists what the book names that is not drawn, and that list includes \"in Australia and New Zealand the representative is a doubtfully distinct form\" while Australia and New Zealand are drawn (on Wikipedia's words). Also, Europe filled \"whole\" sits uneasily with the United Kingdom and the Netherlands being shown under Breeds.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "nest3",
+    "nest4",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the Old World (in much of it), in Australasia, and on North America’s Atlantic coast.",
+   "key_sha256": "0f8c355156b099d54fa4b12f635e41b0a72112a89eb82b530213c47246df3c1d",
+   "note": "Matches \"It breeds in […]\"; the line only reorders it.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Where waters freeze in winter, northern birds move south to any coast or fresh water that is free of ice and has plenty of fish. In warmer areas the birds only spread out locally.",
+   "key_sha256": "48a85f7415bd433620bd753ed87664425cc4de068b97429ec64909f04f559353",
+   "note": "The source says only \"in warmer areas […].\" The line's \"only spread out locally\" adds an \"only\" that the grounds do not state outright. The rest matches \"migrate south … any coast or […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species is widespread and very common.",
+   "key_sha256": "4919880f918189fc61cbacf3c8ac27830eaf481007e73042ae5c2f2053fbd1ac",
+   "note": "Matches \"a very common […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe has about 1.2 million of these birds, going by counts in winter; counts in late summer would give higher numbers.",
+   "key_sha256": "72c9b059ec955925a8e9a9ab0e8065c19d30fa6ae2339fa4c878288453f1bce8",
+   "note": "Keeps the hedge in \"about 1.2 million […])\".",
+   "rests_on": [
+    "wp:Relationships_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many fishermen see this bird as a rival for fish. For that reason it was once hunted until it was nearly extinct.",
+   "key_sha256": "08587f9d2e5df2a05874d13fc31a9e7b96d3c581e313072ba27e2bf10b3317d9",
+   "note": "Matches \"Many fishermen see … a competitor for fish\" and \"Because of this […]\".",
+   "rests_on": [
+    "wp:Relationships_with_humans/p1/s1",
+    "wp:Relationships_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation work let its numbers grow, and now that there are more birds, they are in conflict with fisheries once again.",
+   "key_sha256": "0d58baf31d96a1e909c93703e1db418a677b249e925710decec7356e55b28ae5",
+   "note": "Matches \"Due to conservation […]\" and \"Increasing populations have […]\".",
+   "rests_on": [
+    "wp:Relationships_with_humans/p1/s3",
+    "wp:Relationships_with_humans/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fishermen who work with cormorants tie a line round the bird’s throat, tight enough that it cannot swallow the larger fish it catches.",
+   "key_sha256": "2e9c8dad3e54a4b9902c6cc07a88fe9d55210fc0b1485ac649c3336065af779d",
+   "note": "Matches \"tie a line […]\".",
+   "rests_on": [
+    "wp:Relationships_with_humans/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a reward the bird was allowed to keep every eighth fish. In time the cormorants knew the pattern and would not dive an eighth time unless the line was untied.",
+   "key_sha256": "647d86ec5acb385c84fa2b87fc127ee15cc6cf7eb028c89e03ff94abf5e7a001",
+   "note": "Matches \"letting it keep […]\"; the line leaves out the last clause, which is allowed.",
+   "rests_on": [
+    "wp:Relationships_with_humans/p2/s4",
+    "wp:Relationships_with_humans/p2/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1882, an 1899 book tells, a male in the Zoological Society Gardens opened his big mouth, and his young one went in as far as its outstretched wings would allow, to feed from his crop.",
+   "key_sha256": "8bfd1272b267653c631164fae766f3b1f14be0840f5eb8bd3755d9119156815e",
+   "note": "The ground is Saunders's 1899 manual, which says \"In 1882 a pair hatched two young … the male … opened his capacious mouth, which the young bird entered as far as its outstretched wings would allow … the old one's crop\". The line's year and kind of source are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By tradition, cormorants are seen as half sacred in North Norway. An old legend tells of those who die far out on the sea and are never found: from the island of Utrøst they can visit their homes only as cormorants.",
+   "key_sha256": "8e8c4a8ad1e0deabf0a63789368155293e3fc30e9b6cf103814dee0c682689ff",
+   "note": "Matches \"traditionally seen as […]\" and \"can only visit […]\".",
+   "rests_on": [
+    "wp:Relationships_with_humans/p3/s3",
+    "wp:Relationships_with_humans/p3/s5",
+    "wp:Relationships_with_humans/p3/s6"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Britain it is called just “cormorant”; in New Zealand it is the black shag, or kawau.",
+   "key_sha256": "e150ff30bdb6d6b2912525e3b8ff0d577937ed614ed1b33e9dd4f5189651bec2",
+   "note": "The ground says \"also known as […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Common Cormorant”. It says the bird is sometimes called the Great, or Black, Cormorant, to tell it from the smaller Green Cormorant, or Shag.",
+   "key_sha256": "1b0ebfcc85e95a4e4b771c1c3c551376f1513c5fb553589aff250b777f52f66c",
+   "note": "The heading \"THE COMMON CORMORANT\" and \"The Great, or Black Cormorant, as it is sometimes called to distinguish it from the smaller Green Cormorant or Shag\" match the line. The book is Saunders, 1899, as the line says.",
+   "rests_on": [
+    "H:s",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name joins Ancient Greek words for “bald” and “raven” (Phalacrocorax) with the Latin for “charcoal” (carbo).",
+   "key_sha256": "007ae0ee93bf4a51d60d430dde7b4e3986b5b41a5d4fd57d1792a3b9995948df",
+   "note": "The ground gives φαλακρός \"bald\" and κόραξ \"raven\" as Latinised Ancient Greek, and carbo as Latin for \"charcoal\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Germany’s averages are the lightest cited, and those of Canada’s Prince Edward Island the heaviest. In both places the males averaged more than the females.",
+   "key_sha256": "4ebbe96f6eb475b935feaae3d5a0be858b7a1b3f0fc8d42ba553056801cdd4de",
+   "note": "The ground says \"The lightest average […]\" and \"The highest come […]\". In both places the males averaged more than the females (2.28 against 1.94 kg, and 3.68 against 2.94 kg).",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “until 1825–27 some 50 or 60 pairs used to nest on the trees at Fritton, Suffolk”, and the map does not draw it: a nesting place of the past (“until 1825–27”), and no area of the map’s set has its name.",
+   "key_sha256": "12faa933b5c49e3460a4b9f7900451985d430328cb24dc411d7d6c0ad0c346af",
+   "note": "The book says \"until 1825–27 some 50 or 60 pairs used to nest\", so this nesting lies in the past. Fritton, Suffolk is a local place, and the book's words name no area of a map's set.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the bold rock near Towyn known as Craig-y-deryn”, and the map does not draw it: a rock near a town; no area of the map’s set has that name.",
+   "key_sha256": "c94d81b89501e79844e6189d5a09d35db597fd62f6148e688a4c1b27fccd3474",
+   "note": "The book's words are \"the bold rock near Towyn known as Craig-y-deryn\", a single rock near a town. They name no area that a map could fill.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the inundated forests of the valley of the Danube”, and the map does not draw it: the valley of a river; no area of the map’s set has that name.",
+   "key_sha256": "a3b929384de1c99297ea7b3b5827c426c4930c3eb49db8ab0bd802da9e74f3ef",
+   "note": "The book's words are \"the inundated forests of the valley of the Danube\", a river valley. That is not an area name the map can fill.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Australia and New Zealand the representative is a doubtfully distinct form”, and the map does not draw it: not filled for the book’s words: the book sets a form with a name of its own there, and says only that it is doubtfully distinct.",
+   "key_sha256": "8555b4c0fda08c6015d20920b263b62ad004215c279990eb374015f64bdac9f9",
+   "note": "The book says \"in Australia and New Zealand the representative is a doubtfully distinct form, P. novæ-hollandiæ\". So it places a separately named form there, not \"our bird\", and calls it only doubtfully distinct.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “is said to have occurred in South Africa, and is common in the north of that continent”, and the map does not draw it: South Africa comes with a hedge (“is said to have occurred”); the north of the continent is a part told by a direction, and the book’s words hold no area’s name for it.",
+   "key_sha256": "ec02262f8a6bff62f6c5183793a5093e6ee1623a8c083a7d48557f29e70507c9",
+   "note": "The book says \"is said to have occurred in South Africa\", which is hedged. It says \"the north of that continent\", which is a direction and names no area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In America it inhabits the Atlantic coast, from Hudson Bay to New Jersey, but it has not yet been noticed on the Pacific”, and the map does not draw it: a coast between two limits (“from … to”), and a coast where the book says the bird was not yet noticed; “America” by itself is the name of no one area of the map’s set.",
+   "key_sha256": "afd7f1086c8905b81e119972eab7383de19901daae81b5a479070673c19d8fb5",
+   "note": "The book says \"from Hudson Bay to New Jersey\", which are limits of a coast, and \"has not yet been noticed on the Pacific\". \"America\" alone is no single area of a map's set.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899; Australia and New Zealand are added for a sentence of Wikipedia’s. North America’s Atlantic coast, named in the first line below, is not drawn, and no land of Africa is filled.",
+   "key_sha256": "724515d1355c56d507119e2b5077e279df64567c32c9f143d92735ae9eba4f1d",
+   "note": "The map lists Lives and Breeds areas from Saunders 1899, with Australia and New Zealand from the Wikipedia sentence 'found in Australian […]'. 'In America it inhabits the Atlantic coast' and the South Africa / north of that continent words stand under 'not drawn', and no African area is filled.",
+   "rests_on": [
+    "nest3",
+    "nest3",
+    "nest3",
+    "nest1",
+    "nest2",
+    "nest4",
+    "wp:Distribution/p2/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “it is generally distributed over Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3456c80e5086372703eb4620ea035669620624fbf434eebf1e323777fd250d07",
+   "note": "'it is generally distributed over Europe' names Europe as a place where the bird is found, which carries Lives.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in the Færoes, Iceland, and Greenland up to about 70° N. lat.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e9f161827a7aaf6138f4c3e65d2aa5da1dee289f7ada669a5294ddd2339750b2",
+   "note": "'This species is found in the Færoes' names the Faroe Islands by an older spelling and says the bird is found there.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in the Færoes, Iceland, and Greenland up to about 70° N. lat.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c1f499695a49fbd3fb49ee22499f6ac541c5619b810550a0e28a7e7169471d74",
+   "note": "'found in the Færoes, Iceland, and Greenland' says the bird is found in Iceland.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in the Færoes, Iceland, and Greenland up to about 70° N. lat.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d8e08a0e5d770268cea7ebc1e320e03423d9693db28ba6d9a1973904fadb4950",
+   "note": "'found in … Greenland up to about 70° N. lat.' says the bird is found in Greenland. The book means only the part south of about 70° N, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “It is found all over Asia … except in the high north”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "529d0c0b5ab18cc8dd8b6713994ce926f2db1ad488b0d012d7986201e87c370b",
+   "note": "'It is found all over Asia … except in the high north' names Asia and says the bird is found there. The book excludes the high north, a partial meaning the rule allows.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “common and generally distributed along the greater part of the British coast-line”. The legend’s word rests on: “Apart from the sea-coast, the Cormorant not infrequently nests inland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1fb3eb6112c48649c00c5b58f57ae07f85f215d59f0e2d0167a6c07276123d29",
+   "note": "'generally distributed along the greater part of the British coast-line' together with 'Apart from the sea-coast, the Cormorant not infrequently nests inland' (near Towyn) says it nests in Britain. 'British' covers only part of the United Kingdom, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on several lakes in Ireland, sometimes breeding in company with Herons on trees”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9047bc97e352300ec4ba0b535b33860c5b9b0f8197c46ce977a13ed57931982d",
+   "note": "'nests inland … on several lakes in Ireland, sometimes breeding' says it nests in Ireland. The book means the island and only some lakes, a partial meaning the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding-colonies are to be found in situations widely different in character, such as ledges of cliffs, the swampy meres of Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "71c75532067d09d5a80bd5a28c78d497691f5b3d23a380dd4f82488d36a9a2c3",
+   "note": "'breeding-colonies are to be found … the swampy meres of Holland': Holland is an older, shorter name for the Netherlands, and the words carry Breeds. They mean only part of the land, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Australia” and “New Zealand” are filled and listed under “Lives”, for these words of Wikipedia’s: “Australian and New Zealand waters”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fca28e4c3e8ebc192c0ca8cfa8364118602522183f2df19a3af112fbf61106a2",
+   "note": "'The subspecies P […]' names both lands as places of the bird, without a hedge.",
+   "rests_on": [
+    "wp:Distribution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fishing bird",
+   "key_sha256": "63bd8afe13fb03a7d3598c0f38eb6cbf4ead0a312d712a68cb546c6efe3dc0ea",
+   "note": "The grounds say \"feeds on fish […]\" and \"Cormorant fishing is […]\". A title calling it a fishing bird claims nothing beyond these.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p2/s2",
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s2",
+    "wp:Relationships_with_humans/p2/s1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7796db7e14e2ccc9a2c20b12c00a20d0278dd92e2d660e4caddb5d78e7d45a06",
+   "note": "\"Length can vary […]\": the row name matches the figure, which is the length and not the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c884d62ba495d11b32ea9e272555b503480b77daf88c88feb7151dc219589da2",
+   "note": "\"wingspan from 121 […]\": \"Its wings, spread\" is a plain way to say wingspan, and the figure is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d95dc9c1808e6189a02354ca5c5b4e22dea34c940cbcdea05aea94d3528b6a9c",
+   "note": "Under the title stand length, wingspan and weight figures and the plumage description (\"largely black\", \"white filoplume patches\"). \"Size and look\" covers these and claims no more.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label only introduces that printed value.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voice and hearing",
+   "key_sha256": "93522279124f8c89742ce4ee7cc4a78a319ad296458cfb2725751c9bc876163e",
+   "note": "Under the title stand \"mostly silent, but […]\" and \"hearing has evolved […]\". Both voice and hearing are covered.",
+   "rests_on": [
+    "wp:Description/p2/s10",
+    "wp:Food_and_feeding/p2/s4",
+    "wp:Food_and_feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Asia and Greenland are each filled whole, though the book leaves out Asia’s high north and sets a limit at about 70° N. for Greenland. Europe is filled as “Lives”, but for three lands drawn as “Breeds”: the United Kingdom (for the British coast-line), Ireland, and the Netherlands (for Holland). Australia and New Zealand are filled for a sentence of Wikipedia’s, not for the book’s words. “About this map” says why, and lists the other places the book names that are not drawn.",
+   "key_sha256": "122617b6b6f13887b55df85a74210931c47a25eb9a78895613d69842c7315d5e",
+   "note": "The legend fills Asia (\"all over Asia … except in the high north\") and Greenland (\"up to about 70° N. lat.\") as Lives. Europe is Lives, with Breeds for the United Kingdom (British coast-line), Ireland and the Netherlands (Holland), and Australia and New Zealand rest on Wikipedia's \"Australian and New […]\". The \"not drawn\" list names the book's other places, including its words on the Australian form, which is the why.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "nest3",
+    "nest4",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where waters freeze in winter, northern birds move south to any coast or fresh water that is free of ice and has plenty of fish. In warmer areas the birds spread out locally.",
+   "key_sha256": "1df86cba5c4ee068847bd29ddf01204dfa8c67852151a0ef64d4f603b29a5124",
+   "note": "This follows \"Northern birds migrate […].\" in plainer words, adding nothing.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "An 1899 book on the birds of Britain says that fishing with trained cormorants had been a sport in that country since the time of the Stuart sovereigns, and a business in China and Japan from time immemorial.",
+   "key_sha256": "01288aae292ed5f6a3f9edec51ef904a5ca87036a4b70d28348bb9baeeaecd0e",
+   "note": "The 1899 manual of British birds says the practice was 'pursued as a sport in this country since the time of the Stuart sovereigns' and 'as a business … in China and Japan from time immemorial'. In a book on British birds, 'this country' is Britain.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Asia and Greenland are each filled whole, though the book leaves out Asia’s high north and sets a limit at about 70° N. for Greenland. Europe is filled as “Lives”, but for three lands drawn as “Breeds”: the United Kingdom (for the British coast-line), Ireland, and the Netherlands (for Holland). Australia and New Zealand are filled for a sentence of Wikipedia’s, not for the book’s words. “About this map” says why, and lists the other places the book names that are not drawn.",
+   "key_sha256": "06cdc68a4ac2179ee3929e7005d8775b40b1988b25de9682ae768d8ae431a085",
+   "note": "The legend and map grounds match the line. Europe, Asia and Greenland are under Lives, with 'except in the high north' and 'up to about 70° N. lat.' noted. UK, Ireland (with Northern Ireland) and the Netherlands are under Breeds. Australia and New Zealand rest on Wikipedia's 'Australian and New […]', and the other places the book names are listed as not drawn.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "nest3",
+    "nest4",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "641",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899; Australia and New Zealand are added for a sentence of Wikipedia’s. North America’s Atlantic coast, named in the first line below, is not drawn, and no land of Africa is filled.",
+   "key_sha256": "a3ff0ae26915b1711ea91f6de04725aae10681f1092df561f4dc86d3c941c47d",
+   "note": "That the map is from the 1899 book, that Australia and New Zealand rest on Wikipedia, and that no African land is filled all agree with the map grounds. But the Atlantic-coast line ('It breeds in … on North America's Atlantic coast') comes last in the grounds, not first, so 'named in the first line below' cannot be confirmed.",
+   "rests_on": [
+    "nest3",
+    "nest3",
+    "nest3",
+    "nest1",
+    "nest2",
+    "nest4",
+    "wp:Distribution/p2/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on several lakes in Ireland, sometimes breeding in company with Herons on trees”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "47a2c3a321d27fb9170f5d6f5bd57c5445443e08b9e2cd5f408a42cc4a1085ec",
+   "note": "'nests inland … on several lakes in Ireland' says the bird breeds there. In 1899 'Ireland' meant the whole island, so it covers Northern Ireland, though the book may mean only some lakes in it, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding-colonies are to be found in situations widely different in character, such as ledges of cliffs, the swampy meres of Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2a17b983c0dc20080b6d78c2f44ba65ab0c426f1498d60ae2eb2001869d4ea75",
+   "note": "'breeding-colonies are to be found … the swampy meres of Holland' says the bird nests there. 'Holland' is a shorter name for the Netherlands; the book may mean only part of it, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "641",
+   "verdict": "true",
+   "line": "The fishing bird",
+   "key_sha256": "f888da8e9f35caa0efc480456f170ff05eab46bdff6e775c3bc80521bf944418",
+   "note": "The title fits what stands under it: 'feeds on fish […] the 1899 book on fishing with trained cormorants.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p2/s2",
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s2",
+    "wp:Relationships_with_humans/p2/s1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "642",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899; Australia and New Zealand are added for a sentence of Wikipedia’s. North America’s Atlantic coast, named in a line below, is not drawn, and no land of Africa is filled.",
+   "key_sha256": "febaea4040ad26ec81c6a24e81d056d516685b12c5b19269df1a08204cb13dfb",
+   "note": "The map lists only lands from Saunders' 1899 book plus Australia and New Zealand, which rest on the Wikipedia sentence 'P. c. novaehollandiae […]'. The map lists 'In America it inhabits the Atlantic coast…' as named in the book but not drawn, and fills no African land.",
+   "rests_on": [
+    "nest3",
+    "nest3",
+    "nest3",
+    "nest1",
+    "nest2",
+    "nest4",
+    "wp:Distribution/p2/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "which",
+   "kind": "say",
+   "round": "644",
+   "verdict": "doubt",
+   "line": "Asia and Greenland are each filled whole, though the book leaves out Asia’s high north and sets a limit at about 70° N. for Greenland. Europe is filled as “Lives”, but for three lands drawn as “Breeds”: the United Kingdom (for the British coast-line), Ireland, and the Netherlands (for Holland). Australia and New Zealand are filled for a sentence of Wikipedia’s, not for the book’s words. “About this map” says why, and lists the other places the book names that are not drawn.",
+   "key_sha256": "42077262adfac21cf59edcb6f902e45b40e0f7e3c91bac3b92be82c82bbbb315",
+   "note": "The map lists four Breeds areas (United Kingdom, Ireland, Northern Ireland, Netherlands), so \"three lands drawn as Breeds\" leaves out Northern Ireland, which the legend puts under the Ireland words. The rest matches the legend and grounds: Asia \"except in the high north\", Greenland \"up to about 70° N. lat.\", Australia and New Zealand for Wikipedia's \"Australian and New […]\", and the list of places named in the book but not drawn.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "nest3",
+    "nest4",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "644",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899; Australia and New Zealand are added for a sentence of Wikipedia’s. North America’s Atlantic coast, named in a line below, is not drawn, and no land of Africa is filled.",
+   "key_sha256": "16830a842bc4e37946f1f74f2ee78785e4a4381b62071295b590a2857b395543",
+   "note": "The map is filled from Saunders 1899, with Australia and New Zealand added for \"Australian and New […]\". The map's list has no North American or African area, and the book's America and South Africa words stand under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "nest3",
+    "nest3",
+    "nest3",
+    "nest1",
+    "nest2",
+    "nest4",
+    "wp:Distribution/p2/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "which",
+   "kind": "say",
+   "round": "645",
+   "verdict": "doubt",
+   "line": "Asia and Greenland are each filled whole, though the book leaves out Asia’s high north and sets a limit at about 70° N. for Greenland. Europe is filled as “Lives”, but for the lands drawn as “Breeds”: the United Kingdom (for the British coast-line), Ireland and Northern Ireland (for the book’s Ireland), and the Netherlands (for Holland). Australia and New Zealand are filled for a sentence of Wikipedia’s, not for the book’s words. “About this map” says why, and lists the other places the book names that are not drawn.",
+   "key_sha256": "53642d0e56f338d1be2c38afa1ce2f98a2543026ce574ec0f47f813977338908",
+   "note": "The grounds carry every part about the fills: Asia 'except in the high north', Greenland 'up to about 70° N. lat.', the Breeds lands for the British coast-line, Ireland and Holland, and Australia and New Zealand on 'Australian and New […]' (Wikipedia's words). The 'Named in the book, not drawn' list carries the listing, but no ground shows an 'About this map' text that says why these choices were made, so that claim is not shown.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "nest3",
+    "nest4",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "which",
+   "kind": "say",
+   "round": "646",
+   "verdict": "true",
+   "line": "Asia and Greenland are each filled whole, though the book leaves out Asia’s high north and sets a limit at about 70° N. for Greenland. Europe is filled as “Lives”, but for the lands drawn as “Breeds”: the United Kingdom (for the British coast-line), Ireland and Northern Ireland (for the book’s Ireland), and the Netherlands (for Holland). Australia and New Zealand are filled for a sentence of Wikipedia’s, not for the book’s words. “About this map” lists the other places the book names that are not drawn.",
+   "key_sha256": "31dc6cbc243ac8826fe02e54c76119d6eb54449141e99a4c89f6bfa522223415",
+   "note": "The map grounds give Lives for Europe, Asia, Greenland, Australia and New Zealand, and Breeds for the United Kingdom, Ireland, Northern Ireland and the Netherlands. They tie Australia and New Zealand to Wikipedia's \"Australian and New […]\", and the book's words give \"except in the high north\" and \"up to about 70° N. lat.\". A \"Named in the book, not drawn\" list exists, though the grounds do not show it under the heading \"About this map\".",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "nest3",
+    "nest4",
+    "range2",
+    "range3"
+   ]
+  }
+ ]
+}

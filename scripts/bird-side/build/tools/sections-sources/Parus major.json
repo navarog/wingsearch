@@ -1,0 +1,26 @@
+{
+ "bird": "Parus major",
+ "files": {
+  "sections/wikipedia/Great_tit.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_tit",
+   "fetched": "2026-12-06T15:12:01Z",
+   "bytes": 442636,
+   "sha256": "129b649d6d17b70288335d5cdc412d13cefc729ce88a29fb84c24a1ce2ebbd7b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25485.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25485.json",
+   "fetched": "2026-12-06T15:12:12Z",
+   "bytes": 212294,
+   "sha256": "7c50387fae2effc34d3c74c0a7e6aa8e7ca7ee12c2391b7c4e006ca3548ac3c8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25485.html": {
+   "url": "https://www.wikidata.org/wiki/Q25485",
+   "fetched": "2026-12-06T15:12:07Z",
+   "bytes": 754040,
+   "sha256": "26da73030079444e0f3ce290bb354eed0051ae208ff01dd5d126d280e81e0cb5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

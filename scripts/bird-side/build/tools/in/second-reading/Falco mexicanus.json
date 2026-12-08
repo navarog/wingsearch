@@ -1,0 +1,88 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "mexica'nus",
+     "picture_has": "mexica′nus",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark is in the words and at the right place (after the a), but set as a straight typewriter apostrophe; the print has a slanted stroke like a prime. This is a matter of the form of the mark only (akin to the class quotes). All letters, figures and punctuation agree. The common names are printed in capitals and small capitals (AMERICAN LANNER FALCON. PRAIRIE FALCON.), taken as type style; Falcon is divided FAL-CON at the line end.",
+   "words": "F. (H.) mexica'nus. (Lat. mexicanus, Mexican. Figs. 456, 459.) American Lanner Falcon. Prairie Falcon.",
+   "then": "kept: the mark after “mexica” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+  },
+  "like-1": {
+   "same": true,
+   "words": "A medium-sized species, distinguished from any Gyrfalcon by smaller size, different feathering of tarsus, etc.; from the Duck Hawk by much lighter color, which is dull brownish above instead of dark slate, etc."
+  },
+  "look-1": {
+   "same": true,
+   "words": "Adult ♂ ♀: Upper parts brownish drab, each feather with a paler border of brown, grayish, or whitish; top of head more uniform, occiput and nape showing more whitish."
+  },
+  "below-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "below-2": {
+   "same": true,
+   "note": "The last word stands as enlarg- at the line end, as the words give it (divided word, continued on the next page).",
+   "words": "Under parts white, everywhere excepting on throat marked with firm spots of dark brown, most linear on breast, then more broadly oval on belly, enlarg"
+  },
+  "below-3": {
+   "same": true,
+   "words": "ing and tending to merge into bars on flanks, very sparse or obsolete on crissum, in maxillary region forming a broad firm moustache;"
+  },
+  "young-1": {
+   "same": true,
+   "words": "Young birds have more fulvous in the dark ground of the upper parts; are more heavily spotted below, and the white is there tinged with buff or ochrey; feet plumbeous."
+  },
+  "lenm-1": {
+   "same": true,
+   "note": "variable is divided vari-able at the line end; the decimal point is on the line.",
+   "words": "Size very variable: ♂ about 18.00"
+  },
+  "extm-1": {
+   "same": true,
+   "words": "Size very variable: ♂ about 18.00; extent 40.00"
+  },
+  "female-1": {
+   "same": true,
+   "note": "Dashes in 13.00–14.00 and 8.00–9.00 are short (en) dashes as in the words. The mark after 9.00 (comma or point, not clear) lies outside the words.",
+   "words": "♀ larger: wing 13.00–14.00; tail 8.00–9.00"
+  },
+  "range-1": {
+   "same": true,
+   "words": "A noble species, representing the Old World Lanner and Jugger, abundant in western U. S., especially on the Plains; E. occasionally to Illinois; S. into Mexico."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "I have traced it from Montana at lat. 49° to Arizona and S. California, and found it very numerous in Wyoming, where it is the characteristic species of its genus."
+  },
+  "cliffs-1": {
+   "same": true,
+   "note": "Apostrophe in Swainson’s is curly in the print as in the words.",
+   "words": "In the region first named it was nesting on cliffs, and such is its wont everywhere, in the woodless regions it inhabits, where the faces of cut banks of streams, generally precipitous and often of great height, are the ordinary resorts for nidification for Eagles, Ferruginous and Swainson’s Buzzards, and various other Birds of Prey; in forested country, however, the Lanner will sometimes take to a tree."
+  },
+  "season-1": {
+   "same": true,
+   "words": "The breeding season is mostly April and May, but extends from March to June."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "Eggs 3–5"
+  },
+  "egglook-1": {
+   "same": true,
+   "note": "A tiny speck stands high before the word to in '2.05 to'; it is smaller than any mark of punctuation and is taken as a speck on the scan, not type.",
+   "words": "Eggs 3–5, from 2.05 to 2.25 × 1.55 to 1.65, white or creamy-whitish, irregularly but usually thickly clouded, mottled, and blotched with reddish-brown; often with a purplish shade; thus indistinguishable from those of related species."
+  },
+  "cap459-1": {
+   "same": true,
+   "note": "FIG. is in small capitals (type style). The fraction is a small stacked 1 over 3, read as one third.",
+   "words": "Fig. 459. — Lanner Falcon, ⅓ nat. size; not distinguishable in the cut from the Prairie Falcon. (From Brehm.)"
+  }
+ }
+}

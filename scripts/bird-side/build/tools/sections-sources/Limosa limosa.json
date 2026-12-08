@@ -1,0 +1,26 @@
+{
+ "bird": "Limosa limosa",
+ "files": {
+  "sections/wikipedia/Black-tailed_godwit.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-tailed_godwit",
+   "fetched": "2026-12-06T15:12:22Z",
+   "bytes": 295275,
+   "sha256": "060ef01571b883813760c4b7d5c7be7514eaa3543ee5d00148c40a69921431e0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q18841.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18841.json",
+   "fetched": "2026-12-06T15:12:43Z",
+   "bytes": 209863,
+   "sha256": "c4f24080485371eddca3e4b712ee6d7de076a66aac1d980f09cb0ce2622726d9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q18841.html": {
+   "url": "https://www.wikidata.org/wiki/Q18841",
+   "fetched": "2026-12-06T15:12:33Z",
+   "bytes": 747414,
+   "sha256": "952990d2d62c9bf21d263f345895bfd1f80045143fe440875f3ad4c4c7fc78d1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

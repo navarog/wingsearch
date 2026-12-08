@@ -1,0 +1,54 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print reads 'Sp. 1.' then 'AQUILA AUDAX.' in capitals on the first line, and 'WEDGE-TAILED EAGLE.' on the second line set in capitals and small capitals (large W and E, the rest small capitals, including the t of TAILED), which is taken as type style and agrees with 'Wedge-tailed Eagle.'. All four full stops and the hyphen are clear. A pencil tick between the two lines and faint show-through from the other side of the leaf are not print and do not touch any letter.",
+   "words": "Sp. 1. AQUILA AUDAX. Wedge-tailed Eagle."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'Eagle Hawk,' is in italics in the print; letters and punctuation agree.",
+   "words": "Eagle Hawk, Colonists of New South Wales."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "All words present; the print sets a space before the semicolon after 'east' (space width only). Apostrophe in Bass's is a curly one in both.",
+   "words": "This noble bird is so universally spread over the southern portion of Australia, that it is quite unnecessary for me to enter more minutely into detail respecting the extent of its range, than to say that it is equally distributed over the whole of the country from Swan River on the west to Moreton Bay on the east; it is also as numerous in Tasmania and on all the larger islands in Bass’s Straits, being of course more plentiful in such districts as are suited to its habits, and where the character of the country is congenial to the animals upon which it subsists."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All words present; space before the semicolon after 'pinions' in the print (space width only).",
+   "words": "I find by my notes that one of those I killed weighed nine pounds, and measured six feet eight inches from tip to tip of the opposite pinions; but far larger individuals than this have, I should say, come under my notice."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "'neighbour-hood' is divided at a line end in the print; one word.",
+   "words": "The natural disposition of the Wedge-tailed Eagle leads it to frequent the interior portion of the country rather than the shores or the neighbourhood of the sea."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "All words present; the print sets spaces before the colon after 'inhabits' and the semicolon after 'attacks' (space width only). The comma after 'in fact' is a little heavy but reads as a comma.",
+   "words": "It preys indiscriminately on all the smaller species of Kangaroo which tenant the plains and the open crowns of the hills, and whose retreats, from the wonderful acuteness of its vision, it descries while soaring and performing those graceful evolutions and circles in the air so frequently seen by the residents of the countries it inhabits: neither is the noble Bustard, whose weight is twice that of its enemy, and who finds a more secure asylum on the extensive plains of the interior than most animals, safe from its attacks; its tremendous stoop and powerful grasp, in fact, carry inevitable destruction to its victim, be it ever so large and formidable."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'ani-mals' is divided at a line end. The words stop at 'putridity'; the mark that follows it in the print is covered by a brown spot (looks like a full stop, possibly with a tail) and lies outside the words given, so it was not compared.",
+   "words": "I clearly ascertained that, although it mostly feeds upon living prey, it does not refuse to devour carrion or animals almost in a state of putridity"
+  },
+  "food2-2": {
+   "same": true,
+   "note": "'jour-neys' is divided at a line end; a small speck under the b of 'neighbouring' is not a mark of print. All words present.",
+   "words": "During one of my journeys into the interior to the northward of the Liverpool Plains, I saw no less than thirty or forty assembled together around the carcase of a dead bullock, some gorged to the full, perched upon the neighbouring trees, the rest still in the enjoyment of the feast."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Those nests that I had opportunities of observing were placed on the most inaccessible trees, and were of a very large size, nearly flat, and built of sticks and boughs."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "A pencil stroke crosses the last e of 'three'; the word is still clearly 'three'.",
+   "words": "It is clouded with large blotches of pale purple, and small specks and dashes of yellowish umber-brown on a stone-coloured ground, and is three inches in length by two and a half in breadth."
+  }
+ }
+}

@@ -1,0 +1,944 @@
+{
+ "bird": "Falco tinnunculus",
+ "slug": "eurasian-kestrel",
+ "name": "Eurasian Kestrel",
+ "sources": {
+  "wikipedia": "Common_kestrel",
+  "wikidata": "Q26490"
+ },
+ "why": [
+  "The lead is the hover: Wikipedia has the hunting kestrel hang some way above the ground, and the 1899 book knows it as the Wind-hover for that habit. A child can see it over any roadside.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, the male against the heavier female, how high the bird lives in two climates, and the short life of most against the one kestrel on record. The life span stands under Conservation, which is titled for it. The map is the 1899 book’s, with Africa added from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf581",
+  "alt": "An old black-and-white engraving of two birds with hooked bills: one perches upright on a rough bank or rock, with dark spots on its back and a dark stripe below its eye. The other stands on the ground below, its back and tail crossed by dark bars, and bends over a small animal under its feet.",
+  "credit": "From Saunders, 1899, p. 355, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hover",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A kestrel’s mark is the way it hunts: it hovers, hanging almost still in the air against the wind while it searches for prey.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "food1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high it hovers",
+       "stat": {
+        "id": "hover",
+        "fig": "10–20",
+        "unit": "m",
+        "as": "about 10–20 m",
+        "on": [
+         "wp:Food_and_feeding/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Once it sights prey it drops on it in a short, steep dive. A peregrine falcon’s dives are longer and higher, to reach full speed.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book: above the plains of the Guadalquivir in Spain, many hundreds are often in sight at once, hovering and dropping on their prey by turns.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "32–39",
+        "unit": "cm",
+        "as": "32–39 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "65–82",
+        "unit": "cm",
+        "as": "65–82 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Adult male",
+        "stat": {
+         "id": "w-male",
+         "fig": "136–252",
+         "unit": "g",
+         "as": "136–252 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Adult female",
+        "other": true,
+        "stat": {
+         "id": "w-female",
+         "fig": "154–314",
+         "unit": "g",
+         "as": "154–314 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "How heavy they are. She is noticeably the bigger bird."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, it is mostly a light chestnut brown spotted with blackish; below, buff with thin blackish streaks.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Unlike most birds of prey, the sexes differ in colour: his cap and tail are blue-grey, and he has fewer black spots and fewer streaks.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is active by day and prefers open country in the lowlands, such as fields, heaths, marshes and land grown with shrubs.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It needs no woods, provided it finds other places to perch and to nest, such as rocks or buildings.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Height reached, hottest tropics",
+        "stat": {
+         "id": "alt-hot",
+         "fig": "4,500",
+         "unit": "m",
+         "as": "up to 4,500 m",
+         "on": [
+          "wp:Behaviour_and_ecology/p1/s6"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Height reached, Himalayan foothills",
+        "other": true,
+        "stat": {
+         "id": "alt-him",
+         "fig": "1,750",
+         "unit": "m",
+         "as": "about 1,750 m",
+         "on": [
+          "wp:Behaviour_and_ecology/p1/s6"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Heights above sea level. It lives from the sea up into the lower ranges of mountains."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "rodents",
+        "to": "rodents"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food3",
+        "from": "beetles",
+        "to": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents” and a flying beetle for “beetles”. Both words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats almost nothing but mammals the size of a mouse. For most kestrels, true mice, shrews and voles together are up to three-quarters of the food by weight, or more.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1",
+       "wp:Food_and_feeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A kestrel needs as much food as 4 to 8 voles each day. How many depends on the energy it uses: on how much it hovers, for example.",
+      "on": [
+       "wp:Food_and_feeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1899 book: in northern countries it preys chiefly on mice and seldom on birds; farther south it feeds largely on beetles, grasshoppers and other insects.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s1",
+        "from": "normally 3–7 eggs"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "Age at fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "4–5",
+        "unit": "weeks",
+        "as": "4–5 weeks",
+        "on": [
+         "wp:Breeding/p2/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in holes, best of all in cliffs, buildings or trees. In built-up places it often nests on buildings, and it will reuse old nests of the crow family.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book also has it use the old nest of a magpie or a wood-pigeon, lay in holes in chalk-pits and quarries and, exceptionally, on the ground.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are richly marked with brown: from a wash that tints the whole shell buff-white to big blotches that are nearly black.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "par1",
+      "say": "Male and female take turns on the eggs, for four weeks to a month. After hatching both brood and hunt, but the female alone feeds the chicks.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Another favourite way to hunt is less showy: it perches a little above the plants, watches, and pounces when prey moves past.",
+      "on": [
+       "wp:Food_and_feeding/p1/s7",
+       "wp:Food_and_feeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Roadsides are often its hunting ground: the verges of roads and motorways hold plenty of prey.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Kestrels usually put up with others nesting close by. Now and then a few dozen pairs can be found nesting as one loose colony.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice",
+      "say": "An 1899 book writes its shrill cry as “kee, kee, kee”, and calls that cry and its graceful flight familiar.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "Throughout the rest of Europe, however, it is common",
+       "to": "Throughout the rest of Europe, however, it is common"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "range1",
+       "from": "generally distributed throughout the United Kingdom",
+       "to": "generally distributed throughout the United Kingdom"
+      }
+     },
+     {
+      "area": [
+       "su-PAZ",
+       "su-PMD",
+       "su-ESC",
+       "sub-northern-africa"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "The Azores, Madeira, Canaries, and Northern Africa",
+       "to": "The Azores, Madeira, Canaries, and Northern Africa"
+      }
+     },
+     {
+      "area": "con-asia",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range4",
+       "from": "In Asia it reaches from the Mediterranean to the confines of Eastern Siberia",
+       "to": "In Asia it reaches from the Mediterranean to the confines of Eastern Siberia"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "winters",
+      "word": {
+       "id": "map5",
+       "word": "range4",
+       "from": "in winter it pervades the whole Indian Empire",
+       "to": "in winter it pervades the whole Indian Empire"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "to Abyssinia",
+       "to": "to Abyssinia"
+      },
+      "why": "a limit (“to”): the book says how far the slightly smaller and darker race reaches"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "southward, the Kestrel ranges beyond the Equator",
+       "to": "southward, the Kestrel ranges beyond the Equator"
+      },
+      "why": "a direction and a line round the globe; the book names no land there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "down to the Himalayas and Burma in summer",
+       "to": "down to the Himalayas and Burma in summer"
+      },
+      "why": "a limit (“down to”): how far south it goes in summer; the first of the two is a range of mountains"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe and Asia are each filled whole; for Asia the book gives only the ends of the range. Its Indian Empire is drawn as India. “About this map” lists what is not drawn.",
+    "on": [
+     "range1",
+     "range2",
+     "range3",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-africa",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Africa, whole. North America’s east coast, which the first line below has the bird reach now and then, is not drawn.",
+    "of": [
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found widely in Africa, Asia and Europe. Now and then one reaches North America’s east coast.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Kestrels of cool temperate lands fly south for the winter. The others stay put, though the young may roam in search of a good place of their own.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Rough estimates put the world’s kestrels at some 1 to 2 million pairs, about 20% of them in Europe. The number swings a good deal but is steady on the whole.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Ireland is one part of Western Europe where its numbers have fallen of late.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the middle of the 20th century its numbers suffered from the careless use of pesticides. It can multiply fast in good times, so other birds of prey were hit harder.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "An 1899 book calls it one of the farmer’s best friends, for it feeds mainly on rodents; people persecuted it all the same.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Most die before this age",
+        "stat": {
+         "id": "life-most",
+         "fig": "2",
+         "unit": "years",
+         "as": "2 years",
+         "on": [
+          "wp:Breeding/p3/s4"
+         ]
+        }
+       },
+       {
+        "label": "One kestrel on record lived",
+        "other": true,
+        "stat": {
+         "id": "life-old",
+         "fig": "24",
+         "unit": "years",
+         "as": "almost 24 years",
+         "on": [
+          "wp:Breeding/p3/s6"
+         ],
+         "q": "nearly"
+        }
+       }
+      ],
+      "note": "A life that runs its full course, to old age, can last 16 years or more."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A kestrel can see light close to ultraviolet. People once believed this let it find the trails of urine around rodent burrows, which shine in ultraviolet in the sun.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A later study found that unlikely: both the light the urine reflects and the light the bird’s eyes take in are limited.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Kestrels are known to take several voles one straight after another, hiding some away for a later meal.",
+      "on": [
+       "wp:Food_and_feeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In parts of Arabia kestrels were used to train greyhounds for hunting gazelles. The young dogs chased jerboa-rats, and the kestrel’s dives made the rats twist and turn.",
+      "on": [
+       "wp:In_culture/p8/s3",
+       "wp:In_culture/p8/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "One old name for it is “windhover”, from its habit of hovering in the air. An 1899 book gives “Wind-hover” as a familiar name for it.",
+      "on": [
+       "wp:Taxonomy/p1/s9",
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In Punjab the bird is called the “little hoverer”; the Pathans’ name for it means “wind hover”.",
+      "on": [
+       "wp:In_culture/p8/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Kestrel” comes from the French crécerelle, a diminutive of crécelle, a word that also meant a leper’s bell. The English word has been on record since the 15th century.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Wikipedia calls it the common kestrel, with Eurasian kestrel as one of its other names. In the United Kingdom people generally just say “kestrel”: no other kind commonly occurs there.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book: in Spain swarms may be seen circling the high church towers of Córdova and Seville, especially towards sunset.",
+   "on": [
+    "food2"
+   ],
+   "why": "the lead already has the book’s hundreds over the plains; see the doubts on which kestrel those town swarms were"
+  },
+  {
+   "say": "An 1899 book gives the adult male a bluish-grey head, neck, lower back and tail, a pale chestnut back with small black spots, and yellow legs and feet.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s two lines on the look say as much; the page ran long"
+  },
+  {
+   "say": "An 1899 book measures the wing at 9·5 inches, which is 24.1 cm.",
+   "on": [
+    "number2"
+   ],
+   "why": "one wing as the book measures it, easily taken for the wingspan beside the article’s figure"
+  },
+  {
+   "say": "On ocean islands, which often have few mammals, small birds may make up most of its food; elsewhere birds are important food only during a few summer weeks, when young ones abound.",
+   "on": [
+    "wp:Food_and_feeding/p2/s3",
+    "wp:Food_and_feeding/p2/s4"
+   ],
+   "why": "the page ran long; the 1899 book’s line already says that birds are seldom taken"
+  },
+  {
+   "say": "Lizards, frogs, swifts and bats are taken only rarely; lizards more often in the south.",
+   "on": [
+    "wp:Food_and_feeding/p2/s5",
+    "wp:Food_and_feeding/p2/s6"
+   ],
+   "why": "a list of rare foods; Food is full"
+  },
+  {
+   "say": "In some seasons its main prey may be arthropods: mostly big insects such as beetles; even earthworms and camel spiders are eaten.",
+   "on": [
+    "wp:Food_and_feeding/p2/s8",
+    "wp:Food_and_feeding/p2/s9"
+   ],
+   "why": "the 1899 book’s line on beetles and grasshoppers says it more plainly"
+  },
+  {
+   "say": "A single nestling eats about as much as 3 or 4 voles a day.",
+   "on": [
+    "wp:Food_and_feeding/p3/s3"
+   ],
+   "why": "a second figure in voles beside the adult’s; one is enough"
+  },
+  {
+   "say": "Laying takes about 2 days for each egg; more eggs than the clutch may be laid in all.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the page ran long; the clutch is shown in the article’s own words"
+  },
+  {
+   "say": "Breeding starts in spring: April or May across temperate Eurasia; in the tropics and in southern Africa at some time from August to December.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "a list of months; Nesting has four tiles"
+  },
+  {
+   "say": "The kestrels of the Canaries’ eastern islands now and then nest in the dried fronds under the top of a palm.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "true of one subspecies only, not of the species"
+  },
+  {
+   "say": "For some weeks the family keeps together while the young learn to hunt; the young can breed in the next season.",
+   "on": [
+    "wp:Breeding/p2/s8",
+    "wp:Breeding/p2/s9"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Female chicks with blacker feathers have been found to be bolder.",
+   "on": [
+    "wp:Breeding/p2/s10"
+   ],
+   "why": "a fourth fun fact; the three shown are things a child can picture"
+  },
+  {
+   "say": "As many as 70% may die before their first birthday.",
+   "on": [
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "the ruler of the life span already says that most die young"
+  },
+  {
+   "say": "It also flies low over a patch of ground and takes by surprise the prey it comes upon.",
+   "on": [
+    "wp:Food_and_feeding/p1/s9"
+   ],
+   "why": "a third way of hunting; the page ran long"
+  },
+  {
+   "say": "As most birds of prey do, it has keen sight and spots small prey from far off.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2"
+   ],
+   "why": "said of most birds of prey, not of this one alone"
+  },
+  {
+   "say": "It thrives on steppe without trees, where herbs and shrubs feed enough prey; it settles readily near people where enough plant cover is left, and it may turn up even in wetlands, on moors and in dry savanna.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "the page ran long; Habitat keeps the open country and the heights"
+  },
+  {
+   "say": "It has settled a few ocean islands, but strays are rare: in all Micronesia it is on record just twice from Guam and twice from Saipan.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "the page ran long; Range keeps two lines under the map"
+  },
+  {
+   "say": "An 1899 book: in Europe it leaves the northern districts more or less in winter and stays the whole year in the south.",
+   "on": [
+    "range2"
+   ],
+   "why": "agrees with the article’s sentence on migration, which the line under the map rests on"
+  },
+  {
+   "say": "An 1899 book: Scottish kestrels leave the northern districts in winter as a rule, and visitors from the Continent then swell the numbers in England.",
+   "on": [
+    "range1"
+   ],
+   "why": "a detail of Britain in the 1890s"
+  },
+  {
+   "say": "One subspecies of the Canary Islands counted fewer than 1,000 adult birds in 1990.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s5"
+   ],
+   "why": "a count of one subspecies, more than thirty years old"
+  },
+  {
+   "say": "People once used it to scare pigeons off, and in Persia and Arabia as a decoy for catching other birds of prey.",
+   "on": [
+    "wp:Taxonomy/p1/s8",
+    "wp:In_culture/p8/s2"
+   ],
+   "why": "the greyhounds of Arabia are the better story of the kind"
+  },
+  {
+   "say": "A novel and a film of 1969, Kes, tell of an English boy who befriends a kestrel; a poem by Gerard Manley Hopkins is called “The Windhover”.",
+   "on": [
+    "wp:In_culture/p7/s1",
+    "wp:In_culture/p4/s1"
+   ],
+   "why": "about people’s books and films, not about the bird"
+  },
+  {
+   "say": "The genus name Falco comes from a Late Latin word for a sickle, for the bird’s claws.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "true of every falcon; Its names has four tiles"
+  },
+  {
+   "say": "Eleven subspecies are recognised; the rock kestrel, once counted among them, is now a species of its own.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Kestrels of Europe’s Ice Age differed a little in size from those of today.",
+   "on": [
+    "wp:Subspecies/p2/s1"
+   ],
+   "why": "hard to tell without the science around it"
+  },
+  {
+   "say": "Carl Linnaeus gave it its scientific name in 1758; in Latin, tinnunculus means “kestrel”, from a word for “shrill”.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page ran long; Its names keeps the English names"
+  },
+  {
+   "say": "The female’s tail is brown and barred with black; both sexes have a black tail tip edged thinly with white.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long; the look keeps what sets the male apart"
+  },
+  {
+   "say": "An 1899 book heads its account “The Kestrel”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the article’s sentence on the name used in the United Kingdom says as much"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 32–39 cm; the 1899 book’s 14 inches is 35.6 cm and lies inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia’s 65–82 cm stands alone. Wikidata’s 0.73 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 68. The book’s “wing 9·5 in.” is one wing, not the spread of both, and is among the candidates.",
+  "The weight: the two spans of the article stand on a ruler. The same sentence gives an average for each sex (around 155 g and around 184 g); Wikidata gives 167 g for the male and 201 g for the female as adult weights, from a handbook of the birds of Europe, the Middle East and North Africa. Both of Wikidata’s lie inside the spans and above the article’s averages. Neither pair is shown: the page cannot say which average is right. Wikidata’s third mass, 21 gram, is marked as a birth weight and is not shown.",
+  "The clutch: the article’s sentence hedges with a word the generator does not know as a hedge, and the name over the figure is fixed. So the clutch stands in the article’s own three words, marked as Wikipedia’s, and not as a bare span. Wikidata’s “litter size” of 4.2 is by its look a mean and is not shown. The 1899 book’s passage on the eggs was not kept among the proved passages.",
+  "Days on the eggs: the article gives the time in weeks and a month, in words that make no span of one unit; the line on the parents says it. Wikidata’s 28 days (its source: the British Trust for Ornithology) agrees with it, stands as the figure and is named as Wikidata’s.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s one sentence on it says only that the IUCN does not count the species as threatened, with no category and no year; it is named in status_read.",
+  "The map, Europe: the book speaks of the United Kingdom first and then of the rest of Europe. A first build listed the United Kingdom as a place of its own and filled Europe for the second passage alone; the second reader refused that fill, because the map’s Europe holds the United Kingdom, which those words set apart. Europe is now one row of the legend that rests on both passages (the words about the United Kingdom stand in brackets beside it), and the United Kingdom is no row of its own. The continent as the map’s set has it holds Ireland, which belonged to the United Kingdom of 1899, and Iceland and the far north, which the book does not name; all are filled.",
+  "The map, the Atlantic islands: the book has the Azores, Madeira and the Canaries inhabited by a smaller, darker race, and by the rule of names all three are filled. The article’s list of subspecies (a list, not a sentence, and not cited) names Madeira and the Canary Islands but not the Azores, and no sentence of the article speaks of the Azores at all. The fill rests on the book alone; a reader should know that the newer source does not confirm it.",
+  "The map, Northern Africa: filled whole as the map’s set has it (from Morocco to Egypt and Sudan) for the book’s words, which run on “to Abyssinia”: that end is a limit and is not drawn by itself.",
+  "The map, Africa: filled whole as “Lives” for the article’s opening, which has the bird widespread in the continent (clause “named”). The book’s Northern Africa lies inside it and stays in the legend as the book’s; the book also has the bird range southward beyond the Equator. Whole means the Sahara and the rain forest too. The article says that the rock kestrel is now counted a species of its own, and does not say where that bird lives; nothing is taken out for it.",
+  "The map, Asia: the book names the continent and then only the ends of the range in it. By the rule of names the continent is filled whole as “Lives”; the article’s opening names Asia too, so no place is added from it. The far north of Siberia, Arabia and the islands of south-east Asia are filled with the rest.",
+  "The map, India: the book’s Indian Empire of 1899 was wider than the India of today (it held what are now Pakistan, Bangladesh and Burma as well). Only the area India is drawn as “Winters” for it; the others keep the fill of Asia. The article’s list of subspecies has one that lives in the south of India all year; no sentence says so, and the map keeps the book’s word.",
+  "The map, not added from the article: southern Africa as a breeding land (inside the filled Africa), North America’s east coast (reached only now and then), Guam and Saipan (two records each), Ireland as a land of decline (inside the filled Europe), the Himalayan foothills (no area of the set).",
+  "The swarms of Spain: the 1899 book tells of swarms round the church towers of two Spanish towns and of many hundreds over the plains, all as the Kestrel. The article names a look-alike, the lesser kestrel. The page cannot tell from its sources whether the book’s crowds held that bird too; it shows the hundreds over the plains as the book’s and leaves the towers among the candidates.",
+  "Food: the book has the bird feed principally on rodents, and in Spain principally on beetles; the article has it eat mouse-sized mammals almost alone, with insects in some seasons. The page shows both, each with its source; they differ in weight, not in kind.",
+  "Its names: the article gives a second, coarse old name beside windhover, twice. It is left out of a page for children.",
+  "A figure in voles (what a kestrel needs in a day) could not stand as a figure: the generator knows no such unit. It is said in a line, and a request was written.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number; the article’s own sentence says the bird is active by day.",
+  "The second readers, first round: 71 items, 68 true. Reworded after it: the line on the eggs (it called the wash thin, which the article does not), the reason why Abyssinia is not drawn (it had dropped the book’s “slightly”), and the fill of Europe (above).",
+  "Length: 59 statements and about 1,210 words on the face, above the guide’s aim; the Range, with its map, its legend and its lines, takes about 190 of them, the four rulers and the fixed lines of the status about 150 more. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Behaviour_and_ecology/p2/s1",
+   "why": "it says in other words what Wikidata’s status says (the IUCN does not count the species as threatened); it names no category and no year"
+  }
+ ]
+}

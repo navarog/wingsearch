@@ -6,7 +6,8 @@
 Each change is made in a copy of the build, of the pinned files the pages rest on and of the pages with their
 record; nothing of the build itself is touched. A change is answered when the checker, run on that copy, is red
 in the tests the change names (or when the generator refuses to build the changed page, where the change says
-so). At the end the checker runs on an unchanged copy and must be green.
+so: a refusal is the generator's own sentence; a generator that ends in a traceback has not refused, and the change
+is not answered). At the end the checker runs on an unchanged copy and must be green.
 
 The changes are of two kinds. Some are made in what lies on the disk (a fetched file, a page, a line of the record):
 the checker must see that the thing is no longer what was pinned or what the generator makes. The others are made
@@ -51,8 +52,9 @@ def copy():
     for d in ('page', 'tools', 'data', 'figures'):
         shutil.copytree(os.path.join(WS, d), os.path.join(build, d), ignore=shutil.ignore_patterns('__pycache__', 'second'))
     os.makedirs(os.path.join(top, 'map'))                    # the map base, beside the build as it stands beside this one
-    for name in ('base.svg', 'areas.json', 'frames.json'):
-        shutil.copy(os.path.join(MAP, name), os.path.join(top, 'map', name))
+    for name in ('base.svg', 'areas.json', 'frames.json', 'ruled-words.json'):
+        if os.path.exists(os.path.join(MAP, name)):
+            shutil.copy(os.path.join(MAP, name), os.path.join(top, 'map', name))
     src = os.path.join(top, 'sources')
     os.makedirs(src)
     for name in os.listdir(SRC):
@@ -574,7 +576,11 @@ def c_pale_end(top):
 
 def c_every_line(top):
     """Note 19: the line on the licences allows for a book's own words."""
-    edit(os.path.join(top, 'build', 'page', 'sections.py'), "BOOKS_OWN_WORDS + ' Every other line of this page", "'Every line of this page")
+    edit(os.path.join(top, 'build', 'page', 'sections.py'),
+         "    False: (BOOKS_OWN_WORDS + ' The few words of Wikipedia’s quoted behind an “i”, in the map’s legend, under a food picture or as a figure '\n"
+         "            'are Wikipedia’s own, under CC BY-SA 4.0. Every other line of this page is this site’s own wording of a fact. '",
+         "    False: ('The few words of Wikipedia’s quoted behind an “i”, in the map’s legend, under a food picture or as a figure '\n"
+         "            'are Wikipedia’s own, under CC BY-SA 4.0. Every line of this page is this site’s own wording of a fact. '")
 
 
 def c_book_line_along_wikipedia(top):
@@ -624,8 +630,233 @@ def c_not_shown_said_as_not_found(top):
     edit(page(top, 'spragues-pipit'), '<li class="nf"><span data-label>Not shown:</span>', '<li class="nf"><span data-label>Looked for, and not found:</span>')
 
 
-def c_two_notes_in_one_line(top):
+def c_note_into_the_line_before_it(top):
+    """The first note of what was not found, joined to the line that stands before it in the sources: the map's credit."""
     edit(page(top, 'sri-lanka-frogmouth'), '</li><li class="nf"><span data-label>Looked for, and not found:</span> ', ' ')
+
+
+def c_two_notes_in_one_line(top):
+    """The second note joined to the first (the plant of the second reading's reader, note 20): two notes in one line."""
+    path = page(top, 'sri-lanka-frogmouth')
+    text = slurp(path)
+    cut = '</li><li class="nf"><span data-label>Looked for, and not found:</span> '
+    first = text.index(cut)
+    second = text.index(cut, first + len(cut))
+    spit(path, text[:second] + ' ' + text[second + len(cut):])
+
+
+# ---- what the build of 6 Dec 2026 added ----
+def c_kind_in_other_words(top):
+    """Note 16, the reader's plant: the Pipit's note set back to “not found” under a kind named in other words."""
+    def change(o):
+        if o.get('id') == 'nf-weight' and o.get('stands'):
+            del o['stands']
+            o['what'] = 'the weight'
+            o['none'] = 'the weight of a grown bird.'
+            return True
+        return False
+    spec(top, SP, change)
+
+
+def c_kind_on_no_list(top):
+    def change(o):
+        if o.get('id') == 'nf-weight' and o.get('stands'):
+            del o['stands']
+            o['what'] = 'song'
+            o['none'] = 'a description of its song.'
+            return True
+        return False
+    spec(top, SP, change)
+
+
+def c_readers_kind_off_its_list(top):
+    path = os.path.join(top, 'build', 'page', 'sections', 'reader-only-kinds.json')
+    doc = json.loads(slurp(path))
+    doc['kinds'] = {'threats': ''}
+    spit(path, json.dumps(doc, indent=1, ensure_ascii=False) + '\n')
+
+
+def c_land_with_no_clause(top):
+    """A land the sentence names as a part (“… the southern …”), filled with no word of by which clause of the rule."""
+    def change(o):
+        if isinstance(o.get('word'), dict) and o['word'].get('id') == 'mapw1' and 'rule' in o:
+            del o['rule']
+            return True
+        return False
+    spec(top, SP, change)
+
+
+def c_clause_that_is_none(top):
+    def change(o):
+        if isinstance(o.get('word'), dict) and o['word'].get('id') == 'mapw1' and 'rule' in o:
+            o['rule'] = 'whole'
+            return True
+        return False
+    spec(top, SP, change)
+
+
+def c_no_status_where_there_is_one(top):
+    """B5: the note “Wikidata gives no status with a reference” set in the status's place on a page whose item has one."""
+    def change(o):
+        if isinstance(o.get('tiles'), list) and any(isinstance(t, dict) and 'status' in t for t in o['tiles']):
+            o['tiles'] = [{'no_status': {'id': 'nostatus'}} if 'status' in t else t for t in o['tiles']]
+            return True
+        return False
+    spec(top, W, change)
+
+
+def c_no_map_where_a_land_is_named(top):
+    """B1: the Range without its map and the note “a land that the map can fill” not found, on a page whose article names one."""
+    def change(o):
+        if o.get('part') == 'range' and 'map' in o:
+            for k in ('map', 'map_wikipedia', 'which', 'map_note'):
+                o.pop(k, None)
+            return True
+        if isinstance(o.get('not_found'), list) and 'parts' in o:
+            o['not_found'].append({'id': 'nf-map', 'what': 'map', 'none': 'a land that the map can fill.',
+                                   'looked': 'Wikipedia, “Sri Lanka frogmouth”, the revision read: no sentence names a land of the map’s set.'})
+        return False
+    spec(top, F, change)
+
+
+def c_landed_page_changed(top):
+    """A page that has landed, made again from a spec in which two lines of one part have changed places: every line is
+    the line its reader read, and page, record and generator agree. Only the bytes that landed say that it is another page."""
+    path = os.path.join(top, 'build', 'page', 'sections', 'specs', W + '.json')
+    sp = json.loads(slurp(path))
+    tiles = next(p for p in sp['parts'] if p['part'] == 'behaviour')['tiles']
+    if len(tiles) < 2 or any(sorted(t) != ['line'] for t in tiles[:2]):
+        raise SystemExit('red run: the Wrybill’s Behaviour does not begin with two plain lines, as this change expects')
+    tiles[0], tiles[1] = tiles[1], tiles[0]
+    spit(path, json.dumps(sp, indent=1, ensure_ascii=False) + '\n')
+
+
+def c_landed_page_changed_on_the_disk(top):
+    edit(page(top, 'wrybill'), '</html>', '</html>\n')
+
+
+def c_dots_where_no_word_follows(top):
+    """Note 17: “…” set after a block where the page shows the sentence to its last word."""
+    path = page(top, 'sri-lanka-frogmouth')
+    text = slurp(path)
+    m = re.search(r'(<span class="st q" data-fact="call">[^<]*</span>) …”', text)
+    if not m:
+        raise SystemExit('red run: the Frogmouth’s block is not built as this change expects')
+    spit(path, text.replace(m.group(0), m.group(1) + '”', 1))
+
+
+def c_sheet_row_not_on_its_page(top):
+    """Note 14: the fault put back: the box of a “not shown” note leaves the label of a “not found” note on the page's list."""
+    edit(os.path.join(top, 'build', 'page', 'sections.py'), 'self.relabel[READ_NOT_FOUND] = READ_NOT_SHOWN', 'self.relabel[READ_NOT_FOUND] = READ_NOT_SHOWN; self.labels.add(READ_NOT_FOUND)')
+
+
+def c_picture_line_changed(top):
+    """The description of the Wrybill's picture says a thing no reader of pictures was given."""
+    path = os.path.join(top, 'build', 'page', 'sections', 'specs', W + '.json')
+    sp = json.loads(slurp(path))
+    sp['hero']['alt'] += ' A second bird stands behind it.'
+    spit(path, json.dumps(sp, indent=1, ensure_ascii=False) + '\n')
+
+
+def c_picture_reading_struck(top):
+    """The reader's agreement with the Wrybill's picture credit turned into a “does not agree” in the list of readings."""
+    path = os.path.join(top, 'build', 'page', 'pictures-read.json')
+    doc = json.loads(slurp(path))
+    sp = json.loads(slurp(os.path.join(top, 'build', 'page', 'sections', 'specs', W + '.json')))
+    hit = [r for r in doc['readings'] if r['figure'] == sp['hero']['figure'] and r['text'] == sp['hero']['credit']]
+    assert hit, 'no reading of the credit'
+    for r in hit:
+        r['agrees'] = False
+    spit(path, json.dumps(doc, indent=1, ensure_ascii=False) + '\n')
+
+
+def c_passage_not_read_twice(top):
+    """A passage of the Wrybill's book that its page rests on is said, in the data file, not to have been read a second time."""
+    path = os.path.join(top, 'build', 'data', W + '.json')
+    doc = json.loads(slurp(path))
+    spec = slurp(os.path.join(top, 'build', 'page', 'sections', 'specs', W + '.json'))
+    hit = [e for e in doc['items'] if '"%s"' % e['id'] in spec]
+    assert hit, 'no passage of the book in the spec'
+    hit[0]['checks']['words_second_reading'] = 'not read a second time'
+    spit(path, json.dumps(doc, indent=1, ensure_ascii=False) + '\n')
+
+
+def c_second_reading_struck(top):
+    """The answer of the second reading for one part of a passage the Wrybill's page rests on, taken out of the list of answers."""
+    path = os.path.join(top, 'build', 'tools', 'in', 'second-reading', W + '.json')
+    doc = json.loads(slurp(path))
+    spec = slurp(os.path.join(top, 'build', 'page', 'sections', 'specs', W + '.json'))
+    keys = [k for k in doc['entries'] if '"%s"' % k.rsplit('-', 1)[0] in spec]
+    assert keys, 'no answer for a passage of the spec'
+    del doc['entries'][keys[0]]
+    spit(path, json.dumps(doc, indent=1, ensure_ascii=False) + '\n')
+
+
+ROBIN, SEA_EAGLE = 'Erithacus rubecula', 'Haliaeetus pelagicus'    # two birds after the twenty: one with a book and a figure, one without a book
+
+
+def c_new_birds_fill_unread(top):
+    """A bird after the twenty: the readings of the places its book fills (which no reader of a first layout was given) struck from its file."""
+    path = os.path.join(top, 'build', 'page', 'sections', 'readings', ROBIN + '.json')
+    doc = json.loads(slurp(path))
+    keep = [r for r in doc['readings'] if not (r['kind'] == 'map' and not r['rests_on'][0].startswith('wp:'))]
+    assert len(keep) < len(doc['readings']), 'no reading of a place the book fills'
+    doc['readings'] = keep
+    spit(path, json.dumps(doc, indent=1, ensure_ascii=False) + '\n')
+
+
+def c_new_birds_picture_unread(top):
+    """A bird after the twenty: the file in which a reader of pictures agreed with the lines about its figure, taken away."""
+    os.unlink(os.path.join(top, 'build', 'page', 'pictures-read', ROBIN + '.json'))
+
+
+def c_new_birds_name_not_the_cards(top):
+    """A bird after the twenty is held to its card: the name over the page written as the card does not write it."""
+    path = os.path.join(top, 'build', 'page', 'sections', 'specs', ROBIN + '.json')
+    sp = json.loads(slurp(path))
+    sp['name'] = 'Robin Redbreast'
+    spit(path, json.dumps(sp, indent=1, ensure_ascii=False) + '\n')
+
+
+def c_new_birds_note_without_its_kind(top):
+    """A note of “not found” written with `kind` where `what` belongs: refused in plain words, not by a traceback."""
+    path = os.path.join(top, 'build', 'page', 'sections', 'specs', ROBIN + '.json')
+    sp = json.loads(slurp(path))
+    sp.setdefault('not_found', []).append({'id': 'nfw', 'kind': 'weight', 'none': 'a weight.', 'looked': 'the article, read on the day of its pinned revision'})
+    spit(path, json.dumps(sp, indent=1, ensure_ascii=False) + '\n')
+
+
+def c_no_book_bird_rests_on_a_passage(top):
+    """A bird without a book: its first line made to rest on a passage of a book."""
+    done = []
+
+    def change(o):
+        if not done and 'say' in o and isinstance(o.get('on'), list):
+            o['on'] = ['habitat1']
+            done.append(1)
+            return True
+        return False
+    spec(top, SEA_EAGLE, change)
+
+
+def c_no_book_bird_given_a_picture(top):
+    """A bird without a book: the Robin's figure set over its page."""
+    path = os.path.join(top, 'build', 'page', 'sections', 'specs', SEA_EAGLE + '.json')
+    sp = json.loads(slurp(path))
+    sp['hero'] = {'figure': 'saunders1899-leaf155', 'alt': 'Two small birds among grass.', 'credit': 'From Saunders, 1899, p. 37.'}
+    spit(path, json.dumps(sp, indent=1, ensure_ascii=False) + '\n')
+
+
+def c_fixed_line_changed(top):
+    edit(os.path.join(top, 'build', 'page', 'sections.py'), "NO_STATUS = 'Wikidata gives no status with a reference.'", "NO_STATUS = 'Wikidata gives no status.'")
+
+
+def c_thin_page(top):
+    """B1: a page with fewer statements than the fewest a page may have: every part but the first two taken out of the Wrybill."""
+    path = os.path.join(top, 'build', 'page', 'sections', 'specs', W + '.json')
+    sp = json.loads(slurp(path))
+    sp['parts'] = sp['parts'][:2]
+    spit(path, json.dumps(sp, indent=1, ensure_ascii=False) + '\n')
 
 
 def c_map_credit(top):
@@ -657,7 +888,9 @@ def c_wikipedias_words_unmarked(top):
 
 
 # a change that needs a page the usual copies do not hold is run only on a build that has it
-NEEDS = {c_wikipedias_words_unmarked: RWB}
+NEEDS = {c_wikipedias_words_unmarked: RWB, c_new_birds_fill_unread: ROBIN, c_new_birds_picture_unread: ROBIN, c_new_birds_name_not_the_cards: ROBIN,
+         c_new_birds_note_without_its_kind: ROBIN,
+         c_no_book_bird_rests_on_a_passage: SEA_EAGLE, c_no_book_bird_given_a_picture: SEA_EAGLE}
 
 CHANGES = [
     ('a fetched file: one word of the pinned Wikipedia article of the Wrybill', c_fetched_article, False, None,
@@ -744,8 +977,10 @@ CHANGES = [
      'the generator refuses'),
     ('“Not shown:” changed to “Looked for, and not found:” in the Pipit’s page, where the article has the weight in a list', c_not_shown_said_as_not_found, False, None,
      ['test_a_note_of_what_was_not_found_is_held_against_the_whole_article', 'test_each_page_is_what_the_generator_makes_today']),
-    ('two notes of what was not found run into one line of the Frogmouth’s page', c_two_notes_in_one_line, False, None,
+    ('the Frogmouth’s first note of what was not found run into the line before it, the map’s credit', c_note_into_the_line_before_it, False, None,
      ['test_a_note_of_what_was_not_found_is_held_against_the_whole_article']),
+    ('two notes of what was not found run into one line of the Frogmouth’s page (the second joined to the first)', c_two_notes_in_one_line, False, None,
+     ['test_a_note_of_what_was_not_found_is_held_against_the_whole_article', 'test_each_page_is_what_the_generator_makes_today']),
     ('the credit of the Peregrine’s map set back to “from the books’ words”, though a sentence of Wikipedia’s leaves New Zealand plain', c_map_credit, False, None,
      ['test_the_maps_credit_says_whose_words_the_map_is_drawn_from']),
     ('a title of the Wrybill’s page changed in PAGE-TEXTS.tsv alone', c_title_in_the_record_alone, False, None,
@@ -779,6 +1014,46 @@ CHANGES = [
     ('the line under the Frogmouth’s map changed to a false one and put on the approved list, made again', c_map_note_changed, True, None,
      ['test_every_line_of_ours_was_read_true_as_it_stands_today']),
     ('a figure quoted with thirteen words of its sentence (the Peregrine’s 184 km/h), made again', c_long_quote, True, None, 'the generator refuses'),
+    # what the build of 6 Dec 2026 added
+    ('the Pipit’s note of the weight set back to “not found” under a kind named in other words (“the weight”), made again', c_kind_in_other_words, True, None,
+     'the generator refuses'),
+    ('a note of a kind that is on neither list (“song”) in the Pipit’s spec, made again', c_kind_on_no_list, True, None, 'the generator refuses'),
+    ('the reason of the kind “threats” struck from the list of the reader’s kinds', c_readers_kind_off_its_list, False, None,
+     ['test_the_kind_of_a_note_is_one_the_generator_or_the_reader_holds']),
+    ('a land named as a part in its sentence, filled on the Pipit’s map with no word of by which clause, made again', c_land_with_no_clause, True, None,
+     'the generator refuses'),
+    ('a place of the Pipit’s map filled by a clause that is none (“whole”), made again', c_clause_that_is_none, True, None, 'the generator refuses'),
+    ('“Wikidata gives no status with a reference” set in the status’s place on the Wrybill’s page, whose item has one, made again', c_no_status_where_there_is_one, True, None,
+     'the generator refuses'),
+    ('the Frogmouth’s Range without its map and a note that no land of the map’s set was found, though the article names Sri Lanka, made again',
+     c_no_map_where_a_land_is_named, True, None, 'the generator refuses'),
+    ('the Wrybill’s page cut down to two parts, fewer statements than a page may have, made again', c_thin_page, True, None, 'the generator refuses'),
+    ('a page that has landed (the Wrybill’s) made again with two lines of its Behaviour in the other order: page, record and generator agree', c_landed_page_changed, True, None,
+     ['test_a_landed_page_is_the_bytes_that_landed']),
+    ('a line feed added at the end of a landed page on the disk', c_landed_page_changed_on_the_disk, False, None,
+     ['test_a_landed_page_is_the_bytes_that_landed', 'test_each_page_is_what_the_generator_makes_today']),
+    ('the “…” after the Frogmouth’s block taken off, though words of its sentence follow', c_dots_where_no_word_follows, False, None,
+     ['test_a_block_ends_with_dots_only_where_words_of_the_sentence_follow']),
+    ('the fault of note 14 put back into the generator: a label on the Pipit’s list that its page does not show', c_sheet_row_not_on_its_page, False, None,
+     ['test_every_row_of_the_sheet_for_translation_stands_on_its_page']),
+    ('a fixed line of the generator changed and not read again (“Wikidata gives no status.”)', c_fixed_line_changed, False, None,
+     ['test_the_fixed_lines_of_this_build_are_the_ones_a_reader_read']),
+    ('a sentence added to the description of the Wrybill’s picture that no reader of pictures was given, made again', c_picture_line_changed, True, None,
+     'the generator refuses'),
+    ('the reader’s agreement with the credit of the Wrybill’s picture struck from the list of readings', c_picture_reading_struck, False, None,
+     ['test_every_line_about_a_page_picture_was_held_against_the_picture']),
+    ('a passage of the Wrybill’s book said in its data file not to have been read a second time against its picture, made again', c_passage_not_read_twice, True, None,
+     'the generator refuses'),
+    ('the answer of the second reading for a passage of the Wrybill’s book taken out of the list of answers', c_second_reading_struck, False, None,
+     ['test_every_passage_of_a_book_was_read_a_second_time_against_its_picture']),
+    # on a build that holds two birds after the twenty (the European Robin, the Pacific Sea-Eagle); left out where it does not
+    ('new bird: the readings of the places the Robin’s book fills struck from its file', c_new_birds_fill_unread, False, None,
+     ['test_every_line_of_ours_was_read_true_as_it_stands_today']),
+    ('new bird: the reader’s agreement with the lines about the Robin’s figure taken away, made again', c_new_birds_picture_unread, True, None, 'the generator refuses'),
+    ('new bird: the Robin’s name over the page written as its card does not write it, made again', c_new_birds_name_not_the_cards, True, None, 'the generator refuses'),
+    ('new bird: a note of “not found” in the Robin’s spec written with “kind” where “what” belongs, made again', c_new_birds_note_without_its_kind, True, None, 'the generator refuses'),
+    ('new bird without a book: the Sea-Eagle’s first line made to rest on a passage of a book, made again', c_no_book_bird_rests_on_a_passage, True, None, 'the generator refuses'),
+    ('new bird without a book: the Robin’s figure set over the Sea-Eagle’s page, made again', c_no_book_bird_given_a_picture, True, None, 'the generator refuses'),
 ]
 
 
@@ -799,11 +1074,13 @@ def main():
         top = copy()
         try:
             change(top)
-            refused = ''
+            refused = broke = ''
             if again:
                 code, out = run(top, 'sections.py', more)
                 if code != 0:
                     refused = out.strip().split('\n')[-1]
+                    if 'Traceback (most recent call last)' in out:      # a generator that breaks has not refused in plain words
+                        broke = refused
             if want == FONT_TEST:
                 r = subprocess.run(['uv', 'run', '--offline', '--no-project', '--python', '3.12', '--with', 'fonttools==4.69.1', '--with', 'brotli==1.2.1', 'python', '-I',
                                     os.path.join(top, 'build', 'page', 'test_sections_fonts.py')], env=env_of(top, more), stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
@@ -812,8 +1089,9 @@ def main():
                 ok = r.returncode != 0 and 'test_the_list_is_what_the_font_files_give' in red
                 lines.append('%s  %s\n         red in %s: %s' % ('RED    ' if ok else 'NOT RED', what, FONT_TEST, ', '.join(red) or 'nothing'))
             elif want == 'the generator refuses':
-                ok = bool(refused)
-                lines.append('%s  %s\n         the generator: %s' % ('RED    ' if ok else 'NOT RED', what, refused or 'built the page'))
+                ok = bool(refused) and not broke
+                lines.append('%s  %s\n         the generator: %s' % ('RED    ' if ok else 'NOT RED', what,
+                                                                    ('ended in a traceback, not in plain words: ' + broke) if broke else refused or 'built the page'))
             else:
                 if refused:
                     ok = False

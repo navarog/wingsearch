@@ -1,0 +1,745 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Melospiza melodia",
+ "common": "Song Sparrow",
+ "card": {
+  "id": 225,
+  "common": "Song Sparrow",
+  "set": "core",
+  "points": 0.0,
+  "wingspan_cm": 20,
+  "egg_limit": 5.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "When resources are abundant, song sparrows can rear four clutches of eggs in a year.",
+  "power": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 474,
+   "page": "418",
+   "lines": [
+    [
+     474,
+     35
+    ],
+    [
+     474,
+     37
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "418",
+     "text_layer": "M. melo'dia. (Gr. fieXatia, melodia, Lat. melodia, a noun, meaning melody, or a melodious song. The adj. would be meloda or melodicus. Figs. 281, 282.) Song Sparrow. Silvertongue. \" Everybody's Darling.\"",
+     "text": "M. melo'dia. (Gr. μελῳδία, melodia, Lat. melodia, a noun, meaning melody, or a melodious song. The adj. would be meloda or melodicus. Figs. 281, 282.) Song Sparrow. Silver-tongue. “Everybody’s Darling.”",
+     "differences": [
+      {
+       "text_layer": "fieXatia",
+       "scan": "μελῳδία"
+      },
+      {
+       "text_layer": "Silvertongue",
+       "scan": "Silver-tongue"
+      },
+      {
+       "text_layer": "\" Everybody",
+       "scan": "“Everybody"
+      },
+      {
+       "text_layer": "Darling.\"",
+       "scan": "Darling.”"
+      },
+      {
+       "text_layer": "Everybody's",
+       "scan": "Everybody’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "M. melodia, “Song Sparrow”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n471/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "coues1903-1",
+   "leaf": 471,
+   "page": "415",
+   "lines": [
+    [
+     471,
+     35
+    ],
+    [
+     471,
+     37
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 471,
+     "page": "415",
+     "text_layer": "MELOSPI'ZA. (Gr. /xAof, mchs, song, melody, and (TiriCa, spiza, name of some Finch in Aristotle.) SoNG Sparrows.",
+     "text": "MELOSPI'ZA. (Gr. μέλος, melos, song, melody, and σπίζα, spiza, name of some Finch in Aristotle.) Song Sparrows.",
+     "differences": [
+      {
+       "text_layer": "/xAof",
+       "scan": "μέλος"
+      },
+      {
+       "text_layer": "mchs",
+       "scan": "melos"
+      },
+      {
+       "text_layer": "(TiriCa",
+       "scan": "σπίζα"
+      },
+      {
+       "text_layer": "SoNG",
+       "scan": "Song"
+      }
+     ]
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Melospiza, “Song Sparrows”: the genus of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n468/mode/1up",
+   "of": "of the genus Melospiza (the book’s “Song Sparrows”), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 474,
+   "page": "418",
+   "lines": [
+    [
+     474,
+     37
+    ],
+    [
+     474,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "418",
+     "text_layer": "Below, white, slightly shaded with brownish on flanks and crissum; with numerous black-centred, brownedged streaks across breast and along sides, usually forming a pectoral blotch and coalescing into maxillary stripes bounding white throat",
+     "text": "Below, white, slightly shaded with brownish on flanks and crissum; with numerous black-centred, brown-edged streaks across breast and along sides, usually forming a pectoral blotch and coalescing into maxillary stripes bounding white throat",
+     "differences": [
+      {
+       "text_layer": "brownedged",
+       "scan": "brown-edged"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n471/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n471/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 475,
+   "page": "419",
+   "lines": [
+    [
+     475,
+     8
+    ],
+    [
+     475,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "419",
+     "text_layer": "Length 5.90- 6.50, usually 6.30; extent 8.25-9.25, usually 8.50-9.00; wing 2.40-2.75, usually about 2.60; tail nearer 3.00. 9 averaging near the lesser dimensions, but the species remarkably constant in size, form, and coloring.",
+     "text": "Length 5.90–6.50, usually 6.30; extent 8.25–9.25, usually 8.50–9.00; wing 2.40–2.75, usually about 2.60; tail nearer 3.00. ♀ averaging near the lesser dimensions, but the species remarkably constant in size, form, and coloring.",
+     "differences": [
+      {
+       "text_layer": "5.90- 6.50",
+       "scan": "5.90–6.50"
+      },
+      {
+       "text_layer": "9 averaging",
+       "scan": "♀ averaging"
+      },
+      {
+       "text_layer": "8.25-9.25",
+       "scan": "8.25–9.25"
+      },
+      {
+       "text_layer": "8.50-9.00",
+       "scan": "8.50–9.00"
+      },
+      {
+       "text_layer": "2.40-2.75",
+       "scan": "2.40–2.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 475,
+   "page": "419",
+   "lines": [
+    [
+     475,
+     14
+    ],
+    [
+     475,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "419",
+     "text_layer": "Eastern U. S. and Canada; breeds in nearly all its range, wintering nearly throughout; one of the common winter Sparrows of the Middle States.",
+     "text": "Eastern U. S. and Canada; breeds in nearly all its range, wintering nearly throughout; one of the common winter Sparrows of the Middle States.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 475,
+   "page": "419",
+   "lines": [
+    [
+     475,
+     17
+    ],
+    [
+     475,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "419",
+     "text_layer": "A very abundant bird everywhere in shrubbery and tangle, garden, orchard, and park, as well as swamp and brake.",
+     "text": "A very abundant bird everywhere in shrubbery and tangle, garden, orchard, and park, as well as swamp and brake.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 475,
+   "page": "419",
+   "lines": [
+    [
+     475,
+     20
+    ],
+    [
+     475,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "419",
+     "text_layer": "A hearty, sunny songster, whose quivering liipe is often tuned to the most dreary scenes; tlie limpid notes being one of the few snatches of bird melody tliat enlivens winter.",
+     "text": "A hearty, sunny songster, whose quivering pipe is often tuned to the most dreary scenes; the limpid notes being one of the few snatches of bird melody that enlivens winter.",
+     "differences": [
+      {
+       "text_layer": "liipe",
+       "scan": "pipe"
+      },
+      {
+       "text_layer": "tlie limpid",
+       "scan": "the limpid"
+      },
+      {
+       "text_layer": "tliat",
+       "scan": "that"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 475,
+   "page": "419",
+   "lines": [
+    [
+     475,
+     23
+    ],
+    [
+     475,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "419",
+     "text_layer": "Nesting various, usually near the ground in bush or grass tuft, or on the ground: eggs 4-6, 0.75- 0.85 X 0.55-0.60, greenish or grayish-white, endlessly varied with browns, from reddish to chocolate as surface-markings, and lavender or purplish shell-markings, either speckled, blotched, or clouded; no general effect describable in few words.",
+     "text": "Nesting various, usually near the ground in bush or grass tuft, or on the ground: eggs 4–6, 0.75–0.85 × 0.55–0.60, greenish or grayish-white, endlessly varied with browns, from reddish to chocolate as surface-markings, and lavender or purplish shell-markings, either speckled, blotched, or clouded; no general effect describable in few words.",
+     "differences": [
+      {
+       "text_layer": "0.75- 0.85 X 0.55-0.60",
+       "scan": "0.75–0.85 × 0.55–0.60"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 475,
+   "page": "419",
+   "lines": [
+    [
+     475,
+     29
+    ],
+    [
+     475,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "419",
+     "text_layer": "Two or three broods may be reared.",
+     "text": "Two or three broods may be reared.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_type",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 472,
+   "page": "416",
+   "lines": [
+    [
+     472,
+     2
+    ],
+    [
+     472,
+     6
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "416",
+     "text_layer": "The type of the genus is the familiar and beloved Song Sparrow, which the authors of Citizen Bird call \"Everybody's Darling\" — a bird of constant characters in the East, but which in the West is split into numerous geographical races, some of them looking so different from typical melodia that they have been ctmsidered as distinct species, and even placed in other genera.",
+     "text": "The type of the genus is the familiar and beloved Song Sparrow, which the authors of Citizen Bird call “Everybody’s Darling”—a bird of constant characters in the East, but which in the West is split into numerous geographical races, some of them looking so different from typical melodia that they have been considered as distinct species, and even placed in other genera.",
+     "differences": [
+      {
+       "text_layer": "\"Everybody",
+       "scan": "“Everybody"
+      },
+      {
+       "text_layer": "Darling\" — a",
+       "scan": "Darling”—a"
+      },
+      {
+       "text_layer": "ctmsidered",
+       "scan": "considered"
+      },
+      {
+       "text_layer": "Everybody's",
+       "scan": "Everybody’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up"
+   ],
+   "of": "of the genus Melospiza (the book’s “Song Sparrows”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 475,
+   "page": "419",
+   "lines": [
+    [
+     475,
+     8
+    ],
+    [
+     475,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "419",
+     "text_layer": "Length 5.90- 6.50, usually 6.30",
+     "text": "Length 5.90–6.50, usually 6.30",
+     "differences": [
+      {
+       "text_layer": "5.90- 6.50",
+       "scan": "5.90–6.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5.90–6.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.0–16.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 475,
+   "page": "419",
+   "lines": [
+    [
+     475,
+     9
+    ],
+    [
+     475,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "419",
+     "text_layer": "extent 8.25-9.25, usually 8.50-9.00",
+     "text": "extent 8.25–9.25, usually 8.50–9.00",
+     "differences": [
+      {
+       "text_layer": "8.25-9.25",
+       "scan": "8.25–9.25"
+      },
+      {
+       "text_layer": "8.50-9.00",
+       "scan": "8.50–9.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n472/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "8.25–9.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.0–23.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "size2",
+     "range2",
+     "habitat2",
+     "voice4",
+     "nest1",
+     "nest2",
+     "g_type",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 474,
+   "parts": [
+    "The adj. would be meloda or melodicus."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 474,
+   "parts": [
+    [
+     "In worn midsummer",
+     "Spam Fuertes.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 475,
+   "parts": [
+    [
+     "FRINGILLID.E: FINCHES, BUNTINGS,",
+     "Sparrow, reduced."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 475,
+   "parts": [
+    [
+     "(Sheppard del. of",
+     "more sutl'use."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 475,
+   "parts": [
+    "Bill dark brown, paler below; feet pale brown."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 475,
+   "parts": [
+    [
+     "We may therefore",
+     "WiLS. 1810.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "cap281",
+   "leaf": 474,
+   "parts": [
+    "- Song Spam Fuertes.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "cap282",
+   "leaf": 475,
+   "parts": [
+    "Song Sparrow, reduced. (Sheppard del."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look",
+  "size2",
+  "range2",
+  "habitat2",
+  "voice4",
+  "nest1",
+  "nest2",
+  "g_type",
+  "len",
+  "ext"
+ ]
+}

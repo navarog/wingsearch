@@ -1,0 +1,115 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "ma'jor",
+     "picture_has": "ma′jor",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark is there in both and in the same place, after 'ma'. Only its form differs: the print has a slanting stroke (a prime-like stress mark), the words have the straight upright apostrophe. All letters, points and brackets agree, including the two closing brackets with the full stop between them. The English names are in small capitals with large B, C, B, B, G and J ('BOAT-TAILED CROW BLACKBIRD. BOAT-TAILED GRACKLE. JACKDAW.'), taken as type style.",
+   "words": "Q. ma'jor. (Lat. major, greater (than Q. purpureus).) Boat-tailed Crow Blackbird. Boat-tailed Grackle. Jackdaw.",
+   "then": "NOT YET LOOKED AT; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print reads: Q. ma'jor. (Lat. major, greater (than Q. purpureus).) BOAT-TAILED CROW BLACKBIRD. BOAT-TAILED GRACKLE. JACKDAW. with a stress mark after 'ma', the closing ').)' as in the words, and the English names in small capitals with large initial letters (type style); 'tailed' after the hyphen has a small-capital t both times. The words run over two lines; the second line goes on with 'Of large size, ...', not compared. All letters and marks clearly legible.",
+    "words": "Q. ma′jor. (Lat. major, greater (than Q. purpureus).) Boat-tailed Crow Blackbird. Boat-tailed Grackle. Jackdaw."
+   }
+  },
+  "build-1": {
+   "same": true,
+   "words": "Of large size, with long, much keeled and graduated tail. Sexes very unlike. Bill stout at base, tapering to deflected tip."
+  },
+  "male-1": {
+   "same": true,
+   "note": "The print has a space between the male sign and the colon (space width not counted).",
+   "words": "Adult ♂: Iridescence mostly green, becoming purple or violet chiefly on head and neck."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'Adult', the male sign and the colon stand near the end of the first line shown, with a space before the colon.",
+   "words": "Adult ♂:"
+  },
+  "size1-2": {
+   "same": true,
+   "note": "Decimal points stand on the line as full stops; the dash between the figures is a short dash. 'aver-age' is divided at a line end. The print goes on after '22.50' with a semicolon.",
+   "words": "Length 15.50–17.00, average 16.50; extent 21.00–23.50, average 22.50"
+  },
+  "female-1": {
+   "same": true,
+   "note": "The print has a space between the female sign and the colon (space width not counted).",
+   "words": "Adult ♀: Astonishingly smaller than ♂, lacking any great development of tail, and easily to be mistaken for another species."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Adult ♀:"
+  },
+  "size2-2": {
+   "same": true,
+   "note": "Decimal points stand on the line as full stops; short dash between the figures. The two noughts of '12.00' are heavily inked and touch, but read as noughts. The print goes on after '17.75' with a semicolon.",
+   "words": "Length 12.00–13.50, average 13.00; extent 17.25–18.25, average 17.75"
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Adult ♀:"
+  },
+  "habitat1-2": {
+   "same": true,
+   "note": "'brownish-' ends the first line and 'gray' begins the next, so the line alone cannot show whether the hyphen belongs to the word. The mark at the line end looks like a double hyphen (two short slanting strokes), unlike the single hyphen this book uses where it merely divides a word ('aver-age'), which points to a hyphen that belongs to the compound, as the words have it. Not certain.",
+   "words": "General color plain brown, only darker on wings and tail; below brownish-gray, frequently whitening on throat."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'Q. macrurus' is in italics. The print has a space before the semicolon after 'New Jersey'.",
+   "words": "S. Atlantic and Gulf States, coastwise, abundant; N. regularly to Virginia and Maryland, casually to New Jersey; breeds throughout its range, which meets that of Q. macrurus in Texas, and winters from Virginia southward."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "This species differs from the common Crow Blackbird in being strictly maritime, with consequent modification in food and habits; it may be seen at times wading in water, and small fish and crustaceans form much of its fare."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'macrurus' and the semicolon after it are in italics.",
+   "words": "Nesting and eggs as in macrurus; eggs averaging smaller, but not distinguishable with certainty."
+  },
+  "lenm-1": {
+   "same": true,
+   "words": "Adult ♂:"
+  },
+  "lenm-2": {
+   "same": true,
+   "note": "Decimal points on the line; short dash between the figures. The print goes on with a comma.",
+   "words": "Length 15.50–17.00"
+  },
+  "extm-1": {
+   "same": true,
+   "words": "Adult ♂:"
+  },
+  "extm-2": {
+   "same": true,
+   "note": "Decimal points on the line; short dash between the figures.",
+   "words": "extent 21.00–23.50"
+  },
+  "lenf-1": {
+   "same": true,
+   "words": "Adult ♀:"
+  },
+  "lenf-2": {
+   "same": true,
+   "note": "Decimal points on the line; short dash between the figures. The two noughts of '12.00' are heavily inked and touch, but read as noughts.",
+   "words": "Length 12.00–13.50"
+  },
+  "extf-1": {
+   "same": true,
+   "words": "Adult ♀:"
+  },
+  "extf-2": {
+   "same": true,
+   "note": "Decimal points on the line; short dash between the figures.",
+   "words": "extent 17.25–18.25"
+  }
+ }
+}

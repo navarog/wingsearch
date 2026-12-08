@@ -1,0 +1,797 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown common grackle’s feathers look black, with a shine on them: blue, green or purple on the head, and mainly bronze on the body.",
+   "key_sha256": "c348e42a0fdbd0e9912dca47a0c7664ce71e7e8c4b76b8eb7390e8235f67fbb7",
+   "note": "Grounds: \"feathers appear black […]\". \"Mainly bronze\" keeps the hedge \"primarily\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds often have a bluish shine on the head; it is stronger on males.",
+   "key_sha256": "fcc2a60d8d8f96104a7eee1ba3de8014e377d2c45a0706a29fc7f64ee6964442",
+   "note": "Grounds: \"Adults often have […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female is usually less glossy.",
+   "key_sha256": "0a33d878f4d5289a3a7986e0d1ec187cab8fee82b059c7d318d98ff88ecfe78d",
+   "note": "Grounds: \"Adult females ... are usually less iridescent\". The hedge \"usually\" is kept, and \"less glossy\" is a plainer word for it.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the grown male’s shine varies greatly with season and age, but is always strong in healthy grown birds.",
+   "key_sha256": "a91f3efe8f8fcab2aaf0ece9a0ca9a88db7cdd0a305fab6a057a305ff2bc255e",
+   "note": "Grounds, under \"Adult ♂\": \"Iridescence very variable with season, age ... but always intense in healthy adults\". The source is Coues, Key to North American Birds, 1903, a book; leaving out \"sexual vigor\" is only an omission.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 28–34 cm",
+   "key_sha256": "e314102b244ff252c57efddaace9021b9b6710afd7398d6efea6319a4f7dbd13",
+   "note": "Grounds: \"measure from 28 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 36–46 cm",
+   "key_sha256": "0587aba19a5f067fee819c2ae8c3559ffc02c6680cd67d61f2ff942a12e91469",
+   "note": "Grounds: \"span 36–46 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 74–142 g",
+   "key_sha256": "8efcdea6bc3ffaefcdaa1ba53e5e725e85001ca6957581499e661f9cf17bcc3f",
+   "note": "Grounds: \"weigh 74–142 […])\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 122 g",
+   "key_sha256": "508d01d37358e2f753e50a185435fdebf57a4f4c63b963bf247bd68001438667",
+   "note": "Grounds: \"The male, which […])\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 94 g",
+   "key_sha256": "bac030f0d1e98790da0900855aa016e430cf1d57cfe1817f366d11a1c0968cc9",
+   "note": "Grounds: \"the female, at […])\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s bill is long and dark, its tail is long too, and its eyes are pale yellow. A young bird is brown, and its eyes are dark brown.",
+   "key_sha256": "a3efad69e26f98b76d88a562e519089780bd83ea2ebd0b3acce9901760a89bd2",
+   "note": "Grounds: \"Adult common grackles […]\" and \"Juveniles are brown […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight a male’s tail keels: it shows a ridge along its length. A grown female’s tail is shorter and does not.",
+   "key_sha256": "9bb9dae6ada403c0ed33ccad341c3de79e5cd97e989e695d0ec74e148cb43db4",
+   "note": "The grounds say the females' tails \"are shorter, and […]\". The \"usually\" there qualifies only \"less iridescent\", not the tail.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open and half-open country.",
+   "key_sha256": "ff5c8d468ba9c33431b2b6b2a357d7db8a0ff1854e47f98ee41f26f5a09c1eac",
+   "note": "\"The breeding habitat […]\". The line leaves out the range, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found above all on the lawns and in the parks of suburbs, and is at ease there.",
+   "key_sha256": "5f76c6d854db1acc19c2da018c4195d5257db3ee35acc69a78d3dcbeea0c9ae8",
+   "note": "\"particularly found and […]\" is fairly rendered as \"above all\" and \"at ease\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It adapts very readily to its surroundings. Unlike many birds, it gains as human populations grow, for it is resourceful and quick to take a chance.",
+   "key_sha256": "c1a291f92fd27879aa117bbc97020e9fdb5f584f804c3ddbae8eb84726d2f70d",
+   "note": "\"highly adaptable to […]\" and \"benefits from the […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both plants and animals: seeds, grain and berries, and also insects, eggs, frogs and minnows. It even takes rodents and small birds.",
+   "key_sha256": "4d8bb093ec2da87c0045d684fd4ed6335664380206c65be35a3867a80fbfad22",
+   "note": "\"omnivorous, eating insects […]\": every item is in the grounds.",
+   "rests_on": [
+    "wp:Foraging_and_diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food in shrubs, in shallow water and on the ground. It may rob other birds of theirs.",
+   "key_sha256": "3038400abc37e54c95290e7b85721df092754235b2f6e37c9c309d48a4967d77",
+   "note": "\"forages on the […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Foraging_and_diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where people eat outdoors, grackles often wait eagerly for someone to drop food. Then they dash forward and try to seize it, often snatching it out of another bird’s beak.",
+   "key_sha256": "7c8b3da95801641e21d73aa0f1ec0f609ad3460ac8f100a6475f1b23bc2ffa94",
+   "note": "\"at outdoor eating […]\" and \"rush forward ... often snatching food […]\". Both uses of \"often\" are kept.",
+   "rests_on": [
+    "wp:Foraging_and_diet/p1/s3",
+    "wp:Foraging_and_diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–7 eggs",
+   "key_sha256": "97dc0b6a8a23bf08253c6b1f9ce0565a14dcab4c6831937223edfc4a6d1e4214",
+   "note": "\"Four to seven […]\" matches 4–7 eggs.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hides its nest well: a cup in thick trees, pines above all, or in shrubs, usually close to water.",
+   "key_sha256": "c2a258c8b4f477b01997440a5912f2b09d4cd6d77c899239792cf1a70cba7301",
+   "note": "\"well-concealed cup […]\". The hedges \"particularly\" and \"usually\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it nests in a hole, or in something people have built; a bird house will also do.",
+   "key_sha256": "9c0eac5e23a7388cdb3b25d983e713ad3bb691691e90dd2eaa74d8a107ee5df8",
+   "note": "\"sometimes, the common […]\" and \"Bird houses are […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the nest bulky, made of any trash, usually with mud. It may be in a tree or bush, at any height, and sometimes in a Fish-hawk’s nest.",
+   "key_sha256": "02789fd2f909847eb794a3a7dc251a6882f10a569279ffc68905c598f74a58dd",
+   "note": "The book says \"Nest bulky, of any trash, usually with mud\" and \"in tree or bush ... at any height; sometimes in an artificial retreat, or a Fish-hawk’s nest\". The line keeps both the \"usually\" and the \"sometimes\".",
+   "rests_on": [
+    "nest2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the eggs are usually bluish or greenish, with purplish veins and clouds and with zigzags of dark brown or blackish.",
+   "key_sha256": "1117869e2b230625095438d85fd5000d8a9f1e37be1aaf6a729c5c1a479bc36f",
+   "note": "The book says \"usually bluish or greenish, with purplish veining and clouding, zigzagged and flourished with dark browns or blackish\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "col1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it nests in a colony, and some colonies are quite large.",
+   "key_sha256": "0863f6f72ac892d76a0bdb1da9ee5fbbe7a395c6bcf9aa04cedee7db2adec943",
+   "note": "The ground says \"It often nests […].\" The line keeps \"often\" and \"some\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At breeding time a male tips his head back and puffs up his feathers. He does it to display and to keep other males off.",
+   "key_sha256": "a14b66ab668870e049197d57f197a05ad93de259314657de353ee5845cc19070",
+   "note": "The ground says \"In the breeding […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the males court “with the most grotesque actions and ludicrous attitudes”, and that this looks very curious to a calm onlooker.",
+   "key_sha256": "2bbfc4f1a72496947456b59b025f2cae2cfa38f410efb0c79a023db329a8d04e",
+   "note": "The book says courtships \"look very curious to a dispassionate observer, being carried on with the most grotesque actions and ludicrous attitudes\". The quote is exact, and \"calm onlooker\" fairly renders \"dispassionate observer\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is particularly harsh, above all when a flock of them is calling. Now and then it sounds like the buzz of a power line.",
+   "key_sha256": "053c54ec4c90db1ca6d0b37e127e1c40acf664638573de3c7d830d9817e22c59",
+   "note": "The grounds say \"particularly harsh, especially […]\" and \"occasionally sounds like […]\". \"Now and then\" keeps \"occasionally\".",
+   "rests_on": [
+    "wp:Vocals/p1/s1",
+    "wp:Vocals/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can imitate other birds’ sounds, and even human ones, though less exactly than the mockingbird.",
+   "key_sha256": "e9bd31208e846b3f9cf4bcfbf97b9d98bb4f62fcd38d3d7d3ca0b3b69c8a1614",
+   "note": "The ground says it \"can also mimic […]\". The line matches it.",
+   "rests_on": [
+    "wp:Vocals/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the sentence names only its south-east.",
+   "key_sha256": "16dfc11f91b7a5a72b3bb0f6340280c69d74ed907041afaa2cf1b5a7b826910d",
+   "note": "The legend fills \"United States (main part)\" for the words \"Southeastern United States\". The line truly says that the whole main part is filled while the sentence names only the south-east.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in large numbers over much of North America: widely on the eastern side of the Rocky Mountains.",
+   "key_sha256": "f8d3be660988f4fdd47f1355163a2e41b85939fd43ca6840df73de088bef52c8",
+   "note": "The grounds say \"found in large […]\" and \"found widely across […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over a large part of its range it stays the whole year. Birds of the north travel in flocks to the south-east of the United States.",
+   "key_sha256": "62e87ac0779947daf200874d6a0086bea791cd5e77f60df726b9acb97c6a63be",
+   "note": "The grounds say \"a permanent resident […]\" and \"Northern birds migrate […]\". The line keeps \"much of\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: they leave their northern breeding grounds for only a small part of the year, flocking south, often in immense bands.",
+   "key_sha256": "33abb4252ade9b84379a81f24bc85e695f9d6290d1da2fb69e473d546103107d",
+   "note": "Coues 1903: \"absent from their northerly breeding-grounds for only a small part of the year, when they flock southerly, often in immense bands\". The hedge \"often\" is kept and the source and year match.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As forests were cut down, its range spread west.",
+   "key_sha256": "ba18d43da57028e8d71a4e840be951873861d42e0bb47e5ab277020eb2562972",
+   "note": "\"The range of […].\"",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall from its highest numbers, by a 2011 study: 61%",
+   "key_sha256": "636b5228a7542fa255f5cc5a0371a4d1723028b94ef245d42b677bedc5003a24",
+   "note": "\"a 2011 study ... indicated that populations […]% ... from historic highs\". The figure, the year and the name of the figure match.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The National Audubon Society studied Christmas Bird Count data in 2011. The study pointed to 73 million birds; at their highest the numbers had been over 190 million.",
+   "key_sha256": "fee0594c6a2bd42492e800a19f41a4ad79c2c4fedbc1a917637f758f30faa348",
+   "note": "\"a 2011 study […]\". \"Pointed to\" keeps \"indicated\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because of that fall the IUCN now classes it as Near Threatened, though its population is robust for now.",
+   "key_sha256": "0ba4ce1c3bbffb9d46ea2be02ae85ffba8645c406b795e800ed2fffa91218466",
+   "note": "\"As a result […]\" follows the decline sentence. \"Despite a currently […]\" carries \"robust for now\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s3",
+    "wp:Relationship_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some areas farmers now count it a pest, because there are so many and they are so fond of grain.",
+   "key_sha256": "227d553bd58a37626504d15dbf7f77768fc2caa9410d3e6253a07ba292ff117a",
+   "note": "\"In some areas […].\"",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: at times they do crops great harm, but they make up for this by destroying harmful insects.",
+   "key_sha256": "3016428c95e9d5beef3cf6e5772bcbf8f47f47e96c43b0d59640d2fe50d33b89",
+   "note": "Coues 1903: \"At times they are very injurious to crops, but this is offset by their destruction of noxious insects.\"",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inside its bill a grackle has a keel that sticks downward. It works it like a saw, to score open an acorn or a dried kernel.",
+   "key_sha256": "773a37e98fa19a15ae634cbf11535752c0e46ac86b1dc17789347904dfbd5e8a",
+   "note": "\"The keel projects […]\".",
+   "rests_on": [
+    "wp:Foraging_and_diet/p2/s1",
+    "wp:Foraging_and_diet/p2/s2",
+    "wp:Foraging_and_diet/p2/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known to go “anting”: it rubs insects over its feathers. This may be a way to put on liquids the insects give off, formic acid for one.",
+   "key_sha256": "3192b9143fc62f4ee136e626c0fe4c5aa92891331bac0e164c30934a55da9a8a",
+   "note": "\"known to practice […]\". \"May\" keeps \"possibly\".",
+   "rests_on": [
+    "wp:Foraging_and_diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A group of grackles is called a “plague”.",
+   "key_sha256": "73ec323b37bb2b72bc880b16ee1d77364a02b5584f2ae022fdc8a29581393070",
+   "note": "\"When grackles are […]\\\".\"",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its first description dates from 1758: Carl Linnaeus named it Gracula quiscula in Systema Naturae, in the tenth edition.",
+   "key_sha256": "8066b28875104f1d455649c531d828914b0c4a74341889233bf471d956221f3b",
+   "note": "The ground says \"first described in […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book prints the name Purple Grackle with its figure of the bird.",
+   "key_sha256": "5d1e0effed5bf7b1f69f20969d21275761fbec8ff525e2dde4b2caa8d2cf28e4",
+   "note": "The caption \"Fig. 323. — Purple Grackle, reduced.\" comes from Coues, Key to North American Birds, 1903, so the book, its year and the name with the figure all match.",
+   "rests_on": [
+    "cap323"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "57f1da99f10b1a1891def0e550ece29005aacb6a5b27699bc5f394e1b3118815",
+   "note": "\"insects\" stands in the diet sentence, and the picture is a beetle with wings spread that the reader judged a stand-in, which is what \"stands for\" says.",
+   "rests_on": [
+    "wp:Foraging_and_diet/p1/s2",
+    "wp:Foraging_and_diet/p1/s2",
+    "wp:Foraging_and_diet/p1/s2",
+    "wp:Foraging_and_diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map fills the main part of the United States, for one sentence of Wikipedia’s that names the Southeastern United States. The first line below places the bird over much of North America; no other land is filled for that.",
+   "key_sha256": "09b9e8ea5ad30b5f77614338cf612ce7e9e560162bfc9f0d0a455bddb220643e",
+   "note": "The map is \"Lives: United States (main part)\", filled for \"Northern birds migrate […]\", and no land is filled for \"much of North America\"; the note describes this correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Southeastern United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8e776a3694cd1ce36f76a7f08daf5b43745ddeb2ba9aa4892498263507a960ac",
+   "note": "The sentence says northern birds go to and stay in the Southeastern […], so the bird is found there, which carries \"Lives\". Under the rule's clause that a named part fills the land whole, the whole main part of the US is filled, though the sentence names only its south-east.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ae1680ac258bf982b00cf2d6b70d6c22f810ab899e6eceb9c3eb219f1da81380",
+   "note": "The sentence \"it is now […]\" gives the same status and no year, so it states no other or newer status.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shine",
+   "key_sha256": "c50a6201e57faa77ddbd6cad03e8fbe9246da2ab3f8e6145489e00d327fc4150",
+   "note": "Everything under the title is about the iridescence or gloss of the plumage (\"purple, green, or […]\", \"less iridescent\", Coues's \"Iridescence very variable\") or is the figure shown with it, so \"The shine\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s5",
+    "look2",
+    "cap323"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "0ef4ad8a98598926a4a9f874100ad205537284d8c27d4a96716f602ea2db3c37",
+   "note": "The figure 28–34 cm is what the sentence gives as the length (\"measure from 28 […] ... in length\").",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "508cbe4aecc6459f6d598f8e2483d696173ea002aa8af51bc37ecd0ae7c96bf4",
+   "note": "The figure 36–46 cm is the wingspan (\"span 36–46 cm ... across the wings\"), not the wing length, so \"Its wings, spread\" is right.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "98d0413bc286520edc2ed4fc3e5db50175109fc3f1377991ebd28546ae282f27",
+   "note": "What stands under the title is the measurements and weights, then bill, eyes, tail, the young bird's colour and the female's tail, all of which are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "7964c610c5536e7e9a1b579c4673f5d7a1f7bea26dae05fdce6f481909b940f8",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 483. That is a book of 1903, and the clutch words '4–6 in number, rarely 7, oftenest 5' are its own.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', which is exactly what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song in the breeding season, in Wikipedia’s words",
+   "key_sha256": "2434df87a2c5b4b808976207172c5c6e74c68ef4b722d8a8f0488a7d301bf2a9",
+   "note": "The sentence names 'a more complex […]… call' among the 'Songs'. A song of the breeding season is what the label says, and the words are Wikipedia's own.",
+   "rests_on": [
+    "wp:Vocals/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4fe632e780dd5818a8f0d246c30848764239f5eaece6d637aeec1735852abf92",
+   "note": "Under the title stand the males' display and courtship, which are behaviour, and the song, the harsh flock calling and the mimicry, which are voice. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "habits1",
+    "wp:Vocals/p1/s2",
+    "wp:Vocals/p1/s1",
+    "wp:Vocals/p1/s3",
+    "wp:Vocals/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Among its English names in the same book are Purple Crow Blackbird, Keel-tailed Grackle and Rusty Hinge.",
+   "key_sha256": "ca5bc6af2234dbffe0605c34ba70f67a6c708d0cd235fcaf2f3fbf2a77b60c05",
+   "note": "The grounds list 'Purple Crow Blackbird', 'Keel-tailed Grackle' and 'Rusty Hinge' among the names in Coues, Key to North American Birds (1903, p. 482). 'Among' rightly marks these as only some of the names given. Which book 'the same book' points back to cannot be checked from these grounds alone.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "The South of the United States, a region of the map’s set, is filled whole, though the sentence names the south-east of the country.",
+   "key_sha256": "5a43de320ae6c7e4b388307e9bc0c308116e90903b40c17eb0fdbe06285328fb",
+   "note": "The legend reads Lives: “Southeastern United States”, on the map: South (United States of America), and the picture shows the whole South region (109° W to 73° W). The sentence names only the Southeastern United States, so the line describes this correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The map fills the South of the United States, for one sentence of Wikipedia’s that names the Southeastern United States. The first line below places the bird over much of North America; no other land is filled for that.",
+   "key_sha256": "1de1c7c671b91265adc0bd5c00d3adb099859898633e23a307e0161ed3c610dc",
+   "note": "The map fills only South (United States of America), from the sentence “Northern birds migrate […].” The page line “over much of North America” matches the article's “through much of […]”, and the map shows no other land filled for it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus quiscula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Southeastern United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6767e4cc5becba84b372f95788140a1485dcf5e4a4a1f0d7aedd6a0707ef2d98",
+   "note": "“Northern birds migrate […]” says the bird is found there, which carries “Lives”. The Southeastern United States is only part of the South region, which the page's stated clause allows; the sentence implies wintering but does not say so outright.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  }
+ ]
+}

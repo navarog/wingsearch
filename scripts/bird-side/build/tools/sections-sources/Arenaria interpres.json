@@ -1,0 +1,26 @@
+{
+ "bird": "Arenaria interpres",
+ "files": {
+  "sections/wikipedia/Ruddy_turnstone.html": {
+   "url": "https://en.wikipedia.org/wiki/Ruddy_turnstone",
+   "fetched": "2026-12-06T16:59:29Z",
+   "bytes": 249515,
+   "sha256": "29b65131ad77a270284455091a57c0ce1e04f616db0ee1f6fbff8cf6174319f5",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26892.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26892.json",
+   "fetched": "2026-12-05T05:50:55Z",
+   "bytes": 214795,
+   "sha256": "2ecfa9dd9ec1f408e97d4f6ab1cfc6a3288312469d8df1ea41670c6e7634f6e1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26892.html": {
+   "url": "https://www.wikidata.org/wiki/Q26892",
+   "fetched": "2026-12-06T16:59:55Z",
+   "bytes": 782462,
+   "sha256": "f0fdc08dd857da204323c2ed93b160d75971abe12a41c6871e71a75c7cf056cb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Cygnus columbianus",
+ "files": {
+  "sections/wikipedia/Tundra_swan.html": {
+   "url": "https://en.wikipedia.org/wiki/Tundra_swan",
+   "fetched": "2026-12-06T16:56:32Z",
+   "bytes": 288202,
+   "sha256": "e51b3db4fa2f7c2530acf8c059a191e3e3aae6f605bc35d18daed16cf3b4d5d4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26603.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26603.json",
+   "fetched": "2026-12-05T05:52:38Z",
+   "bytes": 187891,
+   "sha256": "2cced95a59828831672222c7afaa4d04119392a160e41770fecf3329151badaa",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26603.html": {
+   "url": "https://www.wikidata.org/wiki/Q26603",
+   "fetched": "2026-12-06T16:56:43Z",
+   "bytes": 684328,
+   "sha256": "7ccf52eaa0d295a51f740da7b2875b00c6d118029d407a7c508230f52cec5fc4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,839 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Rallus elegans",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The king rail is a large rail, brown for the most part. Its home is North America, and it breeds in marshes.",
+   "key_sha256": "f6ba0414143859c7b1e5fb6ecd0449f087a73c02c4b68426f23f4c3fcc9fd106",
+   "note": "The ground says 'a large, mostly […]'. The line restates this plainly.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male, on average: 369 g",
+   "key_sha256": "d7c8c5fec50a95e099a2ddc50b0fe77f1dc1a27d97cf54e1db5d54829e3b6b13",
+   "note": "The ground says 'the male weighing […]'. The figure, unit, hedge and sex all match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Female, on average: 309 g",
+   "key_sha256": "b0420ae811565397d635bab506fbb7375856d075518e57fca51b6a3f42803bce",
+   "note": "The ground says 'the female weighing […]' in the same 'on average' construction as the male. The figure and unit match, and 'on average' only hedges.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it looks like the clapper rail in a general way, but is larger and much more brightly coloured.",
+   "key_sha256": "1fd9d68e3dc9fe5eb9aa70369ee346e74c14852c83fed3db8b956f8dd08765a9",
+   "note": "The 1903 Coues Key says 'a general resemblance to crepitans, but larger and much more brightly colored'. The other ground identifies the clapper rail as Rallus crepitans.",
+   "rests_on": [
+    "like",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds have a brown back, a rusty-brown breast and face, and a cap of dark brown. The long bill curves down a little.",
+   "key_sha256": "b4ea23ada11856b324fae5f55014fa1f91f2b46af6366201a88e90e1fd60f511",
+   "note": "The ground says 'long bill with […]' and 'adults being brown […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the upper side is clearly streaked with brownish-black and tawny-olive; the wing-coverts turn rich chestnut, and the hind-neck and the top of the head are plain dark brown.",
+   "key_sha256": "459e4db8472b8e5523c8dad5e9f099276f53b8866bb87a24c074eff27db9a313",
+   "note": "The 1903 book says 'distinctly streaked with brownish-black and tawny-olive … rich chestnut on wing-coverts, and plain dark brown on hind-neck and top of head'. The line matches.",
+   "rests_on": [
+    "look"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The throat is white and the belly light; the flanks are barred.",
+   "key_sha256": "9c04a6aef5daf2b669d68fc1fb01875ec4ba6660ab55e402cd78ffc0029561aa",
+   "note": "The ground says 'a white throat […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book: underneath it is rich rufous or cinnamon-red, brightest on the breast and fading on throat and belly; the blackish flanks have broad, clear bars of white.",
+   "key_sha256": "7cd105ecd713bda16546ff7770beea971f7c16f46b8f1c12c42868453cefc27c",
+   "note": "The 1903 book says 'Below, rich rufous or cinnamon-red, brightest on breast, fading on throat and belly' and 'Flanks … blackish, broadly and distinctly barred with white'. The line matches.",
+   "rests_on": [
+    "below"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book notes a line of that red over the eye, a dusky line through the eye, and a white lower eyelid.",
+   "key_sha256": "407491240c4be13fabfbd7cb37c5e334ac7d55f4036d20123d9fd32bb22fb5c2",
+   "note": "The book says 'a line of the same over eye, and dusky line through eye; lower eyelid white'. Here 'the same' refers back to the rufous or cinnamon-red.",
+   "rests_on": [
+    "below"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young wear down. Their heads are light brown; back and wings are a darker brown.",
+   "key_sha256": "7bb4c74055f8630924ebd80fc9986161764147e7e7618bc42ede0953c6ad07f7",
+   "note": "The ground says 'Immature birds are […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mainly it eats insects that live in water, and crustaceans.",
+   "key_sha256": "3ef09a815629aec7dc5468874aaf95475c14e74e2b8f616999eb64a00cb9ac0e",
+   "note": "The source says \"eats mainly aquatic […]\". The line keeps \"mainly\" over both kinds of food.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food in shallow water with cover close by, and probes the mud as it moves about.",
+   "key_sha256": "34bf53cbf81ccc5e34ee74c85622a9193408219d392cf1c8953a196529f959d3",
+   "note": "This is carried by \"forages in shallow […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks get small arthropod prey from their parents, passed from a parent’s beak to the chick’s.",
+   "key_sha256": "fac5b824ba9c004fcb023b364bcf8733134f51634efde35213148c7c797a3f77",
+   "note": "This is carried by \"fed small arthropod […]\" and \"transferred from one […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 6–14 eggs",
+   "key_sha256": "da7a716b77572467a9e35866bfe5d2c0416d14b191587091ed4920f0cfc8a4d8",
+   "note": "The source says \"a clutch of […]\". The figure, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 21–23 days",
+   "key_sha256": "c5447e030bff892e8cc957bf8e063713d705c4406b9fa0ca6d1fbf0111dd640b",
+   "note": "The source says \"incubate the eggs […]\". The figure and span match.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it builds a platform of marsh plants, raised up, and covers it with a canopy.",
+   "key_sha256": "a9cbad29307917d99d9e1901a87fec5466dea47efd30dce2676ccc610c3eb0cb",
+   "note": "This is carried by \"a raised platform […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The canopy is meant to keep the eggs hidden when a predator searches from above.",
+   "key_sha256": "fc5216d482ca29b7cfb4c75e37eb1980320118a16974199e06ddce5cc8cffc14",
+   "note": "This is carried by \"This is to […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg is pale buff with brown spots; its usual size is 41 by 30 millimetres.",
+   "key_sha256": "e2dbf2200ac3cc5e30af0e7628a59ffa879003df272f7c75dd5f6286b2fd123d",
+   "note": "This is carried by \"pale buff eggs […]\" and \"usually measure 41 […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it nests much as the clapper rail does, and that the eggs of the two cannot be told apart.",
+   "key_sha256": "e754f924c40aa0e5292821da341167383a0fbf0cffa8a08a121f59f9d18b53c6",
+   "note": "Coues, Key to North American Birds, 1903, says \"Nesting similar to that of crepitans; eggs not distinguishable\". The article names Rallus crepitans as the clapper rail.",
+   "rests_on": [
+    "nest",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Father and mother both sit on the eggs. The young hatch wearing down, and can leave the nest.",
+   "key_sha256": "4c701bd0c2f5d826a771a07fea7cc8be8d9a6c35ad1e1bd7263fb4185b0624c8",
+   "note": "This is carried by \"Both parents incubate […]\" and \"the young are […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They still cannot feed themselves. The parents must feed them, for as long as six weeks after hatching.",
+   "key_sha256": "3941c7c308fea560454ca1f453a67ae0f8410c5384a61083666f49de8984862d",
+   "note": "\"not able to […]\" carries \"for as long as six weeks after hatching\"; the hedge \"up to\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active by day. Its smaller relatives are active at night.",
+   "key_sha256": "f9e51966a274e11c27b52bb4752bda42f7646dc889be05f6286525b03b2f7619",
+   "note": "\"This bird is […]\" says both halves of the line.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call: a grunt, low and repeated, written “kek-kek-kek”.",
+   "key_sha256": "7aad2a9da467f5dabcea1c711215a12075a4fb3d43d84bd1f5897083c2f9aea9",
+   "note": "\"a low repeated […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "court1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In courtship the male shows the white feathers under his tail.",
+   "key_sha256": "d644dd2e96d61d462c3bf50076f1767ae5c7951a5ff7a36e13331915b1610719",
+   "note": "\"Undertail coverts are […]\"; \"white feathers under his tail\" is a plainer word for the undertail coverts.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled whole, though the book says only its east, rather to the south. “The South” is taken for the southern states of the United States, and drawn as “Winters”. “About this map” lists what the book names and the map does not draw for it.",
+   "key_sha256": "b85a833445eeb766bbb3e496f46632b519dd7ad2af9d924276094bbff418c2be",
+   "note": "The legend fills \"United States of America\" for \"Eastern U. S., rather southerly\" and \"South (United States of America)\" as Winters for \"Winters in the South\". The map lists \"Named in the book, not drawn\", so the line states truly what the map does and admits that the fill is wider than the book.",
+   "rests_on": [
+    "range",
+    "winters"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range is the east of North America. In Canada it is found in the south of Ontario.",
+   "key_sha256": "ef24c473827ca1e248ba63775ffcb38c92c42c5c1683c815a175289988e73913",
+   "note": "\"breeds in marshes […]\" and \"in Canada, they […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its range as the eastern United States, rather to the south: regularly from Texas to the Middle States, casually in New England and Ontario, and inland as far as Missouri, Kansas, Nebraska, Iowa, Wisconsin and Michigan.",
+   "key_sha256": "ebcf5c2e0805c52de7b407f930a54eaa86128d9cb3ab77b84fb2a19a5b4c9cfa",
+   "note": "The line follows Coues 1903, p. 855, point by point: \"Eastern U. S., rather southerly, Texas to the Middle States regularly, New England and Ontario casually; in the interior to Missouri… Michigan\". The book and the year are right.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Along the United States’ south-eastern coasts, king rails stay all year. The rest are migrants: they go to Mexico and to the south of the United States.",
+   "key_sha256": "06834c7a9eddceb0d0252b543210f9fdcd76f3d52621b16f672e0ef6e62945f4",
+   "note": "\"Birds along the […]\" and \"Other birds migrate […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that it winters in the South.",
+   "key_sha256": "921e58ff3dd9c94654a98f470eebf07389e358a1806d275a8a96d21def3f5d79",
+   "note": "Coues 1903, p. 856 says \"Winters in the South.\"",
+   "rests_on": [
+    "winters"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it lives by preference in swamps and marshes above the reach of the tide.",
+   "key_sha256": "5c04e34da7b2d12b8a0314eb064ac3ad0b1e041dabd01778ba6ee907d66bedcd",
+   "note": "Coues 1903 says \"Inhabits preferably swamps and marshes above tide-water\"; the line keeps \"preferably\" as \"by preference\".",
+   "rests_on": [
+    "habitat"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On some coasts king rails are still common. Inland, their numbers have fallen because habitat was lost.",
+   "key_sha256": "260cc6516d31ecb9c3ae8a1d8f2fc7bb32158ca1807948839bb3104f02b2c593",
+   "note": "The line follows \"still common in […]\", and the hedge \"some\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Michigan counts it as an endangered species of the state, protected by law.",
+   "key_sha256": "4e1b8df359b116270947ccc95cc44bef396b43cf3044100255b89eea729feada",
+   "note": "The grounds say \"a legally protected […]\" in Michigan. Leaving out \"at an imperiled level\" is no fault.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After nesting, a grown king rail moults all its feathers, and for almost a month it cannot fly.",
+   "key_sha256": "98429a0dc90ee73a0976cf6defca4f8377624acb09f69eb380f6d2bde5d1d7d0",
+   "note": "The grounds say an adult \"will molt completely […]\". \"Almost\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where king rails and clapper rails live side by side, the two breed with each other. A case can be made that the two are one species.",
+   "key_sha256": "37a1b1a4fed1954d0ec5c5373325ec0b33d7780f50cbf0435065352f1b1b9655",
+   "note": "The grounds say they \"interbreeds ... where their ranges overlap\" and \"It can be […]\". The line keeps the hedge and only drops the species concept.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A courting male often gives food to the bird he is pursuing.",
+   "key_sha256": "8612b27a93693815f5d24e758d1c8691d4de546a4536d7126488bc7e426de9fc",
+   "note": "The grounds say \"Males often give […]\", and \"often\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the King Rail and gives two more names: Great Red-breasted Rail and Fresh-water Marsh-hen.",
+   "key_sha256": "1baa5e0396159e64953f678b94bbe212dec268d6fd4cc5f74f4a59bd19a7a056",
+   "note": "Coues, Key to North American Birds, 1903, lists \"King Rail. Great Red-breasted Rail. Fresh-water Marsh-hen.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Rallus elegans. The 1903 book explains the Latin word elegans as “choice”.",
+   "key_sha256": "9bd66b872cd338730abb5b30a240cb9da0e92bf4fd83134cbebbbe25cd484a9f",
+   "note": "Wikipedia gives \"Rallus elegans\", and the 1903 Coues book has \"(Lat. elegans, choice.)\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The weights of male and female are Wikipedia’s; the male is the larger bird. The weight at birth is Wikidata’s.",
+   "key_sha256": "16e0ae0c9ba71da75c3b0ba1298039767c7464c7021106ed691b0785f59303f9",
+   "note": "Wikipedia says \"males are larger […]\" and gives 369 g for the male and 309 g for the female. Wikidata gives 21.1 gram with the role \"birth weight\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are measures from a 1903 book.",
+   "key_sha256": "64266de446946151e4aea8182170fce3412d8385ec9cc795b8472b99878b7485",
+   "note": "Both figures come from Coues 1903, p. 855: \"Length 17.00–19.00\" and \"extent 23.00–25.00\". In inches these match 43.2–48.3 cm and 58.4–63.5 cm, and \"extent\" is the spread of the wings.",
+   "rests_on": [
+    "len",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A beetle stands for “insects”, a shrimp for “crustaceans”. Both words are Wikipedia’s.",
+   "key_sha256": "c7cd9758e689c91035f436ea24f21fd6aec770c3b998c35e5e14c2b95c639de3",
+   "note": "Both words come from Wikipedia's \"aquatic insects and crustaceans\", and the beetle was judged a stand-in. But the reader wrote nothing for the shrimp picture (\"unread\"), so it is not shown that it reads as a shrimp.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Texas to the Middle States regularly”, and the map does not draw it: the two ends of a stretch (“Texas to …”), not places of their own; no area of the map’s set is named the Middle States.",
+   "key_sha256": "2a1d688fe260d1bc360b8832bee3f675a97226be5ec4ad16417b16e443f1c676",
+   "note": "The book says \"Texas to the Middle States regularly\". This is a stretch given by its two ends, and \"the Middle States\" is no area name of the map's set, so the note's reason holds.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “New England and Ontario casually”, and the map does not draw it: the book has the bird there casually, not regularly: a straggler’s place is not filled for the book; and no area of the map’s set is named New England.",
+   "key_sha256": "08a8c837fef1e8e85e171dc37c228e32e1cba0cbc5169545ebee496f6745ca5f",
+   "note": "The book says \"New England and Ontario casually\", so the bird is a straggler there, not a regular, and New England is not an area of the set.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the interior to Missouri, Kansas, Nebraska, Iowa, Wisconsin, and Michigan”, and the map does not draw it: a limit (“to”): how far inland the range goes.",
+   "key_sha256": "c7313859aea4711d895e7fd0218787a96f34d9c499c23c0e02dedae503e9d018",
+   "note": "\"in the interior to Missouri, Kansas, ... and Michigan\" uses \"to\" and so marks how far inland the range reaches. It is a limit, which the rule does not fill.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903, but for Mexico and Ontario, which a sentence of Wikipedia’s adds; the book has the bird in Ontario casually. The United States is filled whole, though the book speaks of its east and the first line below of the east of North America. In the South, drawn as “Winters”, the birds of the south-eastern coasts stay all year, as the second line says.",
+   "key_sha256": "fbc7f1dbc8ffd33bf3f56f7c43a0709926429de9e4fa4db171a78e2907d656d1",
+   "note": "The book has Ontario only \"casually\", and Wikipedia adds \"Mexico\" and \"southern Ontario\". The book says \"Eastern U. S.\" and Wikipedia \"eastern North America\". \"Birds along the […]\" carries the all-year remark.",
+   "rests_on": [
+    "range",
+    "winters",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern U. S., rather southerly”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b5b2547259823a360b5a9fdd5c5808516ef0dd28126425b80cd025a86c38f4aa",
+   "note": "\"Eastern U. S., rather southerly\" names the United States as where the bird is found, which carries \"Lives\". The book means only the east, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” (a region of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Winters in the South”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "12bc7ef418750ab24f168acb3ff8fb48f0c6fc7d08b9c6b93a7843a604cfb635",
+   "note": "\"Winters in the South\" names the South as where the bird spends the winter, which matches \"Winters\". The book's 'South' may mean only part of the map's region, which the rule allows.",
+   "rests_on": [
+    "winters"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "062c2395b8c1bd99ea0ecad88611851424f6391e97275aa27c3459dcd21dd2dc",
+   "note": "\"Other birds migrate […]\" says without hedge that the bird is in Mexico, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ontario”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8db0174e563c0526cfc95cb9f4138b1b2ce2ffc9f57ff6a975aaa179be45e6df",
+   "note": "\"in Canada, they […]\" names a part of Ontario as a place of the bird, and the clause lets a part fill the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7728afde39f90e1c59684b96d8f3301238633d8b06dc8a5b7ea23496941333e5",
+   "note": "The sentence gives only Michigan's \"state endangered species\" status. That is a state listing, not a Red List status, and it gives no newer Red List year.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, by Wikidata",
+   "key_sha256": "c414344be8b369ad8d138ddc5eac812883dae837664d6aeb97cf3f4d13b83c03",
+   "note": "Wikidata marks the mass of 21.1 gram with the role \"birth weight\", so the row name \"At birth, by Wikidata\" claims no more than that.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large rail of the marshes",
+   "key_sha256": "4fcd7ffa2b537c974cbce0d35d2066882d68e6882f23c62ceeac31dae429d513",
+   "note": "The grounds say \"a large, mostly […]\". The title claims no more than a large rail tied to marshes.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wd:P2067:3",
+    "like",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "f7133abe1b05459eeed3bef0c8ef3d16f2088af42628d29b249476dfce17ec28",
+   "note": "Coues gives \"Length 17.00–19.00\", which is 43.2–48.3 cm, so the row name \"Its length\" fits the figure.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "e23343477a3ab6b3036acccf70c28e76de3e6a0b1b04bd7686295967ce8fe47a",
+   "note": "Coues's \"extent 23.00–25.00\" is the spread of the wings, which is 58.4–63.5 cm, so \"Its wings, spread\" names it rightly.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9b50dda6d8673cfb74b094d0292f2053124c0a244be6f980a51e117654a5c0ab",
+   "note": "Everything under the title is size (length, extent) or plumage and bill (\"long bill with […]\", Coues's colour descriptions), so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "len",
+    "ext",
+    "wp:Description/p1/s1",
+    "look",
+    "wp:Description/p1/s2",
+    "below",
+    "below",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ae5d2c4a76a6504e0623e8453b8ae49970b72995fbb96248fd37eae96b064d6b",
+   "note": "Under the title stand \"diurnal\", the call \"kek-kek-kek\" and the male's courtship display, which are behaviour and voice.",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "8b30aff850df340e01ee64358db644631075d00c23f2e1e47cbdf6d1a608c223",
+   "note": "Everything under the title is range, breeding, wintering and habitat: \"breeds in marshes […]\", \"southern Ontario\", \"Winters in the South\" and \"swamps and marshes above tide-water\". The title claims no more than where it lives.",
+   "rests_on": [
+    "range",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "winters",
+    "range",
+    "range",
+    "range",
+    "range",
+    "winters",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "winters",
+    "habitat"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, and a shrimp is meant to stand for “crustaceans”. Both words are Wikipedia’s.",
+   "key_sha256": "58337b499124ad0e537c52a8f0b13e8d4ff14a1a187d6aa38d4a49d4ec317691",
+   "note": "Both words, \"insects\" and \"crustaceans\", are in the sentence \"eats mainly aquatic […]\". The beetle picture was held to be a stand-in for \"insects\". The shrimp picture was unread, and \"is meant to stand for\" claims no more than that.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, and a shrimp is meant to stand for “crustaceans”. Both words are Wikipedia’s.",
+   "key_sha256": "d8b863e608a6c77cb61d699407ef0ef2d3bacfdbdcdf1ff016b1eba3ce080c19",
+   "note": "Both \"insects\" and \"crustaceans\" appear in Wikipedia's sentence \"eats mainly aquatic […]\". The beetle is judged a stand-in and the shrimp judged to fit, so saying they \"stand for\" those words claims no more than the grounds.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rallus elegans",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a shrimp for “crustaceans”. Both words are Wikipedia’s.",
+   "key_sha256": "cc406b2353f0699529d5475e5f4593ce284c2783d3e95a250f7cf2ef7a3feba8",
+   "note": "Both \"insects\" and \"crustaceans\" are in the Wikipedia sentence \"eats mainly aquatic […]\". The grounds show a beetle picture as a stand-in for \"insects\" and a shrimp picture that fits \"crustaceans\", which matches the line's \"stands for\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  }
+ ]
+}

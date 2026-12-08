@@ -1,0 +1,25 @@
+{
+ "bird": "Sturnus vulgaris",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf413",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two birds with long, pointed bills, in front of a pointed stone arch with ivy leaves beside it. The nearer bird stands on a rock, seen from the side, and its dark feathers are covered with small pale spots; the bird behind it is pale and plain, without spots.",
+   "agrees": true,
+   "remark": "The figure is a black-line wood engraving of two birds with long, pointed bills: the nearer one stands in side view on a block of stone, dark, its head, back, breast and flanks covered with small pale spots, and the one behind it is pale and plain; behind them is a pointed stone arch and ivy leaves at its left. Everything the line says can be seen and it adds nothing that is not there. It leaves out that both birds face right, that the arch is a ruined Gothic window with a four-lobed opening in its tracery and a second small arch far off at the right, that the wing feathers of the dark bird have pale edges rather than spots, and that ivy also trails over the rock.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf413",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 227, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head STURNIDAE (printed with the AE ligature) and the page number 227, as the line says, and the figure fills the upper part of the page above the heading THE STARLING and the text. I searched all four quarters, the corners, the foot of the rock and the grass at both sides, and found no name, initials or monogram; the only letter-like marks are hatching on the stone and blades of grass, so the statement that no maker's name was read holds. The author Saunders and the year 1899 cannot be seen on these pictures (the page shows no title or date; its text only cites a paper of 1895), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

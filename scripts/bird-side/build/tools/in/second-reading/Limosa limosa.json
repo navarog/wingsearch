@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE BLACK-TAILED GODWIT. Second line: Latin name in a capital L and small capitals, LIMÓSA BÉLGICA, with an acute accent on the O and on the E, then '(J. F. Gmelin).'",
+   "words": "THE BLACK-TAILED GODWIT. Limósa bélgica (J. F. Gmelin)."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "A small red speck lies on the 'n' of 'and' in the second line; the word still reads 'and'.",
+   "words": "This species used to breed in the south of Yorkshire until the opening of the present century, and down to 1829 in the fens of Lincolnshire and Cambridgeshire, while eggs were taken in Norfolk as recently as 1847."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Now, however, the bird is observed only on the spring and autumn migrations and occasionally in winter; the passage southward beginning in August and the return taking place from April to May."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'Færoes' has the æ ligature; '64°–65°' has a short dash; 'Scan-' / 'dinavia' and 'Den-' / 'mark' are divided at line ends.",
+   "words": "The Black-tailed Godwit has been known to nest in the Færoes, and does so annually in the south-east of Iceland; while on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Elsewhere it is chiefly known on migration, in the course of which it visits the Canaries and Madeira; its winter-quarters commencing in the basin of the Mediterranean and extending to Abyssinia."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In Asia it is found in Western Siberia south of lat. 60° as far east as the valley of the Ob, and through Turkestan to the Altai, ranging over the Indian region to Ceylon in winter"
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Raised points in 2·2 and 1·5.",
+   "words": "The nest is a slightly-lined hollow among coarse herbage; the eggs, 4 in number, are pear-shaped, and of a pale olive colour with brown spots: measurements 2·2 by 1·5 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The syllabled note is in small italics and its marks are very small. As far as they can be read: a curved mark (breve) over the u, a curved mark (breve) over the first e, no mark over the second e or the first o, and a straight bar (macron) over each of the last two o's, which is what the words have. At this size a curved mark and a straight bar cannot be told apart with full certainty.",
+   "words": "the usual note being syllabled as tŭ-ĕe-toōō."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'larvæ' has the æ ligature; '&c.' as printed.",
+   "words": "The food consists of insects and their larvæ, worms &c."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised point in 3·7.",
+   "words": "Length 16 in. (bill 3·7), wing 8 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 16 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 8 in."
+  },
+  "look-1": {
+   "same": true,
+   "note": "'reddish-fawn colour' has a hyphen between the first two words and a space before 'colour', as in the words.",
+   "words": "The adult male in summer (figured in the foreground) has the head, neck and breast reddish-fawn colour"
+  },
+  "look-2": {
+   "same": true,
+   "words": "tail-feathers white at their bases, with a broad subterminal black band"
+  },
+  "female-1": {
+   "same": true,
+   "words": "The female is decidedly larger (though there is great individual variation), and her tints are duller."
+  }
+ }
+}

@@ -1,0 +1,686 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Morus bassanus",
+ "common": "Northern Gannet",
+ "card": {
+  "id": 177,
+  "common": "Northern Gannet",
+  "set": "european",
+  "points": 5.0,
+  "wingspan_cm": 173,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Africa"
+  ],
+  "fact_line": "Northern gannets are spectacular divers, piercing water at speeds up to 100 km/h.",
+  "power": "Roll all dice not in birdfeeder. If any are a [fish], gain that many [fish] from the supply and cache them on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 434,
+   "page": "954",
+   "lines": [
+    [
+     434,
+     2
+    ],
+    [
+     434,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "S. (D.) bassa'na. (Of Bass Rock, Firth of Forth.) Common Gannet. White Gannet. Solan or Soland Goose. Jan van Gent. Grand Fou.",
+     "text": "S. (D.) bassa'na. (Of Bass Rock, Firth of Forth.) Common Gannet. White Gannet. Solan or Soland Goose. Jan van Gent. Grand Fou.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. (D.) bassana, “Common Gannet”: the card's Morus bassanus, which the book sets in the genus Sula, subgenus Dysporus",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “bassa” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "bassa'na",
+        "picture_has": "bassa′na",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark is in the words and at the right place (after the second a), but set as a straight typewriter apostrophe; the print has a slanted stroke like a prime. Form of the mark only (akin to the class quotes). All letters and punctuation agree. The names are printed in capitals and small capitals, taken as type style; van in JAN VAN GENT is all small capitals (lower case) and or between SOLAN and SOLAND is in lower case, as in the words.",
+      "words": "S. (D.) bassa'na. (Of Bass Rock, Firth of Forth.) Common Gannet. White Gannet. Solan or Soland Goose. Jan van Gent. Grand Fou.",
+      "then": "kept: the mark after “bassa” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "bare",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 434,
+   "page": "954",
+   "lines": [
+    [
+     434,
+     3
+    ],
+    [
+     434,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Adult J* 9: Bill pale grayish, tinged with greenish or bluish; nasal groove, lores, and gular sac blackish; feet black, with greenish or bluish scutella; claws pale gray; iris white or pale yellowish.",
+     "text": "Adult ♂ ♀: Bill pale grayish, tinged with greenish or bluish; nasal groove, lores, and gular sac blackish; feet black, with greenish or bluish scutella; claws pale gray; iris white or pale yellowish.",
+     "differences": [
+      {
+       "text_layer": "Adult J* 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 434,
+   "page": "954",
+   "lines": [
+    [
+     434,
+     3
+    ],
+    [
+     434,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Adult J* 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult J* 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Plumage white; primaries and their coverts black; head washed with amber-yellow.",
+     "text": "Plumage white; primaries and their coverts black; head washed with amber-yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 434,
+   "page": "954",
+   "lines": [
+    [
+     434,
+     3
+    ],
+    [
+     434,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Adult J* 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult J* 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Length 3 feet or more",
+     "text": "Length 3 feet or more",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up"
+   ],
+   "label": "Length",
+   "value": "3",
+   "unit": "feet",
+   "qualifier": "or more",
+   "qualifier_place": "after",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "91.4",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 434,
+   "page": "954",
+   "lines": [
+    [
+     434,
+     3
+    ],
+    [
+     434,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Adult J* 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult J* 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "extent 6 feet, more or less",
+     "text": "extent 6 feet, more or less",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 434,
+   "page": "954",
+   "lines": [
+    [
+     434,
+     3
+    ],
+    [
+     434,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Adult J* 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult J* 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "wing 17.00-21.00 inches",
+     "text": "wing 17.00–21.00 inches",
+     "differences": [
+      {
+       "text_layer": "17.00-21.00",
+       "scan": "17.00–21.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "17.00–21.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2–53.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 434,
+   "page": "954",
+   "lines": [
+    [
+     434,
+     8
+    ],
+    [
+     434,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Young:",
+     "text": "Young:",
+     "differences": []
+    },
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Plumage dark brown, spotted with white, below from neck grayish-white, each feather darker-edged (character much as in a young Night-heron); wing-quills and tail-feathers blackish.",
+     "text": "Plumage dark brown, spotted with white, below from neck grayish-white, each feather darker-edged (character much as in a young Night-heron); wing-quills and tail-feathers blackish.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "clears",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 434,
+   "page": "954",
+   "lines": [
+    [
+     434,
+     8
+    ],
+    [
+     434,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Young:",
+     "text": "Young:",
+     "differences": []
+    },
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "This dusky, sharply-spotted plumage gradually clears up white, the changes beginning on the head, neck, and under parts, which become white while the back is still brown and more or less spotted; the change is completed at the end of the 3d year.",
+     "text": "This dusky, sharply-spotted plumage gradually clears up white, the changes beginning on the head, neck, and under parts, which become white while the back is still brown and more or less spotted; the change is completed at the end of the 3d year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 434,
+   "page": "954",
+   "lines": [
+    [
+     434,
+     14
+    ],
+    [
+     434,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "North Atlantic coasts, swarming in summer at certain northern breeding -places, as Bass Rock in the Firth of Forth, and Bonaventure Island and Gannet Rock in the Gulf of St. Lawrence; S. to Africa and the Gulf of Mexico in winter.",
+     "text": "North Atlantic coasts, swarming in summer at certain northern breeding-places, as Bass Rock in the Firth of Forth, and Bonaventure Island and Gannet Rock in the Gulf of St. Lawrence; S. to Africa and the Gulf of Mexico in winter.",
+     "differences": [
+      {
+       "text_layer": "breeding -places",
+       "scan": "breeding-places"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggone",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 434,
+   "page": "954",
+   "lines": [
+    [
+     434,
+     16
+    ],
+    [
+     434,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Nest of seaweed; egg single",
+     "text": "Nest of seaweed; egg single",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 434,
+   "page": "954",
+   "lines": [
+    [
+     434,
+     16
+    ],
+    [
+     434,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Nest of seaweed; egg single, 3.00 X 2.00, pale greenish-blue flaked over with white chalky substance.",
+     "text": "Nest of seaweed; egg single, 3.00 × 2.00, pale greenish-blue flaked over with white chalky substance.",
+     "differences": [
+      {
+       "text_layer": "3.00 X 2.00",
+       "scan": "3.00 × 2.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hatch",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 434,
+   "page": "954",
+   "lines": [
+    [
+     434,
+     17
+    ],
+    [
+     434,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "954",
+     "text_layer": "Young hatch naked, blackish, pot-bellied; later covered with thick white or pale yellowish down.",
+     "text": "Young hatch naked, blackish, pot-bellied; later covered with thick white or pale yellowish down.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "bare",
+     "look",
+     "len",
+     "ext",
+     "wing",
+     "young",
+     "clears",
+     "range",
+     "eggone",
+     "nest",
+     "hatch"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 434,
+   "parts": [
+    [
+     "Length 3 feet",
+     "claw 4.00."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: eight measures in one passage; the length and the wing are kept as numbers of their own, the extent as a passage"
+  },
+  {
+   "item": "number2",
+   "leaf": 434,
+   "parts": [
+    "extent 6 feet"
+   ],
+   "why": "proposed by the chooser as a number and not kept as one: the book says “extent 6 feet, more or less”, with a comma before the words that limit the figure, which the proof's rule 5 does not take as a qualifier; kept as the passage `ext` with those words"
+  },
+  {
+   "item": "size3",
+   "leaf": 434,
+   "parts": [
+    [
+     "Young: Bill brownish;",
+     "iris green."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the colours of the young bird's bill, lores, feet and eye; its plumage is kept as `young`"
+  }
+ ],
+ "uses": [
+  "bare",
+  "look",
+  "len",
+  "ext",
+  "wing",
+  "young",
+  "clears",
+  "range",
+  "eggone",
+  "nest",
+  "hatch"
+ ]
+}

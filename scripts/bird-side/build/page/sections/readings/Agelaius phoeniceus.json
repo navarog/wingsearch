@@ -1271,6 +1271,21 @@
     "wp:Diet/p1/s2",
     "wp:Diet/p1/s2"
    ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "ae2470c93cf034b243d907a5b9430aa248cfd5741a246d22dc983e75a6364674",
+   "note": "The picture under “insects” is delapouite/flying-beetle, read as a scarab beetle with wings spread and judged a stand-in, which is what the note says. The sentence names “insects and other […]” in the diet.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
   }
  ]
 }

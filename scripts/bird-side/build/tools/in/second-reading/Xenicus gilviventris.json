@@ -1,0 +1,60 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Both lines are in capitals in the print, as in the words; the second line stands in round brackets with the full stop inside; ROCK-WREN has its hyphen.",
+   "words": "XENICUS GILVIVENTRIS. (ROCK-WREN.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All decimal points (3·75, 2·1, ·75, ·4, ·6, ·9, ·9) are raised points in the print, as in the words; the fractions below one have no figure before the point, as in the words.",
+   "words": "Total length 3·75 inches; wing, from flexure, 2·1; tail ·75 (nearly two thirds of it being concealed by the coverts); bill, along the ridge ·4, along the edge of lower mandible ·6; tarsus 1; middle toe and claw ·9; hind toe and claw ·9."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is set 'MY' with a capital M and a small capital Y (opening word of the paragraph); taken as type style.",
+   "words": "My first specimens of this bird were received from Dr. Haast, F.R.S., who discovered it in the Southern Alps, during a topographical survey of the Canterbury Province."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "The marks round 'The Ibis' are curly single quotation marks in the print, as in the words; '(l. c.)' and 'Xenicus haasti' are in italics. The cut-out ends with the comma after 'haasti', as the words do.",
+   "words": "In a notice which I communicated to ‘The Ibis’ (l. c.), I described the species as new, and named it Xenicus haasti,"
+  },
+  "name1-2": {
+   "same": true,
+   "note": "A thin slanting stroke stands in the space between 'most' and 'earnest'; it looks like a scratch or stray mark on the page, not a printed character, and the two words are separate.",
+   "words": "wishing thus to dedicate it to one of the most earnest pioneers of science in New Zealand."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The cut-out is small in scale; the acute accent on the e of 'débris' can be seen. In the print an opening double quotation mark stands before 'It', before the first word given, so it is not compared.",
+   "words": "It lives exclusively amongst the large taluses of débris high on the mountain-sides."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "A small speck stands above 'me' in 'reminded me strongly'; it is a spot on the page, not an accent. In the print a closing double quotation mark follows the last full stop (localities.”), after the last word given, so it is not compared.",
+   "words": "It reminded me strongly of the habits and movements of the lizards which live in the same regions and in similar localities."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The first letters at the left margin of the second and third lines ('Otago', 'it') are printed faintly but can be read.",
+   "words": "Dr. Hector found it frequenting the stunted vegetation growing on the mountain-sides in the Otago Province; and Mr. John Buchanan, the artist attached to the Geological Survey, met with it on the Black Peak, at an elevation of 8000 feet."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "'larvæ' is set with the ligature æ in the print, as in the words.",
+   "words": "There, where the vegetation is reduced to a height of only a few inches, it was constantly to be seen, fluttering over the loose rocks or upon the ground in its assiduous search for minute insects and their larvæ."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "'modifi-/cation' is divided at a line end in the print; read as one word. 'X. longipes' is in italics.",
+   "words": "It is worthy of remark that in this species the claw of the hind toe is considerably more developed than in the tree-frequenting X. longipes, even exceeding the toe in length—a modification of structure specially adapted to the peculiar habits of the bird."
+  },
+  "hides1-1": {
+   "same": true,
+   "note": "The cut-out is small in scale; the acute accent on the e of 'débris' can be seen.",
+   "words": "Instead of flying away when frightened, or when stones are thrown at it, or even when shot at, it hides itself among the angular débris of which these large taluses are composed."
+  }
+ }
+}

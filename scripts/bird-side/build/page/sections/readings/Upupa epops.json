@@ -1,0 +1,1073 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Upupa epops",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hoopoe is a distinctive bird: cinnamon-coloured, its wings black and white, with a tall crest that it can raise.",
+   "key_sha256": "335e06d630d0f14f2b24fffe7a49dc4d6741e1329880e34b831a88b4b1894388",
+   "note": "\"distinctive cinnamon coloured […]\": erectile is fairly rendered as a crest it can raise.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the long crest feathers, which can be raised, as richer in tint and tipped with black.",
+   "key_sha256": "0cb5f22419c94493c260f9264f28347b40d0ad3c1b1e850c4b673f21bf2cd823",
+   "note": "\"the long, erectile crest-feathers richer in tint and tipped with black\", from Saunders, 1899, which is an 1899 book.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the hoopoe moves with particular grace at courtship time, when the male struts about with his crest raised.",
+   "key_sha256": "20a69841dc960e9bcc8d382e0879669637730e8acf8491de560be889d51221b8",
+   "note": "\"The movements of the Hoopoe are particularly graceful at the time of courtship, when the male struts about with crest erect\", from the 1899 book.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 25–32 cm",
+   "key_sha256": "d877d77b1690553d5134d80bcfe4aac13520d0f53a230a80b0632f89540b9560",
+   "note": "\"25–32 cm […]\" gives the same number, unit and span, and it is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 44–48 cm",
+   "key_sha256": "a5600b0027d6babbfabe7c49f4c43a1087ef108ddad18e6699c350d75b535662",
+   "note": "\"with a 44 […]\" is the wingspan, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 46–89 g",
+   "key_sha256": "c4c76543031ade05ba157d0e4fcc7a4cdf87af14cf64ea0ccf29e929e902847b",
+   "note": "\"It weighs 46 […]\" gives the same figures and unit.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A broad white band crosses its black tail. The bill is long, narrow and curved downwards; it is black, and fawn only at the base.",
+   "key_sha256": "247a057c2d4f35edc720f52bdd5f446ae00787130750a56e3634137d4dd90560",
+   "note": "\"a broad white […]\" and \"black with a […]\" carry the line; \"fawn only at the base\" restates black with a […].",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hoopoe needs two things of a place: ground that is bare or has few plants, to look for food on, and upright surfaces with holes, to nest in.",
+   "key_sha256": "1b2e36fb49157673e58c41911f2321801b232692dc3ed47064d7408260716ac3",
+   "note": "\"two basic requirements ... bare or lightly […] ... in which to nest\" match the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many kinds of country offer both, so it lives in many kinds of habitat, among them grasslands, savannas, wooded steppes, heathland and forest glades.",
+   "key_sha256": "5f7aa26013a756ada9af895a55eb99a1f41e82189ea4ab0b85250407ec1b77a5",
+   "note": "\"can be provided […]\" match the line, with the same habitats.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1899 book places it in Europe wherever there are swampy woods and timber-fringed meadows that suit its habits.",
+   "key_sha256": "e7b6a1b4c3403bdb9353cfaf28a0e8c8d5552a4e7d601eeaf4eb496c71f43aab",
+   "note": "The book says \"Southward it is generally distributed throughout Europe, wherever there are swampy woods...\". The line drops \"Southward\" and \"generally\", so it can be read to place the bird in all of Europe rather than southward of the book's limit.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mostly insects. Now and then it also takes frogs, small reptiles, or plant food such as berries and seeds.",
+   "key_sha256": "51435394d5bf4fab6333eff7f82137212550e67c394ed6d0cc754d8f5f186fca",
+   "note": "The source says \"mostly composed of […]\". \"Now and then\" keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually feeds on the ground, and alone. Its commoner way is to stride across fairly open ground, stopping now and then to push its whole bill into the earth.",
+   "key_sha256": "818b558932b18eb53cda6b72ea9712a02bd16391508d7db32706c9142d2d37b0",
+   "note": "\"solitary forager which […]\" carries \"usually feeds on the ground, and alone\". \"More commonly... stride over relatively […]\" carries the rest.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bigger prey is beaten on the ground or on a favourite stone, to kill it and to knock off legs, wings and other parts that cannot be digested.",
+   "key_sha256": "c4a0bc62d880db952def731dd1fbe49d6602ef16decea44bee0cdf244d9aeabd",
+   "note": "\"Larger prey items […]\" is matched, with \"other parts\" standing for \"such as\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "prey",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long its prey can be: 10–150 mm",
+   "key_sha256": "7d3cd22e950651622e62c4fc7b71a6efe104760f37bf1d3187c0833df56625ea",
+   "note": "\"These can range […]... in length\" gives the same span and unit, said of the length of the prey.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "prey-best",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The prey size it prefers: about 20–30 mm",
+   "key_sha256": "1a3e64344ea7c51037f209bb26a6f5d068e76a0dbf3a813997ecd1950294b670",
+   "note": "\"a preferred prey […]\" is matched, with \"about\" keeping \"around\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 15–18 days",
+   "key_sha256": "03fce01822e35e08200fcf9cfed44102b4fb5e849b8bb8e08dd93a1b06516a73",
+   "note": "\"The incubation period […]\" is matched.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "nestc",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The number of eggs changes with the place: around 12 in central and northern parts of Europe and Asia, but about four in the tropics, seven in the subtropics.",
+   "key_sha256": "d50c5da42a4ab51f6456fb17d879b8048f39b7e7184364564a9405ed2540ff6e",
+   "note": "\"In central and […]\" is matched. The \"around\" in the source governs both four and seven, so the line's single \"about\" keeps the hedge, and \"varies with location\" carries the opening clause.",
+   "rests_on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "nestc-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fresh eggs are milky blue and round, but soon lose that colour as the nest gets dirtier.",
+   "key_sha256": "4051d6ecdbb5634f6d40922de66c60cfd430b3f4bde11ca005ac307fe4708e97",
+   "note": "\"The eggs are […]\" is matched.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "brood",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female keeps the chicks warm: 9–14 days",
+   "key_sha256": "cba44ab5b6bf8c9656c0d2cbd6d80a352a08d41dae20bcfa4afb966133311296",
+   "note": "\"The chicks are […]\" is matched; \"keeps the chicks warm\" is a plain word for brooding.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until the young can fly: 26–29 days",
+   "key_sha256": "036d9866da4725ef493f37019ec7525d9ebbfd991d84c69588ea789bc52e563a",
+   "note": "\"The young fledge […]\" is matched.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hoopoe’s nest lies in a hole with a narrow way in, in a tree or in a wall. It may have no lining, or hold scraps of this and that.",
+   "key_sha256": "57c60200fcccbaa329afcec4f2b63e8c0693561184c119862cf41a6d6f852199",
+   "note": "The grounds say \"a hole in […]\" with \"a narrow entrance\", and that it \"may be […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To sunbathe, a hoopoe spreads its wings and tail low on the ground and tips its head up. People long took this for a pose of defence. Baths of dust and of sand please it too.",
+   "key_sha256": "a15b249d1a2506c010ec6b3b99bb73abe79ca6b5e004ea0fbf1a1043e21969c8",
+   "note": "The line rests on \"long thought to […]\" and \"enjoy taking dust […]\". Leaving out the preening is allowed.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies in waves, like a giant butterfly: the wings half close when each beat, or short run of beats, ends.",
+   "key_sha256": "b9aa5796dab2aeeaa0974e425181bcb8b387f3a7548433837c57cc57f0e14962",
+   "note": "The line matches \"undulating flight, which […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male calls often, to make known that the territory is his. Males that are rivals, and females too at times, commonly chase and fight one another, and it can get brutal.",
+   "key_sha256": "3d6c6780301bcd0e7cba5d91967de44295f16e80e9a0a43219716dacbf784f1b",
+   "note": "The line matches \"calls frequently to […]\" and \"Chases and fights […]\". The hedge \"sometimes\" is kept as \"at times\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The usual call has three syllables, a soft-sounding “oop-oop-oop”; two and four are common too. Other calls are hisses and, from an alarmed bird, rasping croaks.",
+   "key_sha256": "d0d9bc30d380a67132a489c7f51534c056536849eed0ef800b75a0d71b0e9b97",
+   "note": "\"Typically a trisyllabic […]\" carries \"usual call has three syllables\", and \"two and four […]\" is kept. Hisses and \"rasping croaks, when alarmed\" are in the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe is filled whole, Great Britain with it, where the book has the bird as a visitor that arrives in spring. Asia and Africa are filled whole for a sentence of Wikipedia’s. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "e4d5f427ed894635a5882838045d5b2f1fa4f01b54ab96c271e4b7d9dd8374f9",
+   "note": "As a description of the map the line agrees with the legend and the map text. But the book's Europe sentence begins \"Southward it is generally distributed throughout Europe\", which is a limit, so filling Europe whole \"Great Britain with it\" may claim more than those words carry. The book has Britain only as a spring \"visitor\".",
+   "rests_on": [
+    "habitat2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is widespread in Europe and Asia, in North Africa, and in the north of Africa south of the Sahara.",
+   "key_sha256": "a84d4dc2cd5403a968d0059a7e02628888b9f255855f2a9ecf4bd73603665639",
+   "note": "The line matches \"widespread in Europe […]\"; \"the north of Africa south of the Sahara\" is a plain rendering of northern Sub-Saharan Africa.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north of its range it is a migrant. Most birds of Europe and northern Asia fly to the tropics for the winter, mostly by night; the hoopoes of Africa stay put all year.",
+   "key_sha256": "98947c23d4a094a19e07e4e68928ade60828bb1f3bddc61c1b732b966a390d04",
+   "note": "The line matches \"migratory in the […]\", \"predominantly migrate at night\" (rendered \"mostly by night\") and \"African populations are […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hoopoes on migration have been seen high up, crossing the Himalayas. The first expedition to Mount Everest recorded one at about 6,400 m.",
+   "key_sha256": "6ddf70af44ca7ec3a55133d6ba015d66b86bac7810da53e23e0146bc08f0ac59",
+   "note": "The line matches \"seen at high […]\" and \"recorded at about […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1899 book: it reached Great Britain’s southern and eastern coasts so regularly in spring that, left in peace, it would soon have bred there regularly; but the tame birds were hunted down and killed.",
+   "key_sha256": "2491f5bf3290c5fcc3e75d58daf9c4c52e2560cc0f74b6345399f3e0fc16bf08",
+   "note": "The 1899 book says of the killing only that \"many have been slain in certain localities in Sussex and Kent\". The line's \"the tame birds were hunted down and killed\" drops the limit to certain localities and can be read as saying all of them were killed. The spring-arrival part matches the book.",
+   "rests_on": [
+    "nest1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the IUCN’s account its numbers have been going down without a break since 2008, through too much hunting and the loss of habitat.",
+   "key_sha256": "ad9a12c14d34e3858c6216fb348bb633404e46db42e1aed9c61e6620ce8aa2ef",
+   "note": "\"in a continuous […]\" carries the line; \"without a break\" renders \"continuous\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe its numbers seem steady, though it is under threat in several regions.",
+   "key_sha256": "7b94968d79499cbc9d1e853aa1708d807621224498952cff843118b4c7ccb2c8",
+   "note": "\"seems to have […]\" is kept, hedge included.",
+   "rests_on": [
+    "wp:Conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many of the species it eats count as pests with people; one is the processionary moth, a pest that damages forests, whose pupae it eats. For that reason the law protects it in many countries.",
+   "key_sha256": "2d82aebc7a21f21dd76e5fa7557872b40bab647ae6af6bf5e62844ce8dea4235",
+   "note": "\"many species considered […]\" and \"afforded protection under […]\" match.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1",
+    "wp:Relationship_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hoopoe mother on the nest makes a stink of her own: while she sits on eggs or chicks, a gland of hers is quickly changed so that it gives a liquid that smells foul. Her nestlings’ glands do the same.",
+   "key_sha256": "0bbc0455fd701540888139a9795034956a26617da55ba646f178a9cd7fd6a5ed",
+   "note": "\"The uropygial gland […]\" matches; \"a gland of hers\" only leaves out the gland's name.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rubbed into the feathers, it smells like rotting meat and is thought to help keep predators and parasites away. An 1899 book blamed the nest’s unbearable stench on dung, and on the droppings of the female and her young.",
+   "key_sha256": "694937b381d5c4876b5043b0fec7dbb37594a464465d3e050d74e6f2161d0339",
+   "note": "\"rubbed into the plumage\", \"smells like rotting meat\" and \"thought to help […]\" carry the first sentence. Saunders 1899, \"ordure of some kind, which causes an intolerable stench, subsequently increased by the droppings of the female and young\", carries the second.",
+   "rests_on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s4",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once it is six days old, a hoopoe chick can aim jets of droppings at an intruder, and hiss at it the way a snake does.",
+   "key_sha256": "e9f1ae0958d4bca5d656410d95079a1654e0cd756646ad8a74c3a7d6f4b4b265",
+   "note": "\"From the age […]\" matches.",
+   "rests_on": [
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Israel made the hoopoe its national bird in May 2008, after a survey of 155,000 citizens across the nation.",
+   "key_sha256": "53a0695015b24cfe125500e2f6a1ca067f7da872872b497c36229a8c56d6bd9e",
+   "note": "\"chosen as the […]\" matches; \"across the nation\" renders \"national\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p8/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call may have given it both its English name and its scientific name. Another explanation: both come from huppée, the bird’s French name, which means crested.",
+   "key_sha256": "5230ce36cd7fffa20cb1e1a21dc070d759071615c1ffe59c50fecca123ec5d1e",
+   "note": "\"which may give […]\" keeps its hedge, and \"derived from the […]\" matches the alternative.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the bird owes its English and French names to its note, a soft “bu-bu” or “hoop-hoop”, and not to its crest.",
+   "key_sha256": "a3935c2bd5564bf5340ce07f482b5da0eaca33c462f0547af0f903ccd7a95c9f",
+   "note": "Saunders 1899: \"a note resembling a soft bu-bu ... or hoop-hoop, to which, and not to the crest, it owes its English and French names\" matches the line.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758 and coined its name Upupa epops. In Ancient Greek, epops meant a hoopoe.",
+   "key_sha256": "56b129a6e5e56c9eb3f911fb256ab8efc814f3dea421e52b8db3c72e05d22950",
+   "note": "\"formally described in […]\" match. \"The specific epithet […]\" (read as \"is\") carries the last sentence.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its other name is the common hoopoe. No species of hoopoe is more widespread.",
+   "key_sha256": "2d2ad3b253d9d1f79889f0b1c5c1279728a62834365334620c7ca0a9fd14f9ec",
+   "note": "The grounds say \"The common hoopoe […]\". The line gives the other name and restates the superlative plainly.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "An insect that could as well be a grasshopper stands for “crickets”, a scarab beetle for “beetles”.",
+   "key_sha256": "450e85814c9a6606b4a2bc78ed1b5dc35eb41e6feec7a5a70afa17a08838ff93",
+   "note": "The reader wrote the crickets picture is \"like a grasshopper or a cricket\" and marked it a stand-in. The beetles picture \"looks like an Egyptian scarab\" and is also a stand-in.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s7",
+    "wp:Food_and_feeding/p1/s7",
+    "wp:Food_and_feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "While the eggs are being sat on, the female is fed by the male.",
+   "key_sha256": "69bb88e4b17e12ac6d39af8b1b69b5e95fe6b71ef22a125e0bf44a7024a5b4ad",
+   "note": "The grounds say \"The incubation period ... is between 15 […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Devon, Dorset, Wilts, Hants, Surrey, Sussex, Kent”, and the map does not draw it: counties where some have nested from time to time; no area of the map’s set has the name of one.",
+   "key_sha256": "20cd31e2551bb6a9a6e59c5baf290056de4f97b200c9a4cf2f6a6bcb0f447335",
+   "note": "The book says \"some have nested from time to time in Devon, Dorset, Wilts, Hants, Surrey, Sussex, Kent\". The map's set, as listed in map-1, has the United Kingdom but no county. Leaving out \"probably other counties\" is an omission, not a fault.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its most southern winter-quarters being, as far as is known, between Abyssinia and Senegambia”, and the map does not draw it: limits: the book says between which two lands its most southern winter quarters lie, as far as was known.",
+   "key_sha256": "fdb8022ff71fd432e4af4f36358befb28c0ff71b8310878bb1eeeb82e83e2fcf",
+   "note": "The book gives \"its most southern winter-quarters being, as far as is known, between Abyssinia and Senegambia\". This is a limit with its hedge, and the line keeps the hedge.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “temperate Asia up to Mongolia, and has occurred in Japan”, and the map does not draw it: a part of a continent told by its climate, with a limit (“up to”); and of Japan the book says only that the bird has occurred there.",
+   "key_sha256": "6fa6b83e6b8db51618080f016270b8abadae7c9d3c7b0f3b77330a2c9cb50ed6",
+   "note": "The book says \"widely distributed through temperate Asia up to Mongolia, and has occurred in Japan\". That is a region told by its climate, a limit (\"up to\"), and only an occurrence in Japan.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe, Northern Africa, Egypt and three groups of Atlantic islands are filled from a book of 1899; a sentence of Wikipedia’s adds Asia and Africa, each whole. Of Africa, a line below names North Africa and the north of the lands south of the Sahara.",
+   "key_sha256": "b58cfaef9d14f81ce36f347bc7ec2000f7af32a6ad64c3c4477f075795f28522",
+   "note": "The map lists Europe, Azores, Madeira, Canary Islands, Northern Africa and Egypt from the 1899 book, and Asia and Africa from \"native to Europe […]\". The line below matches \"North Africa and […]\".",
+   "rests_on": [
+    "habitat2",
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “it is generally distributed throughout Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "007e2eb5d6670d2fb11479a58803256b0320af6de6ef4560132850a21c04d4b9",
+   "note": "The book's words are \"Southward it is generally distributed throughout Europe\". \"Southward\" may set apart the northern lands the area holds (Iceland, Faroe Islands, Norway, Finland), so it is unclear the words cover the whole area as given.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Azores” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in the Azores and Madeira, while common (and partially resident) in the Canaries, Northern Africa, Egypt and Nubia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "172cc1c47c2f8c584af6c7f432db31bf67a956ac712636aabab3fe8969e37c76",
+   "note": "The book says \"It is found in the Azores\", which names the area and says the bird is found there, as \"Lives\" means.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in the Azores and Madeira, while common (and partially resident) in the Canaries, Northern Africa, Egypt and Nubia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f94d749d170ac397fe1ac1674dc6432990611d491c76100ab9a9e8649e6f1e1f",
+   "note": "The book says \"It is found in the Azores and Madeira\", which names the area and says the bird is found there, as \"Lives\" means.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in the Azores and Madeira, while common (and partially resident) in the Canaries, Northern Africa, Egypt and Nubia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "db1eaa4ecad3f3e28665b0878180e266cc6b5e5dbdd7f2af1ae5f34499dded29",
+   "note": "The book says the bird is \"common (and partially resident) in the Canaries\", which is the Canary Islands. That carries \"Lives\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “It is found in the Azores and Madeira, while common (and partially resident) in the Canaries, Northern Africa, Egypt and Nubia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "88661a68c03578b0b78d41f3848c4a3a6c57b78fceb60619721b907b53d51711",
+   "note": "The book names \"Northern Africa\" as a place where the bird is common, and the area has the same name. It may mean only the Barbary lands, which the rule allows. Egypt and Nubia, the latter roughly Sudan, are also named, so no land in the area falls outside the book's words.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in the Azores and Madeira, while common (and partially resident) in the Canaries, Northern Africa, Egypt and Nubia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fefd4039fa57669a655fe057f3393fd9ea676fe7f287615fc57e0d6b44d0487a",
+   "note": "The book says the bird is \"common (and partially resident) in ... Egypt\". That carries \"Lives\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5afb7f4fae45326187e6f26e9dd157bce64a1634aa30f53df8f67c0f5df3cd3f",
+   "note": "\"native to Europe […]\" names Asia as a land of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e0452593446b8bdaf2b7e3ff8edb92cfb5168291315994a43bf991dff5292208",
+   "note": "\"native to Europe […]\" names Africa as a land of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f63ef44d5d30d5905515c713c8615cb9956d27d38c272756e2ab646517f98c10",
+   "note": "\"listed as a […]\" is the same status, and the sentence gives no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "eb48562a31de5909d5ca162032cabc9cd8458f8f82af3754503a07157f5ab6b1",
+   "note": "\"continuous decline ... since 2008\" describes a trend, not another Red List status, and 2008 is not newer than 2021.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b1cc321f5e35167fc8f8a337f956470e7940b2b3b781b16c427e7fd35faacf08",
+   "note": "\"stable population though […]\" is about Europe and states no Red List status.",
+   "rests_on": [
+    "wp:Conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1ce0ad537bf56c99d741e2f70972980f34767223246e02887df83c0acf71cefd",
+   "note": "\"extinct in Sweden […] are national statuses, not Red List statuses.",
+   "rests_on": [
+    "wp:Conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "af2b649dfed33aef504e6ef872d3a8b2f83f199be1831c32415390dd5e48e67d",
+   "note": "\"remain vulnerable\" is said of Switzerland only and is not a Red List status of the species.",
+   "rests_on": [
+    "wp:Conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crest",
+   "key_sha256": "5231753e85c04cc7b36fb9e0b88da8fc0cae263850b69a668f13a2501c8e13c9",
+   "note": "Every line under the title speaks of the crest: 'a tall erectile crest', 'the long, erectile crest-feathers richer in tint and tipped with black', and 'the male struts about with crest erect'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "size1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7b87b14f5d5696607a2bb101e871d0be58246c03ce183e2b26b05cb5246155b4",
+   "note": "'25–32 cm […]' is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "b4f0b49956376f43def898d9bb43ad5c4075879740d14cdd86b5be8d8d32c822",
+   "note": "'with a 44 […]' is the spread of the wings.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill, in an 1899 book",
+   "key_sha256": "12c58f478b227d6ba452cdb41fa278f61daccec639c99cea5a515491e9050efd",
+   "note": "The 1899 Saunders manual gives 'bill 2·5 in.', which is about 6.35 cm, so 6.3 cm.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "eee48f0d9693b25aa7fcb0687d7fd554ae607b2c3c0ab06f7d3f012f2b4ce069",
+   "note": "Under the title stand length, wingspan, weight ('46–89 g'), bill length and the plumage and bill ('black with a […]'), all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "number2",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "aab7d6faabd9b459d33c0e3e4fe21ed13c321a1f886ef4f73a9435611834c943",
+   "note": "The 1899 book's 'The 4–7 eggs', said of nesting, is the number laid, so 'clutch' is a plainer word for it.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "3fe4bc5d1bf4e8570d27555025d9ff14d91ea0077cf38edc043a2e82f884e92b",
+   "note": "The figure '4–7 eggs' comes from Howard Saunders, An Illustrated Manual of British Birds, 1899.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs",
+   "key_sha256": "29f39bdd556bc05151e258e71bdf606a865711a71f38374589e819831e04e080",
+   "note": "'The incubation period […]' is the time spent sitting on the eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "11b556429903830cb3626bc8c50932c65e4761fe8ecff55cd5746e531858dea9",
+   "note": "Under the title stand sunbathing, dust baths, flight, territorial calling and fights (behaviour) and the calls 'oop-oop-oop', croaks and hisses (voice).",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Description/p1/s6",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book names the country that suits its habits: swampy woods and timber-fringed meadows.",
+   "key_sha256": "0dcc65c35a41751d505da0ae5de159019e1783e8cd3b63395dc1104ba6cc231a",
+   "note": "The 1899 book says it is distributed in Europe \"wherever there are swampy woods and timber-fringed meadows suited to its habits\". The line says no more than that.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book’s Europe, told with a direction, and its Asia, which has an end, are not drawn for the book: Europe, Asia and Africa are each filled whole for a sentence of Wikipedia’s. Northern Africa is filled whole as the map’s set has it. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "d9b68c577cf95a34b5e8a970c0e207fc26fa454554cb7c46fa2fdd0c7adf20ba",
+   "note": "Europe in the book is given with a direction (\"Southward\") and Asia has a limit (\"up to Mongolia\"); both are listed as \"Named in the book, not drawn\". The legend fills Europe, Asia and Africa for Wikipedia's words, and shows Northern Africa on the map.",
+   "rests_on": [
+    "habitat2",
+    "range5",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book: it reached Great Britain’s southern and eastern coasts so regularly in spring that, left in peace, it would soon have bred there regularly. But when the tame bird appeared, that was the signal to persecute it to death.",
+   "key_sha256": "3493be342d6801919c292dcc19d281620970bb41d30633ad31702caceed9b001",
+   "note": "\"arrives so regularly on our southern and eastern coasts that, if unmolested, it would soon become one of our regular breeding species\" and \"the signal for its persecution unto death\" carry the line. Only the wording is plainer.",
+   "rests_on": [
+    "nest1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Southward it is generally distributed throughout Europe”, and the map does not draw it: not filled for these words: they begin with a direction (“Southward”) and do not say from where.",
+   "key_sha256": "0d5811dd02c2a2178e0ea25d347ec5ca6b0adb13ff9fe64e7c7e49b5102c84a3",
+   "note": "The book's words begin \"Southward it is generally distributed throughout Europe\" and do not say southward of where. The map lists them as not drawn.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Northern Africa, Egypt and three groups of Atlantic islands are filled from a book of 1899; a sentence of Wikipedia’s adds Europe, Asia and Africa, each whole. Of Africa, a line below names North Africa and the north of the lands south of the Sahara.",
+   "key_sha256": "de6295e042f0ace79c85b49099d867cba2d3e9403643b99b6913d3ae24b65c75",
+   "note": "The book's sentence gives Azores, Madeira, the Canaries, Northern Africa and Egypt, all filled. \"native to Europe […]\" adds the three continents, and the page line repeats \"North Africa and […]\".",
+   "rests_on": [
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fd1a1c9b3da7d8c04dc8f97b59993c3e28f233d6800469b8bdd7c23025a5c469",
+   "note": "\"The common hoopoe […]\" names Europe as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "doubt",
+   "line": "For Europe and Asia the map does not follow the book. The book gives its Europe only with a direction, and its Asia only up to Mongolia. So Europe, Asia and Africa are each filled whole for a sentence of Wikipedia’s.",
+   "key_sha256": "e42ace046ca8cf3d7c1b86f5e1c7d82dcf60c91917a316d520506e1df75ad5cf",
+   "note": "The grounds do show Europe, Asia and Africa filled for Wikipedia's words. The book's Europe is \"Southward it is generally distributed throughout Europe\" and its Asia \"temperate Asia up to Mongolia\", so the reasons given for those two roughly hold. But the line's \"So\" also takes in Africa, for which it gives no reason (the book names \"Northern Africa\" and winter-quarters \"between Abyssinia and Senegambia\"), and calling the book's Europe \"only with a direction\" reads \"Southward … throughout Europe\" narrowly.",
+   "rests_on": [
+    "habitat2",
+    "range5",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Upupa epops",
+   "fact": "which",
+   "kind": "say",
+   "round": "642",
+   "verdict": "true",
+   "line": "For Europe and Asia the map does not follow the book, which gives its Europe only with a direction and its Asia only up to Mongolia. Europe, Asia and Africa are each filled whole for a sentence of Wikipedia’s. Northern Africa is filled whole for the book too, as the map’s set has it.",
+   "key_sha256": "3838cfc5e13cfa8c7f71c6efb189c7ad25d2ba107089f3c04c498410e00b2689",
+   "note": "The book gives Europe as \"Southward it is generally distributed throughout Europe\" (with a direction) and Asia as \"temperate Asia up to Mongolia\", and the map lists both as \"Named in the book, not drawn\". The legend fills Europe, Asia and Africa for \"Wikipedia's words\" (the Wikipedia sentences themselves are not among the grounds) and Northern Africa for the book's words \"common (and partially resident) in the Canaries, Northern Africa\".",
+   "rests_on": [
+    "habitat2",
+    "range5",
+    "range4"
+   ]
+  }
+ ]
+}

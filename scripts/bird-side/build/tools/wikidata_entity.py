@@ -13,7 +13,9 @@ whose revisions differ):
 A statement is read with its rank, its value, every qualifier and every reference. An item a statement names
 (a status, a work, a unit) is shown in the words the item page shows for it; where the item page has no words
 for it, the reading keeps the Q-id and says so ('labelled': False), and a page may not show such a value.
-A statement without any reference is read and marked ('referenced': False): a page may not rest on it.
+A statement without any reference is read and marked ('referenced': False): a page may not rest on it. A reference
+that only says from which Wikimedia project the value was imported (IMPORT_ONLY) names no source of its own: a statement
+with no other reference is marked the same way, and 'imported_only': True.
 
 Standard library only. No request.
 """
@@ -124,8 +126,9 @@ def read(entity_path, page_path):
             for r in c.get('references', []):
                 refs.append([{'property_id': rp, 'property': labels.get(rp, REF_PROPS.get(rp, rp)), **_snak(s, labels)}
                              for rp in r.get('snaks-order', list(r['snaks'])) for s in r['snaks'][rp]])
+            own = [r for r in refs if any(x['property_id'] not in IMPORT_ONLY for x in r)]
             out.append({'statement': c['id'], 'property_id': pid, 'property': labels.get(pid, PROPS[pid]), 'rank': c['rank'], **main,
-                        'qualifiers': quals, 'references': refs, 'referenced': bool(refs)})
+                        'qualifiers': quals, 'references': refs, 'referenced': bool(own), 'imported_only': bool(refs) and not own})
         statements[pid] = out
     return {'item': item, 'revision': e['lastrevid'], 'modified': e['modified'], 'label': e['labels'].get('en', {}).get('value', ''),
             'url': 'https://www.wikidata.org/wiki/' + item,
@@ -145,6 +148,10 @@ def statement(reading, key):
     if len(best) != 1:
         raise SystemExit('%s has %d statements of %s of the best rank; name one (“%s:1”)' % (reading['item'], len(best), pid, pid))
     return best[0]
+
+
+# “imported from Wikimedia project”, “Wikimedia import URL”: where a value was copied from, not what it rests on
+IMPORT_ONLY = ('P143', 'P4656')
 
 
 def reference_words(st):

@@ -1,0 +1,26 @@
+{
+ "bird": "Quiscalus quiscula",
+ "files": {
+  "sections/wikipedia/Common_grackle.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_grackle",
+   "fetched": "2026-12-06T15:15:13Z",
+   "bytes": 220294,
+   "sha256": "dffb12a8da4783e50f0ba3a66b7428992712f6fa4841c98161cc9625be96c184",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1424486.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1424486.json",
+   "fetched": "2026-12-05T02:40:16Z",
+   "bytes": 160721,
+   "sha256": "5089af536ca20031647691c6aef7499444dbf22d43ed4e6bdf72a300cafda56d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1424486.html": {
+   "url": "https://www.wikidata.org/wiki/Q1424486",
+   "fetched": "2026-12-06T15:15:24Z",
+   "bytes": 584905,
+   "sha256": "0af175715692d46ec66e4be59843cc1c2da4408e014c7fba8ce49f1bd11011ca",
+   "licence": "CC0 1.0"
+  }
+ }
+}

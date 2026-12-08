@@ -3,6 +3,9 @@
 
     python3 -I scripts/bird-side/check.py                  everything below; exit 1 with the list of what is wrong
     python3 -I scripts/bird-side/check.py --only <slug>    the same for one bird (and no test of the build's own)
+    python3 -I scripts/bird-side/check.py --pages <folder> [<slug> …]
+                                                           writes the pages as they were handed over into the folder: all of
+                                                           them, or those of the birds that are named
 
 `npm run test:data` runs it (test/bird-side.test.mjs), and so does take-in.py after it has written. It reads what
 take-in.py wrote and nothing else, and says of every bird's page:
@@ -61,6 +64,8 @@ CARDS = ('src/assets/data/master.json', 'src/assets/data/hummingbirds.json')
 
 # What a reading keeps in the place of a row of Wikipedia's words.
 CUT_OUT = '[…]'
+# How the first sentence of the box “About this map” begins, whoever's words fill the map.
+NO_BORDERS = 'This map draws no borders. '
 READ_IN_THE_FIRST_LAYOUT = 'read in the first layout (the map and its lines are that layout’s, unchanged)'
 
 # The elements and the attributes the pages are made of. The site puts the part into its page as it is, past the
@@ -79,7 +84,7 @@ MAP_SELECTOR = re.compile(r'(?:\.rangemap|\.rm-b|#map-[a-z0-9-]+-b)(?![A-Za-z0-9
 MAP_PROPERTIES = {'background', 'display', 'fill', 'height', 'shape-rendering', 'stroke', 'stroke-linejoin', 'stroke-width', 'vector-effect', 'width'}
 MAP_VALUE = re.compile(r'[A-Za-z0-9_ .,#%()-]+')
 A_RULE = re.compile(r'([^{}]*)\{([^{}]*)\}')
-NEVER_IN_MARKUP = (r'<\s*script', r'javascript\s*:', r'vbscript\s*:', r'data\s*:', r'<\s*(?:iframe|object|embed|link|meta|base|form|input|'
+NEVER_IN_MARKUP = (r'<\s*script', r'javascript\s*:', r'vbscript\s*:', r'(?<![A-Za-z])data\s*:', r'<\s*(?:iframe|object|embed|link|meta|base|form|input|'
                    r'textarea|foreignobject|math|template|frame|audio|video|source|animate|set)\b', r'@import', r'expression\s*\(', r'url\s*\(',
                    r'<\?', r'<!\[', r'<!doctype')
 MACHINE = re.compile(r'/home/(?!someone\b)|/fast/|/Users/|/local/|/tmp/|[A-Z]:\\\\')
@@ -223,10 +228,12 @@ def markup_problems(part, boxes):
 
 def fits(line, present):
     """Whether a reading's line is the present words. Where the readings cut a row of Wikipedia's words out, the cut
-    stands for words, and what is left must fit."""
+    stands for words, and what is left must fit. The build writes a cut as the row's first words, a space and the
+    mark (tools/sections_readings.py); the space is the cut's own, so the words may go on without one (“6 […]” for
+    “6–7 weeks”)."""
     if CUT_OUT not in line:
         return line == present
-    return re.fullmatch('.+'.join(re.escape(p) for p in line.split(CUT_OUT)), present, re.S) is not None
+    return re.fullmatch('.+'.join(re.escape(p) for p in line.split(' ' + CUT_OUT)), present, re.S) is not None
 
 
 def strokes(css):
@@ -301,6 +308,16 @@ class Check:
         doc = repo.json('%s/%s.json' % (pieces.APP_DATA, slug))
         figures = {n: repo.bytes('%s/%s.webp' % (pieces.APP_FILES, n)) for n in {n for _, n in pieces.PICTURE_OUT.findall(doc['part'] + doc['boxes'])}}
         return doc, pieces.rebuild(repo.text('%s/pages/%s.html' % (pieces.RECORD, slug)), doc['part'], doc['boxes'], fonts, sheets, figures, block)
+
+    def proved(self, name):
+        """The proved data of a bird, as its page reads it. One of the first twenty has a page in the first layout, and
+        the build reads its data with that page's spec; a bird after them has no such page, and the build reads its data
+        file alone (the proved passages of its book, or the card where no book is held)."""
+        if self.repo.has('%s/%s.json' % (SPECS_FIRST, name)):
+            return self.make.Bird(name)
+        bird = self.sections.SBird.__new__(self.sections.SBird)
+        bird.without_first_layout(name)
+        return bird
 
     def readings(self):
         repo, out = self.repo, []
@@ -413,7 +430,7 @@ class Check:
 
         # the sources
         try:
-            data = self.make.Bird(name)
+            data = self.proved(name)
         except (SystemExit, Exception) as e:                                       # noqa: B014
             data = None
             wrong('source', 'the proved data of the bird cannot be read (%s)' % e)
@@ -433,7 +450,7 @@ class Check:
                 if data is None:
                     continue
                 try:
-                    e = data.entry(r['entry'])
+                    e = self.make.Bird.entry(data, r['entry'])
                     passage = self.make.words(e)
                 except (SystemExit, KeyError, Exception):                          # noqa: B014
                     wrong('source', '%s: the proved data has no passage %s' % (who, r['entry']))
@@ -549,11 +566,21 @@ class Check:
             wrong('map', 'the map draws a stroke by an attribute')
         if re.search(r'class="[^"]*\b(border|boundary|frontier)\b', svg):
             wrong('map', 'the map names a border')
+        # a map that no book's words fill speaks of Wikipedia's sentence where the others speak of the book
+        book_fills = any(f.get('source') != 'wikipedia' for f in bm.get('fills', []))
+        say = (lambda words: words) if book_fills else (lambda words: sections.MAP_WITHOUT_A_BOOK[words])
         box = the_boxes.get('p-%s-map' % slug, '')
         begins = re.match(r'<div popover id="p-%s-map" class="pop" aria-label="About this map"><button\b[^>]*>Close</button><p class="mapnote" data-source="site">([^<]*)</p>'
                           % re.escape(slug), box)
-        if not begins or html.unescape(begins.group(1)) != sections.MAP_DRAWS_NO_BORDERS or page.count(html.escape(sections.MAP_DRAWS_NO_BORDERS)) != 1:
+        no_borders = say(sections.MAP_DRAWS_NO_BORDERS)
+        if (not begins or html.unescape(begins.group(1)) != no_borders or not no_borders.startswith(NO_BORDERS)
+                or page.count(html.escape(NO_BORDERS)) != 1):
             wrong('map', 'the box “About this map” does not begin with the sentence that the map draws no borders, once on the page')
+        for of_a_book, of_a_sentence in sections.MAP_WITHOUT_A_BOOK.items():
+            if (html.escape(of_a_sentence) in page) if book_fills else (html.escape(of_a_book) in page):
+                wrong('map', 'the map’s fixed words do not say whose words fill it: “%s …”' % (of_a_sentence if book_fills else of_a_book)[:60])
+        if not book_fills and re.search(r'\bbook', box.replace(html.escape(say(sections.MAP_WIKIPEDIA_NOTE)), '')):
+            wrong('map', 'the box of a map that no book fills speaks of a book')
         # the places that rest on a sentence of Wikipedia's
         wiki = [f for f in bm.get('fills', []) + bm.get('not_here', []) if f.get('source') == 'wikipedia']
         ids = {f['fact'] for f in wiki}
@@ -566,7 +593,7 @@ class Check:
         if marked != ids or page.count('class="sx-wpmark"') != len(ids):
             wrong('map', 'the legend’s marks “Wikipedia” are not on the places that rest on a sentence of Wikipedia’s (%s marked, the list has %s)'
                   % (', '.join(sorted(marked)) or 'none', ', '.join(sorted(ids)) or 'none'))
-        note = '<p class="mapnote" data-source="site">%s</p><p class="mapnote" data-label>%s</p>' % (html.escape(sections.MAP_DRAWS_NO_BORDERS), html.escape(sections.MAP_WIKIPEDIA_NOTE))
+        note = '<p class="mapnote" data-source="site">%s</p><p class="mapnote" data-label>%s</p>' % (html.escape(no_borders), html.escape(say(sections.MAP_WIKIPEDIA_NOTE)))
         if (note in box) != bool(wiki):
             wrong('map', 'the box “About this map” %s what a place marked “Wikipedia” is' % ('does not say' if wiki else 'says'))
         shown_of = {r['fact']: r for r in facts}
@@ -606,8 +633,10 @@ class Check:
             self.wrong('markup', 'the style sheet the site serves holds a dark theme, or asks for a file')
         if any(not s.startswith(pieces.HOST) for sel, _ in re.findall(r'([^{}@]+)\{([^{}]*)\}', css.split('*/', 1)[-1]) for s in pieces._selectors(sel) if s.strip()):
             self.wrong('markup', 'a rule of the style sheet the site serves reaches outside the part')
+        # every list and text that was taken in, the build's working lists among them (the tools' own code names folders
+        # of a machine where it says what it refuses, and is not read for this)
         for rel in sorted(manifest['files']):
-            if rel.endswith(('.json', '.tsv', '.txt', '.md', '.html', '.css', '.svg')) and not rel.startswith(pieces.BUILD + '/tools/'):
+            if rel.endswith(('.json', '.tsv', '.txt', '.md', '.html', '.css', '.svg', '.sha256')):
                 m = MACHINE.search(repo.text(rel))
                 if m and rel not in (pieces.BUILD + '/README.md', pieces.BUILD + '/README-SECTIONS.md'):
                     text = repo.text(rel)
@@ -703,13 +732,20 @@ def main(argv):
     if '--pages' in argv:
         # The pages as they were handed over, put together from the repository's pieces: for a browser test that
         # holds the part on the site to the page that was read and passed. Each is the page by its SHA-256, or none is written.
+        # With birds named after the folder (by their files' names, as the index has them) only their pages are
+        # written: a page is some 0.9 MB, and a test that needs ten of them should not be handed every one.
         folder = argv[argv.index('--pages') + 1] if argv.index('--pages') + 1 < len(argv) else ''
         if not os.path.isdir(folder):
             print('check: --pages needs a folder that is there')
             return 2
         check = Check()
         manifest = check.repo.json(pieces.MANIFEST)
-        made = {slug: check.page(slug)[1].encode('utf-8') for slug in manifest['birds']}
+        asked = [a for a in argv[argv.index('--pages') + 2:] if not a.startswith('--')]
+        unknown = [slug for slug in asked if slug not in manifest['birds']]
+        if unknown:
+            print('check: --pages was asked for birds that have no page here: %s' % ', '.join(unknown))
+            return 2
+        made = {slug: check.page(slug)[1].encode('utf-8') for slug in (asked or manifest['birds'])}
         differ = [slug for slug, data in made.items() if sha256(data) != manifest['pages'][slug]['sha256']]
         if differ:
             print('check: these pages do not come back from the repository’s pieces as they were handed over: %s' % ', '.join(differ))
@@ -717,7 +753,7 @@ def main(argv):
         for slug, data in made.items():
             with open(os.path.join(folder, slug + '.html'), 'wb') as f:
                 f.write(data)
-        print('check: wrote the %d pages as they were handed over' % len(made))
+        print('check: wrote %s as they were handed over' % ('the %d pages' % len(made) if not asked else '%d of the %d pages' % (len(made), len(manifest['birds']))))
         return 0
     only = [argv[i + 1] for i, a in enumerate(argv) if a == '--only' and i + 1 < len(argv)]
     said = problems(only=only or None)

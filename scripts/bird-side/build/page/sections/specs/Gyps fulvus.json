@@ -1,0 +1,833 @@
+{
+ "bird": "Gyps fulvus",
+ "slug": "griffon-vulture",
+ "name": "Griffon Vulture",
+ "sources": {
+  "wikipedia": "Eurasian_griffon_vulture",
+  "wikidata": "Q177856"
+ },
+ "why": [
+  "The article says most about how this large vulture flies and how it handles heat and cold; studies of soaring have taken it as their model. So the lead is soaring on broad wings, with the wings on a ruler (Wikipedia’s span beside Wikidata’s figure). The page has no picture, because the packet names no figure of the book.",
+  "Where the sources give numbers they are drawn: the weights of male, female and the Indian race, the share of bare skin before and after a change of posture, the counts of birds in two countries. The 1895 book on India’s birds gives the map, the egg, the nest and the feathers of the head. The article names no food but carrion and the build has no picture for that, so Food has lines and no pictures."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Soaring on broad wings",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This large vulture soars on broad wings. In studies of soaring flight it has served as a model bird.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s4",
+       "wp:Physiology/p1/s1",
+       "wp:Physiology/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "2.3–2.8",
+         "unit": "m",
+         "as": "2.3–2.8 m",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread: Wikidata’s figure",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span-wd",
+         "wd": "P2050"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Soaring is one of the more efficient ways to fly. In soaring flight this vulture uses energy at about 1.43 times its basal metabolic rate (the body’s rate at rest); other birds in flight raise theirs to 16 times the basal rate, or more.",
+      "on": [
+       "wp:Physiology/p1/s3",
+       "wp:Physiology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "After a flight it can get its heartbeat back to the resting rate within ten minutes.",
+      "on": [
+       "wp:Physiology/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "93–122",
+        "unit": "cm",
+        "as": "93–122 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a male",
+        "stat": {
+         "id": "w-m",
+         "fig": "6.2–10.5",
+         "unit": "kg",
+         "as": "6.2 to 10.5 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Weight of a female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "6.5–10.5",
+         "unit": "kg",
+         "as": "typically weigh 6.5 to 10.5 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "Weight in the Indian race, on average",
+        "stat": {
+         "id": "w-in",
+         "fig": "7.1",
+         "unit": "kg",
+         "as": "average 7.1 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Lightest and heaviest adults reported; the heaviest likely in captivity",
+        "other": true,
+        "stat": {
+         "id": "w-x",
+         "fig": "4.5–15",
+         "unit": "kg",
+         "as": "from 4.5 to 15 kg",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Male and female are of the nominate race."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its head is white and its tail feathers are short. A white ruff rings its neck, and its bill is yellow.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1895 book describes the head as thickly covered with short white feathers like hair, passing into white down on the neck.",
+      "on": [
+       "head"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "On Crete it lives in mountain country, at times in groups of as many as 20.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A colony on Cres, an island of Croatia, breeds low down, with some of its nests at 10 m. So those birds commonly come into contact with people.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p4/s2",
+       "wp:Distribution_and_habitat/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a large scavenger. Its food is carrion: the bodies of animals that have died.",
+      "on": [
+       "wp:Physiology/p2/s1",
+       "wp:Threats/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Larger live animals are not its normal prey. Yet there are reports from Spain of griffons that, finding too little carrion, killed weak, young or unhealthy animals.",
+      "on": [
+       "wp:Threats/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "When more food is on offer, the birds tend to feed at a higher rate.",
+      "on": [
+       "wp:Intraspecific_competition/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "one egg",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1895 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "a single white egg",
+         "to": "a single white egg"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is on a crag in the mountains. The vultures may nest in loose colonies.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1895 book describes a loosely built nest of sticks, generally on rocky cliffs and in colonies.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1895 book says the single egg is white and is laid about February. Very rarely it is slightly spotted.",
+      "on": [
+       "nest1",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Sheltered nest sites (caves, potholes, covered ledges) turn out more fledglings than exposed ones, and the birds use them by preference.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Bare skin exposed, to start with",
+        "stat": {
+         "id": "skin-lo",
+         "fig": "7",
+         "unit": "%",
+         "as": "from 7%",
+         "on": [
+          "wp:Physiology/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "What changes of posture can raise it to",
+        "other": true,
+        "stat": {
+         "id": "skin-hi",
+         "fig": "32",
+         "unit": "%",
+         "as": "to 32%",
+         "on": [
+          "wp:Physiology/p2/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "By changing its posture it can bare more skin, which lets it lose more than twice as much heat by convection in still air.",
+      "on": [
+       "wp:Physiology/p2/s3",
+       "wp:Physiology/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Nobody has observed it seeking shelter to keep its temperature right. When the air around it is hot, it tolerates a higher body temperature.",
+      "on": [
+       "wp:Physiology/p2/s1",
+       "wp:Physiology/p2/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Longest life on record, in captivity",
+       "stat": {
+        "id": "life",
+        "fig": "41.4",
+        "unit": "years",
+        "as": "41.4 years",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "sub-southern-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Southern and South-western Europe",
+       "to": "Southern and South-western Europe"
+      }
+     },
+     {
+      "area": "sub-northern-africa",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "Northern Africa",
+       "to": "Northern Africa"
+      }
+     },
+     {
+      "area": [
+       "AFG",
+       "IN-PB",
+       "IN-RJ"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "common in Afghanistan",
+       "to": "Rajputana"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "South-western Asia",
+       "to": "South-western Asia"
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "the range in India",
+       "to": "south to Khandesh and the Deccan"
+      },
+      "why": "the book gives the range in India only by its limits (“as far as”, “south to”), and a limit is not filled"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "I once saw a large Vulture",
+       "to": "near Dumagudem"
+      },
+      "why": "the banks of a river, and the writer only thinks the bird he saw there was this species"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Punjab and Rajasthan (the book’s Rajputana) are filled whole. The book takes the range in India further: east as far as Nepal and Sikhim, south to Khandesh and the Deccan. That stretch is not drawn; nor are South-western Asia, Baluchistan and Sind, which the book also names.",
+    "on": [
+     "range1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "ARM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p7/s1",
+      "from": "Armenia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1895, but for Armenia, which a sentence of Wikipedia’s adds. The mountains and other places named in the first line below are not drawn as places of their own.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It stays all year in the Altai and the Tian Shan, the eastern Alps and the eastern Atlas Mountains, and in parts of Anatolia, the Caucasus, the Iranian plateau and the Iberian and Arabian peninsulas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most of the population stays put all year. In Portugal the birds live in the interior all year, but often head west once breeding is over.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3",
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Poison is the chief reason for the rapid fall in its numbers: the vultures eat poisoned baits that people have set out.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A ruling of the European Commission has apparently hit the vultures of the Pyrenees: for now, no carcasses may stay lying in the fields, because of the danger of spreading a disease of cattle. Food has become critically scarcer.",
+      "on": [
+       "wp:Threats/p2/s1",
+       "wp:Threats/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Greece",
+        "stat": {
+         "id": "pop-gr",
+         "fig": "1,000",
+         "unit": "birds",
+         "as": "nearly 1000 Eurasian griffon vultures",
+         "on": [
+          "wp:Distribution_and_habitat/p5/s2"
+         ],
+         "q": "nearly"
+        }
+       },
+       {
+        "label": "Serbia",
+        "other": true,
+        "stat": {
+         "id": "pop-rs",
+         "fig": "450–500",
+         "unit": "birds",
+         "as": "around 450-500 individuals",
+         "on": [
+          "wp:Distribution_and_habitat/p5/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Crete is home to the largest island population of this vulture anywhere in the world.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Germany lost its Griffon Vultures in the middle of the 1700s. In 2006 some 200 wanderers were sighted; they probably came from the Pyrenees. A year later several dozen, seen in Belgium, crossed into Germany.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s1",
+       "wp:Distribution_and_habitat/p6/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1895 book reports single nests seen on trees in north-western India, though the bird generally breeds on rocky cliffs, in colonies.",
+      "on": [
+       "nest3",
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Wikipedia calls it the Eurasian griffon vulture, and also the Eurasian griffon. The plain name “griffon vulture” is sometimes given to all of the genus Gyps.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1895 book on the birds of British India heads its account “The Griffon Vulture”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The writer of that book could see no difference between India’s bird and Europe’s.",
+      "on": [
+       "same"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Wikipedia’s article sets the birds of India apart as a subspecies, G. f. fulvescens.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The dark flight feathers stand out against the buff of the body and the wing coverts.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "cut for length; the head, the ruff and the bill stand in the line on its look"
+  },
+  {
+   "say": "Level flight tends to cost much energy, which pushes larger birds towards other ways than flapping.",
+   "on": [
+    "wp:Physiology/p1/s2"
+   ],
+   "why": "cut for length; the line on soaring says the main thing"
+  },
+  {
+   "say": "By letting its body temperature change it loses as little energy and water as it can.",
+   "on": [
+    "wp:Physiology/p2/s6"
+   ],
+   "why": "cut for length, and hard for a child of ten"
+  },
+  {
+   "say": "Its thermal neutral zone is among the widest known in any bird.",
+   "on": [
+    "wp:Physiology/p2/s7"
+   ],
+   "why": "a term the article does not explain, and the page cannot explain it from its sources"
+  },
+  {
+   "say": "The bald head of a vulture serves it to control its temperature, in great cold as in great heat.",
+   "on": [
+    "wp:Physiology/p2/s2"
+   ],
+   "why": "said of vultures in general, and the 1895 book describes this bird’s head as thickly feathered"
+  },
+  {
+   "say": "Conservation workers have tried to teach people that such baits, laid illegally, kill.",
+   "on": [
+    "wp:Threats/p1/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "By the last estimate Armenia had 46 to 54 pairs, with a trend slightly upward. Portugal has a few hundred nesting pairs; over half of that country’s griffons are in a single park, Douro International.",
+   "on": [
+    "wp:Distribution_and_habitat/p7/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "cut for length; Armenia stands on the map for the same sentence"
+  },
+  {
+   "say": "Serbia’s birds live around Zlatar mountain, some 110 pairs, and 35 more in one river’s canyon.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ],
+   "why": "the count of all Serbia’s birds stands on the ruler; the places are local detail"
+  },
+  {
+   "say": "On Cyprus one colony, at Episkopi, held fewer than 30 birds in 2006.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s5"
+   ],
+   "why": "a small colony cut off on an island, told of one year; neither on the ruler nor on the map"
+  },
+  {
+   "say": "Ireland’s first record dates from 1843, in Cork; in 2000 a vulture settled on the island of Guernsey.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "records of single wanderers; the wanderers of 2006 and the year after make the livelier fun fact"
+  },
+  {
+   "say": "The birds of Cres often cross into Slovenia, and on the island of Krk the species is protected at a place named Kuntrep.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s5"
+   ],
+   "why": "local detail; Habitat keeps to the colony itself"
+  },
+  {
+   "say": "Portugal’s wanderers now and then get as far as Cape St. Vincent or the reserve on the Tagus estuary.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The birds have shown no difference by age in how fast they feed. Older adults are more given to aggression and to showing dominance; males and females, and released and wild-bred birds, behave alike in this.",
+   "on": [
+    "wp:Intraspecific_competition/p1/s1",
+    "wp:Intraspecific_competition/p1/s3",
+    "wp:Intraspecific_competition/p1/s4",
+    "wp:Intraspecific_competition/p1/s5"
+   ],
+   "why": "Behaviour is full, and the findings are dry ones for a child; a second reader doubted a first wording of the one on age, and it was cut for length"
+  },
+  {
+   "say": "It is an Old World vulture, of the family Accipitridae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "terms of classification that the page would have to explain"
+  },
+  {
+   "say": "Wikidata gives a weight of 8.328 kg, marked as an adult weight.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "it lies inside Wikipedia’s spans, which stand on the ruler"
+  },
+  {
+   "say": "Wikidata has a clutch of 1.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the article and the 1895 book say the same, and both stand in the figure"
+  },
+  {
+   "say": "An 1895 book has the bill horny brown or dusky yellowish, the cere black, the iris brownish yellow, the legs and feet dirty yellow to greenish grey.",
+   "on": [
+    "size1"
+   ],
+   "why": "a list of colours; the line on the head is the book’s best detail of the look"
+  },
+  {
+   "say": "An 1895 book gives “Length 41 to 47; tail 13; wing 26–29”, and the egg’s average measurement as 3·65 by 2·7.",
+   "on": [
+    "size2",
+    "nest2"
+   ],
+   "why": "the passages name no unit, so the figures cannot stand on the page as measures"
+  },
+  {
+   "say": "The writer of the 1895 book had no doubt that in Sind these vultures breed on the cliffs of the Khirthar and other ranges.",
+   "on": [
+    "nest3"
+   ],
+   "why": "a place the map cannot draw; the fun fact keeps the nests on trees"
+  },
+  {
+   "say": "The writer of the 1895 book warned that many vulture skins in the museums of Europe are faded and bleached.",
+   "on": [
+    "same"
+   ],
+   "why": "cut for length; Its names keeps his verdict on the Indian bird"
+  },
+  {
+   "say": "Wikidata has a mass of 252 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "taken out in the second pass of 7 Dec 2026: the second reading found that the figure fits the weight of an egg and not of a chick, and Wikidata does not say which; the pages that landed before show no such figure"
+  },
+  {
+   "say": "The chick is naked when it hatches.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "taken out in the second pass of 7 Dec 2026: the second reader and the builder both believe, from their own knowledge and with no source in hand, that a vulture’s chick hatches in down; the line followed its sentence"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The lead: no sentence of the article says outright what the bird is known for. Soaring is taken, because the article gives a whole section to its flight and its heat, and says the bird has been a model in studies of soaring.",
+  "The lead glosses “basal metabolic rate” as the body’s rate at rest; the article uses the term and does not explain it.",
+  "The wingspan: Wikipedia has 2.3–2.8 m, Wikidata 2.591 m (its source is a magazine article, named in the box), the game card 252 cm. Wikipedia’s span and Wikidata’s figure stand on one ruler; the card’s is not shown.",
+  "Weights: Wikipedia’s spans stand on a ruler. Wikidata’s adult weight of 8.328 kg lies inside them and is not shown. Wikidata’s 252 g, marked there as a birth weight, is not shown either: it fits the weight of an egg of the size the 1895 book gives, not of a chick, and Wikidata does not say which (second pass, 7 Dec 2026).",
+  "The article gives the weights of male and female for the nominate race and one average for the Indian subspecies. The note under the ruler keeps the term “nominate race”, which the page cannot explain from its sources.",
+  "The clutch: the article says one egg, the 1895 book a single white egg, Wikidata 1. The article’s figure stands, with the book’s words under it.",
+  "Days on the eggs: the article gives none. Wikidata’s 54 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown. The kinds of a “not found” note do not include it, so it is said here only.",
+  "The head: the article calls it white and, in a sentence about vultures in general, bald; the 1895 book describes it as thickly covered with short white hair-like feathers. The page gives the article’s white head and the book’s description; the sentence on bald heads is among the candidates.",
+  "The bill: yellow in the article; horny brown or dusky yellowish in the 1895 book (greenish horny in younger birds). The article’s stands; the book’s is among the candidates.",
+  "India’s bird: the writer of the 1895 book found it identical with the European as far as he could see; the article names an Indian subspecies. Both are told under Its names, each as its source’s.",
+  "The 1895 book’s measures (length, tail, wing, the egg) stand in passages that name no unit; they are not shown.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a status, the Red List or the IUCN, so status_read is empty. The article’s part on threats speaks of a rapid decline, with no figure and no year; the page tells it in a line beside Wikidata’s status and does not weigh the two.",
+  "The map, the book’s fills (Blanford, 1895): “Southern and South-western Europe” fills the area Southern Europe (the set has no area for South-western Europe); “Northern Africa” fills the area of that name; Afghanistan, the Punjab and Rajputana (today’s Rajasthan) are filled for the book’s list of where the bird is common.",
+  "The map, India: a first form filled India whole for “the range in India”. A second reader doubted it: the book ends that range at Nepal and Sikhim in the east and at Khandesh and the Deccan in the south, which leaves parts of today’s India out, and the book’s India is not today’s country. So India is not filled; of its lands the map shows only Punjab and Rajasthan, and the line under the legend says that the book takes the range further. The map therefore shows less of India than the book means.",
+  "The map, what it cannot show: the Punjab of the book’s day was a larger land than the Indian state of that name, which is the area the set has. Baluchistan and Sind are no areas of the set (they lie in today’s Pakistan, a name the book could not use), so the map shows a gap between Afghanistan and the Indian states that the book does not mean. South-western Asia is not drawn: the set has Western Asia and Southern Asia, and neither is the book’s name. North-western India, where the book reports nests on trees, is a part told by a direction and belongs to the range that is not drawn.",
+  "The box “About this map” does not list Baluchistan, Sind or Manbhoom among the places named and not drawn: the only reason is that the set has no area of those names, and a second reader, who is not given the set, could not hold that reason (doubted twice for the first two). The line under the legend, read true, names Baluchistan and Sind as not drawn. Manbhoom, from which the book has one record by another writer (Ball), is told nowhere on the page.",
+  "The map, Wikipedia’s place: Armenia is added as “Lives” for the article’s sentence that counts pairs there (clause “named”); it lies in the stretch of Asia that the book names and the map could not draw. Not added: Cyprus (one small colony on an island, told of 2006); Portugal, Croatia, Serbia and Greece (inside the filled Southern Europe; Portugal could only be marked apart as a breeding land, one patch that would mislead); Germany (the bird died out there, and no fill of the book’s is there to take away); Ireland, Guernsey and Belgium (single records and vagrants); Asia, which the sentence on breeding names whole (a continent is too much for one word).",
+  "The fun fact on Germany: the sentence on the 200 vagrants of 2006 does not say where they were sighted, and the page does not say either.",
+  "Food: the article names carrion only in passing (the bird as a scavenger; what it does when carrion is short). The build has no picture for carrion, so Food has lines and no pictures.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Length: 53 statements and about 1,000 words on the face; the map with its legend and its two lines takes some 180 of them. The cuts made for length are among the candidates."
+ ]
+}

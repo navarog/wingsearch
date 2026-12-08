@@ -1,0 +1,971 @@
+{
+ "bird": "Hirundo rustica",
+ "slug": "barn-swallow",
+ "name": "Barn Swallow",
+ "sources": {
+  "wikipedia": "Barn_swallow",
+  "wikidata": "Q25429"
+ },
+ "why": [
+  "The lead is the bird’s life beside people, which gave it its English name: the article has it nesting in what people build and spreading with them, and the 1899 book already tells of the move from caves to buildings. The book’s figure shows the bird on the wing, with the forked tail that the part on its look speaks of.",
+  "Where the sources give numbers they are drawn: the male’s length against his tail feathers and his wings, the days on the eggs and in the nest, and how much longer the male’s tail is in Spain and in Finland. The map is the 1899 book’s Old World, with North America and Argentina from Wikipedia. The many facts about people (tattoos, heraldry, proverbs) are among the candidates."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf325",
+  "alt": "An old black-and-white engraving of a bird flying to the left, its bill open just behind a small insect in the air. It is dark, with white on its underside, and has long pointed wings and a deeply forked tail that ends in two long thin feathers.",
+  "credit": "From Saunders, 1899, p. 163, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "At home in barns",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No other swallow in the world is so widespread. It normally nests in things people have built, and so it has spread as people did.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its nest is a cup of mud pellets, built in a barn or a building like one.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book says the nest was no doubt first built in caves, but by then usually about buildings.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "People have put up with it in their buildings, because it eats flying insects.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length of a grown male (subspecies rustica)",
+        "stat": {
+         "id": "len",
+         "fig": "17–19",
+         "unit": "cm",
+         "as": "17–19 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "others": [
+          {
+           "id": "len-book",
+           "number": "number1"
+          }
+         ]
+        }
+       },
+       {
+        "label": "Of that, his long tail feathers (subspecies rustica)",
+        "other": true,
+        "stat": {
+         "id": "tail",
+         "fig": "2–7",
+         "unit": "cm",
+         "as": "2–7 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wings spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "32–34.5",
+         "unit": "cm",
+         "as": "32–34.5 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "All three rows are of a grown male of the subspecies rustica."
+     }
+    },
+    {
+     "line": {
+      "id": "weight1",
+      "say": "A grown male of the subspecies rustica weighs 16–22 g.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male of the subspecies rustica is steel blue above. His forehead, chin and throat are reddish brown, and a broad dark blue band across the breast parts them from the off-white underside.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its outer tail feathers are drawn out long and make the deep fork known as a “swallow tail”.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes open country with low plants best, such as farmland, meadows and pasture, and likes water close by.",
+      "on": [
+       "wp:Habitat_and_range/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It stays out of towns across much of its range.",
+      "on": [
+       "wp:Habitat_and_range/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p2/s3",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p2/s6",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Large flies, of its food where it breeds",
+       "stat": {
+        "id": "flies",
+        "fig": "70",
+        "unit": "%",
+        "as": "around 70%",
+        "on": [
+         "wp:Feeding/p2/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "feed1",
+      "say": "It catches insects on the wing, typically 7–8 m above the ground or shallow water, and often follows animals, people or farm machines for the insects they stir up.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "feed2",
+      "say": "An 1899 book gives its food as mainly gnats and crane-flies in spring, with small beetles in summer.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "typically four or five, reddish-spotted white eggs",
+        "on": [
+         "wp:Breeding/p7/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "usually 4–6 in number",
+         "to": "usually 4–6 in number"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs, normally",
+        "stat": {
+         "id": "incub",
+         "fig": "14–19",
+         "unit": "days",
+         "as": "normally 14–19 days",
+         "on": [
+          "wp:Breeding/p7/s6"
+         ]
+        }
+       },
+       {
+        "label": "Days more before the chicks fledge, normally",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "18–23",
+         "unit": "days",
+         "as": "another 18–23 days",
+         "on": [
+          "wp:Breeding/p7/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nestl",
+      "say": "Both sexes build the nest, the female more often, from mud pellets carried in the beak. It is lined with feathers, grasses, algae or other soft stuff.",
+      "on": [
+       "wp:Breeding/p5/s3",
+       "wp:Breeding/p5/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggl",
+      "say": "The eggs are white with reddish spots, two to seven in a clutch. Normally two broods are raised.",
+      "on": [
+       "wp:Breeding/p7/s2",
+       "wp:Breeding/p7/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "court",
+      "say": "Males are back at the breeding grounds ahead of the females. A male picks a nest site and shows it off to them with song and a circling flight.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "court-b",
+      "say": "In some populations a male’s breeding success goes with the length of his tail streamers: females find longer ones more attractive.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Male’s streamers longer, Spain",
+        "stat": {
+         "id": "tail-es",
+         "fig": "5",
+         "unit": "%",
+         "as": "only 5%",
+         "on": [
+          "wp:Breeding/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Male’s streamers longer, Finland",
+        "other": true,
+        "stat": {
+         "id": "tail-fi",
+         "fig": "20",
+         "unit": "%",
+         "as": "20%",
+         "on": [
+          "wp:Breeding/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "By how much a male’s streamers are longer than a female’s."
+     }
+    },
+    {
+     "line": {
+      "id": "voice-book",
+      "say": "An 1899 book writes its alarm note as “feet-a-feet, feet-a-feetit”. Its soft, low twittering song, the book says, can hardly be described.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "con-europe",
+       "sub-northern-africa"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "its breeding-range extends over Europe",
+       "to": "and Northern Africa"
+      }
+     },
+     {
+      "area": "con-asia",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "Asia (north, as a rule, of the great mountain ranges)",
+       "to": "Asia (north, as a rule, of the great mountain ranges)"
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "nest1",
+       "from": "during winter it is found throughout the Indian region",
+       "to": "during winter it is found throughout the Indian region"
+      }
+     },
+     {
+      "area": "con-africa",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "all over Africa",
+       "to": "all over Africa"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "nest1",
+       "from": "during winter it is found",
+       "to": "during winter it is found"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "in Scandinavia up to 70° N. lat.",
+       "to": "the Arctic circle in Russia"
+      },
+      "why": "two limits of how far north it nests (“up to”, “not quite as far as”); no area of the map’s set is called Scandinavia, and Russia gets no fill of its own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "throughout the Indian region",
+       "to": "the Malay peninsula"
+      },
+      "why": "no area of the map’s set is called the Indian region; Burma and the Malay peninsula are named as its eastern limit (“as far east as”)"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "in the southern portions of our islands",
+       "to": "in the southern portions of our islands"
+      },
+      "why": "“our islands” is no name of a land; no area of the map’s set has it"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "at Masham, Yorkshire",
+       "to": "at Masham, Yorkshire"
+      },
+      "why": "a town and its county, named for one bird that lived through one winter; no area of the map’s set has either name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each land is filled whole. Asia is “Lives”: the book has the bird nesting there north, as a rule, of the great mountain ranges, and found in winter throughout “the Indian region”. “About this map” lists what is not drawn.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-north-america",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p7/s5",
+      "from": "North America"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat_and_range/p4/s7",
+      "from": "central Argentina"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899, but for North America and Argentina (Wikipedia’s). Deserts and the cold far north are filled too, though it does not breed there. Winter is drawn only in Africa and in Argentina.",
+    "of": [
+     "map1",
+     "map3",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds right across the northern half of the world. It is missing only from deserts and from the cold far north of the continents.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Habitat_and_range/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "vag",
+      "say": "Strays have turned up as far away as Greenland, Bermuda, Hawaii, the Falkland Islands, Tristan da Cunha and even Antarctica.",
+      "on": [
+       "wp:Habitat_and_range/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The six more widespread of its eight forms (subspecies) have winter ranges that take in much of the southern half of the world.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ring",
+      "say": "A swallow ringed at a Staffordshire nest turned up in Natal on 23 December 1912. That first proved that swallows migrate between South Africa and Britain.",
+      "on": [
+       "wp:Habitat_and_range/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "On the Red List of 2019 it is rated least concern.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pop",
+      "say": "Its range is enormous, and its numbers are put at 190 million birds.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In parts of Asia and Europe its numbers are slowly going down, as more intensive farming leaves fewer insects to eat.",
+      "on": [
+       "wp:Status/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Over three million of these swallows roost at night in one reed bed about 250 m square: one in every hundred barn swallows in the world.",
+      "on": [
+       "wp:Status/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In Africa, a fish called the tigerfish has been recorded routinely leaping from the water to catch swallows that fly low.",
+      "on": [
+       "wp:Parasites_and_predators/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A swallows’ nest, done up each year, regularly lasts 10–15 years. One nest, it was reported, had been lived in for 48 years.",
+      "on": [
+       "wp:In_culture/p2/s3",
+       "wp:In_culture/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "At least in North America, barn swallows often build under an osprey’s nest. Ospreys eat only fish, and drive off other birds of prey.",
+      "on": [
+       "wp:Breeding/p6/s1",
+       "wp:Breeding/p6/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described it in 1758 and named it Hirundo rustica. In Latin, hirundo means “swallow” and rusticus “of the country”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "By the Oxford English Dictionary, “barn swallow” goes back to 1851. Gilbert White’s book of 1789 already had the Swedish name ladusvala, “the barn-swallow”; the English name may have been made after it.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p3/s2",
+       "wp:Taxonomy/p4/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the English-speaking parts of Europe it is simply “the swallow”, and an 1899 book on British birds heads its account “The Swallow”.",
+   "on": [
+    "wp:lead/p1/s3",
+    "H:s"
+   ],
+   "why": "the last line cut for length; Its names keeps the Latin name and where “barn swallow” comes from"
+  },
+  {
+   "say": "It is no specially fast flier: its speed is estimated at 40 km/h, and at the most 72 km/h.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "built as a ruler of two speeds and taken out for length; the ruler of the tails is more the bird’s own"
+  },
+  {
+   "say": "The ospreys gain too: the swallows’ alarm calls tell them when such hunters are about.",
+   "on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s3"
+   ],
+   "why": "stood under the fun fact on the ospreys; cut for length"
+  },
+  {
+   "say": "A female’s tail streamers are shorter than a male’s, and a young bird has no long ones.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ],
+   "why": "the page ran long; the ruler of Spain and Finland says how the sexes differ"
+  },
+  {
+   "say": "Old belief had it that harm done to a swallow’s nest made cows give bloody milk or none, and stopped hens laying.",
+   "on": [
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p2/s2"
+   ],
+   "why": "a belief of people, not a fact about the bird; the lead says in plain words that people put up with it"
+  },
+  {
+   "say": "By tradition a sailor had a swallow tattooed after 5,000 nautical miles at sea, and a second one after 10,000.",
+   "on": [
+    "wp:In_culture/p1/s2",
+    "wp:In_culture/p1/s3"
+   ],
+   "why": "about sailors more than about the bird; the three fun facts are things that happen to the bird"
+  },
+  {
+   "say": "In heraldry it stands as the martlet, drawn without feet.",
+   "on": [
+    "wp:In_culture/p3/s1",
+    "wp:In_culture/p3/s2"
+   ],
+   "why": "about people, and heraldry would need explaining"
+  },
+  {
+   "say": "An old saying, found as early as Aristotle, has it that a single swallow makes no spring.",
+   "on": [
+    "wp:In_literature/p1/s2"
+   ],
+   "why": "a proverb, not a fact about the bird"
+  },
+  {
+   "say": "It drinks on the wing: it skims low over a lake or a river and scoops water up, mouth open. It bathes in much the same way.",
+   "on": [
+    "wp:Feeding/p5/s1",
+    "wp:Feeding/p5/s2"
+   ],
+   "why": "weighed as a fun fact; the tigerfish, the old nest and the ospreys were kept"
+  },
+  {
+   "say": "A pair needs around 2 weeks to make a nest, so an old nest is worth a great deal to it.",
+   "on": [
+    "wp:Habitat_and_range/p2/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It breeds from the level of the sea up to 2,700 m, and to 3,000 m in the Caucasus and in North America.",
+   "on": [
+    "wp:Habitat_and_range/p3/s1"
+   ],
+   "why": "the page ran long; a ruler of the two heights was weighed"
+  },
+  {
+   "say": "Its wings beat about 5 times a second, and at most 7–9 times.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A pair, once formed, breeds together for life.",
+   "on": [
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "the sentence goes on to what a page for a child of ten leaves out"
+  },
+  {
+   "say": "It mobs a cat or a hawk that comes too near its nest.",
+   "on": [
+    "wp:Breeding/p8/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Nine eggs in ten hatch; on average 70–80% of swallows die in their first year.",
+   "on": [
+    "wp:Breeding/p9/s1",
+    "wp:Breeding/p9/s2"
+   ],
+   "why": "weighed as a ruler of shares; the page ran long"
+  },
+  {
+   "say": "The oldest on record lived past 11 years; most live under four.",
+   "on": [
+    "wp:Breeding/p9/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In Denmark the average male’s tail grew 9% longer from 1984 to 2004.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the ruler of Spain and Finland is enough of the tail"
+  },
+  {
+   "say": "An 1899 book gives the male’s wing as 4·9 in. (12.4 cm).",
+   "on": [
+    "number2"
+   ],
+   "why": "by its size this is one wing, not the spread of both; the book does not say how it was measured, so it is not set beside Wikipedia’s wingspan"
+  },
+  {
+   "say": "An 1899 book describes the male in spring: crown, upper parts and breast band deep metallic blue, the long outside streamers often two inches longer than the next.",
+   "on": [
+    "size2"
+   ],
+   "why": "the look and the streamers are told from Wikipedia; the two inches are no metric figure of the proved data"
+  },
+  {
+   "say": "The female, in Europe, does nearly all the sitting on the eggs; the male, in North America, may take up to a quarter of it.",
+   "on": [
+    "wp:Breeding/p7/s5"
+   ],
+   "why": "the page ran long; the sentence is used for the map"
+  },
+  {
+   "say": "Out of the nest, the young stay with their parents, who feed them, for about a week.",
+   "on": [
+    "wp:Breeding/p7/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The first brood’s nest is used again for the second, and mended and used again in later years.",
+   "on": [
+    "wp:Breeding/p7/s1"
+   ],
+   "why": "the page ran long; the fun fact on old nests says how long a nest can last"
+  },
+  {
+   "say": "An 1899 book: before leaving for the south, large flocks gather in autumn on roofs, trees and telegraph-wires, above all near water.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1899 book on British birds: it has been known to arrive in the south of “our islands” in some numbers by 21 March; leaving usually begins early in September, and most have gone by the middle of October.",
+   "on": [
+    "range1",
+    "range2"
+   ],
+   "why": "dates for Britain alone; cut for length, though only the book has them"
+  },
+  {
+   "say": "The same book: of two swallows that stayed behind at Masham in Yorkshire, one lived through the unusually mild winter of 1895–1896.",
+   "on": [
+    "range2"
+   ],
+   "why": "one bird in one winter; cut for length"
+  },
+  {
+   "say": "An 1899 book: the nest is of mud mixed with short straws, lined with fine grasses and feathers, and generally shaped like half a saucer; the eggs are white, blotched and speckled with shades of grey and brown.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article’s lines on the nest and the eggs stand; the book’s clutch is shown under the figure"
+  },
+  {
+   "say": "An 1899 book: two broods in the season, and its writer had known even three hatched by one marked pair.",
+   "on": [
+    "nest4"
+   ],
+   "why": "agrees with the article’s two broods; cut for length"
+  },
+  {
+   "say": "It has gained greatly from people: cleared forest gave it open country, and buildings gave it safe places to nest.",
+   "on": [
+    "wp:Status/p2/s1"
+   ],
+   "why": "the lead says as much"
+  },
+  {
+   "say": "North America’s swallows grew in number in the 20th century, as nesting sites became more plentiful.",
+   "on": [
+    "wp:Status/p2/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "A roost in Nigeria was put at 1.5 million birds.",
+   "on": [
+    "wp:Habitat_and_range/p4/s5"
+   ],
+   "why": "the roost at Mount Moreland, with its airport, tells more"
+  },
+  {
+   "say": "A changing climate may affect it: drought makes it lose weight, and a wider Sahara will be harder to cross.",
+   "on": [
+    "wp:Status/p4/s1"
+   ],
+   "why": "a forecast; cut for length"
+  },
+  {
+   "say": "Where it winters, flying ants above all are an important food.",
+   "on": [
+    "wp:Feeding/p2/s5"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Austria and Estonia have it as national bird, Estonia since the 23rd of June 1960.",
+   "on": [
+    "wp:lead/p3/s5",
+    "wp:In_culture/p3/s3"
+   ],
+   "why": "cut for length; Its names keeps to the names"
+  },
+  {
+   "say": "Among its alarm calls, one is for hunters such as cats and another for a bird of prey such as the hobby.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "cut for length; the book’s alarm note stands"
+  },
+  {
+   "say": "Gilbert White, who studied it closely, could not say whether it migrated or slept the winter away.",
+   "on": [
+    "wp:In_culture/p1/s1"
+   ],
+   "why": "about a writer of 1789; cut for length"
+  },
+  {
+   "say": "For nesting it also needs open buildings such as culverts, stables or barns, and for perching bare branches, roof ridges or wires.",
+   "on": [
+    "wp:Habitat_and_range/p1/s3"
+   ],
+   "why": "the lead has the buildings; cut for length"
+  },
+  {
+   "say": "It keeps away from thick woods, steep ground and closely built-up places.",
+   "on": [
+    "wp:Habitat_and_range/p1/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "On Honshū in Japan it is more of a town bird, and the red-rumped swallow takes its place in the countryside; in Europe’s towns the house martin does.",
+   "on": [
+    "wp:Habitat_and_range/p3/s2",
+    "wp:Habitat_and_range/p3/s3"
+   ],
+   "why": "two other birds and one island; the line on towns was kept short"
+  },
+  {
+   "say": "The reed bed lies under the flight path of an airport that was being planned; people feared it would be cleared, and radar was to warn the planes of the birds instead.",
+   "on": [
+    "wp:Status/p3/s3",
+    "wp:Status/p3/s4"
+   ],
+   "why": "taken out in the second pass of 7 Dec 2026: the article speaks of the airport as planned, and the second reader knows it as open since 2010; the page keeps the roost and its size"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: nesting beside people is taken as what the bird is known for. The forked tail, which the figure shows, stands under Size and look, and the migration under Range.",
+  "The length: Wikipedia gives 17–19 cm for the adult male of the nominate subspecies; the 1899 book’s male is 7·5 in., which is 19.1 cm and lies just above that span. Wikipedia’s stands on the face, the book’s behind the “i”. The two rows first said “a grown male” alone; a reader doubted that, and they now name the subspecies (“subspecies rustica”).",
+  "The wingspan and the weight follow the length in the article and are read as the same male’s; their names on the page do not say whose they are. Wikidata’s wingspan of 0.32 m (its source is a paper on flight speeds) lies at the lower end of Wikipedia’s 32–34.5 cm and is not shown; the card prints 38 cm.",
+  "The clutch: Wikipedia has two to seven and typically four or five; the 1899 book usually 4–6; Wikidata’s “litter size” is 5. The typical figure stands on the face with the book’s under it, and the full span in the line on the eggs. Wikidata’s lies inside both and is not shown.",
+  "Days on the eggs: Wikipedia has normally 14–19. Wikidata’s 13.5 days lies below that, and its only reference is an import from the Russian Wikipedia with a day of retrieval: no source of its own. It is not shown, though the packet marks it as one that may be.",
+  "Egg colour: Wikipedia calls the eggs white with reddish spots, the 1899 book white, blotched and speckled with shades of grey and brown. Wikipedia’s stands; the book’s is among the candidates.",
+  "Broods: Wikipedia has normally two; the 1899 book two in the season, and its writer had known three. Wikipedia’s stands.",
+  "The speeds: the article gives them in metres a second with km/h in brackets (40 and 72); the page shows the km/h. They were built as a ruler and taken out for length; they stand among the candidates.",
+  "The tails: the article has the male’s streamers longer than the female’s by a mere 5% in Spain and by 20% in Finland. The rows are named in four words each so that they do not run along the sentence; the note under the ruler says what is measured.",
+  "The map, the book: “its breeding-range extends over Europe, Asia (…), and Northern Africa” fills Europe and the subregion Northern Africa whole as “Breeds”; “all over Africa” fills Africa as “Winters” (the legend’s word rests on “during winter it is found”). Asia was first drawn as “Breeds” too. A reader doubted that, since the book has the bird nesting north of the great mountain ranges and found in winter throughout “the Indian region” (no area of the set). Asia is now a fill of its own, as “Lives”, with both clauses of the book behind it. The far north and the deserts lie under the fills all the same.",
+  "The length of the page: the first build had some 1,300 words on the face. The ruler of speeds, the book’s dates for Britain, the gains from people, the flying ants, the book’s nest and the line on Honshū were taken out and stand among the candidates.",
+  "The map, the book’s other places: Scandinavia and Russia are named with limits and lie inside the filled Europe and Asia; “our islands” (the British Islands of the book’s title) is no name of a land; Masham in Yorkshire is one bird’s winter. None is drawn as a place of its own.",
+  "The map, North America: filled as “Breeds” for the sentence on who sits on the eggs there (clause “named”; the “may” beside it is said of the male’s share). The set’s North America holds Greenland and Bermuda, which the article names only for vagrants, and Central America and the Caribbean. A “not here” cannot take Greenland out, because no book fills it. The line under the map said at first that the two lie inside the fill; a reader could not see that from the line’s grounds, and it now names only the deserts and the far north.",
+  "The map, Argentina: filled as “Winters” by the clause “part”, for a sentence that names the centre of that land as one of the temperate parts of the winter range in which breeding has been recorded. It is the one land of South America drawn; it is not drawn as “Breeds”, since those breeders are cut off from the rest.",
+  "The map, not added: Venezuela and Trinidad and Tobago (named for sugarcane fields, in the paragraph on winter, with no word of the season in the sentence); Thailand, Japan, Spain, Finland, Denmark, Britain, South Africa, Nigeria and Israel (inside the book’s fills); Alberta, Texas and the US (inside the filled North America); the lands of the vagrants.",
+  "The status: Wikidata’s least concern is of the Red List’s edition 2021.3. The article names the Red List of 2019 with the same status: an older year, shown beside Wikidata’s because the guide asks for it where a sentence states a year.",
+  "The numbers: the article puts the world’s birds at 190 million, and elsewhere calls the three million of one roost 1% of the world’s; the two do not agree. The page shows the 190 million and the three million, and not the share.",
+  "Two figures of the article have a garbled unit and are not used: the extent of the range, written as a length in km, and a pair’s territory in a colony, written in metres with square feet beside it.",
+  "The reed bed: the article says radar “will be” put in and calls the airport “proposed”; the page keeps that tense (“planned”, “is to”), since its sources do not say what happened after.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Food pictures: “flies” under the fly and “beetles” under the scarab (a stand-in, named under the pictures) are pairs a reader has held before. The article’s words are “large flies” and a list with beetles in it. Flying ants, an important food in winter, have no picture and no line (cut for length).",
+  "The picture: the book’s figure on p. 163. No lettering was read on the cut, so the hero has no caption."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Panurus biarmicus",
+ "files": {
+  "sections/wikipedia/Bearded_reedling.html": {
+   "url": "https://en.wikipedia.org/wiki/Bearded_reedling",
+   "fetched": "2026-12-06T15:12:38Z",
+   "bytes": 444113,
+   "sha256": "e074b3ab90005cd6f8076e21323b0a4c79ad7aecc63411991abf010fe4e40cbe",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q192817.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q192817.json",
+   "fetched": "2026-12-06T15:12:58Z",
+   "bytes": 178317,
+   "sha256": "849ba5de6367ce6313c771d7638e4080ecb131a83ddeaef688ceb5e0a2b94fbd",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q192817.html": {
+   "url": "https://www.wikidata.org/wiki/Q192817",
+   "fetched": "2026-12-06T15:12:48Z",
+   "bytes": 629213,
+   "sha256": "c93f1521b865885402aca45b3ebd4a208649be4dd207faf81909127cc6c66540",
+   "licence": "CC0 1.0"
+  }
+ }
+}

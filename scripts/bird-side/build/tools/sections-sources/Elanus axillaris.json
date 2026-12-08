@@ -1,0 +1,26 @@
+{
+ "bird": "Elanus axillaris",
+ "files": {
+  "sections/wikipedia/Black-shouldered_kite.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-shouldered_kite",
+   "fetched": "2026-12-06T15:17:55Z",
+   "bytes": 302089,
+   "sha256": "1858b9c8a381041cce6e733c47184902ff6c45af9c378d3cede1608d01001c5d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q594328.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q594328.json",
+   "fetched": "2026-12-05T03:00:44Z",
+   "bytes": 133276,
+   "sha256": "bf5cb17a60173bc78dd712ff1a4df00260f31ba2e30fa55ddaa6104e279fb0d0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q594328.html": {
+   "url": "https://www.wikidata.org/wiki/Q594328",
+   "fetched": "2026-12-06T15:18:05Z",
+   "bytes": 483165,
+   "sha256": "cb1114129e05cb20dcf3b858f989d2f3775cc8d5d4f88f30b6f06e4c0ed3de21",
+   "licence": "CC0 1.0"
+  }
+ }
+}

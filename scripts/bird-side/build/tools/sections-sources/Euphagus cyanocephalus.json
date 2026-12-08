@@ -1,0 +1,26 @@
+{
+ "bird": "Euphagus cyanocephalus",
+ "files": {
+  "sections/wikipedia/Brewer%27s_blackbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Brewer%27s_blackbird",
+   "fetched": "2026-12-06T17:08:25Z",
+   "bytes": 183968,
+   "sha256": "02f927d8c166824239974e8914fbf2d8301660fd2d274b0e900c911ee5751224",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q339139.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q339139.json",
+   "fetched": "2026-12-05T02:38:22Z",
+   "bytes": 125848,
+   "sha256": "55c3c418e3e1bd1904dbd822008605d839118d288dbc12c7a6b4d60ae4d4aaa7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q339139.html": {
+   "url": "https://www.wikidata.org/wiki/Q339139",
+   "fetched": "2026-12-06T17:08:36Z",
+   "bytes": 467862,
+   "sha256": "dca0bcaeb22ee5462d8758c989b8b1b21294b924833c2ba91829bda30b72510b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

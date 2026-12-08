@@ -1,0 +1,932 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Accipiter nisus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small bird of prey is a specialist at catching woodland birds, and surprise is its way of hunting.",
+   "key_sha256": "d735ffd8e77c22ecafe8eba86222611a6836742a526d7fa927496230f0e58f45",
+   "note": "Grounds: 'a small bird […]', and 'It hunts by […]'. The line adds nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Diet_and_predation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It waits out of sight until birds come close, then bursts from cover, flying fast and low.",
+   "key_sha256": "c6bbbae7a66bf58aa4e611f22e695b3afc5f4d9016bc49b9ca9c0704c2fc19a2",
+   "note": "This paraphrases 'It waits, hidden […]' with nothing added.",
+   "rests_on": [
+    "wp:Diet_and_predation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the chase that may follow, it may even flip upside-down to seize the bird from underneath, or go after it on foot.",
+   "key_sha256": "268dfaf04a89dcea73badb4a243ba532c9d8816291e3fafba4b91ba0b60b5c75",
+   "note": "Grounds: 'A chase may […]'. The hedge 'may' is kept, and leaving out 'through vegetation' is only an omission.",
+   "rests_on": [
+    "wp:Diet_and_predation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult male weighs: 110–196 g",
+   "key_sha256": "641d4ee7b33bffa808f6c056f6715055ab5ce5f943360f2105eb17dd5fed8ccf",
+   "note": "Grounds: 'The adult male ... a mass of […]'. The number, unit and subject all match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "prey-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds he regularly kills: up to 40 g",
+   "key_sha256": "68dc1248043c2be0e239296a66f83b624970fcd1bc1db0d7d6945301c36169f5",
+   "note": "Grounds: 'Male Eurasian sparrowhawks […]'. The words 'regularly' and 'up to' are both kept.",
+   "rests_on": [
+    "wp:Diet_and_predation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female weighs: 185–342 g",
+   "key_sha256": "b04e410d5a31c0ca63c716c5d3cc06d2091c987f13c7450b33fed289ec277ecb",
+   "note": "Grounds: 'The female ... a mass of […]'. The figure and subject match.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "prey-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Prey she can tackle, or more: up to 500 g",
+   "key_sha256": "0c9b7474c20a99d0cb0d150053ce3f8cdb4b344c3033c717dec5b104729b510d",
+   "note": "Grounds: 'females can tackle […]'. Both 'up to' and 'or more' are kept, though the label reads awkwardly.",
+   "rests_on": [
+    "wp:Diet_and_predation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "lead-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says it is known everywhere for swiftness and courage, and glides among trees and bushes with marvellous ease.",
+   "key_sha256": "dc14879201c889a192e5f1eb7d320ccc76267ec6083108de612dec8acedfa02b",
+   "note": "Grounds: Blanford, The Fauna of British India, 1895: 'everywhere known for its swiftness and courage ... glides amongst trees and bushes with marvellous ease'. It is a book of 1895, and the woodland clause is only omitted.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult male’s length: 29–34 cm",
+   "key_sha256": "f75c8ef08441dddff3aae9b066741e34c500a06c7a913b268311db5cc18fc19d",
+   "note": "Grounds: 'The adult male […]'. The figure matches.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length: 35–41 cm",
+   "key_sha256": "bf25dcd5e25b425470009c884478aff1d5c3b2b669c0e7e2e7b56b678e98fba4",
+   "note": "Grounds: 'The female is […]'. The figure matches.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "span-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "His wings, spread: 59–64 cm",
+   "key_sha256": "f5bbb92cc5f4b46c532ac243b9b2d3d8ad6a3cb0c3a8a2e1bda498e3f065442e",
+   "note": "The ground says 'The adult male … with a wingspan […]'. The number, unit and span match, and the figure is said of the male's wingspan.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "span-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her wings, spread: 67–80 cm",
+   "key_sha256": "d7801be59f39781ce36e16cde5e6810f1db7c30a5ab233cb9353c7d8d0ea7e37",
+   "note": "The ground says 'The female … with a wingspan […]'. The figure, unit and sex match.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "bigger",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female can be as much as a quarter bigger than a male, and up to twice as heavy. Among all bird species, that is one of the greatest gaps in size between the sexes.",
+   "key_sha256": "de729ce56c754dacdf6e78e2f6f6ffdb2c9df250a9016d0452af5cd8ec28e3c2",
+   "note": "The grounds say 'up to 25% larger' and 'weigh up […]'. The line keeps both hedges ('as much as', 'up to'), and 'one of the […]' is rendered faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "look",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is bluish grey above, with orange bars below. Females and young birds are brown above and barred brown below.",
+   "key_sha256": "47f32a44f1c8638a91401df9361be623e64ececf1aec7a85d923268c7cea8621",
+   "note": "The ground says adult males have 'bluish grey […]' and 'females and juveniles […]'. The line restates this plainly.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common in most kinds of woodland where it lives, and in opener country with scattered trees.",
+   "key_sha256": "f5298a4b692f968c9c83055b65d7ce540ef8c9ded2f5fbb0468ebd6299626f0a",
+   "note": "The ground says 'prevalent in most […]'. 'Common' is a fair plainer word for 'prevalent', and 'most' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlike the Eurasian goshawk, a bigger relative, it also shows up in gardens and towns. It will even nest in a city park where tall trees stand densely enough.",
+   "key_sha256": "b017922c5e78d39988efddd5d09aa37afdae2267355828e86f3a4fbb03b04013",
+   "note": "The ground says 'Unlike its larger […]'. The line's 'shows up', 'towns' and 'densely enough' stay within this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "hab-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book found it in the Indian Peninsula in jungly, well wooded hilly tracts: not in dense forest, not in very open country.",
+   "key_sha256": "9282c02c7e3deef0a57408d5f4c2d6f721ce696bcb537203dd67e6ebb58f2333",
+   "note": "Blanford's Fauna of British India, 1895, says 'It is found in the Indian Peninsula in jungly and well wooded hilly tracts, not in dense forest nor in very open country'. The kind of source and the year match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "eat1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males tend to go for the smaller birds, such as sparrows, tits and finches; females mostly catch starlings and thrushes.",
+   "key_sha256": "3fadde8f0471c291851a9c00b9a3428d1c9bc6f4c123ff528516a968ee735434",
+   "note": "The ground says 'Males tend to […]'. The hedges 'tend to' and 'primarily' are kept as 'tend to' and 'mostly'.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "eat1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book: it feeds chiefly on birds, and catches them up to the size of a pigeon.",
+   "key_sha256": "59353f77586c2d1e04ab6cacfb961dd044bee78fe7860c99087434afd02dd560",
+   "note": "Blanford, 1895, says 'It feeds chiefly on birds and captures them up to the size of a pigeon'. The line keeps 'chiefly' and 'up to', and the year is right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "hit",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of its hunting attacks, only this many succeed: 10%",
+   "key_sha256": "e44dbf49b48dd626ef7bf0f34ad8ee375592ea4a989c1e81f2bfe45f6b9c0038",
+   "note": "The ground says 'only 10% of […]'. The number, the 'only' and what the figure measures all match.",
+   "rests_on": [
+    "wp:Diet_and_predation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "eat2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it also catches small mammals, such as voles, mice and young rabbits. It eats insects only very rarely.",
+   "key_sha256": "e629d95dc6b122da198a65522e025384520dee8d0cf06e537c50fc95a9ae6693",
+   "note": "The grounds say 'Small mammals, including mice, … voles, … and young rabbits […]'. The hedges 'sometimes' and 'only very rarely' are kept, and leaving out bats, squirrels and shrews is no fault.",
+   "rests_on": [
+    "wp:Diet_and_predation/p5/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "5422d02fe686380f766e0863fda268e7c776a2f60be17e9df2e2e2fee1683471",
+   "note": "The grounds say 'Usually a clutch […]'. The line keeps 'usually' and the 4–5 span.",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 33 days",
+   "key_sha256": "186bb2d351d513d206fdab30131c647f07e2395d75b21bb495f7264a4e5a834e",
+   "note": "The grounds say 'chicks hatch after […]'. 'Days the eggs are sat on' is a plain name for incubation, and the figure matches.",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "nest-new",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each year a new nest of loose twigs is made in a tree, generally near last year’s. Most of the building is the male’s.",
+   "key_sha256": "377df4a0e50af44b35e67acbca3fb8ae1ebf5887a0047e62cd2e78c5ba2c48cc",
+   "note": "The grounds say 'A new nest […]', 'made of loose twigs' and 'built using twigs […]'. The line keeps 'generally' and adds nothing.",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p4/s4",
+    "wp:Reproduction_and_breeding/p4/s5",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "nest-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Himalayas, an 1895 book says, it builds a rough nest of sticks on a tree or takes over a deserted crow’s nest.",
+   "key_sha256": "b9e1516c174eddb73ed770cc83df7db3805d29d2a4fd6f3491823667b2afeb95",
+   "note": "The ground is Blanford, The Fauna of British India, 1895, so 'an 1895 book' is right. It says 'breeds in the Himalayas …, builds a rough nest of sticks on a tree, or takes possession of a deserted crow's nest', which the line follows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are spotted with brown on pale blue.",
+   "key_sha256": "870708924174ac53fa8a614b4d54922cc22320814a79aa9c56e0df90ee3c7b78",
+   "note": "The grounds say 'The eggs are […]'. The line says the same in other words.",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the age of 24–28 days the chicks perch near the nest and make a first flight. Their parents feed them for 28–30 days more.",
+   "key_sha256": "c5c1920c4791164a5367442ac015b2c2ebf674908eaab48e3bace671df2a0744",
+   "note": "The grounds say 'By 24–28 […]' and 'fed by their […]'. Both figures and their spans match.",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p3/s1",
+    "wp:Reproduction_and_breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight has a typical rhythm: flap, flap, glide.",
+   "key_sha256": "1106b58c747f319017816db2f73f77a5d7926798b10fa2bed4d209c16186a066",
+   "note": "The grounds say 'The flight is […]'. 'Typical rhythm' is a plain rewording of 'characteristic'.",
+   "rests_on": [
+    "wp:Description/p6/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "wings1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A long tail and wings that are broad but short fit it for weaving between trees.",
+   "key_sha256": "b4a3204686c1ba90c8ab9104075aca1b9ff67fca7bdb72f72eb72198c106f06f",
+   "note": "The grounds say 'short, broad wings […]'. 'Fit it for weaving between trees' says no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "kill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small bird dies from the blow itself, or when the hawk’s foot squeezes it, above all the two long claws.",
+   "key_sha256": "30d09185edcc3e944298406866b3e0763df5d11e767d2e69f41723d475206ee1",
+   "note": "The grounds say 'Small birds are […]'. 'Above all' keeps the sense of 'especially'.",
+   "rests_on": [
+    "wp:Diet_and_predation/p6/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is filled whole, though the book names its Peninsula. Northern Asia, Ceylon and the Himalayas, which it names too, get no fill of their own.",
+   "key_sha256": "6eb2227a0982682f8d303da8c2db54f1045633b2fee9b2535a16491e10b2bc6b",
+   "note": "The book's \"winter visitant to the Peninsula of India\" fills India, and under the rule a part of the area is no fault. The map lists \"Northern Asia; resident and breeds on the Himalayas; has not been hitherto obtained in Ceylon\" as named in the book but not drawn.",
+   "rests_on": [
+    "range1",
+    "habitat1",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is widespread in the Old World, in all its temperate and subtropical parts.",
+   "key_sha256": "170b89bcc988ef5f5ef15d51adff63646e2fb3c9f3ad9d3c7d3d37e60b49796e",
+   "note": "The grounds say \"widespread species throughout […]\"; \"all its\" is a fair rendering of \"throughout\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hawks of the colder north of Europe and Asia fly south for winter. Some reach north Africa or India; some go on to east Africa at the equator. Southern hawks stay, or spread out.",
+   "key_sha256": "c62069c3be66043708e17357eba0dbfbd7bef45543b98cfccad7a08b78de82b1",
+   "note": "The grounds say \"from colder regions […]\". The line keeps the \"some\" hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers crashed in the years following the Second World War. Insect poisons, put on seed before it was sown, built up in birds.",
+   "key_sha256": "974fdf9d3a0a1422895aa6f01e4e49b2444d43e841d8997a977e42c9e49d247d",
+   "note": "The grounds say \"population crashed after […]\" and \"Organochlorine insecticides used […]\".",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Enough gathered in sparrowhawks to kill some of them outright. Affected birds laid eggs whose fragile shells broke while being sat on.",
+   "key_sha256": "2c0519feaca7db83721e05552b97de4c7be1e001ee5dba46a360e9774d7acf45",
+   "note": "The grounds say \"concentrations in Eurasian […]\".",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "nests-then",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "West Germany, pre-1950s: nests with young: about 80%",
+   "key_sha256": "d6055adf8ad400164a3256407d38297b99ea607c12fd892fd670346081eaf669",
+   "note": "The grounds say \"In west Germany […]\"; the figure, the hedge and the period match.",
+   "rests_on": [
+    "wp:Pollutants/p1/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "nests-later",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "West Germany, 1960s–’70s: nests with young: 54%",
+   "key_sha256": "0f08723c4e7f7182a1e78cc88328c0a9204fe432283db3b0151e15f43a485b82",
+   "note": "The grounds say \"only 54% were […]\". In contrast with \"produced young\", \"successful\" means nests with young.",
+   "rests_on": [
+    "wp:Pollutants/p1/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the chemicals were banned, its numbers recovered. Today it ranks among Europe’s commonest birds of prey.",
+   "key_sha256": "036b48e324773794f988e2ba3bb31fbfaf2f44f24f45feab29f40bfe16a10ea0",
+   "note": "The grounds say \"its population recovered […]\".",
+   "rests_on": [
+    "wp:lead/p3/s5",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What could one pair take in a year? 110 wood pigeons, or 600 common blackbirds, or 2,200 house sparrows.",
+   "key_sha256": "d22d9a83284313920ada096338c1cda5253290f7be7cf6427790bab7a8b6f58e",
+   "note": "The grounds say \"During one year […]\"; the figures and the \"could\" are kept.",
+   "rests_on": [
+    "wp:Diet_and_predation/p4/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Great tits give a high-pitched alarm call when they see a sparrowhawk flying far off. Only the tit can hear that call well.",
+   "key_sha256": "b698991c420533ef67b640b875619019675fef3a44b7b787b3b3626b441cc2f0",
+   "note": "The grounds say \"the high-pitched […]'\".",
+   "rests_on": [
+    "wp:Diet_and_predation/p8/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once believed in some parts of England: in winter the cuckoo became a sparrowhawk.",
+   "key_sha256": "36b86cf903e483c2ad91e0688628178bd6318bbc2a4e896e6c1e203fadd57fc9",
+   "note": "The grounds say that \"In some areas […].\" The line keeps the hedge \"some parts\".",
+   "rests_on": [
+    "wp:In_culture/p1/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cuckoo’s underparts are barred like the hawk’s, and a study with stuffed models found small birds less likely to come near cuckoos.",
+   "key_sha256": "2f0f4391a91d3ee71c5d2909402a41413dd6160a8d09acee1707cae443f06cb3",
+   "note": "The grounds say that \"small birds […]\" in a study \"using […]\", and that cuckoos \"have barred underparts […]\".",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name is from Old English. There the bird was spearhafoc: a hawk that hunts sparrows.",
+   "key_sha256": "aba95b86984eae53cf53766d202fe5486b2b003bb6b93f5d642e1172b12ce590",
+   "note": "The grounds give \"Old English spearhafoc […]\". Leaving out the Middle English sperhauk is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Falconers call a male a “musket”. The musket, a sort of crossbow bolt at first and a small cannon later, was named after him for its size.",
+   "key_sha256": "e9e86d9a8ef83ebeae63042febfb80f34edd1c28c5b99d4592a69734fe26f58b",
+   "note": "The grounds give \"The falconer's name […] … is a 'musket'\" and say the musket was \"originally a kind […] … because of its size\".",
+   "rests_on": [
+    "wp:Falconry/p2/s2",
+    "wp:In_culture/p4/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Falconers have used it at least since the 1500s. It is reputed hard to train; an 1895 book calls it easily trained.",
+   "key_sha256": "ecbe3d40ffc354df3123a3e486dcfb5ffe1ca62b8b2afba08f429a5fc1b67244",
+   "note": "The grounds give \"since at least […]\" (the 1500s) and \"a reputation for […]\". Blanford's 1895 volume says \"It is easily trained\".",
+   "rests_on": [
+    "wp:lead/p4/s4",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book heads its account “The Sparrow-Hawk”, and gives “The European Sparrow-Hawk” as Jerdon’s name for it.",
+   "key_sha256": "0fb24f725e5a9b41a0bff4fa868cbdfbc4c78fba4c686c493ce9b7dee696564d",
+   "note": "Blanford 1895, p. 402, heads the account \"1247. Accipiter nisus. The Sparrow-Hawk.\" It also gives \"The European Sparrow-Hawk, Jerdon\".",
+   "rests_on": [
+    "H:s",
+    "names"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Northern Asia”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "21d4c84c049204ed4574385b0e52da46b83a9022ed822baf96ae24933cc27c0f",
+   "note": "In \"Throughout Europe and Northern Asia\", \"Northern Asia\" is a directional part of a continent, so the map rightly leaves it undrawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “resident and breeds on the Himalayas”, and the map does not draw it: a range of mountains; no area of the map’s set has that name.",
+   "key_sha256": "227fbccca6261929522c538163675bc3936eec4d6b714754a3de2a857cfd9284",
+   "note": "In \"It is resident and breeds on the Himalayas\", the Himalayas are a mountain range, so the map rightly leaves them undrawn.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has not been hitherto obtained in Ceylon”, and the map does not draw it: the book says the bird had not been found there.",
+   "key_sha256": "a00decc53530e269585fb2e89391df4d36a7f919eb25d8969489b1c6b2f2be95",
+   "note": "The book says the bird \"has not been hitherto obtained in Ceylon\", which means it had not been found there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1895; a sentence of Wikipedia’s adds Madeira and the Canary Islands. Northern Asia and east Africa, named in the second line below, are not drawn.",
+   "key_sha256": "022ddf24c0f1da3f781f1a49196952a80f36921814effa27bc4b48958b4d8528",
+   "note": "Madeira and the Canary Islands do come from the Wikipedia sentence (\"100 pairs resident […]\"). But it is unclear which line is \"the second line below\": east Africa stands in the line \"Hawks of the colder north … some go on to east Africa\", while \"Northern Asia\" by that name stands only in the book's line \"Throughout Europe and Northern Asia\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Throughout Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e03dfe6153836ac316c25774d42c8d35a73b0102ff44a53f98cdc1ed742c3470",
+   "note": "The book says \"Throughout Europe\", which names the area Europe and says the bird is found there, so \"Lives\" fits.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “a winter visitant to the Peninsula of India, China, and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a9754e9f8ad08c654bcafeebc1c23bc5aa3784d4446b3069509034a3672ee7bf",
+   "note": "\"a winter visitant to the Peninsula of India\" names India and says the bird spends the winter there. The book means only the Peninsula, a part of India, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “a winter visitant to the Peninsula of India, China, and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d44f0b344979f359e9bcae1452de19c52cbea21f6a2088f4bfffcf16e28429f1",
+   "note": "\"a winter visitant to ... China\" names China and says the bird winters there, so \"Winters\" fits.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Winters”, for these words of the book: “a winter visitant to the Peninsula of India, China, and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "824fee61858831f5e9085b4f34b17c1ef606233825da5bc9db7609f3638ab316",
+   "note": "\"a winter visitant to ... Northern Africa\" names the same area by its own name and says the bird winters there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is rare in Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e8d82a92464e419817aa22b8850760ad955fea0a0044f31c7be6451b0123abe8",
+   "note": "\"it is rare in Burma\" says the bird is found in Burma, the older name of Myanmar. \"Rare\" is not \"only a straggler\", so \"Lives\" fits.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” is filled and listed under “All year”, for these words of Wikipedia’s: “Madeira”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f2b7774e2af20834ae1e7f17f7aa904bd348ba70edf5623c26ead3ae8e011763",
+   "note": "\"100 pairs resident […]\" names Madeira as a place where the bird stays the whole year, without a hedge. The race granti is the bird's own population there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” is filled and listed under “All year”, for these words of Wikipedia’s: “Canary Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ba1af10f73e29709abd2100c91715a3f6428ee70751b18e0b2e54172fcb52ebb",
+   "note": "\"100 pairs resident […]\": \"resident\" applies to both places, so the bird is resident on the Canary Islands all year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c7a02c929f9202581430bf61c1ef270d5e7a835ccf03a101edef38dc31cc74b4",
+   "note": "\"classified as being […]\" is the same status as Wikidata's, and the sentence gives no year.",
+   "rests_on": [
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d5e21ae77fdfdc8e21fb5f01c58f41937f54f023bc9c1b21bcc7fe7a317ce7b3",
+   "note": "\"classified as being […]\" is the same status, and the sentence gives no newer year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8bf8ee1a6f933cb7e4e0297c38d045e12ca5f3ebbbb830aac4cac46bcde61fbf",
+   "note": "\"listed on Annex […]\" is a listing under EU law, not a Red List status, and it concerns only the race granti.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c7099e9d4ea4b2a67e56c0f04e5ec3e1377a67784b3196b8c8e10f8744e646ff",
+   "note": "The sentence says only that the birds are \"non-threatened\" as urban adapters \"in the UK\". That is no Red List status and gives no year, so it states no other Red List status and no newer one.",
+   "rests_on": [
+    "wp:Conflict_with_humans/p11/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The surprise attack",
+   "key_sha256": "76d3d4bb317156a28c6753addc9618b1f0397269ae0e1b46621f2528f2888394",
+   "note": "\"It hunts by […]\" and \"waits, hidden… then breaks cover\" carry the title. The figures and the book quote under it are of size, prey and swiftness, and the title claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Diet_and_predation/p1/s2",
+    "wp:Diet_and_predation/p2/s1",
+    "wp:Diet_and_predation/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Diet_and_predation/p4/s1",
+    "wp:Description/p2/s3",
+    "wp:Diet_and_predation/p4/s1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4bc8e8bdfd708293630de304aff25bd0499c36905835774d590356374e3f9997",
+   "note": "What stands under the title is lengths, wingspans, the size gap between the sexes and plumage (\"bluish grey upperparts… brown above\"). That is size and look, and the title claims no more.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says:",
+   "key_sha256": "dad6a5c787757643782345326add08a78b5f4081f35400d0433323d422f08f54",
+   "note": "The quoted words are from W. T. Blanford, The Fauna of British India: Birds, vol. III, 1895, p. 403. That is a book of 1895, as the label says.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which is what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1895; a sentence of Wikipedia’s adds Madeira and the Canary Islands. Northern Asia, which the book names, is not drawn. Nor is east Africa, which the last line below names.",
+   "key_sha256": "461c65d1b13fd811d46dc6836cc3cbf8a095a171497d245bf5c89499514f186d",
+   "note": "The map's fills (Europe, Myanmar, India, China, Northern Africa) come from Blanford's 1895 book. Madeira and the Canary Islands come from the Wikipedia sentence on race granti. Northern Asia is listed as 'named in the book, not drawn', and east Africa, named in the last line ('some go on to east Africa'), has no fill on the map.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "It is common in most kinds of woodland where it lives, and where the land is more open and dotted with trees.",
+   "key_sha256": "2fe404a378e5a199e2796e4a216ca27df630bbc2acfbab8b45165013147335d0",
+   "note": "The source says \"prevalent in most […]\". The line keeps \"most\" and the range limit, and \"prevalent\" covers both kinds of country.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter nisus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1895 book, of nests in the Himalayas:",
+   "key_sha256": "eeed83161db1abe9437e71831643cbf83b1487099c6033277dfb4729e8a91d2f",
+   "note": "The ground is Blanford, The Fauna of British India: Birds, vol. III, 1895, a book of that year. The passage speaks of breeding \"in the Himalayas\": its nest of sticks, or a deserted crow's nest, and its eggs.",
+   "rests_on": [
+    "nest1"
+   ]
+  }
+ ]
+}

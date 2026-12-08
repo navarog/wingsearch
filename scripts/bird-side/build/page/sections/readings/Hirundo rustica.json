@@ -1,0 +1,1010 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Hirundo rustica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other swallow in the world is so widespread. It normally nests in things people have built, and so it has spread as people did.",
+   "key_sha256": "4aa0de35ea20ae7ee25f1938a34c6d49902f19001c4b2cd8066e8d85a41967b5",
+   "note": "\"the most widespread […]\" and \"normally nests in […]\" carry the line, and the hedge \"normally\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a cup of mud pellets, built in a barn or a building like one.",
+   "key_sha256": "128409ef686485792932ba24767f56c37be2a5e72aa006ffa2397c4a75f2d242",
+   "note": "\"builds a cup […]\" is said plainly in the line.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the nest was no doubt first built in caves, but by then usually about buildings.",
+   "key_sha256": "cf0321da75523581bcf1b05af6d6feff2a2f01e852e6dd47136f199f8a71806c",
+   "note": "The 1899 book is named rightly. \"no doubt, originally built in caves\" and \"at the present day it is usually placed about human habitations or buildings\" carry the line, with \"usually\" kept.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have put up with it in their buildings, because it eats flying insects.",
+   "key_sha256": "3778921da2a936834f7499c6852a1eeb81673b70ff1dbcf5c3ca2e7fbfad27d7",
+   "note": "\"feeds on flying […]\" carries the line. Leaving out \"attractive\" is an omission and adds nothing.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A grown male’s length: 17–19 cm",
+   "key_sha256": "2ed4bfcd7b2445b3f8d920120c09c591b6bcf64f4e4e9a0d07cbb12dc517ecfe",
+   "note": "The ground gives 17–19 cm for \"The adult male […]\". The line drops the subspecies and can be read as true of every grown male.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Of that, the long tail feathers: 2–7 cm",
+   "key_sha256": "67e58c54e663c5f092f3fa16e731a30511a0c4fb10c6c5805265332e6ea17561",
+   "note": "\"including 2–7 cm ... of elongated outer […]\" is said of the adult male of the nominate subspecies only. The line, tied to the line above it, loses that limit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 32–34.5 cm",
+   "key_sha256": "566df3a66308a183f8d8b29362a7cb773e60c6f063a53090ba4fbf85b4863130",
+   "note": "\"It has a […]\" matches the line in number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 16–22 g",
+   "key_sha256": "13b14fe7c51521b529b9998e001d991ba450ef2c5c00208ef90d40cd04530cf1",
+   "note": "\"weighs 16–22 g\" matches the line in number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is steel blue. Forehead, chin and throat are reddish brown, and a broad dark blue band across the breast parts them from the off-white underside.",
+   "key_sha256": "aeed65805d6a00e1d9828e2c109358f3797f96e286476acbd460eaface81b7ea",
+   "note": "\"steel blue upperparts […]\" is said again in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its outer tail feathers are drawn out long and make the deep fork known as a “swallow tail”.",
+   "key_sha256": "fd14d9558516c514afaf28df63bba9e984fbbe57ad4e83ae5f61657b3cd9b495",
+   "note": "\"The outer tail […]'\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes open country with low plants best, such as farmland, meadows and pasture, and likes water close by.",
+   "key_sha256": "e970a16efc63593419caf71070424aa4219aa1f651cf8db73f74c6110f0a9572",
+   "note": "'The preferred habitat ... is open country […]' carries 'likes best' and 'likes water close by'.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays out of towns across much of its range. On Honshū in Japan it is more of a town bird.",
+   "key_sha256": "6c4590a3d30323ade0643c499772a1bb5876b2733b0a1a45d10ec0c650d59f4e",
+   "note": "'Over much of […]' match the line, hedges kept.",
+   "rests_on": [
+    "wp:Habitat_and_range/p3/s2",
+    "wp:Habitat_and_range/p3/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "flies",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Large flies, of its food where it breeds: about 70%",
+   "key_sha256": "6080fad2ee09d33865ccecdb42ad2e92d2e2f24db74bc2b95c66e0dc1ac351ab",
+   "note": "'In the breeding […]': the figure, the hedge ('about' for 'around') and the scope are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "feed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches insects on the wing, typically 7–8 m above the ground or shallow water, and often follows animals, people or farm machines for the insects they stir up.",
+   "key_sha256": "b688a144b941e3240991fefddd0b1ef2b733c409540bf40b0496ab93b943eebb",
+   "note": "'feeds on insects […]' and 'typically feeds ... 7–8 m above shallow water […]' carry the line, hedges kept.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "feed2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives its food as mainly gnats and crane-flies in spring, with small beetles in summer.",
+   "key_sha256": "daf3f52a16cff4fe2bca991d9f0b09db81326b71f64aa2f7b49e0a654f242e77",
+   "note": "The ground is Saunders, An Illustrated Manual of British Birds, 1899, so 'an 1899 book' is right; 'mainly gnats and crane-flies in spring, with small beetles in summer' matches.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "782a25dc9170e7c87a963b65d227d7db0279f59dd08ee0728d45c1fc0b9a7dd3",
+   "note": "'two to seven […]' carries 'usually 4–5 eggs'.",
+   "rests_on": [
+    "wp:Breeding/p7/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, normally: 14–19 days",
+   "key_sha256": "2a0132e901ea7b09b64201839322cc691ba4959792378ef3a1b17f9e18661e25",
+   "note": "'The incubation period […]': the figure and the hedge are kept.",
+   "rests_on": [
+    "wp:Breeding/p7/s6"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Days more before the chicks fledge: 18–23 days",
+   "key_sha256": "091cf7eb1dc8ea4977fb23ffb82c88e8a454b06ddd0d57dcf2a74fb92ae2cf67",
+   "note": "'with another 18 […]' gives the figure, but the sentence's 'normally' may cover this span too, and the line drops it.",
+   "rests_on": [
+    "wp:Breeding/p7/s6"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "nestl",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both sexes build the nest, the female more often, from mud pellets carried in the beak. It is lined with feathers, grasses, algae or other soft stuff.",
+   "key_sha256": "1f06dcf74ddfd89c7ecd74274b3d78d7db7baa587f8dc5c07ca9b4da2e4b99a2",
+   "note": "'constructed by both […]' matches.",
+   "rests_on": [
+    "wp:Breeding/p5/s3",
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "eggl",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white with reddish spots, two to seven in a clutch. Normally two broods are raised.",
+   "key_sha256": "7334a556b6db53427f020beda86edf83a0b4474543f7bdcc86f578af50bcb811",
+   "note": "'two to seven ... reddish-spotted white eggs' and 'will normally raise […]' carry the line.",
+   "rests_on": [
+    "wp:Breeding/p7/s2",
+    "wp:Breeding/p7/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "court",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are back at the breeding grounds ahead of the females. A male picks a nest site and shows it off to them with song and a circling flight.",
+   "key_sha256": "69b01f97ee8ca98beb8629f5c3d123be84bbb911e6c26d3219576f508f913119",
+   "note": "The line follows \"returns to the […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "court-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some populations a male’s breeding success goes with the length of his tail streamers: females find longer ones more attractive.",
+   "key_sha256": "3f9cee1bc18dbb903bdd92bf4936836712d3992908f16e45bf35bc732c0e7b14",
+   "note": "\"In other populations\" is fairly given as \"in some populations\". The rest matches \"breeding success… related to the […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "tail-es",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male’s streamers longer, Spain: 5%",
+   "key_sha256": "8b9d93feaa8c521bafafb90b73b56e56ad61b59c0fa76c0ecf385a9c4a6102e5",
+   "note": "The grounds say \"in Spain the […]\". The figure, unit and the thing measured all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "tail-fi",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male’s streamers longer, Finland: 20%",
+   "key_sha256": "844cc643aa8aaeacdc8c0f9f1afcd5b64609ddf0ddd1480408f8d2b90121faa2",
+   "note": "The grounds say \"in Finland, the […]%\", meaning the male's streamers are longer than the female's. That matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "voice-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes its alarm note as “feet-a-feet, feet-a-feetit”. Its soft, low twittering song, the book says, can hardly be described.",
+   "key_sha256": "2c6140d4f899cb791878d8219aac689ae5b55b7c870514809d1ef93db2136ca6",
+   "note": "The grounds give the book and year as Saunders, 1899. \"May be syllabled as feet-a-feet, feet-a-feetit\" is a way of writing the call, not a hedge on a fact, so \"writes its alarm note as\" keeps it. The phrase \"soft, low twittering song can hardly be described\" is matched.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe, Asia and Northern Africa are each filled whole as “Breeds”, though the book has the bird nesting in Asia north, as a rule, of the great mountain ranges; the rest of Africa is “Winters”. “About this map” lists what is not drawn.",
+   "key_sha256": "b6e0a3d8776b8ed11446bdcbd455ec80852bab8ae5727cbb915bc839345bfd56",
+   "note": "The legend gives Winters as \"on the map: Africa\" for the book's \"all over Africa\", not as Africa outside Northern Africa. So it is unclear whether \"the rest of Africa is 'Winters'\" describes the map rightly. The rest (Europe, Asia and Northern Africa as Breeds, the mountain-range proviso, and the \"Named in the book, not drawn\" list) is carried.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds right across the northern half of the world. It is missing only from deserts and from the cold far north of the continents.",
+   "key_sha256": "b20233ad83a0ba70da04b5d3465cb3d5ad85d557b5c1b4b08a195cd8c2821f37",
+   "note": "The grounds say \"breeds across the […].\" The line matches.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Habitat_and_range/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "vag",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Strays have turned up as far away as Greenland, Bermuda, Hawaii, the Falkland Islands, Tristan da Cunha and even Antarctica.",
+   "key_sha256": "8aff39186133950c1658f808914e531a5915b0a9cf68290c9f0cd02ee0daf4dc",
+   "note": "The grounds say \"occurred as a […].\" The places are the same.",
+   "rests_on": [
+    "wp:Habitat_and_range/p5/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The six more widespread of its eight forms (subspecies) have winter ranges that take in much of the southern half of the world.",
+   "key_sha256": "690649b50aab4d2d3d7ea92ff50c5dd671f5b57802e97d8c11d7664fe396b508",
+   "note": "The grounds say there are \"eight subspecies\" and \"The other six […].\"",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "ring",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A swallow ringed at a Staffordshire nest turned up in Natal on 23 December 1912. That first proved that swallows migrate between South Africa and Britain.",
+   "key_sha256": "9a6ff89d53e4ed5962e11b16f59e39d841205be87e9150d3d792574dc885277a",
+   "note": "The grounds say migration \"between Britain and […]… ringed… at a nest […].\"",
+   "rests_on": [
+    "wp:Habitat_and_range/p5/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Red List of 2019 it is rated least concern.",
+   "key_sha256": "2fb2352e067455260897dc960bb2ba40e3044fc07943672b551c9ba489abd868",
+   "note": "\"evaluated as least […]\" matches the line.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "pop",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is enormous, and its numbers are put at 190 million birds.",
+   "key_sha256": "fa8f09aa0966a31a92b19e9836f13379761ba6d4ef355d178f3115fa76c83062",
+   "note": "\"an enormous range\" and \"a population […]\" are carried, and \"put at\" keeps the sense of an estimate.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In parts of Asia and Europe its numbers are slowly going down, as more intensive farming leaves fewer insects to eat.",
+   "key_sha256": "2e8db158d84500c44ecd049c1c2fe032ffe7f7eb91e25781ac34e50209203783",
+   "note": "\"ongoing gradual decline […]\" carries the line.",
+   "rests_on": [
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over three million of these swallows roost at night in one reed bed, roughly 250 m square. A planned airport’s flight path crosses it; people feared it would be cleared, but radar is to warn the planes of the birds instead.",
+   "key_sha256": "4186e8a497bde4e153ee03a440a4a8f2ae79ebf7ba1f98a66028928abcaa85b4",
+   "note": "\"roughly 250 m … square\", \"night roost for […]\" and \"advanced radar technology […] … to be warned\" carry the line.",
+   "rests_on": [
+    "wp:Status/p3/s2",
+    "wp:Status/p3/s3",
+    "wp:Status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Africa, a fish called the tigerfish has been recorded routinely leaping from the water to catch swallows that fly low.",
+   "key_sha256": "d7c0583ea8ca053a5caf5afa1b0a32d12ee2c6b4182f87892ab35a73f9754680",
+   "note": "\"In Africa, tigerfish … have been recorded […]\" matches the line.",
+   "rests_on": [
+    "wp:Parasites_and_predators/p2/s4"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A swallows’ nest, done up each year, regularly lasts 10–15 years. One nest, it was reported, had been lived in for 48 years.",
+   "key_sha256": "8f6f2cf70726c525d5bd9309940060f15b1bfc35646eb80679942a80faeaf150",
+   "note": "\"Survival, with suitable […]\" match the line.",
+   "rests_on": [
+    "wp:In_culture/p2/s3",
+    "wp:In_culture/p2/s4"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At least in North America, barn swallows often build under an osprey’s nest. Ospreys eat only fish, and drive off other birds of prey.",
+   "key_sha256": "f7cd45ce080e5dda1db56c7ec38ead3f5c745ac4711991feedc5e22c29b007df",
+   "note": "\"In North America […]\" is that relationship. \"build their nest […]\" and \"other birds of […]\" carry the rest.",
+   "rests_on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758 and named it Hirundo rustica. In Latin, hirundo means “swallow” and rusticus “of the country”.",
+   "key_sha256": "71b8a792af891f0b85f111b41087c7bf1e7175596b1ed1584fc0e9948b0bbd95",
+   "note": "\"described by Carl […] … as Hirundo rustica\" and \"Hirundo is the […]'\" match the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the Oxford English Dictionary, “barn swallow” goes back to 1851. Gilbert White’s book of 1789 already had the Swedish name ladusvala, “the barn-swallow”; the English name may have been made after it.",
+   "key_sha256": "9a26f73cead316af6757f03da8d4b393d7bfe64bfa3ecb65cadf03703ff1e39b",
+   "note": "\"The Oxford English […] … to 1851\" and White's book \"originally published in 1789\" with \"called ladusvala, the […]\" carry the line. \"may be a […]\" keeps the hedge.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "c345f27b03621bad14966583714a20ec4aafef61f06a40050df20d660b74abda",
+   "note": "The words \"flies\" and \"beetles\" stand in the diet sentences. The beetle picture is judged \"stand-in\" and is described as like an Egyptian scarab.",
+   "rests_on": [
+    "wp:Feeding/p2/s3",
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "By how much a male’s streamers are longer than a female’s.",
+   "key_sha256": "ba62613fb6248ebcbb35f950ac6607b3bdafa794faa3b587bab33e8225d57092",
+   "note": "The source says \"in Spain the […]%\". That is how much longer the male's streamers are.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Scandinavia up to 70° N. lat., but not quite as far as the Arctic circle in Russia”, and the map does not draw it: two limits of how far north it nests (“up to”, “not quite as far as”); no area of the map’s set is called Scandinavia, and Russia gets no fill of its own.",
+   "key_sha256": "6ab47b35000a65c7bd54d67aa84a18919c4eb2a31967e723e01341b5de8fee54",
+   "note": "\"up to 70° N. lat.\" and \"not quite as far as the Arctic circle in Russia\" are northern limits. Scandinavia is not a map area, and Russia has no area of its own, only its European and Asian parts inside the continents.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout the Indian region as far east as Burma and the Malay peninsula”, and the map does not draw it: no area of the map’s set is called the Indian region; Burma and the Malay peninsula are named as its eastern limit (“as far east as”).",
+   "key_sha256": "91506e5b2cb4baa10320bc00308f27cbf7cafb84d37ce851b5e3e581af51d40f",
+   "note": "\"throughout the Indian region as far east as Burma and the Malay peninsula\": the Indian region is not a map area, and Burma and the Malay peninsula are given only as the eastern limit (\"as far east as\").",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the southern portions of our islands”, and the map does not draw it: “our islands” is no name of a land; no area of the map’s set has it.",
+   "key_sha256": "d36a3aa93e33aa1b8ccd736101e3cb265cc238e92b7e3976a9ebc7d3e7956e7d",
+   "note": "\"in the southern portions of our islands\" uses \"our islands\" rather than a name that matches any area of the set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at Masham, Yorkshire”, and the map does not draw it: a town and its county, named for one bird that lived through one winter; no area of the map’s set has either name.",
+   "key_sha256": "a549825b90111e7a3bd1cf14352658a23e1891d035823021a74fb8bbe48f8157",
+   "note": "\"one out of two laggard Swallows survived the exceptionally mild winter of 1895–1896, at Masham, Yorkshire\": a town and its county, named for one bird in one winter. Neither is a map area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1899, but for North America and Argentina (Wikipedia’s). Each land is filled whole, deserts and far north included, and Greenland and Bermuda, where the small line below has only strays. Winter is drawn only in Africa, south of Northern Africa, and in Argentina.",
+   "key_sha256": "3060379b4991b9f5348604c9af454b0b8900a12fd2d3da4f47b2d3bb98218100",
+   "note": "The map lists \"Winters: Africa\", and the book's \"all over Africa\" includes Northern Africa, which is also under \"Breeds\". The grounds do not show that winter is drawn only south of Northern Africa. Also, the only Wikipedia ground given for North America is the incubation sentence, which names the land only in passing.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:Breeding/p7/s5",
+    "wp:Habitat_and_range/p4/s7",
+    "wp:lead/p2/s1",
+    "wp:Habitat_and_range/p3/s1",
+    "wp:Habitat_and_range/p5/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “its breeding-range extends over Europe, Asia (north, as a rule, of the great mountain ranges), and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "54dd6d1b3bef596fbb59af6846e93823d16fb26d59340db676a68fcaaf6a6f24",
+   "note": "\"its breeding-range extends over Europe\": the book names Europe and says the bird nests there, which fits \"Breeds\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Breeds”, for these words of the book: “its breeding-range extends over Europe, Asia (north, as a rule, of the great mountain ranges), and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "da72b89974dba8c0e7deafbedf811ee8186acfba70c1b5d3381a16e70b725b95",
+   "note": "\"Asia (north, as a rule, of the great mountain ranges)\" names Asia as breeding range but sets southern Asia apart, where the book has the bird only in winter (\"throughout the Indian region\"). Filling the whole area, including India, Sri Lanka and Indonesia, under \"Breeds\" can be read to go against that qualifier.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Breeds”, for these words of the book: “its breeding-range extends over Europe, Asia (north, as a rule, of the great mountain ranges), and Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1b007af128b4e8b951652831bf959ab1663033838f845297724f37bfe2014b6d",
+   "note": "\"its breeding-range extends over ... Northern Africa\" names the area and says the bird breeds there.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Winters”, for these words of the book: “all over Africa”. The legend’s word rests on: “during winter it is found”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b0c29867d410549375b6c9f4cb790702beac2f9525fb1113cec1023ecf8a44c2",
+   "note": "\"during winter it is found ... all over Africa\" names Africa and says the bird is there in winter, which fits \"Winters\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” is filled and listed under “Breeds”, for these words of Wikipedia’s: “North America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "73cf61fd711b17550d731e95a3f8e90086b35d1d07cc94edd5abb74a7ba7457c",
+   "note": "The sentence says that \"in North America […]\". Incubation there means the bird nests in North America, which carries the \"Breeds\" fill. The hedge \"may\" applies only to the male's share of incubation, not to breeding there.",
+   "rests_on": [
+    "wp:Breeding/p7/s5"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Winters”, for these words of Wikipedia’s: “central Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4ec0277e3a0ad71a5799e9dc21e326b2ed7e3fc2b6e81d7ebfa43f0e95cf94ab",
+   "note": "\"the more temperate […] ... central Argentina\" places central Argentina in the winter range, so \"Winters\" holds. The sentence names only the central part, which under the rule fills the whole land.",
+   "rests_on": [
+    "wp:Habitat_and_range/p4/s7"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At home in barns",
+   "key_sha256": "c6b38f89c9973d627b0c40ac62aa77d0aae596920dc11f8b19e0e1c32eeeee63",
+   "note": "The grounds say it \"normally nests in […] builds its nest \"in barns or […] the 1899 book has it \"usually placed about human habitations or buildings\". The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2",
+    "nest2",
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "17f5f248c52237bd7ba0c9752f95febf637c284f0e50b61b1146ef4dfba02ac6",
+   "note": "Below the title stand the length, tail streamers, wingspan, weight, colours and forked tail. That is size and look, and the title claims nothing beyond it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "48ae8927d0a5b81dc818a1d54912df936611cc33fa75a45d0243596f9aebf637",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, so \"An 1899 book\" names the right kind of source and year. The words shown, \"usually 4–6 in number\", are the book's.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the page shows \"wild\" under this label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "7b7cd14b81646725b7fbd87dde4c4d610aa83e775299be2f57e9f29310fdf48d",
+   "note": "Below the title stand the male's return and nest-site display, the link between tail streamers and breeding success, and the 1899 book's alarm note and song. That is behaviour and voice.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s5",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "len",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Length of a grown male (subspecies rustica): 17–19 cm",
+   "key_sha256": "fe5c062de5776abff4fd75b0000e819fe9e0e1f12573a9370b2df7cac6e7806f",
+   "note": "\"The adult male … of the nominate […] … long\": the figure, its unit, the sex and the subspecies all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Of that, his long tail feathers (subspecies rustica): 2–7 cm",
+   "key_sha256": "4211337a22e3499e41a7946d56fa120d2eb64738287e3508146162e729fc22fc",
+   "note": "\"including 2–7 cm … of elongated outer […]\" of the adult male rustica; \"of that\" rightly makes it part of the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It stays out of towns across much of its range.",
+   "key_sha256": "86914dcef121026dc4c690189566811d8d27aa6bfd9c7062a65826932bf67b44",
+   "note": "\"Over much of […]\": the hedge \"much of\" is kept.",
+   "rests_on": [
+    "wp:Habitat_and_range/p3/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Days more before the chicks fledge, normally: 18–23 days",
+   "key_sha256": "2d3143c7cccbe9314ed5310f622ebb9b0b6db4c6239c84b55ae19d86aaf482d8",
+   "note": "\"with another 18 […]\": the figure and the span match. \"normally\" is carried over from the incubation clause; it adds a hedge and claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p7/s6"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each land is filled whole. Asia is “Lives”: the book has the bird nesting there north, as a rule, of the great mountain ranges, and found in winter throughout “the Indian region”. “About this map” lists what is not drawn.",
+   "key_sha256": "7fee114150403704b0397716027970f77b4b5b3e2e6416ac969a2a547e29b783",
+   "note": "The book has \"breeding-range extends over … Asia (north, as a rule, of the great mountain ranges)\" and \"during winter it is found throughout the Indian region\". The legend has Asia as Lives, and the not-drawn list matches.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "con3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Over three million of these swallows roost at night in one reed bed. A planned airport’s flight path crosses it; people feared it would be cleared, but radar is to warn the planes of the birds instead.",
+   "key_sha256": "2af540f1d25ec6b53145857ab6ebcc5d4d2ae1d32f0e513cf976607394d8023f",
+   "note": "\"a night roost […]\".",
+   "rests_on": [
+    "wp:Status/p3/s2",
+    "wp:Status/p3/s3",
+    "wp:Status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”.",
+   "key_sha256": "3b3ef7ab7c82aae639d954a4855e969fc733bcdeae3a1b691c9560aa2b7bcec4",
+   "note": "The reader saw \"a beetle … it looks like an Egyptian scarab\", and the picture is judged a \"stand-in\" for the word \"beetles\".",
+   "rests_on": [
+    "wp:Feeding/p2/s3",
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1899, but for North America and Argentina (Wikipedia’s). Deserts and the far north are filled too, and Greenland and Bermuda, where the small line below has only strays. Winter is drawn only in Africa and in Argentina.",
+   "key_sha256": "46707df4809e9d5358fdee9e16b7961368a0ada5ec0ed33c0a53f16184c20319",
+   "note": "The 1899 book, Wikipedia for North America and Argentina, and winter only in Africa and Argentina all match. Whole-area fills would cover the deserts and the far north, but the grounds do not show that the map's \"North America\" holds Greenland and Bermuda, so that these two are filled is not carried.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:Breeding/p7/s5",
+    "wp:Habitat_and_range/p4/s7",
+    "wp:lead/p2/s1",
+    "wp:Habitat_and_range/p3/s1",
+    "wp:Habitat_and_range/p5/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “Asia (north, as a rule, of the great mountain ranges)”. The legend’s word rests on: “during winter it is found throughout the Indian region”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cb45f7004246b751e8ebb77c191f0108d0158ccfedd081b807e2dc7373f0d791",
+   "note": "The book names \"Asia\" in its \"breeding-range extends over … Asia (north, as a rule, of the great mountain ranges)\" and says the bird winters \"throughout the Indian region\", so it is found there and \"Lives\" holds. The book means only part of Asia (the north, and the Indian region in winter), which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for North America and Argentina (Wikipedia’s). Deserts and the cold far north are filled too, though it does not breed there. Winter is drawn only in Africa and in Argentina.",
+   "key_sha256": "751c164f3e5bdf4796aa733462fdb4a40eca4ac5a6cd4ae51600cee8c68a4b1d",
+   "note": "The map's own words list Breeds: Europe, Northern Africa; Lives: Asia; Winters: Africa, all from the 1899 Saunders book ('breeding-range extends over Europe, Asia … and Northern Africa'; 'all over Africa'). North America and Argentina come from Wikipedia ('in North America […] … central Argentina'). Wikipedia says it is 'absent […]', and the only Winters areas the map names are Africa and Argentina.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:Breeding/p7/s5",
+    "wp:Habitat_and_range/p4/s7",
+    "wp:lead/p2/s1",
+    "wp:Habitat_and_range/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "weight1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "A grown male of the subspecies rustica weighs 16–22 g.",
+   "key_sha256": "078f20a267dc74758e8f8a395511ebb257adb6703ee8a5e5bb4a7d859bd69449",
+   "note": "\"It ... weighs 16–22 g\" follows the sentence on \"The adult male […]\", so the figure, unit and subject match.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "A grown male of the subspecies rustica is steel blue above. His forehead, chin and throat are reddish brown, and a broad dark blue band across the breast parts them from the off-white underside.",
+   "key_sha256": "457f2d1fe068bb6b35f5ccd637d9ae769d38c712276862a3cf1e183ba0188059",
+   "note": "\"steel blue upperparts […]\" is said of the adult male of H. r. rustica. \"Reddish brown\" is a plain word for rufous.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "con3",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Over three million of these swallows roost at night in one reed bed about 250 m square: one in every hundred barn swallows in the world.",
+   "key_sha256": "f7146619b138e74222a237e19e64a6c0527855533dc6e37915417be8644fc747",
+   "note": "\"roughly 250 m […]\". \"About\", \"over three million\" and \"one in every hundred\" keep the source's hedges and figures.",
+   "rests_on": [
+    "wp:Status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "All three rows are of a grown male of the subspecies rustica.",
+   "key_sha256": "a0b7209ce094883b685ace549744f83ddfc9675b756fd0b68ca72c34a161c97a",
+   "note": "Length and tail feathers are given for \"The adult male […]\". The wingspan sentence \"It has a […]\" continues with the same subject.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "746fabe9cfbc64ed35fa1737c474beeb6682b9372d6712cdc521fef72aed7f48",
+   "note": "Everything under the title is length, tail length, wingspan, weight, plumage colour or tail shape (\"deeply forked 'swallow tail'\"), so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  }
+ ]
+}

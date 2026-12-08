@@ -1,0 +1,1355 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anthornis melanura",
+ "common": "Korimako",
+ "card": {
+  "id": 301,
+  "common": "Korimako",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": 22,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Also known as bellbirds, these are one of many species that benefit from control of invasive rats.",
+  "power": "Discard any number of [rodent] to gain that many [nectar] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 123,
+   "page": "91",
+   "lines": [
+    [
+     123,
+     1
+    ],
+    [
+     123,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 123,
+     "page": "91",
+     "text_layer": "ANTHORNIS MELANURA. (BELL-BIRD.)",
+     "text": "ANTHORNIS MELANURA. (BELL-BIRD.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Anthornis melanura, “Bell-bird”",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n122/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 123,
+   "page": "91",
+   "lines": [
+    [
+     123,
+     14
+    ],
+    [
+     123,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 123,
+     "page": "91",
+     "text_layer": "Of the above names, Korimako is most generally used by the northern and Makomako by the southern tribes.",
+     "text": "Of the above names, Korimako is most generally used by the northern and Makomako by the southern tribes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n122/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n122/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 124,
+   "page": "92",
+   "lines": [
+    [
+     124,
+     0
+    ],
+    [
+     124,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 124,
+     "page": "92",
+     "text_layer": "Total length 7:75 inches; wing, from flexure, 3°4; tail, to the extremity of lateral feathers, 3°6; bill, along the ridge ‘6, along the edge of lower mandible ‘75; tarsus 1; middle toe and claw ‘6; hind toe and claw ‘75.",
+     "text": "Total length 7·75 inches; wing, from flexure, 3·4; tail, to the extremity of lateral feathers, 3·6; bill, along the ridge ·6, along the edge of lower mandible ·75; tarsus 1; middle toe and claw ·6; hind toe and claw ·75.",
+     "differences": [
+      {
+       "text_layer": "7:75",
+       "scan": "7·75"
+      },
+      {
+       "text_layer": "3°4",
+       "scan": "3·4"
+      },
+      {
+       "text_layer": "3°6",
+       "scan": "3·6"
+      },
+      {
+       "text_layer": "ridge ‘6",
+       "scan": "ridge ·6"
+      },
+      {
+       "text_layer": "mandible ‘75",
+       "scan": "mandible ·75"
+      },
+      {
+       "text_layer": "claw ‘6",
+       "scan": "claw ·6"
+      },
+      {
+       "text_layer": "claw ‘75",
+       "scan": "claw ·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n123/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n123/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 124,
+   "page": "92",
+   "lines": [
+    [
+     124,
+     27
+    ],
+    [
+     124,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 124,
+     "page": "92",
+     "text_layer": "In the Waikato it is comparatively scarce, on the East Coast it is only rarely met with, and from the woods north of Auckland it has disappeared altogether.",
+     "text": "In the Waikato it is comparatively scarce, on the East Coast it is only rarely met with, and from the woods north of Auckland it has disappeared altogether.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n123/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n123/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 126,
+   "page": "94",
+   "lines": [
+    [
+     126,
+     10
+    ],
+    [
+     126,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 126,
+     "page": "94",
+     "text_layer": "But to resume our history of the “ Bell-bird ”—so-called from the fanciful resemblance of one of its notes to the distant tolling ofa bell.",
+     "text": "But to resume our history of the “Bell-bird”—so-called from the fanciful resemblance of one of its notes to the distant tolling of a bell.",
+     "differences": [
+      {
+       "text_layer": "“ Bell-bird ”",
+       "scan": "“Bell-bird”"
+      },
+      {
+       "text_layer": "ofa bell",
+       "scan": "of a bell"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice9",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 126,
+   "page": "94",
+   "lines": [
+    [
+     126,
+     16
+    ],
+    [
+     126,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 126,
+     "page": "94",
+     "text_layer": "It ought to be mentioned, moreover, that both sexes sing.",
+     "text": "It ought to be mentioned, moreover, that both sexes sing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice10",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 126,
+   "page": "94",
+   "lines": [
+    [
+     126,
+     17
+    ],
+    [
+     126,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 126,
+     "page": "94",
+     "text_layer": "When alarmed or excited, they utter a strain of notes which I can only compare to the sound produced by a policeman’s rattle quickly revolved.",
+     "text": "When alarmed or excited, they utter a strain of notes which I can only compare to the sound produced by a policeman’s rattle quickly revolved.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 126,
+   "page": "94",
+   "lines": [
+    [
+     126,
+     32
+    ],
+    [
+     126,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 126,
+     "page": "94",
+     "text_layer": "Its food consists of minute flies and insects, as well as small berries, such as those of the karamu (Coprosma lucida) and other shrubs, and the honey of various kinds of bush-flowers.",
+     "text": "Its food consists of minute flies and insects, as well as small berries, such as those of the karamu (Coprosma lucida) and other shrubs, and the honey of various kinds of bush-flowers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 126,
+   "page": "94",
+   "lines": [
+    [
+     126,
+     34
+    ],
+    [
+     126,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 126,
+     "page": "94",
+     "text_layer": "When feeding on the latter, it may be seen hanging by the feet in all positions from the slight flower-bearing twigs, while the slender bill, with the pencilled tongue protruded, is thrust into the corolla of each flower in quick succession.",
+     "text": "When feeding on the latter, it may be seen hanging by the feet in all positions from the slight flower-bearing twigs, while the slender bill, with the pencilled tongue protruded, is thrust into the corolla of each flower in quick succession.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 127,
+   "page": "95",
+   "lines": [
+    [
+     127,
+     1
+    ],
+    [
+     127,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "95",
+     "text_layer": "The Bell-bird commences breeding towards the end of September or early in October, and sometimes even as late as November and December.",
+     "text": "The Bell-bird commences breeding towards the end of September or early in October, and sometimes even as late as November and December.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n126/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n126/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 127,
+   "page": "95",
+   "lines": [
+    [
+     127,
+     4
+    ],
+    [
+     127,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "95",
+     "text_layer": "It seems probable, therefore, that this species rears two broods in the year.",
+     "text": "It seems probable, therefore, that this species rears two broods in the year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n126/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n126/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest11",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 127,
+   "page": "95",
+   "lines": [
+    [
+     127,
+     8
+    ],
+    [
+     127,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "95",
+     "text_layer": "It is a common thing to find four or five old nests of former years in the immediate vicinity of the occupied one, as if the birds formed an attachment for a locality once chosen as a breeding-place. ‘The nest is a rather loose structure, composed externally of small dry twigs, sometimes interlaced with the wiry stems of the bush convolvulus, over which there is a layer of fine grass disposed in a concave form, and then deeply lined with feathers.",
+     "text": "It is a common thing to find four or five old nests of former years in the immediate vicinity of the occupied one, as if the birds formed an attachment for a locality once chosen as a breeding-place. The nest is a rather loose structure, composed externally of small dry twigs, sometimes interlaced with the wiry stems of the bush convolvulus, over which there is a layer of fine grass disposed in a concave form, and then deeply lined with feathers.",
+     "differences": [
+      {
+       "text_layer": "‘The nest",
+       "scan": "The nest"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n126/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n126/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 127,
+   "page": "95",
+   "lines": [
+    [
+     127,
+     13
+    ],
+    [
+     127,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "95",
+     "text_layer": "The eggs are usually three in number, but sometimes four; broadly elliptical or slightly ovoido-conical in shape, and measuring ‘88 inch in length by ‘65 in breadth.",
+     "text": "The eggs are usually three in number, but sometimes four; broadly elliptical or slightly ovoido-conical in shape, and measuring ·88 inch in length by ·65 in breadth.",
+     "differences": [
+      {
+       "text_layer": "‘88 inch",
+       "scan": "·88 inch"
+      },
+      {
+       "text_layer": "‘65 in",
+       "scan": "·65 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n126/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n126/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest12",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 127,
+   "page": "95",
+   "lines": [
+    [
+     127,
+     22
+    ],
+    [
+     127,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "95",
+     "text_layer": "In the selection of feathers for the lining of its nest, this bird shows an extraordinary love of decoration, the preference being given to those of striking colours.",
+     "text": "In the selection of feathers for the lining of its nest, this bird shows an extraordinary love of decoration, the preference being given to those of striking colours.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n126/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n126/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 123,
+   "page": "91",
+   "lines": [
+    [
+     123,
+     30
+    ],
+    [
+     124,
+     0
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 123,
+     "page": "91",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 124,
+     "page": "92",
+     "text_layer": "Total length 7:75 inches",
+     "text": "Total length 7·75 inches",
+     "differences": [
+      {
+       "text_layer": "7:75",
+       "scan": "7·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n122/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n122/mode/1up",
+    "https://archive.org/details/historyofbirdsof00bull/page/n123/mode/1up"
+   ],
+   "label": "Total length, male",
+   "value": "7·75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "dying1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 124,
+   "page": "92",
+   "lines": [
+    [
+     124,
+     25
+    ],
+    [
+     124,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 124,
+     "page": "92",
+     "text_layer": "This species, formerly very plentiful in every part of the country, appears to be rapidly dying out.",
+     "text": "This species, formerly very plentiful in every part of the country, appears to be rapidly dying out.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n123/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n123/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "song1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 126,
+   "page": "94",
+   "lines": [
+    [
+     126,
+     11
+    ],
+    [
+     126,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 126,
+     "page": "94",
+     "text_layer": "Its ordinary song is not unlike that of the Tui or Parson bird, but is more mellifluous. Its notes though simple are varied and sweetly chimed; and as the bird is of social habits, the morning anthem, in which scores of these sylvan choristers perform together, is a concert of eccentric parts, producing a wild but pleasing melody.",
+     "text": "Its ordinary song is not unlike that of the Tui or Parson bird, but is more mellifluous. Its notes though simple are varied and sweetly chimed; and as the bird is of social habits, the morning anthem, in which scores of these sylvan choristers perform together, is a concert of eccentric parts, producing a wild but pleasing melody.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "flight1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 126,
+   "page": "94",
+   "lines": [
+    [
+     126,
+     28
+    ],
+    [
+     126,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 126,
+     "page": "94",
+     "text_layer": "The flight of this bird is undulating, but very rapid, the wings and tail being alternately opened to their full extent and sharply closed.",
+     "text": "The flight of this bird is undulating, but very rapid, the wings and tail being alternately opened to their full extent and sharply closed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n125/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "site1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 127,
+   "page": "95",
+   "lines": [
+    [
+     127,
+     5
+    ],
+    [
+     127,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "95",
+     "text_layer": "Its nest may be looked for in deep wooded gullies and in the low brushwood along the outskirts of the forest. It is usually placed in the fork of a low branch, and the bird in selecting a site seems generally to prefer those bushes over which the native bramble (Rubus australis) has thrown a protecting mantle.",
+     "text": "Its nest may be looked for in deep wooded gullies and in the low brushwood along the outskirts of the forest. It is usually placed in the fork of a low branch, and the bird in selecting a site seems generally to prefer those bushes over which the native bramble (Rubus australis) has thrown a protecting mantle.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n126/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n126/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "size1",
+     "habitat1",
+     "voice5",
+     "voice9",
+     "voice10",
+     "food6",
+     "size2",
+     "nest7",
+     "nest9",
+     "nest11",
+     "size3",
+     "nest12",
+     "len1",
+     "dying1",
+     "song1",
+     "flight1",
+     "site1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 123,
+   "parts": [
+    "Zool. i. p. 644, t. 21. fig. 2 (1826)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 123,
+   "parts": [
+    "Anthornis melanura, Gray, List of Gen. of B. p. 15 (1840)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 123,
+   "parts": [
+    [
+     "The Ngatiawas call",
+     "mystacali indistincta."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 124,
+   "parts": [
+    [
+     "The bird described",
+     "present species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 124,
+   "parts": [
+    [
+     "In acknowledgment of",
+     "A. ruficeps."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 124,
+   "parts": [
+    [
+     "THE praises of",
+     "each other."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 124,
+   "parts": [
+    [
+     "In my journeys",
+     "with them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 124,
+   "parts": [
+    [
+     "Dr. Hector, who",
+     "one individual."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 124,
+   "parts": [
+    [
+     "New-Zealand Inst, 1868,",
+     "mainland opposite."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 125,
+   "parts": [
+    [
+     "_ The cause of",
+     "published papers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 125,
+   "parts": [
+    [
+     "But in New Zealand",
+     "distant date."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 125,
+   "parts": [
+    [
+     "The natives believe",
+     "honey-eating birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 125,
+   "parts": [
+    [
+     "One of the oldest",
+     "nigh extinct.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 125,
+   "parts": [
+    [
+     "On asking him",
+     "this view."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 125,
+   "parts": [
+    [
+     "But it must be",
+     "equally scarce."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 125,
+   "parts": [
+    [
+     "It appears to",
+     "real cause."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 125,
+   "parts": [
+    [
+     "It is very abundant",
+     "in safety."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 125,
+   "parts": [
+    [
+     "Species that nest",
+     "the Rev."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 125,
+   "parts": [
+    [
+     "T. Chapman, of",
+     "by twos."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 125,
+   "parts": [
+    [
+     "There is a place",
+     "kouras (crayfish)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 125,
+   "parts": [
+    [
+     "Rowing up the",
+     "yegetable suppers.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 126,
+   "parts": [
+    [
+     "As examples of",
+     "and creepers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 126,
+   "parts": [
+    [
+     "And the Ground-Lark,",
+     "very common."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 126,
+   "parts": [
+    [
+     "As a matter of",
+     "and young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 126,
+   "parts": [
+    [
+     "Its ordinary song",
+     "more mellifluous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 126,
+   "parts": [
+    [
+     "Its notes though",
+     "pleasing melody."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 126,
+   "parts": [
+    [
+     "I have occasionally",
+     "the grove."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice11",
+   "leaf": 126,
+   "parts": [
+    [
+     "This cry, or",
+     "within hearing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 126,
+   "parts": [
+    [
+     "The bird alights",
+     "the leg."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 126,
+   "parts": [
+    [
+     "In former times,",
+     "owning them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 126,
+   "parts": [
+    [
+     "The flight of",
+     "sharply closed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 126,
+   "parts": [
+    [
+     "It sometimes mounts",
+     "the tree-tops."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 126,
+   "parts": [
+    [
+     "When the korari",
+     "for visitors."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 127,
+   "parts": [
+    [
+     "I have met with",
+     "of February."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 127,
+   "parts": [
+    [
+     "Its nest may",
+     "the forest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 127,
+   "parts": [
+    [
+     "It is usually",
+     "protecting mantle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 127,
+   "parts": [
+    [
+     "The scarlet feathers",
+     "most conspicuous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 127,
+   "parts": [
+    [
+     "During the breeding-season",
+     "their offspring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 127,
+   "parts": [
+    [
+     "On leaving the",
+     "yellow colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 127,
+   "parts": [
+    [
+     "The old birds",
+     "coveted morsel."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 124,
+   "parts": [
+    [
+     "This wild melody",
+     "to the sound."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "size1",
+  "habitat1",
+  "voice5",
+  "voice9",
+  "voice10",
+  "food6",
+  "size2",
+  "nest7",
+  "nest9",
+  "nest11",
+  "size3",
+  "nest12",
+  "len1",
+  "dying1",
+  "song1",
+  "flight1",
+  "site1"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Pica nuttallii",
+ "files": {
+  "sections/wikipedia/Yellow-billed_magpie.html": {
+   "url": "https://en.wikipedia.org/wiki/Yellow-billed_magpie",
+   "fetched": "2026-12-06T15:19:39Z",
+   "bytes": 210716,
+   "sha256": "18095bfc1c1e24938156876d2bb2455c26f7ee847ccf569f53286ae54be6d4bd",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1144421.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1144421.json",
+   "fetched": "2026-12-05T05:53:35Z",
+   "bytes": 128233,
+   "sha256": "5bbfd001d1f372fc0b281bfa975e0d6a96f3cb4bdeef8880fbe6db66843e9c5f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1144421.html": {
+   "url": "https://www.wikidata.org/wiki/Q1144421",
+   "fetched": "2026-12-06T15:19:44Z",
+   "bytes": 457206,
+   "sha256": "9fa1d4dc2a5736c03913effad8e9ef90250863454adc0592bc570a909e936726",
+   "licence": "CC0 1.0"
+  }
+ }
+}

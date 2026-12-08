@@ -21,6 +21,11 @@ count is taken on what a visitor is shown, in the workflow, with the browser the
 One line of JSON per picture, and at the end one line with the sums. Exit 1 when a pixel has another colour
 than it must have, or when too few were compared for the count to say anything (the build's own floors).
 
+What is compared on a map is worked out by the build's tool from the page's own rules, and most of that work
+is one question, asked some 250,000 times for a map of the whole world: which paths hold this point.
+ask_points_sooner() below answers it sooner, and the same; test_site_maps.py holds the two answers to
+each other.
+
 Standard library only. Nothing is fetched and nothing is written.
 """
 import json
@@ -95,11 +100,74 @@ def pixels(png):
     return w, h, bytes(out)
 
 
+# How tall a band of a ring's edges is, in the base's own measure (tenths of a unit): as tall as the strips
+# the build's tool sorts the same edges into for its scan of a line (map_seams.Scan).
+BAND = 50
+
+
+def ask_points_sooner(band=BAND):
+    """The build's question, which paths hold this point, answered sooner, and the same.
+
+    The build's tool asks it of the two sides of every edge of the lands and of a page's own areas
+    (map_seams.Index.holders, by how often each ring winds round the point). Its way goes round the whole
+    ring for every point, and of a ring's edges only those count whose two ends lie on either side of the
+    point's height. A coast has thousands of points: the plan of a map of the whole world took 12 to 16 s
+    that way, and the edges of all the lands, which every run finds before its first picture, 7 s.
+
+    Here the edges of a ring are sorted once into bands of height, each into every band it reaches into, and
+    a point is asked of the edges of its own band. Those hold every edge that can count for it; each is
+    tried by the build's own lines, and what is added up is the same whole number. The ring is taken as it
+    is when it is first asked about, which the base's rings stay. A ring whose points are not whole numbers,
+    and a point that has no height to speak of, are left to the build's way.
+
+    Returns the build's own function, for whoever wants to put it back.
+    """
+    index = page_maps.map_seams.Index
+    if hasattr(index.winding, 'builds'):
+        return index.winding.builds
+    builds = index.winding
+    sorted_rings = {}
+
+    def winding(pt, ring):
+        known = sorted_rings.get(id(ring))
+        if known is None:
+            bands = None
+            if all(type(c) is int for p in ring for c in p):
+                bands = {}
+                x1, y1 = ring[-1]
+                for x2, y2 in ring:
+                    if y1 != y2:
+                        for g in range(min(y1, y2) // band, max(y1, y2) // band + 1):
+                            bands.setdefault(g, []).append((x1, y1, x2, y2))
+                    x1, y1 = x2, y2
+            # The ring is held with its bands, so that no other ring comes to stand under its id.
+            known = sorted_rings[id(ring)] = (ring, bands)
+        bands = known[1]
+        x, y = pt
+        try:
+            here = bands.get(int(y // band), ())
+        except (AttributeError, ValueError, OverflowError):
+            return builds(pt, ring)
+        w = 0
+        for x1, y1, x2, y2 in here:
+            if y1 <= y:
+                if y2 > y and (x2 - x1) * (y - y1) - (x - x1) * (y2 - y1) > 0:
+                    w += 1
+            elif y2 <= y and (x2 - x1) * (y - y1) - (x - x1) * (y2 - y1) < 0:
+                w -= 1
+        return w
+
+    winding.builds = builds
+    index.winding = staticmethod(winding)
+    return builds
+
+
 def main(argv):
     if len(argv) != 2 or not all(os.path.isdir(a) for a in argv):
         print('site-maps: python3 -I -B scripts/bird-side/site-maps.py <pictures> <pages>')
         return 2
     shots, folder = argv
+    ask_points_sooner()
     pages, plans, results = {}, {}, []
     for name in sorted(f[:-4] for f in os.listdir(shots) if f.endswith('.png')):
         slug = name.split('.')[0]

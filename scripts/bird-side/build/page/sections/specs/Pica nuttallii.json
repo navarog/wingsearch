@@ -1,0 +1,803 @@
+{
+ "bird": "Pica nuttallii",
+ "slug": "yellow-billed-magpie",
+ "name": "Yellow-Billed Magpie",
+ "sources": {
+  "wikipedia": "Yellow-billed_magpie",
+  "wikidata": "Q1144421"
+ },
+ "why": [
+  "The lead is the yellow bill: it is in the bird’s name, the article opens with it as what sets this magpie apart from the black-billed one, and the 1903 book’s whole description is the bill, the eye and the size. The page has no picture, because the packet names no figure of the book.",
+  "The article is short (53 sentences), so the page is short. Where it gives numbers they are drawn: this bird’s length against the black-billed magpie’s, the male’s weight against the female’s, the share lost to a virus. The map is the book’s one word, California."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The yellow bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This magpie’s bill is bright yellow. A small patch of bare skin round each eye is yellow too.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is almost exactly like the black-billed magpie. Only the yellow, and a slightly smaller size, set it apart.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A 1903 book says the same: bill and bare space about the eye yellow, and the bird smaller.",
+      "on": [
+       "bill"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An analysis of DNA indicates that the black-billed magpie is a close relative of this bird.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "43–54",
+         "unit": "cm",
+         "as": "43–54 centimeters",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Black-billed magpie",
+        "other": true,
+        "stat": {
+         "id": "len-bb",
+         "fig": "45–60",
+         "unit": "cm",
+         "as": "45–60 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "On average it is slightly the smaller of the two, though their sizes overlap."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a male",
+        "stat": {
+         "id": "w-m",
+         "fig": "151–189",
+         "unit": "g",
+         "as": "151–189 g",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "Weight of a female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "126–158",
+         "unit": "g",
+         "as": "126–158 g",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       }
+      ],
+      "note": "Male and female wear the same plumage; on average the male is slightly the heavier."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its plumage is pied, as in the other magpies of the genus Pica: white shoulders and belly; black head, back, wings and tail.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In flight a white patch shows on the outer wing. It cannot be seen on a perched bird.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In good light the black feathers have a shifting gloss: green, blue, purple or bronze, depending on how the light falls. Tail and wing feathers show it most of all.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book says of magpies that the tail is extremely long: when fully developed, it makes up more than half the total length.",
+      "on": [
+       "g_tail"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes groves of tall trees best: beside rivers, with open country near.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "In some cities it has begun nesting in weedy places too, such as empty lots.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Summers in California’s Central Valley are hot, and this magpie is adapted to them. The black-billed magpie suffers more stress from heat.",
+      "on": [
+       "wp:Behavior/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book says magpies live in trees and somewhat on the ground.",
+      "on": [
+       "g_habits"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "acorns"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats many kinds of food and looks for it on the ground. Mainly it eats insects, grasshoppers above all.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Also on its menu: carrion (animals found dead), acorns and fruit in the fall and winter months.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "On ranches and farms it is drawn to carcasses that were butchered a short while before.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It picks through rubbish at landfills and dumps, and sometimes hunts rodents.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–7",
+        "unit": "eggs",
+        "as": "5 to 7 eggs",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "16–18",
+        "unit": "days",
+        "as": "16 to 18 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "30",
+        "unit": "days",
+        "as": "30 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A pair builds its nest on a high branch: a dome made of sticks and mud.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Nests may be 14 metres above the ground. Some sit far out along a long branch, so that predators cannot get to them.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female sits on the eggs. The nestlings are fed by both parents, mostly on insects.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book finds its nest and eggs the same as those of “the other species”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "col1",
+      "say": "Nesting is done in small colonies; occasionally a pair nests alone.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a sociable bird and roosts in company.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A general area may hold a cluster of such roosts: a central one with many birds, and several farther out with fewer.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "calls",
+      "say": "Its calls are like the black-billed magpie’s, only marginally higher in pitch.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "guard",
+      "say": "After mating, the male guards his mate: until she lays her first egg, he stops her from mating with any other male.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-CA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "California",
+       "to": "California"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "common W. of the Sierras Nevadas",
+       "to": "common W. of the Sierras Nevadas"
+      },
+      "why": "a direction from a range of mountains (“W. of”): it tells in which part of California the bird is common; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "California is filled whole, though the book calls the bird common west of the Sierras Nevadas. Those mountains are not drawn.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1903, and fills California whole. The first line below names a smaller home inside that state: its Central Valley, with the foothills and mountains beside it.",
+    "of": [
+     "map1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives only in California: in the Central Valley, and in the chaparral foothills and mountains next to it.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book calls it common west of the Sierra Nevada.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It stays the whole year, and does not usually stray far outside the range it breeds in.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Its range is small, but within it the bird is widespread and, in many places, still common.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "This bird falls victim to West Nile virus extremely easily.",
+      "on": [
+       "wp:Diseases/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It tends to roost near rivers and other water, so mosquitoes often reach it.",
+      "on": [
+       "wp:Diseases/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Estimated share that died of the virus, 2004–2006",
+       "stat": {
+        "id": "wnv",
+        "fig": "50",
+        "unit": "%",
+        "as": "50%",
+        "on": [
+         "wp:Diseases/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Other threats are the loss of its habitat and rodent poison. It also risks lead poisoning, mainly by swallowing bits of spent lead ammunition in carrion or in game animals that were thrown away.",
+      "on": [
+       "wp:Conservation/p1/s3",
+       "wp:Diseases/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Several groups work to protect it: they restore habitat, keep watch on its numbers and teach people why the species should be kept safe.",
+      "on": [
+       "wp:Conservation/p5/s1",
+       "wp:Conservation/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Flocks of these magpies are known to hold something like a funeral for their dead.",
+      "on": [
+       "wp:Behavior/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "When one dies, others gather round the body and keep up loud calls for 10–15 minutes.",
+      "on": [
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A 1903 book calls this bird “a perpetuated accident” of the magpie it describes just before it.",
+      "on": [
+       "bill"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The book adds that the European Magpie sometimes has a yellow bill too.",
+      "on": [
+       "european",
+       "bill"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Quite soon after magpies first settled North America, the ancestors of this bird were cut off in California, the evidence indicates.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The cause was the early ice ages, together with the Sierra Nevada mountains, which were still rising.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name honours Thomas Nuttall, an English naturalist.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The species got its name from Audubon in 1837. He wrote “nutallii”, a misspelling of Nuttall’s name.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Later writers soon corrected it. Yet most recent writing has “nuttalli”, which is wrong too: the right spelling is nuttallii.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Another name for it is the California magpie.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "a category of another body, The Nature Conservancy, not the Red List’s; the same word as Wikidata’s status, and no year"
+  },
+  {
+   "on": "wp:Diseases/p3/s1",
+   "why": "no status: it speaks of the danger of lead poisoning, in words the generator knows a listing by"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has a grown male at 166 g and a grown female at 142.1 g.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "both lie inside Wikipedia’s spans, which stand on the ruler; Wikidata does not say whether they are averages"
+  },
+  {
+   "say": "Wikidata has a weight of 8.1 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight at hatching to set beside it"
+  },
+  {
+   "say": "Its look-alike, the black-billed magpie, is found over a large part of the rest of North America’s west.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "about another bird; cut when the page passed 60 statements and 1000 words"
+  },
+  {
+   "say": "Even with other nests close by, they may show some territorial behaviour.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the weakest line of Nesting; cut when the page passed 60 statements and 1000 words"
+  },
+  {
+   "say": "Its eyes and its legs are black.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; the look has four lines already"
+  },
+  {
+   "say": "Mating outside the pair is not uncommon among these magpies.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "not for a child of ten; the line on the male who guards his mate says enough"
+  },
+  {
+   "say": "Bird pox, another catching virus, has been found in some of these magpies; it brings sores and lumps on the skin, and sometimes death.",
+   "on": [
+    "wp:Diseases/p2/s1",
+    "wp:Diseases/p2/s2",
+    "wp:Diseases/p2/s3"
+   ],
+   "why": "the article itself calls it no more than a possible worry; West Nile virus, which has a figure, is the disease that matters"
+  },
+  {
+   "say": "Work is under way to have less lead ammunition used where people hunt next to this bird’s habitat.",
+   "on": [
+    "wp:Diseases/p3/s2"
+   ],
+   "why": "left out for length; the line on lead says where the lead comes from"
+  },
+  {
+   "say": "Towns and farms spreading over the Central Valley have destroyed and broken up the places it likes for nesting and feeding.",
+   "on": [
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2"
+   ],
+   "why": "the line on threats names the loss of habitat; the two sentences are garbled at their start"
+  },
+  {
+   "say": "Poisons for rodents and for pests can taint what it eats and harm its health.",
+   "on": [
+    "wp:Conservation/p3/s1",
+    "wp:Conservation/p3/s2"
+   ],
+   "why": "the line on threats names rodent poison already"
+  },
+  {
+   "say": "A changing climate may touch its food and its nesting places; long droughts and extreme weather can add stress.",
+   "on": [
+    "wp:Conservation/p4/s1",
+    "wp:Conservation/p4/s2"
+   ],
+   "why": "a general forecast under “may”, with nothing counted of this bird"
+  },
+  {
+   "say": "By its genes it may even sit inside the black-billed magpie; that is not certain.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs genetics explained to a child of ten, and the article itself calls it uncertain"
+  },
+  {
+   "say": "In warm spells between ice ages the two magpies still exchanged some genes, until they became fully separate in the Pleistocene.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "hard for a child of ten; the fun fact stops at the ancestors being cut off"
+  },
+  {
+   "say": "A 1903 book says of magpies: plumage black, iridescent, with masses of white; the sexes alike.",
+   "on": [
+    "g_look"
+   ],
+   "why": "the lines on the look say the same from the article, of this bird itself"
+  },
+  {
+   "say": "A 1903 book says a Magpie’s general character is “none of the best”.",
+   "on": [
+    "g_habits"
+   ],
+   "why": "said of magpies as a group, and an old writer’s jest more than a fact about this bird"
+  },
+  {
+   "say": "A 1903 book says that in some other species the bill is black or yellow indifferently.",
+   "on": [
+    "european"
+   ],
+   "why": "about other birds; the fun fact keeps the European Magpie alone"
+  },
+  {
+   "say": "A 1903 book’s heading names the bird “To Thos. Nuttall”, and ends the species name with a single i.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the heading holds a stress mark (a prime, U+2032) that no font of a page holds; the generator refuses a page that cites it, so the line cannot stand (a request is written)"
+  },
+  {
+   "say": "A 1903 book gives the Latin behind the genus name Pica: “pica, a pie”.",
+   "on": [
+    "H:g"
+   ],
+   "why": "the genus heading holds the same stress mark; the generator refuses a page that cites it"
+  },
+  {
+   "say": "Grasshoppers under a picture of a cricket.",
+   "on": [
+    "wp:Food_and_feeding/p1/s1"
+   ],
+   "why": "no reader of pictures has held the cricket against that word alone; the food is said in a line"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Yellow-billed magpie”, the revision of 10 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q1144421, as it stood on 3 November 2026: no wingspan. The passages of Coues, 1903, that this build holds (vol. 1, pp. 493–494): no measure of the wings."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The spelling of the name: the article says nuttallii is right and calls “nuttalli” an error that most recent writing makes; the 1903 book’s heading spells it with one i. The page tells the article’s account and uses the card’s spelling, Pica nuttallii; the book’s heading cannot be cited (next line).",
+  "The two headings of the book (of the species and of the genus) hold a stress mark, a prime (U+2032), that no font of a page holds: the generator refuses a page that cites either. So the book’s “To Thos. Nuttall”, its spelling of the name and its Latin for Pica are not on the page; they stand among the candidates, and a request is written.",
+  "The book’s “the last” and “the other species” are the magpie it describes just before this one. The passages as held do not name that bird, so the page says “the bird it describes just before” and quotes “the other species”; it does not say from the book that this is the black-billed magpie.",
+  "“A perpetuated accident” is an old writer’s view of how the bird came to be; it is told as the book’s, in the book’s words, among the fun facts.",
+  "The length: one sentence gives 43–54 cm for this bird and 45–60 cm for the black-billed magpie; both stand on one ruler. The 1903 book gives no measure of this bird, only “Smaller”.",
+  "The weights: Wikipedia’s spans (male 151–189 g, female 126–158 g) stand on the ruler. Wikidata’s 166 g and 142.1 g lie inside them and are not shown; its 8.1 g is marked a birth weight.",
+  "The clutch: Wikipedia has 5 to 7 eggs. Wikidata’s “litter size” is 6.3, no whole number, so it is not shown.",
+  "The height of a nest: the sentence is written with “maybe” where it means “may be”; the page reads it so and says “may be 14 metres”.",
+  "Food in fall and winter: the sentence sets carrion, acorns and fruit before the words for the season, and it is not clear whether the season is said of all three or of the fruit alone. A first wording tied all three to it and was doubted; a second tied it to the fruit alone and was doubted too. The page now names the three foods and then the season, as the sentence does, and settles nothing.",
+  "The status: Wikidata’s vulnerable is of the Red List’s edition 2021.3. The article says the same of the IUCN and names no year; it adds that The Nature Conservancy has the bird in a category of the same name (its box says NatureServe). That second listing is no Red List status and is not shown.",
+  "The paragraphs of the article on habitat loss, rodent poison, climate and conservation work begin with garbled words (a heading run into the sentence). The page takes from them only what is plain: that trees are cleared, and what the groups do.",
+  "The map is the book’s alone (Coues, 1903): “California” fills the state whole. The article’s first sentence names the same state for a part of it (the Central Valley and the hills beside it), so no place rests on a sentence; the line under the map says that the bird’s home is smaller than the fill.",
+  "The DNA: the article’s sentence speaks of mtDNA sequence analysis; the page says “an analysis of DNA” (a first wording, “studies”, was doubted for its plural). The ancestors’ story rests on one long sentence that hedges with “indicates”; the page keeps the hedge.",
+  "Food pictures: “insects” under the beetle (a stand-in) and “acorns” under the acorn were read before. Grasshoppers, the food the article names first among insects, have no picture read for that word and stand in a line.",
+  "The wingspan: the card prints 60 cm; no source in hand gives one, and the sources say so once.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ]
+}

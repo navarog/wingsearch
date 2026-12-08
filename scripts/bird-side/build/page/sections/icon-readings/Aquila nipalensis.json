@@ -1,0 +1,14 @@
+{
+ "bird": "Aquila nipalensis",
+ "readings": [
+  {
+   "icon": "delapouite/squirrel",
+   "word": "ground squirrels",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a squirrel sitting upright, seen from the side and facing right: big bushy tail curled up behind the back, small ear, eye, front paws held up to the mouth (could also be: a chipmunk; squirrel is likelier)",
+   "verdict": "stand-in",
+   "note": "The picture shows a squirrel with a big bushy tail curled up over its back, which is the look of a tree squirrel, so it is an animal of the same sort but not exactly a ground squirrel, which has a thinner, shorter tail.",
+   "round": "701"
+  }
+ ]
+}

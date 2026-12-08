@@ -908,6 +908,21 @@
     "wp:lead/p2/s3",
     "cap122"
    ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "An insect that could as well be a grasshopper stands for “crickets”, a scarab beetle for “beetles”.",
+   "key_sha256": "a219ecc76b8fe0719b4a3780d3c6c371c20c7b8c4b4b579deb3e3d0b57852398",
+   "note": "The reader of the cricket picture wrote \"like a grasshopper or a cricket\" and \"A child would likely say 'grasshopper'\", which carries \"could as well be a grasshopper\". The reader of the beetle picture wrote \"it looks like an Egyptian scarab\", which carries \"a scarab beetle\"; leaving out the berries picture is no fault.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s2"
+   ]
   }
  ]
 }

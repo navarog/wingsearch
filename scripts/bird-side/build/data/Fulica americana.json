@@ -1,0 +1,980 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Fulica americana",
+ "common": "American Coot",
+ "card": {
+  "id": 5,
+  "common": "American Coot",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 61,
+  "egg_limit": 5.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These omnivorous birds eat a lot of algae, but also seeds, fish, insects, and mollusks.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     13
+    ],
+    [
+     342,
+     28
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "F. america'na. (Figs. 604, 005.) American Coot. Water-hen. Mud-hen. Marshhen. Moor-hen. Meadowhen. Pond-hen. Mud-coot. White-billed Coot or MudiiEN. Ivory - billed Coot. White-bill. Hen-bill. Crow-bill.",
+     "text": "F. america'na. (Figs. 604, 605.) American Coot. Water-hen. Mud-hen. Marsh-hen. Moor-hen. Meadow-hen. Pond-hen. Mud-coot. White-billed Coot or Mud-hen. Ivory-billed Coot. White-bill. Hen-bill. Crow-bill.",
+     "differences": [
+      {
+       "text_layer": "005.)",
+       "scan": "605.)"
+      },
+      {
+       "text_layer": "Marshhen",
+       "scan": "Marsh-hen"
+      },
+      {
+       "text_layer": "Meadowhen",
+       "scan": "Meadow-hen"
+      },
+      {
+       "text_layer": "MudiiEN",
+       "scan": "Mud-hen"
+      },
+      {
+       "text_layer": "Ivory - billed",
+       "scan": "Ivory-billed"
+      }
+     ]
+    },
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Sea-crow.",
+     "text": "Sea-crow.",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    },
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Pond - crow.",
+     "text": "Pond-crow.",
+     "differences": [
+      {
+       "text_layer": "Pond - crow",
+       "scan": "Pond-crow"
+      }
+     ],
+     "joins": "runs on; the text layer has the lines out of order"
+    },
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Crow - duck.",
+     "text": "Crow-duck.",
+     "differences": [
+      {
+       "text_layer": "Crow - duck",
+       "scan": "Crow-duck"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    },
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Blue Peter.",
+     "text": "Blue Peter.",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    },
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Flusterer.",
+     "text": "Flusterer.",
+     "differences": [],
+     "joins": "runs on; the text layer has the lines out of order"
+    },
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Splatterer. Shuffler. Pelick. Pull-doo (Poule d'eau).",
+     "text": "Splatterer. Shuffler. Pelick. Pull-doo (Poule d’eau).",
+     "differences": [
+      {
+       "text_layer": "d'eau",
+       "scan": "d’eau"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "level": "species",
+   "speaks_of": "F. americana, “American Coot”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “america” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "america'na",
+        "picture_has": "america′na",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark is in the words and at the right place (after the a), but set as a straight typewriter apostrophe; the print has a slanted stroke like a prime. Form of the mark only (akin to the class quotes). All letters, figures and punctuation agree. The names are printed in capitals and small capitals, taken as type style. Three names break at a line end at their hyphen (MARSH-/HEN, MEADOW-/HEN, and MUD-/HEN after Coot or); the words keep the hyphen, as in MUD-HEN, MOOR-HEN, POND-HEN printed within a line; the print alone cannot show whether the hyphen belongs to the name. WA-/TER-HEN is a divided word.",
+      "words": "F. america'na. (Figs. 604, 605.) American Coot. Water-hen. Mud-hen. Marsh-hen. Moor-hen. Meadow-hen. Pond-hen. Mud-coot. White-billed Coot or Mud-hen. Ivory-billed Coot. White-bill. Hen-bill. Crow-bill.",
+      "then": "kept: the mark after “america” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     28
+    ],
+    [
+     342,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Adult $ 9: Dark slate-color, paler or grayish below, blackening on head and neck, tinged with olive on the back.",
+     "text": "Adult ♂ ♀: Dark slate-color, paler or grayish below, blackening on head and neck, tinged with olive on the back.",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "white",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     28
+    ],
+    [
+     342,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Adult $ 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Crissum, whole edge of wing, and tips of secondaries, white.",
+     "text": "Crissum, whole edge of wing, and tips of secondaries, white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bill",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     28
+    ],
+    [
+     342,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Adult $ 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Bill white or flesh-color, marked with reddish-black near end and at base of frontal plate; feet dull olivaceous or livid yellowishgreen; iris carmine; claws black.",
+     "text": "Bill white or flesh-color, marked with reddish-black near end and at base of frontal plate; feet dull olivaceous or livid yellowish-green; iris carmine; claws black.",
+     "differences": [
+      {
+       "text_layer": "yellowishgreen",
+       "scan": "yellowish-green"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     35
+    ],
+    [
+     342,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Young similar, paler and duller, with much white on under parts; the shield undeveloped; the bill obscured with a dingy shade, and without the reddisli spots.",
+     "text": "Young similar, paler and duller, with much white on under parts; the shield undeveloped; the bill obscured with a dingy shade, and without the reddish spots.",
+     "differences": [
+      {
+       "text_layer": "reddisli",
+       "scan": "reddish"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     38
+    ],
+    [
+     342,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Length 14.00-16.00",
+     "text": "Length 14.00–16.00",
+     "differences": [
+      {
+       "text_layer": "14.00-16.00",
+       "scan": "14.00–16.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up"
+   ],
+   "label": "Length",
+   "value": "14.00–16.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "35.6–40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     39
+    ],
+    [
+     342,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "extent 23.00-27.00",
+     "text": "extent 23.00–27.00",
+     "differences": [
+      {
+       "text_layer": "23.00-27.00",
+       "scan": "23.00–27.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "23.00–27.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "58.4–68.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plate",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     41
+    ],
+    [
+     342,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "The frontal plate is much smaller in this than in some other species, in which it covers all the forehead; it is said to swell in the breeding season after a shrunken winter state.",
+     "text": "The frontal plate is much smaller in this than in some other species, in which it covers all the forehead; it is said to swell in the breeding season after a shrunken winter state.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     45
+    ],
+    [
+     342,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Entire temperate North America, even to Alaska and sometimes Greenland; IMexico, Central America, and West Indies; abundant; breeds throughout its range; migratory northerly; resident in the South.",
+     "text": "Entire temperate North America, even to Alaska and sometimes Greenland; Mexico, Central America, and West Indies; abundant; breeds throughout its range; migratory northerly; resident in the South.",
+     "differences": [
+      {
+       "text_layer": "IMexico",
+       "scan": "Mexico"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     49
+    ],
+    [
+     342,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Inhabits during the breeding season, and mostly at other times, reedy sloughs, pools, and sluggish streams, seeking safety in concealment rather than by flight.",
+     "text": "Inhabits during the breeding season, and mostly at other times, reedy sloughs, pools, and sluggish streams, seeking safety in concealment rather than by flight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     52
+    ],
+    [
+     342,
+     55
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Nesting most like that of Grebes; a hollowed heap of bits of dead reeds, just out of the water, sometimes \"floating\" in the sense that the mass of broken-down reeds upon which it rests lies on the water, but sometimes on dry ground a little away from water.",
+     "text": "Nesting most like that of Grebes; a hollowed heap of bits of dead reeds, just out of the water, sometimes “floating” in the sense that the mass of broken-down reeds upon which it rests lies on the water, but sometimes on dry ground a little away from water.",
+     "differences": [
+      {
+       "text_layer": "\"floating\"",
+       "scan": "“floating”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     55
+    ],
+    [
+     343,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Eggs about a",
+     "text": "Eggs about a",
+     "differences": []
+    },
+    {
+     "leaf": 343,
+     "page": "863",
+     "text_layer": "dozen,",
+     "text": "dozen,",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n342/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggslook",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 343,
+   "page": "863",
+   "lines": [
+    [
+     343,
+     2
+    ],
+    [
+     343,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 343,
+     "page": "863",
+     "text_layer": "shaped like aa average hen's egg, clear clay-color, uniformly and minutely dotted with dark brown and neutral tint, usually like pin-heads, sometimes in larger blotches.",
+     "text": "shaped like an average hen’s egg, clear clay-color, uniformly and minutely dotted with dark brown and neutral tint, usually like pin-heads, sometimes in larger blotches.",
+     "differences": [
+      {
+       "text_layer": "like aa average",
+       "scan": "like an average"
+      },
+      {
+       "text_layer": "hen's",
+       "scan": "hen’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n342/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n342/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "chicks",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 343,
+   "page": "863",
+   "lines": [
+    [
+     343,
+     4
+    ],
+    [
+     343,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 343,
+     "page": "863",
+     "text_layer": "The young hatch covered with black down, fantastically striped with bri\"-ht orange-red, the bill vermilion tipped with black.",
+     "text": "The young hatch covered with black down, fantastically striped with bright orange-red, the bill vermilion tipped with black.",
+     "differences": [
+      {
+       "text_layer": "bri\"-ht",
+       "scan": "bright"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n342/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n342/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap604",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     23
+    ],
+    [
+     342,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Fig. C04. — American Coot, nat. size. (L. A. Fueites.)",
+     "text": "Fig. 604. — American Coot, nat. size. (L. A. Fuertes.)",
+     "differences": [
+      {
+       "text_layer": "Fig. C04.",
+       "scan": "Fig. 604."
+      },
+      {
+       "text_layer": "Fueites",
+       "scan": "Fuertes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account, among the lines of the species heading in the text layer",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap605",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 342,
+   "page": "862",
+   "lines": [
+    [
+     342,
+     56
+    ],
+    [
+     342,
+     57
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Fig. G05. — American Coot, riglit foot.",
+     "text": "Fig. 605. — American Coot, right foot.",
+     "differences": [
+      {
+       "text_layer": "Fig. G05.",
+       "scan": "Fig. 605."
+      },
+      {
+       "text_layer": "riglit",
+       "scan": "right"
+      }
+     ]
+    },
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "(L. A.",
+     "text": "(L. A.",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    },
+    {
+     "leaf": 342,
+     "page": "862",
+     "text_layer": "Fuertes.)",
+     "text": "Fuertes.)",
+     "differences": [],
+     "joins": "runs on; the text layer has the lines out of order"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n341/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "white",
+     "bill",
+     "young",
+     "len",
+     "ext",
+     "plate",
+     "range",
+     "habitat",
+     "nest",
+     "eggs",
+     "eggslook",
+     "chicks",
+     "cap604",
+     "cap605"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 342,
+   "parts": [
+    [
+     "Length 14.00-16.00; extent",
+     "about 3.00."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept whole: the length and the extent are kept as numbers of their own; the measures of the wing, the tail, the bill and the foot are left out"
+  },
+  {
+   "item": "nest4",
+   "leaf": 343,
+   "parts": [
+    [
+     "863 -dozen, 1.75-2.00",
+     "larger blotches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as cut: it began at the page number of the new page; the number of the eggs is kept over the page break (as “eggs”), their size and look as a passage of its own"
+  },
+  {
+   "item": "eggslook (as first read)",
+   "leaf": 343,
+   "parts": [
+    [
+     "1.75-2.00 X 1.20-1.3.5,",
+     "larger blotches."
+    ]
+   ],
+   "fixes": [
+    [
+     "1.75-2.00 X 1.20-1.3.5",
+     "1.75–2.00 × 1.20–1.35"
+    ],
+    [
+     "like aa average",
+     "like an average"
+    ]
+   ],
+   "why": "read and proved with the eggs' measures at its head; the second reader could not tell whether the stroke between 1.75 and 2.00 is the book's en dash or a hyphen, so the passage now begins after the measures and they are not shown"
+  }
+ ],
+ "uses": [
+  "look",
+  "white",
+  "bill",
+  "young",
+  "len",
+  "ext",
+  "plate",
+  "range",
+  "habitat",
+  "nest",
+  "eggs",
+  "eggslook",
+  "chicks",
+  "cap604",
+  "cap605"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Zapornia tabuensis",
+ "files": {
+  "sections/wikipedia/Spotless_crake.html": {
+   "url": "https://en.wikipedia.org/wiki/Spotless_crake",
+   "fetched": "2026-12-06T17:06:35Z",
+   "bytes": 179235,
+   "sha256": "cb19743cfad1c0eb72702c9f361963441b78bc862bea90af926382860f43899a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28122937.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28122937.json",
+   "fetched": "2026-12-05T03:06:40Z",
+   "bytes": 62926,
+   "sha256": "39fa2cb14c082029b7fc00c147e5f6e22cdaf98d4f51a5394ff563282bebd7e3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28122937.html": {
+   "url": "https://www.wikidata.org/wiki/Q28122937",
+   "fetched": "2026-12-06T17:07:02Z",
+   "bytes": 264416,
+   "sha256": "cbb8b7cde6145977470baf8ddfec536e7820cee77c08726fff0427f462b2fbd3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

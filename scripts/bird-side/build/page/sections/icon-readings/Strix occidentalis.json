@@ -1,0 +1,23 @@
+{
+ "bird": "Strix occidentalis",
+ "readings": [
+  {
+   "icon": "delapouite/squirrel",
+   "word": "northern flying squirrels",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a squirrel seen from the side, sitting upright and facing right, with a big bushy tail curled up behind its back, a small ear, an eye and its front paws held up to its mouth (could also be: a chipmunk (less likely; the big bushy tail says squirrel))",
+   "verdict": "stand-in",
+   "note": "The picture is an ordinary sitting squirrel with no gliding skin or spread limbs, so it shows a squirrel of the same sort but not a flying squirrel.",
+   "round": "icons-701"
+  },
+  {
+   "icon": "delapouite/rat",
+   "word": "woodrats",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a small rodent seen from the side, standing up on its hind legs and sniffing upward to the right, with a pointed snout, a small round ear, front paws held up and a long thin bare tail curled on the ground; the stout body and small ear make a rat likelier than a mouse (could also be: a mouse (nearly as likely; the two cannot be told apart for sure in this drawing))",
+   "verdict": "stand-in",
+   "note": "The picture is a plain rat-or-mouse rodent with a small ear and thin bare tail, the right sort of animal but not surely a rat and not marked as a woodrat (large ears, often a furry tail).",
+   "round": "icons-701"
+  }
+ ]
+}

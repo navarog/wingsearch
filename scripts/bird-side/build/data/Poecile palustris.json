@@ -1,0 +1,793 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Poecile palustris",
+ "common": "Marsh Tit",
+ "card": {
+  "id": 516,
+  "common": "Marsh Tit",
+  "set": "promoEurope",
+  "points": 1.0,
+  "wingspan_cm": 18,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The marsh tit is so similar to the willow tit that it was only classified as its own species in 1897.",
+  "power": "For each type of food in the personal supply of the player to your right, gain 1 food of that type from the general supply.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 247,
+   "page": "107",
+   "lines": [
+    [
+     247,
+     3
+    ],
+    [
+     247,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 247,
+     "page": "107",
+     "text_layer": "THE MARSH-TITMOUSE. Parus palustris, Linnaeus.",
+     "text": "THE MARSH-TITMOUSE. Parus palústris, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Parus palustris, Linnaeus",
+       "scan": "Parus palústris, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Marsh-Titmouse”, Parus palustris, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n246/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 247,
+   "page": "107",
+   "lines": [
+    [
+     247,
+     5
+    ],
+    [
+     247,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 247,
+     "page": "107",
+     "text_layer": "The Marsh-Titmouse is another of our resident species; but with the exception of the Crested Titmouse it is the least plentiful and the most local of the genus.",
+     "text": "The Marsh-Titmouse is another of our resident species; but with the exception of the Crested Titmouse it is the least plentiful and the most local of the genus.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n246/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n246/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 247,
+   "page": "107",
+   "lines": [
+    [
+     247,
+     7
+    ],
+    [
+     247,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 247,
+     "page": "107",
+     "text_layer": "Its name is somewhat misleading, for the bird may often be seen in orchards and gardens, and even in pine-woods; but it is partial to the vicinity of rivers, and to the alders and pollarded willows which flourish on swampy ground.",
+     "text": "Its name is somewhat misleading, for the bird may often be seen in orchards and gardens, and even in pine-woods; but it is partial to the vicinity of rivers, and to the alders and pollarded willows which flourish on swampy ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n246/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n246/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 247,
+   "page": "107",
+   "lines": [
+    [
+     247,
+     10
+    ],
+    [
+     247,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 247,
+     "page": "107",
+     "text_layer": "In England, and in suitable parts of Wales, it is fairly common; but in Scotland it is local, and was not known to breed to the north of the valley of the Forth, until in 1893, Mr. W. Evans found it nesting in Strathspey.",
+     "text": "In England, and in suitable parts of Wales, it is fairly common; but in Scotland it is local, and was not known to breed to the north of the valley of the Forth, until in 1893, Mr. W. Evans found it nesting in Strathspey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n246/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n246/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 248,
+   "page": "108",
+   "lines": [
+    [
+     248,
+     5
+    ],
+    [
+     248,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 248,
+     "page": "108",
+     "text_layer": "The typical form is distributed throughout Central and most of Western Europe down to the Pyrenees; but in Portugal it has not yet been identified, and in Spain, I only observed it at Granada and Cordova, as did the late Lord Lilford at Santander; while it is rare in Southern Italy and Greece.",
+     "text": "The typical form is distributed throughout Central and most of Western Europe down to the Pyrenees; but in Portugal it has not yet been identified, and in Spain, I only observed it at Granáda and Córdova, as did the late Lord Lilford at Santander; while it is rare in Southern Italy and Greece.",
+     "differences": [
+      {
+       "text_layer": "Granada",
+       "scan": "Granáda"
+      },
+      {
+       "text_layer": "Cordova",
+       "scan": "Córdova"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 248,
+   "page": "108",
+   "lines": [
+    [
+     248,
+     13
+    ],
+    [
+     248,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 248,
+     "page": "108",
+     "text_layer": "From the middle of April to May the Marsh-Titmouse makes its nest in holes in trees — especially willows and alders, in decayed stumps near the ground, or behind loose bark, or in burrows made by rats and mice in banks.",
+     "text": "From the middle of April to May the Marsh-Titmouse makes its nest in holes in trees—especially willows and alders, in decayed stumps near the ground, or behind loose bark, or in burrows made by rats and mice in banks.",
+     "differences": [
+      {
+       "text_layer": "trees — especially",
+       "scan": "trees—especially"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 248,
+   "page": "108",
+   "lines": [
+    [
+     248,
+     16
+    ],
+    [
+     248,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 248,
+     "page": "108",
+     "text_layer": "The bird has been observed to hew out its own abode, carefully removing in its bill the chips of wood that would otherwise betray the site, and leaving a very narrowentrance, although the hole is often of considerable size inside.",
+     "text": "The bird has been observed to hew out its own abode, carefully removing in its bill the chips of wood that would otherwise betray the site, and leaving a very narrow entrance, although the hole is often of considerable size inside.",
+     "differences": [
+      {
+       "text_layer": "narrowentrance",
+       "scan": "narrow entrance"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 248,
+   "page": "108",
+   "lines": [
+    [
+     248,
+     19
+    ],
+    [
+     248,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 248,
+     "page": "108",
+     "text_layer": "The nest itself is composed of moss, wool, rabbits' fur and hair felted together, and is often lined with willow-down; the 5-8 eggs are white, spotted with dull red — sometimes almost liver-colour: measurements •61 by '47 in.",
+     "text": "The nest itself is composed of moss, wool, rabbits’ fur and hair felted together, and is often lined with willow-down; the 5–8 eggs are white, spotted with dull red—sometimes almost liver-colour: measurements ·61 by ·47 in.",
+     "differences": [
+      {
+       "text_layer": "rabbits'",
+       "scan": "rabbits’"
+      },
+      {
+       "text_layer": "red — sometimes",
+       "scan": "red—sometimes"
+      },
+      {
+       "text_layer": "•61 by '47",
+       "scan": "·61 by ·47"
+      },
+      {
+       "text_layer": "5-8",
+       "scan": "5–8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 248,
+   "page": "108",
+   "lines": [
+    [
+     248,
+     23
+    ],
+    [
+     248,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 248,
+     "page": "108",
+     "text_layer": "The alarm-note is a rapidly uttered tay, tay, tay, tay, much more metallic than in other species; the song being a simple sis, sis, sis, see.",
+     "text": "The alarm-note is a rapidly uttered tay, tay, tay, tay, much more metallic than in other species; the song being a simple sis, sis, sis, see.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 248,
+   "page": "108",
+   "lines": [
+    [
+     248,
+     25
+    ],
+    [
+     248,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 248,
+     "page": "108",
+     "text_layer": "The food consists largely of insects, in pursuit of which the bird has been seen to thrust its bill under the scales of the rough bark of a Scotch fir, and to prize them off with a forcible jerk; in the autumn and winter however, seeds (especially those of the sun-flower), beech-mast and berries are consumed; the bird holding them in its claw like a parrot, while getting out the edible parts.",
+     "text": "The food consists largely of insects, in pursuit of which the bird has been seen to thrust its bill under the scales of the rough bark of a Scotch fir, and to prize them off with a forcible jerk; in the autumn and winter however, seeds (especially those of the sun-flower), beech-mast and berries are consumed; the bird holding them in its claw like a parrot, while getting out the edible parts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 248,
+   "page": "108",
+   "lines": [
+    [
+     248,
+     31
+    ],
+    [
+     248,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 248,
+     "page": "108",
+     "text_layer": "Its habits during the breeding-season are more retiring than those of other Tits.",
+     "text": "Its habits during the breeding-season are more retiring than those of other Tits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 248,
+   "page": "108",
+   "lines": [
+    [
+     248,
+     33
+    ],
+    [
+     248,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 248,
+     "page": "108",
+     "text_layer": "Adult: upper part of head and nape glossy black; cheeks dull white, turning to buff on the sides of the neck; back olive-brown, inclining to grey in Continental specimens; rump rather browner olive; quills and tail ash-brown with the outer margins paler; chin and throat black; remaining under parts dull white, turning to buff on the flanks; bill black; legs and feet lead-colour.",
+     "text": "Adult: upper part of head and nape glossy black; cheeks dull white, turning to buff on the sides of the neck; back olive-brown, inclining to grey in Continental specimens; rump rather browner olive; quills and tail ash-brown with the outer margins paler; chin and throat black; remaining under parts dull white, turning to buff on the flanks; bill black; legs and feet lead-colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 248,
+   "page": "108",
+   "lines": [
+    [
+     248,
+     38
+    ],
+    [
+     248,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 248,
+     "page": "108",
+     "text_layer": "Length 4*5 in.; wing to the tips of the 4th — 5th, and longest quills 2*45 in.",
+     "text": "Length 4·5 in.; wing to the tips of the 4th—5th, and longest quills 2·45 in.",
+     "differences": [
+      {
+       "text_layer": "4*5",
+       "scan": "4·5"
+      },
+      {
+       "text_layer": "4th — 5th",
+       "scan": "4th—5th"
+      },
+      {
+       "text_layer": "2*45",
+       "scan": "2·45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 248,
+   "page": "108",
+   "lines": [
+    [
+     248,
+     38
+    ],
+    [
+     248,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 248,
+     "page": "108",
+     "text_layer": "Length 4*5 in.",
+     "text": "Length 4·5 in.",
+     "differences": [
+      {
+       "text_layer": "4*5",
+       "scan": "4·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up"
+   ],
+   "label": "Length",
+   "value": "4·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "11.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 248,
+   "page": "108",
+   "lines": [
+    [
+     248,
+     39
+    ],
+    [
+     248,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 248,
+     "page": "108",
+     "text_layer": "wing to the tips of the 4th — 5th, and longest quills 2*45 in.",
+     "text": "wing to the tips of the 4th—5th, and longest quills 2·45 in.",
+     "differences": [
+      {
+       "text_layer": "4th — 5th",
+       "scan": "4th—5th"
+      },
+      {
+       "text_layer": "2*45",
+       "scan": "2·45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n247/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "2·45",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "6.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat2",
+     "nest1",
+     "range3",
+     "nest2",
+     "nest3",
+     "nest4",
+     "voice1",
+     "food1",
+     "nest5",
+     "size1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 247,
+   "parts": [
+    "In Mull it was abundant in October 1878."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 247,
+   "parts": [
+    [
+     "Nevertheless those ornithologists",
+     "as marked."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 248,
+   "parts": [
+    [
+     "In Scandinavia north",
+     "to Japan."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 248,
+   "parts": [
+    [
+     "In the latter",
+     "stout bill."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat2",
+  "nest1",
+  "range3",
+  "nest2",
+  "nest3",
+  "nest4",
+  "voice1",
+  "food1",
+  "nest5",
+  "size1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

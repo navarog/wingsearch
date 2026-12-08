@@ -1,0 +1,102 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals: ANTHORNIS MELANURA. with a full stop, then (BELL-BIRD.) in brackets with hyphen and the full stop inside.",
+   "words": "ANTHORNIS MELANURA. (BELL-BIRD.)"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "A small blot or stain lies over the y of the word by (before the northern); the word still reads by.",
+   "words": "Of the above names, Korimako is most generally used by the northern and Makomako by the southern tribes."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All figures read twice; every decimal point is a raised point: 7·75, 3·4, 3·6, ·6, ·75, 1, ·6, ·75. feathers is divided fea-thers at the line end.",
+   "words": "Total length 7·75 inches; wing, from flexure, 3·4; tail, to the extremity of lateral feathers, 3·6; bill, along the ridge ·6, along the edge of lower mandible ·75; tarsus 1; middle toe and claw ·6; hind toe and claw ·75."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "The print has a closing double quotation mark after sound. which lies after the last word given and was not compared.",
+   "words": "This wild melody was infinitely superior to any that we had ever heard of the same kind; it seemed to be like small bells most exquisitely tuned, and perhaps the distance and the water between might be no small advantage to the sound."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In the Waikato it is comparatively scarce, on the East Coast it is only rarely met with, and from the woods north of Auckland it has disappeared altogether."
+  },
+  "voice5-1": {
+   "same": true,
+   "note": "Curly double quotation marks round Bell-bird (set with spaces inside the marks in the print), followed directly by a long dash and so-called with a hyphen.",
+   "words": "But to resume our history of the “Bell-bird”—so-called from the fanciful resemblance of one of its notes to the distant tolling of a bell."
+  },
+  "voice9-1": {
+   "same": true,
+   "words": "It ought to be mentioned, moreover, that both sexes sing."
+  },
+  "voice10-1": {
+   "same": true,
+   "note": "Curly apostrophe in policeman's, as in the words.",
+   "words": "When alarmed or excited, they utter a strain of notes which I can only compare to the sound produced by a policeman’s rattle quickly revolved."
+  },
+  "food6-1": {
+   "same": true,
+   "note": "Coprosma lucida is in italics in the print (type style).",
+   "words": "Its food consists of minute flies and insects, as well as small berries, such as those of the karamu (Coprosma lucida) and other shrubs, and the honey of various kinds of bush-flowers."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "When feeding on the latter, it may be seen hanging by the feet in all positions from the slight flower-bearing twigs, while the slender bill, with the pencilled tongue protruded, is thrust into the corolla of each flower in quick succession."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "sometimes is divided some-times at the line end.",
+   "words": "The Bell-bird commences breeding towards the end of September or early in October, and sometimes even as late as November and December."
+  },
+  "nest9-1": {
+   "same": true,
+   "words": "It seems probable, therefore, that this species rears two broods in the year."
+  },
+  "nest11-1": {
+   "same": true,
+   "words": "It is a common thing to find four or five old nests of former years in the immediate vicinity of the occupied one, as if the birds formed an attachment for a locality once chosen as a breeding-place. The nest is a rather loose structure, composed externally of small dry twigs, sometimes interlaced with the wiry stems of the bush convolvulus, over which there is a layer of fine grass disposed in a concave form, and then deeply lined with feathers."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Raised points in ·88 and ·65; semicolon after four; ovoido-conical with a hyphen.",
+   "words": "The eggs are usually three in number, but sometimes four; broadly elliptical or slightly ovoido-conical in shape, and measuring ·88 inch in length by ·65 in breadth."
+  },
+  "nest12-1": {
+   "same": true,
+   "words": "In the selection of feathers for the lining of its nest, this bird shows an extraordinary love of decoration, the preference being given to those of striking colours."
+  },
+  "len1-1": {
+   "same": true,
+   "note": "The line opens with 'Adult male.' in italics, capital A, small m, full stop after it; clearly printed.",
+   "words": "Adult male."
+  },
+  "dying1-1": {
+   "same": true,
+   "words": "This species, formerly very plentiful in every part of the country, appears to be rapidly dying out."
+  },
+  "song1-1": {
+   "same": true,
+   "note": "Parson bird is printed as two words without a hyphen; no commas round though simple; semicolon after chimed.",
+   "words": "Its ordinary song is not unlike that of the Tui or Parson bird, but is more mellifluous. Its notes though simple are varied and sweetly chimed; and as the bird is of social habits, the morning anthem, in which scores of these sylvan choristers perform together, is a concert of eccentric parts, producing a wild but pleasing melody."
+  },
+  "flight1-1": {
+   "same": true,
+   "words": "The flight of this bird is undulating, but very rapid, the wings and tail being alternately opened to their full extent and sharply closed."
+  },
+  "site1-1": {
+   "same": true,
+   "note": "Rubus australis is in italics in the print (type style).",
+   "words": "Its nest may be looked for in deep wooded gullies and in the low brushwood along the outskirts of the forest. It is usually placed in the fork of a low branch, and the bird in selecting a site seems generally to prefer those bushes over which the native bramble (Rubus australis) has thrown a protecting mantle."
+  },
+  "len1-2": {
+   "same": true,
+   "note": "Print reads 'Total length 7·75 inches ;' with capital T; the point between 7 and 75 stands raised above the foot of the figures (as it also does in '3·4' on the same line), so it is a raised point and not a full stop. The cut-out is small, but the figures 7, 7, 5 are plain.",
+   "words": "Total length 7·75 inches"
+  }
+ }
+}

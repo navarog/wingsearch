@@ -1,0 +1,749 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Strix nebulosa",
+ "common": "Great Grey Owl",
+ "card": {
+  "id": 479,
+  "common": "Great Grey Owl",
+  "set": "promoCA",
+  "points": 8.0,
+  "wingspan_cm": 142,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Recognizable by its distinctive facial disk, this formidable raptor is the largest owl by length.",
+  "power": "Draw and discard 5 [card] from the deck. For each [rodent] in their food costs, cache 1 [rodent] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     1
+    ],
+    [
+     117,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "S. cine'rea. (Lat. cinerea, asliy.) Great Gray Owl. Spectral Owl.",
+     "text": "S. cine'rea. (Lat. cinerea, ashy.) Great Gray Owl. Spectral Owl.",
+     "differences": [
+      {
+       "text_layer": "asliy",
+       "scan": "ashy"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. cinerea, “Great Gray Owl” or “Spectral Owl”: the card's bird under the name the book gives it",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "feet",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     1
+    ],
+    [
+     117,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "Feet completely feathered to claws; bill auJ eyes yellow;",
+     "text": "Feet completely feathered to claws; bill and eyes yellow;",
+     "differences": [
+      {
+       "text_layer": "auJ",
+       "scan": "and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "above",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     2
+    ],
+    [
+     117,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "Entire upper parts dark brown, mottled with grayish-white in confused and intricate pattern, reducible in general to dissipation of bars.",
+     "text": "Entire upper parts dark brown, mottled with grayish-white in confused and intricate pattern, reducible in general to dissipation of bars.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "disc",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     6
+    ],
+    [
+     117,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "The great facial disc watered with dark hwwn and light gray in regular rings concentric with eacli eye, the outermost ring dark brown and stronger than the rest, bounded below with a ragged white collar.",
+     "text": "The great facial disc watered with dark brown and light gray in regular rings concentric with each eye, the outermost ring dark brown and stronger than the rest, bounded below with a ragged white collar.",
+     "differences": [
+      {
+       "text_layer": "hwwn",
+       "scan": "brown"
+      },
+      {
+       "text_layer": "eacli",
+       "scan": "each"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     8
+    ],
+    [
+     117,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "Length 2 feet or more",
+     "text": "Length 2 feet or more",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "label": "Length",
+   "value": "2",
+   "unit": "feet",
+   "qualifier": "or more",
+   "qualifier_place": "after",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "61.0",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     8
+    ],
+    [
+     117,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "extent about 5 feet",
+     "text": "extent about 5 feet",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "5",
+   "unit": "feet",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "152.4",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "immense",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     9
+    ],
+    [
+     117,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "An immense Owl, one of the largest of all,",
+     "text": "An immense Owl, one of the largest of all,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     10
+    ],
+    [
+     117,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "inhabiting Northern N. Am., straying irregularly south into the U. S. in winter, to southern New England, New York, New Jersey, Ohio, Illinois, Dakota, Montana, Wyoming, Idalio, Oregon, and nortliern California; common in wooded regions of the fur countries and Alaska, but not frequenting the barren grounds.",
+     "text": "inhabiting Northern N. Am., straying irregularly south into the U. S. in winter, to southern New England, New York, New Jersey, Ohio, Illinois, Dakota, Montana, Wyoming, Idaho, Oregon, and northern California; common in wooded regions of the fur countries and Alaska, but not frequenting the barren grounds.",
+     "differences": [
+      {
+       "text_layer": "Idalio",
+       "scan": "Idaho"
+      },
+      {
+       "text_layer": "nortliern",
+       "scan": "northern"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     13
+    ],
+    [
+     117,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "Nest in trees, of sticks, mosses, and feathers;",
+     "text": "Nest in trees, of sticks, mosses, and feathers;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     14
+    ],
+    [
+     117,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "eggs 2, 3, or 4,",
+     "text": "eggs 2, 3, or 4,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggslook",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     14
+    ],
+    [
+     117,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "not equal-ended and rather small for the bird's apparent dimensions, about 2.1.5 X 1-70,",
+     "text": "not equal-ended and rather small for the bird’s apparent dimensions, about 2.15 × 1.70,",
+     "differences": [
+      {
+       "text_layer": "2.1.5 X 1-70",
+       "scan": "2.15 × 1.70"
+      },
+      {
+       "text_layer": "bird's",
+       "scan": "bird’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "season",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     15
+    ],
+    [
+     117,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "laid from April to July.",
+     "text": "laid from April to July.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wood",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     15
+    ],
+    [
+     117,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "Like others of the genus it is a wood Owl;",
+     "text": "Like others of the genus it is a wood Owl;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "prey",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 117,
+   "page": "637",
+   "lines": [
+    [
+     117,
+     16
+    ],
+    [
+     117,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "637",
+     "text_layer": "while its prowess enables it to prey upon creatures up to the size of Grouse and Hares.",
+     "text": "while its prowess enables it to prey upon creatures up to the size of Grouse and Hares.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "feet",
+     "above",
+     "disc",
+     "len",
+     "ext",
+     "immense",
+     "range",
+     "nest",
+     "eggs",
+     "eggslook",
+     "season",
+     "wood",
+     "prey"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 117,
+   "parts": [
+    [
+     "feathered to claws;",
+     "inner webs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as cut: it began in the middle of the sentence; the feet, the bill and the eyes are kept from the sentence's first word (as “feet”), the cut of the primaries is left out"
+  },
+  {
+   "item": "size2",
+   "leaf": 117,
+   "parts": [
+    [
+     "Under parts of",
+     "on feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the upper parts and the facial disc are the two passages of look"
+  },
+  {
+   "item": "size3",
+   "leaf": 117,
+   "parts": [
+    [
+     "Length 2 feet",
+     "without cere."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept whole: the length and the extent are kept as numbers of their own; the measures of the wing, the tail and the bill are left out"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 117,
+   "parts": [
+    [
+     "An immense Owl,",
+     "barren grounds."
+    ]
+   ],
+   "why": "proposed by the chooser and kept as two passages: the bird's size in the book's words, and the range whole"
+  },
+  {
+   "item": "nest1",
+   "leaf": 117,
+   "parts": [
+    [
+     "Nest in trees,",
+     "to July."
+    ]
+   ],
+   "why": "proposed by the chooser and kept as four passages: the nest, the number of the eggs, their look and size, the season"
+  },
+  {
+   "item": "food1",
+   "leaf": 117,
+   "parts": [
+    [
+     "Like others of",
+     "and Hares."
+    ]
+   ],
+   "why": "proposed by the chooser and kept as two passages: the woods, and the prey"
+  }
+ ],
+ "uses": [
+  "feet",
+  "above",
+  "disc",
+  "len",
+  "ext",
+  "immense",
+  "range",
+  "nest",
+  "eggs",
+  "eggslook",
+  "season",
+  "wood",
+  "prey"
+ ]
+}

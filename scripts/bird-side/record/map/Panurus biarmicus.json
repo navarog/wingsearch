@@ -1,0 +1,120 @@
+{
+ "bird": "Panurus biarmicus",
+ "fills": [
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland",
+   "fact": "map2"
+  },
+  {
+   "area": "NLD",
+   "kind": "lives",
+   "words": "rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland",
+   "fact": "map2"
+  },
+  {
+   "area": "POL",
+   "kind": "lives",
+   "words": "It is found in suitable situations in Poland, Austro-Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia",
+   "fact": "map3"
+  },
+  {
+   "area": "AUT",
+   "kind": "lives",
+   "words": "It is found in suitable situations in Poland, Austro-Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia",
+   "fact": "map3"
+  },
+  {
+   "area": "HUN",
+   "kind": "lives",
+   "words": "It is found in suitable situations in Poland, Austro-Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia",
+   "fact": "map3"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "It is found in suitable situations in Poland, Austro-Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia",
+   "fact": "map3"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "It is found in suitable situations in Poland, Austro-Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "all-year",
+   "words": "a resident species in England",
+   "fact": "map1"
+  },
+  {
+   "area": "ESP",
+   "kind": "lives",
+   "words": "Spain, France",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FRA",
+   "kind": "lives",
+   "words": "Spain, France",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DNK",
+   "kind": "breeds",
+   "words": "Denmark and Sweden",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Denmark and Sweden",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FIN",
+   "kind": "breeds",
+   "words": "Finland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the former breeding-grounds of the Bearded Tit in Sussex, Kent, Essex, Cambridgeshire, Huntingdonshire and Lincolnshire; perhaps—aided by the greed of collectors—even in Suffolk",
+   "why": "the book says its breeding-grounds there were destroyed; these are counties, for which the map’s set has no areas",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Broad-district of Norfolk, with, perhaps, one locality in Devonshire",
+   "why": "a district of one county and, with a “perhaps”, one spot in another; the map’s set has no area for either county",
+   "fact": "nd2"
+  },
+  {
+   "words": "An exceptional wanderer to Heligoland",
+   "why": "the book has it there only as an exceptional wanderer, a straggler; and no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand",
+   "why": "marshes beside two seas, and two names that no area of the map’s set has",
+   "fact": "nd4"
+  },
+  {
+   "words": "from England eastward to Central Asia",
+   "why": "a direction with its two ends (“from … eastward to”), said of how the colour of specimens changes; England is filled for other words of the book, Central Asia is not filled",
+   "fact": "nd5"
+  },
+  {
+   "words": "visiting Belgium in autumn and Luxembourg in winter",
+   "why": "the book has the bird only visit these two lands, the one in autumn and the other in winter; the map has no colour for a visit",
+   "fact": "nd6"
+  }
+ ]
+}

@@ -1,0 +1,1064 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pluvialis dominica",
+ "common": "American Golden-Plover",
+ "card": {
+  "id": 602,
+  "common": "American Golden-Plover",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 66,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These birds breed in the Arctic, then fly straight to South America over the Atlantic Ocean.",
+  "power": "Lay 1 [egg] on a bird with no [egg].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 251,
+   "page": "771",
+   "lines": [
+    [
+     251,
+     40
+    ],
+    [
+     251,
+     45
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 251,
+     "page": "771",
+     "text_layer": "C. dominicus. (Lat. dominicus, of St. Domingo. Figs. 521,522.) AMERICAN Golden Plover. Common Plover. Three-toed Plover. Whistling Plover. Alwar- GRiM Plover. Spotted Plover. Field Plover. Green Plover. Green-hack. Bras.s-back. Gkken-iieai). Black-breast. Pale-brea.st. Muddy-belly. Billhead. Toad-head. IIawk's-eve. Squealer. Pa.sture-bird. Field-bird. Fro.st- BIRD. Tkout-bird. PuAiuiE PiCEOX.",
+     "text": "C. domi'nicus. (Lat. dominicus, of St. Domingo. Figs. 521, 522.) American Golden Plover. Common Plover. Three-toed Plover. Whistling Plover. Alwargrim Plover. Spotted Plover. Field Plover. Green Plover. Green-back. Brass-back. Green-head. Black-breast. Pale-breast. Muddy-belly. Bull-head. Toad-head. Hawk’s-eye. Squealer. Pasture-bird. Field-bird. Frost-bird. Trout-bird. Prairie Pigeon.",
+     "differences": [
+      {
+       "text_layer": "C. dominicus.",
+       "scan": "C. domi'nicus."
+      },
+      {
+       "text_layer": "521,522.)",
+       "scan": "521, 522.)"
+      },
+      {
+       "text_layer": "AMERICAN Golden",
+       "scan": "American Golden"
+      },
+      {
+       "text_layer": "Alwar- GRiM",
+       "scan": "Alwargrim"
+      },
+      {
+       "text_layer": "Green-hack",
+       "scan": "Green-back"
+      },
+      {
+       "text_layer": "Bras.s-back",
+       "scan": "Brass-back"
+      },
+      {
+       "text_layer": "Gkken-iieai)",
+       "scan": "Green-head"
+      },
+      {
+       "text_layer": "Pale-brea.st",
+       "scan": "Pale-breast"
+      },
+      {
+       "text_layer": "Billhead",
+       "scan": "Bull-head"
+      },
+      {
+       "text_layer": "IIawk's-eve",
+       "scan": "Hawk's-eye"
+      },
+      {
+       "text_layer": "Pa.sture-bird",
+       "scan": "Pasture-bird"
+      },
+      {
+       "text_layer": "Fro.st- BIRD",
+       "scan": "Frost-bird"
+      },
+      {
+       "text_layer": "Tkout-bird",
+       "scan": "Trout-bird"
+      },
+      {
+       "text_layer": "PuAiuiE PiCEOX",
+       "scan": "Prairie Pigeon"
+      },
+      {
+       "text_layer": "Hawk's",
+       "scan": "Hawk’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. dominicus, “American Golden Plover”: the card's bird under the name the book gives it",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n250/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 15 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "spangled",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 251,
+   "page": "771",
+   "lines": [
+    [
+     251,
+     45
+    ],
+    [
+     251,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 251,
+     "page": "771",
+     "text_layer": "^ 9 . •\" suMimer: Upper jiarts blackish, everywhere spangled with golden-yellow, and mostly also with white,",
+     "text": "♂ ♀, in summer: Upper parts blackish, everywhere spangled with golden-yellow, and mostly also with white,",
+     "differences": [
+      {
+       "text_layer": "^ 9 . •\" suMimer:",
+       "scan": "♂ ♀, in summer:"
+      },
+      {
+       "text_layer": "jiarts",
+       "scan": "parts"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n250/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n250/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "black",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 251,
+   "page": "771",
+   "lines": [
+    [
+     251,
+     45
+    ],
+    [
+     251,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 251,
+     "page": "771",
+     "text_layer": "^ 9 . •\" suMimer:",
+     "text": "♂ ♀, in summer:",
+     "differences": [
+      {
+       "text_layer": "^ 9 . •\" suMimer:",
+       "scan": "♂ ♀, in summer:"
+      }
+     ]
+    },
+    {
+     "leaf": 251,
+     "page": "771",
+     "text_layer": "Region immediately iironnd bill, sides of head to include eyes, and entire nn.ler parts, glossy brownish-blatdv.",
+     "text": "Region immediately around bill, sides of head to include eyes, and entire under parts, glossy brownish-black.",
+     "differences": [
+      {
+       "text_layer": "iironnd",
+       "scan": "around"
+      },
+      {
+       "text_layer": "nn.ler",
+       "scan": "under"
+      },
+      {
+       "text_layer": "brownish-blatdv",
+       "scan": "brownish-black"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n250/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n250/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lining",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 251,
+   "page": "771",
+   "lines": [
+    [
+     251,
+     45
+    ],
+    [
+     251,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 251,
+     "page": "771",
+     "text_layer": "^ 9 . •\" suMimer:",
+     "text": "♂ ♀, in summer:",
+     "differences": [
+      {
+       "text_layer": "^ 9 . •\" suMimer:",
+       "scan": "♂ ♀, in summer:"
+      }
+     ]
+    },
+    {
+     "leaf": 251,
+     "page": "771",
+     "text_layer": "Lining of tcings, and axillars, sootg-grag or ajilig (neither black nor white).",
+     "text": "Lining of wings, and axillars, sooty-gray or ashy (neither black nor white).",
+     "differences": [
+      {
+       "text_layer": "tcings",
+       "scan": "wings"
+      },
+      {
+       "text_layer": "sootg-grag or ajilig",
+       "scan": "sooty-gray or ashy"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n250/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n250/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 251,
+   "page": "771",
+   "lines": [
+    [
+     251,
+     45
+    ],
+    [
+     252,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 251,
+     "page": "771",
+     "text_layer": "^ 9 . •\" suMimer:",
+     "text": "♂ ♀, in summer:",
+     "differences": [
+      {
+       "text_layer": "^ 9 . •\" suMimer:",
+       "scan": "♂ ♀, in summer:"
+      }
+     ]
+    },
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "Length 10.00- ^^~ / - - 11.00",
+     "text": "Length 10.00–11.00",
+     "differences": [
+      {
+       "text_layer": "10.00- ^^~ / - - 11.00",
+       "scan": "10.00–11.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n250/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n250/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "label": "Length",
+   "value": "10.00–11.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4–27.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 251,
+   "page": "771",
+   "lines": [
+    [
+     251,
+     45
+    ],
+    [
+     252,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 251,
+     "page": "771",
+     "text_layer": "^ 9 . •\" suMimer:",
+     "text": "♂ ♀, in summer:",
+     "differences": [
+      {
+       "text_layer": "^ 9 . •\" suMimer:",
+       "scan": "♂ ♀, in summer:"
+      }
+     ]
+    },
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "extent 22.50",
+     "text": "extent 22.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n250/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n250/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "22.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "57.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "winter",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 252,
+   "page": "772",
+   "lines": [
+    [
+     252,
+     12
+    ],
+    [
+     252,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "(J 9 , in winter, and young, much alike, very diflferent from breeding dress: Upper parts much as before, but colors not so pure and intense; the spangling mostly golden or somewhat greenish-yellow^ with little white if any.",
+     "text": "♂ ♀, in winter, and young, much alike, very different from breeding dress: Upper parts much as before, but colors not so pure and intense; the spangling mostly golden or somewhat greenish-yellow, with little white if any.",
+     "differences": [
+      {
+       "text_layer": "(J 9 , in winter",
+       "scan": "♂ ♀, in winter"
+      },
+      {
+       "text_layer": "diflferent",
+       "scan": "different"
+      },
+      {
+       "text_layer": "greenish-yellow^",
+       "scan": "greenish-yellow,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "under",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 252,
+   "page": "772",
+   "lines": [
+    [
+     252,
+     12
+    ],
+    [
+     252,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "(J 9 , in winter, and young, much alike, very diflferent from breeding dress:",
+     "text": "♂ ♀, in winter, and young, much alike, very different from breeding dress:",
+     "differences": [
+      {
+       "text_layer": "(J 9 , in winter",
+       "scan": "♂ ♀, in winter"
+      },
+      {
+       "text_layer": "diflferent",
+       "scan": "different"
+      }
+     ]
+    },
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "the chief difference is in the under parts, which have no black, being grayishwhite, clearest on chin, belly, and crissum, throat and sides of head streaked, breast and sides of neck and body mottled, with dark grayish-brown.",
+     "text": "the chief difference is in the under parts, which have no black, being grayish-white, clearest on chin, belly, and crissum, throat and sides of head streaked, breast and sides of neck and body mottled, with dark grayish-brown.",
+     "differences": [
+      {
+       "text_layer": "grayishwhite",
+       "scan": "grayish-white"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "muddy",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 252,
+   "page": "772",
+   "lines": [
+    [
+     252,
+     32
+    ],
+    [
+     252,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "This is the muddy-bellied state in which the Golden Plover is generally seen in the U. S., though beautiful black -bellied birds with pure silver and gold spangles may be found late in the vernal migration.",
+     "text": "This is the muddy-bellied state in which the Golden Plover is generally seen in the U. S., though beautiful black-bellied birds with pure silver and gold spangles may be found late in the vernal migration.",
+     "differences": [
+      {
+       "text_layer": "black -bellied",
+       "scan": "black-bellied"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eating",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 252,
+   "page": "772",
+   "lines": [
+    [
+     252,
+     36
+    ],
+    [
+     252,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "Young of the first autumn, which make the best eating, are not certainly distinguishable from old birds of the same season and of winter;",
+     "text": "Young of the first autumn, which make the best eating, are not certainly distinguishable from old birds of the same season and of winter;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "downy",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 252,
+   "page": "772",
+   "lines": [
+    [
+     252,
+     42
+    ],
+    [
+     252,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "Downy young are yellow above, varied with black, an eye spot and the under parts white.",
+     "text": "Downy young are yellow above, varied with black, an eye spot and the under parts white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 252,
+   "page": "772",
+   "lines": [
+    [
+     252,
+     43
+    ],
+    [
+     252,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "North America at large — in fact, most of Western Hemisphere; breeds in Arctic regions; passes N. and S. in spring and fall, formerly in great waves and affording fine sport at the latter season.",
+     "text": "North America at large — in fact, most of Western Hemisphere; breeds in Arctic regions; passes N. and S. in spring and fall, formerly in great waves and affording fine sport at the latter season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 252,
+   "page": "772",
+   "lines": [
+    [
+     252,
+     46
+    ],
+    [
+     252,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "Eggs 4,",
+     "text": "Eggs 4,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggsize",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 252,
+   "page": "772",
+   "lines": [
+    [
+     252,
+     47
+    ],
+    [
+     252,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "size 1.80-2.00 X 1-30-1.35.",
+     "text": "size 1.80–2.00 × 1.30–1.35.",
+     "differences": [
+      {
+       "text_layer": "1.80-2.00 X 1-30-1.35",
+       "scan": "1.80–2.00 × 1.30–1.35"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "field",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 252,
+   "page": "772",
+   "lines": [
+    [
+     252,
+     47
+    ],
+    [
+     252,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "This is the usual \"fieldplover\" of sportsmen; a well-known and highly esteemed game-bird,",
+     "text": "This is the usual “field-plover” of sportsmen; a well-known and highly esteemed game-bird,",
+     "differences": [
+      {
+       "text_layer": "\"fieldplover\"",
+       "scan": "“field-plover”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "names",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 252,
+   "page": "772",
+   "lines": [
+    [
+     252,
+     48
+    ],
+    [
+     252,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "with a profusion of vernacular names, some of them very pat, and some shared with Squatarola; \"prairie-pigeon\" is only heard in the West, and even there is oftener applied to Bartram's Sandpiper.",
+     "text": "with a profusion of vernacular names, some of them very pat, and some shared with Squatarola; “prairie-pigeon” is only heard in the West, and even there is oftener applied to Bartram’s Sandpiper.",
+     "differences": [
+      {
+       "text_layer": "\"prairie-pigeon\"",
+       "scan": "“prairie-pigeon”"
+      },
+      {
+       "text_layer": "Bartram's",
+       "scan": "Bartram’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap521",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 252,
+   "page": "772",
+   "lines": [
+    [
+     252,
+     40
+    ],
+    [
+     252,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "Fig. 521.— Golden Plover, in fall or winter, reduced.",
+     "text": "Fig. 521. — Golden Plover, in fall or winter, reduced.",
+     "differences": [
+      {
+       "text_layer": "Fig. 521.— Golden",
+       "scan": "Fig. 521. — Golden"
+      }
+     ]
+    },
+    {
+     "leaf": 252,
+     "page": "772",
+     "text_layer": "(From Nuttali, after —?)",
+     "text": "(From Nuttall, after —— ?)",
+     "differences": [
+      {
+       "text_layer": "Nuttali",
+       "scan": "Nuttall"
+      },
+      {
+       "text_layer": "after —?)",
+       "scan": "after —— ?)"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n251/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account, among the lines of the text beside it in the text layer",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "spangled",
+     "black",
+     "lining",
+     "len",
+     "ext",
+     "winter",
+     "under",
+     "muddy",
+     "eating",
+     "downy",
+     "range",
+     "eggs",
+     "eggsize",
+     "field",
+     "names",
+     "cap521"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 252,
+   "parts": [
+    [
+     "Secondaries and many",
+     "of back."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the pattern of the wing feathers, with the text layer's reading of the figure beside it among the words"
+  },
+  {
+   "item": "size1",
+   "leaf": 252,
+   "parts": [
+    "Bill and feet -^^g=-T^S -^ black."
+   ],
+   "why": "proposed by the chooser and not kept: the text layer's reading of the figure beside it stands among the words"
+  },
+  {
+   "item": "size2",
+   "leaf": 252,
+   "parts": [
+    [
+     "Length 10.00- ^^~",
+     "claw 1.20."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the measures of seven body parts in one passage; the length and the extent are kept as numbers of their own"
+  },
+  {
+   "item": "range2",
+   "leaf": 252,
+   "parts": [
+    [
+     "Young of the",
+     "the breast."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as it stood: the caption of Fig. 521 stands among its lines in the text layer; its first half is kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 252,
+   "parts": [
+    [
+     "Eggs 4, similar",
+     "X 1-30-1.35."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as it stood: the number of eggs and their size are kept as passages of their own"
+  },
+  {
+   "item": "size3",
+   "leaf": 252,
+   "parts": [
+    [
+     "Similar; more suffused",
+     "smaller; length"
+    ],
+    {
+     "leaf": 253,
+     "p": [
+      "CHAR A DRIIDJZ",
+      "bill 0.90."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept: of the subspecies C. d. fulvus, the Asiatic Golden Plover, whose paragraph begins there"
+  }
+ ],
+ "uses": [
+  "spangled",
+  "black",
+  "lining",
+  "len",
+  "ext",
+  "winter",
+  "under",
+  "muddy",
+  "eating",
+  "downy",
+  "range",
+  "eggs",
+  "eggsize",
+  "field",
+  "names",
+  "cap521"
+ ]
+}

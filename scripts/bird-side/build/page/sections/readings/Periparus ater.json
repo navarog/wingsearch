@@ -1,0 +1,863 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Periparus ater",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The coal tit’s head is black, with a large white spot on the nape. That spot marks it out.",
+   "key_sha256": "d6f780c409d0de72552dfaa40d5a586d5b08e2b1b59060d8ced0b5cba39ecf15",
+   "note": "The grounds say it 'has a distinctive […]'. 'Marks it out' is a plain way of saying 'distinctive'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book says the white patch on the nape readily tells the Coal-Tit from the Marsh-Tit.",
+   "key_sha256": "11ef28c6061239c05eec347e8b637337f61f797251e2c8a3537c10ff6563dd0b",
+   "note": "Saunders, 1899, says 'The white patch on the nape readily distinguishes the Coal-Tit from the Marsh-Tit'. The book and the year are named rightly.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The bright white nape is one striking feature. Another is the white tips on feathers of the wing, which show as two bars.",
+   "key_sha256": "ae7e330919a7540831bff76782d3dad124c8ec4939487ae4ef5da53b59291f9b",
+   "note": "The grounds say 'brilliant white nape […]'. 'Feathers of the wing' is a plainer word for the coverts and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "len",
+   "kind": "fig",
+   "round": "631",
+   "verdict": "true",
+   "line": "How long: 10–11.5 cm",
+   "key_sha256": "eb30ca5681b61f9cee3c052d1675c24edb9cb0451f71c0e79b981b2556c329f6",
+   "note": "The grounds say '10–11.5 cm […]'. The number, the unit and the span all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "look1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An adult is glossy blue-black on the throat, neck and head. Its face is off-white at the sides, tinged yellow or grey depending on the subspecies.",
+   "key_sha256": "f4cf11eeb2603636dc3eea0e19f8a65ed46fa63513d16c8502e3cd844c1358a0",
+   "note": "The grounds say the head, throat […], and the off-white […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "look2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The belly side is whitish, and the flanks range from buff to rufous.",
+   "key_sha256": "569446e337f69855348bf3605dc236b22cc415b4e0fcb717157fd9e2e27cd748",
+   "note": "The grounds say 'The underparts are […]'. 'Belly side' is a plain word for underparts.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Typically it lives in temperate, humid conifer forest. Apart from that, it is not fussy about the kind of place.",
+   "key_sha256": "d3bddce56422808e2463f9bc2a32c77897df68ddcff8b304bd6fbf00f6bfbb5f",
+   "note": "The grounds say 'typically a bird […]'. The hedge 'typically' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "631",
+   "verdict": "true",
+   "line": "How high up it lives in Bhutan: about 3,000–3,800 m",
+   "key_sha256": "f4a25c7fdd1158300d466d76867869a87ae9d8b2df0338d1999e030263745684",
+   "note": "The grounds say 'at an altitude […]' for Bhutan. The hedge 'around' is kept as 'about'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "In Bhutan it is a fairly common resident above the subtropical zone, in forests that are mainly of Bhutan fir and in forests marked by Himalayan hemlock and rhododendrons.",
+   "key_sha256": "735e4192ebdc9368dd6358fd838e5c71d46dfda3c650494ba59cd42b86427e1b",
+   "note": "The grounds say 'fairly common residents […]' and 'forests dominated by […] ... and rhododendrons'. 'Mainly of' renders 'dominated by'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "food1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book says the young are fed largely on green caterpillars; insects, nuts and seeds are eaten as well.",
+   "key_sha256": "16b8bccdffcf1cc94861835cd01698259b1268392cce53ba79b66e4513b3cc14",
+   "note": "Saunders, 1899, says 'The young are fed largely upon green caterpillars, but besides these, insects, nuts and seeds are eaten'. The hedge 'largely' is kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "food2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Its food is much like that of other tits. Beechmast is something it particularly likes, and it picks the seeds out of larch and fir cones.",
+   "key_sha256": "4e05a3d2a9346e43fd1ca78a6dd9491e3e2672706e634cb8dbc3fe952ffb005c",
+   "note": "The grounds say 'diet is similar […]', and the line follows this.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "food3",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "It will also come into gardens for many kinds of food, sunflower seeds in particular.",
+   "key_sha256": "d06e0e22f7eb4da1ff0eef4ca001542f476ceb0d48ef079acd77f3d74c91e1b4",
+   "note": "The grounds say 'will visit gardens […]', and the line matches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "A hole in a rotting tree stump is a favourite place for the nest, usually at ground level. The nest lies deep inside the hole.",
+   "key_sha256": "ab80b168f560e18c18bbfe97bf8e0cf788a0eb1471994f25892e8cadd84d5622",
+   "note": "The grounds say 'A favourite nesting […]' and 'located deep within […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Other places: burrows of rabbits or mice, holes in the ground, cracks in walls, squirrel dreys, and old nests of magpies or other big birds.",
+   "key_sha256": "6264980f9b2a51850fbf4a5d497ee1c1a6b9cb8438d9020c9664468d51200f01",
+   "note": "The grounds list 'holes in the […]'. The line names the same places in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "For the nest it packs moss, grass and hair tightly together, and lines it with feathers or rabbit fur.",
+   "key_sha256": "af103430f7555923aa15327bcc1c2c1bd3dfebed265a21fe815d59cf53df1796",
+   "note": "The grounds say 'tightly packed moss […]', and the line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Usually it lays seven to eleven eggs in May; they are white with red spots. Typically it breeds once in the year.",
+   "key_sha256": "1a56a6f848b3ddf35f8df6feee3380f43eb599f19d53f29d851818bdac0cfa2e",
+   "note": "The grounds say 'Seven to eleven […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book has the nest begun in March or April.",
+   "key_sha256": "4d11f92b26afed53bf4a737c48b01e9751a930a6047ea441e3aa86080e15dee6",
+   "note": "Saunders' 1899 Illustrated Manual of British Birds says 'The nest, commenced in March or April'. The line gives the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "When winter comes, coal tits gather in small flocks together with other kinds of tit.",
+   "key_sha256": "c695171c4afc37ab4ba8d58779b5624f73292af85e304aad1b9d17b52575a3cf",
+   "note": "The grounds say 'In winter, coal […]', and the line matches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "A flock looking for food keeps in touch with short calls that never stop: “dee” or “see-see”.",
+   "key_sha256": "6283ae92aac983aeb729e9fed82f6c19ff9b1f5feba7f1df29078ea5b5cc1c15",
+   "note": "The grounds say 'While searching for […]'. 'Never stop' renders 'incessant'.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Like other tits it is acrobatic and restless. But it perches on a tree trunk more often, and its little hops then make it look like a treecreeper.",
+   "key_sha256": "f535cadf372c99e8b00ed2103136122c5164c9c12382b3cd34e260d6d6e5032d",
+   "note": "The grounds say it 'resembles other tits […]' and 'more frequently perches […]'. The line follows both.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2",
+    "wp:Behaviour_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The song is heard most often from January to June, and in autumn too. It is like the great tit’s song, but much faster and higher.",
+   "key_sha256": "c15fadae48ba145601f8e8d45987b68566189882c39ee4e96a496dcdca426a34",
+   "note": "Matches \"most frequently heard […]\" and \"resembles the song […].\"",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book finds its note decidedly more shrill than those of its close relatives.",
+   "key_sha256": "eefda1f3c934f1f8220b0f402a56e0d36048dbb87e629c15568e32d6e0e9e276",
+   "note": "\"decidedly more shrill than that of its congeners\" is Saunders 1899. \"Close relatives\" is a plain rendering of \"congeners\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "which",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Europe and Asia are each filled whole. The book says less: on the Continent it has the bird in summer as far north as latitude 65°, and across Asia as far as Kamchatka, China and Japan. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "e3fef1b97f97c429d1e9f68fcd41213b4ea643326ed5379b45f2dd066887350d",
+   "note": "The map fills Europe and Asia under Lives. The book has \"in summer as far north as lat. 65°\" and \"across Asia to Kamchatka, China and Japan\", and these places are listed as \"Named in the book, not drawn\". The line leaves out the all-year areas, which is no fault.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Across the Palearctic, from its temperate to its subtropical lands, this forest bird is common and widespread; it breeds there and stays all year. North Africa is part of that range.",
+   "key_sha256": "acb827a303abccad6c0888a8c78a7cb4780d40afe8bb2e7555643302e3b44ca8",
+   "note": "\"widespread and common […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book finds it across Asia, as far as Kamchatka, China and Japan.",
+   "key_sha256": "3be3abe9351efbad04d579cb00aa99cc07648bae3dc94d96a79709ee1c394ab0",
+   "note": "\"the Coal-Tit is found across Asia to Kamchatka, China and Japan\" is Saunders 1899.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Over most of its range it stays the whole year. It moves only locally, when the weather turns particularly severe. Only the birds of Siberia migrate more regularly.",
+   "key_sha256": "763040da50ee17ddca4db615fa3583292ccde190ca4dfc849488b4e6d6b2939a",
+   "note": "Matches \"year-round resident […]\" and \"Only the Siberian […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "con1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "It is a common and widespread bird.",
+   "key_sha256": "d2ff9b3043c62d61a72671673f44ada8d02fa5d5eb00acf0438ba167a0afc14f",
+   "note": "\"Being common and widespread\" carries the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p5/s1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "con2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book says that in England, Wales and Ireland it appeared to have increased during that century.",
+   "key_sha256": "1f10b5f1048c496978a0e2119fd4333e81c3fff2089f8df04ed68e132b0cc5c2",
+   "note": "\"appears to have increased during the present century\" in an 1899 book. The line keeps the hedge as \"appeared\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "One coal tit nest held 5,754 bird fleas: the largest number reported from one nest.",
+   "key_sha256": "7153682c9f81171481f762ef955a7d59f23f905481502fca0977915dad9c5849",
+   "note": "\"the largest number […]\" carries the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p6/s1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "A coal tit’s red blood cells have been shown to hold more mitochondria in winter. Mitochondria use up oxygen and make heat.",
+   "key_sha256": "17657c8a8ab0bf17ca30db3a845670bfab681e7784598144c04edba3b532a64b",
+   "note": "\"In winter, the […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s6"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Coal tits in a laboratory put on more weight by evening when they hear tawny owl calls.",
+   "key_sha256": "084597639d290ba9224f683432948d54db9100e2b9ed56e1c040caafeaf37d13",
+   "note": "\"Coal tits in […]\" carries the line. The laboratory comes from the first sentence, which the second continues.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1",
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Carl Linnaeus was the first to describe this bird, in 1758. With him its name became Parus ater.",
+   "key_sha256": "78d1c71e2f70fcd7df6a296f44cbec642c3a881fee1bbfee26a766779728e99e",
+   "note": "\"first described by […]\" and the pre-binomial name \"became Parus ater\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Ater, the second word of the scientific name, means “dull black” in Latin.",
+   "key_sha256": "85aa1754125b942da0715ea6ce4e5d0effb88ecc33c70b076d5b773d6e7af7d0",
+   "note": "\"The specific ater […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The name means “dusky-black tit”. It was simply taken over from older books on birds, and goes back in the end to a work of 1555 by Conrad Gessner.",
+   "key_sha256": "76358d9019b9b35c4d07f6899d19ebb5454684ba15028b03f6a82222b360792d",
+   "note": "\"meaning 'dusky-black […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Coal-Titmouse” and gives the name Parus ater.",
+   "key_sha256": "cecc33d0870fd3f6a23e0a60e6c76e0617d7b7ef1a751edd935ed7f295a54c8e",
+   "note": "\"THE COAL-TITMOUSE. Parus ater, Linnæus.\" comes from Saunders' 1899 Illustrated Manual of British Birds, which is a book.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "subs",
+   "kind": "fig",
+   "round": "631",
+   "verdict": "true",
+   "line": "Subspecies now accepted: 21 subspecies",
+   "key_sha256": "ee5deef0aae37c413ff6f406c911aa2554a1b4c5464d99715d2cc04de22e11ee",
+   "note": "\"A total of […]\"; the list also holds 21 entries.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "631",
+   "verdict": "true",
+   "line": "Not shown: how much a grown bird weighs. Wikipedia’s article speaks of the bird’s body mass in four sentences and gives no figure for it. Read for it: Wikipedia, “Coal tit”, the revision of 18 November 2026: four sentences of the section Behaviour and ecology (paragraph 4, sentences 2 to 5) speak of body mass and how it rises, and three titles in the list of references name it; none gives a figure, so there is no weight to show. Saunders, 1899, pp. 105–106: none. Wikidata, item Q191096, as it stood on 14 November 2026: one mass, 1.04 gram, marked “birth weight”; none of a grown bird.",
+   "key_sha256": "771d45441208a534e663e573e9482ffaf4f24a522f1d6958d933b60363210e37",
+   "note": "Body mass is spoken of in Behaviour_and_ecology p4 s2–s5, and three reference titles (Bautista & Lane 2000, Polo & Bautista 2002, 2006) name it. None of these, nor the box or lists, gives a weight; 16.7% is a delay, not a mass. Wikidata's only mass, 1.04 g, is marked birth weight."
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are an 1899 book’s.",
+   "key_sha256": "581d468c05fa9027d4983176cdac5de06df18427f481d9ba3dfa3390a8e4728b",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a stand-in. \"caterpillars\", \"insects\" and \"seeds\" all stand in Saunders 1899, p. 106: \"green caterpillars, but besides these, insects, nuts and seeds are eaten\".",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book names “In Scotland, on the contrary, it is the commonest of the family in the north, and is fairly distributed, except in the Outer Hebrides, Orkneys and Shetlands”, and the map does not draw it: the book excepts three groups of islands, and the area Scotland, filled whole, would hold them.",
+   "key_sha256": "853aa4a8b04fd1c531b363b3789f7ca6973cd9107c1abc5b8cfb223b9579ca44",
+   "note": "The book's words \"except in the Outer Hebrides, Orkneys and Shetlands\" set apart lands that the area Scotland would hold if filled whole, so not drawing it is right.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book names “as far north as lat. 65°”, and the map does not draw it: a limit (“as far north as”), and a line of latitude; the map draws whole areas and no such line.",
+   "key_sha256": "445161223a5ab10e09bd24bbb79997dafed80de176581d9718fe3221f15c6ba7",
+   "note": "\"as far north as lat. 65°\" is a limit and a line of latitude, not a named area the map could fill.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book names “In the Caucasus”, and the map does not draw it: a range of mountains; no area of the map’s set has that name.",
+   "key_sha256": "bc2e2802b3fe81e03c8b35b2aaa9a2470f07eb723932334063a91038bb8040db",
+   "note": "The book says only \"In the Caucasus occurs a larger form\". The Caucasus is a range of mountains, which the rule does not fill. The map's set is not given in these grounds, so the claim that no area has that name cannot be checked beyond that.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book names “to Kamchatka, China and Japan”, and the map does not draw it: ends of the range (“across Asia to …”), not places of their own; Asia is filled for the words that stand before them.",
+   "key_sha256": "1bb869bd27e13d9e0d5492aed4d478bb6d9731ccfd5949b946355547eb52ff29",
+   "note": "\"found across Asia to Kamchatka, China and Japan\": Kamchatka, China and Japan stand as the ends of the range after \"to\", which is a limit. Asia itself is filled for \"found across Asia\".",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Northern Africa, which a sentence of Wikipedia’s adds. Europe and Asia are each filled whole; the book’s line below names where the range ends in Asia: Kamchatka, China and Japan.",
+   "key_sha256": "1bd8361de21f07aa9ac6fc6b14b38371e6e470c31e37ac23b33ee552b56d5119",
+   "note": "The map gives Lives: Europe, Asia and All year: England, Wales, Ireland, Northern Ireland, Northern Africa. All come from the 1899 Saunders book except Northern Africa, which rests on Wikipedia's \"including North Africa\". The book's line does end the Asian range at \"Kamchatka, China and Japan\".",
+   "rests_on": [
+    "range4",
+    "range2",
+    "range5",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “in the central and southern portions of Europe the bird is generally distributed”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5c8f362939b35cd70132751d4f3538f107b7df838afbc0f575e939319cd3c7db",
+   "note": "\"in the central and southern portions of Europe the bird is generally distributed as a resident\" says the bird is found in Europe, which carries \"Lives\". The book means only the central and southern part, and the rule allows filling the whole area.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “found across Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "40d15bf3468089331e5a66cd98b6a89f8dd964ca541df35faba72df9e459d85d",
+   "note": "\"the Coal-Tit is found across Asia\" names Asia and says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a resident species in England, Wales and Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2aa54c2ebda751dde34ad36f3d0b6e99db40c5dcc6280e1726028bebe882baf0",
+   "note": "\"a resident species in England, Wales and Ireland\": a resident stays the whole year in England, which carries \"All year\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a resident species in England, Wales and Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1308f8ca72d90aa8bfc02c65ab9f595b5d5e2e0024ad339ebef9f2236cf365e0",
+   "note": "\"a resident species in England, Wales and Ireland\": a resident stays the whole year in Wales, which carries \"All year\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a resident species in England, Wales and Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4bea8d43827792cabd1ee1612d58573b83ba946d6258453d7ba08156854f2517",
+   "note": "\"a resident species in ... Ireland\": in 1899 \"Ireland\" meant the whole island, so it covers the country Ireland, and \"resident\" carries \"All year\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a resident species in England, Wales and Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "37ef43284a43df7da14de5567d944c0dfb26aa5202cbcc6ad5c06c8efaf7ca58",
+   "note": "\"a resident species in ... Ireland\": the book's 1899 \"Ireland\" is the whole island and so holds Northern Ireland, and \"resident\" carries \"All year\". The book means the island as a whole, not this subunit by name.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “All year”, for these words of Wikipedia’s: “North Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "147e2ce9571e034d937064ad7d6d501254a22a189b250dce407f6c5f0e9d441d",
+   "note": "\"a widespread and […] ... including North Africa\" names North Africa without a hedge, and \"resident breeder\" carries \"All year\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "631",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "01315323a77859db2c3975e097fcbd0b3be7031a44c29d45153b607c8c35124c",
+   "note": "The sentence says only that the coal tit […]'. That fits least concern, and it gives no other status and no year.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p5/s1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "The white spot on its nape",
+   "key_sha256": "bc6ee8adf6a0a64c3abb9077104074291c7156404b625c54f8fc412e8a45d472",
+   "note": "The grounds say it 'has a distinctive […]', and the 1899 book says the white nape patch 'readily distinguishes' it, so the title holds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "habitat3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "7586de4891b0b2d016b3627e05a2032558a2eec9d392569ec2f2a9f58cedfaf8",
+   "note": "Wikidata gives 'wingspan: 0.18 metre', and 'Wings spread' is a plain name for wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Wikidata’s figure; that is 18 cm.",
+   "key_sha256": "6535397ad9089f0a51aad52d70d8c798eac98864db503ef84314a05088510075",
+   "note": "The figure is Wikidata's 'wingspan: 0.18 metre', and 0.18 m is 18 cm.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "ef49b38d22350457d10e97f55e8fb2c8475260988d61d098e5d6fc42000f23f0",
+   "note": "The sentence says 'The coal tit […]', which matches the figure beside the row.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Its wing, in an 1899 book",
+   "key_sha256": "177ebfe6df523a8d938637ce3a404b9bf3dd310ac405424188f49569d8666b6b",
+   "note": "The 1899 book (Saunders, An Illustrated Manual of British Birds) gives 'wing 2·4 in', which is about 6.1 cm. The row names the wing and the book's year rightly.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "686206132e26035572bb0783a3cc14676e47e47a16f22c376258f49ad02599f1",
+   "note": "What stands under the title is the length, wingspan, wing and plumage ('glossy blue-black', 'underparts are whitish'). All of it is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "number2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "4453b4f30fd7c95b3a6fa4edde9af1c639eb567a76452cafb09cc8688ae57bd0",
+   "note": "The 1899 book speaks of the nest's materials and then 'the 7–11 eggs', so the eggs in a nest are a clutch.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "4d075bd09456c5b14ef7e2660176bce093958b99806ce0b326d200a75eb9acbe",
+   "note": "The figure '7–11 eggs' is from Saunders, An Illustrated Manual of British Birds, 1899, p. 106, so 'An 1899 book' is right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "cbe3a90bc6f4751257e1ad28204fa8656d057a606ac8df62e07a66ecc38f0469",
+   "note": "Wikidata gives 'egg incubation period: 15 day', which the title puts in plainer words.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "cf4395c1324599677c41075e47ff0e0c57b77758ddf52e5e8b705575fcbc5e54",
+   "note": "The page shows 15 days, and Wikidata gives \"egg incubation period: 15 day\" with a named source, so it is Wikidata's figure.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the page shows \"cavity\" under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Its song, in Wikipedia’s words",
+   "key_sha256": "6907892885c023f1b4b2008402cb5004611546199a0bf5fe8c4d06dd67966517",
+   "note": "The words \"a strident if […]\" are Wikipedia's own, and the sentence calls them the species' song.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Periparus ater",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "afdff98fc7fa750ae579f197b2daa9b793ab99622dfff43c317ce1c9bcdc1246",
+   "note": "What stands under the title is behaviour (winter flocks, acrobatic and restless activity, perching on trunks) and voice (contact calls, song, the 1899 book's note on shrillness), so the title claims nothing more than its grounds.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2",
+    "wp:Behaviour_and_ecology/p3/s3",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "voice1"
+   ]
+  }
+ ]
+}

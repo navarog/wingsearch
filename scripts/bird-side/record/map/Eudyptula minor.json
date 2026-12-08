@@ -1,0 +1,47 @@
+{
+ "bird": "Eudyptula minor",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "the south coast of Australia generally",
+   "fact": "map2"
+  },
+  {
+   "area": "su-AUA",
+   "kind": "lives",
+   "words": "Tasmania",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "all round our coasts",
+   "why": "these words hold no name of a land, so the rule of names fills nothing for them",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Island of Kapiti, in Cook’s Strait",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the seas surrounding Tasmania",
+   "why": "the book places the bird in the seas round that land, and a sea is not a land",
+   "fact": "nd4"
+  },
+  {
+   "words": "in Bass’s Strait",
+   "why": "a strait is a stretch of water, not a land",
+   "fact": "nd3"
+  }
+ ]
+}

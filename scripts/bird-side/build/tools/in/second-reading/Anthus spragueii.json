@@ -1,0 +1,107 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Sky Pipit. Sprague's Pipit. (straight apostrophe ')",
+     "picture_has": "SKY PIPIT. SPRAGUE’S PIPIT. (curly apostrophe ’)",
+     "class": "quotes"
+    }
+   ],
+   "note": "Only difference is the straight apostrophe in 'Sprague's' where the print has a typographic (curly) apostrophe. Letters, figures and punctuation otherwise agree. The stress mark in spra'guei is printed as a slanted prime-like stroke; not counted as a difference.",
+   "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Read at 250%. Print: \"A. (N.) spra'guei. (To Isaac Sprague, of Mass.) SKY PIPIT. SPRAGUE’S PIPIT. MIS-/SOURI TITLARK.\" Stress mark after spra; curly apostrophe in SPRAGUE’S; Missouri is divided MIS-/SOURI at the line end (small capitals) and joined in words. Words end in the middle of line 2.",
+    "words": "A. (N.) spra'guei. (To Isaac Sprague, of Mass.) Sky Pipit. Sprague’s Pipit. Missouri Titlark."
+   },
+   "words": "A. (N.) spra'guei. (To Isaac Sprague, of Mass.) Sky Pipit. Sprague's Pipit. Missouri Titlark."
+  },
+  "song-1": {
+   "same": true,
+   "words": "General habits and manners of Titlarks; but the soaring flight of the Sky Pipit when singing, and the song itself, possess all the qualities which have made the European Skylark famous, and are no less worthy of celebration in poetry"
+  },
+  "look-1": {
+   "same": true,
+   "note": "Signs in print: male then female, followed by a spaced colon.",
+   "words": "Adult ♂ ♀: Above, variegated with numerous streaks of dark brown and gray, in largest pattern on back, smallest on nape, the gray constituting the edging of the feathers."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 6.25–6.75, rarely 7.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 10.00–11.00, generally about 10.50, rarely 11.50"
+  },
+  "range-1": {
+   "same": true,
+   "words": "Central portions of the U. S., and adjoining British Provinces, from E. edge of the high Central Plains to the Rocky Mts., from the valleys of the Red River of the North and of the Saskatchewan to Texas and the table lands of Mexico; accidental in South Carolina; breeding in profusion in Dakota and Montana"
+  },
+  "nest-1": {
+   "same": true,
+   "words": "nest on the ground, of fine dried grasses, sometimes arched over"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs 4–5"
+  },
+  "g-1": {
+   "same": true,
+   "note": "Print has the slanted stress stroke (AN′THUS.), set as ' in the words; allowed by the rule for stress marks in Latin headings.",
+   "words": "AN'THUS."
+  },
+  "g-2": {
+   "same": true,
+   "note": "PIPITS is in small capitals in the print.",
+   "words": "anthos, Lat. anthus, a kind of bird.) Pipits."
+  },
+  "g_claw-1": {
+   "same": true,
+   "words": "hind claw always lengthened and straightened"
+  },
+  "g_niggled-1": {
+   "same": true,
+   "note": "Curly double quotation marks and a long dash in the print, as in the words. Only the spacing differs: the print sets thin spaces inside the quotation marks and the dash close against the closing mark, the words put a space on each side of the dash.",
+   "words": "Coloration “niggled” — that is to say, broken up in streaks and spots."
+  },
+  "g_food-1": {
+   "same": true,
+   "words": "They are terrestrial and more or less gregarious birds, migratory and insectivorous"
+  },
+  "below-1": {
+   "same": true,
+   "note": "Words begin on line 1 after 'SOURI TITLARK.' and end on line 4 at 'with dusky' (print goes on ' ; a more or less evident series of'). Print sets a thin space before the colon after the female sign and before the semicolon after 'sides'; spacing only, not counted. Hyphen in 'brownish-shaded' is printed mid-line. All marks clear.",
+   "words": "Adult ♂ ♀: Above, variegated with numerous streaks of dark brown and gray, in largest pattern on back, smallest on nape, the gray constituting the edging of the feathers. Below, dull whitish, more or less brownish-shaded across breast and along sides; breast sharply streaked, sides less distinctly so, with dusky"
+  },
+  "tail-1": {
+   "same": true,
+   "note": "Words begin on line 1 after 'SOURI TITLARK.' and end on line 3 at 'feathers.' (print goes on 'Below, dull whitish, ...'). Print sets a thin space before the colon after the female sign; spacing only, not counted. All marks clear.",
+   "words": "Adult ♂ ♀: Above, variegated with numerous streaks of dark brown and gray, in largest pattern on back, smallest on nape, the gray constituting the edging of the feathers."
+  },
+  "wear-1": {
+   "same": true,
+   "words": "With reduction of the gray edgings of the feathers of the upper parts by wearing away in summer, the bird becomes darker above, with narrower and sharper variegation, and the pectoral streaks are fainter."
+  },
+  "soft-1": {
+   "same": true,
+   "words": "Bill blackish above; below, like the feet, pale flesh-color; iris black."
+  },
+  "sexes-1": {
+   "same": true,
+   "note": "indistin-/guishable divided at the line end and joined in the words; female sign first, male sign second, as in the words.",
+   "words": "Sexes indistinguishable; ♀ rather smaller than ♂."
+  },
+  "claw-1": {
+   "same": true,
+   "words": "hind toe and claw nearly 1.00, the claw alone about 0.50"
+  },
+  "tail-2": {
+   "same": true,
+   "note": "Words begin on line 1 after 'pattern of back.' and end on line 3 at 'near the end.' (print goes on 'With reduction of ...'). Print sets a thin space before each of the three semicolons; spacing only, not counted. '3d' printed as figure 3 and letter d; hyphens in 'tail-feathers' and 'blackish-brown' printed mid-line. All marks clear.",
+   "words": "Middle tail-feathers like back; next ones blackish-brown; two outer pair wholly or mostly pure white; 3d pair from the outside usually touched with white near the end."
+  }
+ }
+}

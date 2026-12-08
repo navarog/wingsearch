@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line is in full capitals (BEWICK’S SWAN.), second line in capitals and small capitals (Cygnus bewicki) followed by 'Yarrell.' in ordinary type; the small capitals are taken as type style. Apostrophe is curly in the print.",
+   "words": "BEWICK’S SWAN. Cygnus bewicki, Yarrell."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'pre-sents' is divided at a line end in the print; read as one word.",
+   "words": "This Swan—which is one-third less than the Whooper, and presents noticeable differences in the smaller size and distribution of the yellow patch at the base of the bill—was recognized as a visitor to this country by Yarrell in 1829, and almost simultaneously by R. Wingate of Newcastle."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Subsequent experience has shown that Bewick’s Swan is of fairly frequent occurrence in severe winters on some parts of the coasts of England and Wales, although rarer than its larger congener; while in Scotland it is sometimes abundant—especially in the Outer Hebrides—and occurs in the Orkneys."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Its summer habitat is decidedly more northerly and less westerly than that of the Whooper, no nesting-places being known to the south of about 68°, or to the west of the White Sea, and it was only near the mouth of the Petchora that Messrs. Harvie-Brown and Seebohm obtained the first identified eggs on record."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "On the Yenesei the late Mr. Seebohm, as well as Mr. H. L. Popham, recognized no other Swan to the north of the Arctic circle; and it ranges eastward to beyond the Lena, but has not been obtained in Kamchatka."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "In the cold season it visits Japan and China; while in Europe it has occasionally been found as far south as the Mediterranean."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Both decimal points (3·9, 2·6) are raised points in the print, as in the words.",
+   "words": "The nest resembles that of the Whooper, but the eggs are smaller than those of that bird, and have rather less gloss: measurements 3·9 by 2·6 in."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The note sounds like tong or boong quickly uttered, and is very different from that of the larger species."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists chiefly of aquatic plants."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "The adult is pure white; the irides dark; legs, toes and webs black; the distribution of black and orange-yellow on the beak is shown in the illustration."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised point in 3·5 and a short dash between 46 and 50 in the print, as in the words.",
+   "words": "Length from 46–50 in. (bill 3·5); wing about 21 in.; weight 13 lbs."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "wing about 21 in."
+  }
+ }
+}

@@ -195,7 +195,10 @@
   "map": {
    "fills": [
     {
-     "area": "con-north-america",
+     "area": [
+      "CAN",
+      "su-USB"
+     ],
      "kind": "lives",
      "word": {
       "id": "map1",
@@ -283,7 +286,7 @@
   },
   "which": {
    "id": "which",
-   "say": "The book says “interior North America”. The map fills North America whole; the legend keeps the book’s words.",
+   "say": "The book says “interior North America”. For those words the map fills Canada and the United States without Alaska and Hawaii, each whole, and no other land of the continent; the legend keeps the book’s words.",
    "on": [
     "range"
    ]

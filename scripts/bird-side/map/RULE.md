@@ -240,6 +240,18 @@ every filled area, or the frame is one of the world (`frame_words` in `map_rule.
 Colours are not in the base. The page sets seven values: sea, land, the coast line, and one per kind.
 (The value for a state line is gone: `--map-state-line` is read by nothing.)
 
+## Words filled by a ruling
+
+The rule of names fills an area when the book's words hold its name. One kind of word that rule fills too
+far: a part of a continent named by the continent ("interior North America"). The set has no area for
+the part, and the name fills the continent, from Greenland to Panama. `ruled-words.json` lists such
+words, each with the areas a ruling fills for it in place of the continent, who ruled it and when. Today
+it holds one: "interior North America" fills Canada and the United States (main part), each whole (ruled
+on 6 Dec 2026). A place filled so is no match of a name: the page says under its map which lands are
+filled for the words, and a second reader is given the ruling with the place and judges by it (does the
+book set the bird in that land; does the book set that land apart). The list is short on purpose: a word
+is added by a ruling, never by a writer.
+
 ## Sizes
 
 | | Bytes | Compressed (gzip) |

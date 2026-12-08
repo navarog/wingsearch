@@ -1,0 +1,104 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "C. buccina'tor. (Lat. buccinator, a trumpeter; buccina, a trumpet; bucca, the cheek. Fig. 625.) Trumpeter Swan."
+  },
+  "range-1": {
+   "same": true,
+   "words": "This mag"
+  },
+  "range-2": {
+   "same": true,
+   "words": "nificent Swan chiefly"
+  },
+  "range-3": {
+   "same": true,
+   "words": "inhabits interior North"
+  },
+  "range-4": {
+   "same": true,
+   "words": "America from the Mississippi valley westward; N. to the Fur countries; Great"
+  },
+  "range-5": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Lakes; Hudson's Bay; Ontario (straight apostrophe ')",
+     "picture_has": "Lakes; Hudson’s Bay; Ontario (curly apostrophe ’)",
+     "class": "quotes"
+    }
+   ],
+   "note": "Only difference is the straight apostrophe in 'Hudson's' where the print has a typographic (curly) apostrophe. Letters and punctuation otherwise agree.",
+   "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Read at 250%. The words are the four whole lines of the cut-out; curly apostrophe in Hudson’s, three semicolons and the full stops agree.",
+    "words": "Lakes; Hudson’s Bay; Ontario; casual on Atlantic coast. Breeds N. from Wyoming and"
+   },
+   "words": "Lakes; Hudson's Bay; Ontario; casual on Atlantic coast. Breeds N. from Wyoming and"
+  },
+  "range-6": {
+   "same": true,
+   "words": "the Dakotas; winters from Washington to Arizona, Gulf of Mexico and southern California."
+  },
+  "look-1": {
+   "same": true,
+   "note": "Signs in print: male then female, colon.",
+   "words": "Adult ♂ ♀: Plumage white, with or without wash of rusty on head. Bill and feet entirely black; iris brown."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Largest: Length 5 feet or more when full grown"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 8 feet or more"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "Eggs 2–7, white or whitish"
+  },
+  "found-1": {
+   "same": true,
+   "words": "It was discovered in 1805–6 on the Columbia River by Lewis and Clark, who described it as distinct from the common Swan"
+  },
+  "found-2": {
+   "same": true,
+   "words": "but it was not technically named till 1831"
+  },
+  "cap625-1": {
+   "same": true,
+   "note": "Enlarged 4x, and the quotation marks, figure number and name 9-10x. Print: 'FIG. 625. — Trumpeter Swan. (From “ Wild Fowl of North America,” by D. G. Elliot.)'. 'FIG.' is a capital F with small capitals IG (given as 'Fig.'; not counted). Figures 625 clear. The dash is a long (em) dash with a space on each side, as given. Quotation marks in print are curly: opening “ (two turned commas) and closing ” (after the comma), as given. Spacing only, not counted as a difference: the print has a clear space between the opening “ and 'Wild' (printer's spacing after the opening mark; none before the closing mark), the given words have no space there. 'Elliot' has two l and one t; full stop before the closing bracket. The cut-out shows this one caption line and nothing more. No printed page number is shown in the cut-out.",
+   "words": "Fig. 625. — Trumpeter Swan. (From “Wild Fowl of North America,” by D. G. Elliot.)"
+  },
+  "sub-1": {
+   "same": true,
+   "words": "Subfamily CYGNINÆ: Swans."
+  },
+  "neck-1": {
+   "same": true,
+   "note": "\"exceeding\" is divided \"ex-/ceeding\" at the line end; dash in 22–24 and the ligature in vertebræ are as given.",
+   "words": "Neck of extreme length and flexibility, exceeding the trunk, with 22–24 vertebræ"
+  },
+  "sails-1": {
+   "same": true,
+   "words": "Some of the inner remiges are usually enlarged, and when elevated in a peculiar position of the wing act as sails to help the course of the bird over the water."
+  },
+  "waddle-1": {
+   "same": true,
+   "note": "Print has curly double quotation marks, set with a thin space inside (“ a Swan on a turnpike ”); \"contrast\" and \"proverbially\" are divided at line ends.",
+   "words": "The legs are placed rather far back, so that the gait is awkward and constrained on land, in striking contrast with the stately grace with which these birds swim; they waddle worse than Geese, quite as badly as any Ducks, and “a Swan on a turnpike” is proverbially ill at ease."
+  },
+  "poets-1": {
+   "same": true,
+   "note": "\"sonorous\" and \"confirmed\" are divided at line ends; comma after \"add\" is in the print.",
+   "words": "Although the voice of most species is sonorous at times, an habitual reticence of Swans, especially of the mute Swan, contrasts strongly with the noisy gabbling of Geese and Ducks; it is hardly necessary to add, that their fancied musical ability, either in health or at the approach of death, is feigned by poets but not confirmed by examination of their vocal apparatus."
+  },
+  "young-1": {
+   "same": true,
+   "words": "Young smaller; bill and feet not perfectly black; plumage grayish, the head and upper neck rusty-brown."
+  }
+ }
+}

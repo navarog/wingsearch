@@ -1,0 +1,96 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The print has THE SMEW. in capitals and the Latin name in a full capital M with small capitals after it (type style), with the acute on the E of ALBÉLLUS and the æ ligature in Linnæus, as in the words.",
+   "words": "THE SMEW. Mergus albéllus, Linnæus."
+  },
+  "name-1": {
+   "same": true,
+   "note": "Saw-bills stands in curly double quotation marks in the print, as in the words; the two long dashes agree.",
+   "words": "The Smew, or Smee—sometimes called Nun, from the sharply contrasted plumage of the male—is the smallest member of the genus, and the least numerous of the three “Saw-bills” which frequent our islands."
+  },
+  "redheads-1": {
+   "same": true,
+   "note": "fisher-men is divided at a line end in the print (one word).",
+   "words": "Young birds and females, known to fishermen as Red-headed Smews, are not uncommon in winter along the eastern side of England and Scotland, but males in full dress are seldom met with, as they keep further out at sea, and rarely approach the shore, except in very severe weather."
+  },
+  "south-1": {
+   "same": true,
+   "words": "In the south this species is of tolerably regular occurrence on the sheltered estuaries and inland waters; but it is comparatively scarce along the west coast of England and Wales, and also of Scotland, save round the Inner Hebrides."
+  },
+  "ireland-1": {
+   "same": true,
+   "words": "To Ireland it is an irregular visitor—chiefly to fresh-water—in the cold season."
+  },
+  "north-1": {
+   "same": true,
+   "note": "Færoes has the æ ligature in the print, as in the words.",
+   "words": "This species is not known in the Færoes, Iceland or Greenland, and even in winter is seldom found on the coast of Norway or of that portion of Sweden which lies outside the Baltic; though on its south-westerly migrations it skirts the Atlantic sea-board of Europe and reaches Morocco."
+  },
+  "lakes-1": {
+   "same": true,
+   "words": "The extensive lakes of Switzerland"
+  },
+  "lakes-2": {
+   "same": true,
+   "words": "and Central Europe prove attractive to a tolerable number, and many pass down the Rhone valley to the Mediterranean, where the bird is generally distributed in winter."
+  },
+  "breeds-1": {
+   "same": true,
+   "note": "Ægean has the Æ ligature in the print, as in the words. Moun-tains is divided at a line end (one word). A speck stands under the o of southward and another above the o of to before the Ægean; both look like stray marks.",
+   "words": "Its western breeding-limit appears to be in Finnish Lapland, and there Wolley obtained the first authenticated eggs on record; it also nests in Northern Russia and for a considerable distance southward along the Ural Mountains; while lines of migration run down to the Ægean, the Black Sea, and the Caspian."
+  },
+  "siberia-1": {
+   "same": true,
+   "words": "In summer the Smew is found across Siberia up to the limit of forest-growth, and in cold weather it visits Japan, China, and Northern India."
+  },
+  "wolley-1": {
+   "same": true,
+   "note": "The e of the before Uinilo is worn in the print; it looks like a broken e.",
+   "words": "It was only after four years of arduous research, and persistent inquiry respecting the breeding habits of the “Uinilo,” as the Finns call the Smew, that Wolley succeeded in obtaining three eggs, which, with the female bird, had been taken from a hollow in an old rotten birch-stump, on June 8th 1857; while four more belonging to the same clutch were afterwards sent to him."
+  },
+  "down-1": {
+   "same": true,
+   "note": "The print has Harvie- at a line end and Brown on the next line, so it cannot show whether the hyphen belongs to the name or only divides it at the line end.",
+   "words": "In 1875 Messrs. Harvie-Brown and Seebohm had four eggs brought to them at Habariki on the Petchora, a little south of the Arctic circle, and they afterwards procured from the nest some of the down, which is white."
+  },
+  "eggs-1": {
+   "same": true,
+   "note": "The point in 1·45 is a raised point in the print, as in the words.",
+   "words": "The eggs are cream-coloured, like those of the Wigeon, but they have a close-grained surface, and are much heavier, though slightly smaller: measurements 2 in. by 1·45 in."
+  },
+  "food-1": {
+   "same": true,
+   "note": "crus-taceans is divided at a line end in the print (one word).",
+   "words": "The food consists of fish, crustaceans &c."
+  },
+  "diver-1": {
+   "same": true,
+   "words": "The Smew, like the rest of the genus, is an excellent diver, but it walks with difficulty, owing to the backward position of its legs."
+  },
+  "male-1": {
+   "same": true,
+   "words": "The adult male in spring has the short bill slate-blue, with a white nail; irides reddish; round each eye a black patch; forehead, crown and elongated crest satin-white, the latter set off by a triangular patch of greenish-black;"
+  },
+  "eclipse-1": {
+   "same": true,
+   "words": "In June the female plumage is assumed and is retained until the autumn."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Length stands at the end of one line and 17·5 in. at the start of the next; the point is a raised point, as in the words.",
+   "words": "Length 17·5 in."
+  },
+  "wing-1": {
+   "same": true,
+   "note": "The point in 7·6 is a raised point in the print, as in the words.",
+   "words": "wing 7·6 in."
+  },
+  "hen-1": {
+   "same": true,
+   "words": "The hen-bird is much smaller; she has a black patch on the lores (not assumed till the second moult); head reddish-brown, with a nuchal stripe and collar of ash-grey; upper parts much as in the male; under parts pure white."
+  }
+ }
+}

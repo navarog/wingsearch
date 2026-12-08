@@ -1,0 +1,944 @@
+{
+ "bird": "Cygnus columbianus",
+ "slug": "tundra-swan",
+ "name": "Tundra Swan",
+ "sources": {
+  "wikipedia": "Tundra_swan",
+  "wikidata": "Q26603"
+ },
+ "why": [
+  "The lead is the name: the article ties the bird’s English name to the Arctic tundra where it breeds, and its yearly journey to winter lands on three continents follows from that. The two forms, Bewick’s swan and the whistling swan, are named in the lead because both sources keep telling them apart.",
+  "The 1899 book speaks of Bewick’s Swan alone, so each of its lines names that form, and its measures stand in its own units. Numbers are drawn where the sources give them: the length against the spread wings and the book’s one wing, the days to fledging of the two forms, the usual life against the oldest bird on record. Britain, Japan and China on the map are the book’s winter lands; six more lands are marked for sentences of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf665",
+  "alt": "An old black-and-white engraving of the head and neck of a white swan, seen from the side and facing left. Behind it are calm water with a small island of trees, hills and a cloudy sky.",
+  "credit": "From Saunders, 1899, p. 415, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The swan of the tundra",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This swan is named for where it breeds: the Arctic and subarctic tundra. Its home there is on rivers, lakes and shallow pools.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Like the Arctic’s other swans it migrates. It winters in Europe, Asia and North America.",
+      "on": [
+       "wp:Distribution/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It comes in two forms, Bewick’s swan and the whistling swan. Sometimes each is counted as a species of its own.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Of the swans called Holarctic it is the smallest. Small and rather short in the neck, it looks like a big white goose.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "115–150",
+        "unit": "cm",
+        "as": "115–150 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "168–211",
+        "unit": "cm",
+        "as": "168–211 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "3.4–9.6",
+        "unit": "kg",
+        "as": "3.4–9.6 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "The wing of Bewick’s Swan, 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Adults are all white, with black feet. The bill is black for the most part, with a fine salmon-pink streak along the line of the mouth and more or less yellow, depending on the form.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Bewick’s swan always shows more black than yellow. The whistling swan’s yellow is just a small spot at the base of the bill, usually hard to see.",
+      "on": [
+       "wp:Description/p3/s6",
+       "wp:Description/p4/s5",
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female, called a pen, is slightly smaller than the male, the cob. Otherwise the two look the same.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "size-book",
+      "say": "An 1899 book gives Bewick’s Swan a length of 46 to 50 inches and a weight of 13 lbs.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In winter both forms live on marshland and grassland, often close to the coast.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book says the summer home of Bewick’s Swan lies decidedly further north, and less far west, than the Whooper’s: no nesting place was known south of about 68°.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "grains"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "fd1",
+      "say": "In summer it eats mainly water plants, such as mannagrass, pondweeds and the eelgrass that grows in the sea.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "fd1b",
+      "say": "It reaches them by putting its head under water or tipping up as it swims. It also eats some grass on dry land.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fd2",
+      "say": "At other times of the year, much of its food is grain and other crops left on open fields after harvest, potatoes among them.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "fd3",
+      "say": "An 1899 book says the food of Bewick’s Swan is chiefly water plants.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–7",
+        "unit": "eggs",
+        "as": "2–7 eggs",
+        "on": [
+         "wp:lead/p3/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "30",
+        "unit": "days",
+        "as": "about 30 days",
+        "on": [
+         "wp:lead/p3/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The pair builds a big, mound-shaped nest of plant material on a raised spot near open water.",
+      "on": [
+       "wp:Reproduction/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female, the pen, lays the eggs and sits on them; usually there are 3 to 5. An egg is 9 to 11.6 cm long and 5.9 to 7.4 cm wide.",
+      "on": [
+       "wp:Reproduction/p1/s5",
+       "wp:Reproduction/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book says the eggs of Bewick’s Swan are smaller and rather less glossy than the Whooper’s: 3·9 by 2·6 inches.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Whistling swan young fledge after",
+        "stat": {
+         "id": "fledge-w",
+         "fig": "60–75",
+         "unit": "days",
+         "as": "about 60–75 days",
+         "on": [
+          "wp:Reproduction/p2/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Bewick’s swan young may fledge after",
+        "other": true,
+        "stat": {
+         "id": "fledge-b",
+         "fig": "40–45",
+         "unit": "days",
+         "as": "40–45 days",
+         "on": [
+          "wp:Reproduction/p2/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The cygnets grow fast, for the nests are in cold regions: a whistling swan’s are fledged twice as quickly as a mute swan’s."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Family life and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Tundra swans pair for life: the two stay together until one of them dies.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Through their first winter migration the young remain with their parents. On the wintering grounds, young of earlier breeding seasons sometimes join the family.",
+      "on": [
+       "wp:Reproduction/p2/s3",
+       "wp:Reproduction/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "While breeding they tend to guard a territory and turn aggressive towards many animals passing by. Outside that season they are rather sociable birds.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its calls are high-pitched honks, like a black goose’s. In flight Bewick’s swan gives a low, soft bark, “bow-wow”, and the whistling swan a markedly high-pitched one of three parts, “wow-wow-wow”.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s3",
+       "wp:Vocalization/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book writes the note of Bewick’s Swan as “tong” or “boong”, quickly uttered.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ENG",
+       "su-WLS"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "in severe winters on some parts of the coasts of England and Wales",
+       "to": "in severe winters on some parts of the coasts of England and Wales"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "in Scotland it is sometimes abundant",
+       "to": "in Scotland it is sometimes abundant"
+      }
+     },
+     {
+      "area": [
+       "JPN",
+       "CHN"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range6",
+       "from": "In the cold season it visits Japan and China",
+       "to": "In the cold season it visits Japan and China"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "especially in the Outer Hebrides",
+       "to": "occurs in the Orkneys"
+      },
+      "why": "two groups of islands; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "to the south of about 68°",
+       "to": "near the mouth of the Petchora"
+      },
+      "why": "two limits of the nesting places (a degree and a sea) and the mouth of a water; none is a land of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range5",
+       "from": "On the Yenesei",
+       "to": "has not been obtained in Kamchatka"
+      },
+      "why": "no area of the map’s set is named Yenesei or Lena, and the Lena stands as a limit (“eastward to beyond”); of Kamchatka the book says the bird has not been obtained there"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range6",
+       "from": "as far south as the Mediterranean",
+       "to": "as far south as the Mediterranean"
+      },
+      "why": "a limit (“as far south as”) and a sea, where the book says it has only occasionally been found"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Of England and Wales the book names only some parts of the coasts; both are filled whole. Scotland stands under “Lives”: the book names no season for it. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "range2",
+     "range6",
+     "nest1",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-AK",
+      "CAN"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:C._c._columbianus_distribution/p1/s1",
+      "from": "coastal plains of Alaska",
+      "to": "Canada"
+     }
+    },
+    {
+     "area": "RUS",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:C._c._bewickii_distribution/p1/s6",
+      "from": "eastern Russia"
+     }
+    },
+    {
+     "area": [
+      "DNK",
+      "su-NLD"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:C._c._bewickii_distribution/p1/s3",
+      "from": "Denmark",
+      "to": "the Netherlands"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:C._c._columbianus_distribution/p1/s4",
+      "from": "Atlantic coast of the United States"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "England, Wales, Scotland, Japan and China are filled from an 1899 book, the other lands for sentences of Wikipedia’s; each land is filled whole. Not filled: Korea, and the British Isles beyond England, Wales and Scotland. Alaska shows as a breeding land only.",
+    "of": [
+     "map1",
+     "map3",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Bewick’s swan breeds along Siberia’s coastal lowlands, from the Kola Peninsula in the west to the Pacific. The whistling swan nests on the coastal plains of Canada and Alaska.",
+      "on": [
+       "wp:C._c._bewickii_distribution/p1/s1",
+       "wp:C._c._columbianus_distribution/p1/s1",
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Swans from the lands westward of the Taymyr Peninsula winter in the British Isles, the Netherlands and Denmark. Bewick’s swans that breed in eastern Russia winter on the coasts of Japan, Korea and southern China.",
+      "on": [
+       "wp:C._c._bewickii_distribution/p1/s3",
+       "wp:C._c._bewickii_distribution/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Birds that breed in western Alaska winter by the Pacific, from the south of Alaska to California. Those from the Arctic Ocean’s coast winter on the United States’ Atlantic coast, mainly between Maryland and North Carolina.",
+      "on": [
+       "wp:C._c._columbianus_distribution/p1/s3",
+       "wp:C._c._columbianus_distribution/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Whistling swans, estimated around 1990",
+       "stat": {
+        "id": "pop-w",
+        "fig": "170,000",
+        "unit": "birds",
+        "as": "almost 170,000 individuals",
+        "on": [
+         "wp:Conservation_status/p1/s1"
+        ],
+        "q": "nearly"
+       }
+      },
+      {
+       "kicker": "East Asia’s wintering birds",
+       "stat": {
+        "id": "pop-asia",
+        "fig": "20,000",
+        "unit": "birds",
+        "as": "about 20,000 birds",
+        "on": [
+         "wp:Conservation_status/p1/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Life in the wild, on average",
+        "stat": {
+         "id": "life",
+         "fig": "10",
+         "unit": "years",
+         "as": "about 10 years",
+         "on": [
+          "wp:Ecology_and_biology/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The oldest tundra swan on record",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "24",
+         "unit": "years",
+         "as": "over 24 years",
+         "on": [
+          "wp:Ecology_and_biology/p1/s2"
+         ],
+         "q": "over"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The main cause of death among adults is hunting. Each year hunters officially take 4,000 whistling swans, and poachers and native people who hunt for their own food kill 6,000 to 10,000 more.",
+      "on": [
+       "wp:Conservation_status/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "No two Bewick’s swans have the same bill pattern. Scientists often draw each bill in detail and give the swans names, to help them study the birds.",
+      "on": [
+       "wp:Description/p3/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "On migration these swans can fly 8 km up, in a V formation, according to National Geographic.",
+      "on": [
+       "wp:Distribution/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Where the water holds a lot of iron, as in bog lakes, the feathers of the head and neck take on a golden or rusty tint.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "William Yarrell gave Bewick’s swan its name in 1830. He named it for Thomas Bewick, an engraver whose special field was pictures of animals and birds.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1899 book on British birds says Yarrell recognized it as a visitor to “this country” in 1829. It writes the name Cygnus bewicki, Yarrell.",
+      "on": [
+       "range1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Cygnus means “swan” in Latin. The Columbia River gave the bird the second part of its scientific name, columbianus.",
+      "on": [
+       "wp:Etymology/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The whistling swan does not live up to its name: its calls on the ground are no whistle, and not notably different from those of Bewick’s swan.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "If one of a pair dies long before its mate, the one left often takes no new mate for some years, or never again.",
+   "on": [
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "the page ran long; the line on pairing for life stands without it"
+  },
+  {
+   "say": "An 1899 book calls Bewick’s Swan one-third less than the Whooper.",
+   "on": [
+    "range1"
+   ],
+   "why": "the lead already calls it the smallest swan of its group; the book’s own measures stand under Size and look"
+  },
+  {
+   "say": "A young bird has some dull grey feathers among the white, mostly on its head and the upper part of its neck; chicks in down are silver-grey on top and white underneath.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long; Size and look keeps to the grown bird and the two forms"
+  },
+  {
+   "say": "They like to go to harvested fields for the grain left behind, and mountain lakes may serve them as a stop while they migrate.",
+   "on": [
+    "wp:Distribution/p1/s3"
+   ],
+   "why": "the fields are told under Food; the stop on mountain lakes was cut for length"
+  },
+  {
+   "say": "It looks for food mainly by day.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "a plain fact; Food is full with the two seasons and the book’s line"
+  },
+  {
+   "say": "Water plants are dwindling in its winter homes, through loss of habitat and dirty water, so it leans more and more on farm crops in winter; over most of the range its numbers hold steady.",
+   "on": [
+    "wp:Conservation_status/p2/s1"
+   ],
+   "why": "the page ran long; Conservation keeps the counts, the life span and the hunting"
+  },
+  {
+   "say": "Bewick’s swan may not be hunted by law, yet almost half of the birds that were studied carried lead shot; swallowed lead shot also poisons many swans, the whistling swan above all.",
+   "on": [
+    "wp:Conservation_status/p2/s3",
+    "wp:Conservation_status/p2/s4"
+   ],
+   "why": "grim detail on top of the line on hunting; cut for length"
+  },
+  {
+   "say": "About 15% of the grown birds die each year.",
+   "on": [
+    "wp:Ecology_and_biology/p1/s1"
+   ],
+   "why": "stood as a note under the ruler of the life span; cut for length"
+  },
+  {
+   "say": "The eggs hatch after 29–30 days in Bewick’s swan and after 30–32 days in the whistling swan.",
+   "on": [
+    "wp:Reproduction/p2/s1"
+   ],
+   "why": "the figure “about 30 days” says as much in one number; Nesting has four tiles"
+  },
+  {
+   "say": "Around the nest the pair defends a large territory.",
+   "on": [
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "the line on guarding a territory while breeding stands under Family life and voice"
+  },
+  {
+   "say": "A tundra swan is not ready to breed until it is 3 or 4 years old.",
+   "on": [
+    "wp:Reproduction/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The male, the cob, watches steadily for predators that may be heading for his mate and young; either bird warns the other with a call.",
+   "on": [
+    "wp:Reproduction/p1/s7",
+    "wp:Reproduction/p1/s8"
+   ],
+   "why": "the page ran long; the line on aggression while breeding covers the defence of the nest"
+  },
+  {
+   "say": "Glaucous gulls, parasitic jaegers and Arctic foxes can take eggs and hatchlings; brown bears were apparently the chief cause of failed nests in two wildlife refuges of Alaska.",
+   "on": [
+    "wp:Predation/p1/s2",
+    "wp:Predation/p1/s4"
+   ],
+   "why": "a list of predators; the page has no part for it and Conservation is full"
+  },
+  {
+   "say": "From big mammals the parents usually lead the cygnets into deep water and stand still until the danger has passed.",
+   "on": [
+    "wp:Predation/p1/s7"
+   ],
+   "why": "a good fun fact, weighed against the three shown; the sentence is long and hedged twice"
+  },
+  {
+   "say": "An 1899 book says the first identified eggs of Bewick’s Swan on record were obtained only near the mouth of the Petchora, by Messrs. Harvie-Brown and Seebohm.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a note on collectors of the 1800s; the book’s line on the nesting places stands under Habitat"
+  },
+  {
+   "say": "An 1899 book says R. Wingate of Newcastle recognized Bewick’s Swan almost at the same time as Yarrell.",
+   "on": [
+    "range1"
+   ],
+   "why": "a second name of 1829; Its names keeps Yarrell, whom both sources name"
+  },
+  {
+   "say": "The whooper and the trumpeter swan are named truly for their calls: the one hoots deeply, the other honks like a French horn.",
+   "on": [
+    "wp:Vocalization/p1/s5"
+   ],
+   "why": "about two other swans"
+  },
+  {
+   "say": "Bewick’s swans reach the breeding grounds around the middle of May and leave when September is nearly over; whistling swans leave for the winter about October and are back by late May.",
+   "on": [
+    "wp:C._c._bewickii_distribution/p1/s2",
+    "wp:C._c._columbianus_distribution/p1/s1",
+    "wp:C._c._columbianus_distribution/p1/s5"
+   ],
+   "why": "dates of coming and going; Range has three long lines already"
+  },
+  {
+   "say": "A few birds of central Siberia winter in Iran, on the southern side of the Caspian, about 1,000 at most.",
+   "on": [
+    "wp:C._c._bewickii_distribution/p1/s7",
+    "wp:Conservation_status/p1/s5"
+   ],
+   "why": "a small flock apart from the rest; not drawn on the map either"
+  },
+  {
+   "say": "Europe’s winter birds: an estimate of 16,000 to 17,000, made about 1990.",
+   "on": [
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "the sentence gives the span without a word for what is counted, so it cannot stand as a figure; the two counts shown are enough"
+  },
+  {
+   "say": "The whistling swan: an estimate of 146,000 for 1972, and a slight rise since, as it seems.",
+   "on": [
+    "wp:Conservation_status/p1/s2"
+   ],
+   "why": "a second count of the same birds; the sentence hedges every trend with “seem”"
+  },
+  {
+   "say": "The eastern birds of Bewick’s swan are slightly larger and tend to have a bill with less yellow.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s9"
+   ],
+   "why": "a detail inside one form; hard for a child of ten"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 1.98 metre.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside Wikipedia’s span of 168–211 cm, which stands on the face"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book: Saunders, 1899, treats Bewick’s Swan, the form of Europe and Asia, as a species and says nothing of the whistling swan of North America. Every line that rests on it names Bewick’s Swan.",
+  "The length: Wikipedia gives 115–150 cm for the species. The book’s 46 to 50 inches for Bewick’s Swan are 117 to 127 cm and lie inside that. The book’s figure stands in a line, in its own units: the data holds it as a quotation, not as a number.",
+  "The weight: Wikipedia’s 3.4–9.6 kg stands on the face; the book’s 13 lbs (about 5.9 kg) lies inside it. Wikidata has two masses, 7.258 kg marked male and 6.305 kg marked female, both “adult weight”. They match the averages of the article’s paragraph on the whistling swan and are not shown: the item says neither that they are means nor of which form.",
+  "The wingspan: Wikipedia’s 168–211 cm stands alone. Wikidata’s 1.98 metre (from a paper on flight speeds) lies inside it and is not shown; the card prints 180.",
+  "The wing: the book’s “about 21 in.” (53.3 cm) is the wing of Bewick’s Swan. The article has a wing of 46.9–54.8 cm and one of 50–57 cm, each in a sentence that does not name the form it speaks of, so only the book’s wing stands on the ruler.",
+  "Wikidata’s “endemic to: Namdapha National Park” carries a reference, yet is at odds with every other source in hand, which have the bird on three continents. It is not shown.",
+  "Wikidata’s range map image has no source and is a file of someone else’s; nothing is read from it.",
+  "The clutch and the days on the eggs: the article’s opening has 2–7 eggs and about 30 days; its part on reproduction has 3–5 as the usual clutch inside 2–7, and for Bewick’s swan 29–30 days against the whistling swan’s 30–32. The two figures on the face are the opening’s; the line on the eggs adds the usual clutch.",
+  "Fledging: the article’s opening gives 60–75 days of the bird as a whole; the part on reproduction gives that span to the whistling swan and, with a “may”, 40–45 days to Bewick’s swan. The ruler follows the fuller sentence and keeps the “may” in the row’s name.",
+  "The main cause of death: the article’s opening names poaching; its part on conservation names hunting and counts both the official bag and the unlawful kills. The page says hunting, with the counts.",
+  "Its numbers: one sentence has them steady over most of the range; others have Bewick’s swan falling in north-western Europe and the western whistling swans slowly falling. The page states no trend. The two counts shown are estimates of about 1990, not new ones.",
+  "When named: the article has Yarrell naming Bewick’s swan in 1830; the 1899 book has him recognizing it as a visitor in 1829. Both stand under Its names, each with its source; the two need not disagree.",
+  "“Holarctic” is the article’s word. The page keeps it as a name (“the swans called Holarctic”), because no source in hand explains it.",
+  "The page says “forms” where the article says subspecies that are sometimes taken for species. Where a sentence names a form only by its scientific name, the line also cites the sentence of Taxonomy that sets the English names beside the scientific ones.",
+  "The map, Britain: England and Wales are listed under “Winters” for the book’s “in severe winters”. Scotland was first listed with them, for the same stretch of the book, which goes on to Scotland with “while”; a second reader doubted that the season is said of Scotland, so Scotland now stands under “Lives” for its own words, and the line under the legend says why. The book very likely means the winter there too.",
+  "The map, China: the book’s “China” fills the area People’s Republic of China, the set’s whole land, as the rule asks where a book names no far part by itself. Japan likewise is the whole country.",
+  "The map, the north: the book tells the summer range of Bewick’s Swan by a degree, a sea, the mouth of the Petchora, the Yenesei and the Lena, and says the bird was not got in Kamchatka. None of it can be drawn by the rule of names; the four stretches stand in “About this map”.",
+  "The map, Wikipedia’s places: six lands for four sentences. Alaska and Canada are “Breeds” (clause “part”: the sentence has their coastal plains). Russia is “Breeds” (clause “part”: the sentence has the east of Russia; the fuller sentence on the breeding range names Siberia and the Kola Peninsula, and the set has no area of either name). Denmark and the Netherlands are “Winters” (clause “named”; the Netherlands’ main part, so that its Caribbean islands stay plain). The United States without Alaska and Hawaii is “Winters” (clause “part”: the sentence has its Atlantic coast).",
+  "The map, the United States: the sentences name single states too (Maryland, North Carolina, California, Utah, Texas, Florida), but each as an end of a range that would stand apart from the other fills, or with “some”. None is filled singly. The whole main part is painted for one coast, which overstates the winter range much as Canada’s fill overstates the breeding range; the line under the map says each land is filled whole.",
+  "Not added to the map: Korea (the name covers two areas of the set), Iran (a few birds only), Guangdong and Taiwan (an end of the range, the second with “occasionally”), Mexico (an end, and its north only), Mongolia (passed on migration), Ireland and Northern Ireland (the sentence has the British Isles as one name; England, Wales and Scotland are the book’s).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s one sentence on it says the IUCN does not count the bird as threatened and names no year.",
+  "The card’s continents include Central America; no source in hand places the bird there (the article goes no further south than the north of Mexico). The card’s continents are not shown on a page.",
+  "The picture is the book’s engraving at the head of its account of Bewick’s Swan. No lettering was read on it, so it has no caption. Its description and credit still wait for a reader of pictures.",
+  "The counts of birds stand as two large figures, not as a ruler: a ruler for nearly 170,000 and about 20,000 would end at 250,000, and the generator refuses a ruler whose numbers are that wide. A request is written.",
+  "Length: 60 statements and about 1,240 words on the face, above the guide’s aim. The map with its legend and its three lines takes about 280 of them; the legend keeps one long stretch of the book’s own words. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p2/s5",
+   "why": "it says in other words what Wikidata’s status says (the bird is not counted as threatened), and names no year"
+  }
+ ]
+}

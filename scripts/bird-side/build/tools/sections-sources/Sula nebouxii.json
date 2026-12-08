@@ -1,0 +1,26 @@
+{
+ "bird": "Sula nebouxii",
+ "files": {
+  "sections/wikipedia/Blue-footed_booby.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue-footed_booby",
+   "fetched": "2026-12-06T17:03:23Z",
+   "bytes": 395714,
+   "sha256": "154fee078d2db98690a3bdcc9e4bf18810768d1528c05f0645be97886fde072f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q457267.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q457267.json",
+   "fetched": "2026-12-05T05:30:14Z",
+   "bytes": 149437,
+   "sha256": "8ef6726bc1bb88511efbc2b3ccb1cbcc1732951574fa13a65731f6766d08a92b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q457267.html": {
+   "url": "https://www.wikidata.org/wiki/Q457267",
+   "fetched": "2026-12-06T17:03:39Z",
+   "bytes": 534116,
+   "sha256": "7389b9ba0460253decf018fbdb7fc5aa06233613358e23f41a2559a52655649a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

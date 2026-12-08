@@ -1,0 +1,25 @@
+{
+ "bird": "Erithacus rubecula",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf155",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two small birds among grass and leafy plants. The nearer one stands on a rough log or bank and is seen from the side, with a thin bill, a dark eye and a pale belly; the one behind it has fine scale-like marks on its head and breast.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of two small birds among grass tufts, flowering sprays and leafy plants; the nearer one stands on a bark-covered log whose cut end shows at lower left, seen from the side with a thin bill, a dark eye and a white belly, and the one behind has fine scale-like marks on its head, neck and breast, so everything the line says can be seen and nothing in it is absent. It leaves out that both birds face right, that the nearer bird holds its bill slightly raised and has long thin legs, a pale ring round the eye, and a face and breast shaded in an even mid tone that ends sharply against the white belly (the engraver's way of showing the coloured breast). It also leaves out that the bird behind is rounder, more upright and half hidden by the nearer one, and that the picture is a vignette without a border, fading into the page.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf155",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 37, at the head of the bird’s account. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed page number at the top right of the page is 37, beside the running head TURDINAE, and the figure stands at the top of that page directly above the heading THE REDBREAST / Erithacus rubecula (Linnaeus) and the opening of the account, so the page and the place are right. I searched all four quarters and read no name, initials, monogram or title on the figure; the only marks near the lower edge are short broken strokes of grass and ground hatching that form no letters I could read. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

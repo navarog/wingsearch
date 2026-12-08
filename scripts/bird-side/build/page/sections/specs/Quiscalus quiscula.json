@@ -1,0 +1,798 @@
+{
+ "bird": "Quiscalus quiscula",
+ "slug": "common-grackle",
+ "name": "Common Grackle",
+ "sources": {
+  "wikipedia": "Common_grackle",
+  "wikidata": "Q1424486"
+ },
+ "why": [
+  "The lead is the shine on the black feathers: the article and the 1903 book both dwell on it, and it is what a child sees first on the bird. The book’s own figure of the bird stands beside it.",
+  "The article has one sentence of measures and two average weights, so Size draws the length against the spread wings and the male’s weight against the female’s. The fall in numbers, the reason a very common bird has the status it has, is a figure under Conservation. The keel in the bill, the anting and the word for a group are the fun facts; the map rests on one sentence of the article, since the book names no land of the map’s set."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf539",
+  "alt": "An old black-and-white engraving of a dark bird perched on a branch, its head to the left and its long tail to the right. It has a pointed bill and a pale eye.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap323"
+  },
+  "credit": "From Coues, 1903, vol. 1, p. 483, in the upper part of the page. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The shine",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown common grackle’s feathers look black, with a shine on them: blue, green or purple on the head, and mainly bronze on the body.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Grown birds often have a bluish shine on the head; it is stronger on males.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A grown female is usually less glossy.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book says the grown male’s shine varies greatly with season and age, but is always strong in healthy grown birds.",
+      "on": [
+       "look2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "28–34",
+        "unit": "cm",
+        "as": "28 to 34 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-m-book",
+          "number": "lenm"
+         },
+         {
+          "id": "len-f-book",
+          "number": "lenf"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "36–46",
+        "unit": "cm",
+        "as": "36–46 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-m-book",
+          "number": "extm"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "74–142",
+        "unit": "g",
+        "as": "74–142 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "122",
+         "unit": "g",
+         "as": "122 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ],
+         "others": [
+          {
+           "id": "w-m-wd",
+           "wd": "P2067:1"
+          }
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "94",
+         "unit": "g",
+         "as": "94 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ],
+         "others": [
+          {
+           "id": "w-f-wd",
+           "wd": "P2067:2"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird’s bill is long and dark, its tail is long too, and its eyes are pale yellow. A young bird is brown, and its eyes are dark brown.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In flight a male’s tail keels: it shows a ridge along its length. A grown female’s tail is shorter and does not.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in open and half-open country.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is found above all on the lawns and in the parks of suburbs, and is at ease there.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It adapts very readily to its surroundings. Unlike many birds, it gains as human populations grow, for it is resourceful and quick to take a chance.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Relationship_with_humans/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Foraging_and_diet/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Foraging_and_diet/p1/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Foraging_and_diet/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Foraging_and_diet/p1/s2",
+        "from": "grain"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both plants and animals: seeds, grain and berries, and also insects, eggs, frogs and minnows. It even takes rodents and small birds.",
+      "on": [
+       "wp:Foraging_and_diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food in shrubs, in shallow water and on the ground. It may rob other birds of theirs.",
+      "on": [
+       "wp:Foraging_and_diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Where people eat outdoors, grackles often wait eagerly for someone to drop food. Then they dash forward and try to seize it, often snatching it out of another bird’s beak.",
+      "on": [
+       "wp:Foraging_and_diet/p1/s3",
+       "wp:Foraging_and_diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–7",
+        "unit": "eggs",
+        "as": "Four to seven eggs",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s5"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "4–6 in number, rarely 7, oftenest 5",
+         "to": "4–6 in number, rarely 7, oftenest 5"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It hides its nest well: a cup in thick trees, pines above all, or in shrubs, usually close to water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Sometimes it nests in a hole, or in something people have built; a bird house will also do.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "A 1903 book calls the nest bulky, made of any trash, usually with mud. It may be in a tree or bush, at any height, and sometimes in a Fish-hawk’s nest.",
+      "on": [
+       "nest2",
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book says the eggs are usually bluish or greenish, with purplish veins and clouds and with zigzags of dark brown or blackish.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "col1",
+      "say": "Often it nests in a colony, and some colonies are quite large.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "At breeding time a male tips his head back and puffs up his feathers. He does it to display and to keep other males off.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A 1903 book says the males court “with the most grotesque actions and ludicrous attitudes”, and that this looks very curious to a calm onlooker.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Vocals/p1/s2",
+      "from": "ooo whew",
+      "to": "a loud crewhewwhew"
+     },
+     "lead_in": "Its song in the breeding season, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is particularly harsh, above all when a flock of them is calling. Now and then it sounds like the buzz of a power line.",
+      "on": [
+       "wp:Vocals/p1/s1",
+       "wp:Vocals/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "It can imitate other birds’ sounds, and even human ones, though less exactly than the mockingbird.",
+      "on": [
+       "wp:Vocals/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "US-region-south",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Southeastern United States"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The South of the United States, a region of the map’s set, is filled whole, though the sentence names the south-east of the country.",
+    "on": [
+     "wp:Distribution_and_habitat/p2/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map fills the South of the United States, for one sentence of Wikipedia’s that names the Southeastern United States. The first line below places the bird over much of North America; no other land is filled for that.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found in large numbers over much of North America: widely on the eastern side of the Rocky Mountains.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Over a large part of its range it stays the whole year. Birds of the north travel in flocks to the south-east of the United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book: they leave their northern breeding grounds for only a small part of the year, flocking south, often in immense bands.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "As forests were cut down, its range spread west.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fall from its highest numbers, by a 2011 study",
+       "stat": {
+        "id": "fall",
+        "fig": "61",
+        "unit": "%",
+        "as": "61%",
+        "on": [
+         "wp:Relationship_with_humans/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The National Audubon Society studied Christmas Bird Count data in 2011. The study pointed to 73 million birds; at their highest the numbers had been over 190 million.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Because of that fall the IUCN now classes it as Near Threatened, though its population is robust for now.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s3",
+       "wp:Relationship_with_humans/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In some areas farmers now count it a pest, because there are so many and they are so fond of grain.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A 1903 book: at times they do crops great harm, but they make up for this by destroying harmful insects.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Inside its bill a grackle has a keel that sticks downward. It works it like a saw, to score open an acorn or a dried kernel.",
+      "on": [
+       "wp:Foraging_and_diet/p2/s1",
+       "wp:Foraging_and_diet/p2/s2",
+       "wp:Foraging_and_diet/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is known to go “anting”: it rubs insects over its feathers. This may be a way to put on liquids the insects give off, formic acid for one.",
+      "on": [
+       "wp:Foraging_and_diet/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A group of grackles is called a “plague”.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its first description dates from 1758: Carl Linnaeus named it Gracula quiscula in Systema Naturae, in the tenth edition.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book prints the name Purple Grackle with its figure of the bird.",
+      "on": [
+       "cap323"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Among its English names in the same book are Purple Crow Blackbird, Keel-tailed Grackle and Rusty Hinge.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Grackles are regularly seen hunting insects on a lawn, above all once it has been mown.",
+   "on": [
+    "wp:Foraging_and_diet/p1/s6"
+   ],
+   "why": "the page ran long; Food keeps the diet, where the bird looks for it, and the snatching"
+  },
+  {
+   "say": "At a bird feeder grackles would rather eat from the ground, so scattered seed suits them very well.",
+   "on": [
+    "wp:Foraging_and_diet/p1/s5"
+   ],
+   "why": "the page ran long; advice for people who feed birds more than a fact about the bird"
+  },
+  {
+   "say": "The last glacial maximum was about 22,000 years ago. Since then its range has grown more than three-fold.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long, and the term needs explaining; Range keeps the spread westward"
+  },
+  {
+   "say": "Louis Pierre Vieillot, a French ornithologist, moved it into the genus Quiscalus in 1816.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the first description and the book’s name"
+  },
+  {
+   "say": "Some people count it a serious danger to crops, and it is notoriously hard to control: that usually takes hawks or other big birds of prey of that kind.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s2"
+   ],
+   "why": "Conservation is full; the farmers’ view stands there with the old book’s answer to it"
+  },
+  {
+   "say": "Bigger muscles for closing the jaw than other icterids have make the keel still more useful on hard seeds.",
+   "on": [
+    "wp:Foraging_and_diet/p2/s4"
+   ],
+   "why": "hard words for a child of ten; the fun fact says what the keel does"
+  },
+  {
+   "say": "Science recognises three subspecies of it.",
+   "on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "their names stand only in a list of the article, which a page does not cite; the bare count says little to a child"
+  },
+  {
+   "say": "The head-back pose serves in defence too: an attempt to frighten a predator.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; the display itself is told"
+  },
+  {
+   "say": "Males get on better with one another than male boat-tailed grackles do: they are less aggressive, more social and more cooperative.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "a comparison with a bird the page does not otherwise name"
+  },
+  {
+   "say": "One study found the bird attuned to a changing magnetic field, as most of its near relatives are; how such a sense works is poorly understood.",
+   "on": [
+    "wp:Proposed_magnetoreceptivity/p1/s1",
+    "wp:Proposed_magnetoreceptivity/p1/s2"
+   ],
+   "why": "one study, told in hard words; what the bird does with the sense is not said"
+  },
+  {
+   "say": "All the year it sings a short “chewink chewink”.",
+   "on": [
+    "wp:Vocals/p1/s2"
+   ],
+   "why": "a call written out is the article’s own wording, and the page’s share of such words is spent on the breeding song"
+  },
+  {
+   "say": "Where the bird is found is largely explained by the mean temperature of the year.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "hard for a child of ten"
+  },
+  {
+   "say": "The sexes differ less than in bigger kinds of grackle, yet the difference can be seen.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page shows the differences themselves: the weights, the gloss, the tail"
+  },
+  {
+   "say": "A 1903 book: bill and feet ebony black, the iris straw-yellow.",
+   "on": [
+    "look3"
+   ],
+   "why": "the article’s line says the same of bill and eye in plainer words"
+  },
+  {
+   "say": "A 1903 book calls the tail moderately keeled and graduated, and shorter than the wings.",
+   "on": [
+    "look1"
+   ],
+   "why": "a description in the book’s own terms; the keel of the tail is told under Its names"
+  },
+  {
+   "say": "A 1903 book finds the grown female blackish and quite lustrous, much like the male.",
+   "on": [
+    "size3"
+   ],
+   "why": "the lead keeps to the article on the female; the two are set side by side in the doubts"
+  },
+  {
+   "say": "A 1903 book gives the eggs’ size, about 1.15 by 0.85 on average, and measures of wing, tail, bill and tarsus.",
+   "on": [
+    "nest2",
+    "size2"
+   ],
+   "why": "the book names no unit beside them, and two numbers make no figure; the page shows length and spread"
+  },
+  {
+   "say": "A 1903 book says birds of this look are usual in the Atlantic States, abundant, and breed anywhere in their range, but chiefly in the north.",
+   "on": [
+    "nest1"
+   ],
+   "why": "Range is full, and no area of the map’s set is called the Atlantic States"
+  },
+  {
+   "say": "A 1903 book heads its account with five English names: Purple Crow Blackbird, Common Crow Blackbird, Keel-tailed Grackle, Purple Grackle and Rusty Hinge. It adds that quiscula is another form of the same word as the name of the genus.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the heading cannot be cited: it holds a prime sign (in the syllables of the name) that no font of a page carries, and the generator refuses the page; a request is written. The one name the page shows is lettered under the book’s figure"
+  },
+  {
+   "say": "The acorn as a fifth food picture, for the article’s word in its sentence on the keel.",
+   "on": [
+    "wp:Foraging_and_diet/p2/s3"
+   ],
+   "why": "the fun fact tells of the acorns; four pictures are enough"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 28 to 34 cm for grown birds. The 1903 book gives 12.00–13.50 inches (30.5–34.3 cm) after its description of the grown male and 11.00–12.00 inches (27.9–30.5 cm) for the grown female. Wikipedia’s stands on the face; the book’s two are behind the “i”. The passages of the two numbers do not themselves hold the signs for male and female, so the page names no sex beside them.",
+  "The wingspan: Wikipedia gives 36–46 cm; the 1903 book’s “extent” is 17.00–18.50 inches (43.2–47.0 cm), a little above Wikipedia’s upper end; it is behind the “i”. The card prints 43. Wikidata’s wingspan is 414 with a unit that the pinned item gives no word for, so the generator would refuse it; it is not shown.",
+  "The weight: Wikipedia’s averages are 122 g for the male and 94 g for the female; Wikidata has 119.6 g and 92.2 g, each marked as an adult weight, from a paper on avian body sizes. Wikipedia’s stand on the ruler, Wikidata’s behind the “i” of each.",
+  "The clutch: Wikipedia says four to seven; the 1903 book 4–6, rarely 7, oftenest 5. Both are shown. Wikidata’s “litter size” is 4.2, by its look a mean; it is not shown.",
+  "The nest: Wikipedia has a well-hidden cup in dense trees or shrubs, the 1903 book a bulky nest of any trash, usually with mud, in a tree, a bush or a hollow; the card prints “bowl”. Each is on the page as its source’s.",
+  "The female: Wikipedia has her usually less glossy than the male, with a shorter, brown tail; the 1903 book calls her blackish, quite lustrous and much like the male. The lead keeps to Wikipedia; the book’s line is among the candidates.",
+  "The map: the 1903 book names no land of the map’s set (its only place is “the Atlantic States”), so the map is filled from the article alone. One sentence names a land below a continent: birds of the north fly to the south-east of the United States. For it the South of the United States, the smallest area of the set that holds that land, is filled whole as “Lives” (clause “part”); “Lives” and not “Winters”, because the sentence does not name a season. A first map filled the main part of the whole country, west coast and all.",
+  "The map, North America: three sentences place the bird in much of North America, on the eastern side of the Rocky Mountains. By the rule of names those words would fill the continent from Greenland to Panama, which is far more land than the words mean; for a like case (a book’s words for the inner part of that continent) the owner ruled which lands are filled. No ruling covers these words, so nothing is filled for them, the line under the map says so, and a request is written. Canada is named in no sentence of the article, only in captions of its gallery.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. The article’s one sentence on it says the same and names no year; a line of Conservation rests on it for the reason it gives (the fall in numbers). The article’s box also shows a NatureServe rank; a box is not cited.",
+  "The fall in numbers: the article’s sentence says a 2011 study “indicated” the decline; the page says “pointed to” and names the study over the figure. 73 million against over 190 million agrees with the 61%.",
+  "The keel, the anting and the word “plague”: the article’s sentences on the keel in the bill and on the group word speak of grackles, not of this species by name, inside this bird’s own article; the page says “a grackle” and “grackles” there.",
+  "The book’s account is headed for the species and its figure is lettered “Purple Grackle”; the passage on where it is usual speaks of birds “of this character”, the typical form. The page takes the book’s lines as said of the species.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The picture: figure 323 of the 1903 book, on the leaf of the account (p. 483). Its caption names Sheppard as the one who drew it and Nichols as the engraver, in the usual short Latin words. The description and the credit are not yet held against the cut by a reader of pictures.",
+  "Its names: the heading of the book’s account lists five English names (Rusty Hinge among them), but it holds a prime sign that no font of a page carries, and the generator refuses a page that cites it. The page shows only the name printed with the figure; the list is among the candidates, and a request is written.",
+  "The food pictures: the four pairs of picture and word were all held by a reader before (a flying beetle as a stand-in for insects); no new pair is asked for. Minnows, frogs, eggs, rodents and small birds are said in a line.",
+  "Length: 57 statements and about 1,020 words on the face, a little above the guide’s span for a page with a map; the legend, the two rulers and the fixed lines of the status take some 150 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Relationship_with_humans/p1/s4",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  }
+ ]
+}

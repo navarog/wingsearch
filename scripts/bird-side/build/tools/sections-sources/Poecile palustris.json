@@ -1,0 +1,26 @@
+{
+ "bird": "Poecile palustris",
+ "files": {
+  "sections/wikipedia/Marsh_tit.html": {
+   "url": "https://en.wikipedia.org/wiki/Marsh_tit",
+   "fetched": "2026-12-06T15:13:50Z",
+   "bytes": 237281,
+   "sha256": "1f01df85a06eab0b7292cdf18b38f6b837b36e6ec9196b02f3cbe0bb2df4760b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q207838.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q207838.json",
+   "fetched": "2026-12-05T05:48:20Z",
+   "bytes": 164053,
+   "sha256": "602c029cc1d4885dcc7e1fdda0a995240d7c2e30d3641e0858904d8220f0094a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q207838.html": {
+   "url": "https://www.wikidata.org/wiki/Q207838",
+   "fetched": "2026-12-06T15:14:01Z",
+   "bytes": 576361,
+   "sha256": "bd7eb7caa5501ed481d307fb63f30993b2958f1e41d94bf676a2f2e91c6fb546",
+   "licence": "CC0 1.0"
+  }
+ }
+}

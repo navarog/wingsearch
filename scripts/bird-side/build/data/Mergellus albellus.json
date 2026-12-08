@@ -1,0 +1,952 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Mergellus albellus",
+ "common": "Smew",
+ "card": {
+  "id": 431,
+  "common": "Smew",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 62,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "This small duck breeds in freshwater lakes in the subarctic taiga.",
+  "power": "Draw 4 [card]. Tuck 2 [card] behind this bird and add the other 2 [card] to your hand.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 747,
+   "page": "475",
+   "lines": [
+    [
+     747,
+     2
+    ],
+    [
+     747,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 747,
+     "page": "475",
+     "text_layer": "THE SMEW. Mergus albellus, Linnaeus.",
+     "text": "THE SMEW. Mergus albéllus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Mergus albellus, Linnaeus",
+       "scan": "Mergus albéllus, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Smew”, Mergus albellus, Linnæus: the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 747,
+   "page": "475",
+   "lines": [
+    [
+     747,
+     4
+    ],
+    [
+     747,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 747,
+     "page": "475",
+     "text_layer": "The Smew, or Smee — sometimes called Nun, from the sharply contrasted plumage of the male — is the smallest member of the genus, and the least numerous of the three \" Saw-bills \" which frequent our islands.",
+     "text": "The Smew, or Smee—sometimes called Nun, from the sharply contrasted plumage of the male—is the smallest member of the genus, and the least numerous of the three “Saw-bills” which frequent our islands.",
+     "differences": [
+      {
+       "text_layer": "Smee — sometimes",
+       "scan": "Smee—sometimes"
+      },
+      {
+       "text_layer": "male — is",
+       "scan": "male—is"
+      },
+      {
+       "text_layer": "\" Saw-bills \"",
+       "scan": "“Saw-bills”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "redheads",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 747,
+   "page": "475",
+   "lines": [
+    [
+     747,
+     7
+    ],
+    [
+     747,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 747,
+     "page": "475",
+     "text_layer": "Young birds and females, known to fishermen as Red-headed Smews, are not uncommon in winter along the eastern side of England and Scotland, but males in full dress are seldom met with, as they keep further out at sea, and rarely approach the shore, except in very severe weather.",
+     "text": "Young birds and females, known to fishermen as Red-headed Smews, are not uncommon in winter along the eastern side of England and Scotland, but males in full dress are seldom met with, as they keep further out at sea, and rarely approach the shore, except in very severe weather.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "south",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 747,
+   "page": "475",
+   "lines": [
+    [
+     747,
+     11
+    ],
+    [
+     747,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 747,
+     "page": "475",
+     "text_layer": "In the south this species is of tolerably regular occurrence on the sheltered estuaries and inland waters; but it is comparatively scarce along the west coast of England and Wales, and also of Scotland, save round the Inner Hebrides.",
+     "text": "In the south this species is of tolerably regular occurrence on the sheltered estuaries and inland waters; but it is comparatively scarce along the west coast of England and Wales, and also of Scotland, save round the Inner Hebrides.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ireland",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 747,
+   "page": "475",
+   "lines": [
+    [
+     747,
+     16
+    ],
+    [
+     747,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 747,
+     "page": "475",
+     "text_layer": "To Ireland it is an irregular visitor — chiefly to fresh-water — in the cold season.",
+     "text": "To Ireland it is an irregular visitor—chiefly to fresh-water—in the cold season.",
+     "differences": [
+      {
+       "text_layer": "visitor — chiefly",
+       "scan": "visitor—chiefly"
+      },
+      {
+       "text_layer": "fresh-water — in",
+       "scan": "fresh-water—in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "north",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 747,
+   "page": "475",
+   "lines": [
+    [
+     747,
+     18
+    ],
+    [
+     747,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 747,
+     "page": "475",
+     "text_layer": "This species is not known in the Freroes, Iceland or Greenland, and even in winter is seldom found on the coast of Norway or of that portion of Sweden which lies outside the Baltic ■. though on its south-westerly migrations it skirts the Atlantic sea-board of Europe and reaches Morocco.",
+     "text": "This species is not known in the Færoes, Iceland or Greenland, and even in winter is seldom found on the coast of Norway or of that portion of Sweden which lies outside the Baltic; though on its south-westerly migrations it skirts the Atlantic sea-board of Europe and reaches Morocco.",
+     "differences": [
+      {
+       "text_layer": "Freroes",
+       "scan": "Færoes"
+      },
+      {
+       "text_layer": "Baltic ■. though",
+       "scan": "Baltic; though"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lakes",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 747,
+   "page": "475",
+   "lines": [
+    [
+     747,
+     22
+    ],
+    [
+     748,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 747,
+     "page": "475",
+     "text_layer": "The extensive lakes of Switzerland",
+     "text": "The extensive lakes of Switzerland",
+     "differences": []
+    },
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "and Central Europe prove attractive to a tolerable number, and many pass down the Rhone valley to the Mediterranean, where the bird is generally distributed in winter.",
+     "text": "and Central Europe prove attractive to a tolerable number, and many pass down the Rhone valley to the Mediterranean, where the bird is generally distributed in winter.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n746/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "breeds",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 748,
+   "page": "476",
+   "lines": [
+    [
+     748,
+     3
+    ],
+    [
+     748,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "Its western breeding-limit appears to be in Finnish Lapland, and there Wolley obtained the first authenticated eggs on record; it also nests in Northern Russia and for a considerable distance southward along the Ural ]Mountains; while lines of migration run down to the ^'f^gean, the Black Sea, and the Caspian.",
+     "text": "Its western breeding-limit appears to be in Finnish Lapland, and there Wolley obtained the first authenticated eggs on record; it also nests in Northern Russia and for a considerable distance southward along the Ural Mountains; while lines of migration run down to the Ægean, the Black Sea, and the Caspian.",
+     "differences": [
+      {
+       "text_layer": "]Mountains",
+       "scan": "Mountains"
+      },
+      {
+       "text_layer": "^'f^gean",
+       "scan": "Ægean"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "siberia",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 748,
+   "page": "476",
+   "lines": [
+    [
+     748,
+     8
+    ],
+    [
+     748,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "In summer the Smew is found across Siberia up to the limit of forest-growth, and in cold weather it visits Japan, China, and Northern India.",
+     "text": "In summer the Smew is found across Siberia up to the limit of forest-growth, and in cold weather it visits Japan, China, and Northern India.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wolley",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 748,
+   "page": "476",
+   "lines": [
+    [
+     748,
+     12
+    ],
+    [
+     748,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "It was only after four years of arduous research, and persistent inquiry respecting the breeding habits of the \" Uinilo,\" as the Finns call the Smew, that Wolley succeeded in obtaining three eggs, which, with the female bird, had been taken from a hollow in an old rotten birch-stump, on June 8th 1857; while four more belonging to the same clutch were afterwards sent to him.",
+     "text": "It was only after four years of arduous research, and persistent inquiry respecting the breeding habits of the “Uinilo,” as the Finns call the Smew, that Wolley succeeded in obtaining three eggs, which, with the female bird, had been taken from a hollow in an old rotten birch-stump, on June 8th 1857; while four more belonging to the same clutch were afterwards sent to him.",
+     "differences": [
+      {
+       "text_layer": "\" Uinilo,\"",
+       "scan": "“Uinilo,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "down",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 748,
+   "page": "476",
+   "lines": [
+    [
+     748,
+     17
+    ],
+    [
+     748,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "In 1S75 Messrs. Harvie- Brown and Seebohm had four eggs brought to them at Habariki on the Petchora, a little south of the Arctic circle, and they afterwards procured from the nest some of the down, which is white.",
+     "text": "In 1875 Messrs. Harvie-Brown and Seebohm had four eggs brought to them at Habariki on the Petchora, a little south of the Arctic circle, and they afterwards procured from the nest some of the down, which is white.",
+     "differences": [
+      {
+       "text_layer": "1S75",
+       "scan": "1875"
+      },
+      {
+       "text_layer": "Harvie- Brown",
+       "scan": "Harvie-Brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 748,
+   "page": "476",
+   "lines": [
+    [
+     748,
+     20
+    ],
+    [
+     748,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "The eggs are cream-coloured, like those of the Wigeon, but they have a close-grained surface, and are much heavier, though slightly smaller: measurements 2 in. by i\"45 in.",
+     "text": "The eggs are cream-coloured, like those of the Wigeon, but they have a close-grained surface, and are much heavier, though slightly smaller: measurements 2 in. by 1·45 in.",
+     "differences": [
+      {
+       "text_layer": "i\"45",
+       "scan": "1·45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 748,
+   "page": "476",
+   "lines": [
+    [
+     748,
+     23
+    ],
+    [
+     748,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "The food consists of fish, crustaceans &c.",
+     "text": "The food consists of fish, crustaceans &c.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "diver",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 748,
+   "page": "476",
+   "lines": [
+    [
+     748,
+     24
+    ],
+    [
+     748,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "The Smew, like the rest of the genus, is an excellent diver, but it walks with difficulty, owing to the backward position of its legs.",
+     "text": "The Smew, like the rest of the genus, is an excellent diver, but it walks with difficulty, owing to the backward position of its legs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "male",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 748,
+   "page": "476",
+   "lines": [
+    [
+     748,
+     27
+    ],
+    [
+     748,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "The adult male in spring has the short bill slate-blue, with a white nail; irides reddish; round each eye a black patch; forehead, crown and elongated crest satin-white, the latter set off by a triangular patch of greenish-black;",
+     "text": "The adult male in spring has the short bill slate-blue, with a white nail; irides reddish; round each eye a black patch; forehead, crown and elongated crest satin-white, the latter set off by a triangular patch of greenish-black;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eclipse",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 748,
+   "page": "476",
+   "lines": [
+    [
+     748,
+     36
+    ],
+    [
+     748,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "In June the female plumage is assumed and is retained until the autumn.",
+     "text": "In June the female plumage is assumed and is retained until the autumn.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 748,
+   "page": "476",
+   "lines": [
+    [
+     748,
+     37
+    ],
+    [
+     748,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "Length 17*5 in.",
+     "text": "Length 17·5 in.",
+     "differences": [
+      {
+       "text_layer": "17*5",
+       "scan": "17·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "label": "Length",
+   "value": "17·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "44.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 748,
+   "page": "476",
+   "lines": [
+    [
+     748,
+     38
+    ],
+    [
+     748,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "wing 7-6 in.",
+     "text": "wing 7·6 in.",
+     "differences": [
+      {
+       "text_layer": "7-6",
+       "scan": "7·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "7·6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hen",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 748,
+   "page": "476",
+   "lines": [
+    [
+     748,
+     38
+    ],
+    [
+     748,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 748,
+     "page": "476",
+     "text_layer": "The hen-bird is much smaller; she has a black patch on the lores (not assumed till the second moult); head reddish-brown, with a nuchal stripe and collar of ash-grey; upper parts much as in the male; under parts pure white.",
+     "text": "The hen-bird is much smaller; she has a black patch on the lores (not assumed till the second moult); head reddish-brown, with a nuchal stripe and collar of ash-grey; upper parts much as in the male; under parts pure white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n747/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name",
+     "redheads",
+     "south",
+     "ireland",
+     "north",
+     "lakes",
+     "breeds",
+     "siberia",
+     "wolley",
+     "down",
+     "eggs",
+     "food",
+     "diver",
+     "male",
+     "eclipse",
+     "len",
+     "wing",
+     "hen"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range4",
+   "leaf": 748,
+   "parts": [
+    "An ancient specimen in the British Museum is said to have come from \" North America.\""
+   ],
+   "why": "proposed by the chooser and not kept: a hearsay of one old specimen, nothing a page can use"
+  },
+  {
+   "item": "size1",
+   "leaf": 748,
+   "parts": [
+    "Length 17*5 in.; wing 7-6 in."
+   ],
+   "why": "proposed by the chooser and not kept: the length and the wing are kept as numbers of their own"
+  }
+ ],
+ "uses": [
+  "name",
+  "redheads",
+  "south",
+  "ireland",
+  "north",
+  "lakes",
+  "breeds",
+  "siberia",
+  "wolley",
+  "down",
+  "eggs",
+  "food",
+  "diver",
+  "male",
+  "eclipse",
+  "len",
+  "wing",
+  "hen"
+ ]
+}

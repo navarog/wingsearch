@@ -24,6 +24,9 @@ import sys
 import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import lists  # noqa: E402  (every list is the shared one with the files added to it: lists.py)
+
 SOURCES = os.environ.get('BIRD_SIDE_SOURCES') or os.path.join(os.path.dirname(HERE), 'sources')
 INDEX = os.path.join(HERE, '.index')          # parsed pages, made on first use; can be deleted
 _LISTED = None
@@ -35,17 +38,14 @@ class SourceError(SystemExit):
 
 
 def books():
-    with open(os.path.join(HERE, 'books.json')) as f:
-        return json.load(f)['books']
+    """books.json with the volumes and the page pictures that later birds added (lists.py)."""
+    return lists.books()
 
 
 def listed():
-    """sources.json: {name in the sources folder: {url, sha256, bytes, fetched, what}}."""
-    global _LISTED
-    if _LISTED is None:
-        with open(os.path.join(HERE, 'sources.json'), encoding='utf-8') as f:
-            _LISTED = json.load(f)['files']
-    return _LISTED
+    """sources.json with the files that later birds added (lists.py): {name in the sources folder: {url, sha256,
+    bytes, fetched, kind}}."""
+    return lists.sources()
 
 
 def source_path(rel):

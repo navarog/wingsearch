@@ -1,0 +1,96 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures and punctuation agree. The stress mark after 'for' is printed as a short slanted stroke (like a prime); the words give a straight apostrophe in the same place. The apostrophes in the two English names are curved (typeset) ones, as in the words; the second name runs over the line end.",
+   "words": "S. for'steri. (To John Reinhold Forster. Figs. 50, 694.) Forster’s Tern. Havell’s Tern."
+  },
+  "like-1": {
+   "same": true,
+   "words": "Similar to S. hirundo (see next); larger; bill longer, stouter; wings shorter, tail longer; feet larger."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length about 15.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 30.00"
+  },
+  "bill-1": {
+   "same": true,
+   "note": "'orange-yellow' is divided at a line end ('orange-' / 'yellow'), so the picture alone cannot show whether the hyphen belongs to the word or only to the line break.",
+   "words": "Adult ♂ ♀, breeding plumage: Bill orange-yellow, black for nearly its terminal half, the extreme points of both mandibles yellowish;"
+  },
+  "cap-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, breeding plumage:"
+  },
+  "cap-2": {
+   "same": true,
+   "words": "Black cap not extending so far down on sides of head as in hirundo, barely embracing eye (the lower lid of which is white), thus leaving a wider white space between eye and edge of upper mandible."
+  },
+  "streamers-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, breeding plumage:"
+  },
+  "streamers-2": {
+   "same": true,
+   "note": "In 'upon' the last letter has so thin a top hairline in the scan that it looks like 'u' ('upou'); it may be an 'n' with a faint arch or a turned letter, I cannot tell for certain. The same faintness shows in other n's of this type. All else agrees, with the semicolon after forsteri and the full stop inside the closing bracket.",
+   "words": "The two streamers are white on the outer web, dusky-gray on the inner. (This being exactly the reverse of hirundo, and a very noticeable feature, was the first to draw attention to forsteri; and this character being so convenient, writers have perhaps laid too much stress upon it.)"
+  },
+  "wintercap-1": {
+   "same": true,
+   "words": "Adult, winter plumage:"
+  },
+  "wintercap-2": {
+   "same": true,
+   "words": "The black cap more or less variegated with white; but there is always considerable black on the nape, and a distinct black bar extends along sides of head, embracing eyes."
+  },
+  "havelli-1": {
+   "same": true,
+   "words": "Adult, winter plumage:"
+  },
+  "havelli-2": {
+   "same": true,
+   "note": "'Aud.' stands at the start of the second line in capitals and small capitals.",
+   "words": "(In this plumage the bird is S. havelli Aud.)"
+  },
+  "nestlings-1": {
+   "same": true,
+   "note": "There is a small dot between 'with' and 'black', near the baseline, with no wider space after it; it looks like a speck on the page and not a full stop, but I cannot be certain from the picture.",
+   "words": "Nestlings buffy-brown, whitening on the belly, blotched with black on the upper parts."
+  },
+  "range-1": {
+   "same": true,
+   "words": "North America at large, common; breeds locally from Texas to the Fur countries, both coastwise and inland; winters as far as Guatemala and even Brazil."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "Nest commonly in marshes;"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs 2–3,"
+  },
+  "eggslook-1": {
+   "same": true,
+   "words": "1.75–1.85 × 1.25–1.35, of variable tone from buffy or pale brownish to olivaceous, freely but irregularly spotted and dashed with different shades of brown and blackish;"
+  },
+  "laid-1": {
+   "same": true,
+   "words": "commonly laid on grass or seaweed."
+  },
+  "cap694-1": {
+   "same": true,
+   "note": "A small cut-out of low sharpness. 'Fig.' is in capitals and small capitals; full stop after 694, a long dash, and a comma after Tern are there; the apostrophe looks curved.",
+   "words": "Fig. 694. — Tail of Forster’s Tern,"
+  },
+  "cap694-2": {
+   "same": true,
+   "note": "A small cut-out of low sharpness; the full stop stands inside the closing bracket.",
+   "words": "(From Elliot.)"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "bird": "Melospiza lincolnii",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf473",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 417, in the upper part of the page. The picture is signed L. A. Fuertes.",
+   "agrees": true,
+   "remark": "The printed page number at the top of the page is 417, beside the running head 'FRINGILLIDAE: FINCHES, BUNTINGS, SPARROWS.', and the figure stands in the upper part of the page, at the right beside the text, over the caption 'Fig. 278. - Lincoln's Song Sparrow.' A handwritten signature stands at the foot of the figure under the bird's feet: 'Fuertes' is plainly readable, preceded by a joined monogram in which I make out a tall L and an A whose stroke doubles as the F, written without full stops; the monogram is split between quarters 3 and 4 and is best seen in the whole figure. The book's author (Coues) and the year 1903 cannot be seen on any of these pictures, and the printed caption of this figure names no maker.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-1-leaf473",
+   "kind": "alt",
+   "text": "An old black-and-white drawing of a small bird perched on a thin, leafy twig, seen from the side with its head to the right. It has a short pointed bill, dark streaks on its back and fine streaks on its breast, and beside it a stem bears a dark, knobbly berry and several small star-shaped husks.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white halftone of a drawing: a sparrow perched on a thin twig with leaves, seen from the side and facing right, with a short, conical, pointed bill, dark streaks on the back and fine streaks on the sides of the throat, the breast and the flank. To its right a stem carries a dark, knobbly, blackberry-like fruit and four small star-shaped empty husks (a fifth stands above the bird's back), so everything the line says can be seen and it says nothing that is not there. It leaves out the streaked crown, the dark lines behind the eye and along the cheek, the scalloped pale-edged wing feathers, the long tail slanting down to the lower left, and the artist's signature under the twig.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "703"
+  },
+  {
+   "figure": "coues1903-1-leaf473",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 417, in the upper part of the page. The picture is signed L. A. Fuertes.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 417, and the figure stands in the upper right of the page, in the upper half beside the text and above its caption 'Fig. 278. - Lincoln's Song Sparrow.', so 'in the upper part of the page' is right. At the foot of the figure, under the twig, there is a handwritten signature: a monogram of joined initials that I read as L and A run into the F, followed by 'uertes', which gives L A Fuertes as the line spells it; the initials are fused and carry no full stops, the t is small, and the monogram is split between quarter-3 and quarter-4, so it reads best on the whole figure. The author Coues, the year 1903 and volume 1 cannot be seen on these pictures (the running head reads only 'FRINGILLIDAE: FINCHES, BUNTINGS, SPARROWS.'), so I judged only the page number, the place on the page and the signature.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "703"
+  }
+ ]
+}

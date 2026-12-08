@@ -1,0 +1,949 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anthornis melanura",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pure notes that ring like bells are typical of its dawn song. The Korimako is a big part of New Zealand’s famed dawn chorus of birdsong.",
+   "key_sha256": "a2c89697dc79bd6bcdfe8883cd3a67ae3af6975f64b020422af6f34fe6a36afe",
+   "note": "Grounded in 'typically includes 2 […]' and 'forms a significant […]'.",
+   "rests_on": [
+    "wp:Song_and_sound/p1/s7",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "notes-dawn",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A usual dawn song: 2–6 notes",
+   "key_sha256": "0de82d222b74393c5d44836e7e9caf9dbd30b552b8587777d6826fc6f58455a9",
+   "note": "The source says the dawn song […]'. The figure can be read as the song's whole note count, when the source counts only the pure notes and allows other tones besides.",
+   "rests_on": [
+    "wp:Song_and_sound/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "notes-female",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s song: 7–15 notes",
+   "key_sha256": "88e6df586e07af1456475aa6ae9313a138361a82c6bf965977dfcbd0a4d83fb9",
+   "note": "Matches 'producing songs of […]'.",
+   "rests_on": [
+    "wp:Song_and_sound/p1/s11"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book tells of a morning anthem in which scores of them sing together, a concert that makes “a wild but pleasing melody”.",
+   "key_sha256": "20c8e0a45def536a4fa33a028cff5da3d07d349d20475b552f559679ba423c6d",
+   "note": "Buller, 1873, says 'the morning anthem, in which scores of these sylvan choristers perform together, is a concert ... producing a wild but pleasing melody'. The year and the kind of source fit.",
+   "rests_on": [
+    "song1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 17–20 cm",
+   "key_sha256": "156255c1a533fed8f9663ab2dec377dbadd7036eff36605b8fd413a0ac484d54",
+   "note": "Matches 'about 17–20 […]', and keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female weighs: about 25 g",
+   "key_sha256": "e1c70f30a4e11b44cb076052ee3fb8592feef616c9db9466d220f5674f7547a9",
+   "note": "Matches 'Females weigh about […] keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male weighs: 33 g",
+   "key_sha256": "1a103b801a2578e322edb0fa15c0a9c28a1dbec94843e81cc7f146cefc9e228d",
+   "note": "Matches 'males 33 g'. The source's 'about' plausibly governs this figure too, so leaving it off adds nothing new.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is mostly olive-green, with wings and tail of bluish black; underneath he is paler. The female is paler than the male, and browner.",
+   "key_sha256": "7cd815f8b8570b6c6d90002e0d37d0f2b70f30b65ac82cdbb66160c6e98a7d14",
+   "note": "Matches 'mostly olive-green […]' and 'Females are paler […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s eye is red, the female’s brown.",
+   "key_sha256": "49043670365ce6081cf07cfd46d72e6ee2633bca56fc1cacb92b8919631fdac6",
+   "note": "Matches 'The iris of […]' and 'The iris of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is forest and scrub, native or exotic. It is often found in towns too, in parks and gardens, above all where a patch of native bush is near.",
+   "key_sha256": "a780a1f29878be2be319b72f8e59992d6e2b6ff9af741da1c01cd9de2fb12f26",
+   "note": "Matches 'native and exotic […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From sea level it ranges as high as about 1,200 metres, which takes in subalpine country above the tree line.",
+   "key_sha256": "185403309cf1466867ca2b065305db21b134133a0b490167163f192dbd8c10b6",
+   "note": "The grounds say 'from lowland areas […]'. The line keeps 'about' and the subalpine part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar is its food through most of the year. It takes it from a wide range of native plants and, in more recent times, from exotic ones too.",
+   "key_sha256": "74297f7189034b1cb5af0a14fec5c13aa5b5db9c7993a7a98c7a8d65d3b55452",
+   "note": "The grounds say 'For most of […]'. The line keeps 'most' and 'more recently'.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When autumn makes nectar and honeydew scarce, fruit becomes a bigger part of its meals.",
+   "key_sha256": "ab6d7fdf470c97dcbef6ec5c4f95f418e5554bb4ff690c709bbb3aeb88fdaebd",
+   "note": "The grounds say 'in autumn, when […]'. 'A bigger part of its meals' is a fair plain rendering of 'more fruit'.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like other honeyeaters it has a tongue that ends in a brush, good for reaching nectar deep inside flowers.",
+   "key_sha256": "aa13191ab0e8d8cd2b769079ff099f8d476f77318e12d6f9d2810ba8c90fa618",
+   "note": "The grounds say 'Similar to other […]'. The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p3/s4",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book tells how it may be seen hanging by its feet, in all positions, from thin flowering twigs, thrusting its slender bill into each flower in quick succession.",
+   "key_sha256": "62961cb14528962fa4f86944948139d3d4e54aefcb0e68552b9e614e50c08edb",
+   "note": "The 1873 Buller book says 'it may be seen hanging by the feet in all positions from the slight flower-bearing twigs, while the slender bill … is thrust into the corolla of each flower in quick succession'. The line keeps 'may' and names the right kind of source and year.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "2d38046f25848ecb02d2b5491e77dbf0c8c2458dc5c747ff1997e92f1d0a7b1c",
+   "note": "The grounds say 'Females lay 3 […]'. The number and span match.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 13–15 days",
+   "key_sha256": "a10173d0df4582bb18ac62eb765639f5f01986fb4f505885783aee685d227552",
+   "note": "The grounds say 'Incubation lasts approximately […]'. The line keeps the hedge as 'about', and 'sat on' is a plain word for incubation.",
+   "rests_on": [
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest. It is cup-shaped, made of twigs, moss and fibres, with a lining of feathers, wool and fine grass.",
+   "key_sha256": "36302c68aa64674cb9d23903d14c43f590e9fdcd485cd17953f8215b5c67566c",
+   "note": "The grounds say 'The female constructs […]'. The materials and the builder match.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "site1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest is usually in a tree, where it can be anywhere between the ground and about 15 m up. There are islands where it may sit in a hole in a rock or a trunk.",
+   "key_sha256": "ab18b9bbf3499dcf092c91053ff77dbfa6d8f800b9f5ffeef5f2bed43a1d2d0d",
+   "note": "The grounds say the nest is […]' and 'on some islands […]'. They also say it is 'from ground level […]', and the line keeps all the hedges.",
+   "rests_on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "site1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says to look for the nest in deep wooded gullies and in low brushwood at the forest’s edge; it is usually in the fork of a low branch.",
+   "key_sha256": "d6fbc39a1484a32e6f44c0d900ff0d7ae5207b6f7f28270b103ddb6abb1043f7",
+   "note": "The 1873 Buller book says the nest 'may be looked for in deep wooded gullies and in the low brushwood along the outskirts of the forest' and is 'usually placed in the fork of a low branch'. The line matches this and names the right source and year.",
+   "rests_on": [
+    "site1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pinkish, spotted with red-brown, and measure about 23 by 16 mm. Only the female sits on them.",
+   "key_sha256": "a27ab3ff93e806d0f6b369588f95f4f4861b0c0a823991317ad63c4df3bdbfab",
+   "note": "The grounds say \"approximately 23×16 mm\", \"pinkish with red […]\" and \"Only females incubate\". The line keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book measures the eggs at ·88 inch in length by ·65 in breadth.",
+   "key_sha256": "e07b5f9ddc769d002defcab19ae4d4757edfd0dead7469016c71f3e602f3638e",
+   "note": "Buller's 1873 History says \"measuring ·88 inch in length by ·65 in breadth\". The source kind and year are right.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it defends its territory fiercely. A female is ready to attack an intruder bodily.",
+   "key_sha256": "7c728c322c501c198fb591fe3e047380cba17b5d47e89ceccf7ad100d4fbc73d",
+   "note": "The grounds say \"vigorously defend their […]\" during breeding. \"Fiercely\" and \"ready to attack bodily\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes a female tries to distract a predator that comes near: she drops to the ground and flaps off through thick undergrowth.",
+   "key_sha256": "427d2ed130dbd286cb4233a4c8f89f246babae5b52cd7dd9be8199e8bd43d6c0",
+   "note": "The grounds say \"Sometimes, females attempt […]\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair stays together for a long time, and keeps the same territory from year to year.",
+   "key_sha256": "1027540840b7d38bae5a90de2f5cd2325b2c7e2cacb434b565a0ffc3ffbc5f33",
+   "note": "The grounds say \"monogamous and establish […]\" and \"keep the same […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it is common to find four or five old nests of former years very near the one in use, as if the birds had grown attached to the place.",
+   "key_sha256": "19486e1fcdd6398685b1e07c596839b6f7efb8c5a87890ba77765b4396bc05d8",
+   "note": "Buller 1873 says \"a common thing to find four or five old nests of former years in the immediate vicinity of the occupied one, as if the birds formed an attachment for a locality\". The line follows this faithfully.",
+   "rests_on": [
+    "nest11"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a noisy flier, and its flight is direct.",
+   "key_sha256": "65ca8cc4a85745a9e067bf99efe2a6b4edce9f30bf9d4a6584fac435d1d90961",
+   "note": "The ground says \"The bellbird's flight […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls the flight undulating but very rapid, the wings and tail opened to their full extent and sharply closed by turns.",
+   "key_sha256": "3d135b8889d302d73789fbc8fd61b2c848eafdc1919e4b467034c1c7337c0676",
+   "note": "Buller 1873 says \"undulating, but very rapid, the wings and tail being alternately opened to their full extent and sharply closed\".",
+   "rests_on": [
+    "flight1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Waikato is filled whole for an 1873 book, which found the bird comparatively scarce there. The South Island is filled for a sentence of Wikipedia’s. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "ac73b7ca5337f0d0cafc17ebb67a165c3bdc057302123917af67479fdf4b2506",
+   "note": "The book says \"In the Waikato it is comparatively scarce\", so the bird is found there and the Lives fill is carried. Wikipedia says the bird can be found […]\", which carries the South Island fill. The map's grounds list the East Coast and north-of-Auckland words as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives nowhere but New Zealand. By far its most widespread form is found all through the North Island, the South Island and Stewart Island, and on the Auckland Islands.",
+   "key_sha256": "9f7fb85005910b7ce2c4bb7e0dfc78022b60649a800f256ce10aa539ed2b5cb2",
+   "note": "The grounds say \"endemic to New Zealand\" and \"The most widespread […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North of Waikato it is almost absent. On the Canterbury Plains and in Central Otago it is scarce as well.",
+   "key_sha256": "9f522074a7c15fcbaf62c8413038c5158b3368fe485abfe34e393af48b4663d2",
+   "note": "\"Almost absent north […]\" and \"also scarce in […]\" are given as the grounds say them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book found it comparatively scarce in the Waikato, only rarely met with on the East Coast, and gone altogether from the woods north of Auckland.",
+   "key_sha256": "4aa3156822001f8a006283c48d4b520883f665cde688b8718e8266c783dda0f6",
+   "note": "Buller 1873, p. 92: \"comparatively scarce\" in the Waikato, \"only rarely met with\" on the East Coast, \"disappeared altogether\" from the woods north of Auckland. All three are kept, hedges included.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand the Department of Conservation rates the two island subspecies, oneho and obscura, as “naturally uncommon”; the subspecies named melanura it rates “not threatened”.",
+   "key_sha256": "be130a02aebe50b00103add31149b7c2807a352bb11cc5f1d9971c11e8c86942",
+   "note": "The DOC sentence rates obscura and oneho \"naturally uncommon\" and melanura \"not-threatened\". The line matches it.",
+   "rests_on": [
+    "wp:Threats_and_population_assessment/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When Europeans arrived it was among the commonest birds. From the 1860s to about 1900 its numbers fell very steeply.",
+   "key_sha256": "0bc3938d81c066f82ccf6583273140eadf4990a6d9119b448aaff57fdcd07752",
+   "note": "\"One of the […]\" at European arrival, and \"between the 1860 […] ... declined very dramatically\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Historical_decline/p1/s2",
+    "wp:Historical_decline/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says the bird, once very plentiful all over the country, seemed to be rapidly dying out.",
+   "key_sha256": "e2d84fd2e0434fac2a51088c679c50de6724da8d396398d3e2897d65655f7358",
+   "note": "Buller 1873: \"formerly very plentiful in every part of the country, appears to be rapidly dying out\". The hedge \"appears\" is kept as \"seemed\".",
+   "rests_on": [
+    "dying1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Why it fell so sharply is still unclear. The loss of native forest and predators brought in from elsewhere, such as cats, stoats and rats, have cut its numbers; a disease has been suggested as well.",
+   "key_sha256": "66f4646880327be64cda6bb0964cb3df9ba1f5195875f5f72597dc49bdcef428",
+   "note": "\"Main cause of […]\", forest destruction and introduced cats, stoats and rats, and Myers \"suggested\" a disease. All are carried, and the suggestion stays hedged.",
+   "rests_on": [
+    "wp:Historical_decline/p5/s1",
+    "wp:Historical_decline/p1/s3",
+    "wp:Historical_decline/p4/s1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After 1910 its numbers in Canterbury began to surge. A like recovery had come earlier to many parts of the North Island, though not to northern parts such as Northland.",
+   "key_sha256": "2a7be7da818c05313ad22f2f190520c10ab04f6ac99daa1469c39906dd369f0f",
+   "note": "\"After 1910 ... started to surge\" in Canterbury, and \"a comparable recovery […]\" match the line.",
+   "rests_on": [
+    "wp:Historical_decline/p3/s5",
+    "wp:Historical_decline/p3/s6"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its main threat is predatory mammals brought to New Zealand, such as rats and stoats. They keep its numbers low on the mainland, widespread as the bird is there.",
+   "key_sha256": "6c648bde10546ff30e9c58f9f6f022389001e2aaacb61cf2e4b5beb078643670",
+   "note": "\"Invasive mammalian predators […]\", and populations \"remain low […] ... rats and stoats\" despite the bird's \"widespread presence on […]\".",
+   "rests_on": [
+    "wp:Threats_and_population_assessment/p1/s1",
+    "wp:Threats_and_population_assessment/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its ninth primary flight feathers are notched. This lets it make a whirring sound as it flies, which it uses in courtship and when defending its territory.",
+   "key_sha256": "074029dda24be5c32e7faa79803391d664f7d5a242280394de063409721a6268",
+   "note": "\"In both sexes […]\", and the modified feathers produce \"whirring sounds in flight\" used \"during courtship and […]\".",
+   "rests_on": [
+    "wp:lead/p3/s6",
+    "wp:Description/p3/s7"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says that for the lining of its nest it prefers feathers of striking colours, and calls this “an extraordinary love of decoration”.",
+   "key_sha256": "72f326f811786ab8ddc3d059d40af4875fa15a45b894eb78362a0ac635187e24",
+   "note": "Buller 1873, p. 95: \"an extraordinary love of decoration, the preference being given to those of striking colours\" when lining the nest.",
+   "rests_on": [
+    "nest12"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early Māori likened skilled performers to this bird, and a good speaker was often called simply “a korimako”.",
+   "key_sha256": "12e1823a3aebf44e0cb33593117b8e8edf477a5349863bedbf23d044275ba495",
+   "note": "Grounds say Early Māori \"compared skilled performers […]\" and that \"A well-spoken […]\". The line keeps the \"often\".",
+   "rests_on": [
+    "wp:In_Māori_culture/p1/s3",
+    "wp:In_Māori_culture/p4/s8"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Korimako is a Māori name for it. Other Māori names are makomako, kōmako, kopara and kōparapara.",
+   "key_sha256": "df70520c6dd0c983179d9a42c6395ccec6215da9fe19090594ee7fda509f9dfa",
+   "note": "Grounds list \"kōmako, kōparapara, korimako […]\" as Māori names. The line gives the same five.",
+   "rests_on": [
+    "wp:History_and_names/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says the northern tribes mostly used Korimako and the southern tribes Makomako.",
+   "key_sha256": "8017872b44e6c1651e1287ddca96067519cfcc9db8a21ac18fa6dc7088f56a4a",
+   "note": "Buller 1873, p. 91: \"Korimako is most generally used by the northern and Makomako by the southern tribes\". \"Mostly used\" keeps that hedge.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its English name, bellbird, comes from one of its notes, which people fancied was like a bell ringing far away.",
+   "key_sha256": "4e777621218190ed9d852622d3456e12b7c1990979439ca4d821ef57011fa1c9",
+   "note": "The grounds give \"imaginative similarity of […]\" and Buller's \"fanciful resemblance … to the distant tolling of a bell\". The line matches both.",
+   "rests_on": [
+    "wp:History_and_names/p3/s4",
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Melanura, the species word in its scientific name, is made from Greek words for “black” and “tail”: black-tailed.",
+   "key_sha256": "161aaf8dbce76cbe5d15d00fd04c4d30d8c2067bc71b35e0e27337f5c58e7273",
+   "note": "Grounds: \"melanura means 'black […]')\".",
+   "rests_on": [
+    "wp:History_and_names/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a work of 1782 John Latham wrote that the English called it the Mocking-bird, since it could copy other birds’ notes.",
+   "key_sha256": "8976d56f7abb578c13022cae4a6f3b09a06088544985747932164ce9d039c9b1",
+   "note": "Grounds say Latham's 1782 work A […] mentions that \"because of […]'\".",
+   "rests_on": [
+    "wp:History_and_names/p1/s6",
+    "wp:History_and_names/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “New Zealand bellbird”, the revision of 13 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q394708, as it stood on 14 November 2026: no wingspan among the statements read. Buller, 1873, the passages held of pp. 91–95: the folded wing only (“wing, from flexure, 3·4”).",
+   "key_sha256": "7762ee0db33c1866abe15268c11ba95dd1628567604ecb712bd3db379cf0f455",
+   "note": "No sentence, list, table, caption or box of the article gives a wingspan. Wikidata has no P2050 statement, and Buller gives only \"wing, from flexure, 3·4\"."
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A dawn song can go on for 10 to 40 minutes.",
+   "key_sha256": "5220170eb2511d7104463a587ec0e9723c8aadaa85391e86b390836aafb07dac",
+   "note": "Grounds: the dawn song \"can last between […]\". The line's \"can\" keeps the hedge.",
+   "rests_on": [
+    "wp:Song_and_sound/p1/s7",
+    "wp:Song_and_sound/p1/s11"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The four words are an 1873 book’s. Its “honey” is the honey of bush-flowers. A beetle stands for “insects”.",
+   "key_sha256": "dc194cda748127163932a915bc450df2e36f10b2a58f007049f997a214d9bdec",
+   "note": "Buller 1873 p. 94 names \"minute flies and insects\", \"small berries\" and \"the honey of various kinds of bush-flowers\". The beetle picture is held as a \"stand-in\" for \"insects\". The honey picture was unread, but the line claims nothing of it.",
+   "rests_on": [
+    "food6",
+    "food6",
+    "food6",
+    "food6"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the East Coast it is only rarely met with”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "48f272d83b790bbacc09707f7fda989b13be017789592e46cdb228ef82ec8e3c",
+   "note": "Buller 1873 p. 92 says \"on the East Coast it is only rarely met with\", so leaving it undrawn is right. The map's set of area names is not among the grounds, so I could only judge that \"East Coast\" is a loose region name and not an area name.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the woods north of Auckland it has disappeared altogether”, and the map does not draw it: the book says the bird has disappeared from there.",
+   "key_sha256": "dd083df06fe64706b0cead06d678bf8192dfa254d007dccd5bb8ae6748bf8c1a",
+   "note": "The book says \"from the woods north of Auckland it has disappeared altogether\", so leaving it undrawn matches the book's words.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Waikato is filled from a book of 1873, the South Island for a sentence of Wikipedia’s. The first line below has the bird all through the North Island too, and on the Auckland Islands: the map fills the North Island only in the Waikato, and does not draw the Auckland Islands.",
+   "key_sha256": "97f56a30f46ce0279f2d900e77dba3a1010ad4ba70fe461584237b3902e1039f",
+   "note": "The map's legend fills Waikato (from Buller 1873) and South Island (from \"throughout North, South […]\"). It does not fill all of the North Island or the Auckland Islands, as the line says.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Waikato” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Waikato it is comparatively scarce”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "91f5d31d25ed76512392151642a6861399073325de2b7e8f5f204de130f893eb",
+   "note": "\"In the Waikato it is comparatively scarce\" says the bird is found there, though scarce, which carries \"Lives\". The book likely means only part of the Waikato area, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island (New Zealand)” is filled and listed under “Lives”, for these words of Wikipedia’s: “South and Stewart Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9f51e53114624a90bd8b0b041bfd7e74f6a07ccd10cdeac32baf4fb9e37aa2bd",
+   "note": "\"can be found […]\" names the South Island as a place of the bird, with no hedge. The sentence speaks of the widespread form melanura, the bird's own main population.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "62623f3abf2458e1b696365c65d645cb3ba3e97e0a008b9b7476f5e5350d8e20",
+   "note": "\"classifies bellbirds as […]\" states the same status and gives no year.",
+   "rests_on": [
+    "wp:Threats_and_population_assessment/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0f6de27ba6bfc1fa1994d6075a6dacc46b2b603539f4d6e6a8f047928639261f",
+   "note": "The sentence speaks only of a suspected decline (\"suspected to be […]\"). It names no other Red List category and no newer assessment year; 2010 is the year of a study, not of the status.",
+   "rests_on": [
+    "wp:Threats_and_population_assessment/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "What James Cook thought of its singing voice:",
+   "key_sha256": "ecdb3c82722402be1232570fedc65dcc2bc1b37b98b03712b05f79f09aa9559d",
+   "note": "\"noted already by […]'\" carries the label exactly.",
+   "rests_on": [
+    "wp:Song_and_sound/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A song like bells",
+   "key_sha256": "c466ec3b3c32f7a92ed45276a61ddfbe881cb75ce16d574589a2a64872bb4bb9",
+   "note": "\"2 to 6 […]\" and Cook's \"like small bells\" carry the title.",
+   "rests_on": [
+    "wp:Song_and_sound/p1/s7",
+    "wp:lead/p1/s4",
+    "wp:Song_and_sound/p1/s2",
+    "wp:Song_and_sound/p1/s7",
+    "wp:Song_and_sound/p1/s11",
+    "song1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "b149d5ffb72440fcc197452e5cf27aab7ce8b1196a7f9d50ddb6d2f39bb31da2",
+   "note": "\"about 17–20 […]\" is the bird's length, so the row name fits.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in an 1873 book",
+   "key_sha256": "6916a9b2a38f580d780381ba496f13b95b4b34a692bd8f143566c41af9b899fc",
+   "note": "Buller 1873 gives \"Total length 7·75 inches\", which is 19.7 cm, and the book and year are named correctly.",
+   "rests_on": [
+    "len1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ff5ee8265f93d17e2dbf48957c1b1f1fb896cc736e5a05813b0fe1384bbd84ac",
+   "note": "The title fits what stands under it: the length ('about 17–20 cm', 'Total length 7·75 inches'), the weights, the plumage ('olive-green', 'paler and browner') and the iris colours. All of these are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "len1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s9",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "f48fe4c429ce057d94788165d83ddee0f1e923139d3dfe4a402ad12d451a6602",
+   "note": "The quotation is from Walter Lawry Buller, A History of the Birds of New Zealand, 1873, p. 95. 'An 1873 book' names the right kind of source and year.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the label claims only what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "notes-dawn",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Pure notes in a usual dawn song: 2–6 notes",
+   "key_sha256": "6c056cf13d49c12f9e2499c8a276c1c101a05e11e70236a38e5376bb3ccc4bdc",
+   "note": "The source says the dawn song […]\". \"Usual\" keeps the hedge, and the span and unit match.",
+   "rests_on": [
+    "wp:Song_and_sound/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A dawn song can go on for 10 to 40 minutes.",
+   "key_sha256": "21c56ec814c6dda80dfb19cad8acfc42023d27a7374382c88e541b7fca16715c",
+   "note": "The source says the dawn song \"can last between […]\". The line keeps \"can\" and the same span.",
+   "rests_on": [
+    "wp:Song_and_sound/p1/s7",
+    "wp:Song_and_sound/p1/s11"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "651",
+   "verdict": "true",
+   "line": "The four words are an 1873 book’s. Its “honey” is the honey of bush-flowers. A beetle stands for “insects”.",
+   "key_sha256": "37197cebf3852405a54f8c54f80df4c3347ab5927989e15b843b50a06f0a0cf8",
+   "note": "Buller 1873, p. 94 names \"minute flies and insects\", \"small berries\" and \"the honey of various kinds of bush-flowers\", so the four words, the book and its year, and the honey of bush-flowers are all carried. The picture under \"insects\" is a flying beetle judged a stand-in, which the line says plainly.",
+   "rests_on": [
+    "food6",
+    "food6",
+    "food6",
+    "food6"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "801",
+   "verdict": "false",
+   "line": "A male’s length in an 1873 book",
+   "key_sha256": "cee74d26d2435834f1aefc55d9cc023201fbf4edcc7a74f34a4a89e7f27fd22b",
+   "note": "The ground reads only \"Total length 7·75 inches\" (about 19.7 cm, in Buller's 1873 book, so the figure and year fit). It names no sex, so the label's \"A male's length\" claims more than the grounds say.",
+   "rests_on": [
+    "len1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "802",
+   "verdict": "true",
+   "line": "A male’s length in an 1873 book",
+   "key_sha256": "93fc3c31f6edc541ac000978a66d0fb4a351c0b2f41a8a74129940e7d34b38a1",
+   "note": "Buller's 1873 book gives for the 'Adult male' a 'Total length 7·75 inches', which is 19.7 cm, so the row name fits what stands under it.",
+   "rests_on": [
+    "len1"
+   ]
+  },
+  {
+   "bird": "Anthornis melanura",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "802",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "896ca0f2652f03d2ae105a4be4e8111e5207f61bdf3185da2ea47301f8806381",
+   "note": "Under the title stand length, weights, plumage colours and iris colours, all of which are size or look; the title claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "len1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s9",
+    "wp:Description/p2/s8"
+   ]
+  }
+ ]
+}

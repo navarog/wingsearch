@@ -1,0 +1,859 @@
+{
+ "bird": "Ardea alba",
+ "slug": "great-egret",
+ "name": "Great Egret",
+ "sources": {
+  "wikipedia": "Great_egret",
+  "wikidata": "Q130730"
+ },
+ "why": [
+  "The lead is the plumes: Wikipedia tells of the egrets killed for hat plumes in North America about the end of the 1800s, and the 1899 book, printed in those same years, reports the same persecution along the Danube. Then and now runs through the page: the book has the bird as an occasional visitor to Sweden, where the article has it breeding since 2012.",
+  "Where the sources give numbers they are drawn: the length, the book’s length and bill, and the spread wings on one ruler. Habitat is short (the colony’s trees and their height); where it hunts stands with Food. The map is the 1899 book’s, with the Americas and three northern breeding lands from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf603",
+  "alt": "An old black-and-white engraving of a large white bird with a long neck bent like an S, a long pointed bill and long thin legs, stepping along the edge of water among grasses, leafy plants and bushes. Long loose feathers trail from its back.",
+  "credit": "From Saunders, 1899, p. 371, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The plumes",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In breeding plumage a great egret carries fine, showy feathers along its back.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "An 1899 book describes a train of feathers on the adult’s back: very long and thread-like in spring, absent in autumn.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "About the end of the 1800s, people in North America killed great egrets in large numbers. Their plumes, called “aigrettes”, were wanted for decorating hats.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book: over much of the Danube’s basin it was once plentiful in summer, but persecution for its plumes had lately made it much scarcer.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Thanks to conservation measures, its numbers have recovered since then. Its range has also grown northward, as far as southern Canada.",
+      "on": [
+       "wp:Threats/p1/s2",
+       "wp:Threats/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How tall it stands",
+       "stat": {
+        "id": "tall",
+        "fig": "1",
+        "unit": "m",
+        "as": "up to 1 m",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "80–104",
+        "unit": "cm",
+        "as": "80 to 104 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "131–170",
+        "unit": "cm",
+        "as": "131 to 170 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Length in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "length1"
+        }
+       },
+       {
+        "label": "Bill, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "number": "number2"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ],
+      "note": "The book’s length is of a European bird, measured to the end of the tail."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "700–1,500",
+        "unit": "g",
+        "as": "700 to 1,500 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       },
+       "whose": "About 1,000 g on average."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is white all over. Its yellow bill and its black legs and feet tell it from other white egrets, as its size does. In the breeding season the lower legs may turn lighter and the bill darker: black, says an 1899 book, and yellow afterwards.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s5",
+       "nest5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its colonies stand in trees near big lakes that have reed beds, or near other wide wetlands.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "The height it prefers for breeding",
+       "stat": {
+        "id": "height",
+        "fig": "3.0–12.2",
+        "unit": "m",
+        "as": "height of 3.0–12.2 m",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "snakes"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "grasshoppers"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It looks for food in shallow water, and in drier places too. Mainly it eats fish, snakes, mice, crayfish, frogs and other amphibians, and insects: grasshoppers, water insects and others.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book lists small fish, reptiles, molluscs and water insects.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "6",
+        "unit": "eggs",
+        "as": "Up to six bluish green eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s6"
+        ],
+        "q": "up to"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "3–4 eggs",
+         "to": "3–4 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "23–26",
+        "unit": "days",
+        "as": "23–26 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s7"
+        ]
+       },
+       "whose": "Both parents sit on them."
+      },
+      {
+       "kicker": "The young can fly within",
+       "stat": {
+        "id": "fly",
+        "fig": "6–7",
+        "unit": "weeks",
+        "as": "within 6–7 weeks",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s8"
+        ]
+       },
+       "whose": "Both parents feed the young."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The male picks the place and begins a nest; then he attracts a female. The nest is of sticks, with a lining of plant material, and can be as much as 3 feet across.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4",
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are bluish green; an 1899 book calls them pale greenish-blue.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6",
+       "nest4"
+      ]
+     },
+     "more": {
+      "id": "eggs1q",
+      "quote": "nest4",
+      "from": "measurements",
+      "to": "1·5 in."
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "An 1899 book tells of a pair found breeding near Glogau, in Silesia, in 1863. Their nest was slightly built and placed in an old fir tree; on 28 June it held three newly hatched birds.",
+      "on": [
+       "nest1",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It flies slowly, with its neck drawn back, as herons and bitterns do. Cranes, storks, spoonbills and ibises fly with their necks stretched out.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Normally this is not a noisy bird. Disturbed, it croaks, low and hoarse. In breeding colonies it often calls loudly: a croaking “cuk cuk cuk”, with squawks pitched higher.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "It is 2–3 years old when it first breeds, pairing with one mate each season. Nobody knows whether the two stay together for the season after.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "RUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "the south of Russia",
+       "to": "it is still common"
+      }
+     },
+     {
+      "area": [
+       "ITA",
+       "FRA",
+       "ESP"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "in the marshy parts of Italy",
+       "to": "the east of Spain"
+      }
+     },
+     {
+      "area": "sub-northern-africa",
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "range4",
+       "from": "In North Africa",
+       "to": "principally in winter"
+      }
+     },
+     {
+      "area": "ETH",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range4",
+       "from": "has been found",
+       "to": "Abyssinia"
+      }
+     },
+     {
+      "area": [
+       "IND",
+       "MMR",
+       "LKA"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map5",
+       "word": "nest6",
+       "from": "In Northern India and Burma",
+       "to": "from December to February"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "occasionally visits the south of Sweden",
+       "to": "A. von Homeyer in 1863"
+      },
+      "why": "the book has the bird as an occasional visitor to the first two lands and as very rare in the third, and a straggler’s land is not filled; of Silesia it tells of one pair; and no area of the map’s set is named Prussia or Silesia"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "the area drained by the Danube",
+       "to": "in the Black Sea district"
+      },
+      "why": "a river’s basin and a district told by a sea: neither is a land that the map’s set names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "Throughout the basin of the Mediterranean",
+       "to": "Throughout the basin of the Mediterranean"
+      },
+      "why": "the lands round a sea; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "sometimes wanders to the Azores",
+       "to": "sometimes wanders to the Azores"
+      },
+      "why": "the book has it wandering there sometimes: a straggler’s land is not filled"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "the warmer portions of Asia as far as Burma",
+       "to": "the warmer portions of Asia as far as Burma"
+      },
+      "why": "a part of a continent, told by its warmth and by a limit (“as far as”); no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range4",
+       "from": "as far south as the Orange Free State",
+       "to": "as far south as the Orange Free State"
+      },
+      "why": "a limit (“as far south as”): the end of where the bird had been obtained, not a place of its own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each land is filled whole, though the book mostly names a part of it, such as the south of Russia. North Africa, Abyssinia, Burma and Ceylon are drawn as the map’s Northern Africa, Ethiopia, Myanmar and Sri Lanka. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range2",
+     "habitat1",
+     "range4",
+     "nest6"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "un-americas",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "the Americas"
+     }
+    },
+    {
+     "area": "GBR",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Presence_in_Great_Britain/p1/s1",
+      "from": "UK"
+     }
+    },
+    {
+     "area": [
+      "SWE",
+      "DNK"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Nordic_countries/p1/s2",
+      "from": "Sweden",
+      "to": "Denmark"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, except the Americas, the United Kingdom, Sweden and Denmark, which sentences of Wikipedia’s add. The first line below names Africa, Asia and southern Europe; of those the map draws only the lands that the book names.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives over most of the world’s tropical regions and its warmer temperate ones: in the Americas, Africa, Asia and southern Europe.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Lately it has been spreading into more northern parts of Europe. The Nordic countries knew it in the past as a rare visitor; then Sweden saw its first breeding in 2012, and Denmark in 2014.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Nordic_countries/p1/s1",
+       "wp:Nordic_countries/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1899 book has it visiting the south of Sweden occasionally.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the UK a pair was first seen nesting in May 2012, at a nature reserve in Somerset. In a report of 2025 the RSPB tells of 56 pairs nesting on five of its reserves.",
+      "on": [
+       "wp:Presence_in_Great_Britain/p1/s1",
+       "wp:Presence_in_Great_Britain/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers have gone down in some southern parts of the United States, because habitat was lost. Wetlands above all were spoiled: drained, grazed, cleared, burned, turned saltier or overrun by foreign plants.",
+      "on": [
+       "wp:Threats/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Even so, it adapts well to places where people live. Near wetlands and other waters in towns and suburbs it is easy to see.",
+      "on": [
+       "wp:Threats/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is on money: the back of a Brazilian 5-real banknote, New Zealand’s $2 coin and Hungary’s 5-forint coin all show a great egret.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "wp:In_culture/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Finland had its first nesting pair in 2018. The two raised four young in a colony of grey herons, at Porvoo.",
+      "on": [
+       "wp:Nordic_countries/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The National Audubon Society’s symbol is a great egret.",
+      "on": [
+       "wp:In_culture/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Latin: “ardea” means heron and “alba” means white. Carl Linnaeus, a naturalist from Sweden, gave it that name in 1758.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Other names for it are great white heron, great white egret, large egret and common egret. An 1899 book heads its account “The Great White Heron”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In the Caribbean lives another “great white heron”, sometimes confused with this bird: it is a white form of the great blue heron, a close relative.",
+      "on": [
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The American Ornithological Society, as of 20 October 2026, counts the birds of the Old World and those of the New World as two species: the “great white egret” (Ardea alba) and the “American egret” (Ardea egretta). Other authorities have not yet taken up the split.",
+      "on": [
+       "wp:Taxonomy/p4/s1",
+       "wp:Taxonomy/p4/s2",
+       "wp:Taxonomy/p4/s3",
+       "wp:Taxonomy/p4/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On foot it holds its neck stretched out and its wings close.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long; the flight line tells of the neck"
+  },
+  {
+   "say": "Male and female look the same; a young bird looks like an adult out of breeding plumage.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the page ran long; the look keeps to what tells this egret from the others"
+  },
+  {
+   "say": "The great blue heron and the grey heron are only slightly bigger.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a child of ten may know neither heron; the figures say how big it is"
+  },
+  {
+   "say": "From the intermediate egret it is told by the gape, which runs well back past the eye.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "a field mark for a birdwatcher, hard for a child of ten; so are the marks of the snowy egret"
+  },
+  {
+   "say": "The Sun Belt is where the United States has it, all across; it lives in the Neotropics too.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "two words a child of ten does not know, and the page cannot explain them from its sources"
+  },
+  {
+   "say": "Its bill changes colour with the season, as a fun fact of its own.",
+   "on": [
+    "wp:Description/p1/s5",
+    "nest5"
+   ],
+   "why": "it stood among the fun facts at first; a second reader asked for the article’s hedge on the yellow bill in the line on the look, and the change of colour is now told there, with the book’s black and yellow"
+  },
+  {
+   "say": "Somerset had seven nests in 2017, with 17 young fledged; a second site followed in Norfolk, and Scotland’s first chicks hatched in 2024.",
+   "on": [
+    "wp:Presence_in_Great_Britain/p1/s4",
+    "wp:Presence_in_Great_Britain/p1/s5"
+   ],
+   "why": "a list of places and years; the line on the UK keeps the first pair and the 56 pairs of 2025"
+  },
+  {
+   "say": "A long study in central Europe (1962–2013) suggested 17 species of helminth in the great egrets there.",
+   "on": [
+    "wp:Parasites/p1/s1"
+   ],
+   "why": "needs the word helminth explained, which no source of the page does"
+  },
+  {
+   "say": "An airbrushed photograph of one in breeding plumage is part of the cover of Angel Dust, an album of 1992 by Faith No More.",
+   "on": [
+    "wp:In_culture/p3/s1"
+   ],
+   "why": "about a record sleeve more than about the bird"
+  },
+  {
+   "say": "Belarus has a commemorative coin with its picture.",
+   "on": [
+    "wp:In_culture/p4/s1"
+   ],
+   "why": "the fun fact on money names three pieces already"
+  },
+  {
+   "say": "Egrets all belong to the heron family; this one stands with the great herons in Ardea, not with the typical egrets in Egretta, where it was sometimes placed, as it was in a genus of its own, Casmerodius.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "needs “genus” explained; Its names has four tiles already"
+  },
+  {
+   "say": "There are four subspecies, which differ little; the smallest, modesta, of Asia and Australasia, is a full species to some.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s3"
+   ],
+   "why": "needs “subspecies” explained; the split of October 2026 is the newer word on how many species there are, and it is shown"
+  },
+  {
+   "say": "An 1899 book gives the wing as 17 inches.",
+   "on": [
+    "number3"
+   ],
+   "why": "the folded wing, a measure of the museum that a child would take for the spread wings"
+  },
+  {
+   "say": "An 1899 book: in Northern India and Burma the nests are built from June to August in half-submerged groves; in the Carnatic and Ceylon herons breed from December to February.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the words stand in the map’s legend; Nesting has four tiles"
+  },
+  {
+   "say": "An 1899 book: lores and orbits pale green, eyes yellow, legs and toes blackish.",
+   "on": [
+    "nest5"
+   ],
+   "why": "hard words; the book’s plumes and bill are shown"
+  },
+  {
+   "say": "An 1899 book: in the Indian region a smaller species, A. intermedia, predominates.",
+   "on": [
+    "range3"
+   ],
+   "why": "about another bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 80 to 104 cm; the 1899 book’s European bird is about 35 inches, 88.9 cm, inside that span. Both stand on the ruler.",
+  "The wingspan: Wikipedia’s 131 to 170 cm stands alone. Wikidata’s one figure, 1.44 m (its source is a paper on flight speeds), lies inside it and is not shown; the card prints 130, just under the article’s span.",
+  "The clutch: Wikipedia has up to six, the 1899 book “3–4 eggs”. Both are shown.",
+  "The bill: the article gives a yellow bill that may become darker in the breeding season; the 1899 book has it black then and yellow afterwards. The line on the look gives both: yellow, darker when breeding by the article, black then by the book.",
+  "The nest’s width is given by the article in feet alone (3 feet); the page keeps the feet and adds no metric figure of its own.",
+  "The breeding height (3.0 to 12.2 metres): the article’s sentence does not say of what the height is (the nest above the ground, by the look of it); the page calls it the height the bird prefers for breeding and says no more.",
+  "One species or two: the article reports that the American Ornithological Society split the bird in October 2026 into an Old World and a New World species, and that other authorities have not followed. The page stays with one bird, as the card, the article and Wikidata’s item do, and tells of the split under Its names. The 1899 book speaks of the Old World bird alone.",
+  "The map, Europe: Russia is filled whole for the book’s “south of Russia”, and Italy, France and Spain for its marshy parts, its south and its east. France and Spain are taken as whole lands, with their islands and far parts, as the rule says where the book names no far part by itself. “It visits” (France, Spain) is read as the bird being there; Sweden, Prussia, Poland (occasional or very rare) and the Azores (wanders) are not drawn from the book.",
+  "The map, Africa and Asia: “North Africa” is taken for the set’s Northern Africa, drawn as Winters for the book’s “principally in winter”; Abyssinia is Ethiopia, where the book says the bird has been found on the high table-lands. “The warmer portions of Asia as far as Burma” is not drawn: a part of a continent with a limit, and filling all Asia would pass the limit the book sets. India, Myanmar and Sri Lanka are drawn as Breeds for Blanford’s nesting months; the Carnatic has no area of its own and lies in the filled India.",
+  "The map, from Wikipedia: the Americas are filled whole (clause “named”) for the opening’s list of continents, though the range ends in southern Canada. The same sentence names Africa, Asia and southern Europe; the generator lets no sentence paint over a book’s fill that lies wholly inside, so those three are not added, and the line under the map says that only the book’s lands are drawn there. The UK, Sweden and Denmark are marked Breeds for the sentences on first nestings; Finland (one pair, 2018, told among the fun facts) and Canada (inside the Americas) are not added. Australasia, named for one subspecies, has no area of that name and is not drawn, though the card counts Oceania.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a status.",
+  "The food pictures: frog, snake and cricket under “frogs”, “snakes” and “grasshoppers” are new pairs that no reader of pictures has held yet. Fish, first in the article’s list, has no picture in the build and is said in the line.",
+  "The lead: the plumes are taken as what the bird is known for, since both sources tell of the hunt for them; that the Audubon Society’s symbol goes back to that hunt is not said by the article, and the page does not say it.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and the wingspan (above).",
+  "The card’s nest is “platform”; the article has a nest of sticks in trees. The card’s word stands as the card’s."
+ ],
+ "status_read": []
+}

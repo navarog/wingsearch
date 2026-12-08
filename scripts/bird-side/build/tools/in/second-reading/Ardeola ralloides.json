@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line is in capitals: THE SQUACCO HERON. Second line is set in capitals and small capitals (large A, then small capitals), with an acute accent on the I of RALLOIDES, followed by Scopoli. in ordinary type; small capitals taken as type style.",
+   "words": "THE SQUACCO HERON. Ardea ralloídes, Scopoli."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "On the Continent the Squacco Heron is only a straggler to Poland, Northern Germany, Denmark, Holland, Belgium and the north of France; but it is not uncommon in the valley of the Loire, where I believe it breeds."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "South of that line and of the Alpine ranges, it is generally distributed in suitable localities throughout Central and"
+  },
+  "range2-2": {
+   "same": true,
+   "words": "Southern Europe, from spring to autumn."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "From the Canaries we find it numerous and resident in North Africa—including Egypt, and it inhabits that vast continent as far south as Namaqua Land, the Transvaal and Natal; while the late Sir Edward Newton obtained it in Madagascar."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Persia appears to be its eastern limit in Asia."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The Squacco Heron breeds in colonies, in company with other members of the family; building a slight nest of sticks, on bushes or trees in flooded marshes."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The points in 1·5 and 1·1 are raised points in the print. The mark between 4 and 6 is a short dash.",
+   "words": "The 4–6 eggs are greenish-blue—smaller and darker than those of the Buff-backed Heron: measurements 1·5 by 1·1 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "In its breeding-haunts this species is very pugnacious towards its congeners."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists largely of water-beetles and other insects, small crabs, molluscs, frogs, minute fish, and occasionally small mammals: an entire shrew having been found in the crop of one examined by the late Mr. Rodd."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The print has a wide gap inside portion (p ortion); spacing only.",
+   "words": "In its habits this bird is somewhat inactive, passing the greater portion of the day in one position, the head being drawn in between the shoulders like that of a Bittern"
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Length 20 in.; wing 9 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 20 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 9 in."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "rarr is in italics in the print.",
+   "words": "It is usually very silent, but occasionally utters a harsh rarr."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The adult in breeding-plumage has the head and hind neck pale buff, streaked with dark lines; the occiput furnished with eight or nine long lanceolate plumes, which are pure white in the centre and margined with black; sides and front of the neck warm buff; back more vinaceous; dorsal plumes elongated and filamentous; wing-coverts pale buff; rest of plumage white; bill cobalt-blue at the base, black at the point; lores naked and green; irides yellow; legs yellowish-pink; soles yellow."
+  }
+ }
+}

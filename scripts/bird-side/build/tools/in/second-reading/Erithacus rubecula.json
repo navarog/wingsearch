@@ -1,0 +1,63 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "'THE REDBREAST.' is in full capitals. The second line is set in capitals and small capitals (large E, then small capitals: ERÍTHACUS RUBÉCULA, the r of the second word a small capital), which the words give as 'Eríthacus rubécula'; acute accents on the I and on the E are in the print, and 'Linnæus' has the æ ligature. Not counted as a difference under the small-capitals rule.",
+   "words": "THE REDBREAST. Eríthacus rubécula (Linnæus)."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "All words present; space before the semicolon after 'species' in the print (space width only).",
+   "words": "The Redbreast, familiarly known as the Robin, is probably the most characteristic of our British species; for, in addition to the early and legendary associations which combine to render it a favourite, it is also a resident species, conspicuous from its bright plumage."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'planta-tions' and 'Shet-lands' are divided at line ends. The n of 'now' is slightly broken but reads as 'now'.",
+   "words": "Generally distributed throughout the British Islands, it has undoubtedly increased in the north with the spread of plantations, and it is now found breeding in some of the Hebrides and sparingly in the Orkneys, although as yet only a migrant in the Shetlands."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Long dashes on both sides of 'where it is not abundant' in print and words; space before the semicolon after 'Azores' (space width only).",
+   "words": "Southwards it breeds throughout Europe down to the South of Spain (where it is very local), North-western Africa, the Canaries, Madeira and the Azores; eastward, across Russia—where it is not abundant—to the Ural Mountains."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'extra-ordinary' is divided at a line end; one word.",
+   "words": "The nest, made of dead leaves and moss, lined with hair and a few feathers, is placed in banks, holes of walls, amongst ivy, and in hollow trees; but pages might be filled with details of the extraordinary sites sometimes selected."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Not certain: the mark after 'blotches' is worn; it looks like a point on the line with only a faint trace of a tail below it. Read as a comma because of that trace, the ordinary word space after it (the full stops after 'selected' and 'in' are followed by wide spaces) and the small b of 'but', but a full stop cannot be excluded from the picture alone. The decimal points in '·8' and '·6' are raised points in the print; the mark between 5 and 6 is a short dash.",
+   "words": "The 5–6, often 7 eggs, are usually white with light reddish blotches, but sometimes they are pure white: measurements, ·8 by ·6 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Nesting begins in March, and two, or even three broods are produced in the year."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The song, musical but of little compass, is resumed after the moult."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'&c.' is followed directly by 'are' with no comma, as in the words.",
+   "words": "The food is mostly insects and worms, but berries and fruit are by no means despised, and in winter, as is well known, bread-crumbs, meat, &c. are acceptable."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All words present; the print sets spaces before the semicolons (space width only).",
+   "words": "In the adult male the upper parts are olive-brown; frontal band, lores, chin, throat and upper breast reddish-orange, bordered with bluish-grey on the sides of the neck and shoulders; lower breast and belly dull white; flanks and lower tail-coverts pale brown; bill black; legs and feet brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The decimal point in '5·75' is a raised point in the print; figures are old-style. The n of 'end' at the end of the first line is broken (its right stroke is weak, so it looks a little like 'erd'); read as 'end'.",
+   "words": "Length 5·75 in.; wing to the end of the 5th and longest quill 3 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The decimal point in '5·75' is a raised point in the print, as in the words.",
+   "words": "Length 5·75 in."
+  }
+ }
+}

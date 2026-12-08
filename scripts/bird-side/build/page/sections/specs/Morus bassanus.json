@@ -1,0 +1,951 @@
+{
+ "bird": "Morus bassanus",
+ "slug": "northern-gannet",
+ "name": "Northern Gannet",
+ "sources": {
+  "wikipedia": "Northern_gannet",
+  "wikidata": "Q26675"
+ },
+ "why": [
+  "The lead is the plunge dive: the article gives its speed, the height it starts from and the depths it reaches, and these are drawn. The first line also says how big the bird is among the seabirds of its ocean.",
+  "The 1903 book gives a short account (colours, a length, a wing, the spread of the wings in words, the young, one egg, a nest of seaweed) and tells the range by coasts, rocks, gulfs and the ends of the winter range, of which the map fills nothing; so the map is filled from two sentences of the article. The build holds no picture of a fish, so Food has a figure and lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The plunge dive",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The northern gannet catches fish by diving into the sea at high speed. No seabird of the northern Atlantic is larger.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Speed on hitting the water",
+       "stat": {
+        "id": "speed",
+        "fig": "100",
+        "unit": "km/h",
+        "as": "up to 100 km/h",
+        "on": [
+         "wp:Feeding/p2/s5"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Height it hunts from",
+       "stat": {
+        "id": "height",
+        "fig": "70",
+        "unit": "m",
+        "as": "up to 70 m",
+        "on": [
+         "wp:Feeding/p2/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The plunge takes it down",
+        "stat": {
+         "id": "plunge",
+         "fig": "11",
+         "unit": "m",
+         "as": "up to 11 m",
+         "on": [
+          "wp:Feeding/p2/s6"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Then it swims down, on average",
+        "other": true,
+        "stat": {
+         "id": "swim",
+         "fig": "19.7",
+         "unit": "m",
+         "as": "an average 19.7 m",
+         "on": [
+          "wp:Feeding/p2/s6"
+         ]
+        }
+       }
+      ],
+      "note": "At times it goes deeper still, past 25 m."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In a dive the body is held straight and stiff, the wings angled back. The bird steers with wings and tail, and folds the wings against its body just before it hits the water.",
+      "on": [
+       "wp:Feeding/p2/s3",
+       "wp:Feeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its neck muscles are powerful, and a spongy plate of bone lies where the bill begins: both fit it for such dives. The nostrils lie inside the bill, and the bird can close them against the water.",
+      "on": [
+       "wp:Adaptations_for_diving/p1/s1",
+       "wp:Adaptations_for_diving/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length of an adult",
+       "stat": {
+        "id": "len",
+        "fig": "87–100",
+        "unit": "cm",
+        "as": "87–100 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wingspan of an adult",
+       "stat": {
+        "id": "span",
+        "fig": "170–180",
+        "unit": "cm",
+        "as": "170–180 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "ext",
+         "word": "ext",
+         "from": "extent 6 feet, more or less",
+         "to": "extent 6 feet, more or less"
+        }
+       }
+      },
+      {
+       "kicker": "Weight of an adult",
+       "stat": {
+        "id": "weight",
+        "fig": "2.3–3.6",
+        "unit": "kg",
+        "as": "2.3–3.6 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird’s length"
+       },
+       {
+        "of": "span",
+        "label": "Across the spread wings",
+        "kind": "span"
+       },
+       {
+        "label": "Length, in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "label": "The wing, in the 1903 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "wing"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown gannet is white, with wing tips of dark brown to black. A buff-yellow tinge on head and neck grows much stronger in the breeding season. The long bill is blue-grey, and bare black skin surrounds the eyes.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book: plumage white, the primaries and their coverts black, the head “washed with amber-yellow”; the bill pale greyish with a greenish or bluish tinge.",
+      "on": [
+       "look",
+       "bare"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A young bird fresh from the nest is grey, from dark to slate-grey, with fine white speckles on its upperparts and wings. It gains more white season by season and is mature after five years; a 1903 book has the change complete when the third year ends.",
+      "on": [
+       "wp:Description/p2/s8",
+       "wp:Description/p2/s14",
+       "clears"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It normally nests in big colonies, on small rocky islands or on cliffs that overlook the ocean. Most colonies are on islands off the coast that have cliffs: from a cliff a gannet gets into the air more easily.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Atlantic mackerel and herring are its main food, so it needs water cool enough for those fish. How far north it breeds depends on the sea staying clear of ice in the breeding season.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length of the fish it mainly eats",
+       "stat": {
+        "id": "fishlen",
+        "fig": "2.5–30.5",
+        "unit": "cm",
+        "as": "2.5–30.5 cm",
+        "on": [
+         "wp:Feeding/p4/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly fish that swim in shoals near the surface. Atlantic cod, smelt, haddock, anchovies and sardines are eaten too. Almost any small fish will be taken when the chance comes, and other small animals of the open sea, largely squid.",
+      "on": [
+       "wp:Feeding/p4/s1",
+       "wp:Feeding/p4/s3",
+       "wp:Feeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "After a successful dive the fish is swallowed under water, before the bird comes up; a gannet never flies with a fish in its bill. To find fish that are hurt or have been thrown away, a gannet will follow a fishing boat, or cetaceans.",
+      "on": [
+       "wp:Feeding/p3/s2",
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "one egg",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggone",
+         "from": "egg single",
+         "to": "egg single"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days of incubation",
+        "stat": {
+         "id": "incub",
+         "fig": "42–46",
+         "unit": "days",
+         "as": "42 to 46 days",
+         "on": [
+          "wp:Breeding/p5/s6"
+         ]
+        }
+       },
+       {
+        "label": "Age at which the young fledge",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "84–97",
+         "unit": "days",
+         "as": "between 84 and 97 days",
+         "on": [
+          "wp:Breeding/p7/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is made of debris from the sea, seaweed, plants and earth, and the male usually collects all this. It is a compact cup, typically 30 to 60 cm high; over the years a nest can reach 2 m.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2",
+       "wp:Breeding/p4/s3",
+       "wp:Breeding/p4/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: a nest of seaweed and a single egg, “3.00 × 2.00”, pale greenish-blue, flaked over with a white chalky substance.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A fresh egg has a translucent, pale blue shell, which fades to a chalky white that stains easily. It measures about 79 mm by 50 mm.",
+      "on": [
+       "wp:Breeding/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "chick1",
+      "say": "A newly hatched chick has no feathers, and its colour is black or dark blue. White down covers it in its second week. A 1903 book puts it this way: the young hatch “naked, blackish, pot-bellied”, and are later covered with thick white or pale yellowish down.",
+      "on": [
+       "wp:Breeding/p6/s1",
+       "wp:Breeding/p6/s2",
+       "hatch"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its long, narrow wings are set towards the front of its body, which makes good use of air currents in flight. Even in calm weather it can reach 55 to 65 km/h. Other seabirds manoeuvre better in the air, though, and a gannet walks with difficulty.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2",
+       "wp:Behaviour/p1/s3",
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is a loud, vocal bird, above all in the colony. The typical call is harsh, an “arrah-arrah”, or else “urrah-urrah”; a gannet gives it on arriving, or when it challenges another gannet in the colony.",
+      "on": [
+       "wp:Call/p1/s1",
+       "wp:Call/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "According to the ornithologist Nelson, a gannet can tell the call of its own mate, of its chicks and of the birds on neighbouring nests.",
+      "on": [
+       "wp:Call/p1/s5",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "A pair may stay together through several seasons, perhaps all their lives. When the male comes back to the nest, the two face each other breast to breast and fence rapidly with their bills while calling loudly.",
+      "on": [
+       "wp:Breeding/p8/s4",
+       "wp:Displays/p2/s5",
+       "wp:Displays/p2/s6",
+       "wp:Displays/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "col1",
+      "say": "The nests always stand close together, on average 2.3 to a square metre. Male and female both defend the space round their nest fiercely, and fights between males that hold a nest for the first time can last up to two hours, with serious injuries as a result.",
+      "on": [
+       "wp:Breeding/p3/s4",
+       "wp:Breeding/p3/s5",
+       "wp:Breeding/p3/s6",
+       "wp:Displays/p1/s5",
+       "wp:Displays/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": []
+   },
+   "which": {
+    "id": "which",
+    "say": "Scotland, Ireland and Wales are each filled whole for one sentence, which names only the sites of the largest colonies there. Canada is filled whole for another sentence, which speaks of colonies in Canada and does not say where in that land they lie.",
+    "on": [
+     "wp:lead/p2/s1",
+     "wp:Migration/p1/s5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-SCT",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Scotland"
+     }
+    },
+    {
+     "area": "IRL",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Ireland"
+     }
+    },
+    {
+     "area": "su-WLS",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Wales"
+     }
+    },
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Migration/p1/s5",
+      "from": "Canada"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled only for two sentences of Wikipedia’s, which speak of the colonies; each land is filled whole. England and Northern Ireland stay plain. No winter land is drawn: the line on its travels after breeding names seas and coasts. What the 1903 book names is not drawn either.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rngq"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It nests in colonies on either side of the North Atlantic. Over two-thirds of all northern gannets in the world breed round the British Isles’ coasts.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Breeding_colonies/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The largest colonies: Grassholm in Wales; Little Skellig in Ireland; Bonaventure Island off Quebec’s coast; and, in Scotland, Ailsa Craig, St. Kilda and the Bass Rock, which had 75,000 pairs in 2014.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "After breeding, many adults make for the Mediterranean’s west by way of the Strait of Gibraltar; other birds follow the Atlantic coast of Africa as far as the Gulf of Guinea. Immature birds from Canada’s colonies travel far further south than adults do and reach the Gulf of Mexico.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:Migration/p1/s3",
+       "wp:Migration/p1/s4",
+       "wp:Migration/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rngq",
+      "quote": "range"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Nests in 22 colonies in 1939, roughly",
+       "stat": {
+        "id": "nests39",
+        "fig": "83,000",
+        "unit": "nests",
+        "as": "some 83,000 nests",
+        "on": [
+         "wp:Threats_and_conservation_status/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Nests in 45 colonies, 2004 survey, roughly",
+       "stat": {
+        "id": "nests04",
+        "fig": "361,000",
+        "unit": "nests",
+        "as": "some 361,000 nests",
+        "on": [
+         "wp:Threats_and_conservation_status/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The population seems to be growing by 3% to 5% a year, though the growth is concentrated in only a few colonies. In the past its numbers were greatly reduced by loss of habitat, the taking of eggs and the killing of adults for meat and feathers.",
+      "on": [
+       "wp:Threats_and_conservation_status/p1/s2",
+       "wp:Threats_and_conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In 2022 an outbreak of H5N1, an avian influenza, killed gannets in great numbers at colonies all over the North Atlantic. Unusually many deaths were recorded at 40 colonies, about 75% of all that are known; on the Bass Rock the count of occupied nest sites dropped by at least 71%.",
+      "on": [
+       "wp:Threats_and_conservation_status/p4/s1",
+       "wp:Threats_and_conservation_status/p4/s2",
+       "wp:Threats_and_conservation_status/p4/s3",
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A brooding gannet holds its egg wrapped in its warm, webbed feet. Just before the chick starts to hatch, it lets the egg go, so that the shell does not break under the adult’s weight.",
+      "on": [
+       "wp:Breeding/p5/s6",
+       "wp:Breeding/p5/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A young gannet leaves by launching itself from a cliff and flying: there is no way to practise that beforehand. Afterwards it stays out at sea and learns to fly and to fish.",
+      "on": [
+       "wp:Breeding/p7/s2",
+       "wp:Breeding/p7/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On St Kilda, a remote island, islanders once paid their rent in gannet feathers, which went into pillows and furniture. The stomachs held oil made from the carcasses, and breastbones became wicks for lamps.",
+      "on": [
+       "wp:St_Kilda/p1/s1",
+       "wp:St_Kilda/p1/s3",
+       "wp:St_Kilda/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described the bird in 1758 as Pelecanus bassanus. The word bassanus points to the Bass Rock (Firth of Forth); a 1903 book, which names the bird S. (D.) bassana, likewise notes: “Of Bass Rock, Firth of Forth.”",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s6",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The genus name Morus comes from the Ancient Greek moros, “foolish”: breeding gannets and boobies show so little fear that they are easily killed.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Gannet” comes from the Old English ganot, “strong or masculine”, and shares an Old Germanic root with “gander”. Because of the bird’s feeding habits the word is also slang for a glutton, a use first recorded in 1929.",
+      "on": [
+       "wp:Taxonomy/p3/s3",
+       "wp:Taxonomy/p3/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Old names such as solan, solan goose or Soland goose go back to a hypothetical Scottish Gaelic word, sulan, which was borrowed from Old Norse sula. It literally means “cleft stick”, after the black wing tips that cross on a perched gannet.",
+      "on": [
+       "wp:Taxonomy/p3/s4",
+       "wp:Taxonomy/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book lists these names: Common Gannet, White Gannet, Solan or Soland Goose, Jan van Gent, Grand Fou.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The pairs counted at four more colonies: St. Kilda 60,000 (2013), Bonaventure Island 60,000 (2009), Little Skellig 35,000 (2011), Ailsa Craig 33,000 (2014).",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "a ruler of five colonies would have taken the page past 60 statements; the Bass Rock’s count stands in the line on the colonies"
+  },
+  {
+   "say": "The breeding range has spread north and east: a colony began on the Kola Peninsula of Russia in 1995 and one on Bear Island, which belongs to Svalbard, in 2011.",
+   "on": [
+    "wp:lead/p2/s2"
+   ],
+   "why": "the map’s set has no area for the peninsula alone, and another sentence of the article says that Arctic summers are too short for breeding and names Svalbard: the two are at odds, and the page shows neither (see the doubts)"
+  },
+  {
+   "say": "Laying and raising a brood takes 26 to 30 weeks, and the article says Arctic summers are too short for that.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "at odds with the colony on Bear Island that the article’s opening reports; Habitat keeps to the ice-free sea"
+  },
+  {
+   "say": "After breeding, adults spread widely but stay within 800 to 1,600 km of their colony.",
+   "on": [
+    "wp:Migration/p1/s1"
+   ],
+   "why": "hard to square with the journeys to the Mediterranean and the Gulf of Guinea that the next sentences give to adults; the page tells the journeys (see the doubts)"
+  },
+  {
+   "say": "A bird with young to feed was recorded looking for food as far as 320 km from its nest; normally a foraging flight is under 150 km.",
+   "on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "the page was at 60 statements; a ruler of the two distances was cut"
+  },
+  {
+   "say": "Small fish make up roughly 80–90% of what it eats.",
+   "on": [
+    "wp:Feeding/p4/s2"
+   ],
+   "why": "the sentence sets the share in brackets inside a longer list, and it is not plain what the share is of; Food says the same in words"
+  },
+  {
+   "say": "Female gannets choose their search area more carefully than males, dive longer and deeper, and float on the surface for longer.",
+   "on": [
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "the page was at 60 statements; Food keeps to what both sexes do"
+  },
+  {
+   "say": "The white plumage lets other gannets see a diving bird and so find the shoal, and it makes the bird harder for the fish below to see.",
+   "on": [
+    "wp:Feeding/p3/s5",
+    "wp:Feeding/p3/s6"
+   ],
+   "why": "a good fourth fun fact; three stand"
+  },
+  {
+   "say": "An egg weighs 104.5 g on average, which is little for so big a seabird.",
+   "on": [
+    "wp:Breeding/p5/s1"
+   ],
+   "why": "the page was at 60 statements; the egg has its line and the clutch its figure"
+  },
+  {
+   "say": "Parents feed the young bird for around 13 weeks; small chicks get half-digested fish from deep in the parent’s throat, older ones whole fish.",
+   "on": [
+    "wp:Breeding/p7/s1",
+    "wp:Breeding/p6/s3",
+    "wp:Breeding/p6/s4"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "A young bird can weigh over 4 kg when it leaves the nest, which the article puts at roughly ten weeks old.",
+   "on": [
+    "wp:Description/p2/s12"
+   ],
+   "why": "the age does not agree with the 84 to 97 days of another sentence (see the doubts); the ruler shows those days"
+  },
+  {
+   "say": "A grown gannet typically lives 17 years more; the oldest known reached 37 years, 4 months and 16 days.",
+   "on": [
+    "wp:Breeding/p8/s3"
+   ],
+   "why": "a record alone is no fun fact, and Conservation has its four tiles"
+  },
+  {
+   "say": "Three eggs in four give a young bird that fledges.",
+   "on": [
+    "wp:Threats_and_conservation_status/p3/s1"
+   ],
+   "why": "the page was at 60 statements; the sentence is named among those that speak of the status"
+  },
+  {
+   "say": "The IUCN counted some 526,000 birds in 1992 and later put the world’s total at 950,000 to 1,200,000.",
+   "on": [
+    "wp:Threats_and_conservation_status/p2/s1",
+    "wp:Threats_and_conservation_status/p2/s2"
+   ],
+   "why": "the nests of 1939 and 2004 show the growth already; the two sentences are named among those that speak of the status"
+  },
+  {
+   "say": "On Sula Sgeir a licence still lets hunters take 2,200 chicks every year, and on Mykines some 500 young birds are taken yearly.",
+   "on": [
+    "wp:Sula_Sgeir/p1/s1",
+    "wp:Sula_Sgeir/p1/s9"
+   ],
+   "why": "Conservation has its four tiles; the old hunt is told among the fun facts, for St Kilda"
+  },
+  {
+   "say": "In the Second World War, London restaurants sold gannets from Shetland under the name “Highland goose”.",
+   "on": [
+    "wp:Hunting_through_history/p1/s2"
+   ],
+   "why": "three fun facts stand; this one is about a menu more than about the bird"
+  },
+  {
+   "say": "Skuas, the great skua above all, chase a gannet at its breeding site until it throws up its catch; they may grab a wing tip or the tail to tip it into the sea.",
+   "on": [
+    "wp:Predators_and_parasites/p2/s1",
+    "wp:Predators_and_parasites/p2/s2",
+    "wp:Predators_and_parasites/p2/s3"
+   ],
+   "why": "three fun facts stand; Behaviour has its four tiles"
+  },
+  {
+   "say": "Some gannets that got over the influenza had black irises, not pale blue ones; that may show an earlier infection.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the sentence itself says “may”, and the page was at 60 statements; the sentence is cited for the name of the illness"
+  },
+  {
+   "say": "The 1903 book gives the iris as white or pale yellowish, the feet as black with greenish or bluish scutella; the article has coloured lines along the toes, bluish in a female as a rule and greenish-yellow in a male.",
+   "on": [
+    "bare",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7"
+   ],
+   "why": "fine points of the bare parts; Size and look has its four tiles, and the iris is told in the doubts"
+  },
+  {
+   "say": "Old local names were herring gant in Norfolk and mackerel gant in Yorkshire; young birds went by the names “spotted booby” and “parliament goose”.",
+   "on": [
+    "wp:Taxonomy/p3/s6",
+    "wp:Taxonomy/p3/s8"
+   ],
+   "why": "Its names holds five statements already"
+  },
+  {
+   "say": "In the Odyssey a sea goddess comes to Odysseus looking like a gannet.",
+   "on": [
+    "wp:Mythology/p1/s1"
+   ],
+   "why": "about a poem, not about the bird"
+  },
+  {
+   "say": "A gannet flying above ocean waves was chosen as a possible picture for a new 200-euro note.",
+   "on": [
+    "wp:Euro_redesign/p1/s1"
+   ],
+   "why": "about a banknote, and only a possible motif"
+  },
+  {
+   "say": "A colony on Lundy is on written record from 1274; it had 70 nests left by 1871 and was gone by 1909.",
+   "on": [
+    "wp:Breeding_colonies/p1/s3",
+    "wp:Breeding_colonies/p1/s4"
+   ],
+   "why": "one lost colony; Range has its tiles"
+  },
+  {
+   "say": "A chick left alone is often set upon by other gannets and killed, and parents only rarely leave one.",
+   "on": [
+    "wp:Breeding/p5/s10",
+    "wp:Breeding/p5/s11"
+   ],
+   "why": "hard reading for a child of ten; the fights of the grown birds stand under Behaviour"
+  },
+  {
+   "say": "The 1903 book describes the young bird as dark brown spotted with white, greyish-white below from the neck, with blackish quills and tail.",
+   "on": [
+    "young"
+   ],
+   "why": "the article’s line on the young bird stands, and the book’s word on how long the change takes is beside it"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives 87–100 cm; the 1903 book “3 feet or more”, which is 91.4 cm or more and lies inside that span. Both are on the ruler.",
+  "The wingspan: the article gives 170–180 cm. The book’s “extent 6 feet, more or less” is no number in the proved data and stands as the book’s words under the figure (6 feet would be about 183 cm). Wikidata’s 172 cm (its source: the British Trust for Ornithology) lies inside the article’s span and is not shown; the card prints 173.",
+  "The weight: the article gives 2.3–3.6 kg. Wikidata’s 2.999 kg, marked there as an adult weight, lies inside that span and is not shown.",
+  "The book’s “wing 17.00–21.00” inches is shown as 43.2–53.3 cm and named “the wing”: by the habit of such books it is the length of one folded wing, but the book’s passage does not say so, and the row’s name claims no more than the book’s word.",
+  "How long the young take to turn white: the article says maturity comes after five years; the 1903 book says the change is complete when the third year ends. Both stand in one line, each named.",
+  "The iris: the article calls it a light blue-grey, ringed finely with dark; the 1903 book white or pale yellowish. The page shows neither; the book’s word is among the candidates.",
+  "The egg: the article gives about 79 mm by 50 mm. The book’s “3.00 × 2.00” names no unit (by the book’s habit inches, which would be about 76 by 51 mm); it stands in quotation marks as the book prints it, with no unit added.",
+  "The speed of the dive: the article’s opening says 60 mph, its section on feeding 100 km/h. The page shows the figure in km/h, which is the metric one.",
+  "The article also gives a span of 11 to 60 m for a typical dive. It is not plain whether that is a height above the water; the page shows only the 70 m that the same sentence gives as a height.",
+  "When the young leave: one sentence says roughly ten weeks old, another that they fledge at 84 to 97 days, a third that the parents feed them for around 13 weeks. The page shows the 84 to 97 days.",
+  "Whether numbers grow: one sentence has the numbers apparently rising by 3% to 5% a year, the next that populations are now stable. The page says “seems to be growing” and leaves “stable” out.",
+  "Svalbard: the article’s opening reports a colony founded on Bear Island in 2011; its section on distribution says Arctic summers are too short for breeding and names Svalbard there. The page shows neither sentence, and the map does not fill Svalbard.",
+  "How far adults go: one sentence keeps them within 800 to 1,600 km of the colony after breeding, the next ones send many adults to the western Mediterranean and other birds to the Gulf of Guinea. The page tells the journeys and leaves the distance out.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. Two sentences of the article state the same status and no year. The deaths from H5N1 in 2022 came after that edition; the page tells them in a line and changes nothing in the status.",
+  "The map, the book: the 1903 book names coasts of an ocean, two rocks, an island, a firth and two gulfs, and Africa only as the southern end of the winter range (“S. to Africa”). By the rule of names none of these is filled. They are not listed in “About this map” either: the checker allows no word of a book in the box of a map that no book fills, so the builder took the list out after the first proving run; the line under the map says that what the book names is not drawn. Africa is an area of the map’s set, but the book’s words are a limit.",
+  "The map, the article: Scotland, Ireland and Wales are filled as “Breeds” for the sentence on the largest colonies (clause “named”). Québec was tried first, for the words that set Bonaventure Island off Quebec’s coast: a second reader doubted it twice (clause “part”, then “named”), since the sentence does not say that the island belongs to Quebec. So Canada is filled whole instead, for the sentence that speaks of colonies in Canada (clause “named”); the line under the legend says that this sentence does not tell where in Canada they lie (the line on the largest colonies names Bonaventure Island). The United Kingdom as a whole is not filled, though another sentence says most of the world’s birds breed round the British Isles: the parts that a sentence names are filled, as the guide asks, and the line under the map says that England and Northern Ireland stay plain.",
+  "The map, what was left out: Russia and Svalbard (see above); Iceland and the Faroe Islands (named only for hunting); Alderney (the set has no area of that name); every land of the list of vagrants, Ecuador (the farthest south a young bird was recorded) and Brazil (one sighting). No land is named for the winter: the sentences name the Mediterranean, the Strait of Gibraltar, the Gulf of Guinea and the Gulf of Mexico.",
+  "Nelson: the sentence on the calls begins with his name alone; an earlier sentence of the article introduces the ornithologist Bryan Nelson. The page takes the two for one man and cites both sentences.",
+  "The book’s name: its heading prints “S. (D.) bassa'na”, with a stress mark; the page writes “S. (D.) bassana”.",
+  "Words in quotation marks inside lines that rest on the article (the call, “foolish”, “strong or masculine”, “cleft stick”) are single words or names the article gives, not sentences of it.",
+  "Food pictures: the build holds no picture of a fish or a squid, so Food shows none.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from someone else’s map).",
+  "Length: 60 statements; the cuts made for it are among the candidates.",
+  "The nests of 1939 and of 2004 stand as two figures, not as bars on one ruler: a ruler that ends at 500,000 needs more room for its numbers than the style sheet gives (the generator refused it). No request was written; a writer of one page writes none."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Threats_and_conservation_status/p2/s1",
+   "why": "names the IUCN for a count of the birds made in 1992; it states no status"
+  },
+  {
+   "on": "wp:Threats_and_conservation_status/p2/s2",
+   "why": "names the IUCN for a later, larger count of the birds; it states no status"
+  },
+  {
+   "on": "wp:Threats_and_conservation_status/p3/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

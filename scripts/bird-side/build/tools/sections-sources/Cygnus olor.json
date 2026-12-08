@@ -1,0 +1,26 @@
+{
+ "bird": "Cygnus olor",
+ "files": {
+  "sections/wikipedia/Mute_swan.html": {
+   "url": "https://en.wikipedia.org/wiki/Mute_swan",
+   "fetched": "2026-12-06T16:53:46Z",
+   "bytes": 439011,
+   "sha256": "7706a1ff0f665949deffb86e6f34c7e91566192d265ffe0fb4ecc4927f59dee7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25402.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25402.json",
+   "fetched": "2026-12-05T02:55:26Z",
+   "bytes": 216789,
+   "sha256": "9b86dd28811f477a8dea608c6207c15b3397274273afbc28583095b25934ec4f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25402.html": {
+   "url": "https://www.wikidata.org/wiki/Q25402",
+   "fetched": "2026-12-06T16:54:01Z",
+   "bytes": 797704,
+   "sha256": "813172a6d7dbe430f80a528f4118142452e527bde544f5ef6df80229cc883a33",
+   "licence": "CC0 1.0"
+  }
+ }
+}

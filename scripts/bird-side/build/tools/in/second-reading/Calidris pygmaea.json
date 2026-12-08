@@ -1,0 +1,98 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The common names are set in small capitals with larger initials (SPOON-BILLED SANDPIPER. SPATHEBILL.); the b of -BILLED is a small capital, agreeing with the small b of the words. The stress mark after the bold æ is a short slanted stroke in the print; the words give it as a straight apostrophe. Both æ ligatures (bold and italic) are ligatures in the print.",
+   "words": "E. pygmæ'us. (Lat. pygmæus, dwarf. Figs. 568, 569.) Spoon-billed Sandpiper. Spathebill."
+  },
+  "like-1": {
+   "same": true,
+   "words": "Adult ♀, in breeding plumage: General appearance of a Stint (as Actodromas minutilla, for example), and size little greater."
+  },
+  "upper-1": {
+   "same": true,
+   "words": "Adult ♀, in breeding plumage:"
+  },
+  "upper-2": {
+   "same": true,
+   "words": "Coloration of upper parts almost exactly as in the species just named, the feathers being black, with indented light chestnut-red edgings, and mostly grayish-white tips; crown simply streaked with reddish and black."
+  },
+  "chest-1": {
+   "same": true,
+   "words": "Adult ♀, in breeding plumage:"
+  },
+  "chest-2": {
+   "same": true,
+   "words": "Under parts white; whole throat, breast, and sides of neck overlaid with bright chestnut (as in a highly plumaged Sanderling); breast behind this colored area, and sides of body, spotted with dusky."
+  },
+  "billfeet-1": {
+   "same": true,
+   "words": "Adult ♀, in breeding plumage:"
+  },
+  "billfeet-2": {
+   "same": true,
+   "words": "Bill and feet black."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Adult ♀, in breeding plumage:"
+  },
+  "len-2": {
+   "same": true,
+   "note": "The point in 6.00 stands on the base line (a full stop), as in the words.",
+   "words": "Length about 6.00"
+  },
+  "bill-1": {
+   "same": true,
+   "words": "Adult ♀, in breeding plumage:"
+  },
+  "bill-2": {
+   "same": true,
+   "note": "The word bill ends one line and 0.90 begins the next.",
+   "words": "bill 0.90"
+  },
+  "spoon-1": {
+   "same": true,
+   "words": "Adult ♀, in breeding plumage:"
+  },
+  "spoon-2": {
+   "same": true,
+   "words": "the spoon 0.45 wide"
+  },
+  "sifter-1": {
+   "same": true,
+   "words": "this singular instrument probably acting as a sifter or strainer rather than as a shovel, in dabbling in soft mire."
+  },
+  "nelson-1": {
+   "same": true,
+   "note": "The print has an opening bracket before Described; it stands before the first word given and was not compared.",
+   "words": "Described from No. 92,281, Mus. Smiths. Inst., Plover Bay, E. Siberia, June 26, 1881, E. W. Nelson,"
+  },
+  "moore-1": {
+   "same": true,
+   "note": "Double curly quotation marks round Plover, with the comma inside the closing mark, as in the words.",
+   "words": "for the original North American record of this specimen, in the Barrow collection, taken in summer of 1849 by Captain Moore of the ship “Plover,” on Choris Peninsula, Kotzebue Sound, Alaska."
+  },
+  "range-1": {
+   "same": true,
+   "note": "The i of Asia is blotted in the print (the stem is thickened and joined to the a); it reads as Asia.",
+   "words": "Asia, especially India, breeding on the eastern Arctic coast of Siberia, and also on the Arctic coast of Alaska."
+  },
+  "rare-1": {
+   "same": true,
+   "note": "25-30 is joined by a short dash in the print, as in the words.",
+   "words": "At the time I wrote the 2d edition of the Key (1884), as then stated, only some 25–30 specimens were known, mostly from India, and there was scarcely another specimen in this country than the adult ♀ I described as above; others have since been taken, but the bird is still a rare one in collections."
+  },
+  "cap568-1": {
+   "same": true,
+   "note": "FIG. is set in small capitals after a large F.",
+   "words": "Fig. 568. — Spoon-billed Sandpiper."
+  },
+  "cap569-1": {
+   "same": true,
+   "note": "FIG. is set in small capitals after a large F. The print has Spoon-bill (not Spoon-billed) and Elliot with one t, as in the words.",
+   "words": "Fig. 569. — Spoon-bill Sandpiper. (From “North American Shore Birds,” by D. G. Elliot.)"
+  }
+ }
+}

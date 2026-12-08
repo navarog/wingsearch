@@ -1,0 +1,25 @@
+{
+ "bird": "Anthus pratensis",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf283",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird standing on rough ground, seen from the side and facing left. It has a thin pointed bill, a dark eye, dark streaks on its pale breast and long toes with long claws; tufts of grass grow behind it.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving of one slim songbird standing on rough, tussocky ground, in side view with its head to the left; the thin pointed bill, the round dark eye, the rows of dark streaks and spots down the pale breast and flank, and the long toes with long claws are all plain to see, and grass tufts with a seed head rise behind its back. Nothing in the line is absent from the picture. It leaves out the long dark tail slanting down to the right, the pale-edged, scale-like feathers of the wing, the long thin legs with the very long hind claw, the pale throat and the low leafy plants on the ground at the left.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf283",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 133, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed page number at the top right of the page is 133, beside the running head MOTACILLIDAE, and the figure stands in the upper part of the page, above the heading THE MEADOW-PIPIT and the text. I searched all four enlarged quarters and found no name, initials or monogram: the marks at the upper right are a grass seed head, and the small zigzag strokes under the tail tip and the dashes along the lower edge are ground and grass strokes, not letters. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

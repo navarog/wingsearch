@@ -1,0 +1,1016 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Geopelia striata",
+ "common": "Zebra Dove",
+ "card": {
+  "id": 447,
+  "common": "Zebra Dove",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 25,
+  "egg_limit": 4.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This bird is well camouflaged for feeding on open ground.",
+  "power": "All players may discard 1 [seed] from their supply to lay 1 [egg].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "mcgregor1909",
+   "leaf": 79,
+   "page": "57",
+   "lines": [
+    [
+     79,
+     32
+    ],
+    [
+     79,
+     33
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "57",
+     "text_layer": "49. GEOPELIA STRIATA (Liiina-us). BARRED GROUND DOVE.",
+     "text": "49. GEOPELIA STRIATA (Linnæus). BARRED GROUND DOVE.",
+     "differences": [
+      {
+       "text_layer": "Liiina-us",
+       "scan": "Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Geopelia striata (Linnæus), “Barred Ground Dove”: the card's bird, as found in the Philippines",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n78/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "mcgregor1909",
+   "leaf": 79,
+   "page": "57",
+   "lines": [
+    [
+     79,
+     28
+    ],
+    [
+     79,
+     28
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "57",
+     "text_layer": "Genus GP:OPELIA Swainson, 1837.",
+     "text": "Genus GEOPELIA Swainson, 1837.",
+     "differences": [
+      {
+       "text_layer": "GP:OPELIA",
+       "scan": "GEOPELIA"
+      }
+     ]
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Geopelia: the genus of the card's bird, with this one species in the manual",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n78/mode/1up",
+   "of": "of the genus Geopelia, which has this one species in the manual",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "p",
+   "volume": "mcgregor1909",
+   "leaf": 25,
+   "page": "3",
+   "lines": [
+    [
+     25,
+     0
+    ],
+    [
+     25,
+     0
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "3",
+     "text_layer": "PREFACE.",
+     "text": "PREFACE.",
+     "differences": []
+    }
+   ],
+   "level": "running head",
+   "speaks_of": "“Preface”, the running head of the page: the manual on how it was made, not an account of one species",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "small",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 79,
+   "page": "57",
+   "lines": [
+    [
+     79,
+     30
+    ],
+    [
+     79,
+     31
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "57",
+     "text_layer": "This genus contains the smallest Philippine doves.",
+     "text": "This genus contains the smallest Philippine doves.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n78/mode/1up"
+   ],
+   "of": "of the genus Geopelia, which has this one species in the manual",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tailg",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 79,
+   "page": "57",
+   "lines": [
+    [
+     79,
+     29
+    ],
+    [
+     79,
+     30
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "57",
+     "text_layer": "Tip of first primary very slender; tail long and greatly graduated, and its feathers very slender.",
+     "text": "Tip of first primary very slender; tail long and greatly graduated, and its feathers very slender.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n78/mode/1up"
+   ],
+   "of": "of the genus Geopelia, which has this one species in the manual",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 79,
+   "page": "57",
+   "lines": [
+    [
+     79,
+     38
+    ],
+    [
+     79,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "57",
+     "text_layer": "Ba-to bato ca-tic'-bi, Manila.",
+     "text": "Ba-to ba-tó ca-tic′-bi, Manila.",
+     "differences": [
+      {
+       "text_layer": "Ba-to bato ca-tic'-bi",
+       "scan": "Ba-to ba-tó ca-tic′-bi"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 79,
+   "page": "57",
+   "lines": [
+    [
+     79,
+     40
+    ],
+    [
+     79,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "57",
+     "text_layer": "Siani, Southern Tenasserim, Malay Peninsida. Greater and Lesser Sunda Islands. Colcbcs. Aniboina.",
+     "text": "Siam, Southern Tenasserim, Malay Peninsula, Greater and Lesser Sunda Islands, Celebes, Amboina.",
+     "differences": [
+      {
+       "text_layer": "Siani",
+       "scan": "Siam"
+      },
+      {
+       "text_layer": "Peninsida.",
+       "scan": "Peninsula,"
+      },
+      {
+       "text_layer": "Islands. Colcbcs. Aniboina.",
+       "scan": "Islands, Celebes, Amboina."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "head",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 80,
+   "page": "58",
+   "lines": [
+    [
+     80,
+     1
+    ],
+    [
+     80,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "Anterior half of head, sides of face, chin, and upper throat pearl-gray: a little lighter on chin and forehead; hind crown and nape uniform dull reddish brown;",
+     "text": "Anterior half of head, sides of face, chin, and upper throat pearl-gray; a little lighter on chin and forehead; hind crown and nape uniform dull reddish brown;",
+     "differences": [
+      {
+       "text_layer": "pearl-gray:",
+       "scan": "pearl-gray;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bars",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 80,
+   "page": "58",
+   "lines": [
+    [
+     80,
+     1
+    ],
+    [
+     80,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "neck and sides of neck decorated with sharply cut black and white bars (on hind neck washed with brown)",
+     "text": "neck and sides of neck decorated with sharply cut black and white bars (on hind neck washed with brown)",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "breast",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 80,
+   "page": "58",
+   "lines": [
+    [
+     80,
+     1
+    ],
+    [
+     80,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "middle of breast vinaceouspink;",
+     "text": "middle of breast vinaceous-pink;",
+     "differences": [
+      {
+       "text_layer": "vinaceouspink",
+       "scan": "vinaceous-pink"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eye",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 80,
+   "page": "58",
+   "lines": [
+    [
+     80,
+     1
+    ],
+    [
+     80,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "Iris pale blue; bill and bare skin about eyes blue; legs and feet dull red; nails light horn.",
+     "text": "Iris pale blue; bill and bare skin about eyes blue; legs and feet dull red; nails light horn.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 80,
+   "page": "58",
+   "lines": [
+    [
+     80,
+     1
+    ],
+    [
+     80,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "Length, 216 to 229.",
+     "text": "Length, 216 to 229.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 80,
+   "page": "58",
+   "lines": [
+    [
+     80,
+     14
+    ],
+    [
+     80,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "Five males yield the following measurements: Wing, 9-i to 100 (98)",
+     "text": "Five males yield the following measurements: Wing, 94 to 100 (98)",
+     "differences": [
+      {
+       "text_layer": "9-i",
+       "scan": "94"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 80,
+   "page": "58",
+   "lines": [
+    [
+     80,
+     17
+    ],
+    [
+     80,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "Adult female.",
+     "text": "Adult female.",
+     "differences": []
+    },
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "Like the male; said to be less reddish on the occiput but this difference is not very obvious except where fully adult birds are compared.",
+     "text": "Like the male; said to be less reddish on the occiput but this difference is not very obvious except where fully adult birds are compared.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 80,
+   "page": "58",
+   "lines": [
+    [
+     80,
+     30
+    ],
+    [
+     80,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "The nest of this species is a frail mass of twigs with scarcely any hollow; it is placed on the branch of a bush, in a small tree, or according to Whitehead, among hanging creepers.",
+     "text": "The nest of this species is a frail mass of twigs with scarcely any hollow; it is placed on the branch of a bush, in a small tree, or according to Whitehead, among hanging creepers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "found",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 80,
+   "page": "58",
+   "lines": [
+    [
+     80,
+     32
+    ],
+    [
+     80,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "ISTear Mariveles, Bataan, a nest with fresh eggs was found February 27, 1902.",
+     "text": "Near Mariveles, Bataan, a nest with fresh eggs was found February 27, 1902.",
+     "differences": [
+      {
+       "text_layer": "ISTear",
+       "scan": "Near"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 80,
+   "page": "58",
+   "lines": [
+    [
+     80,
+     33
+    ],
+    [
+     80,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "The two oval eggs are pure white.",
+     "text": "The two oval eggs are pure white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "common",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 80,
+   "page": "58",
+   "lines": [
+    [
+     80,
+     35
+    ],
+    [
+     80,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "The barred dove, while one of the commonest species in Luzon, occurs but rarely in other islands of the Archipelago.",
+     "text": "The barred dove, while one of the commonest species in Luzon, occurs but rarely in other islands of the Archipelago.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "rice",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 80,
+   "page": "58",
+   "lines": [
+    [
+     80,
+     36
+    ],
+    [
+     80,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 80,
+     "page": "58",
+     "text_layer": "It is often found feeding in rice-fields after the grain has been harvested and is brought into the Manila markets from neighboring towns.",
+     "text": "It is often found feeding in rice-fields after the grain has been harvested and is brought into the Manila markets from neighboring towns.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n79/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "unit",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 25,
+   "page": "3",
+   "lines": [
+    [
+     25,
+     4
+    ],
+    [
+     25,
+     7
+    ]
+   ],
+   "heading": "p",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "3",
+     "text_layer": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefull;y reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+     "text": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+     "differences": [
+      {
+       "text_layer": "carefull;y",
+       "scan": "carefully"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "small",
+     "tailg",
+     "name",
+     "range",
+     "head",
+     "bars",
+     "breast",
+     "eye",
+     "len",
+     "wing",
+     "female",
+     "nest",
+     "found",
+     "eggs",
+     "common",
+     "rice",
+     "unit"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 79,
+   "parts": [
+    "Birds' Eggs (1901 i. 1, 101; McGregor and Worcester."
+   ],
+   "why": "proposed by the chooser and not kept: a line of the list of older names with their citations"
+  },
+  {
+   "item": "range1",
+   "leaf": 79,
+   "parts": [
+    "Siani, Southern Tenasserim, Malay Peninsida."
+   ],
+   "why": "proposed by the chooser and not kept: the range is kept whole, to its last land"
+  },
+  {
+   "item": "size1",
+   "leaf": 80,
+   "parts": [
+    [
+     "Iris pale blue;",
+     "light horn."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as it stood: kept with the mark that says whose description it is"
+  },
+  {
+   "item": "size2",
+   "leaf": 80,
+   "parts": [
+    [
+     "Five males yield",
+     "24 (23)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the measures of five body parts in one passage; the wing is kept as a number of its own"
+  },
+  {
+   "item": "phil",
+   "leaf": 79,
+   "parts": [
+    [
+     "Lubang (McGregor);",
+     "Verde (McGregor)."
+    ]
+   ],
+   "fixes": [
+    [
+     "IloKnifi d- Murcc.slcr. Whitehead",
+     "Bourns & Worcester, Whitehead"
+    ]
+   ],
+   "why": "read and proved, then taken out: the cut-out that tools/second.py makes of it misses two letters at its left edge (the text layer places the line’s first word late), so that no second reading of the whole passage can be had"
+  }
+ ],
+ "uses": [
+  "small",
+  "tailg",
+  "name",
+  "range",
+  "head",
+  "bars",
+  "breast",
+  "eye",
+  "len",
+  "wing",
+  "female",
+  "nest",
+  "found",
+  "eggs",
+  "common",
+  "rice",
+  "unit"
+ ]
+}

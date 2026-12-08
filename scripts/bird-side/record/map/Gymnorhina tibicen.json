@@ -1,0 +1,33 @@
+{
+ "bird": "Gymnorhina tibicen",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "universally diffused over the colony of New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "most of Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NZN",
+   "kind": "lives",
+   "words": "the North",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NZS",
+   "kind": "lives",
+   "words": "eastern South Island",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

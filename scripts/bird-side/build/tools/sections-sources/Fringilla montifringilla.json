@@ -1,0 +1,26 @@
+{
+ "bird": "Fringilla montifringilla",
+ "files": {
+  "sections/wikipedia/Brambling.html": {
+   "url": "https://en.wikipedia.org/wiki/Brambling",
+   "fetched": "2026-12-06T15:13:45Z",
+   "bytes": 199764,
+   "sha256": "947da30efe099f2bb2318b60c71e41e1a85f8b7be343d0d22e26ad58d42a97f9",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q188877.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q188877.json",
+   "fetched": "2026-12-05T05:22:51Z",
+   "bytes": 199558,
+   "sha256": "b0e205fe531653abdf5c4a46c875dc5782c52663e6a6afdf7754d7363df571b0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q188877.html": {
+   "url": "https://www.wikidata.org/wiki/Q188877",
+   "fetched": "2026-12-06T15:13:55Z",
+   "bytes": 719735,
+   "sha256": "bc282fceab7f55106e2fa22c0b93d6f74630906ae998c414bd7fe3c32267d20e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

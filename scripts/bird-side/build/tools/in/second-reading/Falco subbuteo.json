@@ -1,0 +1,48 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "1260. Falco subbuteo. The Hobby."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "mid- / toe falls at a line end in the print, so the hyphen the words give cannot be told apart from a line-end division; the hyphen itself is printed. All the decimal points are raised points, as given. The comma after 10·25 stands at the line end and is a little misshapen in this black-and-white scan (a small flick at its head) but reads as a comma.",
+   "words": "Length of female about 13; tail 6; wing 11; tarsus 1·4; mid-toe without claw 1·25; bill from gape ·8: wing of male 10·25, tail 5·5."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Two places not perfectly clear in this black-and-white scan. The capital C of Central has its two ends almost closed and at a glance resembles an O; I read it as C, the same form as the C of Cachar and Ceylon on the next page. The last mark, after Asia, stands at the line end and is a little misshapen (a small flick at its head); I read it as a comma, it has no separate upper dot.",
+   "words": "All Europe and Northern and Central Asia,"
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The acute accent on the a of Jálna is printed. Several dots of the letter i are lost in the scan (visitor, plains, India, localities, Raipur); the letters themselves are not in doubt.",
+   "words": "The Hobby probably breeds in the Himalayas, where it is commonly found, and it is a summer visitor to Gilgit; in the plains of India it has only been met with occasionally, chiefly to the northward, the most southern reported localities being Jálna (Jerdon), Belgaum (Butler), and Raipur."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print divides dragon- / flies at a line end, so it does not show whether the word has a hyphen of its own; the words give dragonflies (taken as one word by the line-end rule). The comma after swift is at the line end and slightly misshapen but reads as a comma. Some dots of the letter i are lost (in, its, is).",
+   "words": "The Hobby feeds much on insects, especially dragonflies, and is often crepuscular in its movements; it is very swift, and was formerly a favourite with Falconers for hawking small birds, such as quails, larks, &c., and, in India, hoopoes and king-crows."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Raised points in 1·7 and 1·3.",
+   "words": "The nest has not been taken in India; it is placed on a tree, and the eggs are of the usual Falcon type, reddish, speckled darker; they are usually 3 or 4 in number, and measure about 1·7 by 1·3."
+  },
+  "range1b-1": {
+   "same": true,
+   "words": "migrating to Africa and India in the winter."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The capital C of Cachar and of Ceylon has its ends nearly closed in this scan; read as C.",
+   "words": "It has been obtained in Cachar (Inglis) and Manipur (Hume), but not in Burma nor in Ceylon."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "All ten lines compared; the hyphens of cheek-stripe, hind-neck, blackish-brown, thigh-coverts and tail-coverts and all semicolons agree. The dot of the last i of supercilia is lost in the scan.",
+   "words": "Upper parts dark slaty grey, shafts of feathers darker, head very dark and blackish; lores, forehead, and supercilia whitish; cheek-stripe and sides of head beneath and behind the eye blackish; some buff on the hind-neck, forming a partial collar; quills blackish, barred on the basal portion of the inner webs with rufous; tail slaty grey, the outer feathers barred with rufous on the inner webs; chin, throat, and sides of neck buff or white; breast and upper abdomen the same, with a large blackish-brown streak down each feather; lower abdomen, thigh-coverts, and under tail-coverts varying from pale rufous to rich ferruginous."
+  }
+ }
+}

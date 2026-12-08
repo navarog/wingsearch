@@ -1,0 +1,26 @@
+{
+ "bird": "Callipepla squamata",
+ "files": {
+  "sections/wikipedia/Scaled_quail.html": {
+   "url": "https://en.wikipedia.org/wiki/Scaled_quail",
+   "fetched": "2026-12-06T16:53:25Z",
+   "bytes": 223885,
+   "sha256": "49800cce55f63fbc7e9c14f33d8272891901661727306a05198f66d8d1558e07",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q786840.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q786840.json",
+   "fetched": "2026-12-05T02:46:48Z",
+   "bytes": 123903,
+   "sha256": "af67ab2d3aa1acdc7252575cd1ca1a66a425a7882f54a5acc1925efb548db4d0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q786840.html": {
+   "url": "https://www.wikidata.org/wiki/Q786840",
+   "fetched": "2026-12-06T16:53:41Z",
+   "bytes": 451449,
+   "sha256": "7fdf72c1eeedafb259b26f7515cc9d80735f1fc943e3ef0d18b43bbb8ac5ea5b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

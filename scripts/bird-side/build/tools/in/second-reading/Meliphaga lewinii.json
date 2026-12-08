@@ -1,0 +1,88 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "Sp. 306. PTILOTIS LEWINII, Swainson. Lewin’s Honey-eater."
+  },
+  "voice-1": {
+   "same": true,
+   "words": "It is not celebrated for the richness of its notes or for the volubility of its song, but its presence, when not visible among the foliage, is always to be detected by the loud ringing whistle note, which it continually pours forth during the months of spring and summer."
+  },
+  "lewin-1": {
+   "same": true,
+   "note": "a small blemish stands over the final 'a' of 'Meliphaga' in the scan; it reads as a plain 'a' (speck, not an accent)",
+   "words": "This bird is certainly the Meliphaga chrysotis of Lewin’s “Birds of New Holland,” where it is beautifully figured"
+  },
+  "lewin-2": {
+   "same": true,
+   "words": "I shall, therefore, adopt the specific name Lewinii proposed for it by Swainson."
+  },
+  "common-1": {
+   "same": true,
+   "words": "The Yellow-eared Honey-eater is very common in New South Wales, where it inhabits the thick brushes. I found it especially abundant in all parts of the river Hunter, as well as on the Liverpool and other ranges. No examples came under my notice in South Australia, and I do not believe that it extends so far to the westward."
+  },
+  "tame-1": {
+   "same": true,
+   "words": "It prefers low shrubby trees to those of a larger growth. I have often been permitted to approach within a few yards of it while threading the dense brushes without causing it the least alarm."
+  },
+  "food-1": {
+   "same": true,
+   "words": "Like the rest of its genus, this species feeds on insects, the pollen of flowers, and occasionally fruits and berries."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "I found a nest of this species in a gully under the Liverpool range; it was placed in the thickest part of one of the creeping plants which overhung a small pool of water; like that of the rest of the genus, it was cup-shaped in form, suspended by the brim, and very neatly made of sticks and lined with very fine twigs"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "the eggs are two in number, of a pearly white spotted with purplish brown, the spots forming a zone at the larger end; they are eleven and a half lines long by eight lines broad."
+  },
+  "look-1": {
+   "same": true,
+   "note": "'flesh-colour' stands across a line end in print ('flesh-' / 'colour'); words keep the hyphen (cf. 'lead-colour' printed within a line)",
+   "words": "Upper surface olive-green; under surface the same colour but paler; behind the ears an oval spot of fine yellow; region of the eyes blackish; below the eye a narrow stripe of yellow; bill black at the tip, yellow at the base; legs purplish flesh-colour; irides dark lead-colour; gape white."
+  },
+  "g-1": {
+   "same": true,
+   "words": "Genus PTILOTIS, Swainson."
+  },
+  "gbrush-1": {
+   "same": true,
+   "note": "A tiny speck under the 'e' of 'the' in the first line is a blemish, not a comma; 'beau-/tiful' is divided at the line end.",
+   "words": "while the P. chrysotis, P. chrysops, and P. fusca are almost entirely confined to the brushes and seek honey and insects from among the hanging festoons of Tecoma and other beautiful creepers."
+  },
+  "gsize-1": {
+   "same": true,
+   "note": "A slanting hairline between 'assume' and 'the' is a mark on the page, not a printed character.",
+   "words": "The members of this group are principally Australian, but some inhabit New Guinea and the adjacent islands; they are generally alike in plumage, but the females are smaller than the males, and the young assume the adult livery from the nest."
+  },
+  "syn1-1": {
+   "same": true,
+   "words": "Meliphaga chrysotis, Lewin, Birds of New Holl., pl. 5."
+  },
+  "syn2-1": {
+   "same": true,
+   "note": "Looked twice at the last figure of 326 under enlargement: it is a 6 with a ball at the top, not a 0. 'lewinii' has two i at the end.",
+   "words": "Ptilotis lewinii, Swains. Class. of Birds, vol. ii. p. 326."
+  },
+  "syn3-1": {
+   "same": true,
+   "note": "'viii' checked: three dots.",
+   "words": "Spot-eared Creeper, Shaw, Gen. Zool., vol. viii. p. 244."
+  },
+  "syn4-1": {
+   "same": true,
+   "words": "Ptilotis chrysotis, Gould, Birds of Australia, fol., vol. iv. pl. 32."
+  },
+  "sexes-1": {
+   "same": true,
+   "note": "A faint speck after 'at' in the third line is a blemish, not a full stop.",
+   "words": "The sexes are alike in colour, but the female presents the same disparity of size that is observable between the sexes of the other species of the genus; the young at an early age"
+  },
+  "sexes-2": {
+   "same": true,
+   "words": "assume the plumage of the adults, but the colour is not so rich or decided."
+  }
+ }
+}

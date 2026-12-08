@@ -1,0 +1,1122 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anthus pratensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cuckoo uses the meadow pipit’s nest. Of all the cuckoo’s nest hosts, this bird ranks among the most important.",
+   "key_sha256": "68a7b4768b773c5bf4d917e9a37d8e99277566cb6b5ab2c4b9ef7b949d28f881",
+   "note": "The grounds say \"one of the […] the line says no more than that.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in many districts the cuckoo commonly places her egg in this bird’s nest, especially on the moorlands, where other small birds are comparatively scarce.",
+   "key_sha256": "c30f752f625eb8014ea378d19434775ccc8a798844bad6218e0485f2856899c9",
+   "note": "This matches the 1899 Saunders manual: \"In many districts, especially on the moorlands where other small species of birds are comparatively scarce, the Cuckoo commonly places her egg in the nest of the Meadow-Pipit.\" The kind of source and the year are right.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is important prey as well, for the merlin and for the hen harrier.",
+   "key_sha256": "2d27202489f3251bf8410796ce700bdc8107b7764ed0ab1824db10f732e79015",
+   "note": "The grounds say \"also an important […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 14.5–15 cm",
+   "key_sha256": "a956503604705030d5bc273ca15e89cc90e5400d6d4a5be32c3d72db8ae1892f",
+   "note": "The sentence gives \"measuring 14.5–15 cm ... in length\", and the figure, unit and span are the same.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 15–22 g",
+   "key_sha256": "237cd910f089f59ba5af74e4e3a28e330aefc7e57173253226bb4894b87179b6",
+   "note": "The sentence gives \"weighing 15–22 g\", and the figure, unit and span are the same.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its upper side is mainly brown and its underside buff, and most of the plumage carries darker bars. The tail is brown too, with a narrow white edge down each side.",
+   "key_sha256": "447c8b34f471f4a1f6ae3845195aada3adcd105d5cd774cd27c5cf1560c15857",
+   "note": "The grounds say \"mainly brown above […]\". The hedge \"mainly\" is kept, and \"most\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is thin, and the legs are a pale pinkish yellow.",
+   "key_sha256": "bed0d38c4ebfaf88ded9eea73f67d593f98e39adfc2dac9485d82b02ab731049",
+   "note": "The grounds say \"It has a […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mainly a bird of open country that is not farmed, or farmed only lightly: heathland, moorland and grassland, for example. Small numbers are found on arable land too.",
+   "key_sha256": "18a9e77adebd69df7ea1eae99276dacbbd40e027c621920977457d262ae332a1",
+   "note": "The grounds say \"primarily a species […]\". \"Primarily\" becomes \"mainly\", so the hedge is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Saltmarshes are used as well in winter, and open woodland sometimes.",
+   "key_sha256": "33a5cc2fad37012988702870150704247244235d2e93e9dd0aff8959b000b443",
+   "note": "The grounds say \"In winter, it […]\". Both the winter limit and the hedge \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northward in its range it is abundant; further south it is less common. On the uplands of Britain it is generally the commonest of the birds that breed.",
+   "key_sha256": "024efdf1c3a5ebd3ce8595dac301fcf168a9c0f0e3f8ed136307ff8f26f8d3e1",
+   "note": "The grounds say \"abundant species in […]\". The hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "dens-n",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs per km, northern Scandinavia: 80 pairs",
+   "key_sha256": "379cdd980be1fb4d65ac145c9c29c0aea00716ca8d5e4045023431c3bf7f9439",
+   "note": "The source says \"range from 80 […] ... in northern Scandinavia\". The line gives the same figure, unit and place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "dens-s",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs per km, southern grassland: 5–20 pairs",
+   "key_sha256": "8985dfd7ac717eb62c4eb65fe288ee9261ab29febe1bfddd9dc397ec9ea4d1dd",
+   "note": "The source says \"5–20 pairs/km ... in grassland in […]\". \"Southern grassland\" is a fair plain rendering.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects and other invertebrates make up most of its food. Mostly these are small things, under 5 mm long.",
+   "key_sha256": "13dd9e4c684fb96ef4acf7dc1c022cf4419f29caf2f939a5574aa075a4de1140",
+   "note": "The source says \"mainly consists of […]\". Both hedges are kept as \"most of\" and \"Mostly\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In winter especially it also eats crowberry berries, and the seeds of heather, rushes, sedges and grasses.",
+   "key_sha256": "71e87b7ef9d270b3ad11739d597bfdb08b42785dd250a128d814cf6a001b72f4",
+   "note": "In the source, \"especially in winter\" comes right after \"crowberry berries\" and may apply only to them. The line puts \"In winter especially\" at the front, so it governs the seeds as well.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "7a682076835005c1160f952af618f3b3b24368a038259bd1645443d567799ceb",
+   "note": "The source says \"two to seven […] line keeps the hedge \"usually\" and the span 3–5.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: 11–15 days",
+   "key_sha256": "f98b4b2c6621384830266e1674bf736b0fa1a32a3f28cc90b1cc561b3ee35d44",
+   "note": "The source says \"the eggs hatch […]\". The line matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching until the chicks fledge: 10–14 days",
+   "key_sha256": "6952aa5d246a7bdfc877ea1ef95a769bdc56b597e89067e2fe9b90283267071d",
+   "note": "The source says \"the chicks fledging […]\". The line matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests on the ground and hides the nest in thick plant growth.",
+   "key_sha256": "081f09095160f67076d6c90104c37ba13af300d3d17190d0995235ee6f7b26ee",
+   "note": "The source says \"The nest is […]\". The line uses plainer words for the same thing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book puts the nest in a hollow of level ground or in the side of a bank, often in ling, and has it built of dry grass with a lining of finer stuff.",
+   "key_sha256": "1993346f7a0b6c30f57c745bf7bd1e3f5c8d2cd91cb46abe853d34035dd3ac73",
+   "note": "Saunders 1899 places the nest \"in a depression of the level ground or the side of a bank, and often in ling\" and says it is \"constructed of dry grass with a lining of finer materials\". The year and kind of source are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs, an 1899 book says, are greyish-white, sometimes with a green tint and sometimes a pinkish one, and thickly mottled with shades of brown.",
+   "key_sha256": "c9e21d53a5961b7286e3cc27664798c2c4a582dc6a5dd191bfc033dd8af88210",
+   "note": "Saunders 1899 describes the eggs as \"greyish-white—sometimes with a green and at others with a pinkish tint—thickly mottled with different shades of brown\". The line matches this.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It always feeds on the ground. To watch for predators, though, it uses raised perches such as a shrub, a fence line or an electric wire.",
+   "key_sha256": "7566c8b784d5dc213e842b12be1fb33f1114395407b0b908d2f2467b24527bb2",
+   "note": "The grounds say \"always feeding on […]\". Leaving out \"fairly terrestrial\" adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes it working its way among grass or heather with a slow creeping movement and, now and then, a quick run.",
+   "key_sha256": "86d985ffaf60c7ae80924c405c93f641593616adbba6c64265bf6f8bdc053dcd",
+   "note": "The 1899 Saunders book says the bird \"may be seen working its way among grass or heather with a slow creeping movement, varied by an occasional quick run\". The year and the kind of source match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls “tsi-tsi”, faintly.",
+   "key_sha256": "6ccd7f524e38c75b503c2356ca30bf1d55fa1395e48073aabdd840d5f04c1fc7",
+   "note": "The grounds say \"The call is […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings on a short song flight. The song is simple and repeats itself.",
+   "key_sha256": "bdd9f8784973830b2997838a4c69fcfc302328570faeab0a8f6313596ba04b82",
+   "note": "The grounds say \"The simple repetitive […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near its end the meadow pipit’s song gets faster; a tree pipit’s gets slower.",
+   "key_sha256": "80b4e9893dfe6b05d580b3bf2e96fff5be974239bf3bd96e4e5df3513d6c6c36",
+   "note": "The grounds say the meadow pipit's song \"accelerates towards the […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "Europe is filled whole for the book’s “greater part of Europe”; inside it the United Kingdom, Ireland, the Faroe Islands and Iceland are drawn as “Lives”. Turkey stands for the book’s Asia Minor, the State of Palestine for its Palestine. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "e10a5ffa0dd1135f0255249c68bdb1ba0c2669ad1f6ecb60f3757612247d0b20",
+   "note": "The book gives only \"the greater part of Europe\" and sets apart \"the basin of the Mediterranean\", where the bird is \"principally known as a visitor on passage or in winter\". Filling Europe whole under Breeds claims land the book's words exclude. The other fills (British Islands, Færoes and Iceland, Asia Minor as part of Turkey, Palestine) are carried by the book.",
+   "rests_on": [
+    "nest1",
+    "name1",
+    "habitat2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range runs from Iceland and the south-east of Greenland eastward to just beyond the Ural Mountains of Russia. Southward it reaches Romania and the middle of France.",
+   "key_sha256": "aa26b10563a73a7d9369210e109ddea56b84e22c30d10c872e8f8a740a425b0d",
+   "note": "The grounds say the bird breeds \"from south-eastern […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Further south, in mountains of Italy, Spain and the northern Balkans, a few breeding pairs are on record, cut off from the main range. So is a population in the Caucasus Mountains.",
+   "key_sha256": "b09a12a8809e9eba4ace38f02daf74cd5d8898ac4af81ae0615d325d0282ecfd",
+   "note": "The grounds say \"A few isolated […]\" and \"an isolated population […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In western Europe it stays all year, though even there many move to the lowlands or to the coast for winter. Across most of its range it is a migrant, and winters in North Africa, the south of Europe and south-western Asia.",
+   "key_sha256": "c31cd33d1f705b6a812d4b2ccf446de327d4a23a06306b5d8287c0bcceb24cf7",
+   "note": "The grounds say the bird is \"migratory over […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says considerable numbers leave “our shores” altogether in autumn, and that a return migration takes place in spring.",
+   "key_sha256": "1f2f28f99f760d09f1334efac601ef0a4c14a4491c69d890068c3e14309b4ed9",
+   "note": "The 1899 Saunders book says \"In autumn considerable numbers leave our shores altogether, and a return migration takes place in spring.\"",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate puts the total at 12 million pairs.",
+   "key_sha256": "b520283358be02746272cb4c5c922e94a7a85876cf7cc14a5a757aaf1d694fbe",
+   "note": "The ground says \"The total population […]\", and the line keeps the hedge as \"an estimate\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "drop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall in numbers on French farmland: 68%",
+   "key_sha256": "18e7f4c29c18454d2ef668fec30de02a64fc47f3632da1823c2f276567f53564",
+   "note": "The ground says \"most notably in […]%\". The number, the unit and the place all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article says its numbers have gone down in general for the last 17 years, most of all on French farmland.",
+   "key_sha256": "54f0c609b22ec89afbb3e14b725f798708da2e87bc19d85728265591c14f72b6",
+   "note": "The ground says \"a general decline […]\". The line keeps \"in general\" and \"most of all\", and Wikipedia is the right kind of source.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name “pipit” is a sound put into letters: this very bird’s call note.",
+   "key_sha256": "ca6f6ba93484489a0ea232af63489a1f029a87d4badadf5f51f743428e6fae1d",
+   "note": "The ground says the name \"is onomatopoeic, from […]\". \"A sound put into letters\" is a plainer word for onomatopoeic.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book, which also calls it the Titlark, says its scent is very strong, and that dogs “point” it more often than any other ground-bird.",
+   "key_sha256": "414a4e10336c3006e1af0a51a3497a26f52a3a7124980f0588043a018b18ab7d",
+   "note": "Saunders 1899 says \"The scent emitted by the Titlark is very strong, and dogs 'point' it more frequently than they do any other ground-bird\" and that it is \"generally known as the Titlark\". The year and the kind of source match.",
+   "rests_on": [
+    "habits2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its hind claw is strikingly long: longer than the hind toe, an 1899 book says, and only slightly curved.",
+   "key_sha256": "fea04cc657e6e80c64980db6842a3c852fac28f703a55c056430e1e02a2cbca6",
+   "note": "Wikipedia says \"the rear claw […]\". Saunders 1899 says \"hind claw longer than the hind-toe, and only slightly curved\". Each part of the line is carried by its source.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758. He named it Alauda pratensis.",
+   "key_sha256": "c90998d884c6b2fb085f278359d4c5a61f6846eeafaceaded2830a36573d9e34",
+   "note": "The ground says \"formally described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Anthus was what Latin called some small bird of the grasslands; Pliny the Elder mentions it. Pratensis, from pratum, a meadow, stands for “of a meadow”.",
+   "key_sha256": "9adbac77f0e2ef19931565442085ac4d9bbb1cc64d9d38ada5f4564a59f107d8",
+   "note": "The ground says \"Anthus is the […]'\". \"Some small bird\" does not add to that.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Folk names that are no longer in use: “titling”, “tit lark”, “peet lark” and “chit lark”. They point to how small it is, and to a slight likeness to a lark.",
+   "key_sha256": "484af92ac8344653be5b88818c0f519090e4e864bca6910b757af262effa4f90",
+   "note": "The ground says \"Old folk names […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has it generally known as the Titlark, and locally as Titling, Moss-cheeper or Ling-bird, among other names.",
+   "key_sha256": "3f07c1589675f555ae51ad1b8349f00ef137f51d4182579e7c1b614716581637",
+   "note": "Saunders 1899 says \"generally known as the Titlark, and locally by the names of Titling, Moss-cheeper, Ling-bird &c.\". \"Among other names\" renders the \"&c.\".",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing’s measure is an 1899 book’s.",
+   "key_sha256": "cfa1b65887901d8c7460751f02019ec015934f8b56c38eadd4e561ed338c25dc",
+   "note": "Saunders 1899 gives \"wing 3·1 in.\", which is about 7.9 cm, so the wing figure is that book's.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "On arable farmland the article gives just 1 per km.",
+   "key_sha256": "e58564179e227e851303f6b1a5a6d4119b16e3b3ef638fb831a825b0d6588c8b",
+   "note": "The article says \"just 1/km […]\", which the line repeats with its \"just\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “seeds” are an 1899 book’s words.",
+   "key_sha256": "367f6012d470bb48a19f44df8e88ba6bfc37626cf05bc29be93a3075d15502d5",
+   "note": "The 1899 book has \"The food consists of insects ... with seeds in winter\", so both words are its own. The beetle picture is judged a stand-in for \"insects\", which the line rightly signals with \"stands for\".",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in South Greenland a solitary wanderer was obtained in 1845”, and the map does not draw it: the book has a single wanderer there, a straggler.",
+   "key_sha256": "4fe648df2bf9bf696b840705455228300a977daacb8aa4f9460d0a05a30d676c",
+   "note": "The book has \"in South Greenland a solitary wanderer was obtained in 1845\", a single straggler, which the rule does not fill.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the North Cape to the Pyrenees, the northern portions of Italy and the Carpathians, and perhaps to some of the elevated regions still further south; but in the basin of the Mediterranean the bird is principally known as a visitor on passage or in winter”, and the map does not draw it: limits (“from … to …”) of the breeding range, the last of them only “perhaps”; then the lands round a sea, a name that no area of the map’s set has.",
+   "key_sha256": "d06194e14b76305604ebfd49506eec7c20251ee691b9a86eb052a50659546434",
+   "note": "\"from the North Cape to the Pyrenees ...\" gives limits, the last hedged \"perhaps\". \"the basin of the Mediterranean\" names the lands round a sea, which is no area of the set.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Western Turkestan, and the valley of the Ob in Siberia”, and the map does not draw it: an old name that no area of the map’s set has, and the valley of a river; the book names Siberia only to say where that river is.",
+   "key_sha256": "3588586634b205cf57286ef5a8ea7a01300e9af2068436c6121f30ef4dc5f527",
+   "note": "\"Western Turkestan\" is an old name with no area in the set, and \"the valley of the Ob in Siberia\" names a river valley, using Siberia only to place it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its southern wanderings reach North Africa, from Morocco to Egypt”, and the map does not draw it: the book says how far south its wanderings reach, which is an end of them, bounded by two limits (“from … to”).",
+   "key_sha256": "0ae5aeda946bf41c96ab43da220ee1fdcdf456b57e88c2320f594acd3a31a93e",
+   "note": "\"its southern wanderings reach North Africa, from Morocco to Egypt\" states how far its wanderings reach, bounded by \"from ... to\"; that is a limit, which is not filled.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for those marked “Wikipedia”: Southern Europe and Northern Africa as winter lands, Western Europe for the whole year, and Greenland, filled whole though the first line below names its south-east. Of south-western Asia only the book’s Turkey and State of Palestine are drawn. No area is filled for the Caucasus Mountains.",
+   "key_sha256": "69a0c80983aec65f686def8ece252ec243f8be90d2bad46b8d65f00150852bfd",
+   "note": "The map's own wording lists Winters: Southern Europe, Northern Africa and All year: Western Europe, which follow the Wikipedia sentence. Greenland under Breeds rests on \"from south-eastern Greenland\"; Turkey and State of Palestine stand for the book's \"Asia Minor, Palestine\"; and no area is listed for the Caucasus.",
+   "rests_on": [
+    "nest1",
+    "name1",
+    "habitat2",
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “The breeding-range extends over the greater part of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b8555fe154837439dd32adf9c3950fce69fa01177b9a546e188c4283d2561973",
+   "note": "The book says \"The breeding-range extends over the greater part of Europe\", which supports Breeds. By the rule the whole area is filled, though the book means only the greater part.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “most abundant member of the genus throughout the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ac25da9aa0e8237fe02a25c6fcc39ecc8b0bf434a7ae4b72f440f05b0da0af62",
+   "note": "The book's \"most abundant member of the genus throughout the British Islands\" says the bird is found there, and \"British Islands\" covers the United Kingdom, so Lives fits.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “most abundant member of the genus throughout the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6cce9f5a570ccfcf36955dde6d2a9023459af9b0607e65700d8056c3d30e3eee",
+   "note": "The book says \"throughout the British Islands\", a group of islands. That is not a name, older or shorter, of Ireland alone, so the words do not name this area.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Færoes and Iceland the Meadow-Pipit is common in summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2bddb255820e71536ab584b9852c5b84b850730baa4e2263c791ad4b58f73f87",
+   "note": "\"In the Færoes ... the Meadow-Pipit is common in summer\" names the Faroe Islands and says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Færoes and Iceland the Meadow-Pipit is common in summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "957e5bab3f1885729162dd42f108796a9224779dd3a56b6a2f4b620b11674122",
+   "note": "\"In the Færoes and Iceland the Meadow-Pipit is common in summer\" names Iceland and says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is found in Asia Minor, Palestine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "74ae2881a824fe73d2b2f86d263f0149f09f7aa1f4930355bf6ddca1d29c3011",
+   "note": "\"It is found in Asia Minor\" is an older name for the Asian part of Turkey. It covers only part of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “State of Palestine” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is found in Asia Minor, Palestine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aef5b34fe2ff9c41f34ff425d1c7f45ebdefca139304671126342baa680321d0",
+   "note": "\"It is found in ... Palestine\": the book's 1899 Palestine is a wider region than the map's State of Palestine. The words do not show that the bird is found within that smaller area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Southern Europe” and “Northern Africa” are filled and listed under “Winters”, for these words of Wikipedia’s: “southern Europe, North Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "11f8b7211ca0e42fd1b1f77349d2991dc847de400770f8501f3e6c4afc77f2c3",
+   "note": "\"wintering in southern […]\" says the bird winters in both areas, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Europe” is filled and listed under “All year”, for these words of Wikipedia’s: “western Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b5bc147f3ccbb9261cded0fa7b420662b3fca3126eaec86eeadab2b1da617066",
+   "note": "\"is resident year […]\" carries \"All year\". The note that many birds move […] describes movement within the area.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Greenland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “south-eastern Greenland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4be38406bb85adb3b547c161545cbfd09c6604c8e79e5e59b6037cdf17aac6ca",
+   "note": "\"breeds throughout much […] ... east to\" uses Greenland as a limit of the range. It is unclear whether the words say the bird breeds in Greenland.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cuckoo’s host",
+   "key_sha256": "2a2b1fee2da74fa7a821ff46100b879a04ba3f576cd7c74d8d8cc74ced6de011",
+   "note": "\"one of the […] the 1899 book's \"the Cuckoo commonly places her egg in the nest\" carry this title.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "nest4",
+    "nest4",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "b0796d0fb705e133070d7dddf564e8872a50a8ccacf31df188fc15a1744b5939",
+   "note": "Wikidata gives \"wingspan: 0.26 metre\", and \"Wings spread\" names that figure correctly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure; that is 26 cm.",
+   "key_sha256": "c71243823926183b2d86760b3df3cbdc499c5908585093abe5feb24c97798351",
+   "note": "Wikidata gives 'wingspan: 0.26 metre', which is 26 cm, so the line is right on both the source and the figure.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "c5ef098823486f2d45daa4175c1157d3418e9a184109b541d5d00f945475857f",
+   "note": "The sentence says 'measuring 14.5–15 cm … in length', which carries the row name 'Its length'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing",
+   "key_sha256": "ef6ac2101ce05ea8cff8e1ed33fd8450d11ba9433067f77decfed202f0314e78",
+   "note": "The book says 'wing 3·1 in.', which is about 7.9 cm, and it names the wing, not the wingspan.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7a5d3a51c58e32983974c9c424a082c4f6b2ce1a7f4ef2e49e41b83172f0aca8",
+   "note": "Under the title stand the length, weight, wingspan, wing, plumage, bill and legs, all of which are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "number2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "23bbb4132c6404c7b10e2a06bad06ccf987ad9102bdad9029fe45e0ae9aaa03f",
+   "note": "The words are from Howard Saunders, An Illustrated Manual of British Birds, 1899, a book of that year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods in a season",
+   "key_sha256": "ea15336b93a9cd4b05c1fd0e888cd26eb638e047f9885175e7f1209f03a91c97",
+   "note": "The book says 'Two broods are generally reared in the season', which matches the name 'Broods in a season'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "2019d9329d80e7e60c7ec56e4c2329af64341659d66e090f494de6d7fe13d486",
+   "note": "The quotation is from Saunders's book of 1899, p. 134, so the source and year are right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which is what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "7bc41e313f1066d5e9f72ec1a6119d0fc193a6992359469a80e09d80953ccde3",
+   "note": "Under the title stand feeding on the ground, perching to watch for predators, a creeping movement, the 'tsi-tsi' call and the song, all of which are behaviour or voice.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "food1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Seeds of heather, rushes, sedges and grasses are eaten too, as are crowberry berries, in winter especially.",
+   "key_sha256": "5f65a208afb8f31c03944949174ae5acd6353c79177a6e8da9214d48fe47e7b0",
+   "note": "The line keeps the grounds' list (seeds of grasses […], heather; crowberry berries) and its hedge \"especially in winter\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says “the greater part” of it and knows the bird in the basin of the Mediterranean mainly as a visitor on passage or in winter. Inside Europe the United Kingdom, for the British Islands, and the Faroe Islands and Iceland are drawn as “Lives”; Ireland keeps the fill of Europe. Turkey stands for the book’s Asia Minor. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "83c76021335d1beedc3caf7a5fd60291eefb4bc4950c72c1b305ff3d929b8537",
+   "note": "The legend and map ground show Europe (Breeds); United Kingdom, Faroe Islands and Iceland (Lives); and Turkey for \"Asia Minor\". The line keeps the book's \"greater part\" and \"principally known as a visitor on passage or in winter\", and Ireland gets no fill of its own.",
+   "rests_on": [
+    "nest1",
+    "name1",
+    "habitat2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Palestine, Western Turkestan, and the valley of the Ob in Siberia”, and the map does not draw it: the Palestine of 1899 may be a wider land than the area “State of Palestine” of the map’s set; Western Turkestan is an old name that no area of the set has; and the valley of a river is not a land (the book names Siberia only to say where that river is).",
+   "key_sha256": "760ca5bc4715a47b1acd66b47809910740a2c412d43e113df9426b7aa471e8aa",
+   "note": "The book names \"Palestine, Western Turkestan, and the valley of the Ob in Siberia\" and the map lists them as not drawn. The note's reasons are hedged (\"may be a wider land\") and fit the rule that a river is not filled, with Siberia named only to place the Ob.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for those marked “Wikipedia”: Southern Europe and Northern Africa as winter lands, Western Europe for the whole year, and Greenland, filled whole though the first line below names its south-east. Of south-western Asia only the book’s Turkey is drawn. No area is filled for the Caucasus Mountains.",
+   "key_sha256": "3fdc30362d7a6ecda84317925dfd7892298aebbe954996726aafd46e92ab7663",
+   "note": "The map ground shows Winters: Southern Europe, Northern Africa; All year: Western Europe; and Greenland filled whole, all from Wikipedia. It shows nothing for south-western Asia beyond the book's Turkey and nothing for the Caucasus Mountains, as the note says.",
+   "rests_on": [
+    "nest1",
+    "name1",
+    "habitat2",
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is found in Asia Minor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9ee3730086ef07f673945f57a2c43ec9be20baed93b8be32b9106b667f400ab5",
+   "note": "\"it is found in Asia Minor\": Asia Minor is an older name for the Anatolian land of Turkey, and the book says the bird is found there, which fits \"Lives\". The book means only part of the area (not East Thrace), which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “south-eastern Greenland”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "6fde52cf131ff08030f8ed944ebc9a4ba46954b07cda2f432e4441db3b673012",
+   "note": "\"breeds throughout much […]\" says the bird breeds there, which carries \"Breeds\". The sentence names only the south-east, but Greenland is filled whole under the page's stated clause.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "dens-n",
+   "kind": "fig",
+   "round": "641",
+   "verdict": "doubt",
+   "line": "Breeding pairs, northern Scandinavia: 80 pairs",
+   "key_sha256": "a21eeff741d32caa171cf233c995de04716e26f2528d0283c34bfd87add8c310",
+   "note": "The sentence gives \"80 pairs/km\", a density, and the figure shows only \"80 pairs\" without the per-area unit. The number and place match, but the unit is not the sentence's.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "dens-s",
+   "kind": "fig",
+   "round": "641",
+   "verdict": "doubt",
+   "line": "Breeding pairs, southern grassland: 5–20 pairs",
+   "key_sha256": "ae1b79255e7501aacbcf21bb7d7e459395e9479335715c75cc53f22870f8be2a",
+   "note": "The sentence gives \"5–20 pairs/km\" in \"grassland in […]\". The span matches, but the line drops the per-area unit and shows only \"pairs\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "641",
+   "verdict": "false",
+   "line": "The wing’s measure is an 1899 book’s, taken from a male.",
+   "key_sha256": "97c63cf1fbd79593e18cc493761ce6ed92d13dce6aeb298b18f1fbcaa038fb1b",
+   "note": "The ground reads only \"wing 3·1 in.\" from Saunders' 1899 manual, which does carry the 1899 book. Nothing in the quoted words says the measure was taken from a male.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "Each count is for the same measure of land. On arable farmland the article gives just 1.",
+   "key_sha256": "484bc11f19174d74deae23226b2708e78dab06a3e158a6d7f15111b0d9a8a80a",
+   "note": "Every density in the sentence is given per km (\"80 pairs/km\", \"5–20 pairs/km\", \"1/km\"), and the sentence says \"just 1/km ... in arable farmland\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "641",
+   "verdict": "false",
+   "line": "A male’s wing",
+   "key_sha256": "775c0ed8d5321966b8739269f0973168463f229fd0df6f86c7800af79f40282c",
+   "note": "The ground under the row is only \"wing 3·1 in.\" (about 7.9 cm). No word of it names the sex, so \"A male's\" claims more than what stands under it.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "dens",
+   "kind": "say",
+   "round": "642",
+   "verdict": "true",
+   "line": "On the same measure of land, northern Scandinavia holds 80 breeding pairs, southern grassland 5 to 20, and arable farmland just one.",
+   "key_sha256": "98eafc729aa1a4e0fd79192ba029a4bd0335e3b692d851466524ca4cd836611b",
+   "note": "The source gives 80 pairs in northern Scandinavia, 5–20 in grassland in […] in arable farmland, all per the same unit of area. The line keeps these figures and leaves the garbled unit unstated, which is not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthus pratensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "642",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4c7603bda937215d9695c0506fe380bffc234cb936bca9db0d741a3e408336ef",
+   "note": "The title stands over length (14.5–15 cm), weight (15–22 g), wingspan (0.26 m), plumage, bill and legs. All of these are size or look, so the title claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  }
+ ]
+}

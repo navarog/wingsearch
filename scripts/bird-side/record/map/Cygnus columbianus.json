@@ -1,0 +1,99 @@
+{
+ "bird": "Cygnus columbianus",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "winters",
+   "words": "in severe winters on some parts of the coasts of England and Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "winters",
+   "words": "in severe winters on some parts of the coasts of England and Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "in Scotland it is sometimes abundant",
+   "fact": "map3"
+  },
+  {
+   "area": "JPN",
+   "kind": "winters",
+   "words": "In the cold season it visits Japan and China",
+   "fact": "map2"
+  },
+  {
+   "area": "CHN",
+   "kind": "winters",
+   "words": "In the cold season it visits Japan and China",
+   "fact": "map2"
+  },
+  {
+   "area": "US-AK",
+   "kind": "breeds",
+   "words": "coastal plains of Alaska and Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "coastal plains of Alaska and Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RUS",
+   "kind": "breeds",
+   "words": "eastern Russia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DNK",
+   "kind": "winters",
+   "words": "Denmark, the Netherlands",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "winters",
+   "words": "Denmark, the Netherlands",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USB",
+   "kind": "winters",
+   "words": "Atlantic coast of the United States",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "especially in the Outer Hebrides—and occurs in the Orkneys",
+   "why": "two groups of islands; no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "to the south of about 68°, or to the west of the White Sea, and it was only near the mouth of the Petchora",
+   "why": "two limits of the nesting places (a degree and a sea) and the mouth of a water; none is a land of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "On the Yenesei the late Mr. Seebohm, as well as Mr. H. L. Popham, recognized no other Swan to the north of the Arctic circle; and it ranges eastward to beyond the Lena, but has not been obtained in Kamchatka",
+   "why": "no area of the map’s set is named Yenesei or Lena, and the Lena stands as a limit (“eastward to beyond”); of Kamchatka the book says the bird has not been obtained there",
+   "fact": "nd3"
+  },
+  {
+   "words": "as far south as the Mediterranean",
+   "why": "a limit (“as far south as”) and a sea, where the book says it has only occasionally been found",
+   "fact": "nd4"
+  }
+ ]
+}

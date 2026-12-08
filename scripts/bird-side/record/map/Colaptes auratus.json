@@ -1,0 +1,82 @@
+{
+ "bird": "Colaptes auratus",
+ "fills": [
+  {
+   "area": "US-AK",
+   "kind": "lives",
+   "words": "pure to the Pacific in Alaska",
+   "fact": "map1"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "western United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CUB",
+   "kind": "lives",
+   "words": "Cuba, and the Cayman Islands",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CYM",
+   "kind": "lives",
+   "words": "Cuba, and the Cayman Islands",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "provinces of Canada",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-TX",
+   "kind": "winters",
+   "words": "Texas, Oklahoma, and Arkansas",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-OK",
+   "kind": "winters",
+   "words": "Texas, Oklahoma, and Arkansas",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AR",
+   "kind": "winters",
+   "words": "Texas, Oklahoma, and Arkansas",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Eastern N. Am.; N. to Labrador, Hudson’s Bay, etc., and farther N. W. to the Arctic circle",
+   "why": "a part of a continent, told by a direction, and then how far north it reaches (“N. to”, “N. W. to”); no area of the map’s set is named Eastern North America",
+   "fact": "nd1"
+  },
+  {
+   "words": "casual in California; accidental in Greenland and Europe",
+   "why": "the book calls the bird casual in the first and accidental in the other two: a stray there, not a bird that lives there",
+   "fact": "nd2"
+  },
+  {
+   "words": "in the West regularly to the Great Plains, but in the easternmost foothills of the Rocky Mts.",
+   "why": "limits in the west, told by plains and by the foothills of a range of mountains; no area of the map’s set has these names",
+   "fact": "nd3"
+  },
+  {
+   "words": "to the Upper Missouri",
+   "why": "a limit, told by the upper part of a river",
+   "fact": "nd4"
+  }
+ ]
+}

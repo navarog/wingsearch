@@ -1,0 +1,62 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "mexica'nus",
+     "picture_has": "mexica′nus",
+     "class": "quotes"
+    },
+    {
+     "words_have": "fronta'lis",
+     "picture_has": "fronta′lis",
+     "class": "quotes"
+    }
+   ],
+   "note": "The stress mark after the stressed syllable is printed, in both names, as a thin slanted stroke (like a prime, or an acute accent set after the letter); the words give a straight upright apostrophe in both places. The mark is neither left out nor added, only its form differs (straight against slanted), so I name it under quotes. Everything else agrees: the letters, the full stops, the semicolon after Mexican, the brackets. The three English names are in capitals and small capitals in the print (type style), with the f of fronted a small capital.",
+   "words": "C. mexica'nus fronta'lis. (Lat. mexicanus, Mexican; frontalis, pertaining to the front.) Crimson-fronted Finch. House Finch. Burion.",
+   "then": "kept: the marks after “mexica” and “fronta” are the book's stress marks, a slanted stroke after the stressed syllable; they are set as ' here as in every heading of this book in the build, and the readings of the other such headings did not count it as a difference"
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Bill dusky-brown above, paler below; feet and eyes brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The decimal points stand on the line as full stops in the print, as the words give them (6.00, 10.00, 3.00, 2.50, 0.67, 0.40).",
+   "words": "Length about 6.00; extent scarcely 10.00; wing 3.00; tail 2.50, scarcely forked; tarsus 0.67; bill 0.40, very turgid, almost as in Pinicola or Pyrrhula."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "U. S., rather southerly, from the Rocky Mts. to Oregon and California; western Texas, Colorado, Utah, Nevada, Arizona, western Kansas, New Mexico, and northern Mexico; familiar as a Swallow or Chip-bird, nesting in streets and gardens, where its bright colors, hearty song, and sprightly ways make it a welcome visitor."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Multiplication crosses and decimal full stops as given (0.68 × 0.60 to 0.75 × 0.54).",
+   "words": "Nesting like that of the Purple Finch in essential particulars; eggs smaller, paler, and of more fugitive bluish tint, with the blackish sprinkling sparser; size 0.68 × 0.60 to 0.75 × 0.54."
+  },
+  "male1-1": {
+   "same": true,
+   "note": "The male sign and the colon after it are printed as given.",
+   "words": "Adult ♂: Grayish-brown above, somewhat varied with darker centres and paler edges of the feathers, and for the most part tinged with red. Below dull white, streaked with dark brown, often tinged with red. Fore part of crown, superciliary line, rump, throat, breast, and sometimes side of head, crimson."
+  },
+  "len1-1": {
+   "same": true,
+   "words": "Length about 6.00"
+  },
+  "ext1-1": {
+   "same": true,
+   "words": "extent scarcely 10.00"
+  },
+  "wing1-1": {
+   "same": true,
+   "words": "wing 3.00"
+  },
+  "tail1-1": {
+   "same": true,
+   "words": "tail 2.50"
+  }
+ }
+}

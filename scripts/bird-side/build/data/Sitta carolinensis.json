@@ -1,0 +1,526 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sitta carolinensis",
+ "common": "White-Breasted Nuthatch",
+ "card": {
+  "id": 245,
+  "common": "White-Breasted Nuthatch",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 28,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Nuthatches cache seeds for winter in the bark of a tree.",
+  "power": "Cache 1 [seed] from the supply on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     6
+    ],
+    [
+     333,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "S. carolinen'sis. (Lat., of Carolina. Figs. 136, 137.)",
+     "text": "S. carolinen'sis. (Lat., of Carolina. Figs. 136, 137.)",
+     "differences": []
+    },
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "Carolina Nuthatch. White-",
+     "text": "Carolina Nuthatch. White-",
+     "differences": [],
+     "joins": "runs on; the text layer has the lines out of order"
+    },
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "BELLIED Nuthatch. Treemouse. Devil Downhead.",
+     "text": "bellied Nuthatch. Treemouse. Devil Downhead.",
+     "differences": [
+      {
+       "text_layer": "BELLIED",
+       "scan": "bellied"
+      }
+     ],
+     "joins": "runs on in the middle of a word; the text layer has other lines between"
+    },
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "QuANK.",
+     "text": "Quank.",
+     "differences": [
+      {
+       "text_layer": "QuANK.",
+       "scan": "Quank."
+      }
+     ],
+     "joins": "runs on; the text layer has the lines out of order"
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. carolinensis, “Carolina Nuthatch”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "note": "two figures are set into the text of this page, and the text layer has the two lines of the heading in four pieces, out of order; their order was read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     3
+    ],
+    [
+     333,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "<J, adult: Upper parts,",
+     "text": "♂, adult: Upper parts,",
+     "differences": [
+      {
+       "text_layer": "<J, adult:",
+       "scan": "♂, adult:"
+      }
+     ]
+    },
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "central tail-feathers, and much edging of wings, clear ashy-blue; M-hole crown, nape, and back of neck glossy black. Under parts, including sides of neck and head to above eyes, dull white, more or less marked on flanks and crissum with rusty-brown.",
+     "text": "central tail-feathers, and much edging of wings, clear ashy-blue; whole crown, nape, and back of neck glossy black. Under parts, including sides of neck and head to above eyes, dull white, more or less marked on flanks and crissum with rusty-brown.",
+     "differences": [
+      {
+       "text_layer": "M-hole",
+       "scan": "whole"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     3
+    ],
+    [
+     333,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "<J, adult:",
+     "text": "♂, adult:",
+     "differences": [
+      {
+       "text_layer": "<J, adult:",
+       "scan": "♂, adult:"
+      }
+     ]
+    },
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "Length 5.50-6.00; extent 10.50-11.00; wing 3.50; tail 1.75; bill about 0.66 long, 0.18-0.20 deep at base.",
+     "text": "Length 5.50–6.00; extent 10.50–11.00; wing 3.50; tail 1.75; bill about 0.66 long, 0.18–0.20 deep at base.",
+     "differences": [
+      {
+       "text_layer": "5.50-6.00",
+       "scan": "5.50–6.00"
+      },
+      {
+       "text_layer": "10.50-11.00",
+       "scan": "10.50–11.00"
+      },
+      {
+       "text_layer": "0.18-0.20",
+       "scan": "0.18–0.20"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     22
+    ],
+    [
+     333,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "9: Similar; black of head imperfect, mixed or overlaid with color of back, or altogether restricted to nape.",
+     "text": "♀: Similar; black of head imperfect, mixed or overlaid with color of back, or altogether restricted to nape.",
+     "differences": [
+      {
+       "text_layer": "9: Similar",
+       "scan": "♀: Similar"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     23
+    ],
+    [
+     333,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "Eastern U. S. (except S. Atlantic coast region) and British Provinces, resident, abundant in woodland, where its curious quank, quank, quank may often be heard as the nimble bird hops up and down the tree-trunks.",
+     "text": "Eastern U. S. (except S. Atlantic coast region) and British Provinces, resident, abundant in woodland, where its curious quank, quank, quank may often be heard as the nimble bird hops up and down the tree-trunks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     25
+    ],
+    [
+     333,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "Nest in holes, often excavated by the birds with infinite labor, lined with fur, feathers, grasses, etc.; eggs 5-8, 0.80 X 0.60, white, profusely speckled with reddish and lilac.",
+     "text": "Nest in holes, often excavated by the birds with infinite labor, lined with fur, feathers, grasses, etc.; eggs 5–8, 0.80 × 0.60, white, profusely speckled with reddish and lilac.",
+     "differences": [
+      {
+       "text_layer": "0.80 X 0.60",
+       "scan": "0.80 × 0.60"
+      },
+      {
+       "text_layer": "5-8",
+       "scan": "5–8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     3
+    ],
+    [
+     333,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "<J, adult:",
+     "text": "♂, adult:",
+     "differences": [
+      {
+       "text_layer": "<J, adult:",
+       "scan": "♂, adult:"
+      }
+     ]
+    },
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "Length 5.50-6.00",
+     "text": "Length 5.50–6.00",
+     "differences": [
+      {
+       "text_layer": "5.50-6.00",
+       "scan": "5.50–6.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "5.50–6.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.0–15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     3
+    ],
+    [
+     333,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "<J, adult:",
+     "text": "♂, adult:",
+     "differences": [
+      {
+       "text_layer": "<J, adult:",
+       "scan": "♂, adult:"
+      }
+     ]
+    },
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "extent 10.50-11.00",
+     "text": "extent 10.50–11.00",
+     "differences": [
+      {
+       "text_layer": "10.50-11.00",
+       "scan": "10.50–11.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "10.50–11.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "26.7–27.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "size1",
+     "female",
+     "habitat1",
+     "nest2",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "cap136",
+   "leaf": 333,
+   "parts": [
+    [
+     "Carolina Nuthatch, nat.",
+     "C.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look",
+  "size1",
+  "female",
+  "habitat1",
+  "nest2",
+  "len",
+  "ext"
+ ]
+}

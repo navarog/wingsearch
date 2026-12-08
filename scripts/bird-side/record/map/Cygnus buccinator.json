@@ -2,7 +2,13 @@
  "bird": "Cygnus buccinator",
  "fills": [
   {
-   "area": "con-north-america",
+   "area": "CAN",
+   "kind": "lives",
+   "words": "interior North America",
+   "fact": "map1"
+  },
+  {
+   "area": "su-USB",
    "kind": "lives",
    "words": "interior North America",
    "fact": "map1"
@@ -56,14 +62,6 @@
    "words": "winters from Washington to Arizona, Gulf of Mexico and southern California",
    "why": "the ends of a stretch (“from … to”), which are limits: the book does not name the lands between them; the Gulf of Mexico is a sea",
    "fact": "nd7"
-  }
- ],
- "not_here": [
-  {
-   "area": "MEX",
-   "words": "Mexico",
-   "fact": "mapw2",
-   "source": "wikipedia"
   }
  ]
 }

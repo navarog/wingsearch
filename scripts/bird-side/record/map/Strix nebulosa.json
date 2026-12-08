@@ -1,0 +1,112 @@
+{
+ "bird": "Strix nebulosa",
+ "fills": [
+  {
+   "area": "US-AK",
+   "kind": "lives",
+   "words": "common in wooded regions of the fur countries and Alaska",
+   "fact": "map1"
+  },
+  {
+   "area": "NOR",
+   "kind": "breeds",
+   "words": "Norway and Sweden and more numerously through Finland and Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Norway and Sweden and more numerously through Finland and Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FIN",
+   "kind": "breeds",
+   "words": "Norway and Sweden and more numerously through Finland and Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "Norway and Sweden and more numerously through Finland and Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-QC",
+   "kind": "all-year",
+   "words": "southern Quebec and Ontario",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "all-year",
+   "words": "southern Quebec and Ontario",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ID",
+   "kind": "breeds",
+   "words": "Idaho, Montana, and Wyoming",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-MT",
+   "kind": "breeds",
+   "words": "Idaho, Montana, and Wyoming",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-WY",
+   "kind": "breeds",
+   "words": "Idaho, Montana, and Wyoming",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "all-year",
+   "words": "California, Oregon, and Washington",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-OR",
+   "kind": "all-year",
+   "words": "California, Oregon, and Washington",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-WA",
+   "kind": "all-year",
+   "words": "California, Oregon, and Washington",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "inhabiting Northern N. Am.",
+   "why": "a part of a continent, told by a direction; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "straying irregularly south into the U. S. in winter, to southern New England, New York, New Jersey, Ohio, Illinois, Dakota, Montana, Wyoming, Idaho, Oregon, and northern California",
+   "why": "the book has the bird straying to these lands irregularly, in winter; a stray’s place is not filled for the book",
+   "fact": "nd2"
+  },
+  {
+   "words": "the fur countries",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

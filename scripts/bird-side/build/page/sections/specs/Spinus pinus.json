@@ -1,0 +1,796 @@
+{
+ "bird": "Spinus pinus",
+ "slug": "pine-siskin",
+ "name": "Pine Siskin",
+ "sources": {
+  "wikipedia": "Pine_siskin",
+  "wikidata": "Q26847063"
+ },
+ "why": [
+  "The article’s opening says one thing of this finch beyond its family: it migrates, and its winter range is extremely irregular. So the lead is its coming and going: many in one year, hardly any in another, probably with the food. The 1903 book’s engraving stands beside it.",
+  "Numbers are drawn where the sources give them: the length against the spread wings on one ruler, the seeds it can carry into the night, the birds at one feeder. What the article tells of the cold is kept for the first fun fact and for the nest. The map joins the 1903 book’s winter lands to two breeding lands that a sentence of the article names."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf448",
+  "alt": "An old black-and-white engraving of a small bird with dark streaks on its head, back and underside, perched with its head bent low and its short, pointed bill beside a round ball covered in small knobs. The ball sits among thin twigs, and a leaf with a jagged edge shows at the right.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap256"
+  },
+  "credit": "From Coues, 1903, vol. 1, p. 392, in the upper part of the page. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Some years many may go south, some years hardly any",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The pine siskin is a North American finch. It migrates, and where it winters is extremely irregular.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In some years a great many may go south, in others hardly any.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its migration varies greatly, probably with the supply of food.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is counted among a few “irruptive winter finches”, so called because their movements vary greatly with the success of each year’s crops.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11–14",
+        "unit": "cm",
+        "as": "11–14 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "18–22",
+        "unit": "cm",
+        "as": "18–22 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "12–18",
+        "unit": "g",
+        "as": "12–18 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is brown above and pale below, with heavy streaks all over.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book: birds vary greatly in yellowness, but the yellow of wings and tail marks this bird out.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A beginner may take it for another finch, or even an American sparrow. Its marks: heavy streaks, a rather slender bill, a notched tail, a smallish size, and yellow or whitish wing patches.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds mostly in open conifer forests, as its name suggests. Most of the breeding birds live in northern pine forests.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "To feed it favours open forest treetops rich in cone seeds, but it also searches weedy fields, meadows, roadsides, thickets, gardens and lawns, among other places.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is small seeds, above all those of thistle, birch, spruce and red alder.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It will also eat young buds of maples, elms and willows, and soft leaves and stems: those of weeds, even those of young vegetables in a garden.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In summer it also eats insects, aphids above all, and a few grubs and spiders, and feeds them to its young: protein-rich food that helps them grow.",
+      "on": [
+       "wp:Feeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Seeds stored overnight, as a share of body weight",
+       "stat": {
+        "id": "crop",
+        "fig": "10",
+        "unit": "%",
+        "as": "up to 10%",
+        "on": [
+         "wp:Feeding/p1/s5"
+        ],
+        "q": "up to"
+       },
+       "whose": "Stored in the crop, a part of its gullet, as extra food for cold days."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "3–4",
+        "to": "3–4"
+       },
+       "whose": "A 1903 book’s words."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The tree it nests in is often a conifer. The nest lies well hidden there, on a branch that grows level.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book describes it as flattish and tightly built, of small twigs, rootlets, plant fibres and hair.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, says a 1903 book, are pale greenish with reddish-brown speckles, and blackish mostly round the larger end.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It can shield its young from cold too. Thick plant material often insulates the nest heavily, and the mother may never stop sitting on her eggs and hatchlings while her mate feeds her.",
+      "on": [
+       "wp:Feeding/p2/s5",
+       "wp:Feeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It comes in flocks to garden feeders that offer small seeds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "There it may eat pieces of seeds with heavy shells, black oil sunflowers for one, that birds with heavier bills left behind.",
+      "on": [
+       "wp:Feeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "In a large flock, at one feeder",
+       "stat": {
+        "id": "flock",
+        "fig": "20–30",
+        "unit": "birds",
+        "as": "20-30 birds",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "American goldfinches and redpolls are among the birds it often joins in mixed flocks to feed in winter.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A 1903 book puts it in four words: “Flight undulatory; voice querulous.” That is: it flies in waves, and its voice sounds complaining.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "N. Am. at large",
+       "to": "N. Am. at large"
+      }
+     },
+     {
+      "area": "su-USB",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "in winter through most of U. S.",
+       "to": "in winter through most of U. S."
+      }
+     },
+     {
+      "area": [
+       "MX-BCN",
+       "MX-BCS",
+       "MEX"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "into Lower California and Mexico",
+       "to": "into Lower California and Mexico"
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "nest1",
+       "from": "in winter",
+       "to": "in winter"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "breeding northerly",
+       "to": "Sierra Nevadas of California)"
+      },
+      "why": "directions (“northerly”, “southerly”), a kind of country, a limit (“to”) and ranges of mountains: the book says how far south it breeds in the high mountains, not that it fills those three states"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "N. New England, etc.",
+       "to": "N. New England, etc."
+      },
+      "why": "no area of the map’s set has that name: New England is a group of states, and the book names its northern part without saying which of them"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole for “N. Am. at large”, the main part of the United States for “most of U. S.”, and the two states of Baja California for “Lower California”. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Alaska"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are a 1903 book’s, but for Canada and Alaska, which a sentence of Wikipedia’s gives as breeding lands. The rest of the United States is drawn as a winter land only, though the first line below has the bird breeding in its western mountains and its north too.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds over nearly all of Canada and in Alaska; in the United States, more variably, in the western mountains and the north.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1903 book has it breeding in the north and, farther south, in high mountains: to the Rockies of New Mexico and Arizona and the Sierra Nevada of California.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers have fallen markedly, year by year, since 1966.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "But counts swing widely from one year to the next, since the bird is irruptive, so trends are hard to read.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Brown-headed cowbirds are parasites of the pine siskin, which can weigh heavily on how well it breeds. Broken-up forests have brought the two birds into more contact.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Keeping large stretches of conifer forest will help it stay common.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "A 1903 book called it abundant.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It can live through great cold. Its metabolic rate (how fast its body uses energy) is typically 40% above that of a “normal” songbird its size. When it gets as cold as −70 °C, it can speed that rate up for several hours, to as much as five times the normal.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2",
+       "wp:Feeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It also puts on half as much winter fat again as its relatives, the American goldfinch and the common redpoll.",
+      "on": [
+       "wp:Feeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Deposits of minerals can draw it to places it would otherwise not find inviting, such as winter roads salted to melt the ice and snow.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Only 1% of pine siskins are a green form (“green morph”) that looks more like the Eurasian siskin.",
+      "on": [
+       "wp:Separation_from_the_Eurasian_siskin/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Alexander Wilson, an American ornithologist, formally described it in 1810. He named it Fringilla pinus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Pinus means “pine tree” in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book gives it four English names: Pine Linnet, Pine Finch, Pine Siskin and American Siskin.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The same book says it closely resembles no other bird of the book’s own country, and is America’s exact counterpart of the European Siskin.",
+      "on": [
+       "kin"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "it calls the bird one of low concern, which is Wikidata’s status in looser words, and names no other category; 1966 is the year its numbers began to fall from, not a year of listing"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is about as big as the American goldfinch, a widespread bird.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the three figures and the ruler say its size; a reader who does not know the goldfinch gains nothing"
+  },
+  {
+   "say": "How much yellow shows on wings and tail differs from bird to bird, and the patches may be white streaks on the wing.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the sentence is hard to read exactly; the 1903 book’s plainer words on the yellow stand under the line on its look"
+  },
+  {
+   "say": "Its bill is cone-shaped like most finches’, but longer and more slender than the bills of other finches living alongside it; its tail is short and forked.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s2"
+   ],
+   "why": "left out for length; the line on what marks it out already has the slender bill and the notch in the tail"
+  },
+  {
+   "say": "Groups of ornamental conifers, or of trees that shed their leaves, may also hold nesting birds: in partly built-up parks, in cemeteries and in suburban woods.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "left out for length; Habitat keeps where most of the birds breed and where they feed"
+  },
+  {
+   "say": "It also gleans seeds from ragweed, sunflowers, chickweed, dandelions and grass.",
+   "on": [
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "a second list of plants; Food has its four tiles"
+  },
+  {
+   "say": "When winter comes, seeds are the main food even of birds in their first year.",
+   "on": [
+    "wp:Feeding/p1/s10"
+   ],
+   "why": "left out for length; the line before it says that seeds are most of the food"
+  },
+  {
+   "say": "It looks for food in trees, in shrubs and among weeds.",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "left out for length; Habitat already tells where it feeds"
+  },
+  {
+   "say": "The pine siskin may also catch Salmonella more easily than any other finch.",
+   "on": [
+    "wp:Conservation_status/p1/s5"
+   ],
+   "why": "left out for length; the article gives it with a “may” and says nothing more of it"
+  },
+  {
+   "say": "The Eurasian siskin does not naturally share any land with this bird, and is much the brighter of the two in many of its plumages.",
+   "on": [
+    "wp:Separation_from_the_Eurasian_siskin/p1/s1"
+   ],
+   "why": "left out for length; the 1903 book’s line on the European Siskin stands under Its names"
+  },
+  {
+   "say": "Its genus today is Spinus, which Carl Ludwig Koch, a naturalist from Germany, set up in 1816.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a child gains little from the history of the genus; Its names keeps the first description and the English names"
+  },
+  {
+   "say": "The bird Wilson described came from Philadelphia, in Pennsylvania.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the sentence speaks of a “type locality”, which would need explaining"
+  },
+  {
+   "say": "Science counts three subspecies of it.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the three are listed outside the article’s sentences, and a bare count says little"
+  },
+  {
+   "say": "Most pine siskins are streaked over the whole underside, while female and young Eurasian siskins are often plain on the belly.",
+   "on": [
+    "wp:Separation_from_the_Eurasian_siskin/p1/s6"
+   ],
+   "why": "a birdwatcher’s detail for telling it from a bird that does not live beside it"
+  },
+  {
+   "say": "A young bird can show a yellowish-buff wash below and buff wing bars for a short while before it migrates in autumn.",
+   "on": [
+    "wp:Separation_from_the_Eurasian_siskin/p1/s4"
+   ],
+   "why": "a detail of plumage; Size and look has its four tiles"
+  },
+  {
+   "say": "A 1903 book: streaked all over, the whole body usually washed with yellowish, plainest on the rump.",
+   "on": [
+    "look"
+   ],
+   "why": "the article’s line on the look stands on the face; the book’s words on the yellow of wings and tail stand under it"
+  },
+  {
+   "say": "A 1903 book gives the egg as about 0.70 by 0.50.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the passage names no unit (inches, by the book’s habit); the page does not say more than the words carry"
+  },
+  {
+   "say": "Of the siskins as a group a 1903 book says: sexes alike, habit gregarious, nest in trees, eggs speckled.",
+   "on": [
+    "g_habit"
+   ],
+   "why": "said of the genus, not of this bird alone; the article’s flocks and the book’s own words on this bird’s nest stand on the page"
+  },
+  {
+   "say": "In winter, a 1903 book says, it spreads through most of the United States and into Lower California and Mexico.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the map’s legend shows these very words of the book, and the line under it tells how they are drawn"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the article’s opening says of this bird that it migrates and that its winter range is extremely irregular, so its coming and going is taken as what it is known for. Its hardiness in the cold, which is the more striking to a child, stands as the first fun fact.",
+  "The length: Wikipedia gives 11–14 cm; the 1903 book’s “about 4.75” inches is 12.1 cm and lies inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia gives 18–22 cm; the 1903 book’s “extent 8.75” inches is 22.2 cm, just above the span; the game card prints 23 cm. Wikipedia’s stands on the face (the newer source wins a figure of the living bird), the book’s behind the “i”; the card’s is not shown.",
+  "The clutch: the article gives no number of eggs. The 1903 book’s “3–4” stands as the figure, as the book’s words. Wikidata’s “litter size” of 3.5 (from a paper on clutch sizes) is a number with a fraction, by its look a mean, and is not shown.",
+  "The eggs: the book’s words can be read two ways, speckled with reddish-brown and with blackish, or blackish about the larger end; the line keeps the book’s order of words and does not settle it.",
+  "The nest: the article has it on a horizontal branch, often of a conifer, and well hidden; the book has it in trees, preferably conifers, well concealed and flattish. They agree; both are shown.",
+  "The picture: the cut shows the bird at a round ball covered with knobs. Neither the cut nor its caption says what plant it is, so the description names none. The cut is also signed NICHOLS underneath and E S. at its lower right; the credit keeps to the caption’s names.",
+  "The map, North America: the book’s “N. Am. at large” fills the continent of the map’s set whole, which runs to Panama and holds the islands of the Caribbean and Greenland. The book is a key to the birds north of Mexico, and the article gives no place south of the United States; the rule of names fills the continent all the same, and the line under the legend says it is filled whole for those words.",
+  "The map, winter: “in winter through most of U. S.” fills the main part of the United States as “Winters”, whole. “into Lower California and Mexico” is read as lands the bird is in during winter, not as a limit, and fills Mexico and the two states of Baja California (the peninsula the book calls Lower California); a second reader holds each.",
+  "The map, breeding: the book’s “breeding northerly” is a direction, its mountains of New Mexico, Arizona and California stand after “to” and are ranges, and “N. New England” names a part of a group of states: none is drawn. Canada and Alaska are filled as “Breeds” for the article’s sentence on the breeding range (Canada by the clause “part”, since the sentence says almost all of it; Alaska by “named”). The western mountains and the north of the United States, which the same sentence gives with a hedge and without a state’s name, are not drawn; the line under the map says so.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s opening says the same and names no year. Its part on conservation calls the bird one of low concern and tells of a decline since 1966: that year is the start of the decline, not a year of listing. The generator does not count that sentence among those that speak of a status; it is named in status_read all the same, so that a second reader holds it.",
+  "The 1903 book calls the bird abundant; the article says its numbers have fallen since 1966 and that keeping forests will help it stay common. Both stand under Conservation, each as its source’s.",
+  "Cowbirds: the article speaks of parasitism and of the siskin’s “productivity” without saying how the cowbird does it; the line says no more than that the siskin breeds less well.",
+  "The metabolic rate: the words in brackets that explain it on the page are this site’s own; the article does not explain the term.",
+  "The small line under the figure of the stored seeds says where they are stored and what for; it rests on the figure’s own sentence.",
+  "The heading of the genus in the 1903 book explains the word Spinus with a word in Greek letters; it is not cited, so that the page shows no other script.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Food pictures: “seeds” under the grain and “insects” under the beetle (a stand-in, named under the pictures) are pairs a reader has held before. The build has no picture for thistle, buds or aphids; they are said in lines.",
+  "Length: a first form had 64 statements and 1315 words on the face; it was cut to 57 statements and 1078 words, still above the guide’s 900 to 1000 for a page with a map (the legend, the line under it and the line under the map take about 200). The lines taken out stand among the candidates; a reader may rule that more should go.",
+  "The lead’s title: a first title (“Some years many, some years hardly any”) was doubted by a second reader, since it dropped the “may” and the going south; the title now carries both, and so says nearly what the second line of the lead says."
+ ]
+}

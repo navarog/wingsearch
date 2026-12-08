@@ -1,0 +1,1161 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Fulica americana",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The American coot is often taken for a duck. Ducks are only its distant relatives: the coot belongs to another order of birds, and its family is the Rallidae.",
+   "key_sha256": "fcae241a578ab7619c2e709354961ff3b58e7a3b90f2f9caec96de0bd6a133c0",
+   "note": "'commonly mistaken for ducks', 'only distantly related', 'belonging to a […]' and 'family Rallidae' carry every part of the line; 'often' rightly stands for 'commonly'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A duck’s feet are webbed. A coot’s are not: its toes and lower legs carry broad, lobed scales, which fold back at every step and make walking on dry land easier.",
+   "key_sha256": "670d0cf1a22239128b5b8aa5752943f2acd6098d710a9f35e5c7d5ab1756be2e",
+   "note": "'Unlike the webbed […]' carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white frontal shield is how you know an American coot. Usually a reddish-brown spot sits on it, between the eyes. A grown bird’s bill is white too, short and thick.",
+   "key_sha256": "b712ecbb84c753fffdeb6cbbb946a5f4fdb5865d1f5377d04042a4232b7e3905",
+   "note": "'recognized by its […]' and 'short, thick, white […]… between the eyes' carry it, and 'usually' is kept. Leaving the red spot out of the recognition sentence is an omission, not a fault.",
+   "rests_on": [
+    "wp:Frontal_shield_and_callus/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the bill is white or flesh-coloured, with reddish-black marks near its end and at the base of the frontal plate; the iris of the eye is carmine.",
+   "key_sha256": "a913b887a038341e9b37a2cb8ffd14292f392c3af402b8b6be2b6ffa594e1b56",
+   "note": "Coues 1903 says 'Bill white or flesh-color, marked with reddish-black near end and at base of frontal plate… iris carmine'. The kind of source and the year match.",
+   "rests_on": [
+    "bill"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shield’s size depends on the season and on whether a bird is mated. In winter it is smaller, shrunken; swollen shields are recorded in the breeding season.",
+   "key_sha256": "c5317a9421f803b6c7200ca33605188b1ae2f3a8abaf296e5995db7ad888be36",
+   "note": "'depends on season […]' and 'recorded to have […]' during the breeding season match the line.",
+   "rests_on": [
+    "wp:Frontal_shield_and_callus/p1/s2",
+    "wp:Frontal_shield_and_callus/p1/s3",
+    "wp:Frontal_shield_and_callus/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book had it as hearsay: the frontal plate “is said to swell in the breeding season after a shrunken winter state”.",
+   "key_sha256": "96fe25f1d9fa694d1b7c1d15844c0acaf1bc326a601a9f5bd0a76b628b83132e",
+   "note": "The quote 'it is said to swell in the breeding season after a shrunken winter state' is exact. 'Said to' carries the framing as hearsay, and the 1903 book is named rightly.",
+   "rests_on": [
+    "plate"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 34–43 cm",
+   "key_sha256": "b28876ee6ca55536182f5e80a40370a7785719d280fbda88c61823dbe0dbfbc1",
+   "note": "'measures 34–43 cm… in length' gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 58–71 cm",
+   "key_sha256": "4cb1fecc6ac5814a2d62ae06221876874bd68b221e92c2b4ae3425a7059162cf",
+   "note": "'a wingspan of […]' is the wingspan, as named.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female weighs: 427–628 g",
+   "key_sha256": "4bce4e3f272bb37d5fb7e72034f22633f120ddc43c6ca852ae4eab777a0544a8",
+   "note": "'Body mass in […]' matches the figure.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male weighs: 576–848 g",
+   "key_sha256": "bd66863fa59c953feddd7f5305610c9cc5f7b08e76f6405b312944da2cc6484d",
+   "note": "'in males from […]' matches the figure.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the grown bird, male and female alike: dark slate colour, paler or greyish below, blackening on head and neck, with an olive tinge on the back.",
+   "key_sha256": "3db0a1c8282bf54a13496f4d76789b88bcdacc9c3b0761a88bd6f79a60d362bc",
+   "note": "Coues 1903 gives 'Adult ♂ ♀: Dark slate-color, paler or grayish below, blackening on head and neck, tinged with olive on the back'. The line matches it, and the source kind and year are right.",
+   "rests_on": [
+    "look"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females look the same, but the female is smaller. A young bird has a grey body and an olive-brown crown; at around 4 months old it takes the grown birds’ colours.",
+   "key_sha256": "e76efc930cff63cfda187e32241ff47612179d40f58280b60b33a33daeeada8b",
+   "note": "The grounds give 'look alike, but […]' and 'adult-colored around […]'. The line keeps the 'around' hedge.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives near water: on slow rivers, in open marshes, and on ponds and lakes with a ring of reeds.",
+   "key_sha256": "144810235685a69e20f91fef865dee677fad81bd9a87e4a625b27b7bca6b6917",
+   "note": "The grounds give 'found near water […]'. The line restates this in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it in reedy sloughs, pools and sluggish streams, in the breeding season and mostly at other times too.",
+   "key_sha256": "fb421cb2e02c46a7a09dc84b573656a626bf875f8f5a2eb86a98f9065f9ef9b6",
+   "note": "Coues 1903 gives 'during the breeding season, and mostly at other times, reedy sloughs, pools, and sluggish streams'. The line keeps the hedge 'mostly'.",
+   "rests_on": [
+    "habitat"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes fresh water best. In the winter months it may live on salt water for a time.",
+   "key_sha256": "02a78a02801c92fbe0a14441cf982ff0c415b170640c6888a11ff8d813841eea",
+   "note": "The grounds give 'prefer freshwater environments […]'. The line keeps both 'may' and the temporary sense ('for a time').",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Water plants are its main food, algae above all.",
+   "key_sha256": "cedce1e779071e12ccd15cdb24bb14787b51d77a8ff044dd32fc3d1269920853",
+   "note": "The grounds give 'principal source of […]'. The line says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an omnivore, though: when it can get them it also eats animals, such as arthropods and fish.",
+   "key_sha256": "de337bae1b4f66dc4f4776e92d8a1a9d543b906d3421dffbe76b83f9a98b78aa",
+   "note": "The grounds give 'omnivorous, also eating […]' and 'also animals ... when available'. The line's 'when it can get them' matches 'when available'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The coot is able to dive for its food; on land it can forage and scavenge too.",
+   "key_sha256": "c5dd773af4a26e1f0424265d63f4532f57cb6bda198acd9159d4f11eb0d1693c",
+   "note": "The grounds give 'can dive for […]'. The line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Water insects and molluscs are likelier food in the breeding season. They make up most of what a chick eats.",
+   "key_sha256": "6935128e019671553209907bfb18ec15a1874dfc9c2eb5117816f42ada62f002",
+   "note": "The grounds give 'During breeding season […]'. The line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, generally: 8–12 eggs",
+   "key_sha256": "ef57cca1ae4725f29530807330ff1a0dbb74bc7929168824bc0994f62e4d8604",
+   "note": "The grounds give 'generally ... lay 8–12 […]'. The number, span and the hedge 'generally' all match.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 21 days",
+   "key_sha256": "be1583d6cd5324963f9c086dc1ef5e399cce5cb110fc1108a8ba707dfe35171e",
+   "note": "The ground says \"the 21-day […]\", so 21 days on the eggs is carried exactly.",
+   "rests_on": [
+    "wp:Incubation_and_hatching/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest generally floats, and is well hidden among tall reeds.",
+   "key_sha256": "d24c0afc446754338f46f281d182984ee03559a568b59b966459d51e4873d876",
+   "note": "\"Coots generally build […]\" carries \"generally floats\", and \"well-concealed locations […]\" carries \"well hidden among tall reeds\"; the hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Nests/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: a hollowed heap of bits of dead reeds, just out of the water. Sometimes the broken-down reeds under it lie on the water, so that it is “floating”; sometimes it stands on dry ground a little away from water.",
+   "key_sha256": "444b79628542017c982a8355fb3d75f641bf56142720e9e7471bf914f3b4e59a",
+   "note": "The line follows Coues 1903, p. 862: \"a hollowed heap of bits of dead reeds, just out of the water, sometimes 'floating' … lies on the water, but sometimes on dry ground a little away from water\". The book and year match the ground.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays one egg each day until her clutch is complete, usually between sunset and midnight.",
+   "key_sha256": "0a975178b462e37455657a83af677ea788bdb5e05f808d310d796148fc0772e7",
+   "note": "\"Females deposit one […]\" and \"Eggs are usually […]\" carry the line, and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Egg-laying_and_clutch_size/p1/s1",
+    "wp:Egg-laying_and_clutch_size/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the eggs are shaped like an average hen’s egg and are clear clay-colour, dotted evenly and minutely with dark brown and neutral tint; the dots are usually like pin-heads, sometimes larger blotches.",
+   "key_sha256": "4bfeb7a71abc0f5722105bd82917bdca05d27228cc030392af3e7a176129a7ee",
+   "note": "The line follows Coues 1903, p. 863: \"shaped like an average hen's egg, clear clay-color, uniformly and minutely dotted with dark brown and neutral tint, usually like pin-heads, sometimes in larger blotches\". \"Evenly\" for \"uniformly\" is only a plainer word.",
+   "rests_on": [
+    "eggs",
+    "eggslook"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female share the sitting on the eggs; the male does most of it.",
+   "key_sha256": "b20dd1c13c509ac559859e4f0e9a8ce6213d6cd75481b116c77ce238fae9c969",
+   "note": "\"Male and female […]\" says the same as the line.",
+   "rests_on": [
+    "wp:Incubation_and_hatching/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a highly sociable bird, in winter above all, when a flock can number thousands. A group of coots is called a cover or a raft.",
+   "key_sha256": "cd7cb4b4b135d2016f604559cdb5ed3b70eea066a39860488ce770e2e3043423",
+   "note": "\"Highly gregarious species […]\" and \"Groups of coots […]\" carry the line, and \"can\" is kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female give different calls in like situations. A male’s alarm call is written puhlk, a female’s poonk.",
+   "key_sha256": "71e84f0ac6229ba4144d972c7460e0b0b7bfb34d82d6b1b6fcdef4b4f3a48e88",
+   "note": "\"Make different types […]\" and \"Male alarm calls […]\" carry the line.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "par-nests",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Nests that were parasitized: 40%",
+   "key_sha256": "a69e65368210901f2dd435616c9a5f42a7748296098eabd531d80e5515e251c1",
+   "note": "The figure comes from \"In one 4 […]\". The page drops \"in one 4 […]\", so the figure reads as a general rate rather than one study's finding.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "par-eggs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs laid in another’s nest: 13%",
+   "key_sha256": "68fc29a572e3375626dc4ff5d671e399309b98ef28c27a347b477aee527fa61a",
+   "note": "The ground says \"In one 4 […]\". The page drops the one-study limit, and its name does not say the figure is a share of all eggs.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it seeks safety by hiding rather than by flying off.",
+   "key_sha256": "144c7be9b79cff44d8cc1f8cf28190dd34d452fb6c1c099940959fc9f0ffd2f2",
+   "note": "The book says \"seeking safety in concealment rather than by flight\", and the 1903 date matches the grounds.",
+   "rests_on": [
+    "habitat"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "North America is filled whole for the book’s “Entire temperate North America”: more land than the book means, for the parts that are not temperate are filled too, and so is Greenland, where the book has the bird only “sometimes”. The West Indies are drawn as the Caribbean; “the South” is taken for the southern states of the United States.",
+   "key_sha256": "3b5783cb0ba3ec1858bd44b2eec6b9551588ed6fa358fa0db6632085cac39b96",
+   "note": "The legend confirms North America, the Caribbean and the southern United States. But it lists \"sometimes Greenland\" under \"Named in the book, not drawn\", so the grounds do not settle whether Greenland is filled, as the line says it is, even though the picture's box (to 2° W, 86° N) would take it in.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of North America is home to this migratory bird. In Mexico and in the Pacific and south-western United States it lives all year; regions farther north-east are occupied in the summer breeding season.",
+   "key_sha256": "dc871998991ce11a1be8c5ec3f49858c3ae67c5dcf37201c7ecf1a6c3347e666",
+   "note": "The grounds say \"migratory bird that […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter its range reaches south to Panama. As a breeding bird it ranges from marshes in the south of Quebec to North America’s Pacific coast, and south as far as the north of South America.",
+   "key_sha256": "abfa6ede1c78bfb03a7b232666371736dc04a73d3102b8b76ec37ac45d7f9c73",
+   "note": "The grounds say \"as far south […]\" in winter, and breeding \"from marshes in […]\".",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its range as the whole of temperate North America, “even to Alaska and sometimes Greenland”, with Mexico, Central America and the West Indies. It calls the bird abundant, breeding throughout its range, migratory in the north and resident in the South.",
+   "key_sha256": "f44aa5f3ad6bb4b3cbf30f79afe3cf0e60724cb555edf8a4d26b5d2dedfe7265",
+   "note": "The line follows the 1903 book's words closely, and \"migratory northerly\" is fairly rendered as \"migratory in the north\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The coot is widespread and common. It is sometimes even counted a pest.",
+   "key_sha256": "d6f10f41494c1afcc7672eb2e59886c673134e29c223f4413a2d728933a248c1",
+   "note": "The grounds say \"common and widespread […]\", and the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunters seldom go after coots: the meat is thought less good than a duck’s. Still, some get shot for sport, especially in the south-eastern United States.",
+   "key_sha256": "670b4b51df040f9cfa698b2386a4f8b5b26cd4ae47126ff704781e3401ddbb25",
+   "note": "The grounds say \"rarely the targets […]\" and \"some are shot […]\".",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A coot chick is black, with orange-tipped plumes on the front half of its body. Mothers prefer to feed the chicks whose plumes are brightest.",
+   "key_sha256": "dcfd9cb6529bd64274f7e6f01049715ed5efc3bd163e545e1677e028c1f2ec1f",
+   "note": "The grounds say \"Black American coot […]\" and \"mothers will preferentially […]\".",
+   "rests_on": [
+    "wp:Chick_ornaments/p1/s2",
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the young hatch in black down, “fantastically striped with bright orange-red”, and the bill is vermilion with a black tip.",
+   "key_sha256": "82e9b448b5ceca79d5fa4d50ca352e16f4469d00ef3d302f9eee431e8585e4ad",
+   "note": "The book says \"covered with black down, fantastically striped with bright orange-red, the bill vermilion tipped with black\", and the 1903 date matches the grounds.",
+   "rests_on": [
+    "chicks"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some females lay eggs in other coots’ nests. But coot parents learn what their own chicks are like from the first one that hatches, and reject a chick that does not fit.",
+   "key_sha256": "bc9455feaac1cb13aa232c799f8f3316f0a923e3713eb55e342edf17785cf5f4",
+   "note": "The grounds say \"13% of all […]\" and \"Chicks that do […] rejected\".",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s1",
+    "wp:Brood_parasitism/p1/s2",
+    "wp:Brood_parasitism/p3/s2",
+    "wp:Brood_parasitism/p3/s4"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Telling their own chicks apart like this has evolved in only three kinds of bird; the coot is one.",
+   "key_sha256": "e39bb7d00046602fdb5749b7057643ddc445fb9e5f838ee5de095ed144a20e06",
+   "note": "The ground says \"coots are one […]\", and the line keeps the \"only three\".",
+   "rests_on": [
+    "wp:Brood_parasitism/p4/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some places, coots may make up more than 80% of what bald eagles eat.",
+   "key_sha256": "b3308078209462da28934962f3605c7aa68d6713aae097a312367ce9b6744f7e",
+   "note": "The ground says \"coots may locally […]\". The line keeps both \"may\" and \"locally\" (\"in some places\").",
+   "rests_on": [
+    "wp:Predation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account with a long row of English names: Water-hen, Mud-hen, Marsh-hen, Moor-hen, Pond-hen, Mud-coot, White-bill, Crow-duck, Blue Peter, Flusterer, Splatterer and Shuffler among them.",
+   "key_sha256": "f0156c508c8567688b9b81be313df08b5c917492da60e6de051dbfce42cbf931",
+   "note": "Every name the line lists stands in Coues's 1903 list at the head of the entry, and \"among them\" covers the names it leaves out. The year 1903 matches the citation.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name mud hen is still in use: a Minor League Baseball team, the Toledo Mud Hens, has the bird as its mascot.",
+   "key_sha256": "e39ca4314175fd349160367f73647b5d897b23d0ffad53ae18aeb7523b66f693",
+   "note": "The ground says the bird is \"also known as […]\" in the present tense, and that \"The bird is […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:In_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pouldeau is the Cajun word for the coot on Louisiana’s coast. It comes from French poule d’eau, which word for word means water hen.",
+   "key_sha256": "172e81433ae147eeda54a7ce1f37334ac5a4348450a9a8d61a944c6194ac5e5f",
+   "note": "The ground reads \"On the Louisiana […]'.\" The line follows it.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The last name in the 1903 book’s row is “Pull-doo (Poule d’eau)”.",
+   "key_sha256": "3452bed620acaad6769cb200870ccf98cccd30c31c0a7cfbc3e7f0e96c5667b3",
+   "note": "The 1903 list ends with \"Pelick. Pull-doo (Poule d’eau).\", so the line's last name is right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, gave the bird its formal description in 1789 and coined the name Fulica americana. In Latin, fulica means coot.",
+   "key_sha256": "874816fd976d1cd8dfe8f47b748a073c8575d505e62ae782e083537b6a201115",
+   "note": "The grounds say \"formally described in […]\" and that he \"coined the binomial […]\". They also say Fulica is \"the Latin word […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Coots of the Caribbean lack the red on the shield, and were once believed to be a species of their own, the Caribbean coot. In 2016 the American Ornithological Society counted them as a regional form of the American coot.",
+   "key_sha256": "3ab37ef2598193128741ecc7126865be0eb9060ab31b15287b821b21e6ac67e6",
+   "note": "The grounds say Caribbean coots \"lack the red […]\". They add that in 2016 the AOS \"lumped the Caribbean […].\"",
+   "rests_on": [
+    "wp:Caribbean_coot/p1/s1",
+    "wp:Caribbean_coot/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two measures of the 1903 book lie inside the spans that Wikipedia gives.",
+   "key_sha256": "017e1aff7887f4e7a4f79e3926884982a125ba7db8deb5439f6277b723a710b0",
+   "note": "The book's length of 35.6–40.6 cm lies within 34–43 cm. Its spread of 58.4–68.6 cm lies within 58–71 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is the lighter of the two, but the two spans overlap.",
+   "key_sha256": "3af4a965ee90734ea104e712033ae02c189d32a25ba122ceffad319b0b7dc883",
+   "note": "Females weigh \"427 to 628 g\" and males \"576 to 848 g\", so the female is lighter and the spans overlap between 576 and 628 g.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both shares are from one study of 4 years. In a parasitized nest, a female has laid eggs though the nest is not hers.",
+   "key_sha256": "c483bd23ce544dbc8c155f082cdb5308cb212e355fe04d28a6db723c01ba7b91",
+   "note": "The grounds say \"In one 4 […]\" both 40% of nests […] 13% of eggs were laid […]\". The note's account of a parasitized nest is a plain reading of that sentence.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2",
+    "wp:Brood_parasitism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “even to Alaska”, and the map does not draw it: a limit (“even to”): the book says how far the range reaches, so these words fill nothing. Alaska lies inside North America, which is filled whole for other words of the book.",
+   "key_sha256": "f2f94680cb94c7464be5420b5404cea9550f109fa12c661014bee06520a849f6",
+   "note": "\"even to Alaska\" says how far the range reaches, so treating it as a limit fits the rule. The map lists it as \"Named in the book, not drawn\", and Alaska is among the areas North America holds.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “sometimes Greenland”, and the map does not draw it: the book has the bird there only sometimes, so these words fill nothing. Greenland lies inside North America, which is filled whole for other words of the book.",
+   "key_sha256": "c0299dde6118965c09690c5a5ba3bcec8f4423bc14d66882280408cd2b722f6e",
+   "note": "\"sometimes Greenland\" is hedged, and the map lists it as named but not drawn. Greenland is among the areas North America holds, and North America is filled for \"Entire temperate North America\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903, but for Mexico and the Caribbean, marked “All year” for two sentences of Wikipedia’s. No state is marked for the Pacific and south-western United States, where the first line below has the bird all year; the north of South America, in the second line, is not drawn.",
+   "key_sha256": "37d0027fa2a8f15a62ec6baa6675bf7522dc4c057043dc74caa22a6f6b6db965",
+   "note": "The map's \"All year\" list has South (US) from the book's \"resident in the South\", while Mexico (\"Mexico year-round\") and Caribbean (\"Coots resident in […]\") come from Wikipedia. The note's remarks on the Pacific/south-western US and on \"northern South America\" match the two sentences quoted.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "wp:lead/p2/s2",
+    "wp:Caribbean_coot/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “Entire temperate North America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7de3d1cafc0298b17beb8e3c1551c69c1f658f15fea2a0a35b6b7b88cd78b9e3",
+   "note": "\"Entire temperate North America\" names the area and says the bird is found there. The book means only the temperate part, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Mexico, Central America, and West Indies”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5198340d04ffe4b0e5da1c026eeff2570d859662583947bd2f371ca76ec50431",
+   "note": "\"Mexico, Central America, and West Indies\" names Mexico as part of the bird's range.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Lives”, for these words of the book: “Mexico, Central America, and West Indies”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d99be91f1d4e9bdc2acf9a8f146ea264a243970efc72d5ca659e4cc51e62186c",
+   "note": "\"Mexico, Central America, and West Indies\" names Central America as part of the bird's range.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “Mexico, Central America, and West Indies”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ff15057e8acbd8b78070a454f5d116783c6c1011e1163d5c97c0974f1e0ec304",
+   "note": "\"West Indies\" is an older name for the Caribbean islands, named here as range. Some listed areas, such as Aruba or Trinidad, may lie at the edge of what the book meant, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “South (United States of America)” (a region of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in the South”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "44916ad7701c457d922b070fc5059117049b4e973abb9bcbf617c0f583031fe5",
+   "note": "\"migratory northerly; resident in the South\" reads as a direction within a range that includes Mexico, Central America and the West Indies. It is unclear that \"the South\" means the region South (United States of America) rather than the southern part of the range.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “All year”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a0713e6410ba62b89ced58bbb8d0ca18dfda26b52b22a0916beb38fbd86c2a2e",
+   "note": "\"It lives in […]\" states that the bird lives in Mexico all year, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “All year”, for these words of Wikipedia’s: “Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "228aafd1dc8fa01bf4bcd4068c37c972364611c11a8f2154db714e94189db5bb",
+   "note": "\"Coots resident in […]\" says the bird lives there the whole year, which carries the 'All year' fill. The sentence names the area plainly and without a hedge.",
+   "rests_on": [
+    "wp:Caribbean_coot/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c863cce47e41efc274ea2f2cad472820bcbe32e64f520e568bd6ba5ace38113c",
+   "note": "The sentence says only \"Least Concern\" under […] ratings. It gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "28bef1365ea822c2906c8c56017a1edc4027d415cf3b84f18d786df2e4581c7f",
+   "note": "The sentence says only \"least concern\" on the IUCN Red List. It gives no other status and no newer year.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not a duck",
+   "key_sha256": "ea0ae18c48a1a523419a05aa710761ebf691c4d35874c48b4943ad7d4d6cf991",
+   "note": "\"Though commonly mistaken […]\" carries \"Not a duck\". The title claims nothing more of the shield and feet lines beneath it.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Frontal_shield_and_callus/p1/s1",
+    "wp:Description/p1/s2",
+    "bill",
+    "wp:Frontal_shield_and_callus/p1/s2",
+    "wp:Frontal_shield_and_callus/p1/s3",
+    "wp:Frontal_shield_and_callus/p1/s4",
+    "plate"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "c23b0c31e2c26dd9d090c9c519fb63531b1766109e23c221f0784c31dad2ae0e",
+   "note": "\"measures 34–43 cm ... in length\" carries the row name \"Its length\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in a 1903 book",
+   "key_sha256": "b50600940958f32feacad91883a8b9748164c6f19e2f5b2b45ea542c76e89863",
+   "note": "\"Length 14.00–16.00\" is from Coues's Key, a book of 1903, so the row name is right. The grounds do not print the unit, but 35.6–40.6 cm matches 14–16 inches.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "4003b6c680068fc4b59f38557ee53066c22fd90bc5b9635417b6c38c0eb36313",
+   "note": "\"with a wingspan […]\" carries \"Its wings, spread\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, in the 1903 book",
+   "key_sha256": "03ae76b134e1dffad37d72ca9a2af79e7d6ecdfacc774f51501db3ca9eff5c01",
+   "note": "\"extent 23.00–27.00\" in Coues's 1903 book is the spread of the wings. 58.4–68.6 cm matches 23–27 inches.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "04e3092624bccb3c11420fc9283fa1cea7e7f782046bb60dbe465a469807cacb",
+   "note": "Under the title stand measures of length, wingspan and mass, and descriptions of plumage and of male, female and young birds. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "ext",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "look",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "477a20821026ad086739e6c7bca65a8ec590441dc956a9e26b06ed1fd58942eb",
+   "note": "\"Eggs about a dozen\" comes from Coues, Key to North American Birds, 1903, which is a book of that year.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the page shows \"platform\" under this lead-in.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d4516031c4b2bd51c1581fe192cbec291f3fa911aa18c3b370bfcba8cb649ab8",
+   "note": "Under the title stand flocking (\"highly gregarious\"), the male and female calls (\"puhlk\", \"poonk\"), nest parasitism (40%, 13%) and Coues's 1903 words on \"seeking safety in concealment rather than by flight\". All are behaviour or voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3",
+    "wp:Brood_parasitism/p1/s2",
+    "wp:Brood_parasitism/p1/s2",
+    "habitat"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "par-nests",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Nests parasitized, in a study of 4 years: 40%",
+   "key_sha256": "dd2cc12f107cb731571925202ca66e3f09cf51746892f030e9b56a793de54376",
+   "note": "The ground says \"In one 4 […]\". The number, the unit and the 4-year study all match.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "par-eggs",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Of all eggs: laid in another’s nest, same study: 13%",
+   "key_sha256": "91b3f8bab0c21a54dcab22b5a60ba103ac81a14bf015b7c104faea8801991320",
+   "note": "The ground says \"13% of all […]\" in the same study. \"Laid in another's nest\" is a plain rewording of that.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "North America is filled whole for the book’s “Entire temperate North America”. That is more land than the book means: the continent is coloured also where it is not temperate, and the book’s “sometimes Greenland” gets no fill of its own. The West Indies are drawn as the Caribbean. The book’s “resident in the South” is not drawn: it does not say which lands are meant.",
+   "key_sha256": "7ac00a09b238d9f1795fd61ab2091d938a1c3f90daf83b81686d92bf29e0d6c6",
+   "note": "The legend fills North America for \"Entire temperate North America\" and the Caribbean for \"West Indies\". \"Sometimes Greenland\" and \"resident in the South\" are listed as \"Named in the book, not drawn\". The line describes this accurately and admits the fill covers more land than the book means.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Both shares are from that one study. In a parasitized nest, a female has laid eggs though the nest is not hers.",
+   "key_sha256": "6278cd416893473f6b25f1fdc89016adbadf4089008fd0c31c4b71de32d1f0c9",
+   "note": "\"Both shares are from that one study\" is carried by \"In one 4 […]\". The grounds never define \"parasitized\", so the gloss \"a female has laid eggs though the nest is not hers\" is only inferred from the sentence's second half.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2",
+    "wp:Brood_parasitism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “resident in the South”, and the map does not draw it: the book does not say which lands it means by the South: the southern states of the United States, or the south of the whole range. No area is filled for it.",
+   "key_sha256": "717c64bd962a0ab729d1fc92d8f16c6fa844173f5626ba9b5bfbe734432c991a",
+   "note": "The book says only \"resident in the South\" and names no lands for it. The map lists it under \"Named in the book, not drawn\". The note offers the two readings only to show the words are unclear, and claims no fill.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903, but for Mexico and the Caribbean, marked “All year” for two sentences of Wikipedia’s. No state is marked for the Pacific and south-western United States, where the first line below has the bird all year; the north of South America, in the second line, is not drawn.",
+   "key_sha256": "93657583bbedb41f8540be43147d2befbbf34573affedaab5c6447cbe2efc2c2",
+   "note": "The book is dated 1903. The map fills \"All year: Mexico, Caribbean\" from the two Wikipedia sentences (\"Mexico year-round\"; \"Coots resident in […]\"). No US area is filled for \"Pacific and southwestern […] the Lives fills do not include \"northern South America\".",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:lead/p2/s2",
+    "wp:Caribbean_coot/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Both shares are from that one study.",
+   "key_sha256": "2045e5e6509ba16a5819f23eda8eb506b54b995f36cb52f987089189f8218669",
+   "note": "Both figures come from the same sentence: \"In one 4 […].\" So both shares are from that one study.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2",
+    "wp:Brood_parasitism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ff61b1112354c6f537a36c9e7147e499e01107cfdd620c7c0fcc64f47eb67618",
+   "note": "Everything under the title is either behaviour or voice. Flocking (\"highly gregarious\"), nest parasitism and \"seeking safety in concealment rather than by flight\" are behaviour; \"puhlk\" and \"poonk\" are calls. The title claims nothing more.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3",
+    "wp:Brood_parasitism/p1/s2",
+    "wp:Brood_parasitism/p1/s2",
+    "habitat"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "par-eggs",
+   "kind": "fig",
+   "round": "604",
+   "verdict": "true",
+   "line": "Of all eggs: laid in another’s nest, in a study of 4 years: 13%",
+   "key_sha256": "94573b398e15abc443cba9b7b54e5e99749820db0a72dcca860b54b7cce9eff3",
+   "note": "The grounds say \"In one 4 […]\", which matches the figure, the share and the study length.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "par-nests",
+   "kind": "fig",
+   "round": "604",
+   "verdict": "true",
+   "line": "Nests parasitized, same study: 40%",
+   "key_sha256": "5fabb5cb136700d3db86ee0302714ca15fb2cd66ad27a63640c2b2f5b6aaa47b",
+   "note": "The same sentence says \"40% of nests […]\" in that one 4-year study, so \"same study\" is right.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Both shares are from that one study.",
+   "key_sha256": "79a81eb68ad63b243798491ae91dc0b153535e326ddf23c50eb523f2a74b85a1",
+   "note": "Both figures come from the one sentence: \"In one 4 […]% ... and that 13% ...\", so both shares are from a single study.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2",
+    "wp:Brood_parasitism/p1/s2"
+   ]
+  }
+ ]
+}

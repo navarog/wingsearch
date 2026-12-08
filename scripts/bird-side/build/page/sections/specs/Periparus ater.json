@@ -1,0 +1,846 @@
+{
+ "bird": "Periparus ater",
+ "slug": "coal-tit",
+ "name": "Coal Tit",
+ "sources": {
+  "wikipedia": "Coal_tit",
+  "wikidata": "Q191096"
+ },
+ "why": [
+  "The lead is the white spot on the nape: Wikipedia calls it distinctive, the 1899 book tells the Coal-Tit from the Marsh-Tit by it, and the book’s picture shows it. A child can look for it on any coal tit.",
+  "Where the sources give numbers they are shown: the length beside the book’s wing on one ruler, how high the bird lives in Bhutan, the clutch. The song stands in Wikipedia’s own words, because the article writes it out. The map is the 1899 book’s, with Northern Africa added for a sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf245",
+  "alt": "An old black-and-white engraving of a small bird, seen from the side, perched on top of a wooden fence. Its cap and throat are black, its cheek and a patch on the back of its neck are white, and leafy stems climb the fence.",
+  "credit": "From Saunders, 1899, p. 105, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white spot on its nape",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The coal tit’s head is black, with a large white spot on the nape. That spot marks it out.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book says the white patch on the nape readily tells the Coal-Tit from the Marsh-Tit.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The bright white nape is one striking feature. Another is the white tips on feathers of the wing, which show as two bars.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10–11.5",
+        "unit": "cm",
+        "as": "10–11.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure; that is 18 cm."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its wing, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An adult is glossy blue-black on the throat, neck and head. Its face is off-white at the sides, tinged yellow or grey depending on the subspecies.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The belly side is whitish, and the flanks range from buff to rufous.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Typically it lives in temperate, humid conifer forest. Apart from that, it is not fussy about the kind of place.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it lives in Bhutan",
+       "stat": {
+        "id": "alt",
+        "fig": "3,000–3,800",
+        "unit": "m",
+        "as": "around 3,000–3,800 m",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Bhutan it is a fairly common resident above the subtropical zone, in forests that are mainly of Bhutan fir and in forests marked by Himalayan hemlock and rhododendrons.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book says the young are fed largely on green caterpillars; insects, nuts and seeds are eaten as well.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its food is much like that of other tits. Beechmast is something it particularly likes, and it picks the seeds out of larch and fir cones.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It will also come into gardens for many kinds of food, sunflower seeds in particular.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "7–11 eggs",
+        "to": "7–11 eggs"
+       },
+       "whose": "An 1899 book’s words."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A hole in a rotting tree stump is a favourite place for the nest, usually at ground level. The nest lies deep inside the hole.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Other places: burrows of rabbits or mice, holes in the ground, cracks in walls, squirrel dreys, and old nests of magpies or other big birds.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "For the nest it packs moss, grass and hair tightly together, and lines it with feathers or rabbit fur.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Usually it lays seven to eleven eggs in May; they are white with red spots. Typically it breeds once in the year.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book has the nest begun in March or April.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When winter comes, coal tits gather in small flocks together with other kinds of tit.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A flock looking for food keeps in touch with short calls that never stop: “dee” or “see-see”.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Like other tits it is acrobatic and restless. But it perches on a tree trunk more often, and its little hops then make it look like a treecreeper.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s2",
+       "wp:Behaviour_and_ecology/p3/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Description/p3/s2",
+      "from": "a strident if-he, if-he, if-he",
+      "to": "a strident if-he, if-he, if-he"
+     },
+     "lead_in": "Its song, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The song is heard most often from January to June, and in autumn too. It is like the great tit’s song, but much faster and higher.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book finds its note decidedly more shrill than those of its close relatives.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "in the central and southern portions of Europe",
+       "to": "generally distributed"
+      }
+     },
+     {
+      "area": "con-asia",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range5",
+       "from": "found across Asia",
+       "to": "found across Asia"
+      }
+     },
+     {
+      "area": [
+       "su-ENG",
+       "su-WLS",
+       "IRL",
+       "su-NIR"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "a resident species in England, Wales and Ireland",
+       "to": "a resident species in England, Wales and Ireland"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "In Scotland",
+       "to": "Orkneys and Shetlands"
+      },
+      "why": "the book excepts three groups of islands, and the area Scotland, filled whole, would hold them"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "as far north as lat. 65°",
+       "to": "as far north as lat. 65°"
+      },
+      "why": "a limit (“as far north as”), and a line of latitude; the map draws whole areas and no such line"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range5",
+       "from": "In the Caucasus",
+       "to": "In the Caucasus"
+      },
+      "why": "a range of mountains; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range5",
+       "from": "to Kamchatka, China and Japan",
+       "to": "to Kamchatka, China and Japan"
+      },
+      "why": "ends of the range (“across Asia to …”), not places of their own; Asia is filled for the words that stand before them"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe and Asia are each filled whole. The book says less: on the Continent it has the bird in summer as far north as latitude 65°, and across Asia as far as Kamchatka, China and Japan. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range2",
+     "range3",
+     "range4",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-northern-africa",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "North Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for Northern Africa, which a sentence of Wikipedia’s adds. Europe and Asia are each filled whole; the book’s line below names where the range ends in Asia: Kamchatka, China and Japan.",
+    "of": [
+     "map1",
+     "map2",
+     "map4",
+     "mapw1",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Across the Palearctic, from its temperate to its subtropical lands, this forest bird is common and widespread; it breeds there and stays all year. North Africa is part of that range.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1899 book finds it across Asia, as far as Kamchatka, China and Japan.",
+      "on": [
+       "range5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Over most of its range it stays the whole year. It moves only locally, when the weather turns particularly severe. Only the birds of Siberia migrate more regularly.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is a common and widespread bird.",
+      "on": [
+       "wp:Behaviour_and_ecology/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An 1899 book says that in England, Wales and Ireland it appeared to have increased during that century.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "One coal tit nest held 5,754 bird fleas: the largest number reported from one nest.",
+      "on": [
+       "wp:Behaviour_and_ecology/p6/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A coal tit’s red blood cells have been shown to hold more mitochondria in winter. Mitochondria use up oxygen and make heat.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Coal tits in a laboratory put on more weight by evening when they hear tawny owl calls.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s1",
+       "wp:Behaviour_and_ecology/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus was the first to describe this bird, in 1758. With him its name became Parus ater.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Ater, the second word of the scientific name, means “dull black” in Latin.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The name means “dusky-black tit”. It was simply taken over from older books on birds, and goes back in the end to a work of 1555 by Conrad Gessner.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book heads its account “The Coal-Titmouse” and gives the name Parus ater.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Subspecies now accepted",
+       "stat": {
+        "id": "subs",
+        "fig": "21",
+        "unit": "subspecies",
+        "as": "21 subspecies",
+        "on": [
+         "wp:Subspecies/p1/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Young birds are duller than adults. Their heads lack the glossy black, and their white napes and cheeks have a yellow tinge.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the page ran long; the lead keeps to the grown bird’s marks"
+  },
+  {
+   "say": "In Asia, coal tits are larger where it is colder. Further west it is otherwise: upland birds from around the Mediterranean are bigger than the birds of northern Europe.",
+   "on": [
+    "wp:Subspecies/p2/s2",
+    "wp:Subspecies/p2/s3"
+   ],
+   "why": "the page ran long; a rule about sizes with no figure to show it by"
+  },
+  {
+   "say": "Its legs are lead-coloured, its bill is black and its eyes are dark brown.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; the head, the nape and the wing bars are the marks a child can see"
+  },
+  {
+   "say": "It joins siskins and redpolls in birch and alder trees, too.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s5"
+   ],
+   "why": "the page ran long; the sentence does not say what it does there"
+  },
+  {
+   "say": "An 1899 book says the greyer-backed birds of the Continent are found in summer as far north as latitude 65°, with a partial migration in winter.",
+   "on": [
+    "range4"
+   ],
+   "why": "the page ran long; the line under the map’s legend gives the latitude"
+  },
+  {
+   "say": "An 1899 book: in England, Wales and Ireland it was still, as a rule, less numerous than the Great and Blue Tits.",
+   "on": [
+    "range2"
+   ],
+   "why": "the page ran long; a count against two other birds, as it stood in the 1890s"
+  },
+  {
+   "say": "The black-crested tit of South Asia, also called the spot-winged tit, was formerly counted as a species of its own. Now it is included in the coal tit, as a subspecies.",
+   "on": [
+    "wp:Subspecies/p5/s1",
+    "wp:lead/p1/s3"
+   ],
+   "why": "needs “species” and “subspecies” explained, and the page ran long"
+  },
+  {
+   "say": "British coal tits have an olive tint on the brownish-grey back; on the Continent backs are bluish grey.",
+   "on": [
+    "wp:Subspecies/p3/s1"
+   ],
+   "why": "a detail of subspecies; Size and look has four tiles already. The 1899 book agrees: grey, tinged with olive in most British specimens"
+  },
+  {
+   "say": "In Irish coal tits the cheeks, the breast and the belly are a pale sulphur yellow, and the bill is larger than in birds of Britain and the Continent.",
+   "on": [
+    "wp:Subspecies/p3/s2",
+    "wp:Subspecies/p3/s3"
+   ],
+   "why": "a detail of one subspecies; the page ran long"
+  },
+  {
+   "say": "North African coal tits are yellow below and on the cheeks; those of Cyprus are deep buff below.",
+   "on": [
+    "wp:Subspecies/p4/s1"
+   ],
+   "why": "a detail of two subspecies; the page ran long"
+  },
+  {
+   "say": "In North Africa the birds have one more call, a “currr” like the crested tit’s, a bird that does not live in Africa.",
+   "on": [
+    "wp:Description/p3/s5"
+   ],
+   "why": "a good fact, but Behaviour and voice has four tiles; weighed against the owl and the fleas for the fun facts and left out"
+  },
+  {
+   "say": "One form of the song ends on a sharp “ichi”.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "the song stands in a block already; one more written-out sound says little to a child"
+  },
+  {
+   "say": "Now and then a stray travels far: the subspecies of mainland Europe turned up in Ireland in 1960 and once before, and not since.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s4"
+   ],
+   "why": "needs “subspecies” explained; Range has three lines under the map"
+  },
+  {
+   "say": "Hungry coal tits in a laboratory prefer a feeding place where the food varies.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ],
+   "why": "the sentence speaks of an energy budget, which a child of ten would need explained; the owl fact is the plainer one"
+  },
+  {
+   "say": "Low-ranking coal tits are kept from feeding places by the dominant ones more often early in the morning.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s5"
+   ],
+   "why": "a finding of one study, hard to say shortly; the fun facts are full"
+  },
+  {
+   "say": "After dawn a coal tit that finds little food puts on weight as fast as it can.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s3",
+    "wp:Behaviour_and_ecology/p4/s4"
+   ],
+   "why": "the two sentences turn on an inflection point and a share of 16.7%, which the page could not say plainly"
+  },
+  {
+   "say": "From south-west to north-east across its range, the tail grows longer against the body.",
+   "on": [
+    "wp:Subspecies/p2/s4"
+   ],
+   "why": "a ratio along a cline: not for a child of ten"
+  },
+  {
+   "say": "Its genus today is Periparus, formerly held by many to be a subgenus of Parus; a study of 2013 split Parus into several genera.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "needs “genus” and “subgenus” explained; Its names has four tiles"
+  },
+  {
+   "say": "Periparus is nearer kin to the chickadees than it is to the great tit.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ],
+   "why": "a fact about the genus, not about this bird alone"
+  },
+  {
+   "say": "Linnaeus named no place but “Europe”; his description is of the birds of Sweden.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "a matter of type localities; Its names keeps to the name itself"
+  },
+  {
+   "say": "An 1899 book: one nest was found on the branch of a fir-tree, close to the trunk.",
+   "on": [
+    "nest1"
+   ],
+   "why": "one find of one man, against the holes that both sources give as the rule; Nesting is full"
+  },
+  {
+   "say": "An 1899 book puts the nest in a hole in a tree, a crack in a wall, the burrow of a mouse, a mole or a rabbit, or the foundations of crows’ nests.",
+   "on": [
+    "nest1"
+   ],
+   "why": "nearly the same list as the article’s, which stands on the face"
+  },
+  {
+   "say": "An 1899 book: in the north of Scotland it is the commonest of the tits.",
+   "on": [
+    "range3"
+   ],
+   "why": "a note on Scotland in the 1890s; the line on England, Wales and Ireland stands under Conservation"
+  },
+  {
+   "say": "An 1899 book: a larger form lives in the Caucasus.",
+   "on": [
+    "range5"
+   ],
+   "why": "the article names the same form among the Asian subspecies; a detail of subspecies"
+  },
+  {
+   "say": "An 1899 book describes the adult male: glossy blue-black crown, nape, throat and upper breast, a large white spot on the nape, white cheeks, a grey back, two white bars on the wing.",
+   "on": [
+    "size1"
+   ],
+   "why": "agrees with the article’s description, which stands on the face"
+  },
+  {
+   "say": "An 1899 book gives the eggs’ measurements in inches.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the passage’s figures are no number of the proved data, and the size of an egg says little without a picture"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much a grown bird weighs. Wikipedia’s article speaks of the bird’s body mass in four sentences and gives no figure for it.",
+   "looked": "Wikipedia, “Coal tit”, the revision of 18 November 2026: four sentences of the section Behaviour and ecology (paragraph 4, sentences 2 to 5) speak of body mass and how it rises, and three titles in the list of references name it; none gives a figure, so there is no weight to show. Saunders, 1899, pp. 105–106: none. Wikidata, item Q191096, as it stood on 14 November 2026: one mass, 1.04 gram, marked “birth weight”; none of a grown bird.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 10–11.5 cm, the 1899 book 4·25 inches, which is 10.8 cm and lies inside Wikipedia’s span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: the article gives none. Wikidata’s 0.18 metre (its source is a paper on flight speeds) is shown as Wikidata’s, in the unit the item has, with 18 cm said under it; the game card prints 16 cm, which a page does not show. The book’s “wing 2·4 in.” is one wing as an old book measures it, and stands on the ruler as the book’s.",
+  "The weight: the article speaks of body mass in four sentences on studies of feeding and names no figure; Wikidata’s only mass is 1.04 gram, marked “birth weight”. Because the article has the word, the generator takes the note in the form “Not shown”; the note says that no figure stands there.",
+  "The clutch: Wikipedia’s sentence and the 1899 book both have seven to eleven. The article’s sentence has a “usually” behind the count, before the month. A first build showed the article’s count as the figure, without the hedge: the generator takes at most eight words of a figure’s sentence, and the hedge stands too far behind the count. A second reader doubted that figure. So the book’s words stand as the figure, and the line on the eggs says the article’s count with its “usually”. Wikidata’s “litter size” is 9.4, a number with a fraction, and is not shown.",
+  "Days on the eggs: the article gives no figure. Wikidata’s 15 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "When it nests: the 1899 book has the nest begun in March or April, the article has the eggs usually laid in May. Both are shown; they need not disagree.",
+  "The voice: the 1899 book compares the note with that of its “congeners”, the birds of the same genus; the page says “close relatives”.",
+  "“Palearctic” is the article’s word for where the bird lives; no source in hand explains it, so the page uses it unexplained and sets the book’s line on Asia under it.",
+  "The map, Europe: the book’s words name the central and southern portions of Europe, and by the rule of names the continent is filled whole, as “Lives”; that takes in the far north and Iceland, of which the book says nothing. “All year” is drawn only where the book names the lands of a resident species: England, Wales and Ireland. The Ireland of 1899 is the whole island, so the map’s two areas on it are both filled.",
+  "The map, Scotland: a first build filled it as “Lives” for the book’s own sentence on it. A second reader said false: the book excepts the Outer Hebrides, Orkneys and Shetlands, and the map’s Scotland holds them. The fill was taken out and the sentence stands among the places not drawn. Scotland, islands and all, still lies inside the filled Europe, which the reader passed.",
+  "The map, Asia: the book says the bird is found across Asia to Kamchatka, China and Japan. By the rule of names the continent is filled whole, which shows far more land than the bird has; the three ends are not drawn as places of their own. The line under the legend and the line under the map both say that Asia is filled whole.",
+  "The map, Northern Africa: added as “All year” for the article’s opening, which counts North Africa into the range of a resident breeder (clause “named”). The map’s set has the land as “Northern Africa”, from Morocco to Egypt and Sudan, and it is filled whole; the article’s list of subspecies, which a page does not cite, names only northern Morocco, Tunisia and Algeria.",
+  "Not added to the map: Bhutan, Iran, Nepal and China, which sentences of the article name and which lie inside the filled Asia; Sweden, inside the filled Europe; Ireland as a place of strays from the mainland (a hedge, and the island is filled already).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s one sentence on it says only that the IUCN does not count the bird as threatened, and names no year. The article’s box and its list of references (an assessment of 2016) are not sentences and are not cited.",
+  "The game card’s own line says that coal tits store spruce seeds for winter. No sentence of the article and no passage of the book says so, and a page shows only the card’s nest; the page is silent on it.",
+  "The lead: the white spot on the nape is taken as what the bird is known for. The article’s first words on the bird’s place, a typical bird of conifer forest, stand under Habitat.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and the places marked “endemic to”, whose source is a site this page links and never copies.",
+  "The black-crested tit: the article counts it into this species. The page takes nothing from the sentences on it; the line is among the candidates.",
+  "Length: 56 statements; the words on the face are above the guide’s aim, the map with its legend and its two lines taking a good part of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Behaviour_and_ecology/p5/s1",
+   "why": "says only that the IUCN does not count the bird as threatened, which fits Wikidata’s Least Concern; it names no other status and no year"
+  }
+ ]
+}

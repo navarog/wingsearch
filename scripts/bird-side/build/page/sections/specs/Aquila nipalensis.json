@@ -1,0 +1,1038 @@
+{
+ "bird": "Aquila nipalensis",
+ "slug": "steppe-eagle",
+ "name": "Steppe Eagle",
+ "sources": {
+  "wikipedia": "Steppe_eagle",
+  "wikidata": "Q179359"
+ },
+ "why": [
+  "The lead is the nest on the ground: the article has no other eagle nesting mainly there, the 1895 book has the nest generally on the ground, and the game card prints “ground”. One count of nests from Mongolia is drawn under it. The page has no picture: the packet names no figure of the book.",
+  "The article is very long (597 sentences), so the page is a choice. Where it gives numbers they are drawn: the length against the spread wings, the weights of males and females, how high the bird goes, the days on the eggs against the days to fledging, the pairs of the world against Kazakhstan’s. Migration, the bird’s other great thing, stands with Behaviour. The map is the 1895 book’s, with two lands from the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "An eagle’s nest, mainly on the ground",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No other eagle makes its nest mainly on the ground. The steppe eagle does.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Where the steppe has few trees it tends to pick a slight rise for its nest, often on or by an outcrop. A nest may even lie on flat, open ground.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1895 book says the nest is generally placed on the ground.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "On the ground",
+        "stat": {
+         "id": "nest-ground",
+         "fig": "47.8",
+         "unit": "%",
+         "as": "47.8%",
+         "on": [
+          "wp:Nests/p1/s32"
+         ]
+        }
+       },
+       {
+        "label": "On rocks: columns or big boulders",
+        "stat": {
+         "id": "nest-rock",
+         "fig": "32.6",
+         "unit": "%",
+         "as": "32.6%",
+         "on": [
+          "wp:Nests/p1/s32"
+         ]
+        }
+       },
+       {
+        "label": "In a tree",
+        "other": true,
+        "stat": {
+         "id": "nest-tree",
+         "fig": "2.2",
+         "unit": "%",
+         "as": "2.2%",
+         "on": [
+          "wp:Nests/p1/s32"
+         ]
+        }
+       }
+      ],
+      "note": "Counted on 49 nests in Mongolia. The rest were on cliffs or on things people made, a car tyre among them."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, fully grown",
+       "stat": {
+        "id": "len",
+        "fig": "60–89",
+        "unit": "cm",
+        "as": "60 to 89 cm",
+        "on": [
+         "wp:Size/p1/s4"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread, the smallest birds",
+       "stat": {
+        "id": "span-min",
+        "fig": "165–174",
+        "unit": "cm",
+        "as": "165 to 174 cm",
+        "on": [
+         "wp:Size/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span-min",
+        "label": "Wings spread, the smallest"
+       },
+       {
+        "label": "Wings spread, the largest, by report",
+        "other": true,
+        "stat": {
+         "id": "span-max",
+         "fig": "250–262",
+         "unit": "cm",
+         "as": "up to 250 to 262 cm",
+         "on": [
+          "wp:Size/p1/s5"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy: males",
+        "stat": {
+         "id": "w-m",
+         "fig": "2.5–3.5",
+         "unit": "kg",
+         "as": "2.5 to 3.5 kg",
+         "on": [
+          "wp:Size/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "How heavy: females, by report",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "2.3–4.9",
+         "unit": "kg",
+         "as": "2.3 to 4.9 kg",
+         "on": [
+          "wp:Size/p1/s8"
+         ]
+        }
+       }
+      ],
+      "note": "Eagles weighed for one handbook, of Russia."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A big, bulky eagle, dark brown for the most part. The neck is very thick, the head fairly small, the bill strong, and the legs well covered in feathers.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1895 book has the adult almost uniform brown, from pale greyish brown to deep umber-brown, often with a rufous-buff patch on the nape.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its name comes from the steppe: open, dry country where it tends to breed, lowland or upland. Flat plains, semi-desert and even the desert’s edge serve it too.",
+      "on": [
+       "wp:Breeding_habitat/p1/s1",
+       "wp:Breeding_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter it is often found much more where people have changed the land and food is easy: at rubbish tips and dumps for dead farm animals, anywhere from Arabia to India.",
+      "on": [
+       "wp:Wintering_habitat/p1/s1",
+       "wp:Wintering_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Known to live this high, locally higher",
+        "stat": {
+         "id": "alt-live",
+         "fig": "2,300",
+         "unit": "m",
+         "as": "up to 2,300 m",
+         "on": [
+          "wp:Wintering_habitat/p1/s11"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Recorded on Mount Everest",
+        "other": true,
+        "stat": {
+         "id": "alt-everest",
+         "fig": "7,925",
+         "unit": "m",
+         "as": "7,925 m",
+         "on": [
+          "wp:Wintering_habitat/p1/s11"
+         ]
+        }
+       }
+      ],
+      "note": "It mostly breeds in lowlands. The Everest record is of a bird on passage: migrating."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/squirrel",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s2",
+        "from": "ground squirrels"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p2/s2",
+        "from": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A squirrel stands for “ground squirrels” and a rat for “small mammals”. Both are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Where it breeds it is a specialist hunter of ground squirrels. In some areas, by report, little ground squirrels can be up to 98% of its food.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Summer_diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In winter it feeds in a sluggish, almost passive way: on swarms of insects, at rubbish tips, on carrion (animals found dead) and on the young of various animals.",
+      "on": [
+       "wp:lead/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1895 book says its habits are much like the imperial eagle’s, which feeds much on carrion but also kills small mammals, birds and lizards.",
+      "on": [
+       "nest1",
+       "ie_food"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In southern Africa it is often found where rain fronts pass, largely to feed on winged termites. By one estimate an eagle would need roughly 1,600 to 2,200 of them a day, which about 3 hours of eating can bring in.",
+      "on": [
+       "wp:Non-breeding_diet/p1/s6",
+       "wp:Non-breeding_diet/p1/s7",
+       "wp:Non-breeding_diet/p1/s15"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "Usually, one to three eggs",
+        "on": [
+         "wp:lead/p2/s5"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "45",
+        "unit": "days",
+        "as": "around 45 days",
+        "on": [
+         "wp:Eggs_and_incubation/p1/s17"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Sitting on the eggs"
+       },
+       {
+        "label": "The young fledge at",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "55–65",
+         "unit": "days",
+         "as": "55 and 65 days",
+         "on": [
+          "wp:Development_of_young_and_parental_behaviour/p1/s19"
+         ]
+        }
+       }
+      ],
+      "note": "They fledge fairly quickly, probably because the nests are so open to danger."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a big, rather flat platform of sticks. Most are about 70 to 100 cm wide and about 20 to 50 cm deep.",
+      "on": [
+       "wp:Nests/p1/s1",
+       "wp:lead/p2/s3",
+       "wp:Nests/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Nest stuff is scarce in its home, so nests often hold odd things: old rags, paper, plastic bags, feathers, bones, bits of wool and dung.",
+      "on": [
+       "wp:Nests/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: mostly off-white; faint spots of grey or brown may show.",
+      "on": [
+       "wp:Eggs_and_incubation/p1/s12"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and migration",
+   "tiles": [
+    {
+     "line": {
+      "id": "mig1",
+      "say": "Of all the world’s eagles, this one probably migrates in the greatest numbers.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Crossing at Bab-el-Mandeb, autumn of 1987",
+       "stat": {
+        "id": "mig-count",
+        "fig": "76,000",
+        "unit": "birds",
+        "as": "as many as 76,000 steppe eagles",
+        "on": [
+         "wp:Migration/p2/s1"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "A spring day’s flight, the mean of 16 eagles",
+       "stat": {
+        "id": "mig-day",
+        "fig": "355",
+        "unit": "km",
+        "as": "355 km",
+        "on": [
+         "wp:Migration/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is sometimes thought a loner, yet it is often seen with others of its kind all year round. They often flock on migration and gather when not breeding, usually where food is rich.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It readily robs other birds of prey, chasing them closely from any side until they land or drop their food.",
+      "on": [
+       "wp:Dietary_biology/p1/s22"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1895 book likens its habits to those of the imperial eagle: a sluggish, heavy bird, often seen sitting on trees, sometimes on the ground in open country.",
+      "on": [
+       "nest1",
+       "ie_habits"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "IND",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "A winter visitor to Northern India",
+       "to": "A winter visitor to Northern India"
+      }
+     },
+     {
+      "area": "sub-eastern-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "Eastern Europe",
+       "to": "Eastern Europe"
+      }
+     },
+     {
+      "area": [
+       "MNG",
+       "RU-region-siberian",
+       "CHN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "Mongolia, Southern and Eastern Siberia, and China",
+       "to": "Mongolia, Southern and Eastern Siberia, and China"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "ranging south as far as Khandesh, Seoni, and Raipur",
+       "to": "ranging south as far as Khandesh, Seoni, and Raipur"
+      },
+      "why": "a limit (“as far as”): the book says how far south in India the bird goes, and none of the three names is an area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "North-eastern Africa",
+       "to": "North-eastern Africa"
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "parts of Central Asia",
+       "to": "parts of Central Asia"
+      },
+      "why": "the book names only “parts” of it, among them Mongolia, Southern and Eastern Siberia, and China"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled whole for the book’s “Northern India”, and Russia’s Siberian region for “Southern and Eastern Siberia”. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "range1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "KAZ",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding_range/p1/s1",
+      "from": "Kazakhstan"
+     }
+    },
+    {
+     "area": "SAU",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Wintering_range/p1/s6",
+      "from": "Saudi Arabia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1895; Kazakhstan and Saudi Arabia are added for sentences of Wikipedia’s. Africa and the rest of the Middle East, winter lands in the second line below, are not drawn. Eastern Europe is filled, though by the first line the bird bred in Europe only in the past.",
+    "of": [
+     "map1",
+     "map2",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It nests almost only in four big countries: China, Mongolia, Kazakhstan and Russia. It once bred in Europe too.",
+      "on": [
+       "wp:Breeding_range/p1/s1",
+       "wp:Breeding_range/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Every steppe eagle migrates. They winter in eastern Africa and, fewer of them, in southern Africa, in the Middle East, and may be found over a large part of the Indian subcontinent.",
+      "on": [
+       "wp:Wintering_range/p1/s1",
+       "wp:Wintering_range/p1/s4",
+       "wp:Wintering_range/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN moved it up to Endangered in 2015.",
+      "on": [
+       "wp:Status/p2/s7"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "All the world’s pairs, estimated",
+        "stat": {
+         "id": "pairs-world",
+         "fig": "53,000–86,000",
+         "unit": "pairs",
+         "as": "53,000–86,000 remaining breeding pairs",
+         "on": [
+          "wp:Status/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "Pairs in Kazakhstan, estimated",
+        "other": true,
+        "stat": {
+         "id": "pairs-kaz",
+         "fig": "43,000–59,000",
+         "unit": "pairs",
+         "as": "43,000–59,000 pairs",
+         "on": [
+          "wp:Status/p1/s7"
+         ]
+        }
+       }
+      ],
+      "note": "By this estimate most of the pairs are Kazakhstan’s."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "The least its numbers fell in the 20 years before 2015, an estimate",
+       "stat": {
+        "id": "decline",
+        "fig": "58.6",
+        "unit": "%",
+        "as": "58.6%",
+        "on": [
+         "wp:Status/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Dangerous power lines and pylons kill free-flying eagles by electric shock in alarmingly large numbers, above all in Kazakhstan. More and more steppe fires, and pests at the nests, can make many nests fail; the warming climate has probably made both worse.",
+      "on": [
+       "wp:lead/p2/s11",
+       "wp:lead/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In Kazakhstan and Mongolia it has been recorded that steppe eagles take care to cast no shadow before they come down on prey. They may also drop stones as a distraction: probably a kind of tool use.",
+      "on": [
+       "wp:Dietary_biology/p1/s14"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Steppe eagles often play together, nearly always young ones. One took hold of a plastic bag, let the wind carry it off, then kept catching and dropping it, until 5–6 others joined the game.",
+      "on": [
+       "wp:Non-breeding_diet/p3/s9",
+       "wp:Non-breeding_diet/p3/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Kazakhstan’s flag shows a steppe eagle. Both Kazakhstan and Egypt have it as their national bird.",
+      "on": [
+       "wp:lead/p2/s14"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Brian Houghton Hodgson, a British naturalist, described it in 1833. Its name nipalensis means “from Nepal”: the specimen the name rests on was collected there, presumably while migrating.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1895 book on the birds of British India calls it “The Steppe Eagle”, Aquila bifasciata, and says its two plumages were long taken for phases of the imperial eagle.",
+      "on": [
+       "H:s",
+       "history1",
+       "H:ie"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It was long counted as one species with the tawny eagle, as late as 1991.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s13",
+   "why": "the same status as Wikidata’s (Endangered); the sentence names no year"
+  },
+  {
+   "on": "wp:Migratory_range/p1/s4",
+   "why": "a list of lands with stray birds; of Bulgaria and Romania it says the bird bred there once and is gone: two countries, no Red List status and no year of one"
+  },
+  {
+   "on": "wp:Non-breeding_diet/p2/s5",
+   "why": "the status word is said of other large raptors that came to the same carcass dump, mostly vultures, not of this bird"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The line of its mouth reaches back as far as the hind edge of the eye; no other Aquila eagle has it so long. With its deep-set eyes that makes for a rather fierce face.",
+   "on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ],
+   "why": "Size and look has its four tiles, and the rulers took the room"
+  },
+  {
+   "say": "It is not a noisy bird, least of all outside the breeding season; a raspy bark is the call heard most.",
+   "on": [
+    "wp:Behaviour/p1/s14",
+    "wp:Behaviour/p1/s15"
+   ],
+   "why": "Behaviour is given to migration and to the bird’s company; the page stood at 60 statements"
+  },
+  {
+   "say": "For breeding it generally keeps away from farmland, yet it can put up with a road nearby: in Kalmykia every nest stood within 50–100 m of a paved one.",
+   "on": [
+    "wp:Breeding_habitat/p1/s3",
+    "wp:Nests/p1/s13"
+   ],
+   "why": "Habitat has the steppe, the winter dumps and the ruler of heights; cut for length"
+  },
+  {
+   "say": "On passage it can go above 4,500 m, and in mountains it lives locally as high as 3,000 m.",
+   "on": [
+    "wp:Wintering_habitat/p1/s11"
+   ],
+   "why": "two more rows for the ruler of heights; left out to keep the page at 60 statements"
+  },
+  {
+   "say": "In Africa the wintering birds use mostly grassland and savanna, now and then dry woodland.",
+   "on": [
+    "wp:Wintering_habitat/p1/s4"
+   ],
+   "why": "cut for length; the Range line names Africa"
+  },
+  {
+   "say": "When breeding it takes other prey too, fairly small mammals among them, more so when the squirrels are harder to come by; in some places voles, pikas or zokors are the chief prey.",
+   "on": [
+    "wp:lead/p2/s2",
+    "wp:Dietary_biology/p1/s4"
+   ],
+   "why": "cut for length; “small mammals” stands under a food picture"
+  },
+  {
+   "say": "It hunts mostly while soaring or gliding low and usually takes its prey on the ground; it can also stand in wait beside a burrow and pounce when the animal comes out.",
+   "on": [
+    "wp:Dietary_biology/p1/s12",
+    "wp:Dietary_biology/p1/s13",
+    "wp:Dietary_biology/p1/s17"
+   ],
+   "why": "Behaviour has its four tiles; the robbing of other birds of prey was kept"
+  },
+  {
+   "say": "The chicks often hatch at some time in May; hatching can go on into early June.",
+   "on": [
+    "wp:Eggs_and_incubation/p1/s18"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "One chick in Kazakhstan weighed 119 g on its first day and 2.9 kg at 40–43 days, when it was full-sized but could not yet fly.",
+   "on": [
+    "wp:Development_of_young_and_parental_behaviour/p1/s11",
+    "wp:Development_of_young_and_parental_behaviour/p1/s16"
+   ],
+   "why": "one chick of one nest, and Nesting is full; Wikidata’s birth weight of 117 g is close to it"
+  },
+  {
+   "say": "The autumn journey often starts around October; the way back in spring usually starts in February.",
+   "on": [
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s6"
+   ],
+   "why": "cut for length; the page stood over 60 statements"
+  },
+  {
+   "say": "Sixteen young eagles with radio tags, back at their summer grounds in Kazakhstan, had wintered about half and half in Arabia and in southern Africa, 3,489 to 9,738 km away in a straight line.",
+   "on": [
+    "wp:Migration/p3/s1"
+   ],
+   "why": "a good figure, cut for length; the day’s flight of the same 16 eagles is shown"
+  },
+  {
+   "say": "Counters in Nepal recorded 21,447 steppe eagles on passage in 3 years, up to 1102 in one day.",
+   "on": [
+    "wp:Migration/p2/s9"
+   ],
+   "why": "a second count of migrants; the one from the Red Sea is the larger"
+  },
+  {
+   "say": "Near Riyadh about 7200 birds were counted in winter, the largest winter numbers known: by one reckoning maybe as much as 9% of all the steppe eagles alive.",
+   "on": [
+    "wp:Wintering_range/p1/s6"
+   ],
+   "why": "the map marks Saudi Arabia for this sentence; cut for length"
+  },
+  {
+   "say": "Yemen, Azerbaijan and Syria are winter lands too, by one sentence of the article.",
+   "on": [
+    "wp:Wintering_range/p1/s8"
+   ],
+   "why": "three more lands for the map; the page keeps to the two that matter most"
+  },
+  {
+   "say": "It bred in Romania and in Moldova once and, later than there, in Ukraine.",
+   "on": [
+    "wp:Status/p2/s2"
+   ],
+   "why": "the Range line says that it once bred in Europe; a list of lands adds little for a child"
+  },
+  {
+   "say": "By one estimate each 10 km of power line in Kazakhstan kills 13.3 steppe eagles, as a mean.",
+   "on": [
+    "wp:Status/p2/s13"
+   ],
+   "why": "the sentence gives no span of time for the figure; the line on power lines stands without it"
+  },
+  {
+   "say": "Two steppe eagles found dead at a carcass dump in Rajasthan had toxic levels of the drug diclofenac in them.",
+   "on": [
+    "wp:Status/p3/s7"
+   ],
+   "why": "needs the story of the vultures and the drug to be understood; not for a child of ten"
+  },
+  {
+   "say": "Apparently no other bird but the golden eagle is known to have killed Eurasian eagle-owls more than once.",
+   "on": [
+    "wp:Interspecific_predatory_relationships/p4/s10"
+   ],
+   "why": "a fourth fun fact; three are the most a page shows"
+  },
+  {
+   "say": "In the Altai a steppe eagle went fiercely at a golden eagle, seized it in the air and drove it to the ground.",
+   "on": [
+    "wp:Interspecific_predatory_relationships/p1/s20"
+   ],
+   "why": "one fight; by the same article the steppe eagle mostly gives way to bigger eagles"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 2.03 m.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies between the article’s smallest and largest birds, which the page shows; the card prints 213 cm"
+  },
+  {
+   "say": "Wikidata gives an adult male 2.459 kg and an adult female 2.987 kg.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "both lie inside the spans of the article’s handbook, which are shown"
+  },
+  {
+   "say": "The 1895 book’s male: tail 11·5, wing 22, tarsus 4, bill from gape 2·8; the female rather larger, with a wing of 23·5.",
+   "on": [
+    "size2",
+    "size3"
+   ],
+   "why": "the passage names inches for the length alone, so the other measures would stand without a unit; the length is behind the “i” of the figure"
+  },
+  {
+   "say": "An eagle found sitting on old grave mounds of nomads was named Aquila mogilnik, after the Russian word for burial; research of 2019 takes it for this bird, but the name is long out of use.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "a tangle of old names that needs much explaining"
+  },
+  {
+   "say": "Its spread wings measure about 2.6 times its body’s length.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "the ruler of length and wingspan shows as much"
+  },
+  {
+   "say": "Adult plumage comes at four to five years of age; young birds are almost always paler, with broad white tips that make pale bars across each wing.",
+   "on": [
+    "wp:Description/p2/s24",
+    "wp:Description/p1/s12",
+    "wp:Description/p2/s16"
+   ],
+   "why": "the look has two lines; the page is long"
+  },
+  {
+   "say": "Migrants watched in Israel spent about nine tenths of their flight gliding or soaring.",
+   "on": [
+    "wp:Behaviour/p1/s7"
+   ],
+   "why": "Behaviour has its four tiles"
+  },
+  {
+   "say": "Eastern birds are bigger and a good deal heavier than western ones; two subspecies were once told apart by that, and are now mostly given up.",
+   "on": [
+    "wp:Taxonomy/p3/s3",
+    "wp:Taxonomy/p3/s5"
+   ],
+   "why": "needs “subspecies” explained; Its names keeps to the names"
+  },
+  {
+   "say": "The two were split for differences in build, colouring, way of life and behaviour.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "it stood under the line on the tawny eagle; cut for length"
+  },
+  {
+   "say": "An 1895 book says the nest had not been observed within India’s limits, and credits Brooks and Anderson with telling the bird from the imperial eagle.",
+   "on": [
+    "nest1",
+    "history1"
+   ],
+   "why": "cut for length; the book’s ground nest and its tale of the two plumages are shown"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero.",
+  "The lead: the article’s opening has no other eagle nesting mainly on the ground; its own counts are mixed. In Mongolia under half of 49 nests lay on the ground itself and a third on rocks, and elsewhere it tells of nests on rock ledges, pylons, bushes and trees. The page sets the Mongolian count right under the lead, so that a reader sees both. The title first read “The eagle that nests on the ground”; a second reader missed the “mainly”, and the title now has it.",
+  "The length: Wikipedia has 60 to 89 cm; the 1895 book’s male is 30 inches, 76.2 cm, inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: the article gives the smallest birds and, as reported, the largest, and adds that some sources put the greatest span at no more than 214 cm or 216 cm. The page shows the two spans and keeps “by report” in the name of the row. Wikidata has 2.03 m (its source: a paper on flight speeds); the card prints 213. Neither is shown.",
+  "The weight: the article has many samples that do not agree. The page shows the two spans of one handbook; in it the lightest female is lighter than the lightest male, as the sentence has it. The sentence gives the females’ span as reported, and a second reader asked for that word: the row’s name now says “by report”. Wikidata’s adult male (2.459 kg) and female (2.987 kg) lie inside those spans and are not shown; its 117 g is marked a birth weight.",
+  "The clutch: the opening has one to three eggs as the usual clutch; the section on eggs has usually 2, from 1 to 3, very rarely 4–5. The first is shown, since it stands with its unit. Wikidata’s “litter size” of 1.7 is no whole number and is not shown. The card’s egg limit is 2.",
+  "Days on the eggs: the article has around 45, perhaps up to a week fewer in some cases. Wikidata’s 45 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "Fledging: the article’s 55 to 65 days stands under the article’s own word; the sentence does not say whether the first flight or the leaving of the nest is meant.",
+  "The nest: “rather flat” is the opening’s word; the section on nests has it flatter on average than the nests of the other eagles of its genus, the tawny eagle’s apart. The page says “rather flat” and cites both.",
+  "The status: Wikidata’s Endangered is of the Red List’s edition 2021.3. The article gives the same status and the year 2015 for the move up to it; that stands under the status as Wikipedia’s. The opening’s sentence (the same status, no year) and two sentences found by a status word that is not said of this bird’s Red List status are in status_read.",
+  "Food and habits: the 1895 book gives no food and no ways of this bird; it says its habits are very similar to the imperial eagle’s, and the page tells that eagle’s food and ways as what the book says of that eagle. The book was written in India, where the bird winters; the article has it hunting ground squirrels where it breeds and feeding in a sluggish way in winter. Both are shown, each as what it is.",
+  "Food pictures: “ground squirrels” under the squirrel is a new pair that no reader of pictures has held yet (the build lists it as wanted); the line under the pictures calls it a stand-in. “Small mammals” under the rat was read before as a stand-in. The build has no picture of a termite or of carrion; they are told in lines.",
+  "The termites: the article’s word is “alates”; the page says winged termites, which is what the word means, though the article does not explain it.",
+  "Bab-el-Mandeb: the page names the place and the year as the sentence does and does not say where it lies. Another sentence of the article puts it at the north of the Red Sea and Suez at the south; the page repeats neither.",
+  "The mean day’s flight (355 km) is of 16 eagles on their way back to Kazakhstan in spring; the sentence before it says that they carried radio tags and were in their first year. The name over the figure says “16 eagles” only.",
+  "The map, India: the book’s “Northern India” fills India whole as “Winters” (a part fills the land). The set’s own region “North (India)” is three small states and is not what the book means: its Northern India reaches south to Khandesh, Seoni and Raipur. Those three, a limit, are not drawn.",
+  "The map, Siberia: the book has “Southern and Eastern Siberia”. Filled: the set’s region “Siberian (Russia)”, taken as the smallest area that holds the name; it holds the Altai, Tuva and the lands beyond Lake Baikal, where the article has the bird breeding, but it also reaches the Arctic coast. Two earlier pages read plain “Siberia” as Russia in Asia; that was tried here first and made the frame a world map with the Pacific in its middle. A reader may rule that Russia in Asia should be filled instead.",
+  "The map, Central Asia: the set has a subregion of that name (five countries), and it was filled at first for the book’s “parts of Central Asia”. A second reader doubted the fill: the book counts Mongolia, Siberia and China among those parts, so its Central Asia is a wider land than the set’s. The fill was taken out and the words stand among the places not drawn; the reason given there was reworded three times before a reader passed it. Kazakhstan is filled for the article’s sentence; Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan stay plain. A reader may rule that the rule of names fills the subregion all the same.", "The map, Eastern Europe: the name of a subregion of the set, filled whole as “Lives” (ten countries and Russia in Europe). The book’s Eastern Europe of 1895 is not the set’s list of countries, and by the article the bird has stopped breeding in Europe outside Russia. The line under the map says the last. With it the frame is the whole world.",
+  "The map, China: the whole land is filled as “Lives”, though the article has the bird breeding in its west and north and wintering in its east.",
+  "The map, places from sentences: Kazakhstan as “Breeds” (clause “named”) and Saudi Arabia as “Winters” (clause “named”). Not added: Russia, Mongolia and China as “Breeds” (the book fills them, or a part of them, as “Lives”, and a sentence does not paint over a book’s fill); Yemen, Azerbaijan and Syria (named as winter lands, lesser ones); Oman (its sentence does not say winter by itself); the lands of southern Africa (named as ends of the range, and they would stand apart) and of eastern Africa (none is named outright); Nepal, Pakistan and others (ends, parts or hedges). North-eastern Africa, the book’s words, is no area of the set. So Africa is not drawn, and the line under the map says so.",
+  "The ruler of heights: the sentence gives four heights; the page shows the first and the last. The last is told as a record on Mount Everest, of a bird on passage. The first is no upper limit (the sentence goes on to a greater height reached locally, and has the bird only “known” to live so high): a second reader doubted two names of the row, and it now reads “Known to live this high, locally higher”.",
+  "The pairs: both figures are from one estimate; the sentence also gives Russia, Mongolia and China, which stand there without the unit and are not shown. The note under the ruler says “most” for Kazakhstan’s share, which the two spans carry.",
+  "The decline: the article’s opening reckons the fall at well over half; the section on status gives at least 58.6% for the 20 years before 2015. The second is shown, with “the least” in the name over the figure.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 60 statements, the most the guide aims at, and well over 1,000 words on the face: six rulers, a legend with five places and the fixed lines take a large share. The cuts made for length are among the candidates."
+ ]
+}

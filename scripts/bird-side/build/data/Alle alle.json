@@ -1,0 +1,549 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Alle alle",
+ "common": "Dovekie",
+ "card": {
+  "id": 477,
+  "common": "Dovekie",
+  "set": "promoCA",
+  "points": 3.0,
+  "wingspan_cm": 40,
+  "egg_limit": 1.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The Inuit dish kiviaq is made by fermenting 300 to 500 dovekies stuffed in a seal skin.",
+  "power": "Choose any 1 player (including yourself). For each bird on their player mat with a “Game End” (yellow) power, draw 1 [card] from the deck. Play 1 of them for free and discard the rest.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 560,
+   "page": "1080",
+   "lines": [
+    [
+     560,
+     26
+    ],
+    [
+     560,
+     27
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "1080",
+     "text_layer": "A. al'le. (The specific name duplicates the generic. Fig. 740.) Little Auk. Sea-dove. Dovekey, Dovekee or Dovekie. Rotch, Rotche or Rotges. Alle.",
+     "text": "A. al'le. (The specific name duplicates the generic. Fig. 740.) Little Auk. Sea-dove. Dovekey, Dovekee or Dovekie. Rotch, Rotche or Rotges. Alle.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. alle, “Little Auk”, “Sea-dove”, “Dovekie”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "summer",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 560,
+   "page": "1080",
+   "lines": [
+    [
+     560,
+     27
+    ],
+    [
+     560,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "1080",
+     "text_layer": "Adult $ 9) in summer: Head, neck, and upper parts, glossy blue-black; sides of head and neck with throat and juguluui sooty brown; scapulars edged and secondaries tipped with wiiite, forming conspicuous patches; touches of white about eyes.",
+     "text": "Adult ♂ ♀, in summer: Head, neck, and upper parts, glossy blue-black; sides of head and neck with throat and jugulum sooty brown; scapulars edged and secondaries tipped with white, forming conspicuous patches; touches of white about eyes.",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9) in summer:",
+       "scan": "Adult ♂ ♀, in summer:"
+      },
+      {
+       "text_layer": "juguluui",
+       "scan": "jugulum"
+      },
+      {
+       "text_layer": "wiiite",
+       "scan": "white"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 560,
+   "page": "1080",
+   "lines": [
+    [
+     560,
+     40
+    ],
+    [
+     560,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "1080",
+     "text_layer": "Length 8.50; extent 15.50; wing 4.75-5.25; tail 1.50; tarsus 0.80",
+     "text": "Length 8.50; extent 15.50; wing 4.75–5.25; tail 1.50; tarsus 0.80",
+     "differences": [
+      {
+       "text_layer": "4.75-5.25",
+       "scan": "4.75–5.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 560,
+   "page": "1080",
+   "lines": [
+    [
+     560,
+     40
+    ],
+    [
+     560,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "1080",
+     "text_layer": "Length 8.50",
+     "text": "Length 8.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up"
+   ],
+   "label": "Length",
+   "value": "8.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 560,
+   "page": "1080",
+   "lines": [
+    [
+     560,
+     40
+    ],
+    [
+     560,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "1080",
+     "text_layer": "extent 15.50",
+     "text": "extent 15.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "15.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "39.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 560,
+   "page": "1080",
+   "lines": [
+    [
+     560,
+     42
+    ],
+    [
+     560,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "1080",
+     "text_layer": "North Atlantic, both coasts, and Polar seas; in North America S. in winter to the Middle States or beyond.",
+     "text": "North Atlantic, both coasts, and Polar seas; in North America S. in winter to the Middle States or beyond.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "storms",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 560,
+   "page": "1080",
+   "lines": [
+    [
+     560,
+     43
+    ],
+    [
+     560,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "1080",
+     "text_layer": "Overtaken by storms at this season, this little bird is not seldom blown inland — to Michigan, for instance.",
+     "text": "Overtaken by storms at this season, this little bird is not seldom blown inland — to Michigan, for instance.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 560,
+   "page": "1080",
+   "lines": [
+    [
+     560,
+     44
+    ],
+    [
+     560,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "1080",
+     "text_layer": "It is very abundant at its breeding grounds in the far North, being one of the most boreal of birds.",
+     "text": "It is very abundant at its breeding grounds in the far North, being one of the most boreal of birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 560,
+   "page": "1080",
+   "lines": [
+    [
+     560,
+     45
+    ],
+    [
+     560,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "1080",
+     "text_layer": "Egg single, 1.60- 1.85 X 1.10-1.25, pale greenish-blue, unmarked.",
+     "text": "Egg single, 1.60–1.85 × 1.10–1.25, pale greenish-blue, unmarked.",
+     "differences": [
+      {
+       "text_layer": "1.60- 1.85 X 1.10-1.25",
+       "scan": "1.60–1.85 × 1.10–1.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap740",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 560,
+   "page": "1080",
+   "lines": [
+    [
+     560,
+     38
+    ],
+    [
+     560,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "1080",
+     "text_layer": "Fig. 740. — Sea-dove, nat. size.",
+     "text": "Fig. 740. — Sea-dove, nat. size.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n559/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "summer",
+     "size3",
+     "len",
+     "ext",
+     "range2",
+     "storms",
+     "nest1",
+     "nest2",
+     "cap740"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 560,
+   "parts": [
+    [
+     "Bill black; mouth",
+     "eyes brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 560,
+   "parts": [
+    [
+     "In winter: White",
+     "of neck."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 560,
+   "parts": [
+    [
+     "Young in winter:",
+     "scales obscured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 561,
+   "parts": [
+    [
+     "Murres and Auks",
+     "not occur."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 561,
+   "parts": [
+    [
+     "This is unfortunate,",
+     "black Guillemots."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "summer",
+  "size3",
+  "len",
+  "ext",
+  "range2",
+  "storms",
+  "nest1",
+  "nest2",
+  "cap740"
+ ]
+}

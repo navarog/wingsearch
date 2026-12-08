@@ -1,0 +1,66 @@
+{
+ "bird": "Accipiter nisus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Throughout Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "a winter visitant to the Peninsula of India, China, and Northern Africa",
+   "fact": "map2"
+  },
+  {
+   "area": "CHN",
+   "kind": "winters",
+   "words": "a winter visitant to the Peninsula of India, China, and Northern Africa",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "winters",
+   "words": "a winter visitant to the Peninsula of India, China, and Northern Africa",
+   "fact": "map2"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "it is rare in Burma",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "all-year",
+   "words": "Madeira",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "all-year",
+   "words": "Canary Islands",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Northern Asia",
+   "why": "a part of a continent, told by a direction; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "resident and breeds on the Himalayas",
+   "why": "a range of mountains; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "has not been hitherto obtained in Ceylon",
+   "why": "the book says the bird had not been found there",
+   "fact": "nd3"
+  }
+ ]
+}

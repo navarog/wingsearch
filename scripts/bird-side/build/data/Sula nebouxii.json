@@ -1,0 +1,655 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sula nebouxii",
+ "common": "Blue-Footed Booby",
+ "card": {
+  "id": 611,
+  "common": "Blue-Footed Booby",
+  "set": "americas",
+  "points": 0.0,
+  "wingspan_cm": 152,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Boobies lift their bright blue feet up to show off for mates; better-fed boobies have bluer feet.",
+  "power": "When another player takes the “lay eggs” action, tuck 1 [card] from your hand behind this bird.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 435,
+   "page": "955",
+   "lines": [
+    [
+     435,
+     6
+    ],
+    [
+     435,
+     7
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "S. (S.) neboux'i. (To — Neboux.) Blue-footeu Booby. Neboux's Booby. Goss' Booby.",
+     "text": "S. (S.) neboux'i. (To — Neboux.) Blue-footed Booby. Neboux’s Booby. Goss’ Booby.",
+     "differences": [
+      {
+       "text_layer": "Blue-footeu",
+       "scan": "Blue-footed"
+      },
+      {
+       "text_layer": "Goss'",
+       "scan": "Goss’"
+      },
+      {
+       "text_layer": "Neboux's",
+       "scan": "Neboux’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. (S.) nebouxi, “Blue-footed Booby”: the card's Sula nebouxii, spelt with one i in the heading",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “neboux” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "neboux'i",
+        "picture_has": "neboux′i",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark is in the words and at the right place (after the x), but set as a straight typewriter apostrophe; the print has a slanted stroke like a prime. Form of the mark only (akin to the class quotes). All letters and punctuation agree. The names are printed in capitals and small capitals, taken as type style; the apostrophes in NEBOUX’S and GOSS’ are curly as in the words; the dash in (To — Neboux.) is long as in the words.",
+      "words": "S. (S.) neboux'i. (To — Neboux.) Blue-footed Booby. Neboux’s Booby. Goss’ Booby.",
+      "then": "kept: the mark after “neboux” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 435,
+   "page": "955",
+   "lines": [
+    [
+     435,
+     7
+    ],
+    [
+     435,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "Adult ^?: Bill dull olivaceous blue; sac and face slaty-blue; iris yellow; feet brio-ht blue.",
+     "text": "Adult ♂ ♀: Bill dull olivaceous blue; sac and face slaty-blue; iris yellow; feet bright blue.",
+     "differences": [
+      {
+       "text_layer": "Adult ^?:",
+       "scan": "Adult ♂ ♀:"
+      },
+      {
+       "text_layer": "brio-ht",
+       "scan": "bright"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plumage",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 435,
+   "page": "955",
+   "lines": [
+    [
+     435,
+     7
+    ],
+    [
+     435,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "Adult ^?:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^?:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "Pkunage white, plain below, but head and neck streaked with brown or dark Cray, and back and scapulars dusky with only whitish tips.",
+     "text": "Plumage white, plain below, but head and neck streaked with brown or dark gray, and back and scapulars dusky with only whitish tips.",
+     "differences": [
+      {
+       "text_layer": "Pkunage",
+       "scan": "Plumage"
+      },
+      {
+       "text_layer": "Cray,",
+       "scan": "gray,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "downy",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 435,
+   "page": "955",
+   "lines": [
+    [
+     435,
+     10
+    ],
+    [
+     435,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "Downy young pure white.",
+     "text": "Downy young pure white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 435,
+   "page": "955",
+   "lines": [
+    [
+     435,
+     7
+    ],
+    [
+     435,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "Adult ^?:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^?:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "Length 34.00",
+     "text": "Length 34.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up"
+   ],
+   "label": "Length",
+   "value": "34.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "86.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 435,
+   "page": "955",
+   "lines": [
+    [
+     435,
+     7
+    ],
+    [
+     435,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "Adult ^?:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^?:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "extent (i-2.00-<i6.00",
+     "text": "extent 62.00–66.00",
+     "differences": [
+      {
+       "text_layer": "(i-2.00-<i6.00",
+       "scan": "62.00–66.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "62.00–66.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "157.5–167.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "like",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 435,
+   "page": "955",
+   "lines": [
+    [
+     435,
+     12
+    ],
+    [
+     435,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "A large Booby resembling cyanops in some respects and piscator in others, but easily distinguished by the blue feet, etc.",
+     "text": "A large Booby resembling cyanops in some respects and piscator in others, but easily distinguished by the blue feet, etc.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 435,
+   "page": "955",
+   "lines": [
+    [
+     435,
+     13
+    ],
+    [
+     435,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "Gulf of California and S. to the Galapagos and Chili.",
+     "text": "Gulf of California and S. to the Galapagos and Chili.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "breeds",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 435,
+   "page": "955",
+   "lines": [
+    [
+     435,
+     14
+    ],
+    [
+     435,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "It breeds in profusion on San Pedro Martir Island in the Gulf near lat. 28°, and on Tres Marias Islands.",
+     "text": "It breeds in profusion on San Pedro Martir Island in the Gulf near lat. 28°, and on Tres Marias Islands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the cut-out given to the second reading missed four letters at its left edge (the “land” of “Is-land”, divided at the line's end); all that it shows was read the same; the first reading stands (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "San Pedro Martir Island in the Gulf",
+        "picture_has": "San Pedro Martir Is- | in the Gulf (the second line begins with in; the land that ends Island is cut off at the left edge)",
+        "class": "missing from the picture"
+       }
+      ],
+      "note": "The picture is cut at its left edge: the first line begins with the last letter of California and the second with in, so the second half of the divided word Is-land is not in the picture. Everything that is in the picture agrees with the words, letter for letter (Is- at the end of the first line, lat. 28°, Tres Marias Islands without accents).",
+      "words": "It breeds in profusion on San Pedro Martir Island in the Gulf near lat. 28°, and on Tres Marias Islands.",
+      "then": "the cut-out given to the second reading missed four letters at its left edge (the “land” of “Is-land”, divided at the line's end); all that it shows was read the same; the first reading stands (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "eggone",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 435,
+   "page": "955",
+   "lines": [
+    [
+     435,
+     15
+    ],
+    [
+     435,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "Egg single",
+     "text": "Egg single",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "egg",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 435,
+   "page": "955",
+   "lines": [
+    [
+     435,
+     15
+    ],
+    [
+     435,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "955",
+     "text_layer": "Egg single, 2.40 X 1-60, long ovate, color as usual, but generally stained with guano; laid on bare rock, A))ril, May.",
+     "text": "Egg single, 2.40 × 1.60, long ovate, color as usual, but generally stained with guano; laid on bare rock, April, May.",
+     "differences": [
+      {
+       "text_layer": "2.40 X 1-60",
+       "scan": "2.40 × 1.60"
+      },
+      {
+       "text_layer": "A))ril",
+       "scan": "April"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "plumage",
+     "downy",
+     "len",
+     "ext",
+     "like",
+     "range",
+     "breeds",
+     "eggone",
+     "egg"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 435,
+   "parts": [
+    [
+     "Length 34.00; extent",
+     "about 2.00."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: six measures in one passage; the length and the extent are kept as numbers of their own"
+  },
+  {
+   "item": "name1",
+   "leaf": 435,
+   "parts": [
+    "Zool. xiii, 1882, p. 37, pi. 14; Ridgw."
+   ],
+   "why": "proposed by the chooser and not kept: a piece of the list of older names with their citations"
+  },
+  {
+   "item": "name2",
+   "leaf": 435,
+   "parts": [
+    [
+     "Goss, Auk, V,",
+     "906; A. 0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: a piece of the list of older names with their citations"
+  }
+ ],
+ "uses": [
+  "look",
+  "plumage",
+  "downy",
+  "len",
+  "ext",
+  "like",
+  "range",
+  "breeds",
+  "eggone",
+  "egg"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "bird": "Ardea alba",
+ "fills": [
+  {
+   "area": "RUS",
+   "kind": "lives",
+   "words": "the south of Russia, it is still common",
+   "fact": "map1"
+  },
+  {
+   "area": "ITA",
+   "kind": "lives",
+   "words": "in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain",
+   "fact": "map2"
+  },
+  {
+   "area": "FRA",
+   "kind": "lives",
+   "words": "in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain",
+   "fact": "map2"
+  },
+  {
+   "area": "ESP",
+   "kind": "lives",
+   "words": "in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "winters",
+   "words": "In North Africa it occurs principally in winter",
+   "fact": "map3"
+  },
+  {
+   "area": "ETH",
+   "kind": "lives",
+   "words": "has been found, like the Purple Heron, on the high table-lands of Abyssinia",
+   "fact": "map4"
+  },
+  {
+   "area": "IND",
+   "kind": "breeds",
+   "words": "In Northern India and Burma the nests are built from June to August in half-submerged groves, but in the Carnatic and Ceylon, this and all Herons breed from December to February",
+   "fact": "map5"
+  },
+  {
+   "area": "MMR",
+   "kind": "breeds",
+   "words": "In Northern India and Burma the nests are built from June to August in half-submerged groves, but in the Carnatic and Ceylon, this and all Herons breed from December to February",
+   "fact": "map5"
+  },
+  {
+   "area": "LKA",
+   "kind": "breeds",
+   "words": "In Northern India and Burma the nests are built from June to August in half-submerged groves, but in the Carnatic and Ceylon, this and all Herons breed from December to February",
+   "fact": "map5"
+  },
+  {
+   "area": "un-americas",
+   "kind": "lives",
+   "words": "the Americas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GBR",
+   "kind": "breeds",
+   "words": "UK",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Sweden in 2012 and in Denmark",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DNK",
+   "kind": "breeds",
+   "words": "Sweden in 2012 and in Denmark",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "occasionally visits the south of Sweden, and the north-east of Prussia, but is of very rare occurrence in Poland; although near Glogau, in Silesia, a pair was found breeding by A. von Homeyer in 1863",
+   "why": "the book has the bird as an occasional visitor to the first two lands and as very rare in the third, and a straggler’s land is not filled; of Silesia it tells of one pair; and no area of the map’s set is named Prussia or Silesia",
+   "fact": "nd1"
+  },
+  {
+   "words": "the area drained by the Danube and its tributaries it was formerly plentiful in summer, but owing to persecution for the sake of its plumes, its numbers have been much reduced of late years; in the Black Sea district",
+   "why": "a river’s basin and a district told by a sea: neither is a land that the map’s set names",
+   "fact": "nd2"
+  },
+  {
+   "words": "Throughout the basin of the Mediterranean",
+   "why": "the lands round a sea; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "sometimes wanders to the Azores",
+   "why": "the book has it wandering there sometimes: a straggler’s land is not filled",
+   "fact": "nd4"
+  },
+  {
+   "words": "the warmer portions of Asia as far as Burma",
+   "why": "a part of a continent, told by its warmth and by a limit (“as far as”); no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "as far south as the Orange Free State",
+   "why": "a limit (“as far south as”): the end of where the bird had been obtained, not a place of its own",
+   "fact": "nd6"
+  }
+ ]
+}

@@ -1,0 +1,908 @@
+{
+ "bird": "Fulica americana",
+ "slug": "american-coot",
+ "name": "American Coot",
+ "sources": {
+  "wikipedia": "American_coot",
+  "wikidata": "Q470016"
+ },
+ "why": [
+  "The lead is the mistake nearly everyone makes: the coot swims where ducks swim and is taken for one, yet the article puts it in another order of birds, and its lobed toes and white shield tell it apart. The 1903 book and the article both tell of a shield that swells for the breeding season, so the two stand one under the other there.",
+  "Numbers are drawn where the sources give them: the length and the wingspan of today against the 1903 book’s measures, the female’s weight against the male’s, and the two shares that one study counted of eggs laid in strange nests. Food has no picture: the build holds none for water plants, algae, fish or molluscs. The map is the book’s, filled wide by the rule of names; two sentences of the article mark Mexico and the Caribbean."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Not a duck",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The American coot is often taken for a duck. Ducks are only its distant relatives: the coot belongs to another order of birds, and its family is the Rallidae.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A duck’s feet are webbed. A coot’s are not: its toes and lower legs carry broad, lobed scales, which fold back at every step and make walking on dry land easier.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The white frontal shield is how you know an American coot. Usually a reddish-brown spot sits on it, between the eyes. A grown bird’s bill is white too, short and thick.",
+      "on": [
+       "wp:Frontal_shield_and_callus/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A 1903 book: the bill is white or flesh-coloured, with reddish-black marks near its end and at the base of the frontal plate; the iris of the eye is carmine.",
+      "on": [
+       "bill"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "The shield’s size depends on the season and on whether a bird is mated. In winter it is smaller, shrunken; swollen shields are recorded in the breeding season.",
+      "on": [
+       "wp:Frontal_shield_and_callus/p1/s2",
+       "wp:Frontal_shield_and_callus/p1/s3",
+       "wp:Frontal_shield_and_callus/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "A 1903 book had it as hearsay: the frontal plate “is said to swell in the breeding season after a shrunken winter state”.",
+      "on": [
+       "plate"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "34–43",
+        "unit": "cm",
+        "as": "34–43 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "58–71",
+        "unit": "cm",
+        "as": "58 to 71 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Wings spread, in the 1903 book",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        },
+        "kind": "span"
+       }
+      ],
+      "note": "The two measures of the 1903 book lie inside the spans that Wikipedia gives."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female weighs",
+        "stat": {
+         "id": "w-f",
+         "fig": "427–628",
+         "unit": "g",
+         "as": "427 to 628 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "A male weighs",
+        "stat": {
+         "id": "w-m",
+         "fig": "576–848",
+         "unit": "g",
+         "as": "576 to 848 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "The female is the lighter of the two, but the two spans overlap."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A 1903 book describes the grown bird, male and female alike: dark slate colour, paler or greyish below, blackening on head and neck, with an olive tinge on the back.",
+      "on": [
+       "look"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Males and females look the same, but the female is smaller. A young bird has a grey body and an olive-brown crown; at around 4 months old it takes the grown birds’ colours.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives near water: on slow rivers, in open marshes, and on ponds and lakes with a ring of reeds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A 1903 book has it in reedy sloughs, pools and sluggish streams, in the breeding season and mostly at other times too.",
+      "on": [
+       "habitat"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It likes fresh water best. In the winter months it may live on salt water for a time.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Water plants are its main food, algae above all.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:lead/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It is an omnivore, though: when it can get them it also eats animals, such as arthropods and fish.",
+      "on": [
+       "wp:Feeding/p1/s3",
+       "wp:lead/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The coot is able to dive for its food; on land it can forage and scavenge too.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Water insects and molluscs are likelier food in the breeding season. They make up most of what a chick eats.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, generally",
+       "stat": {
+        "id": "clutch",
+        "fig": "8–12",
+        "unit": "eggs",
+        "as": "8–12 eggs",
+        "on": [
+         "wp:lead/p2/s4"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "about a dozen",
+         "to": "about a dozen"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "21",
+        "unit": "days",
+        "as": "21-day incubation period",
+        "on": [
+         "wp:Incubation_and_hatching/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest generally floats, and is well hidden among tall reeds.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Nests/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: a hollowed heap of bits of dead reeds, just out of the water. Sometimes the broken-down reeds under it lie on the water, so that it is “floating”; sometimes it stands on dry ground a little away from water.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays one egg each day until her clutch is complete, usually between sunset and midnight.",
+      "on": [
+       "wp:Egg-laying_and_clutch_size/p1/s1",
+       "wp:Egg-laying_and_clutch_size/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book: the eggs are shaped like an average hen’s egg and are clear clay-colour, dotted evenly and minutely with dark brown and neutral tint; the dots are usually like pin-heads, sometimes larger blotches.",
+      "on": [
+       "eggs",
+       "eggslook"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Male and female share the sitting on the eggs; the male does most of it.",
+      "on": [
+       "wp:Incubation_and_hatching/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a highly sociable bird, in winter above all, when a flock can number thousands. A group of coots is called a cover or a raft.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Male and female give different calls in like situations. A male’s alarm call is written puhlk, a female’s poonk.",
+      "on": [
+       "wp:Vocalizations/p1/s2",
+       "wp:Vocalizations/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Of all eggs: laid in another’s nest, in a study of 4 years",
+        "stat": {
+         "id": "par-eggs",
+         "fig": "13",
+         "unit": "%",
+         "as": "13% of all eggs",
+         "on": [
+          "wp:Brood_parasitism/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Nests parasitized, same study",
+        "stat": {
+         "id": "par-nests",
+         "fig": "40",
+         "unit": "%",
+         "as": "40% of nests",
+         "on": [
+          "wp:Brood_parasitism/p1/s2"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Both shares are from that one study."
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "A 1903 book says it seeks safety by hiding rather than by flying off.",
+      "on": [
+       "habitat"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Entire temperate North America",
+       "to": "Entire temperate North America"
+      }
+     },
+     {
+      "area": [
+       "MEX",
+       "sub-central-america",
+       "sub-caribbean"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "Mexico, Central America, and West Indies",
+       "to": "Mexico, Central America, and West Indies"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "even to Alaska",
+       "to": "even to Alaska"
+      },
+      "why": "a limit (“even to”): the book says how far the range reaches, so these words fill nothing. Alaska lies inside North America, which is filled whole for other words of the book"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "sometimes Greenland",
+       "to": "sometimes Greenland"
+      },
+      "why": "the book has the bird there only sometimes, so these words fill nothing. Greenland lies inside North America, which is filled whole for other words of the book"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "resident in the South",
+       "to": "resident in the South"
+      },
+      "why": "the book does not say which lands it means by the South: the southern states of the United States, or the south of the whole range. No area is filled for it"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole for the book’s “Entire temperate North America”. That is more land than the book means: the continent is coloured also where it is not temperate, and the book’s “sometimes Greenland” gets no fill of its own. The West Indies are drawn as the Caribbean. The book’s “resident in the South” is not drawn: it does not say which lands are meant.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Caribbean_coot/p1/s1",
+      "from": "Caribbean"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1903, but for Mexico and the Caribbean, marked “All year” for two sentences of Wikipedia’s. No state is marked for the Pacific and south-western United States, where the first line below has the bird all year; the north of South America, in the second line, is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most of North America is home to this migratory bird. In Mexico and in the Pacific and south-western United States it lives all year; regions farther north-east are occupied in the summer breeding season.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter its range reaches south to Panama. As a breeding bird it ranges from marshes in the south of Quebec to North America’s Pacific coast, and south as far as the north of South America.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book gives its range as the whole of temperate North America, “even to Alaska and sometimes Greenland”, with Mexico, Central America and the West Indies. It calls the bird abundant, breeding throughout its range, migratory in the north and resident in the South.",
+      "on": [
+       "range"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The coot is widespread and common. It is sometimes even counted a pest.",
+      "on": [
+       "wp:Conservation_and_threats/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Hunters seldom go after coots: the meat is thought less good than a duck’s. Still, some get shot for sport, especially in the south-eastern United States.",
+      "on": [
+       "wp:Conservation_and_threats/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A coot chick is black, with orange-tipped plumes on the front half of its body. Mothers prefer to feed the chicks whose plumes are brightest.",
+      "on": [
+       "wp:Chick_ornaments/p1/s2",
+       "wp:lead/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A 1903 book: the young hatch in black down, “fantastically striped with bright orange-red”, and the bill is vermilion with a black tip.",
+      "on": [
+       "chicks"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Some females lay eggs in other coots’ nests. But coot parents learn what their own chicks are like from the first one that hatches, and reject a chick that does not fit.",
+      "on": [
+       "wp:Brood_parasitism/p1/s1",
+       "wp:Brood_parasitism/p1/s2",
+       "wp:Brood_parasitism/p3/s2",
+       "wp:Brood_parasitism/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Telling their own chicks apart like this has evolved in only three kinds of bird; the coot is one.",
+      "on": [
+       "wp:Brood_parasitism/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In some places, coots may make up more than 80% of what bald eagles eat.",
+      "on": [
+       "wp:Predation/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book heads its account with a long row of English names: Water-hen, Mud-hen, Marsh-hen, Moor-hen, Pond-hen, Mud-coot, White-bill, Crow-duck, Blue Peter, Flusterer, Splatterer and Shuffler among them.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The name mud hen is still in use: a Minor League Baseball team, the Toledo Mud Hens, has the bird as its mascot.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:In_culture/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Pouldeau is the Cajun word for the coot on Louisiana’s coast. It comes from French poule d’eau, which word for word means water hen.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The last name in the 1903 book’s row is “Pull-doo (Poule d’eau)”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Johann Friedrich Gmelin, a naturalist from Germany, gave the bird its formal description in 1789 and coined the name Fulica americana. In Latin, fulica means coot.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Coots of the Caribbean lack the red on the shield, and were once believed to be a species of their own, the Caribbean coot. In 2016 the American Ornithological Society counted them as a regional form of the American coot.",
+      "on": [
+       "wp:Caribbean_coot/p1/s1",
+       "wp:Caribbean_coot/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "One figure of the 1903 book shows the coot’s right foot; its caption reads “American Coot, right foot. (L. A. Fuertes.)”",
+   "on": [
+    "cap605"
+   ],
+   "why": "the caption of a figure in the book that this page does not show; a reader would look for the picture and not find it"
+  },
+  {
+   "say": "Another figure of the book is lettered “American Coot, nat. size.”",
+   "on": [
+    "cap604"
+   ],
+   "why": "a caption without its figure tells nothing of the bird"
+  },
+  {
+   "say": "A 1903 book: the crissum, the whole edge of the wing and the tips of the secondaries are white.",
+   "on": [
+    "white"
+   ],
+   "why": "crissum and secondaries are words a child of ten does not know, and the page cannot explain them from its sources"
+  },
+  {
+   "say": "A 1903 book: the young are like the grown birds but paler and duller, with much white below; the shield is undeveloped and the bill dingy, without the reddish spots.",
+   "on": [
+    "young"
+   ],
+   "why": "Size and look is full; the article’s words on the young bird are shorter and name its colours"
+  },
+  {
+   "say": "A 1903 book: feet dull olive or a livid yellowish-green, claws black.",
+   "on": [
+    "bill"
+   ],
+   "why": "the lead keeps the bill and the eye from this passage; the page ran long"
+  },
+  {
+   "say": "Early nests hold 9.0 eggs on average, late clutches 6.4.",
+   "on": [
+    "wp:Egg-laying_and_clutch_size/p1/s4"
+   ],
+   "why": "a ruler of its own in a Nesting that is full; the clutch stands as a span with the book’s dozen under it"
+  },
+  {
+   "say": "Whatever the clutch, a brood typically has eight chicks at most; females often lay more, and eggs are often deserted.",
+   "on": [
+    "wp:Incubation_and_hatching/p2/s2",
+    "wp:Incubation_and_hatching/p2/s3"
+   ],
+   "why": "the page ran long; Nesting keeps to the nest, the eggs and the sitting"
+  },
+  {
+   "say": "A lost clutch is often laid again: in one study 68% of the clutches destroyed were replaced in the end.",
+   "on": [
+    "wp:Egg-laying_and_clutch_size/p2/s1",
+    "wp:Egg-laying_and_clutch_size/p2/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The oldest coot known reached 22 years.",
+   "on": [
+    "wp:lead/p1/s6"
+   ],
+   "why": "a record by itself; the sentence speaks of coots and no part had room for it"
+  },
+  {
+   "say": "It moves south between August and December, males and non-breeders ahead of females and young; the way back north runs from late February into the middle of May.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "the page ran long; Range keeps three lines under the map"
+  },
+  {
+   "say": "On the water, coots swim in single file, in broad arcs and in dense groups that turn together.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ],
+   "why": "the sentence lists formations in hard words; the line on flocks says how sociable the bird is"
+  },
+  {
+   "say": "A pair stays together for life, as long as it holds a territory that suits it; courting takes long, with billing, bowing and nibbling.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long; Behaviour is full"
+  },
+  {
+   "say": "Scientists watch coots to follow toxins and pollution in wetlands.",
+   "on": [
+    "wp:Conservation_and_threats/p1/s4"
+   ],
+   "why": "about what people do with the bird; cut for length"
+  },
+  {
+   "say": "Outside the nesting season its regular hunters include bald and golden eagles, great horned owls, American alligators, northern harriers and bobcats.",
+   "on": [
+    "wp:Predation/p1/s5"
+   ],
+   "why": "a list; the bald eagle’s share among the fun facts tells more"
+  },
+  {
+   "say": "It builds several structures in one season: platforms for display, nests for the eggs and nests for the brood. The nests are rafts and need new stuff all the time to stay afloat.",
+   "on": [
+    "wp:Nests/p1/s1",
+    "wp:Nests/p1/s3",
+    "wp:Nests/p2/s2"
+   ],
+   "why": "a good fact; Nesting had its four tiles and the page stood at sixty statements"
+  },
+  {
+   "say": "Its close relative is the Eurasian coot, which fills the same place in Eurasia and Australia.",
+   "on": [
+    "wp:lead/p3/s1"
+   ],
+   "why": "about another bird"
+  },
+  {
+   "say": "Fossil coots from California’s Middle Pleistocene cannot be told from today’s bird.",
+   "on": [
+    "wp:Fossil_record/p1/s1"
+   ],
+   "why": "needs the ages of the earth explained; not for a child of ten"
+  },
+  {
+   "say": "In an aggressive display the male shows a larger ruff of head feathers than the female.",
+   "on": [
+    "wp:lead/p2/s5"
+   ],
+   "why": "the page ran long; Behaviour is full"
+  },
+  {
+   "say": "Cajun cooks use coot, for instance in gumbo that duck hunters make at home.",
+   "on": [
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "about cooking, not about the living bird"
+  },
+  {
+   "say": "Where water stays open through the winter, it is often there all year.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the first Range line already says where it lives all year"
+  },
+  {
+   "say": "Birds are known to have got as far north as Iceland and Greenland.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "the book’s “sometimes Greenland” stands in the third Range line"
+  },
+  {
+   "say": "When researchers clipped the bright plumes of some chicks, the parents preferred the chicks that kept theirs.",
+   "on": [
+    "wp:Chick_ornaments/p1/s5"
+   ],
+   "why": "an experiment; the fun fact says what the mothers do"
+  },
+  {
+   "say": "It defends its eggs fairly aggressively.",
+   "on": [
+    "wp:Predation/p1/s1"
+   ],
+   "why": "cut for length: the page stood over sixty statements"
+  },
+  {
+   "say": "A stressed male has two more calls and a stressed female one, each written out in the article.",
+   "on": [
+    "wp:Vocalizations/p1/s4"
+   ],
+   "why": "the alarm calls of the two sexes stand on the page; more written calls add little"
+  },
+  {
+   "say": "Coots mate in May and June.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 34–43 cm; the 1903 book 14.00–16.00, which the data file reads as inches (35.6–40.6 cm) and which lies inside Wikipedia’s span. Wikipedia’s stands as the large figure, the book’s as a row of the ruler. The passage itself names no unit beside the figure.",
+  "The wingspan: Wikipedia gives 58 to 71 cm; the book’s “extent” of 23.00–27.00 (58.4–68.6 cm) lies inside it. The row calls the book’s extent “wings spread”. The card prints 61; not shown.",
+  "The clutch: the article’s opening has coots generally laying 8–12 eggs, and the hedge stands far before the figure, so it is kept in the name over the figure. The 1903 book says “about a dozen”, shown under it. The article also gives averages for early and late nests (9.0 and 6.4); they are among the candidates.",
+  "The spot on the shield: one sentence of the article calls it red, another has a spot of reddish brown there as a rule; the page says usually reddish-brown. A later paragraph of the article says the spot (the callus) is not counted a part of the shield; the page does not go into that. The 1903 book speaks of reddish-black marks near the end of the bill and at the base of the frontal plate.",
+  "The book says “frontal plate”, the article “frontal shield”; the page keeps each source’s word. That the plate swells for the breeding season the book gives as hearsay (“it is said”); the page says so.",
+  "The chick: the book has black down striped with bright orange-red and a vermilion bill tipped black; the article has orange-tipped plumes on the front half of the body. Both stand in the first fun fact, each as its source’s.",
+  "The map, North America: the book says “Entire temperate North America”. By the rule of names a part of a continent that is named by the continent fills the continent whole; only “interior North America” has a ruling, and a writer adds none. So the continent of the map’s set is filled, from Greenland to Panama: more than the book means. Greenland (the book: “sometimes”) and Alaska (“even to”) get no fill of their own and are listed as named and not drawn, yet both are coloured as parts of the continent. The line under the legend says that the words on Greenland get no fill of their own; that the land lies inside the filled continent stands in the box “About this map”. A first wording of that line said outright that Greenland is filled; a second reader could not settle it from the legend, which lists Greenland as not drawn.",
+  "The map, the South: a first form drew “resident in the South” as “All year” on the southern states of the United States. A second reader doubted it: after Mexico, Central America and the West Indies, “the South” may be the south of the whole range. The words are now listed as named and not drawn, and the line under the legend says so; the third Range line still gives the book’s words.",
+  "The map, Wikipedia’s places: Mexico is marked “All year” for the sentence of the opening that has the bird there year-round (clause “named”); the Caribbean is marked “All year” for the sentence on the coots resident there, which were once split off as the Caribbean coot (clause “named”). Not added: the Pacific and south-western United States (the set has no area of that name, and the United States filled whole as “All year” would say too much); Panama as a winter land (an end of the winter range; told in a line); Quebec and British Columbia (each named for its south only, as an end of a range or as a winter land, and one province marked alone would mislead); the north of South America (an end; a whole continent filled for its northern edge would say too much); Greenland and Iceland (stray birds).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. Two sentences of the article state the same status and no year; both are named in status_read.",
+  "Food has no picture. The main foods (water plants, algae) and fish and molluscs have no picture in the build; a beetle under “insects” alone would set a side dish in the first place.",
+  "The two captions among the book’s passages (Figs. 604 and 605) belong to figures the page does not show; neither is used. The passage on the white of the plumage (“crissum”, “secondaries”) is not used either.",
+  "The book’s passage on the grown bird begins “Adult ♂ ♀”; the page says “male and female alike” for the two signs.",
+  "The eggs: the book’s passage on their look begins in the middle of a sentence, after the eggs’ measures, which the builder left out because one stroke between two figures could not be read for certain; the line cites the passage before it too, which holds the word “Eggs”.",
+  "“Some females lay eggs in other coots’ nests” rests on the article’s section on brood parasitism, which calls it conspecific (within the species) and counts the eggs that females laid in a nest not theirs.",
+  "The two shares of eggs laid in strange nests are from one study of 4 years; the names of the rows say so, as a second reader asked. “Parasitized” in one row’s name is the article’s word. A note that explained it was doubted, because its sentence does not define the word; the other row and the second fun fact tell what is meant.",
+  "Not used from Wikidata: the range map image (no source; a page reads nothing from a map of someone else’s).",
+  "Length: 60 statements and about 1,350 words on the face; the map with its legend and its two lines takes about 300 of them. What was cut for length is among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_and_threats/p1/s1",
+   "why": "the same status as Wikidata’s, given as the Red List’s; the sentence names no year"
+  }
+ ]
+}

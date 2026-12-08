@@ -1,0 +1,26 @@
+{
+ "bird": "Ardeola ralloides",
+ "files": {
+  "sections/wikipedia/Squacco_heron.html": {
+   "url": "https://en.wikipedia.org/wiki/Squacco_heron",
+   "fetched": "2026-12-06T17:07:17Z",
+   "bytes": 155230,
+   "sha256": "58adf4b06b0144b9e39983e0ca4d5b513c2c97db0a7cccfc14735a964e8106dd",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q191394.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q191394.json",
+   "fetched": "2026-12-05T02:57:16Z",
+   "bytes": 181803,
+   "sha256": "30ea925a55d09d0252f2fe7f17c26544499500cb380b3a5dc50730f49aa9646b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q191394.html": {
+   "url": "https://www.wikidata.org/wiki/Q191394",
+   "fetched": "2026-12-06T17:07:38Z",
+   "bytes": 635680,
+   "sha256": "35efd86f85351682f9d34cbadb6146cb38eca93b0b042e459c9610061b79315d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

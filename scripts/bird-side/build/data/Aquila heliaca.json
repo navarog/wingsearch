@@ -1,0 +1,561 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aquila heliaca",
+ "common": "Eastern Imperial Eagle",
+ "card": {
+  "id": 103,
+  "common": "Eastern Imperial Eagle",
+  "set": "european",
+  "points": 7.0,
+  "wingspan_cm": 200,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "rodent": 3
+  },
+  "food_or": false,
+  "food_alt": true,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This was the heraldic bird of several monarchies, but very few of them remain.",
+  "power": "For each [rodent] in this bird's cost, you may pay 1 [card] from your hand instead. If you do, tuck the paid [card] behind this card.",
+  "color": "white",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 345,
+   "page": "334",
+   "lines": [
+    [
+     345,
+     35
+    ],
+    [
+     345,
+     35
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 345,
+     "page": "334",
+     "text_layer": "1201. Aquila heliaca. The Imperial Eagle .",
+     "text": "1201. Aquila heliaca. The Imperial Eagle.",
+     "differences": [
+      {
+       "text_layer": "Eagle .",
+       "scan": "Eagle."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Imperial Eagle”, Aquila heliaca",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n345/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 346,
+   "page": "335",
+   "lines": [
+    [
+     346,
+     36
+    ],
+    [
+     346,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "335",
+     "text_layer": "Length of male about 29; tail 11*5; wing 22; tarsus 3*6; bill from gape to point 2*4; of females—length about 31; tail 13; wing 24.",
+     "text": "Length of male about 29; tail 11·5; wing 22; tarsus 3·6; bill from gape to point 2·4; of females—length about 31; tail 13; wing 24.",
+     "differences": [
+      {
+       "text_layer": "11*5",
+       "scan": "11·5"
+      },
+      {
+       "text_layer": "3*6",
+       "scan": "3·6"
+      },
+      {
+       "text_layer": "2*4",
+       "scan": "2·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 346,
+   "page": "335",
+   "lines": [
+    [
+     346,
+     39
+    ],
+    [
+     346,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "335",
+     "text_layer": "From Central and South-eastern Europe to China, ranging north to Southern Siberia.",
+     "text": "From Central and South-eastern Europe to China, ranging north to Southern Siberia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 346,
+   "page": "335",
+   "lines": [
+    [
+     346,
+     40
+    ],
+    [
+     346,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "335",
+     "text_layer": "The Imperial Eagle is chiefly a winter visitor to India, hut breeds in the extreme North-west and perhaps occasionally in the North-west Provinces, or even, according to Jerdon, in the Deccan.",
+     "text": "The Imperial Eagle is chiefly a winter visitor to India, but breeds in the extreme North-west and perhaps occasionally in the North-west Provinces, or even, according to Jerdon, in the Deccan.",
+     "differences": [
+      {
+       "text_layer": "hut breeds",
+       "scan": "but breeds"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 346,
+   "page": "335",
+   "lines": [
+    [
+     346,
+     43
+    ],
+    [
+     346,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "335",
+     "text_layer": "Except locally it is a rare bird, being most common on the Indo-G-angetic plain.",
+     "text": "Except locally it is a rare bird, being most common on the Indo-Gangetic plain.",
+     "differences": [
+      {
+       "text_layer": "Indo-G-angetic",
+       "scan": "Indo-Gangetic"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 346,
+   "page": "335",
+   "lines": [
+    [
+     346,
+     47
+    ],
+    [
+     346,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "335",
+     "text_layer": "Habits , Sfc, A sluggish heavy bird, often seen sitting on trees, sometimes on the ground in open country.",
+     "text": "Habits, &c. A sluggish heavy bird, often seen sitting on trees, sometimes on the ground in open country.",
+     "differences": [
+      {
+       "text_layer": "Habits , Sfc, A",
+       "scan": "Habits, &c. A"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 346,
+   "page": "335",
+   "lines": [
+    [
+     346,
+     48
+    ],
+    [
+     346,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "335",
+     "text_layer": "It feeds much on carrion, though it also kills small mammals, birds, and lizards for food.",
+     "text": "It feeds much on carrion, though it also kills small mammals, birds, and lizards for food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 346,
+   "page": "335",
+   "lines": [
+    [
+     346,
+     50
+    ],
+    [
+     346,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "335",
+     "text_layer": "It lays, as a rule, two eggs in the usual large nest of sticks lined with a few green leaves, and generally placed on a tree.",
+     "text": "It lays, as a rule, two eggs in the usual large nest of sticks lined with a few green leaves, and generally placed on a tree.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 347,
+   "page": "336",
+   "lines": [
+    [
+     347,
+     2
+    ],
+    [
+     347,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "336",
+     "text_layer": "The eggs vary from unspotted greyish white to white greatly blotched with rufous, but are generally either white or but faintly coloured; they measure about 3 by 2*2, Indian examples about 2*7 by 2*00.",
+     "text": "The eggs vary from unspotted greyish white to white greatly blotched with rufous, but are generally either white or but faintly coloured; they measure about 3 by 2·2, Indian examples about 2·7 by 2·09.",
+     "differences": [
+      {
+       "text_layer": "2*2",
+       "scan": "2·2"
+      },
+      {
+       "text_layer": "2*7",
+       "scan": "2·7"
+      },
+      {
+       "text_layer": "2*00",
+       "scan": "2·09"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n347/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size3",
+     "range1",
+     "range2",
+     "habitat1",
+     "habits1",
+     "food1",
+     "nest1",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 345,
+   "parts": [
+    "B. M. i, p. 238; Blanford, Ibis , 1894, p. 283."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 345,
+   "parts": [
+    [
+     "Zool. ii, pi.",
+     "partim; id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 345,
+   "parts": [
+    [
+     "Ibis, 1871, p.",
+     "Eume, 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 345,
+   "parts": [
+    "F. i, p. 157; St. John, Ibis, 1889, p. 152."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 345,
+   "parts": [
+    "P. Z. 8. 1872, p. 503; Anderson, ibid. p. 620."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 345,
+   "parts": [
+    [
+     "B. xv, p. 5;",
+     "p. 283),"
+    ],
+    {
+     "leaf": 346,
+     "p": [
+      "335 1873, p.",
+      "Frus, Beng."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 346,
+   "parts": [
+    [
+     "Coloration, Adult, Lanceolate",
+     "and position."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 346,
+   "parts": [
+    [
+     "Bill bluish horny;",
+     "feet yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size3",
+  "range1",
+  "range2",
+  "habitat1",
+  "habits1",
+  "food1",
+  "nest1",
+  "nest2"
+ ]
+}

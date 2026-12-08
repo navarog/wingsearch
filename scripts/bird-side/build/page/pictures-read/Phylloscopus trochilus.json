@@ -1,0 +1,25 @@
+{
+ "bird": "Phylloscopus trochilus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf195",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small, slim bird perched on a bare, slanting branch, seen from the side and facing left. It has a thin pointed bill, a dark eye, a pale throat and belly, darker wings and a long tail; behind it are feathery sprays of foliage, and below it tufts of grass beside water.",
+   "agrees": true,
+   "remark": "The figure is a black-line engraving on cream paper of a small, slender songbird standing upright on a bare branch that slants up to the left, seen in side view with its head to the left; the thin pointed bill, dark eye, white throat and belly, darker scaled wing and fairly long dark tail are all there, with feathery sprays behind it to the right, grass tufts below and lined water at the lower right. Nothing in the line is absent from the picture. It leaves out the narrow pale ring round the eye, the grey-shaded head and back, the long thin legs gripping the branch, and that the branch is forked and rises from a gnarled, broken stump at the water's edge.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf195",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 69, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top of the page is 69, beside the running head SYLVIINAE, and the figure stands in the upper part of the page, above the heading THE WILLOW-WREN and the text. I searched all four enlarged quarters, including the tangle of roots and grass at the lower left and the water and branch end at the lower right, and found no name, initials or monogram, only engraved strokes, so 'no maker's name was read' holds. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

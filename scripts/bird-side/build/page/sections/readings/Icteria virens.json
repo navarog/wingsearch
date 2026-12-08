@@ -773,6 +773,20 @@
    "rests_on": [
     "wp:lead/p1/s2"
    ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "bb86126f27d12d1f6ffe1f485c827f0bc9473e959ecac0b96503abba505184c5",
+   "note": "The picture under “insects” is a scarab beetle, judged a “stand-in” for the word, and the sentence says the bird “feeds on insects”. The line only says the beetle stands for insects and claims no beetle diet.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
   }
  ]
 }

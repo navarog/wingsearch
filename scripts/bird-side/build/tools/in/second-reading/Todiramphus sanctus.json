@@ -1,0 +1,72 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Sp. 63. and the Latin name in full capitals as given; the English name on the second line is in capitals and small capitals (type style).",
+   "words": "Sp. 63. TODIRHAMPHUS SANCTUS. Sacred Kingfisher."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "It does not inhabit Tasmania."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "through- / out is divided at a line end.",
+   "words": "It is a summer resident in New South Wales and throughout the southern portion of the continent, retiring northwards after the breeding-season."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The gaiety of its plumage renders it a conspicuous object in the bush: its loud piercing call, also, often betrays its presence, particularly during the season of incubation, when the bird becomes more and more clamorous as the tree in which its eggs are deposited is approached by the intruder."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The note most frequently uttered is a loud pee-pee, continued at times to a great length, resembling a cry of distress."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It sits very upright, generally perching on a small dead branch for hours together, merely flying down to capture its prey, and in most instances returning again to the site it has just left."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It greedily devours mantes, grasshoppers, caterpillars, lizards, and very small snakes, all of which are swallowed whole, the latter being killed by beating their heads against a stone or other hard substance, after the manner of the Common Kingfisher."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "crus- / taceous is divided at a line end.",
+   "words": "Specimens killed in the neighbourhood of salt-marshes had their stomachs literally crammed with crabs and other crustaceous animals; while intent on the capture of which it may be observed sitting silently on the low mangrove-bushes skirting the pools which every receding tide leaves either dry or with a surface of wet mud, upon which crabs are to be found in abundance."
+  },
+  "food4-1": {
+   "same": true,
+   "words": "I have never seen it plunge into the water after fish like the true Kingfishers, and I believe it never resorts to that mode of obtaining its prey."
+  },
+  "food5-1": {
+   "same": true,
+   "note": "Ligature in larvæ as given.",
+   "words": "On the banks of the Hunter its most favourite food is the larvæ of a species of ant, which it procures by excavating holes in the nests of this insect which are constructed around the boles"
+  },
+  "food5-2": {
+   "same": true,
+   "note": "ex- / crescences is divided at a line end.",
+   "words": "and dead branches of the Eucalypti, and which resemble excrescences of the tree itself."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "One stray mark, read as a speck but not with full certainty: between spouts and of, at the top of the line, there is a faint pale hairline tick. It is paler and thinner than the type and has not the form of an apostrophe of this fount, so I take it for a mark in the paper and not for print. pinky- / white falls at a line end, so the hyphen the words give cannot be told apart from a line-end division; the hyphen itself is printed. recept- / acle is divided at a line end. The hanging hyphen of gum- and the ligature in Angophoræ are as given.",
+   "words": "The season of nidification commences in October and lasts till December, the hollow spouts of the gum- and boles of the apple-trees (Angophoræ) being generally selected as a receptacle for the eggs, which are four or five in number, of a pinky-white, one inch and a line in length, and ten lines in diameter."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "The print does read Kingsfisher, with an s after the g, as the words give it.",
+   "words": "Kingsfisher of the Colonists."
+  },
+  "range0-1": {
+   "same": true,
+   "words": "The Sacred Kingfisher is very generally dispersed over the Australian continent."
+  },
+  "food0-1": {
+   "same": true,
+   "words": "Its food is of a very mixed character, and varies with the nature of the localities it inhabits."
+  }
+ }
+}

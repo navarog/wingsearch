@@ -1,0 +1,89 @@
+{
+ "bird": "Falco vespertinus",
+ "fills": [
+  {
+   "area": "HUN",
+   "kind": "breeds",
+   "words": "Hungary it breeds in considerable numbers",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "breeds in Siberia",
+   "fact": "map2"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "Russia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "UKR",
+   "kind": "breeds",
+   "words": "Ukraine, Romania",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ROU",
+   "kind": "breeds",
+   "words": "Ukraine, Romania",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-africa",
+   "kind": "winters",
+   "words": "southern and eastern Africa",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-eastern-africa",
+   "kind": "winters",
+   "words": "southern and eastern Africa",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "merely a summer-visitor to Europe, in the eastern portions of which it has an extensive northerly range, though in the west its appearance is irregular",
+   "why": "the book parts the continent: a wide range in its eastern portions, an irregular appearance in the west. A side of a continent, told by a direction, is no area of the map’s set, and the whole is not filled for one side",
+   "fact": "nd1"
+  },
+  {
+   "words": "It has been found in the south of Sweden, and as far north as lat. 65° in Finland; but Dr. Menzbier thinks that it has only extended its migration to the northern provinces of Russia within the last fifty years",
+   "why": "of Sweden and Finland the book says only that it has been found there, with a limit for Finland (“as far north as”); of Russia it gives one man’s opinion of when the bird’s migration reached the northern provinces",
+   "fact": "nd2"
+  },
+  {
+   "words": "as far as Yeneseisk and even Lake Baikal",
+   "why": "a limit (“as far as”): a town and a lake that say how far east it breeds in Siberia",
+   "fact": "nd3"
+  },
+  {
+   "words": "South-eastern Europe; while in the Danubian provinces",
+   "why": "a part of a continent told by a direction, and provinces named for a river; no area of the map’s set has either name",
+   "fact": "nd4"
+  },
+  {
+   "words": "westward it is only a straggler, and in Spain it is rare, though it has visited the Canaries in spring",
+   "why": "a direction in which the book calls it only a straggler; of the two lands named there, it is rare in one and has visited the other",
+   "fact": "nd5"
+  },
+  {
+   "words": "In winter it is found in Africa down to Damara Land",
+   "why": "the book gives the continent an end (“down to”): filled whole, Africa would hold the lands south of that end, which the book’s words set apart",
+   "fact": "nd6"
+  },
+  {
+   "words": "On migration our species is found in Asia Minor",
+   "why": "the book has the bird there on migration: a land it passes through, and the map has no colour for that",
+   "fact": "nd7"
+  }
+ ]
+}

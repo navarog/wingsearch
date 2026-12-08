@@ -1,0 +1,804 @@
+{
+ "bird": "Merops apiaster",
+ "slug": "european-bee-eater",
+ "name": "European Bee-Eater",
+ "sources": {
+  "wikipedia": "European_bee-eater",
+  "wikidata": "Q170718"
+ },
+ "why": [
+  "The lead is the bee-eating: the bird is named for it in English, in Greek and in Latin, and the article is fullest on how a bee is caught, how the sting comes out and how many bees go down in a day. The shares of honey bees in its food stand on one ruler.",
+  "The quarrel with beekeepers stands under Conservation, which is titled for it: the article names no threat and no trend, and the 1899 book tells how the bird was hated and netted in Spain. Habitat was a single sentence and stands with Range under “Where it lives”. The map is the 1899 book’s, with three lands added from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf487",
+  "alt": "An old black-and-white engraving of a slim bird perched on a broken branch and seen from the side, with a long, thin, slightly down-curved bill, a dark stripe through the eye and a dark band below its pale throat. Its long tail ends in pointed feathers; far behind it stand a small thatched building, a fence with a gate, and trees.",
+  "credit": "From Saunders, 1899, p. 283, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bee hunter",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Bee-eaters, as their name says, eat mainly insects, and above all hornets, wasps and bees. They catch them in the air, flying out from an open perch.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Before it eats a bee it gets rid of the sting, by beating the insect again and again against something hard.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "One bird can eat about 250 bees in a day.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Even so, the article calls its effect on bee populations small.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long it can get",
+       "stat": {
+        "id": "len",
+        "fig": "27–29",
+        "unit": "cm",
+        "as": "27–29 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How much it can weigh",
+       "stat": {
+        "id": "weight",
+        "fig": "44–78",
+        "unit": "g",
+        "as": "44–78 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A slender bird, rich in colour: brown and yellow above, with green wings and a black beak.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1899 book gives the grown male a bright yellow throat with a black band, greenish-blue under parts and a green tail.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "That length counts in two long feathers in the middle of the tail. Outside the breeding season the bird is much duller and lacks them.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "The prey that matters most in its food is Hymenoptera (the article’s word): for the most part European honey bees.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "These in its food, a Spanish study",
+        "stat": {
+         "id": "spain",
+         "fig": "69.4–82",
+         "unit": "%",
+         "as": "69.4% to 82%",
+         "on": [
+          "wp:Feeding/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "meal",
+      "say": "In a eucalyptus forest east of Tripoli, in Libya, a study found the average meal of the birds to be honey bees for 90.8% and beetles for 9.2%.",
+      "on": [
+       "wp:Predation_of_honey_bees/p2/s2",
+       "wp:Predation_of_honey_bees/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book says it also kills great numbers of wasps, locusts, grasshoppers, beetles and other insects.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–8",
+        "unit": "eggs",
+        "as": "five to eight spherical white eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "food1",
+         "from": "generally 5–6 in number",
+         "to": "generally 5–6 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Weeks the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "3",
+        "unit": "weeks",
+        "as": "about three weeks",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a fairly long tunnel in a sandy bank, for choice near a river’s shore. The birds nest in colonies, usually starting when May begins.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book says banks beside rivers may be seen honeycombed with its holes, and that the digging sometimes wears the bird’s bill down.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white and round like a ball. They are laid around the start of June, and both parents look after them.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hole1",
+      "say": "On the great plains below Seville, an 1899 book says, the holes often go slanting or even straight down into the ground.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "hole1q",
+      "quote": "size1",
+      "from": "the shafts vary",
+      "to": "feet in depth"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a sociable bird. Besides nesting in colonies, it feeds and roosts in company.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "When courting, a male keeps the small catches for himself and gives the large ones to the female.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Farthest it feeds from its colony",
+       "stat": {
+        "id": "radius",
+        "fig": "12",
+        "unit": "km",
+        "as": "12 km",
+        "on": [
+         "wp:Predation_of_honey_bees/p1/s2"
+        ]
+       },
+       "whose": "Only when food is short."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The birds do not make for a beekeeper’s hives on purpose, studies show. Their insects are caught over meadows and pastures.",
+      "on": [
+       "wp:Predation_of_honey_bees/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "They go in among the hives only in cold, rainy spells, when the bees stay in and other insects are harder to spot.",
+      "on": [
+       "wp:Predation_of_honey_bees/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its usual call is mellow and liquid, with a burr in it. The article writes it “prreee” or “prruup”.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book writes the note as a sharp “quilp”, and calls the flight light and undulating.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-RUE",
+       "TUR",
+       "GRC",
+       "ITA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range6",
+       "from": "In Southern Russia",
+       "to": "in Southern Italy"
+      }
+     },
+     {
+      "area": "su-ESX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range6",
+       "from": "in the Spanish Peninsula it swarms",
+       "to": "in the Spanish Peninsula it swarms"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range7",
+       "from": "in North Africa",
+       "to": "in North Africa"
+      },
+      "why": "a part of a continent, told by a direction; the map’s set has no area of just that name"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range7",
+       "from": "as far south as Cape Colony",
+       "to": "as far south as Cape Colony"
+      },
+      "why": "a limit (“as far south as”): the book says how far south it is found in winter"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "Eastward, it reaches",
+       "to": "in winter"
+      },
+      "why": "a direction and two ends of the range (“eastward, it reaches”); the first is a range of mountains"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "said to have bred in Central and Southern Germany",
+       "to": "in the north of France"
+      },
+      "why": "the book only has it “said to have bred” in these two places, and adds that north of the Alps it nests only exceptionally"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "in Languedoc and Provence",
+       "to": "in Languedoc and Provence"
+      },
+      "why": "no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range1",
+       "from": "south of Derbyshire in England",
+       "to": "Pembrokeshire in Wales"
+      },
+      "why": "a limit (“south of”): the book says where the birds on record were got, over thirty since 1793 and chiefly on the spring migration"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range7",
+       "from": "It visits the Canaries and Madeira",
+       "to": "It visits the Canaries and Madeira"
+      },
+      "why": "the book says only that the bird visits these islands; the map has no colour for a visit"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Russia in Europe and Italy are filled whole, though the book says only their south; for the Spanish Peninsula, mainland Spain. The Canaries and Madeira, which the book says it visits, are not drawn, nor the Danube’s valley and the Mediterranean’s basin as places of their own. “About this map” lists other places the book names that are not drawn.",
+    "on": [
+     "range6",
+     "range7"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-western-asia",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "western Asia"
+     }
+    },
+    {
+     "area": [
+      "sub-northern-africa",
+      "sub-southern-africa"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "northern and southern Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for Western Asia, Northern Africa and Southern Africa, which a sentence of Wikipedia’s adds. Central Europe and tropical Africa, named in the lines below, are not marked as such.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "No other bee-eater has so large a range. It breeds in central and southern Europe, in western Asia, and in Africa in both the north and the south.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The birds of southern Africa stay there. All the others are strong migrants and spend the winter in tropical Africa.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In spring some fly on past their usual range to the north, and now and then the species breeds in northern Europe.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1899 book says the first on record killed in Britain was got in Norfolk in June 1793, and over thirty more since, chiefly on spring migration.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It nests where the climate is warmer and the country open.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and beekeepers",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1899 book says sackfuls of the birds were caught in Spain, where the peasants hated them for the harm done to their many hives.",
+      "on": [
+       "food2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A net was spread over the face of a bank the birds were using, and water was poured into a trench cut some way behind it.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Worker bees eaten, where it lives",
+       "stat": {
+        "id": "workers",
+        "fig": "1",
+        "unit": "%",
+        "as": "less than 1%",
+        "on": [
+         "wp:Feeding/p2/s4"
+        ],
+        "q": "under"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Some beekeepers use kites made to look like falcons to keep the birds off, since bee-eaters fear falcons, which prey on them.",
+      "on": [
+       "wp:Predation_of_honey_bees/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A colony of bee-eaters in a wall of sand by a river was chosen as a possible front picture for the 20-euro banknote’s redesign in the 2020s.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In a study in a eucalyptus forest in Libya, the bees’ rate of gathering food was in some cases higher with the birds present than without them.",
+      "on": [
+       "wp:Predation_of_honey_bees/p2/s2",
+       "wp:Predation_of_honey_bees/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Many beekeepers believe the opposite: that the birds keep worker bees inside the hive through much of the day.",
+      "on": [
+       "wp:Predation_of_honey_bees/p2/s1",
+       "wp:Predation_of_honey_bees/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name says “bee-eater” twice. Merops is the Ancient Greek word for a bee-eater, and apiaster the Latin one, made from apis, a bee.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described it in 1758 under the name it still has, Merops apiaster.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In one study, bee-eaters fed a mix of dragonflies and bees turned food into body weight more efficiently than on either alone.",
+   "on": [
+    "wp:Feeding/p3/s1"
+   ],
+   "why": "the page ran long; the two fun facts kept are about the bird among people"
+  },
+  {
+   "say": "On average it weighs 52 g.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the span of the weight is shown; the page had too many statements"
+  },
+  {
+   "say": "Wikidata gives 20 days on the eggs, and names the British Trust for Ornithology as its source.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "agrees with the article’s figure, about three weeks, which stands on the face"
+  },
+  {
+   "say": "Most males keep to one mate; now and then one with two has been met.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "hard to say plainly to a child of ten, and Behaviour is full"
+  },
+  {
+   "say": "The moult of grown birds starts in midsummer (June or July) and ends by August or September; a second one, in Africa in winter, brings the breeding dress.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ],
+   "why": "a detail of plumage; Size and look has its three tiles"
+  },
+  {
+   "say": "A young bird looks like a grown one out of the breeding season, with less variety in the colours of its feathers.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "a fine point of plumage; the page ran long"
+  },
+  {
+   "say": "Male and female look alike, but the female’s shoulder feathers tend to be greener and less golden.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "a fine point; the page ran long"
+  },
+  {
+   "say": "Where hives are put near a colony, more honey bees get eaten, because more are about.",
+   "on": [
+    "wp:Predation_of_honey_bees/p1/s1"
+   ],
+   "why": "the page ran long; Behaviour says that the birds do not seek the hives out"
+  },
+  {
+   "say": "Bees are taken more when they are queening, and when migration peaks: late March to the middle of April, and the middle of September.",
+   "on": [
+    "wp:Predation_of_honey_bees/p3/s1"
+   ],
+   "why": "“queening” cannot be explained from the sources at hand"
+  },
+  {
+   "say": "Hives under or near trees, or below overhead wires, are more at risk: from such perches the birds drop on insects in flight.",
+   "on": [
+    "wp:Predation_of_honey_bees/p3/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Another way to keep them off is a device that plays the sounds of birds of prey that hunt bee-eaters.",
+   "on": [
+    "wp:Predation_of_honey_bees/p4/s2"
+   ],
+   "why": "the kites are the plainer picture, and Conservation has its four tiles"
+  },
+  {
+   "say": "An 1899 book: the eggs lie on bare earth in a smaller chamber at the end of the hole, later ringed with castings and the wing-cases of beetles.",
+   "on": [
+    "size1",
+    "food1"
+   ],
+   "why": "the page ran long; the book’s tunnels and their depth are shown"
+  },
+  {
+   "say": "An 1899 book calls the eggs pure glossy white and nearly globular, 1 inch by nine tenths of an inch.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article says the same of colour and shape; the book’s measure is in inches and is no figure of the data"
+  },
+  {
+   "say": "An 1899 book gives the wing as 6 inches, which is 15.2 cm.",
+   "on": [
+    "number1"
+   ],
+   "why": "a folded wing means little to a child; the book’s length stands behind the “i” of the length"
+  },
+  {
+   "say": "An 1899 book has it reach the Altai Mountains in summer and north-western India in winter, and go as far south as Cape Colony in winter.",
+   "on": [
+    "habitat1",
+    "range7"
+   ],
+   "why": "ends of the range as an 1899 book knew them; the article names only tropical Africa for the winter, and that stands on the face (see the doubts)"
+  },
+  {
+   "say": "An 1899 book heads its account “The Bee-eater”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "says little; Its names keeps the meaning of the scientific name"
+  },
+  {
+   "say": "Its family, the Meropidae, are the bee-eaters.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The choice for the banknote was made by the governing council of Europe’s central bank, helped by an advisory group.",
+   "on": [
+    "wp:In_culture/p1/s1"
+   ],
+   "why": "about a bank, not about the bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 27–29 cm, the long tail feathers counted in; the 1899 book 11·25 inches, which is 28.6 cm and lies inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: the article has none. Wikidata’s 0.47 metre (its source is a paper on flight speeds) is shown and named as Wikidata’s. The game card prints 38 cm, which a page does not show; the two do not agree, and the page cannot settle it.",
+  "The clutch: Wikipedia has five to eight, the 1899 book generally 5–6. Both are shown. Wikidata’s “litter size” is 6.3, a number with a fraction and by its look a mean: not shown.",
+  "Days on the eggs: the article says about three weeks; Wikidata’s 20 days agrees and is kept among the candidates.",
+  "Wikidata’s only mass is 6.5 gram, marked “birth weight”; it is not shown. The grown bird’s weight is Wikipedia’s.",
+  "“Can”: the article says the bird can reach its length and can weigh its weight; the generator knows no hedge in those words, so the names over the two figures carry the “can”.",
+  "The 250 bees of a day: “bees” is no unit the generator knows, so the figure stands in a line of the lead. A request for the unit is written.",
+  "No food pictures: the build has no picture of a bee, a wasp, a hornet or a dragonfly, and a row of pictures without the main food would mislead. The foods are said in lines; a request is written.",
+  "The shares of its food: the first row’s sentence says “these”, which the sentence before it makes Hymenoptera, mostly honey bees; the row is named “These …” and stands right under the line that names them. The two shares of the average meal come from a study in Libya; they stand in a line that names the study’s place and cites the sentence that tells it.",
+  "Hymenoptera: the article’s word for the main prey. The sources at hand do not explain it, so the page marks it as the article’s word and adds only what its sentence adds.",
+  "Winter: the article has all but the birds of southern Africa winter in tropical Africa; the 1899 book has the bird reach north-western India in winter. The article’s stands on the face; the book’s is among the candidates and in “About this map”.",
+  "The beekeepers: the 1899 book says the bird was hated for its ravages on hives; the article says its effect on bee populations is small and that where it lives fewer than one worker bee in a hundred is eaten. Both are shown, each with its source.",
+  "The map, Russia: the book says Southern Russia. It is drawn as Russia in Europe, filled whole, as on the other pages of this half that have a book’s south or north of Russia; the line under the legend says the book means only the south.",
+  "The map, Turkey and Italy: the Turkey of 1899 was a wider land than the area of that name in the map’s set, which is what is filled. Italy is filled whole for Southern Italy.",
+  "The map, the Spanish Peninsula: read as the old name of the peninsula that holds Spain and Portugal. A first build filled the main parts of both; a second reader doubted Portugal, which the book’s words do not name, and that fill was taken out. The mainland of Spain is filled (the main part, since the book names the Canaries by themselves); Portugal is not.",
+  "The map, the Canaries and Madeira: the book says the bird visits them. They are not drawn: the map has no colour for a visit.",
+  "The map, North Africa: a first build filled the set’s Northern Africa as “Lives” for the book’s words. A second reader doubted it: the area as the set has it holds Sudan, and the book’s North Africa may not. The book’s fill was taken out, and its words stand among the places not drawn. The same area is filled as “Breeds” for the article’s opening sentence, which names the north of Africa among the breeding lands (clause “named”); by the rule of the named lands it is filled whole, Sudan included. So the land is drawn for the newer source and not for the book, and a reader of the page should know that the set’s area is wider than either source need mean.",
+  "The map, Wikipedia’s places: Western Asia, Northern Africa and Southern Africa are added as “Breeds” for the article’s opening (clause “named”: the direction before each name is part of the land’s own name in the map’s set). Western Asia in the set takes in Arabia; Turkey inside it keeps the book’s “Lives”. Southern Africa stands apart from the other fills: the sentence names it outright among the breeding lands and has no word of a cut-off population, so it is filled; the sentence after it calls those birds resident. Southern Europe is not added, because the generator refuses a fill that would paint over the book’s Italy; central Europe and tropical Africa are no areas of the set.",
+  "The map, not drawn: North Africa for the book (see above), Germany and the north of France (the book has only “said to have bred”), Languedoc and Provence (no area by those names, and the book does not say “France” of them), England and Wales (birds got on migration, named with a limit), Cape Colony, the Altai and north-western India (ends of the range). The valley of the Danube and the basin of the Mediterranean are named in the line under the legend.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, a threat or a trend, so Conservation holds the status and the bird’s standing with beekeepers.",
+  "The lead: bee-eating is taken as what the bird is known for; its colours stand under Size and look. The article’s sentence on the food speaks of bee-eaters, not of this species by name; a second reader doubted a first wording that began “It eats”, and the line now speaks of bee-eaters as the sentence does.",
+  "Not used from Wikidata: the range map image and the six “main food source” statements (bee, wasps, termite, Odonata, butterfly, beetle), none of which names a source.",
+  "Length: 59 statements and about 1,050 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 250 of them. The cuts made for length are among the candidates."
+ ]
+}

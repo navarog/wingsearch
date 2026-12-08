@@ -1,0 +1,1062 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Starlings are very sociable, above all in autumn and winter. Near their roosts they may form huge, noisy flocks: murmurations.",
+   "key_sha256": "cfd44b7a5150ec47bc828c542856095c84d07302c04e4251ebd8eeb6a4eab586",
+   "note": "Matches \"highly gregarious species […]\" and \"huge, noisy flocks […]\". The hedge \"may\" is kept, and leaving out the variability of flock size is an allowed omission.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight a flock forms a tight ball. It often swells, shrinks and changes shape, and seems to have no leader.",
+   "key_sha256": "f583394a82bc60de4ce2930a2993f793871542dd49cbf5e595ffd1e15a232598",
+   "note": "\"Tight sphere-like formation\", \"frequently expanding and […]\" and \"seemingly without any […]\" are rendered faithfully, with \"often\" for \"frequently\" and \"seems\" for \"seemingly\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each bird steers by its nearest neighbours, changing speed and direction as they move.",
+   "key_sha256": "b3c18c7d76e1ca0c6e0ec94ed2fffd844eaa8bbd489b52a77cf7622186be4b5a",
+   "note": "Matches \"changes its course […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flying so close is thought to guard them against attacks by peregrine falcons, Eurasian sparrowhawks and other birds of prey.",
+   "key_sha256": "c80af75389f0d25a35b0d5f14a6a4feb53f00d9c88d90a7047b32806acfc779f",
+   "note": "Keeps the hedge \"are thought to […]\" supports \"and other birds of prey\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Very large roosts, in woods, reedbeds or city centres, can hold as many as 1.5 million birds.",
+   "key_sha256": "c08d93ad2d611bd39ac8cef71fb5f88d1641ecf17b0c0dfc4a07f219c6a4b7dc",
+   "note": "\"Up to 1.5 […]\" is rendered as \"as many as\", and the places match \"city centres, woodlands […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 19–23 cm",
+   "key_sha256": "e6d60a8896a0c78bf2c466fb80c83c53ea8be6f4a7cd85c14449ba19a79860ce",
+   "note": "\"19–23 cm […]\": the number, unit and span match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 31–44 cm",
+   "key_sha256": "53b4745dfd78901112ab6519d64260f143468803b580ee8dd10594dc64fb5815",
+   "note": "\"A wingspan of […]\": the figure is the wingspan, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 58–101 g",
+   "key_sha256": "421665a0b68f0b24aedfc311393d5089af40de73fd9e8fc3665849626c2798a4",
+   "note": "\"A weight of […]\": the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are black with a purple or green gloss, sprinkled with white, most of all in winter.",
+   "key_sha256": "e902094ec1cbac532bb96f68109aba8468c16341e3424cce6c2a9b78a76510a9",
+   "note": "Matches \"iridescent black, glossed […]\", with \"most of all\" for \"especially\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The spots are pale tips of fresh feathers, grown after the late-summer moult. By the breeding season the white tips have largely worn off.",
+   "key_sha256": "44f53db1ec2e6b612e1a59b686eafda75948469a9091225ad3915e4ef3d619b2",
+   "note": "\"Pale tips\" covers \"tipped white (breast […])\" on the fresh feathers after the \"late summer\" moult. \"White tips largely wearing off\" in the breeding season matches the second ground.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill turns from black in winter to yellow in summer. Its legs are pink; young birds are browner than adults.",
+   "key_sha256": "92a56ae0dbd95d3fabd886422fa073ff0b2201695db452c734f273b1c6257f61",
+   "note": "Grounds: \"the legs are […]\". The line says only this.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Starlings prefer towns and suburbs, where man-made structures and trees give them enough places to nest and to roost.",
+   "key_sha256": "369421fb45c62a38cbaafeae19e88eb4d013ec27a3df6ac00eec846d75a9fe04",
+   "note": "Grounds: \"prefer urban or […]\". The line is a plain restatement.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They commonly feed on short grass, where food is easy to find: on airfields and golf courses, playing fields, pastures and farmland.",
+   "key_sha256": "70ea3f16b90c9fa14f4e45dd9870deede2cf254b986f2c22db15a724a8fbf7ff",
+   "note": "Grounds: \"commonly feed in […]\". The hedge \"commonly\" is kept and the places match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its food is insects and other small creatures, such as spiders, moths, beetles, bees, wasps and ants.",
+   "key_sha256": "9deb1afb2cd25b12e6cc4f2e0ade1f7d9eb65b3c820f4d6218037fd3e99cba84",
+   "note": "\"Largely insectivorous ... arthropods\" carries \"most of its food is insects and other small creatures\". Spiders, moths, beetles, bees, wasps and ants all stand in the food-range list.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also takes snails, earthworms, lizards and small amphibians and, given the chance, fruit, seeds, grain, nectar and food waste.",
+   "key_sha256": "841a8575ac08145d66ae123815ef09ebe2a195c927e551eca8c6bd33aa0cabf5",
+   "note": "Grounds: \"will also feed […]\". \"Given the chance\" keeps that condition.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "eats-animal",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Animal food in a day: 7–23 g",
+   "key_sha256": "bb19c78fdfdc34c11cfdf60bf44d2ea09cd777e49ce078da683e5f8f19cd848b",
+   "note": "The sentence gives \"7–23 g ... of animal food daily\" only \"in caged trials\". The page's name \"Animal food in a day\" drops that qualifier and can be read as wild birds' intake.",
+   "rests_on": [
+    "wp:Benefits_and_problems/p5/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "eats-plant",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Plant food in a day: 20–40 g",
+   "key_sha256": "7b6889a3edad0ed3c627c6c67b501d7ea3ff2c9b583d26563d302c14beccc755",
+   "note": "The figure \"20–40 g ... of plant food\" is stated \"in caged trials\". The name \"Plant food in a day\" loses that qualifier.",
+   "rests_on": [
+    "wp:Benefits_and_problems/p5/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–5 eggs",
+   "key_sha256": "4f1946a3f5fda634a0a28536111f0446ce6226babf8e7cc12139a1ef393f047b",
+   "note": "Grounds: \"four or five […]\". This matches 4–5 eggs.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The untidy nest sits in a hole, natural or man-made. It is typically made of twigs, straw and dry grass, lined with wool, feathers and soft leaves.",
+   "key_sha256": "3b8bc6fe2eb024e727dd5728fc1c266719ef59ba9762baef52eb8dc7eb841702",
+   "note": "Grounds: \"untidy nest in […]\" and \"typically made out […]\". The hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Nesting/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale blue, now and then white, and commonly glossy. If one is lost during laying, the female lays another.",
+   "key_sha256": "dcb530356ba6c3e399b9d9cde4672c147a929f5af9a8ccf42c75e79bc020a066",
+   "note": "Grounds: \"pale blue or […]\" and \"If an egg […]\". \"This time\" is the laying period.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: when eggs were taken away one after another, as many as forty were got from one nest in a season.",
+   "key_sha256": "0dd3908b302425ed300c4cb07a97d2a3225c54d23d597187164ba4480a41d5ed",
+   "note": "The 1899 Saunders book says \"When successively removed, as many as forty eggs have been obtained from the same nest in the season\"; the line keeps \"as many as\" and names the right kind of source and year.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks hatch blind and naked and spend three weeks in the nest, fed all the time by both parents.",
+   "key_sha256": "9b0259e996d71e0caa584cb057677390e3c93896eb84b8941b61030e5dc7e0fc",
+   "note": "\"born blind and naked\" and \"remain in the […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song mixes tuneful sounds with machine-like noises, and often weaves in snatches copied from other birds and from sounds of nature or of people.",
+   "key_sha256": "26a77ef1a626d6f85e674b10eabf45f3226dd04aa9ae9ab502f7e8c56b709d61",
+   "note": "\"both melodic and […]\" and sequences that \"often […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s1",
+    "wp:Song_and_calls/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some cases a wild bird was found copying a sound after hearing it a single time.",
+   "key_sha256": "a127a18486b66d7e9a524ea803e48685012f82e973deb576aa6f4e234d869bc9",
+   "note": "\"In some instances […]\"; the hedge is kept.",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "songs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Song types a skilled singer has: up to 35 types",
+   "key_sha256": "6470a46b5c6059dccb19d502352133be5b7a1d9b7643f0ae26e237e83ce0f6eb",
+   "note": "\"more proficient birds […]\"; the name \"a skilled singer\" keeps the restriction, and the number and \"up to\" match.",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s9"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "clicks",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its kinds of click: up to 14 types",
+   "key_sha256": "039c95974b93a192f42c16fff43338a7a8e3e945f188e16df90dd9c9ec9d19e1",
+   "note": "The ground gives \"as many as […]\" only for \"more proficient birds\". The name \"Its kinds of click\" drops that restriction and reads as true of every bird.",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s9"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "probe1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sticks its bill into the soil and then opens it: a way to look for hidden food.",
+   "key_sha256": "6260751052085d04c342efee907033f8c6af62b51b6bf4d764bbe5a84a9f0377",
+   "note": "\"inserting the bill […]\"; \"soil\" is a plain word for ground.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "probe1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Enlarged jaw muscles open the bill, and a narrow skull lets the eye move forward to look along it.",
+   "key_sha256": "d78783f15a9755cbf14f9ba1ad3da4d9d2c0ad8a7fd134283d58695308f48203",
+   "note": "\"the protractor muscles […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says “with few exceptions”; Ireland lies inside it. The Canary Islands are drawn as a winter land: the book has the bird reach them in the cold season.",
+   "key_sha256": "1ac5a93e641e45e642d6e90c66fac0017d11ed9c90b8cc1cbe98d632a758ca01",
+   "note": "\"Throughout Europe our Starling is, with few exceptions, generally distributed\" supports the Lives fill, and the line keeps the hedge; Ireland as part of Europe is no fault. \"a visitor ... during the cold season, when it reaches the Canaries\" supports the Winters fill.",
+   "rests_on": [
+    "range5",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to Eurasia: all of Europe, Africa’s north between Morocco and Egypt, the Middle East, India (mostly its north), Nepal and north-western China.",
+   "key_sha256": "6f72ce97f0c4ef3741d60d5d5465dd88bbc6aa8da6839962dd8d71076efc9c84",
+   "note": "\"native to Eurasia […] ...) Nepal, the Middle East ... and northwestern China\"; \"mainly\" is kept as \"mostly\", and leaving out the Maldives is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Starlings of Europe’s west and south and of south-western Asia stay all year. North-eastern ones fly south and west for the winter: to other parts of the breeding range, and beyond it to North Africa and Iberia.",
+   "key_sha256": "c2d9ff25642aa34b6f9a1b63f7d629f320ae32326b7fd17a3cb48bd47c33c99d",
+   "note": "Matches 'resident in western […]' and 'northeastern populations migrate […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People took the starling to other lands. It has settled in North America, South Africa, Australia, New Zealand, Fiji and on several Caribbean islands.",
+   "key_sha256": "c9e207c6d60a8d705b911b10312184ad3913eb5d3bf97e1dd5b69e287c33e13b",
+   "note": "The same lands as 'introduced to and […]'.",
+   "rests_on": [
+    "wp:Introduced_populations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several countries have red-listed the starling, because its numbers there fell by more than half.",
+   "key_sha256": "8de40c00b2f1840336f9b2411809b06355e5e9ec7e5f94d7a284232ddaab4e8b",
+   "note": "Matches 'in several countries […]%'.",
+   "rests_on": [
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2004 the world’s starlings were estimated at 310 million. Their number, it is thought, is not falling by much.",
+   "key_sha256": "515670f22c6f5cdc1989173182b41fcf5f21de323110960a6e5ce07b4909a2ab",
+   "note": "Matches 'estimated to be […]' and 'not thought to […]'. The hedges 'estimated' and 'thought' are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since the 1980s starlings have grown fewer in parts of Europe’s north and west: chicks find fewer of the small grassland creatures they need.",
+   "key_sha256": "70e9aaf9c62e9527c621ca54c5c16383e76dcf10c71d4507f7f9d9a81cec3811",
+   "note": "Matches 'declined in numbers […]'. 'Small grassland creatures' is a plainer wording of 'grassland invertebrates'.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between 1966 and 2004 the United Kingdom lost over 80% of its starlings.",
+   "key_sha256": "1315a11b7fdb92efb97dc351396dcd0b2e05b35461ac9e01aed926ec7eac6401",
+   "note": "Matches 'Numbers dwindled in […]'.",
+   "rests_on": [
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average a starling lives about 2–3 years. The oldest on record reached 22 years and 11 months.",
+   "key_sha256": "92377353d6dfe5f9b400ddc0d16b48a2fa0982b7e4ad115af062fc1d1c470bb7",
+   "note": "Matches 'average life span […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In London in 1949 the clock of Big Ben stopped: so many birds had landed on its hands.",
+   "key_sha256": "75eba21ddd8cd36f79ce40eb74fc96cdfc39ec5fa234521cf6be48702b6736f4",
+   "note": "Matches 'In 1949, so […]'.",
+   "rests_on": [
+    "wp:Control/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mozart had a starling as a pet. It could sing a part of his G major concerto for piano.",
+   "key_sha256": "2a5c682a73b5ac5b1326062ca319846c51c243e6730d358e70a3d5b8a9c27f14",
+   "note": "Matches 'Mozart had a […]'.",
+   "rests_on": [
+    "wp:In_science_and_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird came from a shop. Mozart bought it when he heard it sing a phrase of a work six weeks old, which nobody had yet performed in public.",
+   "key_sha256": "7b26b4665ca87dc2a7e52908d08930b9057a46e80440de336cd1885b3b52b354",
+   "note": "Matches 'bought it from […]'. The line leaves out that Mozart wrote the work, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:In_science_and_culture/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 60 starlings were set free in New York’s Central Park in 1890. By an estimate, North America’s starlings have multiplied to 150 million.",
+   "key_sha256": "124021e224de5e2cc091b568d1be1b5d7e5ac1e1ff34d349044c70cbecff04ba",
+   "note": "The grounds say \"about 60 common […]\" and \"is estimated to […]\". The line keeps both the \"about\" and the estimate.",
+   "rests_on": [
+    "wp:North_America/p1/s2",
+    "wp:North_America/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in Ireland and Great Britain just call it the starling; North Americans know it as the European starling.",
+   "key_sha256": "1b70e5f42b227031d918c0a31bcaf2b0434c382ea0b7d53d3c8d4c97e4e48e63",
+   "note": "The grounds say \"also known simply […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The older English name was “stare”; an 1899 book still gives both. “Starling”, on record from the 11th century, at first meant only the young bird.",
+   "key_sha256": "7c2a85bb1555130e17b0223a4d4ff5495b823dae9a0a92d977aa43bd484fccf2",
+   "note": "Wikipedia gives \"Old English staer […] says \"Starling\" was \"first […]\" before covering \"birds of all ages\". The 1899 book prints \"The Starling or Stare\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “berries” are an 1899 book’s words; “seeds” is Wikipedia’s word.",
+   "key_sha256": "52cf36183903dc9119c7b0d22420a4d04c511b64328d07c23eef4bc54728c367",
+   "note": "\"insects\" and \"wild berries\" stand in Saunders 1899, and \"seeds\" in the Wikipedia sentence. The beetle picture is judged a stand-in, which the line says.",
+   "rests_on": [
+    "food1",
+    "wp:Feeding/p1/s4",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two amounts of food were measured in trials with caged starlings.",
+   "key_sha256": "2d3085042c561bd082b140167d4d4a728695e4fe4e2d7fecfc2d45bfea3bcd30",
+   "note": "Both figures come from the sentence \"In caged trials […] ... of plant food\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Benefits_and_problems/p5/s3",
+    "wp:Benefits_and_problems/p5/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Norway the species occurs as high as Tromsö, but eastward we find its northern extension gradually diminishing, until in the Urals and across Siberia it does not exceed 57° N. lat.”, and the map does not draw it: limits: the book says how far north the bird goes in Norway, in the Urals and across Siberia; the Urals are a range of mountains as well.",
+   "key_sha256": "359d0133a7ab78c4f1f800a5e0c2225e806c6cda4bb55089e86f28f221c86c89",
+   "note": "\"occurs as high as Tromsö\" and \"does not exceed 57° N. lat.\" are northern limits, and the Urals are a mountain range, so it is right that the map does not draw them.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeds as far south as the central provinces of Italy; but throughout the greater part […] Mediterranean basin”, and the map does not draw it: the first is a limit (“as far south as”) of where the bird breeds; the second is the basin of a sea, and no area of the map’s set has that name.",
+   "key_sha256": "456961b2a37313400eb8d53f702b46121ab58a53f35691dad07f9c79bab80530",
+   "note": "\"breeds as far south as the central provinces of Italy\" is a limit. \"the Mediterranean basin\" is the basin of a sea and not an area of the map's set.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Northern Africa, India, Iran, Iraq, Israel and Syria: each is filled whole for a sentence of Wikipedia’s. Nepal and north-western China, named in the first line below, are not drawn, nor are the lands where people released the bird.",
+   "key_sha256": "b58287a8b9335e14876fe45d81a91db08c403ba8a0ff30239ee7ee93d81c4c10",
+   "note": "The map lists Europe, United Kingdom and the Canaries from the 1899 book, and Northern Africa, India, Israel, Syria, Iran […] from the Wikipedia sentence. Nepal, north-western China and the introduced lands are not filled, as the line says.",
+   "rests_on": [
+    "range5",
+    "range1",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Introduced_populations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Throughout Europe our Starling is, with few exceptions, generally distributed”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6463c826dd888988bb503362d495a2b86797e38e3602c228aede7d1c91deb39e",
+   "note": "\"Throughout Europe our Starling is, with few exceptions, generally distributed\" names Europe and says the bird is found there. The \"few exceptions\" do not bar a whole fill under the rule.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally distributed throughout the United Kingdom”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a86c094a48be4f349fea491742adbd28d14955ef4846eef49f13563128b28ee3",
+   "note": "The book says \"now generally distributed throughout the United Kingdom\", which names the area and says the bird is found there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “it reaches the Canaries”. The legend’s word rests on: “it is a visitor—often in vast numbers—during the cold season”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7dfb54765ad833ca2a1e9c34c73bd5cfc9db362f7a5c7417fbeeaa3cba4244ef",
+   "note": "The book says it \"is a visitor ... during the cold season, when it reaches the Canaries\". That puts the bird there in winter, not just at a limit, so \"Winters\" holds.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2ef26d8b18c4462fb480a49900ebdd231f22f3b7004dd996e44735de22f66852",
+   "note": "\"is found throughout ... northern Africa (from […])\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “India” is filled and listed under “Lives”, for these words of Wikipedia’s: “India”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3b322a23442f0b7efe1ec965d38229372e466d9b9213994bfdcbfe5ea1abdfef",
+   "note": "\"India (mainly in […]...)\" says the bird is found in India. But \"mainly in the north\" is a hedge on where in India, so the claim that no hedge is meant of the land is unclear.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Israel”, “Syria”, “Iran” and “Iraq” are filled and listed under “Lives”, for these words of Wikipedia’s: “Israel, Syria, Iran, and Iraq”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2f3a28be8e65de72c3ee60c0d04f6c2efd176a2b325715863d3784588f4cb5b2",
+   "note": "\"is found throughout ... the Middle East […]\" names all four as places of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f015b7ec383ba78915945660ecb78579f61cd896802a37dc193e1b66106ae6d5",
+   "note": "\"classified as being […]\" gives the same status and no year.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "071a409dc758d196cd162e168808f87927a2acbf238697ef7ce121190d17292c",
+   "note": "\"classified by the […]\" gives the same status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c9fd4a10e1246884217cc580d55b091c96c26f364f04933b87a3a8b0668d4692",
+   "note": "\"IUCN's List of […]\" is not a Red List status, so the sentence states no other Red List status or year.",
+   "rests_on": [
+    "wp:Benefits_and_problems/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The murmuration",
+   "key_sha256": "f19763b911fd136bc5706284918e6dcda55b1aa1cbd3bd88da9ba67ad6459331",
+   "note": "The part speaks of \"huge, noisy flocks (murmurations)\", their shape in flight and their roosts, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "3902d9d539beda5e1ce13e544dd1168d5209e1b0c9184b15dc024fa27f187a9e",
+   "note": "\"The common starling […] ... long\" matches the row name \"Its length\" and the figure 19–23 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "43345713de6b6bda7524799e7334501ac3a51f805bfde54d38d634b5d25c9cb2",
+   "note": "\"with a wingspan […]\" matches \"Its wings, spread\" and the figure 31–44 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f39371687ce784f815ce6bd182d8233f64e73034e13081ea6660c26bae831f97",
+   "note": "The title fits what stands under it: the length 19–23 cm, the wingspan 31–44 cm and the weight 58–101 g, then the plumage ('iridescent black, glossed […]'), the bill and the legs.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A starling’s weight",
+   "key_sha256": "443c9547372110f0f2c205df05cf5727d9d4eb55a59da1b2a032735a3c9369cf",
+   "note": "The row name matches its figure: 'a weight of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "e51186ae725f65fab11e23e1093564fa8a8e5981281f98965ebecce72dfe4748",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, so 'an 1899 book' is the right kind of source and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "6918c899ff037279526807d653c45391643bde0f4c9cf93e302a856d8ade7aa3",
+   "note": "The name matches 'Incubation lasts thirteen days': incubation is the time the eggs are sat on.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', which is exactly what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8b9b4d8549bb03c6bcd04f0914391bb7081e173a057b996bd7411a4b40281f24",
+   "note": "What stands under the title is the song and mimicry ('melodic and mechanical […]', 'snatches of song mimicked') and a foraging behaviour ('inserting the bill […]'). The title claims nothing more.",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s1",
+    "wp:Song_and_calls/p1/s4",
+    "wp:Song_and_calls/p1/s6",
+    "wp:Song_and_calls/p1/s9",
+    "wp:Song_and_calls/p1/s9",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "75d8aedc3e44c3c8fd7c2118ba5b439165c6c69218ef49a5d2bccbb91f08abb3",
+   "note": "What stands under the title is the Red List status 'least concern', the population declines and red-listings, and 'The average life […]'.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status/p1/s1",
+    "wp:lead/p4/s1",
+    "wp:Status/p2/s3",
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "eats-animal",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Caged birds: animal food a day: 7–23 g",
+   "key_sha256": "1304d02ef492bd954921416e6d3cf8babb83c761a5ec9116c4fe4b44268d2c2f",
+   "note": "The ground says \"In caged trials … starlings eat 7 […] … of animal food daily\"; the line keeps the number, the unit, the span and the caged setting.",
+   "rests_on": [
+    "wp:Benefits_and_problems/p5/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "eats-plant",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Caged birds: plant food a day: 20–40 g",
+   "key_sha256": "5e70e1e3d929ee754f6f5927a35d8196c2bd8611956b91388efe4142aa70d50b",
+   "note": "The ground says caged starlings eat \"20–40 g … of plant food\", and the same clause says \"daily\"; the line matches it.",
+   "rests_on": [
+    "wp:Benefits_and_problems/p5/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "clicks",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Click types a skilled singer has: up to 14 types",
+   "key_sha256": "fe76c879abe05ffb295b60e4ce9f9898668d77cb252e65f09dddf3d583dd6b91",
+   "note": "The ground says \"more proficient birds having … as many as […]\"; \"up to 14 types\" for a skilled singer keeps that limit and who it is said of.",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s9"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “India” is filled and listed under “Lives”, for these words of Wikipedia’s: “India”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ea902ebec602ad5b72ffefc8c943a75b802a38b785399938257bd937af56a56b",
+   "note": "The sentence says the bird \"is found throughout … India (mainly in […]…)\", which carries \"Lives\". The sentence names India whole, though it says the bird is mainly in the north.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The bird came from a shop. Mozart bought it when he heard, in its song, a phrase of his own: from a work he had written six weeks before, which nobody had yet performed in public.",
+   "key_sha256": "a11c30fc8ecd290cab91d6a5e2cbc7856aacdbb7aa4576aa866e37026ce6648a",
+   "note": "The grounds carry the shop, the phrase from a […]', and that it 'had not yet […]'. But they say only 'He' and never name Mozart, so the name the line gives rests on nothing shown here.",
+   "rests_on": [
+    "wp:In_science_and_culture/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The bird came from a shop. He bought it when he heard, in its song, a phrase of his own: from a work he had written six weeks before, which nobody had yet performed in public.",
+   "key_sha256": "e1e80c20f7d79700df38ad906ff15a01d9c0450650b5ac3b3c6d55f8fef7e531",
+   "note": "The grounds say 'bought it from […]'. The line only rewords this ('when he heard', 'nobody had yet performed in public') and adds nothing.",
+   "rests_on": [
+    "wp:In_science_and_culture/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "which",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says “with few exceptions”; Ireland lies inside it. The Canary Islands are drawn as a winter land: the book has the bird reach them in the cold season.",
+   "key_sha256": "21bc3212346064ed7cb426bf0f05e9405085fb6f40c90b8b1ce6582364283e4e",
+   "note": "The book says “Throughout Europe our Starling is, with few exceptions, generally distributed”, and the line keeps that hedge. The book has the bird a cold-season visitor “when it reaches the Canaries”, which fits the Winters fill; Ireland is named in the book within the United Kingdom passage and is part of the Europe the book speaks of.",
+   "rests_on": [
+    "range5",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book names “breeds as far south as the central provinces of Italy”, and the map does not draw it: a limit (“as far south as”) of where the bird breeds.",
+   "key_sha256": "f01b85c186abb089b487c6766c0c8ac2446362fdbda01577a4f102b0c59d1c5c",
+   "note": "The book's words “breeds as far south as the central provinces of Italy” are a southern limit of breeding, and the map's list puts them under “Named in the book, not drawn”.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book names “the Mediterranean basin”, and the map does not draw it: the basin of a sea, and no area of the map’s set has that name; the book has the bird there as a visitor in the cold season.",
+   "key_sha256": "1eb2f9d4e5cc957863d571661e03cdf7cf34965e5effd0253c57e9c36b98c64b",
+   "note": "The book says “throughout the greater part […] Mediterranean basin it is a visitor … during the cold season”. The line rightly calls this a sea's basin, visited in the cold season, and the map's list does not draw it.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Sturnus vulgaris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Northern Africa, India, Iran, Iraq, Israel and Syria: each is filled whole for a sentence of Wikipedia’s. Nepal and north-western China, named in the first line below, are not drawn, nor are the lands where people released the bird.",
+   "key_sha256": "44e7cd105e50f765afda68e5fb74069001426a6ac775051df15a30d312ee2915",
+   "note": "The map lists Europe, United Kingdom and the Canary Islands from the 1899 book, and Northern Africa, India, Israel, Syria, Iran […] from Wikipedia's sentence. Nepal, “northwestern China” and the introduced lands (New Zealand, Australia and others) appear on no fill list of the map.",
+   "rests_on": [
+    "range5",
+    "range1",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Introduced_populations/p1/s1"
+   ]
+  }
+ ]
+}

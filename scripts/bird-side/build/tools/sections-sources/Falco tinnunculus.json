@@ -1,0 +1,26 @@
+{
+ "bird": "Falco tinnunculus",
+ "files": {
+  "sections/wikipedia/Common_kestrel.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_kestrel",
+   "fetched": "2026-12-06T15:13:09Z",
+   "bytes": 349687,
+   "sha256": "defe601fae5255169aecd0b7a15d078ddad5922f5dd9cd431ebd2ba7a17a5378",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26490.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26490.json",
+   "fetched": "2026-12-05T05:24:13Z",
+   "bytes": 224586,
+   "sha256": "a4f34c1f549ae500a92623e971826dfcb031f185a0686490c5db8c9b75be698d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26490.html": {
+   "url": "https://www.wikidata.org/wiki/Q26490",
+   "fetched": "2026-12-06T15:13:19Z",
+   "bytes": 782183,
+   "sha256": "48bdeddc0d4a01a8bded4c8dc09c1df3a7c8cda6f7d42f2787ebf8641350813e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

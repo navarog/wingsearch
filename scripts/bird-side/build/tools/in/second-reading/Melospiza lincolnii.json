@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures and punctuation agree. The stress mark after 'lin' is printed as a thin slanted prime-like stroke (′); the words give it as a straight apostrophe ('). The English name is printed in capitals and small capitals (LINCOLN’S SONG SPARROW), taken as type style; its apostrophe is curly in the print as in the words.",
+   "words": "M. lin'colni. (To Thomas Lincoln, who accompanied Audubon to Labrador in 1833. Figs. 277, 278.) Lincoln’s Song Sparrow."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "♂ ♀: Below, white, with a broad brownish-yellow belt across breast; sides of body and neck, and crissum, washed with the same; extent and intensity of this buff very variable, often leaving only chin, throat, and belly purely white, but a pectoral band is always evident."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "♂ ♀:"
+  },
+  "size1-2": {
+   "same": true,
+   "words": "Bill blackish, lighter below; feet brownish."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "♂ ♀:"
+  },
+  "size2-2": {
+   "same": true,
+   "note": "The range 7.75–8.25 is divided at the line end after the dash; decimal points stand on the line.",
+   "words": "Length 5.50–6.00; extent 7.75–8.25; wing and tail, each, about 2.50, latter rather shorter."
+  },
+  "name1-1": {
+   "same": true,
+   "words": "N. Am. at large; a peculiar species, not so well known as it might be, less numerous in the Atlantic States than in the interior and West; and keeping very close in shrubbery."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Migratory; winters in the South; breeds at least from N. New York and New England to Arctic regions, and in the West S. at least to mountains of Colorado and California; S. in winter to Panama."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nesting like that of the Song Sparrow, and eggs not distinguishable with certainty; they average smaller, about 0.75 × 0.55; the ground color varies from whitish to greenish-white or brownish-white, and the markings are usually coarsely blotched."
+  },
+  "cap278-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Fig. 278. —",
+     "picture_has": "only the right-hand end of a dash at the left edge; 'Fig. 278.' is not in the cut-out",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The cut-out begins with the tail of the dash and then shows 'Lincoln’s Song Sparrow.' (curly apostrophe, full stop), which agrees with the words. 'Fig. 278.' and most of the dash could not be compared.",
+   "words": "Fig. 278. — Lincoln’s Song Sparrow.",
+   "then": "NOT YET LOOKED AT"
+  },
+  "len-1": {
+   "same": true,
+   "words": "♂ ♀:"
+  },
+  "len-2": {
+   "same": true,
+   "words": "Length 5.50–6.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "♂ ♀:"
+  },
+  "ext-2": {
+   "same": true,
+   "note": "The range is divided at the line end after the dash: '7.75–' / '8.25'.",
+   "words": "extent 7.75–8.25"
+  }
+ }
+}

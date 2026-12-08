@@ -1,0 +1,96 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "κεφαλή, kephale",
+     "picture_has": "κεφαλή. kephale",
+     "class": "punctuation"
+    }
+   ],
+   "note": "The mark after κεφαλή looks like a full point with no tail, unlike the clear comma after κύανος; a comma whose tail has not printed cannot be excluded, so this place is not read for certain. The stress mark after cyanoce is a short straight stroke (a prime) in the print and a straight apostrophe in the words; not counted. BLUE- / HEADED is divided at a line end, so the print cannot show whether the hyphen belongs to the word. The vernacular names are in capitals and small capitals (type style); the apostrophe of Brewer’s is curly in the print as in the words.",
+   "words": "S. cyanoce'phalus. (Gr. κύανος, kuanos, Lat. cyanus, blue; κεφαλή, kephale, head.) Blue-headed Grackle. Brewer’s Blackbird.",
+   "then": "kept: enlarged to 400 %, the mark after “κεφαλή” has a short tail; it is a comma"
+  },
+  "rg-1": {
+   "same": true,
+   "note": "The stress mark after caroli is a short straight stroke (a prime) in the print and a straight apostrophe in the words; not counted. COUES and the vernacular names are in capitals and small capitals (type style).",
+   "words": "S. caroli'nus. (Lat. Carolinus, of or pertaining to Carolus, Charles (whether King Charles II. of England or IX. of France), referring to the present N. or S. Carolina, name of which is found in French as early as 1564; see Coues, Check List, 2d ed. 1882, p. 25.) Rusty Grackle. Thrush Blackbird."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Decimal points are full stops on the line. Two places not certain: the point in 9.75 seems to sit a little above the line and is smaller than the others; and the range mark after 5.00 stands at a line end (5.00- / 5.25), where it looks no longer than the hyphen of abbre- below it, so hyphen or short dash cannot be told apart there. The apostrophe of Thrush’s is curly in the print.",
+   "words": "Larger: length averaging 10.00 — 9.75–10.25; extent 16.00 or more; wing 5.00–5.25; tail 4.00–4.25; bill 0.80, stout at base, where about 0.40 deep — more like an abbreviated Quiscalus bill than a Thrush’s; tarsus 1.25–1.30; middle toe and claw 1.10–1.15."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Western U. S. and British Provinces; E. regularly to eastern edge of the plains, overlapping the migratory range of S. carolinus, occasionally extending to Iowa, Missouri, Wisconsin, and Illinois, casually to Louisiana, and South Carolina; N. to the region of the Saskatchewan; S. in Mexico to Oaxaca; very abundant in most parts of the west, both in prairie and mountain, in large flocks when not mated; then in small colonies."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Breeds nearly throughout its range, in suitable places; migratory to and from extremes of its range."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "One place not certain: the point in 1.10 seems to sit slightly above the line, the other decimal points are on the line. rang- / ing and color- / ation are divided at line ends.",
+   "words": "Nidification substantially the same as that of the Rusty Grackle, but the nest is sometimes built on the ground; eggs 4–8 rarely, usually 5 or 6, ranging from 1.10 × 0.80 to 0.80 × 0.60, but such extremes exceptional, the average 1.00 × 0.70; pattern of the markings fundamentally, as in S. carolinus, but in the endless diversity of coloration some specimens show tracery."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "CASS. is in capitals and small capitals (type style).",
+   "words": "Similar to the last, but quite a different bird, type of the subgenus Euphagus (Cass. 1866)."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "green- / black is divided at a line end, so the print cannot show whether the hyphen of green-black belongs to the word.",
+   "words": "Adult ♂, in summer: Very lustrous green-black, as before, but with purple and violet iridescence, especially on head, where the violet or steel-blue sheen contrasts with the general greenish hue."
+  },
+  "len1-1": {
+   "same": true,
+   "note": "Print reads 'Adult [male sign] , in summer :' with capital A. The sign is the male sign in an old cut (a ring with the arrow standing nearly upright); a comma follows it and a colon follows 'summer'. Spaces before the comma and the colon are wider than in the words, which is not counted.",
+   "words": "Adult ♂, in summer:"
+  },
+  "wing1-1": {
+   "same": true,
+   "note": "Same lines as len1-1: 'Adult [male sign] , in summer :' with capital A, the male sign (ring with a nearly upright arrow), a comma after it and a colon after 'summer'.",
+   "words": "Adult ♂, in summer:"
+  },
+  "rg_nest-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "low trees, of sticks",
+     "picture_has": "low trees. of sticks",
+     "class": "punctuation"
+    }
+   ],
+   "note": "The mark after trees looks like a full point with no visible tail, unlike the clear commas after mud, firm and bulky; a comma whose tail has not printed cannot be excluded, so this place is not read for certain. out- / side is divided at a line end.",
+   "words": "Nest in bushes and low trees, of sticks and grasses mixed with moss and mud, lined with fine grasses and rootlets; it is a firm, durable structure, quite bulky, 7 inches or more across outside, and 5 deep, with a cavity about 3.50 × 2.50.",
+   "then": "kept: enlarged to 400 %, the mark after “trees” has a tail; it is a comma"
+  },
+  "rg_incub-1": {
+   "same": true,
+   "words": "Incubation is said to last 14 days, and the young to leave the nest in 16 days; the nestling plumage is gray."
+  },
+  "len1-2": {
+   "same": true,
+   "note": "Print reads 'length averaging 10.00' with the point on the foot of the line (a full stop, not a raised point); a long dash and '9.75-10.25' follow and are not compared.",
+   "words": "length averaging 10.00"
+  },
+  "wing1-2": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "5.00–5.25 (an en dash between the two numbers)",
+     "picture_has": "5.00-5.25 (a short stroke that looks like a hyphen; it stands at the line end after 5.00, and 5.25 opens the next line)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "The words 'wing', '5.00' and '5.25' and both points (on the foot of the line, full stops) agree with the print. The mark joining the two numbers stands at the end of the first line; it looks as short as the word-division hyphen of 'abbre-' at the end of the next line and as the stroke in '4.00-4.25', and far shorter than the long dash after '10.00'. At the size of the cut-out its length cannot be measured for certain: it may be a hyphen or a very short en dash. I do not read it in favour of the words, which have an en dash.",
+   "words": "wing 5.00–5.25",
+   "then": "kept: the mark stands at a line end (“5.00-” / “5.25”) and joins the two ends of one range, as the marks in “9.75–10.25” and “4.00–4.25” do on the same two lines, which the print sets as short dashes; the page shows the range in one line with the dash the book uses for its ranges (the pick’s `dash`). Looked at on the cut-out: at the line end the mark is short, and whether it is a hyphen or a dash cannot be told; an earlier reader of the same words (size1-1, wing1 before it had two parts) said the same and read them as the same. The figures and the points are the book’s."
+  }
+ }
+}

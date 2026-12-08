@@ -1,0 +1,1035 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Athene noctua",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also known by two other names: the owl of Athena and the owl of Minerva. It is closely linked with both goddesses, the first Greek and the second Roman, and so it stands for wisdom and knowledge.",
+   "key_sha256": "aab0c038a6ca205d0c8630510e6a9a54e0f2206f512794478dac2565b9077e6f",
+   "note": "The grounds say 'also known as […]' and 'closely associated with […]'. The line says no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:In_human_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "coin1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tetradrachm, a Greek coin of 500 BC, shows a little owl together with an olive branch. Greece’s one-euro coin of today carries a copy.",
+   "key_sha256": "33aae5ad48cfbf96e6fb08fa8b6bd578d1ed910454ec0577854a9260a3279f49",
+   "note": "The grounds say 'A little owl […])'. The line matches.",
+   "rests_on": [
+    "wp:In_human_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its scientific name tells the same story. Athene honours the goddess Athena; noctua is a Latin name, that of Minerva’s sacred owl.",
+   "key_sha256": "e4f1145cffddca61b5568c4d0162505083bb7f7c4f0b125c1c1d580517980b99",
+   "note": "The source says noctua is 'the Latin name […]'. The line's 'Minerva's sacred owl' can be read as her one sacred owl, which the source does not say. The genus part matches 'commemorates the Greek […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: usually 22 cm",
+   "key_sha256": "3595d255a4ac3a71e82193e241412d0e9a40c335cac821bb043e6f8b96da439f",
+   "note": "The sentence says 'It is usually […]'. The number, unit and hedge all match.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, usually: 56 cm",
+   "key_sha256": "a7cd0a74d0168a4060aa54920a5a20107827d383da667b49c21f05ee3defd604",
+   "note": "The sentence says 'usually 22 cm ... in length with […]'. The figure and unit match, and the 'usually' reasonably covers the whole clause.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 180 g",
+   "key_sha256": "76eb11e780874f85c66c6234cf5f9f07df8eb3c28055d0898534c050dd2cbc09",
+   "note": "The sentence says 'weighs about 180 […])'. The hedge and figure are kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "look-a",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head looks flat on top, its body is plump and compact, and its tail is short. The feathers are greyish-brown, with white spots, streaks and bars.",
+   "key_sha256": "3723e7a7df6bd259d1e9dfca970d4a41eeaabc5e3f9c64dc3a8bd2e0cb180b58",
+   "note": "The grounds say 'flat-topped head […]' and 'greyish-brown, spotted […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "look-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eyes are yellow, and white “eyebrows” make it look stern. Above the eyes the disc of the face is flattened, so the owl seems to frown.",
+   "key_sha256": "da6b6b1967bc33beb325f30718eae02b73108a84b862e1ef9b15dd2175597821",
+   "note": "The grounds say 'yellow eyes', 'white \"eyebrows\" give […]' and 'facial disc is […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate. It lives in open country of a great many kinds: orchards, parks and gardens, farmland with trees and hedgerows, the edges of woods, stony semi-deserts and steppes.",
+   "key_sha256": "3348e6e7b17e635695fa0639dd226be088c31a148f7f3c7b21ac0d3390040485",
+   "note": "'Sedentary species' supports 'does not migrate'. 'Open countryside in […]' and the listed habitats match the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also lives where there are no trees, in dunes for example, and near quarries, ruins and rocky outcrops. Sometimes it comes into suburbs and villages.",
+   "key_sha256": "34cc44b8c985762e0d2404b92b92a63f631121315e95209ded7af7f6ae4e84b2",
+   "note": "The grounds say 'present in treeless […]' and 'sometimes ventures into […]'. The line matches, with its hedge kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "alt-uk",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "United Kingdom: usually found below: usually 500 m",
+   "key_sha256": "307f827e183b029e8d0dddce977b130b652db364813d4a68588272089f3e2536",
+   "note": "Grounds: 'usually occurs below […])' in the United Kingdom. The line keeps the hedge 'usually', the figure and the unit; repeating 'usually' is awkward wording but adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "alt-tibet",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One bird in Tibet was recorded at: 3,600 m",
+   "key_sha256": "17646cc0ca6407256a7d79fc38a24441571df080fd3cc538b1e742e87e1e2177",
+   "note": "Grounds: 'one individual was […]'. The line has the same figure, unit and single bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "prey1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Earthworms and insects are among its prey, and so are small animals with backbones: birds, mammals, reptiles and amphibians.",
+   "key_sha256": "f4bf352a95991c85597f7781de91a01cf82a49ea0159e86624ff127354ea58bb",
+   "note": "Grounds: 'insects and earthworms […]'. 'Among its prey' keeps the open 'such as'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "prey1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book was told that it visits lawns in the evening to collect earthworms, and in winter catches birds at their roost.",
+   "key_sha256": "1b0bfe4f816a77b45a430f6ec668e26d1757b3828cf6041ff7d4955886a5c995",
+   "note": "Saunders 1899: 'Mr. Meade-Waldo informs me that ... frequents lawns in the evening to collect earth-worms; while in winter it catches birds at roost'. The book is rightly named as told this, and the year is right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "diet-mam",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mammals, by a pellet study: 20–50%",
+   "key_sha256": "078dd2be47e6763181e5ddc70bf19b4cac37acd3782b625333bf9a6f5b6ad05d",
+   "note": "Grounds: 'A study of […]'. The span and unit match, and the figure is said of mammals by that pellet study.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "diet-ins",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects, same study: 24–49%",
+   "key_sha256": "fdb367f8a12d806b4c48fa898b41d5a93a79a1aa5b3fdd7e9ed0c4a296f4e9bd",
+   "note": "Grounds: the same pellet study found 'insects 24 to 49%'. The span matches and is said of insects.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "game1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People believed these owls preyed on game-bird chicks, and game breeders tried to wipe them out. A study of their diet, begun in 1935, found they live almost wholly on small mammals, insects and other invertebrates.",
+   "key_sha256": "07f4b04ad0d3a1444adfe4e2597122eec12143caded8ea6d1fa48ac25feea273",
+   "note": "Grounds: 'believed to prey […]', the study was initiated 'In 1935', and the owls 'feed […]'. The line says no more than these.",
+   "rests_on": [
+    "wp:In_human_culture/p2/s4",
+    "wp:In_human_culture/p2/s5",
+    "wp:In_human_culture/p2/s6",
+    "wp:In_human_culture/p2/s7"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "f610b0d56da8e7de3cfaa0040a9df15dd73572a7534cc0beae67c2ec939f3753",
+   "note": "Grounds: 'A clutch of […])'. The line gives the main span 3–5, and leaving out the occasional range is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: 28–29 days",
+   "key_sha256": "3a73b12060be8faac0369aa507c76ca5a90d45f095f780306f76453ce7e50509",
+   "note": "Grounds: 'The eggs hatch […]'. The line gives 28–29 days.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age on leaving the nest: about 7 weeks",
+   "key_sha256": "a1925281ff10391b75b88f503a1b977e91c1295a8ce2fef8bedd137b6013a9ba",
+   "note": "Grounds: 'The young leave […]'. The line keeps the figure and the hedge 'about'.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "hole1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the nest is depends on the habitat. Nests are found in tree holes, in walls and old buildings, in quarries and cliffs, in rabbit burrows and river banks.",
+   "key_sha256": "e6caa65a1eee9b4886ac74a77b7d6598069a0e4dd7f4fa0c74a8ab373d96ceba",
+   "note": "The line matches \"The nesting location […]\" and the full list: trees, cliffs, quarries, walls […].",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "hole1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book names ruins and farm out-houses too, and has the eggs laid in April or May.",
+   "key_sha256": "2d49c39a70d0ebc16626fd5ce28c0353705840a6393ed6bad6451c2fe191a8fb",
+   "note": "Saunders' 1899 Manual says \"In April or May\" and names \"ruins, farm out-houses and other buildings\". The book kind and year agree.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, without gloss, and broadly oval; one measures about 35.5 mm by 29.5 mm. Occasionally a clutch has only two eggs, or as many as eight.",
+   "key_sha256": "b046d4e9e1e171f7b362626a6e35df775f8263101bb6590db9b6a12c48ddfa76",
+   "note": "The grounds give \"broadly elliptical, white […]\" and \"occasionally two to eight\". \"One measures\" is a slight recasting of \"they measure\" but keeps the \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "sit1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs, sometimes from the first egg on. While she sits, the male brings her food.",
+   "key_sha256": "0832b31629ae4e2df5fda9de1058f85e89b3fb6c7842fd96d2f5467095abb30b",
+   "note": "The line keeps \"incubated by the […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually perches somewhere high, ready to swoop on any little creature it spots. It may also chase prey over the ground, and hides spare food in holes and other hiding places.",
+   "key_sha256": "a9422aa1a7d5890cfe5aaf00079b7052fabc7b48a189cdc13f84918f3cfdb891",
+   "note": "The line keeps the hedges \"usually perches in […]\" and \"may pursue prey […] matches \"caches surplus food […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "day1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is partly a bird of the day, and often perches boldly in plain sight by daylight.",
+   "key_sha256": "02cfd67d7ceec3d0cb35d1de19ae1a0101c2f02622858fb0be033c144c537d5f",
+   "note": "The line keeps \"partly diurnal\" and […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "terr1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A little owl holds a territory, and a male normally keeps to one territory all his life.",
+   "key_sha256": "c8ca80406d771139308445cd6269039f6f07969f45d785f5632a9cd182b4e83d",
+   "note": "The line keeps \"territorial\" and \"the male normally […]\", including the hedge.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "terr1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It knows familiar birds by voice, as has been shown, and defends its territory more actively against a strange male than against a male it knows from the territory next door.",
+   "key_sha256": "ad2acd424c782e6c145b147048f8a3bde4ecfae7a2b6beac38a8b7f7c9520a24",
+   "note": "The line matches \"more actively defended […]\" and \"it has been […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s10"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe, Asia and Northern Africa are each filled whole. An 1899 book says less of Europe: a resident south of latitude 56°, an exception in Sweden, not yet recorded from Scotland or Ireland. Mauritania is filled as an end of the range in Africa.",
+   "key_sha256": "68c79df5b5d09d0b7d180a91d57bf1ea63756f8a9f06aca2fa9f6676d9f99e1c",
+   "note": "The legend fills Europe, Asia, Northern Africa and Mauritania, the last from \"from Mauritania to […] 1899 book's limits are given faithfully: \"south of lat. 56°\", \"exceptional occurrence in Sweden\" and \"not been recorded from Scotland or Ireland\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "nest1",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is widespread in Europe, in Asia and in North Africa. From Denmark and the Iberian Peninsula its range runs east as far as China and south as far as the Himalayas.",
+   "key_sha256": "ffe388751f77e4285ab6cb335e86e58097da15773dac1a0b575a5f9f23e8c438",
+   "note": "The line matches \"widespread across Europe […]\" and \"from the Iberian […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The owls of the United Kingdom were brought there by people, during the 19th century. They now live over much of England and in all of Wales.",
+   "key_sha256": "749dbc5afba2e1ef7a745e85808ba15c10260b95285b88b2ecfdf28df8a00b62",
+   "note": "Matches \"introduced to the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand it was set free in Otago in 1906 and in Canterbury a little later. Now it is widespread in the east and north of the South Island.",
+   "key_sha256": "5b29abe998a8516770e529dbe47bdb96b45dab705c9b750645a147835147672d",
+   "note": "Matches \"introduced to Otago […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extremely large, and its numbers are believed to be stable.",
+   "key_sha256": "56ae4c91404b880c0af98e86c719df6aa7994a879f8f6b9cec10cedd72295c99",
+   "note": "Matches \"has an extremely […]\" and \"The population is […]\"; the hedge \"believed\" is kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By one estimate Europe has 560 thousand to 1.3 million pairs that breed. For the whole world that may mean 5 to 15 million birds.",
+   "key_sha256": "06308ee8d5bb8505dc76e0b93cbb0dc0419bcd4313ebcb124a72399495db025a",
+   "note": "Keeps \"It has been estimated\", \"between 560 thousand […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Life expectancy, as Wikipedia gives it: about 16 years",
+   "key_sha256": "bf777ce856a43da85d3eb2507874e6a39092708c42978894ee66d9f194ef909b",
+   "note": "Matches \"has a life […]\"; the number, unit and hedge are the same.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "life-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The average life may be about: 3 years",
+   "key_sha256": "64626f0cfc7181485ab9df3e8db3365d49d8223473474d1844f9002a35e46542",
+   "note": "\"the average lifespan […]\"; the line keeps \"may\", and \"about\" is a fair plain rendering of \"on the order of\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Italy people used to keep tamed little owls about the house and garden, to hunt insects and rodents there.",
+   "key_sha256": "1f7e08387fb5669d2343423a04f117ffad68138310c70afd6dd8da02cd467e77",
+   "note": "Matches \"In Italy, tamed […]\"; leaving out \"docked\" is allowed.",
+   "rests_on": [
+    "wp:In_human_culture/p3/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: being rather a day bird, it is apt to be mobbed by small birds, so bird-catchers on the Continent often use it as a lure.",
+   "key_sha256": "c68a4ab09b36b4061064cfb1c0dfe321bef0571022ac14a671e612326f24d552",
+   "note": "Saunders 1899 says \"comparatively diurnal, and is therefore liable to be mobbed by small birds ... often used as a lure by Continental bird-catchers\". The kind of source and the year are right.",
+   "rests_on": [
+    "habits0"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It ducks down and then draws itself up to its full height, by turns. An 1899 book calls this habit “extremely grotesque”.",
+   "key_sha256": "552e7e2c62042ad1dcdec4d8e6ef690552c07d9bc31ff9294751f49cb45df7e1",
+   "note": "Saunders 1899: \"Its habit of alternately ducking down and drawing itself up to its full height is extremely grotesque\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was thought that a little owl’s call had announced Julius Caesar’s murder.",
+   "key_sha256": "e2741593328ededf2040ee1cfdf09a3719d3acd61d83997b70bf9be91e285ab9",
+   "note": "Matches \"The call of […]\".",
+   "rests_on": [
+    "wp:In_human_culture/p1/s4"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Giovanni Antonio Scopoli, an Italian naturalist, described it formally in 1769. He named it Strix noctua.",
+   "key_sha256": "01f41cebd7de2ebac55ea2fab968ba5bb2ef527d15ffb8c5afcb3e6100d21b71",
+   "note": "The grounds say it was 'formally described […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the strict rules of naming, an 1899 book says, Athene should give way to Carine, because Athene had already been used in the study of insects. The book keeps Athene all the same, to keep the tie with Pallas Athene, to whom the bird was sacred.",
+   "key_sha256": "d266b47443e5d176afa3a23743f60b5e91fa880901ee407103024a6e0ca0f83f",
+   "note": "Saunders 1899 says that by 'the least elastic interpretation of the often disregarded laws of nomenclature' Athene is inadmissible, having been 'previously employed in Entomology', so 'Carine should therefore be adopted'. He concedes the point 'to preserve an association with Pallas Athéné, to whom this bird was sacred', and his heading keeps Athéne.",
+   "rests_on": [
+    "name1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1899 book the female is the longer; it gives its lengths in inches.",
+   "key_sha256": "cffc7a516bed4108823f80a5112bb48bee452d689b490a500b4225a05314e762",
+   "note": "The book gives 'male 9 in.' and 'female 9·5 in.', so the female is the longer and the lengths are in inches.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "number3",
+    "number4"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Asia and on the mainland of Europe the owl may live much higher up.",
+   "key_sha256": "c8d88ed0d10140aa93e4a233c746803747bb17314e6425dd6b6281026ed6a5b4",
+   "note": "The sentence says 'In continental Europe […]'; the line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a rat for “small mammals”. Both are an 1899 book’s words.",
+   "key_sha256": "97138f4d6795f48d7eb98684625556665b275d41ceefde0091da28a7ec6d3829",
+   "note": "'insects' and 'small mammals' are both words of the 1899 book ('feeds largely on insects', 'mice and other small mammals'). The beetle and the rodent pictures are judged as stand-ins for those words.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shares of its diet. Pellets are what the birds cannot digest and bring up again.",
+   "key_sha256": "eed319433be60ce61406b73aedb765533e86c3bdb10e3304e0faf6028ec2126b",
+   "note": "The sentence speaks of 'a study of […]' and gives shares 'of the diet'. The line's gloss of pellets matches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “south of lat. 56° it is a generally distributed resident in Europe”, and the map does not draw it: not filled for these words: a part of Europe bounded by a line of latitude, and the map draws whole areas and no such line.",
+   "key_sha256": "9fec3e6b56403a761671e86e7058940a536188beee37dcb09cb6d2b8e14549b7",
+   "note": "The words 'south of lat. 56°' bound a part of Europe by a line of latitude and name no whole area.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It is of exceptional occurrence in Sweden, while in Russia the Baltic Province of Courland marks its northern breeding-limit”, and the map does not draw it: the book has the bird in Sweden only as an exception, and names the province of Courland in Russia as a limit: how far north it breeds.",
+   "key_sha256": "68fbf146af312c43cd2c86512dca6ae249bc5f16ae98770a815d3ce7bc60c149",
+   "note": "The book says 'of exceptional occurrence in Sweden' and that 'the Baltic Province of Courland marks its northern breeding-limit', which is a limit and not a range.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it has not been recorded from Scotland or Ireland”, and the map does not draw it: the book says the bird is missing there: it had no record from either land.",
+   "key_sha256": "2726652f710d9338519199cc7f8dd079b1f2449e36812b2af49590e5777b93c6",
+   "note": "The book says 'As yet it has not been recorded from Scotland or Ireland'. The line's 'missing' is explained as having no record, which matches.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “many examples have been obtained in England; but such numbers are known to have been imported from the Continent and intentionally liberated”, and the map does not draw it: birds brought in and set free: the book cannot say whether any bird found in England was really wild.",
+   "key_sha256": "0bd731c5fac4a6cb89a1b396cac6cc35390bb25b15e141a2340b6f3df8c33721",
+   "note": "The book says many were 'imported from the Continent and intentionally liberated', so 'it is impossible to say whether any of our visitors have been really wild'.",
+   "rests_on": [
+    "intro1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled for Wikipedia’s sentences alone. In Asia the first line below takes the range only as far as China and the Himalayas. New Zealand, where the bird was brought in, is not filled; the United Kingdom lies inside the fill of Europe.",
+   "key_sha256": "9e44e48c3e3680d796a0ad5f92e1644781ac36bf5a5422e3b3cc4695a878e41b",
+   "note": "The map lists only Wikipedia-based areas (Europe, Asia, Northern Africa, Mauritania); the book's places are 'Named in the book, not drawn'. The Eurasia sentence runs 'eastwards to China […]'. New Zealand is not among the fills, and the UK, where the bird was 'introduced… in the 19 […]', lies within the filled Europe.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many of the birds never grow up: some die in severe winters, and road traffic kills others at night.",
+   "key_sha256": "175f68283962abd3843678584baed7fa3e5e14c8917735568760d429a7e2d6be",
+   "note": "'many birds do […]' carries the line. 'Some die' keeps the mild hedge of 'can take their toll'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s3",
+    "wp:Behaviour_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b5b9babfb1b44de076d9694a78eeab5dc4f92c1dc2d9feebbf27f5d426137291",
+   "note": "'The little owl […]' names Europe as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "eb94978b8998453a39894d7d72349e252cb725c688d987d0535e89ba835f1aa7",
+   "note": "'widespread across Europe […]' names Asia as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “North Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a21b41d7800440127f1885281a1919357132fef11bdc4da28a4881fecdd3c2a6",
+   "note": "'widespread across… North Africa' carries the fill of Northern Africa under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mauritania” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mauritania”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "6284e01b94dc54693e52f8b214eb2fb5dc8b04b64ce098217ef473402294a4bd",
+   "note": "'In Africa it […]' names Mauritania as the end of the range, where the bird is present.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b0937c99aa743c71bdc3b624a0eb4eb848ebc3d454e166900e33ecb9b90398b2",
+   "note": "The sentence states only 'least concern' from the IUCN and gives no year, so it states no other or newer status.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "662a6018f8997810236403aa1365c9683654a312daca797a421d8de77b23fa13",
+   "note": "The sentence states only that the IUCN assessed the bird as 'least concern', with no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The owl of Athena",
+   "key_sha256": "be2764d06db3bb7f87161a1feeda94914b2f37da1db8e2603e4a1e15621eedc7",
+   "note": "'also known as […]' and 'closely associated with […]' fit the title. The coin and the genus name 'commemorates the Greek […]' stand under it too.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:In_human_culture/p1/s2",
+    "wp:In_human_culture/p1/s3",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "3cb264d38e91874ec576e8fa9bdc8d419a1d9062493a5c5e2d5322c3308cbfdf",
+   "note": "'It is usually […]' makes the figure a length, so 'Its length' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "de38fbd5ec46b674405921943b871e486566c2b0c7e4af2d10f89f2eac268083",
+   "note": "The row stands over 56 cm, and the grounds say \"a wingspan of […]\". \"Its wings, spread\" is a plain way of saying wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a male, in an 1899 book",
+   "key_sha256": "b7f6b1ca9b9083b71faa87ad23880ac136faa2edaf28bfbc2cf15ccc104d71cd",
+   "note": "The grounds say \"Length: male 9 in.\" from Saunders, An Illustrated Manual of British Birds, 1899. 9 in is 22.9 cm, and a manual is a book.",
+   "rests_on": [
+    "number3"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a female, in the same book",
+   "key_sha256": "a4a7560e6b29fc3d44e29a47319d67a72e891d2c604e6573db6418dd1d3e7333",
+   "note": "The grounds say \"female 9·5 in.\" from the same 1899 Saunders manual. 9.5 in is 24.1 cm.",
+   "rests_on": [
+    "number4"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b5c601333c5f7e98160de8dbfb09e0c2302938ee3703f03c2453f404f7b14b9f",
+   "note": "Everything under the title is length, wingspan, weight, shape, plumage, eyes and face (\"flat-topped head\", \"greyish-brown\", \"yellow eyes\", \"frowning expression\"). \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "number3",
+    "number4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "51d78b43392af6e7ba35991007db7a0183b9c4a54b2ceea802c3c0d0ca6312d7",
+   "note": "The quoted words \"3–5 white eggs\" come from Howard Saunders, An Illustrated Manual of British Birds, 1899. That is a book of that year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The grounds say \"The game card: nest: cavity.\" The page shows cavity.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, in Wikipedia’s words",
+   "key_sha256": "34e927bc63a2601b114da3175e27e42fa5be6339cdff99e64658ac80d3e2a1ee",
+   "note": "The grounds say \"The call is […].\" These are Wikipedia's own words about the call.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "81cf355456815f89786bfe0423629e992134ad3c367f46996ae2dbca90502611",
+   "note": "Under the title stand hunting, caching, diurnal perching, territoriality, recognising birds by voice, and the call \"kiew, kiew\". All of these are behaviour or voice.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s10",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "30f95ac572d63df316eb40f6307e74ef7d7aea06c9c9c8d73341ffd4ae2129c9",
+   "note": "Under the title stand the IUCN \"least concern\" status, range, \"believed to be stable\", population estimates, \"life expectancy of […]\" and \"average lifespan may […]\". The population figures fit under conservation, and the rest is status and life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s2",
+    "wp:Behaviour_and_ecology/p3/s3",
+    "wp:Behaviour_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its scientific name tells the same story. Athene honours the goddess Athena; noctua is a Latin name, for an owl that was sacred to Minerva.",
+   "key_sha256": "dd2374c6f692841df5ffaa2a2abd3b8dd001981342613e0ec0816edd5a592e92",
+   "note": "The grounds say Athene 'commemorates the […] noctua is 'the Latin name […]' with 'in effect, the […]'. The line adds nothing to this.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The owl of Athena",
+   "key_sha256": "e81ebeec586c56c1547ffaaa6a90efdbd1b3f6fb48cb54ff26806cf4e51f88a6",
+   "note": "The grounds say the bird is 'also known as […]' and is 'closely associated with […]'. The title is one of the bird's names and claims nothing more than the part beneath it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:In_human_culture/p1/s2",
+    "wp:In_human_culture/p1/s3",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "which",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Europe, Asia and Northern Africa are each filled whole, for a sentence that has the bird widespread there. Mauritania is filled as an end of the range in Africa.",
+   "key_sha256": "8184a609cfb860b39c6ee8cdd884da02d442e1e48c1419837bee4de349e9e200",
+   "note": "\"widespread across Europe […]\" carries the whole fill of the three areas. \"present from Mauritania […]\" names Mauritania as the western end and says the bird is present there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book has it in Europe as a resident south of latitude 56°, an exception in Sweden, and not yet recorded from Scotland or Ireland.",
+   "key_sha256": "2bb703548c64e13d69996e1f5e9043de647a50bdab51f283e86b5f4b4cda98c9",
+   "note": "The 1899 Saunders manual says \"of exceptional occurrence in Sweden\", \"south of lat. 56° it is a generally distributed resident in Europe\" and \"As yet it has not been recorded from Scotland or Ireland\". The line keeps each of these without adding anything.",
+   "rests_on": [
+    "nest1",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Athene noctua",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The map is filled for Wikipedia’s sentences alone. In Asia the first line below takes the range only as far as China and the Himalayas. New Zealand, where the bird was brought in, is not filled; the United Kingdom lies inside the fill of Europe.",
+   "key_sha256": "fa9605702483a362a5595b8aa54bbef6bde84594733abc454c4bc344481d0e28",
+   "note": "The page line says the range runs \"east as far as China and south as far as the Himalayas\", which matches \"eastwards to China […]\". New Zealand is not in the map's Lives list (Europe, Asia, Northern Africa, Mauritania), and the United Kingdom falls within the filled Europe.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  }
+ ]
+}

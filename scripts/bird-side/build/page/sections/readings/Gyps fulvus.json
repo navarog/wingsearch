@@ -1,0 +1,1038 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gyps fulvus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This large vulture soars on broad wings. In studies of soaring flight it has served as a model bird.",
+   "key_sha256": "8ce9f7581b89d7bc31987a597f090a2edb3ff75dd1f28888a58e47d9f94a3de9",
+   "note": "The grounds give 'broad wings', 'soaring griffon vultures' and 'used as model […]'. The line leaves out thermoregulation, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Physiology/p1/s1",
+    "wp:Physiology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 2.3–2.8 m",
+   "key_sha256": "7116128b3cebdc926770378a83451e6497a974dd82e9c866d0f8707e5f35ac14",
+   "note": "The grounds say '2.3–2.8 m […]', and the line gives the same span and unit for the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Soaring is one of the more efficient ways to fly. In soaring flight this vulture uses energy at about 1.43 times its basal metabolic rate (the body’s rate at rest); other birds in flight raise theirs to 16 times the basal rate, or more.",
+   "key_sha256": "2e42b914c4b338fea9a88e3666e13b0db1288a233c38b80b7e295321050c62d5",
+   "note": "The grounds say 'utilize more efficient […]' and 'upwards of 16 times'. The line keeps 'about', and 'or more' renders 'upwards of'.",
+   "rests_on": [
+    "wp:Physiology/p1/s3",
+    "wp:Physiology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After a flight it can get its heartbeat back to the resting rate within ten minutes.",
+   "key_sha256": "7908fce0e81a918884a3a7ae2ba044e07b66235501198d81a57e7971221c8473",
+   "note": "The grounds say 'return to a […]'.",
+   "rests_on": [
+    "wp:Physiology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 93–122 cm",
+   "key_sha256": "830badec464d475946f0aeeb3a985393180bbcdc0b4e4ac2a06b948f968cc941",
+   "note": "The grounds say '93–122 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a male: 6.2–10.5 kg",
+   "key_sha256": "57a34663b7800c2402066279437f05c0e1857ac66872b3830e0c20a9776476d7",
+   "note": "The grounds say 'In the nominate […]'. The line does not name the nominate race, but the figure is the male's as stated.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a female: usually 6.5–10.5 kg",
+   "key_sha256": "2ce93e0bd173ce4d4a6e620fd0252e60a195e3c31a4e34ad7cedc2e086351189",
+   "note": "The grounds say 'females typically weigh […]', and 'usually' keeps the hedge 'typically'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "w-in",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight in the Indian race, on average: 7.1 kg",
+   "key_sha256": "cf4abad8fc5ce7efb26eff6d14d842146b04f4da3f493c4f4553fca8849284c2",
+   "note": "The grounds say 'in the Indian […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "w-x",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Lightest and heaviest adults reported: 4.5–15 kg",
+   "key_sha256": "3314ad6e0c57fcabe5a443e6d5ccd4902eba580fb7ea0dad0d7fa7344c0efe15",
+   "note": "The grounds give 'Extreme adult weights […]' and add 'the latter likely […]'. The line drops the captivity caveat for the 15 kg figure.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head is white and its tail feathers are short. A white ruff rings its neck, and its bill is yellow.",
+   "key_sha256": "0da1d84d8157cdf52869e8eb23b298f5f01da0ee109ced59c6b50ef801cd2ac0",
+   "note": "The grounds say 'white head', 'short tail feathers' and 'It has a […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book describes the head as thickly covered with short white feathers like hair, passing into white down on the neck.",
+   "key_sha256": "c3c853895df215a344febafdd8e642bcc338c00de0951b07054628d86614d97d",
+   "note": "The book says \"Head thickly covered all round with short white hair-like feathers, passing into white down on the neck\" (Blanford, 1895), and the line matches it.",
+   "rests_on": [
+    "head"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Crete it lives in mountain country, at times in groups of as many as 20.",
+   "key_sha256": "50a785c8a014c6578a9e808f967e643d7b8f03f97aea29ff2cc2886204b37071",
+   "note": "The grounds say \"inhabit mountainous areas […]\"; \"at times\" and \"as many as\" keep both hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s4"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A colony on Cres, an island of Croatia, breeds low down, with some of its nests at 10 m. So those birds commonly come into contact with people.",
+   "key_sha256": "1482a57e92739873f964c9044f42159666385cfa1bc6f991655aa2da53eb8b70",
+   "note": "The grounds give the colony near Beli on Cres island in Croatia, \"breed at low […]\", and \"contact with people […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a large scavenger. Its food is carrion: the bodies of animals that have died.",
+   "key_sha256": "d9bc0d4878ec13e3a8d953057c577e562f1eb5d368465868c767a2e529642955",
+   "note": "\"As large scavengers\" and \"when they do […]\" carry a scavenger that feeds on carrion. The line does not say \"only\", so the reports of kills are not denied.",
+   "rests_on": [
+    "wp:Physiology/p2/s1",
+    "wp:Threats/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Larger live animals are not its normal prey. Yet there are reports from Spain of griffons that, finding too little carrion, killed weak, young or unhealthy animals.",
+   "key_sha256": "6ef4db4dd25279e158f763c4e010922ad1d22fc5551f99d24ec455200f04c7ab",
+   "note": "This follows \"does not normally […]\".",
+   "rests_on": [
+    "wp:Threats/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "When more food is on offer, the birds tend to feed at a higher rate. Age makes no difference to how fast a bird feeds.",
+   "key_sha256": "de133032cd5cd2c49d41c96d1f8afa86244d27e4c4000d4880f668162af7bfee",
+   "note": "The first sentence keeps \"tend to\". But \"have shown no […]\" is an observed result, and \"Age makes no difference\" states it as a general fact.",
+   "rests_on": [
+    "wp:Intraspecific_competition/p1/s2",
+    "wp:Intraspecific_competition/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 eggs",
+   "key_sha256": "c5cbad53b98ed004a6f28979c745a9a43ed6ab0e9e435fa4586d67eb87a2ac02",
+   "note": "The grounds say \"laying one egg\", which matches 1 egg (the plural \"eggs\" is only a slip of grammar).",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on a crag in the mountains. The vultures may nest in loose colonies.",
+   "key_sha256": "1de1229ce0f514bad6e3520d1bc3a6a0e08bf65f7bbcc14890e707699fab5d83",
+   "note": "The grounds say \"breeds on crags […]\" and \"may form loose colonies\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book describes a loosely built nest of sticks, generally on rocky cliffs and in colonies.",
+   "key_sha256": "a5dcada8581ebe16b6754251bc4a6ef3555a4dc42fccd4d2de87054143bbd22c",
+   "note": "The book says \"generally breeds on rocky cliffs in colonies ... in a loosely constructed nest of sticks\" (1895), and \"generally\" is kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says the single egg is white and is laid about February. Very rarely it is slightly spotted.",
+   "key_sha256": "efb2b4f32b51e7c4cc541591953b263d8c9086acc87c484b1d58cb044b3f2f82",
+   "note": "The book says \"a single white egg, about February\" and \"Occasionally, but very rarely, the egg is slightly spotted\" (1895).",
+   "rests_on": [
+    "nest1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chick is naked when it hatches.",
+   "key_sha256": "50d5ea5568c23dcc83f514b8706b52a6ba14f6bfe3182ed25a53fce08a854baa",
+   "note": "The ground says \"Hatched naked\", which carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sheltered nest sites (caves, potholes, covered ledges) turn out more fledglings than exposed ones, and the birds use them by preference.",
+   "key_sha256": "bb93ed2d1d76723d5811d8315024af48defcbdb28cc1b9dbff39596699dee365",
+   "note": "The ground says eyries in protected locations (caves, potholes and […]) are \"producing more fledglings […]\" over exposed ledges. The line matches this.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "skin-lo",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bare skin exposed, to start with: 7%",
+   "key_sha256": "3e2c78b1beed6c14d75d84773b8c5faf158a16ce14ae0e2b5368d2a9fea12c0c",
+   "note": "The ground says posture can increase […]%\", which is the starting figure.",
+   "rests_on": [
+    "wp:Physiology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "skin-hi",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What changes of posture can raise it to: 32%",
+   "key_sha256": "17a26d8cbcf96e8c55b57ecabd2d1ff28ab0a810cc4b270ea5ceb3b76e02fd17",
+   "note": "The ground says changes in posture […] exposure \"to 32%\". Both the name and the figure match.",
+   "rests_on": [
+    "wp:Physiology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By changing its posture it can bare more skin, which lets it lose more than twice as much heat by convection in still air.",
+   "key_sha256": "061a6d9372423e9ddc5d47cb6398b3504d9cfa60acc903a472404bf7acf01b06",
+   "note": "The ground says posture change \"allows for […]\". \"More than twice as much\" says the same.",
+   "rests_on": [
+    "wp:Physiology/p2/s3",
+    "wp:Physiology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody has observed it seeking shelter to keep its temperature right. When the air around it is hot, it tolerates a higher body temperature.",
+   "key_sha256": "f801cd8b9fd398a3a5d28331c11fb16ca06fb56457986eb799b4c7d23659e207",
+   "note": "The grounds say they \"have not been […]\" and they \"tolerate increased body […]\". The line keeps both.",
+   "rests_on": [
+    "wp:Physiology/p2/s1",
+    "wp:Physiology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Longest life on record, in captivity: 41.4 years",
+   "key_sha256": "696c03f086d3f43ce8a4435a791d43ee1c9fccd8feb5fbe7b5952a51944e27de",
+   "note": "The ground says \"maximum recorded lifespan ... is 41.4 years […]\". Figure, unit and name all match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is filled whole; the book ends the range there at Nepal and Sikhim in the east and at Khandesh and the Deccan in the south. South-western Asia, Baluchistan and Sind are named too, and not drawn.",
+   "key_sha256": "dc9041881055d642fba9a82a50011f1bc4dfa25f6a8724eafc563a05686654d2",
+   "note": "The map grounds show India filled under Lives, and South-western Asia, Baluchistan and Sind listed as \"Named in the book, not drawn\". The book's words \"extending east as far as Nepal and Sikhim, and south to Khandesh and the Deccan\" match the line's limits, so the line reports the page accurately.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays all year in the Altai and the Tian Shan, the eastern Alps and the eastern Atlas Mountains, and in parts of Anatolia, the Caucasus, the Iranian plateau and the Iberian and Arabian peninsulas.",
+   "key_sha256": "4a4ec49dc556a35ccd8fda4e60bd42604250583b20d5e2840784b49df1dd8cba",
+   "note": "\"Resident in\" means it stays all year. The ground puts \"parts of\" before the Iberian Peninsula, Anatolia, the Caucasus, the Arabian Peninsula […] the line keeps \"parts of\" for each; the other areas have no hedge in the ground either.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "Most of the population stays put all year. In Portugal the birds live in the interior all year, but often head west once breeding is over.",
+   "key_sha256": "3463d7cbf8bc979f8288374aa4d3dc913cd9408bd25d27c4c8fbef4c13d74f98",
+   "note": "\"Mostly resident\" carries the first sentence. The second ground speaks only of \"the interior of […]\" and never names Portugal, so the line adds a place its grounds do not name.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Poison is the chief reason for the rapid fall in its numbers: the vultures eat poisoned baits that people have set out.",
+   "key_sha256": "cacf48d2a477dfaa477e4d844a85b337335f6bf56406186b7b571e6879998ffb",
+   "note": "'The main cause […]' carries the line in full.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A ruling of the European Commission has apparently hit the vultures of the Pyrenees: for now, no carcasses may stay lying in the fields, because of the danger of spreading a disease of cattle. Food has become critically scarcer.",
+   "key_sha256": "542796de1b6c9275134bff16b4f4c26894750940fb8c15ff118b19c1328e4300",
+   "note": "The line keeps 'apparently' and 'for the time being', and fairly renders bovine spongiform encephalopathy as a disease of cattle. 'Critically lowered food availability' carries 'critically scarcer'.",
+   "rests_on": [
+    "wp:Threats/p2/s1",
+    "wp:Threats/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "pop-gr",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Greece: nearly 1,000 birds",
+   "key_sha256": "8cf4b9accbf23b6f3bcb08e1c6cb050f185a61cfe695d4c43da665eb4294ea9e",
+   "note": "'In Greece, there […]' matches the figure, the unit and the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "pop-rs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Serbia: about 450–500 birds",
+   "key_sha256": "3260f52dcba0b9a894a6ba06f65e061a39dc3eb1b8b337685a0f46f4fe2d42a2",
+   "note": "'around 450-500 individuals' matches 'about 450–500 birds', with the hedge kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crete is home to the largest island population of this vulture anywhere in the world.",
+   "key_sha256": "78da37f08e53a8b82a214e1d8fbeee1aa61a63b433a4fca60c81caccdc9a3a3a",
+   "note": "'Crete, which hosts […]' carries the superlative.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s3"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Germany lost its Griffon Vultures in the middle of the 1700s. In 2006 some 200 wanderers were sighted; they probably came from the Pyrenees. A year later several dozen, seen in Belgium, crossed into Germany.",
+   "key_sha256": "75ba0d0486074153d144f8c468bf8249ffdf01741fb78528d06a0817313a73ba",
+   "note": "'died out in […]' matches the middle of the 1700s. 'Some 200 vagrant […]' carry the rest, hedges kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s1",
+    "wp:Distribution_and_habitat/p6/s2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book reports single nests seen on trees in north-western India, though the bird generally breeds on rocky cliffs, in colonies.",
+   "key_sha256": "11f271cfbb1a6386bdb5e0d176ab7379dfb67e25a6936b7c3d3538ccfeb451ba",
+   "note": "'Solitary nests on trees have been observed in North-western India' and 'generally breeds on rocky cliffs in colonies' carry the line. The book is Blanford's 1895 Fauna of British India.",
+   "rests_on": [
+    "nest3",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia calls it the Eurasian griffon vulture, and also the Eurasian griffon. The plain name “griffon vulture” is sometimes given to all of the genus Gyps.",
+   "key_sha256": "970f5cf08932601256a0435a65dac9f0636defa549fc8c1d6b8046c02db7ac0c",
+   "note": "'The Eurasian griffon vulture ...' and 'also known as […]' carry the line, 'sometimes' kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book on the birds of British India heads its account “The Griffon Vulture”.",
+   "key_sha256": "29a020526278e788c7d728aa78051001b29828b79ea61f2d06f0be13cb1ca701",
+   "note": "'1192. Gyps fulvus. The Griffon Vulture.' stands in The Fauna of British India: Birds, vol. III, 1895.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of that book could see no difference between India’s bird and Europe’s.",
+   "key_sha256": "5f4782979f030d9efc2d219f39d6d497094b7b96bb1c9082bb9c1f19ce8b669f",
+   "note": "'so far as I can see, the Indian bird is absolutely identical with the European' is carried, and 'could see' keeps the writer's hedge.",
+   "rests_on": [
+    "same"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article sets the birds of India apart as a subspecies, G. f. fulvescens.",
+   "key_sha256": "30db43c19eee24b6f2beb6a991b6bcd86517728a8d45b03f19d91d18d786bbe1",
+   "note": "The sentence speaks of \"the Indian subspecies […])\", which carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female are of the nominate race. The 15 kg was likely reached in captivity.",
+   "key_sha256": "f1478d686064e8146b948891a986a784b9d8cf1821bd886d80cc325acef96388",
+   "note": "\"In the nominate […] … and females typically weigh …\" carries the first sentence. \"the latter likely […]\" carries the second, with its hedge kept.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “South-western Asia”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "8594e2bb6b5fa8953853ae88836a315ad75c800df000676da76b95ec00c5aff8",
+   "note": "\"South-western Asia\" is a part of a continent told by a direction, and the rule does not fill a direction.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Baluchistan”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "544253c4c0652b2e9049c16538add2115541c6a8ca11745f07b46c280f13662f",
+   "note": "The book does name \"Baluchistan\". The grounds do not give the names of the map's set, though, and the set holds subnational areas such as Punjab and Rajasthan, so I cannot check that it has no Balochistan.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Sind”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "b8467db51d8c70b0f0d74c9211dfd4f8357d6ebefe790da09d7ddfb6ba99a9a6",
+   "note": "The book does name \"Sind\". The map's set is not given in the grounds and it holds provinces such as Punjab, so I cannot confirm that no area of the set is Sindh.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “east as far as Nepal and Sikhim, and south to Khandesh and the Deccan”, and the map does not draw it: limits (“as far as”, “south to”): the book says how far east and south the range in India runs.",
+   "key_sha256": "5b4041e5c27700f0a5579459ff3e28a78d349b98c5e02cade25675007a913f9b",
+   "note": "\"the range in India extending east as far as Nepal and Sikhim, and south to Khandesh and the Deccan\" is a statement of limits, as the line says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “from Manbhoom, and I once saw a large Vulture, that must, I think, have been this species, on the banks of the Godávari near Dumagudem”, and the map does not draw it: a district and the banks of a river, and no area of the map’s set has either name; of the bird seen at the river the writer only thinks it was this species.",
+   "key_sha256": "a75eaf6821721b192d1e4dadd5403a8dce911a5ea63e6f8ba3eb8f96196ff62a",
+   "note": "The hedge \"must, I think, have been this species\" is rendered rightly. The grounds do not call Manbhoom a district, and they do not give the map's set, so \"no area of the set has either name\" cannot be checked.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1895, but for Armenia, which a sentence of Wikipedia’s adds. The mountains and other places named in the first line below are not drawn as places of their own.",
+   "key_sha256": "4e73bc668850babdf4e1a1024ffa17b2254c469e8f133cbb9dcc1cb6a1dd6ac7",
+   "note": "Every filled area except Armenia rests on Blanford 1895. Armenia rests on \"In Armenia there […]\". The places of the resident line (Altai, Tian Shan, Alps, Atlas, Anatolia, Caucasus, Iranian plateau, Iberian and Arabian peninsulas) are not in the map's list.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p7/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” (a subregion of the map’s set; it holds: Albania, Andorra, Bosnia and Herzegovina, Spain, Corsica, Greece, Croatia, Italy, North Macedonia, Malta, Montenegro, Portugal, San Marino, Serbia, Slovenia, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Southern and South-western Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bfca12c41609783c1e0291557d9f4be23c763ee82093a17a93ea20d9e9b5be56",
+   "note": "The book's range \"Southern and South-western Europe\" holds the area's name. Under the rule the whole subregion is filled as Lives, even though the book may mean only part of it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9cc989a83862d7dbef36ec638cdb5c35c46f0385066845faf911bb4b5c159442",
+   "note": "The book's range names \"Northern Africa\", which is the area's own name. The whole subregion is filled as Lives under the rule, even where the book may mean only part of it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in Afghanistan, Baluchistan, the Punjab, Sind, and Rajputana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8c22b32ae661f33b1e3c66b8f0238bec3e6b82cdbb96b8ab564a27037ff50a1c",
+   "note": "The book says \"common in Afghanistan\", which names the area and says the bird is found there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Punjab” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in Afghanistan, Baluchistan, the Punjab, Sind, and Rajputana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1272ea778cd7749bd533deaec5eac788db459b7608434a62c7d3bde5a916a7e1",
+   "note": "\"common in ... the Punjab\": the book's Punjab of 1895 was the wider British province, which holds the present state. Meaning more than the area, or only part of it, is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Rajasthan” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in Afghanistan, Baluchistan, the Punjab, Sind, and Rajputana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b8657d99e4e3d62cdf9b75a447d8c9f4d4a627bfa005e333ac40a9eedd3ea4dd",
+   "note": "\"common in ... Rajputana\": Rajputana is the older name of the land that is now Rajasthan, and the book says the bird is common there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the range in India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2c08c4d6ab97a8202e6d08171993f32b1f644f8524e9d3872872938e9eae9b34",
+   "note": "\"the range in India extending east as far as Nepal and Sikhim, and south to Khandesh and the Deccan\" sets limits that leave out parts of the present country, such as the far south and east. The book's \"India\" is also British India, not the same land as the map's India.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Armenia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Armenia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "69fdb115a8c71e8749cf3b49e9eac6b24179646fe062c5b4f882cc0127d269ed",
+   "note": "\"In Armenia there […]\" says the bird lives there. The estimate hedges the count, not the bird's presence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p7/s1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: Wikidata’s figure",
+   "key_sha256": "e0d38644b3e91c7a87465caec6cd1fce079328435ffbbb34bd48bd6ca09fd83d",
+   "note": "What stands under the row is Wikidata's \"wingspan: 2.591 metre\", so the row's name is true of it.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Soaring on broad wings",
+   "key_sha256": "cd6eb9ad109fd4095c2eae09f9ec43e256b47e1b8d0b46afb6b100507880cf1c",
+   "note": "The grounds say the bird has \"broad wings\", that \"soaring griffon vultures\" fly efficiently, and that it is used as a model for \"the study […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Physiology/p1/s1",
+    "wp:Physiology/p1/s4",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Physiology/p1/s3",
+    "wp:Physiology/p1/s4",
+    "wp:Physiology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4116fc1bcd31d321c475beb96a81018752d84319c3c0e98f5171851012de952f",
+   "note": "What stands under the title is length, weights, and the white head, ruff and yellow bill, all of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "head"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says:",
+   "key_sha256": "c7ae10110a46095221c2c80186dc6f5642af51dfe822aa63b0c882d7a93c4176",
+   "note": "The quotation is cited to Blanford, Fauna of British India, 1895, p. 321: a book, of 1895.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "1e547b04a4f4beeaeaf0ce4d4f004c6cc43d246ebf1b9218527760353cf944d8",
+   "note": "Wikidata gives \"mass: 252 gram\" marked with the role \"birth weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "0e7072375d70f42a4341e0d8f7eaef08acbd391a6555320387a01801e2dd2950",
+   "note": "Wikidata's item Q177856 states \"mass: 252 gram\" with the role \"birth weight\", so the label \"Wikidata's figure\" correctly names the source of the 252 g shown.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label only introduces that word without claiming more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "w-x",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Lightest and heaviest adults reported; the heaviest likely in captivity: 4.5–15 kg",
+   "key_sha256": "d57f2cba013d7a2fd4144b32847e74b1d7bf3d9c3e992ffee0798c50ab0d59fd",
+   "note": "The sentence says \"Extreme adult weights […].\" The figure, the unit and the hedge all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "When more food is on offer, the birds tend to feed at a higher rate.",
+   "key_sha256": "fb231c249525316407d07d420c51a18e70cdc40af8319f1a55e56126a70b33b5",
+   "note": "The line restates \"Feeding rates do […]\" and keeps the hedge \"tend to\".",
+   "rests_on": [
+    "wp:Intraspecific_competition/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Punjab and Rajasthan (the book’s Rajputana) are filled whole. The book takes the range in India further: east as far as Nepal and Sikhim, south to Khandesh and the Deccan. That stretch is not drawn; nor are South-western Asia, Baluchistan and Sind, which the book also names.",
+   "key_sha256": "604653433daaedad2b7e1d44e652e600d93e88a0be342c478d8a10c2288a2a25",
+   "note": "The map lists \"Lives: … Punjab, Rajasthan\" for \"common in … the Punjab, Sind, and Rajputana\". It does not draw South-western Asia, Baluchistan, Sind or the stretch \"east as far as Nepal and Sikhim, and south to Khandesh and the Deccan\". The line says just this.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Most of the population stays put all year. In Portugal the birds live in the interior all year, but often head west once breeding is over.",
+   "key_sha256": "dea7d08e995ca9bdd7f9e353f3d4cbf0b734d7606cab56adc9a4991261ea471d",
+   "note": "The line matches \"The population is […]\" and \"permanently resident in […]\". The hedges \"mostly\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Male and female are of the nominate race.",
+   "key_sha256": "f579cff96d52b8a2c10635a905c6195906ced21942a86e5759d4d9872d6f4043",
+   "note": "The male and female weights on the page come from \"In the nominate […]\". So they are the nominate race's.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Baluchistan”, and the map does not draw it: the map’s set has no area called Baluchistan, nor one called Balochistan.",
+   "key_sha256": "ce718ac31aa11d6cb765bbe1f5a8facf930530a99be333923631bd6187501553",
+   "note": "The book does name \"Baluchistan\", and the map lists it as not drawn. The claim that the map's set has no area called Baluchistan or Balochistan cannot be checked, because the set is not among the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Sind”, and the map does not draw it: the map’s set has no area called Sind, nor one called Sindh.",
+   "key_sha256": "cdea933964609d4c534def69ab1188e64e46ea2cd20a90468e674f362cf0f42a",
+   "note": "The book does name \"Sind\", and the map lists it as not drawn. The claim that the set has no area called Sind or Sindh cannot be checked, because the set is not among the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the range in India extending east as far as Nepal and Sikhim, and south to Khandesh and the Deccan”, and the map does not draw it: the book gives the range in India only by its limits (“as far as”, “south to”), and a limit is not filled.",
+   "key_sha256": "b49170d149e8da723ce41f8d8ed2ba81de42fda5c112b7e5eeb9b3a81a7c85c0",
+   "note": "The book's words \"extending east as far as Nepal and Sikhim, and south to Khandesh and the Deccan\" give limits, not a land where the bird is found. The note says so rightly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “I once saw a large Vulture, that must, I think, have been this species, on the banks of the Godávari near Dumagudem”, and the map does not draw it: the banks of a river, and the writer only thinks the bird he saw there was this species.",
+   "key_sha256": "aa13bd1f3314d60c68a62ad0a3b25cbe429a0fc511e0fc2d47558b7d6c4635a2",
+   "note": "The words \"I once saw a large Vulture, that must, I think, have been this species, on the banks of the Godávari\" are a hedged sighting on a river bank. The note says so rightly.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1895, but for Armenia, which a sentence of Wikipedia’s adds. The mountains and other places named in the first line below are not drawn as places of their own.",
+   "key_sha256": "6b626fcfaaca36072fbe0165f6ff853b7149bd2addf5df5a66871ed695b1b6b6",
+   "note": "Every fill but Armenia quotes Blanford's 1895 book. Armenia rests on Wikipedia's \"In Armenia there […]\". The Altai, Tian Shan, Alps, Atlas and the other places in the resident sentence are not in the map's Lives list.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p7/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Punjab and Rajasthan (the book’s Rajputana) are filled whole. The book takes the range in India further: east as far as Nepal and Sikhim, south to Khandesh and the Deccan. That stretch is not drawn; nor are South-western Asia, Baluchistan and Sind, which the book also names.",
+   "key_sha256": "e8cd76ee0d962f61b47b746109d8f488737d0c3c033fb9173df04d7fa4e4c3e4",
+   "note": "The book says \"common in ... the Punjab, Sind, and Rajputana\" and that the Indian range extends \"east as far as Nepal and Sikhim, and south to Khandesh and the Deccan\". The map fills only Afghanistan, Punjab and Rajasthan among these and lists South-western Asia and that Indian stretch as not drawn, so Baluchistan and Sind are indeed not drawn either.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The fills are from a book of 1895, but for Armenia, which a sentence of Wikipedia’s adds. The mountains and other places named in the first line below are not drawn as places of their own.",
+   "key_sha256": "7d1cdb5e5d21756c924810c1d77c09dc77aed7feec8ba01e089a96dea8af3a5f",
+   "note": "Every fill except Armenia rests on Blanford's 1895 Fauna of British India, and Armenia rests on Wikipedia's \"In Armenia there […]\". The resident line (Altai, Tian Shan, Alps, Atlas, Anatolia, Caucasus, Iranian plateau, Iberian and Arabian peninsulas) names no place in the map's fill list, so those places are not drawn as their own.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p7/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps fulvus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "631",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "4fd514a06443b1975bdd979780b3860beb0cac1d5733a00513d86816444a8fe1",
+   "note": "The sentence says the bird breeds \"laying one egg\", which carries \"Eggs in a clutch: 1 egg\" with no hedge lost.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  }
+ ]
+}

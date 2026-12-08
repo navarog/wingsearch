@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Greek compared letter by letter. First word: ε with a breathing, ρ ω δ ι, ο with acute, ς; the breathing over ε is very small and I cannot tell its direction (smooth or rough) for certain; the mark after the word is faint and reads as a comma. Second word: capital Η with a rough breathing before it, acute on ι. Third word: capital Η with rough breathing, then ρ δ η ω ς with no accent that I can see, as the words have it. The English names are printed in capitals and small capitals (type style); RED-/SHOULDERED is divided at a line end and 'shouldered' is in small capitals throughout. The stress mark after 'hero' is a slanting stroke in print, a straight apostrophe in the words. 'Linnæan' has the ligature in print.",
+   "words": "A. hero'dias. (Gr. ἐρωδιός, erodios, Lat. herodius, more properly erodius, a heron, probably Ardea cinerea of Europe. The form herodias seems to have been affected from the Biblical proper name of a notorious woman, Ἡρωδίας, Lat. Herodias, ♀ patronymic from Ἡρδηως. This is probably the Linnæan sense of the word. Fig. 611.) Great Blue Heron. Red-shouldered Heron. Blue Crane of the people."
+  },
+  "look-1": {
+   "same": true,
+   "words": "Of large size, and varied dark colors; not dichromatic; never white."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "In breeding season scapulars lengthened and lanceolate, but not decomposed; an occipital crest, two deciduous feathers of which are long and filamentous; long loose feathers on lower neck."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Two ranges are divided at line ends after the dash (18.00–/20.00, 6.00–/8.00). The mark after 'tarsus 6.00–8.00' is a semicolon in print, as in the words.",
+   "words": "Length 42.00–50.00; extent about 70.00; wing 18.00–20.00; tail 7.00–8.00; bill 4.50–6.25, usually 5.00–6.00; tibiæ bare 3.00–4.00; tarsus 6.00–8.00; usually 6.50–7.00; middle toe and claw about 5.00. ♀ average smaller than ♂."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 42.00–50.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent about 70.00"
+  },
+  "weight-1": {
+   "same": true,
+   "words": "Weight 6 or 8 lbs."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The apostrophe in 'Hudson’s' is curly in print, as in the words.",
+   "words": "North America at large, and much of Central and northern South America, and West Indies; N. to Labrador, Hudson’s Bay, and Sitka in Alaska; northerly migratory; elsewhere resident."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'oft-ener' is divided at a line end in print.",
+   "words": "Breeds in suitable places throughout its range, sometimes singly, oftener in heronries to which the birds resort year after year, shared usually with other species of its tribe."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Print reads: Nest usually in trees or bushes, sometimes on the ground ; in the West sometimes on cliffs ; eggs (the words run over two lines of the cut-out; 'its tribe.' before and '3-6, oftenest ...' after are not compared). Clear print.",
+   "words": "Nest usually in trees or bushes, sometimes on the ground; in the West sometimes on cliffs; eggs"
+  },
+  "nest2-2": {
+   "same": true,
+   "note": "Print reads: oftenest 3–4, pale dull greenish-blue, ellipsoidal, about 2.50 × 1.50. Two places not wholly certain: (1) the mark after '3–4' is weaker than the other commas of the line, a dot with only a short faint tail; it looks like a comma, but a full stop cannot be fully excluded; (2) the rule between 3 and 4 is short, only a little longer than the hyphen of 'greenish-blue' in the same line; I read it as an en rule, not certain against a hyphen. Decimal points are full stops on the line; the cross is a multiplication sign; the closing full stop is there.",
+   "words": "oftenest 3–4, pale dull greenish-blue, ellipsoidal, about 2.50 × 1.50."
+  }
+ }
+}

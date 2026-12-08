@@ -1,0 +1,23 @@
+{
+ "bird": "Nycticorax caledonicus",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a big rounded shell on top, two dot eyes under it, and two large claws held in front; no walking legs drawn (could also be: a hermit crab peeping out from under a domed shell, or a clam/shell with a face; a plain crab is likelier)",
+   "verdict": "fits",
+   "note": "The picture reads as a crab from the front, with a rounded shell, two eyes and two big claws, which is the animal the word names.",
+   "round": "701"
+  },
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog (or toad) sitting, seen from the front: two bulging eyes on top of the head, wide mouth line, folded hind legs at the sides, front feet with toes (could also be: a toad; a frog is likelier)",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting frog seen from the front, exactly the animal the word names.",
+   "round": "701"
+  }
+ ]
+}

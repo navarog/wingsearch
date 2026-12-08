@@ -1,0 +1,67 @@
+{
+ "bird": "Fringilla montifringilla",
+ "fills": [
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "winters",
+   "words": "Throughout October many arrive annually on the north-east coast of England, especially the Humber district",
+   "fact": "map2",
+   "why": "“By the middle of March almost all have returned to their northern breeding-grounds”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "PAK",
+   "kind": "winters",
+   "words": "Pakistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "it breeds throughout the sub-Arctic pine and birch forests, from Norway to Kamchatka",
+   "why": "the two ends of a stretch (“from … to …”), and forests that no area of the map’s set names",
+   "fact": "nd1"
+  },
+  {
+   "words": "it is only in very severe winters that it pushes its wanderings to the African side of the Mediterranean",
+   "why": "the book has it there only in very severe winters, and a shore named by its sea is no area of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "in Cornwall and Wales its appearance is very uncertain",
+   "why": "the book calls its appearance there very uncertain, so neither gets a fill of its own; and Cornwall is no area of the map’s set",
+   "fact": "nd3"
+  }
+ ]
+}

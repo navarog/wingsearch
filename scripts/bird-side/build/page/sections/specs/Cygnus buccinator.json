@@ -482,7 +482,10 @@
    "map": {
     "fills": [
      {
-      "area": "con-north-america",
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
       "kind": "lives",
       "word": {
        "id": "map1",
@@ -570,7 +573,7 @@
    },
    "which": {
     "id": "which",
-    "say": "The book says “interior North America”. For those words the map fills the continent, which is more land than the book means; the legend keeps the book’s words.",
+    "say": "The book says “interior North America”. For those words the map fills Canada and the United States without Alaska and Hawaii, each whole, and no other land of the continent; the legend keeps the book’s words.",
     "on": [
      "range"
     ]
@@ -584,24 +587,14 @@
       "wpw": "wp:Range_and_habitat/p2/s2",
       "from": "Alaska"
      }
-    },
-    {
-     "area": "MEX",
-     "kind": "not-here",
-     "word": {
-      "id": "mapw2",
-      "wpw": "wp:Range_and_habitat/p3/s5",
-      "from": "Mexico"
-     }
     }
    ],
    "map_note": {
-    "text": "North America and Ontario are filled from a 1903 book. Two lands are marked for words of Wikipedia’s: Alaska, where the most pairs breed, and Mexico, “not here”, where the bird is counted as gone.",
+    "text": "Canada, the United States without Alaska and Hawaii, and Ontario are filled from a 1903 book. Alaska is marked for words of Wikipedia’s: the most pairs breed there. Mexico, where the bird is counted as gone, is not filled.",
     "of": [
      "map1",
      "map2",
      "mapw1",
-     "mapw2",
      "rng1",
      "rng3"
     ]
@@ -825,7 +818,7 @@
   },
   {
    "on": "wp:Range_and_habitat/p3/s5",
-   "why": "says where the bird is gone from (Mexico; the map leaves that land plain for it): no status on a list, no year"
+   "why": "says where the bird is gone from (Mexico): no status on a list, no year"
   },
   {
    "on": "wp:Near_extinction_and_rediscovery_in_Alaska/p2/s3",

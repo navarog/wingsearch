@@ -1,0 +1,25 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "g-1": {
+   "same": true,
+   "note": "Read at 250%. Print (italic capitals): \"GENERAL ORNITHOLOGY.\" with the full stop.",
+   "words": "GENERAL ORNITHOLOGY."
+  },
+  "d-1": {
+   "same": true,
+   "note": "Read at 180%. Print (italic capitals): \"DIRECTIONS FOR USING THE KEYS.\" with the full stop.",
+   "words": "DIRECTIONS FOR USING THE KEYS."
+  },
+  "key25-1": {
+   "same": true,
+   "note": "Read all 13 printed lines in 18 strips at 350%, and single words at 700-2400%; my own typed reading of the strips, joined by the conventions, is identical to words in all 1420 characters. Every number 1-48, every name and every Latin word in brackets agrees. Confirmed in print: em dash after \"FIG. 25.\"; \"38. mentum\" has a full stop after 38 where all other numbers have a comma (words keep the full stop); \"48 passes\" has no comma; ter-/tiaries and mandi-/ble are divided at line ends and joined in words; curly double quotation marks round throat, with the comma inside. Three remarks, none counted as a difference: (1) the print sets a thin space after the opening quotation mark (“ throat,”), of the same width as its thin space before the semicolon in \"tertiaries ;\"; words have “throat,” with no space. (2) Could not be decided from the shape alone: the italic ligature in notæum, gastræum and medianæ. All three are one and the same glyph, a closed slanting oval joined to an e, and at 2400% I cannot tell an italic æ from an italic œ in this type. Words have æ in all three. (3) The o of tomia is a broken letter, open at the top (looks like tυmia); I read tomia.",
+   "words": "Fig. 25. — Topography of a Bird. 1, forehead (frons). 2, lore (lorum). 3, circumocular region. 4, crown (vertex). 5, eye. 6, hind head (occiput). 7, nape (nucha). 8, hind neck (cervix). 9, side of neck. 10, interscapular region. 11, back proper (dorsum), including 10. 12, notæum, or upper part of body proper, including 10, 11, and 13. 13, rump (uropygium). 14, upper tail-coverts (tectrices superiores). 15, tail (cauda). 16, under tail-coverts (crissum or tectrices inferiores). 17, tarsus. 18, abdomen. 19, hind toe (hallux). 20, gastræum, including 18 and 24. 21, outer or fourth toe. 22, middle or third toe. 23, side of body. 24, breast (pectus). 25, primaries. 26, secondaries. 27, so-called tertiaries; nos. 25, 26, 27 are flight-feathers or remiges. 28, primary coverts. 29, alula, or bastard wing. 30, greater coverts (tectrices majores). 31, median coverts (tectrices medianæ). 32, lesser coverts (tectrices minores). 33, “throat,” including 34, 37, 38. 34, jugulum, or lower throat. 35, malar region. 36, auriculars. 37, gula, or middle throat. 38. mentum, or chin. 39, angle of commissure, or corner of mouth. 40, ramus of under mandible. 41, side of under mandible. 42, gonys. 43, apex, or tip of bill. 44, tomia, or cutting edges of bill. 45, culmen, or ridge of upper mandible, corresponding to gonys. 46, side of upper mandible. 47, nostril (naris). 48 passes across bill a little in front of its base."
+  },
+  "inches-1": {
+   "same": true,
+   "note": "Read at 250%. The words are the whole first line of the cut-out, ending with the full stop after decimals.",
+   "words": "The measurements used in this work are all in English inches and decimals."
+  }
+ }
+}

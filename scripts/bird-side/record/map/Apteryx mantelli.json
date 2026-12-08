@@ -1,0 +1,28 @@
+{
+ "bird": "Apteryx mantelli",
+ "fills": [
+  {
+   "area": "NZ-region-north-island",
+   "kind": "lives",
+   "words": "the last stronghold of the Apteryx in the North Island",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "my residence in Wanganui",
+   "why": "where the writer was living, not a place where the book puts the bird; the birds came from a locality that these words do not name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Hokianga district, north of Auckland",
+   "why": "no area of the map’s set has the name Hokianga, and Auckland is named only to give a direction (“north of”)",
+   "fact": "nd2"
+  },
+  {
+   "words": "obtained at Whangaroa",
+   "why": "the place one egg came from; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

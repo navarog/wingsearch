@@ -1,0 +1,53 @@
+{
+ "id": "coues1903-2-leaf292",
+ "volume": "coues1903-2",
+ "leaf": 292,
+ "page": "812",
+ "page_from": "the scan data",
+ "source": "keytonorthameric02coue/n291_w1200.jpg",
+ "source_sha256": "a8c77e8892ae890f72c26718adac7bcd90f8befb3313264ae2ac851138a6d487",
+ "source_size": [
+  2230,
+  3657
+ ],
+ "box_set_by_eye": [
+  346,
+  1521,
+  2040,
+  2681
+ ],
+ "cut": [
+  375,
+  1526,
+  2022,
+  2681
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "coues1903-2-leaf292.webp",
+ "size": [
+  640,
+  449
+ ],
+ "bytes": 64774,
+ "scan": "https://archive.org/details/keytonorthameric02coue/page/n291/mode/1up",
+ "lettering": "signed Edwin Sheppard in the picture; From “North American Shore Birds,” by D. G. Elliot (in the caption)",
+ "ground": {
+  "holds": true,
+  "says": "published in Boston in 1903; Edwin Sheppard died in 1904",
+  "makers": [
+   "sheppard"
+  ],
+  "published": 1903
+ }
+}

@@ -1,0 +1,1032 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Poecile palustris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The marsh tit looks so like the willow tit that the two are difficult to tell apart by looks alone, above all in the United Kingdom.",
+   "key_sha256": "3bd09597f291c655cf9d005f47691b2618228d2ad6f32ee152ae62438b547f08",
+   "note": "The line rests on 'difficult to distinguish […]' and 'especially in the […]'.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until 1897, people in the United Kingdom did not know the willow tit as a separate bird from the marsh tit.",
+   "key_sha256": "e8086dcedcaabe34afbfffa27265dca9359a16659810bd74f967cf737803a808",
+   "note": "The grounds say 'in the UK […]'.",
+   "rests_on": [
+    "wp:Description/p5/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two German ornithologists came upon two willow tits, wrongly labelled, among the marsh tit skins of the British Museum.",
+   "key_sha256": "e946dc815bb18ef873dee2742a9774e753beae7915d19eed7b5c215cd8e01d7f",
+   "note": "The grounds say 'Two German ornithologists… studying marsh tit […]'.",
+   "rests_on": [
+    "wp:Description/p5/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a good photograph there is a reliable mark: the marsh tit’s bill has a pale cutting edge. Otherwise the two are best told apart by voice.",
+   "key_sha256": "2b2692834dde68e3f3b583c29a36ddc1de3a57e2d00c9dd964f009e8fdfecd6a",
+   "note": "The grounds say 'In good photographs… the pale cutting […]… by voice'. The line leaving out the ringing case is no fault.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11.5–12 cm",
+   "key_sha256": "43d8f39c08893f3d65cb4af580c085969566df2409630e2230a32279250b59e7",
+   "note": "The sentence gives 'a length of […]… (from bill to tail)'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 19 cm",
+   "key_sha256": "0934d57d30a305abaf8b737f85940fafab7cf6f90701c9f471b55c7e8bf59864",
+   "note": "The sentence gives 'a wingspan of […]', and the line's 'Wings spread' means the wingspan.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 12 g",
+   "key_sha256": "c8d8124cbb5a1dde6e7faaaec57aa0715985eb9c849c2bb2163fed915570dbe2",
+   "note": "The sentence says 'The marsh tit […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crown and nape are black, the cheeks pale, the back brown; wings and tail are greyish brown.",
+   "key_sha256": "e683e3394988e85a7d90f8b72e815e1157ce9c0a1ec60c85bcb31ca2a4b3d392",
+   "note": "The grounds give 'black crown and […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Against a willow tit it has a glossier black cap, a smaller black ‘bib’ and no pale panel on the wing, but none of these marks is completely reliable.",
+   "key_sha256": "ca84787464c6ebe0b25c4a6ffdd639a0cff14f11bc0943e508682b69d039865f",
+   "note": "The grounds give 'lack of a […]'.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Despite the “marsh” in its name, it is found in many kinds of habitat, dry woods among them.",
+   "key_sha256": "fa8c1644917d75b4eaaa45e7c0e31c52872f498d08efd84b6aca0c810794fd25",
+   "note": "The grounds say 'despite its name […]', which carries the line's 'many kinds of habitat'.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it can reach: up to 1,300 m",
+   "key_sha256": "f64315c91cf80f866cf6536b7c444a6f2d039b5b2539a8e824c92c6ae595a536",
+   "note": "The ground says the bird \"can reach altitudes […]\"; the line keeps the \"up to\", the number and the unit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds mostly in lowlands and likes large, damp broad-leaved woods best, often of oak or beech; wet alder woods, riverside trees, parks, gardens and orchards can serve too.",
+   "key_sha256": "2f20dbd3e700e055e45758818ce1d39126ebbe1db1610753426eddcc9837d485",
+   "note": "The ground says \"breed mostly in […]\" and that they \"prefer large […]\". It names alder woodland, riverside […], gardens and orchards as places they \"can occupy\". The line keeps \"mostly\" and \"often\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spring and summer food is mostly insects and spiders. In autumn and winter it takes seeds, thistle seeds among them, and nuts and berries.",
+   "key_sha256": "7c7e0b00e0c8f6d53ea7e6f99d20144eed000ad8a82a90131d86ce736be56bac",
+   "note": "The ground says \"Mostly spiders and […]\", and that seeds \"including those […]. The line matches this and keeps the hedge.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "store1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Marsh tits gather a great many seeds and store them.",
+   "key_sha256": "5a6bf8102d0c11e78da4fc90049840aab163eedaf4f50e960cf946535b5bc123",
+   "note": "The ground says \"collect and store […]\"; \"a great many\" is a plainer wording of \"large numbers\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "store1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Their hiding places include trees, under the moss and lichen, tree stumps, leaf litter and the ground, on it or in it.",
+   "key_sha256": "b76914dcb7e86faea4083124c8b3b2e66dc641bd12c6b7859d71e2841c780844",
+   "note": "The ground says \"under moss and […]\". The line's \"trees, under the moss and lichen\" can be read as naming trees as a hiding place in their own right, which the ground does not say.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "store2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds watched in Norway for a study ate 43 seeds an hour and hid 83.",
+   "key_sha256": "5006dc1d605ebd10d63f01237e3835f9b3d4a60c2ea575ab52888c1432b43ac3",
+   "note": "The grounds say birds in a study in Norway \"ate 43 and […]\"; the line gives the same figures per hour.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s2",
+    "wp:Food_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 5–9 eggs",
+   "key_sha256": "3d714c9afa10efbe0941397a359237d7beab55e01c9af8e3d0c83146d768f509",
+   "note": "The ground says \"A clutch of […].\"",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 14–16 days",
+   "key_sha256": "8acf1902c3b9c4863ff8a8c7215dfab254c9e718ed1ab084437bc63a517fea6e",
+   "note": "The ground says \"The eggs are […]\"; \"sat on\" is a plainer word for incubated.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the chicks fledge: 18–21 days",
+   "key_sha256": "b8dc1d733690ed8f59e9f1e5d02d6e3b1d59713bf400680138a619847ca95eb5",
+   "note": "The ground says \"The altricial, downy […].\"",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually the nest hole is in a tree; sometimes it is in the ground or in a wall. Nest boxes may be used too.",
+   "key_sha256": "892750a45574c2d2d77c7383274baeaa94823b74fb0b0b9056098e2b1378339f",
+   "note": "The grounds say the nest is \"usually in a […]\" and \"Nestboxes may be used.\" The line keeps \"usually\", \"sometimes\" and \"may\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not usually dig the hole itself, though it may enlarge a hollow. An 1899 book says it has been observed to hew out its own home.",
+   "key_sha256": "f7ea95fc09a4cc32edd1c04a27047969f76407fbe6ebf1fc41a2af5366829e4c",
+   "note": "The first sentence carries \"do not usually […]\". Saunders' 1899 Manual says \"has been observed to hew out its own abode\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is of moss, with a lining of hair, sometimes with a few feathers. A damp hole gets 20 cm of moss, a dry one much less.",
+   "key_sha256": "babb55ba616832f8b4393cf0442401859e051280d7731803bf031aa5ef29ec71",
+   "note": "\"a nest of […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Laid in late April or in May, the eggs are white with red speckles. Each measures 16 mm by 12 mm and weighs 1.2 g.",
+   "key_sha256": "05e95f41363e9a2f04d792c011db0533521ff2de3a5ce12e7c6bb2e0e6ed53e9",
+   "note": "\"white and red […] … and weighing 1.2 g … each\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A marsh tit has one mate, and pairs often last for life; one pair kept together for six years.",
+   "key_sha256": "0c18b7a330f608f954ec90253c93882119329bf644323023a7dec0de28674fa5",
+   "note": "\"monogamous and often […]\" matches, and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most keep to the territory they breed in all year round, which presumably has to do with their storing of food.",
+   "key_sha256": "e52c455183f535d85b463f37e4a8a853e64327f4adcf21fb06f68b77d835eef9",
+   "note": "\"Most marsh tits […]\" is matched, with \"most\" and \"presumably\" kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "near",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Found again under 5 km away: 85%",
+   "key_sha256": "20a2b243b0fa496783e523a469cfc3de7f4cf9545265c127dcf6240920a50673",
+   "note": "\"85% were less […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "far",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Found again over 20 km away: 1%",
+   "key_sha256": "f710e50bcd091ddcccf827c5def5e4c79bb109341a311f53382dc59ce8feeb8b",
+   "note": "\"only 1% further […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is well defined, unlike that of many other tits. One bird can have over five songs and swaps between them.",
+   "key_sha256": "1b21dfd222cf4258c89b4a4dacaddf2e4dafb40a7361998f91c7855c3b39c3e7",
+   "note": "\"Unlike many other tits … has a well […]\" match the line.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its most typical call is an explosive “pitchou”. An 1899 book writes the alarm note as “tay, tay, tay, tay”.",
+   "key_sha256": "7aedf2421313766bfdf96a8493cf3ffaa41cb2fdc4555b9610108afd2b8fe4c1",
+   "note": "\"most typical is […]\" matches. Saunders' 1899 book gives \"The alarm-note is a rapidly uttered tay, tay, tay, tay\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Each land is filled whole, though the book says less: suitable parts of Wales, three towns of Spain, Southern Italy. Central Europe, which the book names too, is not drawn by itself: the map has no area of that name.",
+   "key_sha256": "270f55196b451d17cfa1236d0cf4bafdf8b7f18a2e796f1374981c9532b1c9e4",
+   "note": "The book's words do carry \"suitable parts of Wales\", the three Spanish towns (Granáda, Córdova and Lilford's Santander) and \"rare in Southern Italy\". The map's output also shows no Central Europe area, since \"Central and most of Western Europe\" was drawn as Western Europe. But no ground gives the map's set of area names, so the claim that \"the map has no area of that name\" is not carried.",
+   "rests_on": [
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives from northern Spain east to western Russia and north to the south-east of Scotland. Western Asia is a wide gap; in eastern Asia the bird is found again, from the Altai Mountains to northern Japan and the north and west of China.",
+   "key_sha256": "61e8f200be42bf482744741185db32449d1117e51f6cedfdcb849a4b0481d73f",
+   "note": "Matches \"from northern Spain […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a stay-at-home: over most of its range it makes short moves after breeding, but some birds of northern Europe go south in winter.",
+   "key_sha256": "7f021fdbc067646cbc0995c0f8d00c577679805510c9e5fc97fd600216e5c401",
+   "note": "\"Sedentary, making short […]\": the line keeps \"most\" and \"some\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The marsh tit is on the United Kingdom’s own Red List, drawn up by its Joint Nature Conservation Committee, because its numbers there fell.",
+   "key_sha256": "2ca7bf0afdb3de98e6d9d1ed98b6aa454b04bed06e6e5e3a2b65d7a0e881bbba",
+   "note": "\"Declined in the […]\" carries both the listing and the reason.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far UK numbers fell, 1970s to 2007: over 50%",
+   "key_sha256": "8a3e0934b0544d0a49cc31423276c47892cc28fb7ceb6a495ad09721d27e4b35",
+   "note": "\"Between the 1970 […]%\": the span, the place and \"over 50%\" match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe alone there are from 6.1 million to 12 million marsh tits.",
+   "key_sha256": "63cc2da9f413d7bf59b569b1d4465aa4034ff4331da4c261165bd8d447df5bbd",
+   "note": "\"Between 6.1 million […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A marsh tit memorises where its hidden seeds lie instead of searching at random, and it tends to fetch the oldest things first.",
+   "key_sha256": "49ba38744ece1eb2b6dbc77e8ce6070e86c0559f65d2b4013daa79fc3279c9ec",
+   "note": "\"They tend to […]\": \"tend to\" is kept, and leaving out \"checking systematically\" is only an omission.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s6",
+    "wp:Food_and_feeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its hippocampus, one part of its brain, is 31% bigger than a great tit’s, though the great tit is the larger bird. In birds that store food that part is relatively bigger.",
+   "key_sha256": "7311a5ea8301d4b6c5e17596827926213181e749fa34f75cbd4ecf6f13c88854",
+   "note": "\"Hippocampus is 31 […] ... relative volume ... greater in birds […].\"",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it will hang by one leg, upside down. In bushes and branches it is neat and agile, as other tits are.",
+   "key_sha256": "d4806fbd8c8556c7e1a61adc0760f776013cc29f69f3087aa0c8a092b8d12bce",
+   "note": "\"Just as neat […]\": \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it holds seeds and beech-mast in its claw like a parrot while getting out the parts it can eat.",
+   "key_sha256": "c8439a274c85aeeedb444b69147a2ecb8d2d3ee7f19fdd512e5099d838e3bb83",
+   "note": "The source is Saunders' Manual of British Birds of 1899, a book, which says of seeds, beech-mast and berries \"the bird holding them in its claw like a parrot, while getting out the edible parts\"; leaving out berries is only an omission.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus named it Parus palustris in 1758. The Latin word palustris means “marshy”.",
+   "key_sha256": "793d2d1c93299f9cffd8980c4260a9c5f27ed4c38965a3d8cab913f3e052f23b",
+   "note": "\"Described by ... Carl Linnaeus in 1758 ... under the binomial […]\" and \"palustris is Latin […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it the Marsh-Titmouse.",
+   "key_sha256": "4b184161ded02875479f136d31cd08c3e76b90761d06854051c37d37bafe44fa",
+   "note": "The 1899 book (Saunders, Manual of British Birds) heads the species \"THE MARSH-TITMOUSE.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Staffordshire people used to call it the ‘Saw Whetter’, for its scolding call.",
+   "key_sha256": "906f59b14404442170dacfd6254b45992a28e1c370b8dee5277384516514ee82",
+   "note": "The grounds say \"The old Staffordshire […]\". \"Used to call it\" fits \"old\".",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “seeds” are an 1899 book’s words; “caterpillars” is Wikipedia’s word.",
+   "key_sha256": "7327b8aa043a5647968c90ba54e6543b845992728e125f566c7f0572015c28da",
+   "note": "\"Insects\" and \"seeds\" are in Saunders 1899 (\"food consists largely of insects ... seeds\"), and \"caterpillars\" is in the Wikipedia sentence. The beetle picture is judged a stand-in for \"insects\", which the note says.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of 108 ringed birds found again in the United Kingdom. Distances are from where each bird was first caught.",
+   "key_sha256": "c727207795b1ce93b7cf9dfbd21c5765431942472af2ac8ae0aef1dad80a7d41",
+   "note": "The grounds say \"of 108 recoveries […])\" in UK ringing data, measured \"from where the […]\". The note matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to the north of the valley of the Forth, until in 1893, Mr. W. Evans found it nesting in Strathspey”, and the map does not draw it: a limit, which is the valley of a river, and a place whose name no area of the map’s set has; Scotland, of which the book says both, is filled.",
+   "key_sha256": "6e15a6838b36c916357550b46996f837a971cabcf74c9691e03602187978682e",
+   "note": "\"to the north of the valley of the Forth\" is a limit at a river valley, and Strathspey is not an area of the map's set. The book speaks of Scotland (\"in Scotland it is local\"), and Scotland is filled.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to the Pyrenees; but in Portugal it has not yet been identified”, and the map does not draw it: a limit (“down to”) that is a range of mountains, and a land where the book says the bird had not yet been identified.",
+   "key_sha256": "acf38330fef19a8f13218d17ba96ca9c56b0d0dd5aabc2ba452b065a6585ba26",
+   "note": "\"down to the Pyrenees\" is a limit at a range of mountains. Of Portugal the book says \"it has not yet been identified\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are a book’s of 1899; a sentence of Wikipedia’s adds eastern Asia. Lands are filled whole, where the first line below names northern Spain, the south-east of Scotland, northern Japan and the north and west of China. Western Russia, named there, is not drawn.",
+   "key_sha256": "c8f63d0d7f7c3d18affa575f0fae3018cfe6ad14f1513e35c65b498c46dea3a8",
+   "note": "The note says lands are filled whole where the Wikipedia line names \"northern Japan and the north and west of China\". The map's Lives list has only \"Eastern Asia\", not Japan or China, so it is unclear those lands are filled as areas. The rest (book fills, eastern Asia added, western Russia not drawn) matches the map line.",
+   "rests_on": [
+    "nest1",
+    "range3",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In England, and in suitable parts of Wales, it is fairly common; but in Scotland it is local”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0b68071db588b486b4aaaabbdb6fad8f621d70220bd2cb15d51e25980c9f2ec2",
+   "note": "The book says \"In England ... it is fairly common\": the area is named and the bird is found there.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In England, and in suitable parts of Wales, it is fairly common; but in Scotland it is local”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "334dba6c97b659d340bd2a98ec62a34dfcc17de3a2da8efb0b844333a274fc1e",
+   "note": "The book says \"in suitable parts of Wales, it is fairly common\". It means only part of Wales, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In England, and in suitable parts of Wales, it is fairly common; but in Scotland it is local”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "45ad961432d731640555f1db0daff4611294a7e4bc58139a3cb29bbe61e9f279",
+   "note": "The book says \"in Scotland it is local\", so the bird is found there, though only locally; this carries \"Lives\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Europe” (a subregion of the map’s set; it holds: Austria, Belgium, Switzerland, Germany, France (main part), Liechtenstein, Luxembourg, Monaco, Netherlands (main part)) is filled whole and listed under “Lives”, for these words of the book: “distributed throughout Central and most of Western Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1a8153b386cd444ab96a1541d925f675970485dbb444e395407d33896f50f03f",
+   "note": "The book says \"distributed throughout Central and most of Western Europe\", which covers the area's lands, Central European ones such as Austria, Germany and Switzerland included. It means \"most\" of the area, a part only, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Spain, I only observed it at Granáda and Córdova”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "629a26ad6554ce499ce4bcd7bf1b9fd99f90788a343142247e65ab7eff23de2a",
+   "note": "The book says \"in Spain, I only observed it at Granáda and Córdova\" (and Lilford at Santander), so the bird is found in Spain. The book means only parts of Spain, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is rare in Southern Italy and Greece”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9e76281ad5b6772dfc0dae581a47c9de2ff440813450cdf7bad1867f2c943f28",
+   "note": "\"it is rare in Southern Italy\" says the bird is found there, though rare; it is not called a straggler or missing. The book means only the south of Italy, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greece” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is rare in Southern Italy and Greece”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a749f88a3be7c8d0ef70378a8e3c8aea821c35b19656e846cb04acfd9692ea91",
+   "note": "\"it is rare in ... Greece\" says the bird is found in Greece, though rare; it is not called a straggler or missing.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Eastern Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fa9c1a9210c06e9d62a45abbe6f5a302a1338de553b15a45a0dfb426fbeba3df",
+   "note": "\"present again in […]...\" names eastern Asia as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0f02379d8856dc8309d026221c4cf8e7641340e16229e418133be495eb821a4c",
+   "note": "\"Globally, the marsh […]\" is the same status with no year; the UK decline is not a Red List status.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "46f66f9c36d1bd9534dc71c3f74a7032e574ebcdcfd140da52842b29ae19f365",
+   "note": "\"The species is […]\" is the same status, with no other status and no newer year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The look-alike",
+   "key_sha256": "d7af7641a11f7afbf5ffd2eb96254da7f790406ab32032905aa90006bec603ab",
+   "note": "Everything under the title is about its close resemblance […]\"), so \"The look-alike\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:lead/p1/s4",
+    "wp:Description/p5/s1",
+    "wp:lead/p1/s4",
+    "wp:Description/p5/s2",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "0680e9c4554e0151ac9e67636600df2dbedf2075c686c836cb18944644d94586",
+   "note": "The figure is \"has a length […] ... (from bill to tail)\", which is its length.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "f7fe09707ac8264d64fec4fca7534454daf7d21dfecfa5c50117aedd83e62d8b",
+   "note": "The figure is \"a wingspan of […]\"; \"Its wings, spread\" names the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "77469b9bb0f075ea8c1f837d31a969810b5c5b931f546e85ed6bf9b96a93e962",
+   "note": "The title stands over the length (11.5–12 cm), wingspan (19 cm), weight (12 g) and the plumage marks against the willow tit. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "3f13bcb2d94da045998d04d34ebc8d8bc9511b73496de607179aa138053e5809",
+   "note": "The ground is Howard Saunders, An Illustrated Manual of British Birds, 1899, which gives 'the 5–8 eggs'. So 'An 1899 book' names the right kind of source and the right year.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the label claims no more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "6c6b5fec3e89792843d2d4ec283f395772c9affc308f4204e7198e8a004734bc",
+   "note": "The title stands over pairing, staying in the territory, ringing recoveries, song repertoire and calls. These are behaviour and voice, and the label claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "store1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Among their hiding places: under the moss and lichen of trees, inside tree stumps, in leaf litter, and on or in the ground.",
+   "key_sha256": "a9bdbabc71700fb58cd4e4500cb962d6a3a41c63319cb05593e33b4b3594a3ba",
+   "note": "The grounds list \"on and in […]\"; the line gives the same four places, reordered, and \"Among\" adds no claim.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book says less: suitable parts of Wales, three towns of Spain, Southern Italy. Central Europe, which the book names too, is not drawn by itself.",
+   "key_sha256": "29a1b55726985366d0a1f6b1f9154ef93894eae33cc925324f012f9a423d4908",
+   "note": "The book says \"suitable parts of Wales\", names three Spanish towns (Granáda, Córdova and, through Lord Lilford, Santander) and \"Southern Italy\", yet the map fills Wales, Spain and Italy whole. The map's Lives list has Western Europe but no Central Europe, although the book says \"Central and most of Western Europe\".",
+   "rests_on": [
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are a book’s of 1899; a sentence of Wikipedia’s adds eastern Asia, as one area. Spain and Scotland are filled whole, where the first line below names northern Spain and the south-east of Scotland. Western Russia, named there, is not drawn.",
+   "key_sha256": "3e2a763e2dd6b1bd44460f848f69285c6117cd365e6e95ec4ef20b4050ff5a0f",
+   "note": "The legend's fills are Saunders 1899, and eastern Asia comes from Wikipedia's sentence as one area. The page line under the map names \"northern Spain\", \"the south-east of Scotland\" and \"western Russia\"; Spain and Scotland are filled whole and no Russia is in the map's Lives list.",
+   "rests_on": [
+    "nest1",
+    "range3",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "It does not usually dig the hole itself, though it may enlarge a hollow.",
+   "key_sha256": "3aa9f105b7580bc1f4880bcf6e60e5ac16f2e2dcd4889eaeab701e6149079e70",
+   "note": "The source says \"do not usually […]\". The line keeps both hedges, \"usually\" and \"may\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book says less: suitable parts of Wales, Southern Italy. Spain is not filled for the book, which has the bird there only at three towns, and Central Europe, which the book names too, is not drawn by itself.",
+   "key_sha256": "79edf475f940412af5d50a26dde900b031e5483928977400a763bbcbf7b51ed2",
+   "note": "The book gives \"in suitable parts of Wales\" and \"rare in Southern Italy\" while the map fills Wales and Italy whole. Spain stands only for \"Granáda and Córdova … Santander\" and is not filled for the book. \"Central … Europe\" is named but is not an area drawn by itself.",
+   "rests_on": [
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The book names “in Spain, I only observed it at Granáda and Córdova, as did the late Lord Lilford at Santander”, and the map does not draw it: the book has the bird in Spain only as seen at three towns; a land named for single places is not filled for the book.",
+   "key_sha256": "63f0af13587196bb3f9d0902cdd6bf0b114073915451a1c7c33e99ff92afb9d3",
+   "note": "The book says \"in Spain, I only observed it at Granáda and Córdova, as did the late Lord Lilford at Santander\": three towns. The map lists this under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The fills are a book’s of 1899; a sentence of Wikipedia’s adds Spain, as its main part, and eastern Asia, as one area. Spain and Scotland are filled whole, where the first line below names northern Spain and the south-east of Scotland, and eastern Asia whole, where that line takes the bird only from the Altai Mountains to northern Japan and the north and west of China. Western Russia, named there, is not drawn.",
+   "key_sha256": "5090aabee8b06ac235d7c97e0976a8edc45a4ea98571cce099b13ffc3372d000",
+   "note": "The book's year is 1899. Wikipedia's sentence names \"northern Spain\", \"south-eastern Scotland\", \"western Russia\" and \"eastern Asia from […]\". The map fills Spain (main part), Scotland and Eastern Asia whole and has no Western Russia.",
+   "rests_on": [
+    "nest1",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Spain”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f1722c59cd17ec3fc30c8e3f6b7cabb6f5646f754c67078d65fec67c91473ac5",
+   "note": "\"It occurs from […]…\" gives northern Spain as the start of the range, so the bird occurs there. Under the stated rule a named part fills \"Spain (main part)\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "which",
+   "kind": "say",
+   "round": "644",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book says less: suitable parts of Wales, Southern Italy. Spain is not filled for the book, which has the bird there only at three towns, and Central Europe, which the book names too, is not drawn by itself.",
+   "key_sha256": "6ed7739b01e0dff3bd0ae684bfcbb73f69c5e6f06ff717ce6eeb19e52206c04c",
+   "note": "The book gives only parts of some lands (\"suitable parts of Wales\", \"rare in Southern Italy\"), yet the map fills Wales and Italy whole. In Spain the book has the bird only where \"I only observed it at Granáda and Córdova, as did the late Lord Lilford at Santander\", and the map's Spain comes from Wikipedia's \"northern Spain\". Central Europe is not among the drawn areas.",
+   "rests_on": [
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "644",
+   "verdict": "true",
+   "line": "The fills are a book’s of 1899; a sentence of Wikipedia’s adds Spain and, as one area, eastern Asia. Spain and Scotland are filled whole, where the first line below names northern Spain and the south-east of Scotland, and eastern Asia whole, where that line takes the bird only from the Altai Mountains to northern Japan and the north and west of China. Western Russia, named there, is not drawn.",
+   "key_sha256": "067769f70c742f2117a45b1b74558798cb6892d00cf59735295ebf873cabf51a",
+   "note": "The Wikipedia sentence names \"northern Spain\", \"south-eastern Scotland\", \"western Russia\" and \"eastern Asia from […]\". The map fills Spain, Scotland and Eastern Asia whole and draws no Russia, so the note matches.",
+   "rests_on": [
+    "nest1",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "644",
+   "verdict": "true",
+   "line": "On the map the area “Spain” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Spain”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "183d1afa19f75dfec3e482ae6ba1c066b0ad5c084c9b7fcf7ac10f71079b3d45",
+   "note": "\"It occurs from […]\" says the bird lives in a part of Spain. Under the stated clause, a named part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  }
+ ]
+}

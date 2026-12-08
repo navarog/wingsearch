@@ -1,0 +1,14 @@
+{
+ "bird": "Aquila audax",
+ "readings": [
+  {
+   "icon": "delapouite/rabbit",
+   "word": "rabbits",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a rabbit seen from the side, sitting crouched and facing right: two long ears laid back, an eye, a nose, a rounded back, a big folded hind leg and a small upright tail (could also be: a hare (same shape; a rabbit is likelier because of the compact, rounded body))",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting rabbit in side view, with long ears, a rounded back, a big hind leg and a small tail, which is exactly what the word names.",
+   "round": "icons-701"
+  }
+ ]
+}

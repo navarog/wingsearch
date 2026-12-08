@@ -1,0 +1,868 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Spinus pinus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The pine siskin is a North American finch. It migrates, and where it winters is extremely irregular.",
+   "key_sha256": "167438fd580eac8e039da4a33050d04f4b2dceacc1cee0979a9fdd36b2a8ae47",
+   "note": "\"a North American […]\" and \"a migratory bird […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some years a great many may go south, in others hardly any.",
+   "key_sha256": "d20773fd0973b9e9615a0344b460fe155a84359f51514ea906016c7b28b7c03d",
+   "note": "\"Large numbers may […]\": the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its migration varies greatly, probably with the supply of food.",
+   "key_sha256": "3b8e1361a55cf236a0cb7559494cccdb1da0c2b440e94c476021b117d8162a98",
+   "note": "\"highly variable, probably […]\": the hedge \"probably\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is counted among a few “irruptive winter finches”, so called because their movements vary greatly with the success of each year’s crops.",
+   "key_sha256": "f3143959c00004904956fa2900ea24209823d9c788401c473338258c2d531ae0",
+   "note": "\"one of a […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11–14 cm",
+   "key_sha256": "1e8bb9a29f1f1d7a58261d8247dea26e9415a3bc01126b84dbe0845b61856c37",
+   "note": "\"total length can […]\" in both sexes: the number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 18–22 cm",
+   "key_sha256": "800c8ca6f10db8bf8fe8f3d37e1303dd4be9be1aa59ee273a5de0cb3183096c5",
+   "note": "\"a wingspan of […]\": this is the wingspan, so \"Wings spread\" is the right name.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 12–18 g",
+   "key_sha256": "f3a6bdf8868aea865c04315d18838a44bdc7aa568e20c34ab8c9d9fba431db3e",
+   "note": "\"a weight of […]\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is brown above and pale below, with heavy streaks all over.",
+   "key_sha256": "2930cb0de9b13ce76d2de93fe4fc33d118042c586d1bc237c9e2b10ba102452c",
+   "note": "\"Adults are brown […]\" matches.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: birds vary greatly in yellowness, but the yellow of wings and tail marks this bird out.",
+   "key_sha256": "23b0b0996ae0cb987ca03fdb535334720ef9a0fff20ce9f305768e1f69fb075f",
+   "note": "Coues, Key to North American Birds, 1903, is a book of that year. It says \"Very variable in yellowness of tone … but the yellow coloration of the wings and tail is distinctive\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beginner may take it for another finch, or even an American sparrow. Its marks: heavy streaks, a rather slender bill, a notched tail, a smallish size, and yellow or whitish wing patches.",
+   "key_sha256": "01d51971e13c17f5a853738e9f8f2be95f259979bd190cab377baeb447e00f1f",
+   "note": "\"can be confused […]\" carries \"a beginner may take it\". The marks listed are the source's: heavy streaking, relatively […] wing patches and smallish size.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds mostly in open conifer forests, as its name suggests. Most of the breeding birds live in northern pine forests.",
+   "key_sha256": "aa61c9ae27b15c35d3f14df8c5398033045510a38d3e17e9839f5c5d47749cb5",
+   "note": "Matches \"occurs mostly as […]\" and \"As their name indicates\". \"Northern pine forests […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To feed it favours open forest treetops rich in cone seeds, but it also searches weedy fields, meadows, roadsides, thickets, gardens and lawns, among other places.",
+   "key_sha256": "fbb290fd3ae43dcd7e127c48044fb9274d58ddc40711a3e42939aa96b055af61",
+   "note": "Matches \"favor feeding in […]\" and the listed habitats. \"Among other places\" covers the omitted deciduous forests, grasslands and chaparral.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is small seeds, above all those of thistle, birch, spruce and red alder.",
+   "key_sha256": "dadd5ba52727f0488a7321512a28d7066b183ffadf8cbe91cc04cf4822eedfcb",
+   "note": "Matches \"Small seeds, especially […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will also eat young buds of maples, elms and willows, and soft leaves and stems: those of weeds, even those of young vegetables in a garden.",
+   "key_sha256": "cc463f085564a7149b80cd9b1880f5a366066cf67787b4b6240ec9ab5e3995b4",
+   "note": "Matches \"young buds of […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it also eats insects, aphids above all, and a few grubs and spiders, and feeds them to its young: protein-rich food that helps them grow.",
+   "key_sha256": "101291c3fd1ed47724b01f6ad4dbd752db52eb41d42c9270e187c1e5b6a526c5",
+   "note": "Matches \"In summer, they […]\" fed \"to the young […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "crop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds stored overnight, as a share of body weight: up to 10%",
+   "key_sha256": "b502768b97d4b652ad4de7fa87a7973d54f9480dd43f911b29485e0d75597c43",
+   "note": "Matches \"can store up […]\". The hedge and figure are kept and the label fits.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tree it nests in is often a conifer. The nest lies well hidden there, on a branch that grows level.",
+   "key_sha256": "fc546178bf6ade33e830f70e5e4556ec2f081356d02429063423f41b8594ef6d",
+   "note": "Matches \"well-hidden on […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes it as flattish and tightly built, of small twigs, rootlets, plant fibres and hair.",
+   "key_sha256": "5ef42531a5996477cb168deaebce23cc28a47dc7627a1f787779349f1c208b99",
+   "note": "Coues, Key to North American Birds, 1903, is a book. It gives \"flattish structure, compactly built of small twigs, rootlets, plant fibres, and hair\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs, says a 1903 book, are pale greenish with reddish-brown speckles, and blackish mostly round the larger end.",
+   "key_sha256": "e66c1eab58e1d12976376fd9ff5bf3419a5f1830af33be235f6155d87371a876",
+   "note": "The 1903 Coues book gives \"pale greenish, speckled with reddish-brown, and blackish chiefly about the larger end\". \"Mostly\" renders \"chiefly\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can shield its young from cold too. Thick plant material often insulates the nest heavily, and the mother may never stop sitting on her eggs and hatchlings while her mate feeds her.",
+   "key_sha256": "c1735aad90f8b0fbd49928910fa93734614ed56fc0807009785b3bfe3117255c",
+   "note": "Matches \"can also protect […]\" and \"often heavily insulated […]\". The hedge is kept in \"females may never […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s5",
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It comes in flocks to garden feeders that offer small seeds.",
+   "key_sha256": "ef32fa3e8d281c722acce50d386da6d9dc0572678c5a7261260c5c17d91a50ba",
+   "note": "\"They flock to […]\" carries the line; 'garden' for 'backyard' is a plainer word.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There it may eat pieces of seeds with heavy shells, black oil sunflowers for one, that birds with heavier bills left behind.",
+   "key_sha256": "63e48d9a8925dfde1ea88c9e31d9bce51188906e1d07f2293004e635f891669f",
+   "note": "\"they may eat […]\": the line keeps the 'may'. It drops 'often attract', which is only an omission.",
+   "rests_on": [
+    "wp:Feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a large flock, at one feeder: 20–30 birds",
+   "key_sha256": "8f6aa64d6b59754cb5cea37e1f7d6d091390306614a7e7a6c3fe21d1dfd0f974",
+   "note": "\"some flocks can […]\": the figure is given for a large flock at one feeder, as the sentence says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "American goldfinches and redpolls are among the birds it often joins in mixed flocks to feed in winter.",
+   "key_sha256": "c6e59880871cc94fa6e6c5a12cf769b711a34964e2a257d467ce414519e30dfe",
+   "note": "\"In winter, they […]\": the line keeps 'often' and 'in winter'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book puts it in four words: “Flight undulatory; voice querulous.” That is: it flies in waves, and its voice sounds complaining.",
+   "key_sha256": "cd53e87d9bbfd496986d5fa38875fe694d5130d3103e254d0a046fe11a6ab06d",
+   "note": "The quoted words are \"Flight undulatory; voice querulous\", which is four words. The source is Coues, Key to North American Birds, 1903, a book of that year, and the gloss is faithful.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled whole for “N. Am. at large”, the main part of the United States for “most of U. S.”, and the two states of Baja California for “Lower California”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "ecdc73e8118809b97b36f0c32de47fdf866a11ded9be9e79e43103a098ee5111",
+   "note": "The legend maps \"N. Am. at large\" to North America, \"most of U. S.\" to United States (main part), and \"Lower California\" to Baja California and Baja California Sur. The map text lists the 'Named in the book, not drawn' places. Leaving out Mexico is only an omission.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds over nearly all of Canada and in Alaska; in the United States, more variably, in the western mountains and the north.",
+   "key_sha256": "1049dfed15a927024b01f470c9f02dd4ccf2c9dbaab94770567b3a9da72e24ba",
+   "note": "\"spreads across almost […]\": the line keeps both the hedge and the places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it breeding in the north and, farther south, in high mountains: to the Rockies of New Mexico and Arizona and the Sierra Nevada of California.",
+   "key_sha256": "67c752ab37900fe012d0498c680a528b2612ed5af053b0416273c49c711d216c",
+   "note": "\"breeding northerly and in alpine regions southerly (to Rocky Mts. of New Mexico and Arizona, and Sierra Nevadas of California)\" in Coues 1903 matches the line.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers have fallen markedly, year by year, since 1966.",
+   "key_sha256": "c4a3e359b340ea809fc86535203e077aeb63133ba91d6968976ca1d575bd270f",
+   "note": "\"has suffered a […]\": 'markedly, year by year' is a plain rendering of 'significant annual decline'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "But counts swing widely from one year to the next, since the bird is irruptive, so trends are hard to read.",
+   "key_sha256": "e942880f8b492392b0abbaf5def79eedeed4881532929aebf814b9e57513d3c1",
+   "note": "\"Due to the […]\" matches the line.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brown-headed cowbirds are parasites of the pine siskin, which can weigh heavily on how well it breeds. Broken-up forests have brought the two birds into more contact.",
+   "key_sha256": "dd4e130f1d9e3828911864d5050248701db7c3846a01ffdf64075163a2fa305d",
+   "note": "The ground says \"Parasitism by brown […].\" The line keeps the hedge \"can\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Keeping large stretches of conifer forest will help it stay common.",
+   "key_sha256": "2f9766a59b4e89d2a76093749e541425cb95fba90165e5b35670b1caddc897ad",
+   "note": "The ground says \"Maintaining large tracts […].\" The line restates this plainly.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book called it abundant.",
+   "key_sha256": "d59e3cfeb524843fca73313465c3ff9e96c07d990618910fd479709ee91ddcc9",
+   "note": "Coues, Key to North American Birds, 1903, p. 392 ends its range entry with \"abundant.\"",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can live through great cold. Its metabolic rate (how fast its body uses energy) is typically 40% above that of a “normal” songbird its size. When it gets as cold as −70 °C, it can speed that rate up for several hours, to as much as five times the normal.",
+   "key_sha256": "c19690d8a88456115af9c745676455af929fad4a755bd700bb7f70f45327aba0",
+   "note": "The grounds give \"typically 40% higher\", \"as low as […]\" and \"up to five […]\". The line keeps each figure and hedge.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also puts on half as much winter fat again as its relatives, the American goldfinch and the common redpoll.",
+   "key_sha256": "c03e6f26902c0ff2da2f61151b0d7228cf07c95325e5ae3aea02f080696083c0",
+   "note": "The ground says \"put on half […].\"",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Deposits of minerals can draw it to places it would otherwise not find inviting, such as winter roads salted to melt the ice and snow.",
+   "key_sha256": "5be98624d924174b25954bedf473aa4aab7d2dc974bd7de4e8557223dcfcbd14",
+   "note": "The ground says \"Mineral deposits can […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only 1% of pine siskins are a green form (“green morph”) that looks more like the Eurasian siskin.",
+   "key_sha256": "155962bcf263e16b902e7e0a15d1356183b3e81df36cc9734e7a6e95712a2080",
+   "note": "The ground says the green morph is \"closer in appearance […].\"",
+   "rests_on": [
+    "wp:Separation_from_the_Eurasian_siskin/p1/s9"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alexander Wilson, an American ornithologist, formally described it in 1810. He named it Fringilla pinus.",
+   "key_sha256": "a08d6f0ab66bf3a3a5bd8549c850a5a9596dbeab4f3b534d7c2331a5902a28a1",
+   "note": "The ground says it was \"formally described […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pinus means “pine tree” in Latin.",
+   "key_sha256": "efd338b8d195882f9ed4cb36fe9566d7c3617dbb933fcce23a8c5bcc788a8cad",
+   "note": "The ground says \"The specific epithet […]'.\" Coues gives \"Lat. pinus, a pine.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives it four English names: Pine Linnet, Pine Finch, Pine Siskin and American Siskin.",
+   "key_sha256": "1b9fb831b34a1c1bfc4df49f9048a5354ac4a4450453d112e1999e95a7bb51ee",
+   "note": "Coues 1903, p. 391 lists \"Pine Linnet. Pine Finch. Pine Siskin. American Siskin.\" These are the four names the line gives.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says it closely resembles no other bird of the book’s own country, and is America’s exact counterpart of the European Siskin.",
+   "key_sha256": "6cb3aaedbddc762a1d6a95fbd3fc5696f4cab31d0f4848d58f81cfff48540743",
+   "note": "The book says \"closely resembles no other of our country, but is the exact representative in America of the European Siskin\". The line keeps this, and \"the same book\" points back to Coues.",
+   "rests_on": [
+    "kin"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "d782a13086a07d13d2dfef7bb43c8b6eebe0f4b4a0fb1602e00ea708969ac4e4",
+   "note": "The picture under \"insects\" is a scarab beetle, and the reader judged it a \"stand-in\". Saying a beetle stands for insects is fair.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeding northerly and in alpine regions southerly (to Rocky Mts. of New Mexico and Arizona, and Sierra Nevadas of California)”, and the map does not draw it: directions (“northerly”, “southerly”), a kind of country, a limit (“to”) and ranges of mountains: the book says how far south it breeds in the high mountains, not that it fills those three states.",
+   "key_sha256": "13e8857355cd272e96ccaf54d98c1325e8271fa332f1af2789b1cb0e14727717",
+   "note": "The words are \"breeding northerly and in alpine regions southerly (to Rocky Mts. ... Sierra Nevadas ...)\". They are directions, a kind of country, a limit (\"to\") and mountain ranges, so they do not fill New Mexico, Arizona or California.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. New England, etc.”, and the map does not draw it: no area of the map’s set has that name: New England is a group of states, and the book names its northern part without saying which of them.",
+   "key_sha256": "3428e1c52d2bdf3e85f790bc0f41e5f137b022deedc3f0fa745a5b5c2591178e",
+   "note": "\"N. New England, etc.\" names the northern part of a region of several states and does not say which ones. No area of the map's set has that name.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are a 1903 book’s, but for Canada and Alaska, which a sentence of Wikipedia’s gives as breeding lands. The rest of the United States is drawn as a winter land only, though the first line below has the bird breeding in its western mountains and its north too.",
+   "key_sha256": "7584207af3702e4123ebd31c9a4d6e4a2ee1491520a4df7e2fbbd2101b9596e8",
+   "note": "The map summary shows Breeds: Canada, Alaska, resting on Wikipedia's \"breeding range spreads […]\". It shows Winters: United States (main part) etc. from the book, though Wikipedia adds breeding \"across the western […]\".",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “N. Am. at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0161bb643d432c903f17e7659f7aab25727dc2021b8e528c0501933b429d8205",
+   "note": "\"N. Am. at large\" names North America and says the bird is found there, so Lives is right. The book may mean chiefly the north of the continent, but under the rule the whole area is filled.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter through most of U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e047c0abf70bccc8883d2e7f7a4a13f78b587144df11fa375bb54a796c47b438",
+   "note": "\"in winter through most of U. S.\" names the U.S. as a winter land. \"Most\" means only a part, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Baja California” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “into Lower California and Mexico”. The legend’s word rests on: “in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b8ad6d8cefb031f1ebda117b44873408475f883d8071e644e855b14365afd12d",
+   "note": "\"Lower California\" is the older name of the Baja California peninsula, and the book puts the bird there \"in winter\". Baja California lies within it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Baja California Sur” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “into Lower California and Mexico”. The legend’s word rests on: “in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ff63c9eb18abafef3a6fb776971de75eb9475552cda9cad3216c71f65977c73d",
+   "note": "\"Lower California\" (the peninsula) holds Baja California Sur, and the book puts the bird there \"in winter\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “into Lower California and Mexico”. The legend’s word rests on: “in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c4e6d879b64113f520a709c487e29c6b474c435d082c50e9584793ac2a36b25e",
+   "note": "\"in winter ... into Lower California and Mexico\" says the bird reaches Mexico in winter. The book likely means only the north of it, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "209ebb19a634d3f9acbce324b5a797bbdcc07d3cd23ecf987967b6e4b1edebe3",
+   "note": "\"Their breeding range […]\" says the bird breeds in Canada. It covers almost all of the land, not every part, and under the cited clause a part fills the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "01cef6c0707b4d6c7b5432cc9303d55ab9871cf78c5b46c6894b4d7bea40293a",
+   "note": "\"breeding range spreads […]\" names Alaska as breeding range. The \"almost\" may reach Alaska too, but it only limits the extent, not whether the bird breeds there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f7f019f6fac83e150124b235078ae7e1a00d11fe05b0778a42e5f1713763c524",
+   "note": "\"currently listed as […]\" gives the same status as Wikidata and no year.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9e6f29683417edbf25c8d5c0afae67d7e49fe446d19f72889aff8849bb4a51e7",
+   "note": "\"Despite being a […]\" states no other Red List status and no newer year. The decline since 1966 is not a status.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Some years many, some years hardly any",
+   "key_sha256": "a303bcab15ded7d3ea96c9fb9d2908ea9aed1a8ec9a53d8d397d2991defd16eb",
+   "note": "The grounds say \"Large numbers may […].\" The title drops the hedge \"may\" and the movement south, so it can be read as the bird's numbers themselves swinging from year to year.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "cap256"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "5200eef2b46cf2e9922cc1e0ce87d23fe4e57477d515a650d38bdb5f85156e5d",
+   "note": "\"total length can […]\" matches a row named for its length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "884c83e3d351b5c5f348eaae50a1a689be2f716268bb1a08927a07e225674c80",
+   "note": "\"a wingspan of […]\" matches a row named for the wings spread.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "689dbceeeab37b73d9502a98444822ce85bd2052c8a340fbb7936b95732fc1e9",
+   "note": "The part gives length, wingspan and weight and describes the plumage and field marks (\"brown on the upperparts… heavy streaking\"), which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "habitat2",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stored in the crop, a part of its gullet, as extra food for cold days.",
+   "key_sha256": "f75d591754c984d861ea15d7f3f6949673b2026b6dd76e2b859cb0ba8a94f2e8",
+   "note": "\"In a part […]\" carries the line. The hedge \"up to\" is kept in the figure.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "76f69b42499849ceb2652f45f46b9c5dd0feff5a6439ef6f3e2d5f591a5c78be",
+   "note": "The 1903 book gives \"eggs 3–4\" in its account of the nest, which is the eggs of a clutch.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words.",
+   "key_sha256": "f0cca00e5908e0e3ca36021a395d0a68daefb0693f0abc2eadaebea2aa49b6ef",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says \"eggs 3–4\". So the figure on the page is that 1903 book's words.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the line only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f2fab11b186915779cc67362d322f33e3e729eada55a2c46a5c566af689fe7c0",
+   "note": "The lines under this title are about flocking, feeding at feeders and mixed winter flocks, which is behaviour. The 1903 book's \"Flight undulatory; voice querulous\" covers voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Feeding/p1/s8",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Feeding/p1/s3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Spinus pinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Some years many may go south, some years hardly any",
+   "key_sha256": "40cfc1b118ac0252592cbca16d5f211a5562eabfa81b318c566e5019c2bee89d",
+   "note": "The title keeps the hedge of \"Large numbers may […].\" Its \"many may go south\" matches \"large numbers may […]\", and it adds nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "cap256"
+   ]
+  }
+ ]
+}

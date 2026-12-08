@@ -30,6 +30,7 @@ Pictures (a headless browser):
 """
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -48,12 +49,20 @@ LISTS = os.environ.get('MAP_BIRDS') or os.path.join(map_rule.map_dir(), 'birds')
 WINDOWS = ('1280x800', '390x844')
 
 _pages = {}
+_without = []     # pages that hold no map at all: a page in sections whose article names no land of the map's set has a Range
+                  # with lines and none (the checker of those pages holds that it may; here it is left out and named)
 
 
 def pages():
-    if not _pages:
+    if not _pages and not _without:
         for f in page_maps.page_files():
+            with open(f, encoding='utf-8') as page:
+                if not re.search(r'<svg\b[^>]*\bclass="rangemap"', page.read()):
+                    _without.append(os.path.basename(f)[:-5])
+                    continue
             _pages[os.path.basename(f)[:-5]] = page_maps.read_page(f)
+        if _without:
+            sys.stderr.write('without a map, and left out of this measure: %s\n' % ', '.join(_without))
     return _pages
 
 
@@ -67,7 +76,7 @@ class Lines(unittest.TestCase):
     none = _fail
 
     def test_there_are_pages(self):
-        self.assertTrue(pages(), 'no page in %s' % page_maps.pages_dir())
+        self.assertTrue(pages() or _without, 'no page in %s' % page_maps.pages_dir())
         if not os.environ.get('PAGE_MAPS_ONLY'):
             self.assertEqual(len(pages()), len([n for n in os.listdir(LISTS) if n.endswith('.json')]),
                              'there are not as many pages as lists')
@@ -155,6 +164,10 @@ class Lines(unittest.TestCase):
 class Pictures(unittest.TestCase):
     """What a browser paints."""
     none = _fail
+
+    def setUp(self):
+        if not pages():
+            self.skipTest('no page here has a map')
 
     def test_in_the_page_the_browser_strokes_the_coast_and_nothing_else(self):
         files = [p['path'] for p in pages().values()]

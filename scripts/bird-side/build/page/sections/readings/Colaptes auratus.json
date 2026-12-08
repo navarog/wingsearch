@@ -1,0 +1,823 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Colaptes auratus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "A flicker often looks for its food down on the ground, where it probes with its beak. Of all woodpeckers only flickers feed there frequently, says the Audubon field guide.",
+   "key_sha256": "af9f0c1f26b8aac317680787a1aac12cbe08cc31e96114f2c5aa1ef167902762",
+   "note": "The source has the guide's words \"flickers are the […]\" and \"probing with their beak\". \"Often\" matches \"frequently\", and the claim is credited to the Audubon […] as the source does.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "ants",
+   "kind": "fig",
+   "round": "621",
+   "verdict": "true",
+   "line": "Ants alone can be this much of its food: 45%",
+   "key_sha256": "abce2bd86524c5b7e6859dd094375652327450759259102b61f054900f38dc7b",
+   "note": "The source says \"Ants alone can […].\" The figure and the hedge \"can\" are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "tongue",
+   "kind": "fig",
+   "round": "621",
+   "verdict": "true",
+   "line": "How far past the bill its tongue can dart: 50 mm",
+   "key_sha256": "dac47cbe8254cf8e6276b0d5cf5c9ad67026a9d1cc3910f204a5776d46ffa033",
+   "note": "The source says \"Their tongues can […].\" The number, the unit and \"can\" all match.",
+   "rests_on": [
+    "wp:Diet/p1/s8"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Other woodpeckers drill wood; a flicker hammers at the soil in the same way. It often breaks into ant colonies under the ground to reach the nourishing larvae.",
+   "key_sha256": "7895d7a244784ad9a10db52e29ada4c55040c4c095b55f62fd5c0242ff7db3d2",
+   "note": "The source says \"often break into […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "A 1903 book calls it a great ant-eater and berry-picker.",
+   "key_sha256": "3fe6a1bf1e84c71f1b7a10709f2ed31754a6b96e565cf7a890ea0b155d50ab0b",
+   "note": "The ground is Coues, Key to North American Birds, vol. 2, 1903, which says \"a great ant-eater and berry-picker\". The kind of source and the year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "621",
+   "verdict": "true",
+   "line": "Length, mid-sized to large birds: 28–36 cm",
+   "key_sha256": "5ef009fa1cbbd17ae352c9c3a4ef4277b6e9ccd5b72b073287994e2c1c6be55b",
+   "note": "The source says \"A mid- to […] ... in length\". The figure, the unit and the qualifier all follow the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "621",
+   "verdict": "true",
+   "line": "Wingspan, mid-sized to large birds: 42–54 cm",
+   "key_sha256": "6244233490595e8d52ceb9c79648b75a19c40e85ea90ce5983d0b0b2b7ea3bbf",
+   "note": "The source gives \"42–54 cm ... in wingspan\" in the same sentence about a \"mid- to […]\". The figure is the wingspan, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "621",
+   "verdict": "true",
+   "line": "How heavy: 86–167 g",
+   "key_sha256": "7f2535ea7c0855b63f80d6d066da0bd3e9bbe7d6562ac3f48d2412a0cde6385e",
+   "note": "The source says \"The body mass […].\" The span and the unit match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "A grown bird is brown; black bars cross its back and wings. A black patch like a necklace sits on the upper breast. Below it, belly and breast are beige and spotted with black. The rump is white and easy to see in flight.",
+   "key_sha256": "11535bf76e2f8deaa5ea9a3d36248b180eb79bbffed7ebe45ad7f4c2d0b08047",
+   "note": "Each part matches the source: \"Adults are brown […]\", the \"necklace-like black patch\" on the upper breast, \"lower breast and […]\", and the \"white rump which […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "At the base of his beak a male has a moustache stripe: black in the east of the range, red in the west. A female has none.",
+   "key_sha256": "5532be0a3cacf0edca0b7c7c1db2f785188a954354857ab1b6eb426cd6310ce8",
+   "note": "The source says \"a black (in […]\". The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "It may be seen in open places with trees near: woodland, edges, yards and parks.",
+   "key_sha256": "6047eef1f8ceb6714a8e7025f6353c1c166ba925a92f4a5211f7945b840a84b9",
+   "note": "The line follows 'may be observed […]', and it keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "In the west of the United States it can be found in mountain forests, as high as the tree line.",
+   "key_sha256": "93ed49e0fa57e3b0163c8125dd5903641437990bfa8983e686368969390ea688",
+   "note": "The line matches 'In the western […].'",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Insects are its main food. It eats nuts, seeds, berries and fruits as well.",
+   "key_sha256": "4f2e36ead73e7940367129035cf0bb7322801fe2cd85852fc8cb7fbd3a77ed71",
+   "note": "The line matches 'Although they eat […].'",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "In winter above all it eats berries and seeds: elderberries, sunflower and thistle seeds, and those of dogwood, wild cherry and poison ivy.",
+   "key_sha256": "d582b223134d82f7abf25f5bf4f31a5697758f7d3779bc006d0012a02b43b8d1",
+   "note": "The source says the bird 'also eat[s] berries and seeds […]', and elsewhere that its primary food is insects. 'In winter above all it eats berries and seeds' can be read as saying berries and seeds are its main winter food, which the source does not carry. The items listed are all in the source.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "621",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 6–8 eggs",
+   "key_sha256": "28ee54005a3663207acdd75521a38db6dfd9f9b089f0c396007f25c9f13c09f8",
+   "note": "'Usually 6–8' matches 'A typical clutch […]'.",
+   "rests_on": [
+    "wp:Reproduction/p4/s8"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "621",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 11–12 days",
+   "key_sha256": "57e786ed058a774f974cdeb286ef96b55eb4e1e2d4d67ccd679cba80bc340b2f",
+   "note": "The line matches 'Incubation is by […]', and the hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Reproduction/p4/s10"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "hole-w",
+   "kind": "fig",
+   "round": "621",
+   "verdict": "true",
+   "line": "The entrance hole, across: about 8 cm",
+   "key_sha256": "c91474df6b65367edeca77a8f77e4c3e17e7be2a2462ca4767be1c9419915855",
+   "note": "The line matches 'The entrance hole […] hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "hole-d",
+   "kind": "fig",
+   "round": "621",
+   "verdict": "true",
+   "line": "The nest hole, deep: 33–41 cm",
+   "key_sha256": "733ffa1ef0014f4e5bf21bc9fed22977ee3242f9ce39a6268d79cfed07438c0a",
+   "note": "The line matches 'the cavity is […]'. 'Nest hole' fairly names the cavity.",
+   "rests_on": [
+    "wp:Habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Its nest is a hole, typically in a tree. It prefers to dig the hole itself; male and female both help.",
+   "key_sha256": "59816ebd9ede9b29f2d3704058d484e0ee309032f986857054d4c0f2250349bf",
+   "note": "The line rests on 'cavity nester that […]' and 'Both sexes help […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3",
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "A 1903 book: it generally takes natural holes in decayed trees, and is known to have burrowed even into a haystack.",
+   "key_sha256": "ca249a825e9f4c3672e1041a00fdce2a10fb9aee40b8464cd329e800ad930ced",
+   "note": "The grounds show the source as Coues, Key to North American Birds, 1903, which is a book. The line matches 'it generally takes advantage of natural holes in decayed trees' and 'it is known to have burrowed even a haystack'; it leaves out stumps and posts, which is allowed.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "The eggs have pure white shells, smooth and very glossy.",
+   "key_sha256": "eb0be7202b437956aafa7da07671863b7c5dbd81b588cc82d5181ed83b727c96",
+   "note": "The ground says \"shells are pure […]\"; \"very glossy\" is a plain rendering of \"high gloss\".",
+   "rests_on": [
+    "wp:Reproduction/p4/s8"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Among the woodpeckers of North America only the pileated woodpecker lays larger eggs.",
+   "key_sha256": "2f182d9baf83b2144ce5a206a90e91ceb536e9bd481d9602920327eb2a607de0",
+   "note": "The ground says \"second-largest of […]\", which carries the \"only\".",
+   "rests_on": [
+    "wp:Reproduction/p4/s9"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "call",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Ki ki ki ki: its call sounds like a long laugh.",
+   "key_sha256": "f3f666dcbcdc2a58ca84f70e3d8469eedc51fa8a9370861d28bdcd4a60cad2d9",
+   "note": "The ground says \"call is a […]\"; \"long laugh\" is a plain word for \"sustained laugh\".",
+   "rests_on": [
+    "wp:Call_and_flight/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "drum",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "It often drums on trees, or even on things made of metal, to claim its territory.",
+   "key_sha256": "a09db50f017f4d0844d6d97e03cba079411167c6be09a0ae831e1e5157680899",
+   "note": "The ground says \"often drum on […]\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Call_and_flight/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "roost",
+   "kind": "fig",
+   "round": "621",
+   "verdict": "true",
+   "line": "Flickers that sleep in a hole on migration, on average: 75%",
+   "key_sha256": "67f744bd7da07398d58c1b8959d6fbd57ba8f6ca176494bf82ff4862e2945c88",
+   "note": "The ground says \"On average, 75 […]\"; the figure, the unit and the hedge \"on average\" match.",
+   "rests_on": [
+    "wp:Wintering_and_migration/p3/s3"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "back",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "A breeding pair keeps coming back to the very nest hole it used the year before.",
+   "key_sha256": "399fed5e4052e9f1c85038d28e661d8509ef84ad3d6e193dc61d9025ad76c658",
+   "note": "The ground says \"pairs consistently returning […]\"; \"keeps coming back\" renders \"consistently returning\".",
+   "rests_on": [
+    "wp:Wintering_and_migration/p3/s5"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "which",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Alaska is the one land filled for the 1903 book’s words; its “Eastern N. Am.” is not drawn. Canada and the main part of the United States are each filled whole, though their sentences name only the prairie provinces and the west.",
+   "key_sha256": "b85416129ffa44e531ce1c3565d1192276c8a49dfe949be939d9b574b08e02dd",
+   "note": "The legend fills only Alaska from the book's words (\"pure to the Pacific in Alaska\") and lists \"Eastern N. Am.\" as not drawn. It fills Canada whole from \"provinces of Canada\" and the United States (main part) from \"western United States\", as the line says.",
+   "rests_on": [
+    "range",
+    "range1",
+    "wp:Wintering_and_migration/p2/s2",
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "It is at home across most of North America. It also lives in Cuba, on the Cayman Islands and in parts of Central America.",
+   "key_sha256": "ca778ed70291d2f5cf334f3621c3e17e149f136ed2f27d5bd3fe16959562eb1d",
+   "note": "The ground says \"native to most […] the line keeps \"most\" and \"parts\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Few kinds of woodpecker migrate, and this is one of them. Not all flickers do: some populations in the south never leave.",
+   "key_sha256": "93bc1ced1311d36e7d5165a55c994474e2d322544cd7a9f0d83ca4b9caa4322a",
+   "note": "The grounds say \"one of the […]\" and \"partial migrants, some […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Wintering_and_migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Flickers that breed in Canada’s prairie provinces, in the Dakotas and in the states around them spend the winter in Arkansas, Oklahoma and Texas.",
+   "key_sha256": "db0554c78b231c282c34b7be181d77de82f424b6af5f3dd7d1bcdf6d9244a968",
+   "note": "The ground says \"breeding in the […]\"; only the order of the states differs.",
+   "rests_on": [
+    "wp:Wintering_and_migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "life1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "A study from 2006 followed tagged flickers for six years. Only one or two adults in every 300 were seven years old or more.",
+   "key_sha256": "6f81403148700ef1ff8f657516fba644076d1580e12f8059d912a10416dbe385",
+   "note": "The grounds say \"A study from 2006\" used \"capture-tag-recapture techniques\" over \"a six […]\", and found \"only one to […]\". The line matches.",
+   "rests_on": [
+    "wp:Lifespan/p1/s1",
+    "wp:Lifespan/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "life2",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "At least 9 years and 2 months is the greatest age known so far for a yellow-shafted flicker.",
+   "key_sha256": "54b29a8332a2b684b7af61a8be05cee3be0095fd080f334f20662bc086deea67",
+   "note": "The grounds say \"The oldest yet […]\". The line keeps both the hedge \"at least\" and \"yet known\".",
+   "rests_on": [
+    "wp:Lifespan/p1/s5"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "pred",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Young flickers in the nest are often helpless when a predator gets in. The common ones are hawks, raccoons, squirrels and snakes.",
+   "key_sha256": "852dc86af4975abeb780512f0b8292f8cd55df17b3b7574bb7462ea7bfab57e9",
+   "note": "The grounds say \"Juvenile northern flickers […]\", and the common predators listed are Cooper's and sharp-shinned hawks, raccoons, squirrels and snakes. The line keeps \"often\" and only uses plainer names.",
+   "rests_on": [
+    "wp:Reproduction/p4/s2",
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "A 1903 book records a nest robbed so steadily that one bird laid 71 eggs in 73 days.",
+   "key_sha256": "36874a55c1078e836ddc7465384e57674ffa425f237c9db9358afd022ed73edc",
+   "note": "Coues (1903) says \"another in which systematic robbery induced one bird to lay 71 eggs in 73 days\" is a recorded case. \"Robbed so steadily\" is a fair plain wording, and the source kind and year match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Flickers have been watched picking cow dung apart to get at the insects inside.",
+   "key_sha256": "1d4c2c519f5fe74fa1d0e3ca10c333e2b83159dd7eaad8cb747fc9648cba2177",
+   "note": "The grounds say \"They have been […].\" The line says the same.",
+   "rests_on": [
+    "wp:Diet/p1/s7"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "A flicker also uses ants to look after its feathers. This is called anting: acid from the ants helps with preening and keeps parasites off.",
+   "key_sha256": "47c526a1921d607c8171d87a9ae0a96a2c2729b9668b4bed5c7eeaa546b94a03",
+   "note": "The grounds describe \"anting, in which […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Diet/p1/s10"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "More than 100 common names are known for it, among them yellowhammer, wake-up, heigh-ho, harry-wicket, clape and gawker bird. Many began as attempts to copy some of its calls.",
+   "key_sha256": "58e3914bb341d811d918231986d9092fd3ef487a6696bcf0f0b9bf5a7d7d1b30",
+   "note": "The grounds say \"Over 100 common names... are known\", and every name in the line is in their list. They also say \"Many of these […]\", which the line keeps.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "A 1903 book adds Golden-winged Woodpecker, Pigeon Woodpecker, High-hole and Yucker.",
+   "key_sha256": "80156b8946cde22f06fe1f1afbcafc01a7889fdb5ebcd2d57108ed90778b9bb0",
+   "note": "Coues (1903, p. 599) lists \"Golden-winged Woodpecker\", \"Pigeon Woodpecker\", \"Yucker\" and \"High-hole\". The line names the right source kind and year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "The word auratus is Latin; it means “ornamented with gold”, or “gilded”.",
+   "key_sha256": "07dadc3e3de64ecb854453d2c22f9606f7874b061facb614e811f274a5c68278",
+   "note": "The grounds say \"auratus is a […]\\\"\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "A 1903 book says the main wing feathers, the primaries, are blackish with golden shafts, and glossed with golden underneath.",
+   "key_sha256": "ea18ebfeff46a4998fe428c44be163cbdddb8ea9373b790b28d8a194ed2118b1",
+   "note": "Coues (1903) says \"Primaries blackish, with golden shafts, and glossed with golden underneath\". The line leaves out the note on the paler bases, which is allowed, and its gloss of primaries as the main wing feathers adds no claim.",
+   "rests_on": [
+    "wings"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Yellow-shafted and red-shafted flickers once counted as two species. They commonly breed with each other where their ranges meet, and now count as one.",
+   "key_sha256": "1a21cdb56e0efb3ecc1291733722d94512e0956058fd241d0a107cb1b65ef7f1",
+   "note": "The ground says they were 'at one […]' two species (yellow-shafted and red-shafted), 'commonly interbreed where […]'. Leaving out the AOU and the subspecies counts is an omission, not an addition.",
+   "rests_on": [
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The book names “Eastern N. Am.; N. to Labrador, Hudson’s Bay, etc., and farther N. W. to the Arctic circle”, and the map does not draw it: a part of a continent, told by a direction, and then how far north it reaches (“N. to”, “N. W. to”); no area of the map’s set is named Eastern North America.",
+   "key_sha256": "392e3fc983bf4cf9bf08ce239feac90ecb438da98236d2b93bac575160a968e4",
+   "note": "The book's words 'Eastern N. Am.; N. to Labrador, Hudson's Bay, etc., and farther N. W. to the Arctic circle' are a part of a continent given by a direction, followed by limits ('N. to', 'N. W. to'). The note describes them correctly.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The book names “casual in California; accidental in Greenland and Europe”, and the map does not draw it: the book calls the bird casual in the first and accidental in the other two: a stray there, not a bird that lives there.",
+   "key_sha256": "565d1fe665fa9be233b3d249ecf7d5db26dea1858a8f6a15d76410acdaedac2d",
+   "note": "The book says 'casual in California; accidental in Greenland and Europe'. That is casual in the first place and accidental in the other two, which means a straggler, as the note says.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The book names “in the West regularly to the Great Plains, but in the easternmost foothills of the Rocky Mts.”, and the map does not draw it: limits in the west, told by plains and by the foothills of a range of mountains; no area of the map’s set has these names.",
+   "key_sha256": "441ac9d246f982b4a57ad21f40c4e77cc407ab02b91d9f846e64c4d1d951ec57",
+   "note": "The book says 'in the West regularly to the Great Plains, but in the easternmost foothills of the Rocky Mts.'. These are western limits given by plains and the foothills of a mountain range, as the note says.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The book names “to the Upper Missouri”, and the map does not draw it: a limit, told by the upper part of a river.",
+   "key_sha256": "171c05c165019c1b84c02d9136c40e43302c1836d1c61abd9bc2f5a4fcd9edac",
+   "note": "The book says 'keeps pretty pure to the Upper Missouri'. That is a limit given by the upper part of a river, as the note says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "Alaska is filled from a book of 1903, the other lands from sentences of Wikipedia’s. Central America, named in the first line below, is not filled.",
+   "key_sha256": "46e5581cb6ad7118292c68685e8e87ccdc385b1f8d65b1d410bf067e098ee023",
+   "note": "Alaska rests on Coues's Key, 1903, p. 599. United States, Cuba, Cayman Islands, Canada, Texas, Oklahoma and Arkansas rest on Wikipedia sentences. The map lists no Central America, though 'parts of Central America' stands in the page line that is first below.",
+   "rests_on": [
+    "range1",
+    "wp:Habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Wintering_and_migration/p2/s2",
+    "wp:Wintering_and_migration/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:Wintering_and_migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “pure to the Pacific in Alaska”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8e4e7a83bec825b5214bd8eac8ce465e028fc7a25c1fa74e9822f4ab0842e36d",
+   "note": "'The species keeps ... pure to the Pacific in Alaska' says the bird is found in Alaska, not only that its range reaches a limit there, so 'Lives' fits. The book likely means only part of Alaska, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “western United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bf0c4539bdb0dbd6b97254c897e5a11156861f2390a9dc38ea96e45879eb02a7",
+   "note": "The sentence says 'In the western […]', which means it lives there. The part fills the whole area under the stated clause of the rule.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the areas “Cuba” and “Cayman Islands” are filled and listed under “Lives”, for these words of Wikipedia’s: “Cuba, and the Cayman Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c6bb786e79da9a303a4769b13be00ab296aee285097232dfb39af8d3b3bf67a3",
+   "note": "The sentence says 'It is native to ... Cuba, and the […]', with no hedge on either place.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “provinces of Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "78a86643a6b7fc2c735dd6e976e783a1a32d59ba943537a5237860976db4a869",
+   "note": "The sentence says 'Individuals breeding in […]', so 'Breeds' fits. The part fills Canada whole under the stated clause of the rule.",
+   "rests_on": [
+    "wp:Wintering_and_migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the areas “Texas”, “Oklahoma” and “Arkansas” are filled and listed under “Winters”, for these words of Wikipedia’s: “Texas, Oklahoma, and Arkansas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5fa73ef5fdbb07128ec2ebbe5abb5ce8799e2617b14d47921151bc6a913d56ea",
+   "note": "The sentence says the birds \"winter in Texas […]\", which carries the Winters fill for all three areas. It speaks only of birds breeding in the […] and Dakotas, but it does not hedge the wintering.",
+   "rests_on": [
+    "wp:Wintering_and_migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "A great ant-eater",
+   "key_sha256": "1b185401ecfb3650fac714e7f84b7cadb7352d456b0567dbf27c647621f80e0a",
+   "note": "The 1903 book calls it \"a great ant-eater and berry-picker\". Wikipedia adds that \"Ants alone can […]\" and that flickers \"often break […]\", so the title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s8",
+    "wp:Diet/p1/s6",
+    "food1",
+    "cap413"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "3696ecf0194d9219825f2d6d50bf4301df8f3f669a31daab702f31558b5bae00",
+   "note": "The row name stands over \"28–36 cm\", which the sentence gives as the bird's length: \"measures 28–36 cm ... in length\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "b24643b03c6c126f8f8c1952186f1558a2ba6f8758fea52ece92d6bf0497e464",
+   "note": "The row name stands over \"42–54 cm\", which the sentence gives as the wingspan, so \"wings, spread\" names the right measure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a5e99623226da86e9813ecff3050d72249cf9b8e4d69ae2eb94e17d3337c5531",
+   "note": "Under this title stand length, wingspan, body mass (\"86 to 167 g\") and the plumage description (brown with black bars, necklace patch, white rump, mustachial stripe). All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "cb608aaf7f4d8fc6f34a3187c9db81570930b2786888d223300d7857b54474a9",
+   "note": "The quotation \"Eggs 5–9, usually 6 or 7\" is cited to Elliott Coues, Key to North American Birds, vol. 2, 1903, which is a book from 1903.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the page shows \"cavity\" under this label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "6822d626f6b34176d63695f37b29c662b6e07badcb503cf6b01d336bb88de1c3",
+   "note": "Under the title stand the call \"ki ki ki ki\" (voice) and three behaviours: drumming \"to declare territory\", roosting in cavities during migration, and site fidelity to the nest cavity.",
+   "rests_on": [
+    "wp:Call_and_flight/p1/s1",
+    "wp:Call_and_flight/p1/s2",
+    "wp:Wintering_and_migration/p3/s3",
+    "wp:Wintering_and_migration/p3/s5"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "78e5990d9e7a3cc9d271e82c116addcb201169f9e8c82e3d6e962cb1172ddf24",
+   "note": "Under the title stand the Red List status \"least concern\" from Wikidata, the 2006 mortality study, the greatest known ages (\"at least 9 […]\") and nest predators. These fit conservation and life span, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Lifespan/p1/s1",
+    "wp:Lifespan/p1/s2",
+    "wp:Lifespan/p1/s5",
+    "wp:Reproduction/p4/s2",
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Colaptes auratus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "622",
+   "verdict": "true",
+   "line": "Berries and seeds are on its menu too, most of all in winter: elderberries, sunflower and thistle seeds, and those of dogwood, wild cherry and poison ivy.",
+   "key_sha256": "eaad72f7b37ee70ff4559d980b8f9391dfa81b3bf62be68ebfeadcc154441993",
+   "note": "The source says 'also eat berries […]', and 'most of all in winter' keeps that hedge. Every item named (elderberries, sunflower and thistle seeds, dogwood, wild cherry, poison ivy) is in the source's list, and leaving the others out is no fault.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  }
+ ]
+}
