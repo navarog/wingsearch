@@ -55,6 +55,16 @@ async function seenBySomeoneElse(browser: Browser, baseURL: string, url: string,
   return seen
 }
 
+/**
+ * The list is the sentence's. The sentence finds 18 birds, and the first page of any longer list is
+ * 18 tiles too, so the tiles alone do not say whose list it is: the stats bar, which counts every
+ * bird that was found, is asked first.
+ */
+async function sentenceListed(page: Page) {
+  await expect.poll(() => birdCount(page)).toBe(18)
+  await expect(tiles(page)).toHaveCount(18)
+}
+
 /** The page has drawn what it did with the last key, and nothing in the panel is still moving. */
 async function settled(page: Page) {
   await page.evaluate(() => new Promise<void>(resolve =>
@@ -74,8 +84,8 @@ test('a sentence becomes chips for its filters and a text search for the rest', 
   await expect(row(page).locator('button')).toHaveCount(2)
   await expect(row(page).locator('.understood-note')).toHaveText('Searched for “tuck”')
   await expect(page.locator('app-understood [role="status"]')).toHaveText('Filter understood: food cost ≤ 1, Wetland')
-  expect(await birdCount(page)).toBe(17)
-  await expect(tiles(page)).toHaveCount(17)
+  expect(await birdCount(page)).toBe(18)
+  await expect(tiles(page)).toHaveCount(18)
   await expect(birdTile(page, 'Barn Swallow')).toBeVisible()
 })
 
@@ -99,7 +109,7 @@ test('a row of chips stands in the room under the panel on a wide screen, and ab
 
   await searchBox(page).fill(SENTENCE)
   await expect(chip(page, 'Wetland')).toBeVisible()
-  await expect(tiles(page)).toHaveCount(17)
+  await sentenceListed(page)
   const chips = await row(page).boundingBox()
   const after = (await tiles(page).first().boundingBox()).y
 
@@ -171,7 +181,7 @@ for (const size of [null, { width: 900, height: 700 }]) {
 
       await searchBox(page).fill(SENTENCE)
       await expect(row(page).locator('button')).toHaveCount(2)
-      await expect(tiles(page)).toHaveCount(17)
+      await sentenceListed(page)
       await settled(page)
       const { row: chips, link: after } = await expectOneUnderTheOther(page, 2)
 
@@ -205,7 +215,7 @@ for (const size of [null, { width: 900, height: 700 }]) {
 test('removing a chip searches its words as plain text and leaves the other chip', async ({ page }) => {
   await page.goto('./')
   await searchBox(page).fill(SENTENCE)
-  await expect(tiles(page)).toHaveCount(17)
+  await sentenceListed(page)
 
   await chip(page, 'Wetland').click()
   await expect(chip(page, 'Wetland')).toHaveCount(0)
@@ -277,7 +287,7 @@ test.describe('a sentence and the address', () => {
     await page.locator('mat-panel-title mat-form-field').click()
     await page.keyboard.type(SENTENCE)
     await expect(chip(page, 'Wetland')).toBeVisible()
-    await expect(tiles(page)).toHaveCount(17)
+    await sentenceListed(page)
     await expect.poll(() => address(page)).toBe(FIND)
     const typed = await shown(page)
     expect(typed.chips).toEqual(['Filter understood: food cost ≤ 1. Remove.', 'Filter understood: Wetland. Remove.'])
@@ -289,7 +299,7 @@ test.describe('a sentence and the address', () => {
     expect(address(page)).toBe(FIND)
 
     await page.reload()
-    await expect(tiles(page)).toHaveCount(17)
+    await sentenceListed(page)
     await expect(searchBox(page)).toHaveValue(SENTENCE)
     expect(await shown(page)).toEqual(typed)
     expect(address(page)).toBe(FIND)
@@ -302,7 +312,7 @@ test.describe('a sentence and the address', () => {
     await expect(tiles(page)).toHaveCount(18)
     await page.goForward()
     await expect.poll(() => address(page)).toBe(FIND)
-    await expect(tiles(page)).toHaveCount(17)
+    await sentenceListed(page)
     await expect(searchBox(page)).toHaveValue(SENTENCE)
     expect(await shown(page)).toEqual(typed)
     await page.goBack()
@@ -313,13 +323,13 @@ test.describe('a sentence and the address', () => {
   test('a link that carries a sentence opens the same cards and the same chips for someone else', async ({ page, browser, baseURL }) => {
     await page.goto('./')
     await searchBox(page).fill(SENTENCE)
-    await expect(tiles(page)).toHaveCount(17)
+    await sentenceListed(page)
     await expect.poll(() => address(page)).toBe(FIND)
     const mine = await shown(page)
     expect(mine.chips.length).toBe(2)
     expect(mine.notes).toEqual(['Searched for “tuck”'])
 
-    expect(await seenBySomeoneElse(browser, baseURL, page.url(), 17)).toEqual({ ...mine, url: page.url(), typed: SENTENCE })
+    expect(await seenBySomeoneElse(browser, baseURL, page.url(), 18)).toEqual({ ...mine, url: page.url(), typed: SENTENCE })
   })
 
   // The language is in the address beside a search text that is not English. A site that starts in English
@@ -346,7 +356,7 @@ test.describe('a sentence and the address', () => {
     async ({ page, browser, baseURL }) => {
       await page.goto('./')
       await searchBox(page).fill(SENTENCE)
-      await expect(tiles(page)).toHaveCount(17)
+      await sentenceListed(page)
       await chip(page, 'Wetland').click()
       await expect(tiles(page)).toHaveCount(1)
       await expect.poll(() => address(page)).toBe(`${FIND}&plain=wetland`)
@@ -367,7 +377,7 @@ test.describe('a sentence and the address', () => {
       await page.goBack()
       await expect.poll(() => address(page)).toBe(FIND)
       await expect(chip(page, 'Wetland')).toBeVisible()
-      await expect(tiles(page)).toHaveCount(17)
+      await sentenceListed(page)
       await page.goForward()
       await expect.poll(() => address(page)).toBe(`${FIND}&plain=wetland`)
       await expect(chip(page, 'Wetland')).toHaveCount(0)
@@ -403,7 +413,7 @@ test.describe('a sentence and the address', () => {
         await page.clock.install({ time: at() })
         await page.goto('./')
         await searchBox(page).fill(SENTENCE)
-        await expect(tiles(page)).toHaveCount(17)
+        await sentenceListed(page)
         const sentence = await shown(page)
         expect(sentence.chips).toEqual(['Filter understood: food cost ≤ 1. Remove.', 'Filter understood: Wetland. Remove.'])
         await chip(page, 'Wetland').click()
@@ -441,7 +451,7 @@ test.describe('a sentence and the address', () => {
         // puzzle as it was left, at its own address.
         await page.goBack()
         await expect.poll(() => address(page)).toBe(FIND)
-        await expect(tiles(page)).toHaveCount(17)
+        await sentenceListed(page)
         expect(await shown(page)).toEqual(sentence)
         await page.goForward()
         await expect.poll(() => address(page)).toBe(`${FIND}&plain=wetland`)
@@ -468,7 +478,7 @@ test.describe('a sentence and the address', () => {
   test('Back and Forward step through a sentence, a filter beside it and a card, and the chips follow', async ({ page }) => {
     await page.goto('./')
     await searchBox(page).fill(SENTENCE)
-    await expect(tiles(page)).toHaveCount(17)
+    await sentenceListed(page)
     const sentence = await shown(page)
 
     await openFilters(page)
@@ -490,7 +500,7 @@ test.describe('a sentence and the address', () => {
 
     await page.goBack()
     await expect.poll(() => address(page)).toBe(FIND)
-    await expect(tiles(page)).toHaveCount(17)
+    await sentenceListed(page)
     expect(await shown(page)).toEqual(sentence)
     await page.goBack()
     await expect.poll(() => address(page)).toBe('')
@@ -499,7 +509,7 @@ test.describe('a sentence and the address', () => {
     await expect(tiles(page)).toHaveCount(18)
     await page.goForward()
     await expect(chip(page, 'Wetland')).toBeVisible()
-    await expect(tiles(page)).toHaveCount(17)
+    await sentenceListed(page)
     await expect(searchBox(page)).toHaveValue(SENTENCE)
     expect(await shown(page)).toEqual(sentence)
     await page.goForward()
@@ -516,7 +526,7 @@ test.describe('Enter and Space, with a sentence in the search field', () => {
     await page.goto('./')
     await page.locator('mat-panel-title mat-form-field').click()
     await page.keyboard.type(SENTENCE)
-    await expect(tiles(page)).toHaveCount(17)
+    await sentenceListed(page)
     const view = async () => {
       await settled(page)
       return {
