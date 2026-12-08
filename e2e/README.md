@@ -2279,7 +2279,7 @@ a handler,
 a link,
 the tool's band,
 an id of the part,
-or two pieces,
+or something that is no piece of a page,
 each of which is refused whole with a line in the console that the test expects;
 no sideways scroll at 390 and 320px,
 for six birds,

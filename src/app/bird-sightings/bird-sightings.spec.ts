@@ -405,14 +405,21 @@ describe('the frame of a bird’s two maps', () => {
 
     it('is turned by a finger that goes sideways, to the left for the next view and to the right for the one before', () => {
       draw(SHIPPED[0], seenOf(SHIPPED[0]))
+      // With two views the next and the one before are the same view: which of the two a finger asked for
+      // is told by the side the view comes in from, which is the side the finger came from.
+      const comesFrom = () => Array.from(host.querySelectorAll('.mf-view'))
+        .map(view => Array.from(view.classList).filter(name => name.startsWith('from-')).join())
 
       drag(-80, 10)
       expect(pressed()).toEqual(BOTH_OFF_ON)
+      expect(comesFrom()).toEqual(['', 'from-right'])
       drag(80, -10)
       expect(pressed()).toEqual(BOTH_ON_OFF)
+      expect(comesFrom()).toEqual(['from-left', ''])
       // Round the two: there are two views.
       drag(80, 0)
       expect(pressed()).toEqual(BOTH_OFF_ON)
+      expect(comesFrom()).toEqual(['', 'from-left'])
     })
 
     it('is not turned by a finger that scrolls the page, by a short touch, by a second finger or by a mouse', () => {

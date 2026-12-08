@@ -889,6 +889,11 @@ const PLANTED: [string, (piece: string) => string, RegExp][] = [
     /neither a place of the page nor an https address/],
   ['the band of a made-up map as the tool writes it', piece => piece.replace('</svg>', '<g class="stamp"><rect width="90" height="9"/><text>Made-up counts, not data</text></g></svg>'),
     /<rect>|<text>/],
+  // Three that the lists of a part let in, and that a map of sightings may not hold: the frame's own look at a piece.
+  ['a link to another site', piece => piece.replace('<span data-seen="credit">', '<span data-seen="credit"><a href="https://doi.org/10.15468/dl.made-up">x</a>'),
+    /it holds a link, a button or a picture/],
+  ['an id that the part about the bird has', piece => piece.replace(/ id="seen-[a-z-]+"/, ' id="range"'), /an id of it is an id of the part about the bird/],
+  ['something that is no piece of a page', () => '<p class="seen">Recorded sightings</p>', /it is not one piece of a page/],
 ]
 for (const [what, plant, why] of PLANTED) {
   test(`a piece that holds ${what} is refused whole: nothing of it runs or is drawn, and the page is the page of today`, async ({
@@ -1074,25 +1079,29 @@ test('on paper the frame is the view that is on, with its map’s lands, and not
   await serveMadeUp(context)
   await open(page, bird.id)
   await expect(frame(page)).toBeAttached()
-  const onPaper = async () => {
-    await page.emulateMedia({ media: 'print' })
+  // The page is at its top and the frame far below it: no map has its lands yet. The lands are asked for when
+  // the page is about to be printed, before the page is laid out for paper (laid out so, the whole sheet is
+  // near, and the lands would be asked for either way).
+  await twoFrames(page)
+  expect(await landsIn(page, SEEN_MAP), 'the lands before the page was scrolled or printed').toBe(0)
+  const onPaper = async (map: string) => {
     await page.evaluate(() => window.dispatchEvent(new Event('beforeprint')))
+    await landsArrive(page, map)
+    await page.emulateMedia({ media: 'print' })
     const drawn = await frame(page).evaluate(the => ({
       controls: Array.from(the.querySelectorAll('.mf-chips, .mf-arrow')).filter(e => e.checkVisibility()).length,
       views: Array.from(the.querySelectorAll('.mf-view')).filter(e => e.checkVisibility()).map(e => e.classList[1]),
     }))
     return drawn
   }
-  expect(await onPaper()).toEqual({ controls: 0, views: ['mf-seen'] })
-  await landsArrive(page, SEEN_MAP)
+  expect(await onPaper(SEEN_MAP)).toEqual({ controls: 0, views: ['mf-seen'] })
   expect(await landsIn(page, RANGE_MAP)).toBe(0)
   await page.evaluate(() => window.dispatchEvent(new Event('afterprint')))
   await page.emulateMedia({ media: 'screen' })
 
   await toFrame(page)
   await chip(page, 'Range (books)').click()
-  expect(await onPaper()).toEqual({ controls: 0, views: ['mf-range'] })
-  await landsArrive(page, RANGE_MAP)
+  expect(await onPaper(RANGE_MAP)).toEqual({ controls: 0, views: ['mf-range'] })
   expect(await landsIn(page, SEEN_MAP)).toBe(0)
 })
 
