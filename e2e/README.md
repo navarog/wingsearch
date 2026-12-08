@@ -564,7 +564,12 @@ and the link to the form must be 44px tall.
 At 320, 390, 768, 1280 and 1920px nothing of the part may lie on anything else of the page or reach out of the sheet, and the page's parts must stand in their order.
 The Acorn Woodpecker's page goes on with the part about the bird itself, which must come after the fan art, and after the plate where one is shown.
 With the pictures held back until the page is shown, nothing may move when they arrive: no layout shift, every element where it was, and the card's place is written into the report.
-That test opens the American Avocet, whose page ends with the fan art: the part about the bird itself puts a picture of its own in late, which [bird-side.spec.ts](bird-side.spec.ts) holds.
+That test looks up a bird whose page does not go on with the part about the bird itself: that part puts a picture of its own in late, which [bird-side.spec.ts](bird-side.spec.ts) holds.
+After the fan art such a page has the bird's historical plate, where the site has one, for every visitor.
+The plate's credit arrives after the page is drawn and its picture when its place comes into view,
+which [display-and-plate.spec.ts](display-and-plate.spec.ts) and [plates.spec.ts](plates.spec.ts) hold:
+so the tests of this file take a page as shown once the plate's credit is there,
+and compare the plate's frame and not its picture.
 The page must not be shown before the players' file has answered;
 with a file that never answers it must be shown after its three seconds,
 saying that the bird has no fan art yet,

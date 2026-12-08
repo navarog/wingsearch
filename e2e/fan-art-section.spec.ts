@@ -116,9 +116,10 @@ const KINDS = {
     fits: (row: Row) => bare(row) && /[^\x20-\x7e]/.test(nameOf(row)),
   },
   hummingbird: { is: 'hummingbird card without a picture', fits: (row: Row) => bare(row) && row.CardType === 'Hummingbird' },
-  // More pages get the part about the bird itself with every batch, so the page that ends with the fan art is looked up.
-  lastPart: {
-    is: 'bird with Robbie\'s drawing and a card in the Fan Art Pack whose page ends with the fan art',
+  // More pages get the part about the bird itself with every batch, so a page without that part is looked up.
+  // After the fan art such a page has the bird's historical plate, where the site has one, and nothing else.
+  withoutTheBird: {
+    is: 'bird with Robbie\'s drawing and a card in the Fan Art Pack whose page does not go on with the part about the bird',
     fits: (row: Row) => !!ROBBIE[row.id] && inPack(row) && !GOES_ON[String(row['Scientific name'])],
   },
 }
@@ -167,7 +168,12 @@ const atItsSize = (page: Page) => page.evaluate(() => {
   return Math.abs(wide - scroller.offsetWidth) < 0.01 ? 'at its size' : `drawn ${wide}px wide, laid out ${scroller.offsetWidth}px wide`
 })
 
-/** The card's page is open, shows what it holds and has stopped growing. */
+/**
+ * The card's page is open, shows what it holds and has stopped growing. A bird's page shows the bird's
+ * historical plate to every visitor, where the site has one, and the plate's credit arrives after the page
+ * is drawn: that is the plate's arrival and not the part's (e2e/display-and-plate.spec.ts holds that nothing
+ * moves for it), so the page counts as shown once the credit is there.
+ */
 async function shown(page: Page, card: Card) {
   await expectPath(page, `card/${card.id}`)
   await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
@@ -175,6 +181,7 @@ async function shown(page: Page, card: Card) {
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
   await expect.poll(() => atItsSize(page), { message: 'the page is drawn at its own size' }).toBe('at its size')
+  if (card.id in PLATES) await expect(sheet(page).locator('app-page-plate figcaption .credit'), 'the credit of the page\'s plate').toHaveCount(1)
 }
 
 async function open(page: Page, card: Card) {
@@ -707,13 +714,15 @@ for (const width of [320, 390, 768, 1280, 1920]) {
  * Where every element of the sheet stands, counted from the sheet's own corner, so that scrolling
  * changes nothing. Only what is drawn: an element without a size, or one kept for screen readers
  * in a box of one pixel, has no place of its own. `without` leaves the "Fan art" part out.
+ * The picture of the page's plate is left out as well: it is put in when the plate's place comes into view,
+ * into a frame that has its size from the start and is compared here like every other box.
  */
 const places = (page: Page, without = false) => page.evaluate(without => {
   const paper = document.querySelector('.card-page .sheet')
   const corner = paper.getBoundingClientRect()
   const tenth = (n: number) => Math.round(n * 10) / 10
   const drawn = Array.from(paper.querySelectorAll('*'))
-    .filter(el => !(without && el.closest('app-fan-art')) && !el.closest('.visually-hidden'))
+    .filter(el => !(without && el.closest('app-fan-art')) && !el.closest('.visually-hidden') && !el.matches('app-page-plate img'))
     .map(el => [el, el.getBoundingClientRect()] as const)
     .filter(([, at]) => at.width > 1 && at.height > 1)
   return Object.fromEntries(drawn.map(([el, at], i) => [`${i} ${el.tagName.toLowerCase()}.${el.getAttribute('class') ?? ''}`,
@@ -726,15 +735,16 @@ const cardPlace = (page: Page) => sheet(page).locator('.card-content').evaluate(
 })
 const shifts = (page: Page) => page.evaluate(() => (window as unknown as { shifts: Shift[] }).shifts.filter(shift => shift.inPage))
 
-// The bird has Robbie's drawing, a made-up player's picture and a card in the pack, on a page that ends
-// with the fan art (`KINDS.lastPart` finds it). The Acorn Woodpecker has the same, and its page goes on with
+// The bird has Robbie's drawing, a made-up player's picture and a card in the pack, on a page without the
+// part about the bird itself (`KINDS.withoutTheBird` finds it): after the fan art it has the bird's plate,
+// where the site has one, and nothing else. The Acorn Woodpecker has the same, and its page goes on with
 // the part about the bird itself, which puts a picture of its own in when its place comes into
 // view: every element of the sheet is compared here, and that part's arrivals are not this test's
 // (e2e/bird-side.spec.ts holds them). That nothing under the fan art moves is held by the part's own
 // box, which is compared like every other.
 test('nothing on the page moves when the part\'s pictures arrive', async ({ page, context, baseURL }, testInfo) => {
-  const card = PICK.lastPart
-  test.skip(!card, noneOf('lastPart'))
+  const card = PICK.withoutTheBird
+  test.skip(!card, noneOf('withoutTheBird'))
   await returning(context, baseURL)
   await page.addInitScript(watchThePage)
   await page.route(FILE, route => route.fulfill({ json: { pictures: { [card.id]: record(card) } } }))
@@ -761,7 +771,7 @@ test('nothing on the page moves when the part\'s pictures arrive', async ({ page
   await birdTile(page, card.name).click()
   await shown(page, card)
   expect(await cardArt(page)).toBe(`assets/cards/birds/${card.id}.webp`)
-  await expect(sheet(page).locator('> app-bird-side'), 'a page that ends with the fan art').toHaveCount(0)
+  await expect(sheet(page).locator('> app-bird-side'), 'a page without the part about the bird').toHaveCount(0)
   // The page is shown without waiting for them: their places are there, empty, at the pictures' shape.
   const before = { card: await cardPlace(page), all: await places(page) }
   await part(page).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }))

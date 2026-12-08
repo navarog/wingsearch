@@ -5754,7 +5754,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   20.1 kB (the credits and the boxes),
   and for the plate's picture only when the plate's place comes into view,
   which on that screen is the larger picture (79 kB for this bird).
-  The scripts of the first load are 54 bytes smaller, gzipped.
+  The scripts of the first load are about 50 bytes smaller, gzipped.
 - **The pack's note.**
   For the plates,
   `AssetPackDialogComponent` says what the pictures are,
