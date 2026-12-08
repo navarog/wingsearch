@@ -1537,9 +1537,12 @@ the button and every part of the open picker taking a press at their middle at 1
 
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
 No language of the site but English has shipped,
-so these tests bring lists of their own as well:
-one where German has shipped with a printed edition behind it,
-and one where Arabic has shipped without.
+so these tests bring a list of their own as well:
+German has shipped in it,
+with its printed edition behind it;
+Arabic has shipped without one,
+with the sentence that offers it;
+and Finnish the same without the sentence.
 The test's browser says which languages it asks for (`navigator.languages`, set before the page's scripts run).
 A German browser is shown German with one line that says so, in German where the language has the words.
 "English" and "Keep German" are tried with the cookie question unanswered and after an answer:
