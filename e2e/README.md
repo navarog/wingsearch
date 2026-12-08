@@ -2497,6 +2497,7 @@ the stand-in for the counter does it for every file of the site,
 which it shows under the published name (`count-stand-in.ts`),
 one test of `count.spec.ts` does the same by itself,
 and four specs do it for a file that they change on its way to the page (a language file, the plates' credits, a bird's part).
+So does the helper with which some specs bring a list of languages the build does not have, for the site's script (`made-up-languages.ts`).
 Every such handler asks through `fromOwnServer` of [own-server.ts](own-server.ts).
 Some specs also ask the server from Node without a handler, with `request.get`, `page.request.get` or `context.request.get`.
 Those do not go through the helper and need not:

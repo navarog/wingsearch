@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { BrowserContext, Page } from '@playwright/test'
+import { fromOwnServer } from './own-server'
 
 // The site's list of languages is i18n/languages.json, which the build puts into its script. The
 // picker is made for sixty languages and more, and a first visit goes by what a language's entry
@@ -94,7 +95,8 @@ export async function withLanguages(context: BrowserContext | Page, list: Langua
   const opening = `[{code:${JSON.stringify(SITE_LANGUAGES[0].code)},name:`
   let times = 0
   await context.route(/\/wingsearch\/[^/?]+\.js(\?|$)/, async route => {
-    const response = await route.fetch()
+    const response = await fromOwnServer(route)
+    if (!response) return
     const script = await response.text()
     const start = script.indexOf(opening)
     if (start < 0) return route.fulfill({ response, body: script })
