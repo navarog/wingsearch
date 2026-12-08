@@ -28,28 +28,33 @@ const STEP = 1 / 80
 // `faint` is for a plate this site edited so that a cut edge fades to nothing: so many rows of the box at
 // that side are too faint for a screenshot to tell from the frame's white, and by the pixels the bird ends there.
 interface Framed { id: number, name: string, box: number[], tall: number, faint?: { bottom: number } }
-// The three widest birds of the pack. The first two are wider than the lowest frame, which is twice
-// as wide as tall: they stand in it with more room above and below.
+// The three widest birds of the pack. The first is wider than the lowest frame, which is twice
+// as wide as tall: it stands in it with more room above and below. The second is one of the edited
+// plates: it was the widest, in the lowest frame too, until its painted scene was taken away.
 const WIDEST: Framed[] = [
-  { id: 140, name: 'Greater Roadrunner', box: [73, 195, 355, 152], tall: 40 },
   { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 },
+  { id: 140, name: 'Greater Roadrunner', box: [73, 189, 355, 163], tall: 42 },
   { id: 462, name: 'Indian Courser', box: [73, 188, 355, 166], tall: 42 },
 ]
 // The three narrowest. All are taller than the tallest frame, which is the last step under the
-// picture's own shape: they stand in it with more room at their sides.
+// picture's own shape: they stand in it with more room at their sides. The second is one of the
+// edited plates: the trunk its bird perches on fades at the bottom, where the cut ended it, and
+// the last three rows of that are too faint to see.
 const TALLEST: Framed[] = [
   { id: 330, name: 'Red-Backed Fairywren', box: [176, 101, 150, 340], tall: 122 },
-  { id: 201, name: 'Red-Cockaded Woodpecker', box: [172, 101, 157, 340], tall: 122 },
-  { id: 369, name: 'Brown Shrike', box: [171, 101, 159, 340], tall: 122 },
+  { id: 369, name: 'Brown Shrike', box: [171, 101, 159, 339], tall: 122, faint: { bottom: 3 } },
+  { id: 2023, name: 'Violet Sabrewing', box: [170, 101, 161, 340], tall: 122 },
 ]
 // Between them: a tall plate whose frame is its own (and whose credit is the longest of the pack),
 // a wide one, and a hummingbird's, which is nearly square. The first is one of the edited plates:
 // the trunk it sits on fades where it was cut, and the last three rows of that are fainter than
-// the white a screenshot is read against.
+// the white a screenshot is read against. The second is edited too: the mound its bird stands on
+// fades at the bottom, where the plate's own base line cut it, and its last four rows are as faint.
 const WOODPECKER: Framed = { id: 2, name: 'Acorn Woodpecker', box: [139, 101, 223, 339], tall: 118, faint: { bottom: 3 } }
-const GRACKLE: Framed = { id: 83, name: 'Common Grackle', box: [73, 141, 355, 259], tall: 61 }
+const GRACKLE: Framed = { id: 83, name: 'Common Grackle', box: [73, 141, 355, 258], tall: 61, faint: { bottom: 4 } }
 const WOODSTAR: Framed = { id: 2000, name: 'Amethyst Woodstar', box: [88, 101, 326, 340], tall: 84 }
-const ROADRUNNER = WIDEST[0]
+const PIPIT = WIDEST[0]
+const ROADRUNNER = WIDEST[1]
 const SHOWN = [...WIDEST, GRACKLE, WOODSTAR, WOODPECKER, ...TALLEST]
 
 const BOXES = /\/assets\/data\/plate-boxes\.json$/
@@ -400,7 +405,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 
       // The widest plate, a tall one with the longest credit, the narrowest, and a hummingbird's;
       // the file that comes last is the credits for two of them and the boxes for the other two.
-      for (const [plate, last] of [[ROADRUNNER, 'credits'], [WOODPECKER, 'boxes'], [TALLEST[0], 'credits'], [WOODSTAR, 'boxes']] as const) {
+      for (const [plate, last] of [[PIPIT, 'credits'], [WOODPECKER, 'boxes'], [TALLEST[0], 'credits'], [WOODSTAR, 'boxes']] as const) {
         const first = last === 'credits' ? 'boxes' : 'credits'
         const said = `${plate.name} (${plate.id})`
         await page.goto(`card/${plate.id}`)
@@ -534,17 +539,17 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       const about = page.getByRole('dialog').filter({ hasText: 'You just selected a hidden asset pack!' })
       await about.getByRole('button', { name: 'Close' }).click()
       await expect(about).toHaveCount(0)
-      await searchBox(page).fill('Geococcyx californianus')
+      await searchBox(page).fill('Anthus spragueii')
       await expect(tiles(page)).toHaveCount(1)
       await tiles(page).first().click()
-      await expect(credit(page).locator('.credit')).toContainText('William E. Hitchcock')
+      await expect(credit(page).locator('.credit')).toContainText('John James Audubon')
       await frameOf(page).evaluate(frame => frame.scrollIntoView({ block: 'center', behavior: 'instant' }))
       await expect(pagePlate(page).locator('img')).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
       // The frame is the lowest there is, and the bird is in it.
       const at = await lie(page)
       expect(at.inner.height / at.inner.width).toBeCloseTo(0.5, 2)
-      expect(around(at, ROADRUNNER.box).left).toBeCloseTo(MARGIN * at.inner.width, 0)
+      expect(around(at, PIPIT.box).left).toBeCloseTo(MARGIN * at.inner.width, 0)
 
       /** The parts under `root` that match, each scrolled into view, with the lines of it that a tap at their middle would miss. */
       const missed = (root: Locator, selector: string) => root.evaluate((el, parts) => {
@@ -565,10 +570,12 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         return found
       }, selector)
       const under = await missed(credit(page), '.credit, .source, .source a, .ground, .note, button.all')
-      // Who made it, where the scan is from and the link in that line, the ground and what it has
-      // beside it, the sentence about the beak, and the button.
-      expect(under.length, 'the parts under the frame').toBeGreaterThanOrEqual(6)
-      expect(under.map(part => part.part)).toEqual(expect.arrayContaining(['Internet Archive', 'Plate credits']))
+      // Who made it, where the scan is from and the link in that line, the ground, the sentence about
+      // the beak, and the button: this plate's credit has those six parts and no sentence beside its
+      // ground. A credit that has one, on an edited plate from a book, takes its taps on the Acorn
+      // Woodpecker's page (plates.spec.ts).
+      expect(under.length, 'the parts under the frame').toBe(6)
+      expect(under.map(part => part.part)).toEqual(expect.arrayContaining(['Wikimedia Commons', 'Plate credits']))
       expect(under.filter(part => !part.lines || part.missed.length), 'parts under the frame a tap would miss').toEqual([])
       // The frame itself takes a tap at its middle too: nothing lies over the picture.
       expect(await frameOf(page).evaluate(frame => {

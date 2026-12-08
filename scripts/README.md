@@ -34,6 +34,7 @@ app imports. This is the only path by which card data changes.
 | `language-to-json.ipynb` | `i18n/*.xlsx` → `src/assets/data/i18n/<lang>.json` |
 | `sync-i18n-sheets.py` | brings `i18n/*.xlsx` back in line with the card data |
 | `de-asia-bonus-cards.py` | one correction of `i18n/de.xlsx`, kept as a script because a workbook cannot be merged: the eleven German bonus cards of the Asia expansion get their appendix entry in `Note` and a points line in `VP` only where one was read on a German card. Safe to run again; `--check` writes nothing |
+| `align-with-english.py` | writes the lines of `i18n/aligned-with-english.json` into the workbooks: translated points lines whose numbers follow the English card because no printed card of the language was read (the first were the Photographer's in German, Lithuanian and Portuguese). One cell each, every other part of the workbook kept. Safe to run again; `--check` writes nothing, and a cell that somebody changed since stops it |
 | `run.py` | runs a notebook's code cells without Jupyter |
 
 Open them in Jupyter to edit, or run them headless:
@@ -293,6 +294,19 @@ so the two are one contract (the fields' ids, labels, order and kinds, the two l
 three boxes), and `test/bird-art-form.test.mjs` fails when one side changes without the other.
 `issue-form.mjs` is that test's reader of the form: the repository has no YAML library, so the
 form is written in a small part of YAML and the reader refuses the rest.
+
+## [card-page/](card-page/) — the words of a card's page
+
+`strings.py` is the one change a card's page makes to the translation workbooks, as a script that
+can be run again on a newer `master`: it adds the row `Loading…` (the line of the sign a page shows
+while it waits for its pictures and fonts) to the `Other` sheet of `i18n/template.xlsx`, takes the
+row `Back to {name}` out of the template and of every language's workbook (the bar of a card's
+page has one control, its cross, and nothing reads that row any more), has
+`transform/sync-i18n-sheets.py` copy the new row into every workbook and regenerates the language
+JSON. It is the one script here that takes a row out: the others only add, and the sync never
+removes, so a row the site no longer shows would otherwise be asked of every translator for good.
+It stops at a row somebody has translated. `--check` writes nothing.
+`test/card-page.test.mjs` fails while the page's words lack a row or the row that went is back.
 
 ## [fan-art/](fan-art/) — the words of a bird's "Fan art" part
 

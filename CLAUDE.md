@@ -104,6 +104,20 @@ a screen that changes,
 the page on its way to paper,
 a larger picture that does not arrive,
 and the line "Upscaled for Wingsearch" under the plate and in the list of credits.
+`src/app/way-back.service.spec.ts` holds where a card leads when the visitor leaves it (see "Leaving a card"):
+a step back for a card that was opened on the site,
+the list in the card's place for a card the visit started on,
+one step for a wish that is made twice,
+and the list when the step back is not heard of.
+`src/app/display/display.component.spec.ts` holds that no kind of card closes itself and that Escape and a click on the backdrop ask to leave it,
+`src/app/bird-card/card-page-bar/card-page-bar.component.spec.ts` holds the bar of a card's page to its one control and to an Enter that is held on it,
+with Shift or another such key or without,
+pressing the cross once and nothing after it,
+and to saying of the cross's name and of the card's name when they are English,
+and `src/app/bird-card/card-page-sign/card-page-sign.component.spec.ts` holds the sign of a page that waits:
+its half second by the stylesheet's clock,
+its line told to a screen reader once,
+and its name and its line saying when they are English.
 `search.component.spec.ts` also renders the real search template,
 to cover the toggle's keyboard handling and the rows of filter buttons,
 with the names of their buttons in a stand-in German (the language's where it has them, English that says so where not),
@@ -174,6 +188,7 @@ what is written and read,
 and when (see "View in the address").
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
+the mark that says an entry was written by the site,
 and Back,
 Forward and a page shown again ending at the site.
 `src/app/store/ruling-finder.spec.ts` holds the rules question search to its fixture,
@@ -271,9 +286,28 @@ Anatomist has two printings and one row: the row keeps the 7 points for 4+ birds
 The test also holds the other lines of the Update Pack,
 score bands that do not overlap,
 and every translation that keeps the English counts of birds to the English points,
-with the rows that say otherwise listed by name:
-German and Lithuanian say 4 and 7 for Photographer,
-were not checked against a printed card and were left as they are.
+with the rows that say otherwise listed by name.
+The German and the Lithuanian Photographer said 4 and 7 points until December 2026,
+and the test holds each to the 3 and 6 it says since:
+a script wrote the English card's numbers into the two lines,
+and no printed German or Lithuanian card was read (see "Internationalization").
+`test/aligned-with-english.test.mjs` holds the record of the translated lines whose numbers a script set to the English card's,
+`i18n/aligned-with-english.json` (see "Internationalization"):
+the record names exactly the lines that are aligned,
+which the test lists with what became of each;
+each is the line of its language file,
+has the numbers and symbols of the English card as the card data has it today,
+and has the words of the cards of the same language that the record names;
+it tries the check on the record without each of its lines and without all of them,
+and on a made-up record with one fault each;
+and it runs `scripts/transform/align-with-english.py`,
+the script that writes the record's lines into the workbooks,
+on the workbooks,
+on copies put back to what they were,
+and on a made-up record about copies of two workbooks:
+lines it has to write,
+and workbooks and records it has to stop at.
+No test in it names a line of the record but through `LINES`, so a line that leaves the record or joins it changes one line of the test, its line of `LINES`.
 `test/ruling-notes.test.mjs` holds three things about the note beside a ruling that are about files beside the app (see "The note beside a ruling"):
 every ruling the site shows,
 and every row of `rulings.tsv`,
@@ -454,6 +488,13 @@ every mask is the 1-bit file its record pins and no mask is left over,
 every credit says what the record's operations make and nothing else,
 no edit has an operation that changes a colour and no licensed plate has an edit,
 the three plates that were looked at and left are the files they were,
+a plate that the folder's README lists as looked at and left in a later batch,
+or as not mended,
+has no edit and is the cutter's own picture,
+a fade that is wider than the rules' 28 pixels of the card is named,
+with its width,
+in its plate's row of the folder's README,
+a plate with an edge that fades has the bird's mask,
 the tool is plain code that loads the cutter and names no model outside the mask step,
 its folder holds no weights,
 every note a file of the tool names is a file of the repository,
@@ -673,7 +714,7 @@ a press at the middle of the link on a first visit,
 with the cookie question unanswered;
 and nothing of the pack asked for on such a bird's page with the silhouettes chosen.
 `e2e/plates-edited.spec.ts` holds the plates that were edited after the cut,
-on the six that were edited first:
+on the six that were edited first and on the first that was only cut again:
 the line that says so and what was done,
 under the page's plate after the line where the scan is from and in the bird's row of the credits list,
 with the edited picture drawn on the card and in the plate's place;
@@ -709,7 +750,9 @@ and that the button moves nothing in a row.
 `e2e/daily-wingspan.spec.ts` holds the number in the wingspan's tile to the line of the points' and the eggs'.
 `e2e/daily-reveal.spec.ts` holds the card in the reveal to the list's card of the same bird, its size at four widths, the text a game shares, and the page standing still while the reveal arrives.
 `e2e/bonus-points.spec.ts` holds the scoring lines of two bonus cards as their dialogs draw them,
-Photographer's 3 and 6 points and Anatomist's 3 and 7,
+Photographer's 3 and 6 points,
+in German and in Lithuanian too,
+and Anatomist's 3 and 7,
 and the sentence in Anatomist's note about the Asia expansion's printing:
 once,
 at the note's end,
@@ -731,10 +774,50 @@ that nothing moves while the page loads (also at the widths where the card is na
 that a page that is shown stays shown when the visitor's language arrives after it,
 that the species links are one line at every width,
 when the bar names the card,
-the keyboard,
-the ways back to the list,
-the way back to the question from a card that was opened from one,
+the bar's one cross at four widths (its size, its place, the device's font),
+the keyboard (the first Tab is the cross; Enter, Space and Escape leave the card for its tile),
+that with the cookie question unanswered the cross takes a press at its middle and just inside each end at 1280,
+1000 and 390px,
 and that a visitor who has not chosen the historical plates gets no plate on the page and that none is asked for.
+`e2e/way-back.spec.ts` holds where a card leads when it is left (see "Leaving a card"):
+it opens a card from the list,
+from a rules question,
+over the daily puzzle (from a guess's row and from the reveal's card),
+from a ruling's link in a card over the puzzle,
+from another card's page,
+from a bonus card's dialog,
+by its own address and in a new tab,
+leaves it by the cross,
+by Escape and by Back,
+and requires the place the visitor came from as it was,
+no entry added to the history and no way back onto the card that was left;
+the same after the card was loaded again;
+the same with what a page holds besides its card opened on it and closed again (a name of the row of the part about the bird,
+a box behind a small "i",
+the note beside a ruling,
+the list of plate credits),
+none of which is a step and each of which takes Escape for itself while it is open,
+and with a box or a note still open;
+the note beside a ruling also in a bonus card's dialog and beside the result of a rules question a card is opened from;
+a place of the part about the bird,
+opened by its address or in a tab of its own,
+left for the list;
+every link of a page that leaves the site opening a tab of its own;
+with a views address,
+one view of a card counted for a step back to the card before,
+by each way out,
+and none for the list or for a card over the puzzle;
+and one step for the second press of a double press of the cross and for Escape,
+Enter or Space that is held,
+for Enter held with Shift,
+from the second of two cards and over the puzzle,
+and for Enter held on the cross of a bonus card's dialog.
+`e2e/card-page-sign.spec.ts` holds a page whose files are late:
+the cross in the bar in every frame,
+the card's name and "Loading…" on the empty sheet once the page has been seen for half a second and not before,
+told to a screen reader once,
+nothing of it on a page that is shown sooner,
+and that such a page can be left while it waits.
 `e2e/fan-art-section.spec.ts` holds the "Fan art" part of that page (see "The Fan art part of a bird's page"):
 a bird with Robbie's drawing,
 one with a card in the Fan Art Pack and no picture,
@@ -851,8 +934,7 @@ nothing reaching sideways,
 no text left to a font of the device,
 and the page left as any card's page is,
 by Escape,
-Close,
-"All cards" or a click beside the sheet;
+the bar's cross or a click beside the sheet;
 that the looks at the pictures,
 the boxes and the way out each name a planted fault;
 for three birds that differ,
@@ -919,7 +1001,7 @@ of the results and of the solved page says that it is English,
 a bird's German name and a sentence the language has say nothing,
 the text to share has its one line of words in the language where the language has it,
 the tab's title has its words in the language and keeps its two names,
-the way back from a guessed bird's card says that it is English,
+the name of the cross of a guessed bird's card says that it is English,
 and nothing once the language has its row,
 and nothing says which bird it is before the game is over (no request, the language file's included, not the address, the title or an event).
 `e2e/english-in-parts.spec.ts` opens one view of each part that says its texts through its component,
@@ -1860,7 +1942,9 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   so the router never sees it (`ViewUrlStrategy`) and whatever keeps the view from another script on the page keeps the question from it by the same code (see "View in the address").
   Not `q`: that is the first name Google's tag reads from the address bar as a site search.
   **Do not navigate with the router to change the question.**
-  The one time the router writes this page's address is a card closed by its button (`/rulings`, without the question), and `RulingFinderLinkComponent` then puts the question the reader left back.
+  The router writes this page's address when the page is opened and never with a question to lose:
+  a card that was opened from a result is left by a step back to the entry that holds the question (see "Leaving a card").
+  It used to be closed by a navigation to `/rulings`, without the question, which `RulingFinderLinkComponent` then put back.
   Back or Forward between two entries of the page with different questions is no move to the router; `ViewAddressService.questionMoved` says it.
 - **The CDK's `Dialog`, not `MatDialog`.**
   `DisplayComponent` calls `MatDialog.closeAll()` whenever the address stops naming a card, which would close this one too.
@@ -1955,27 +2039,18 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   `RulingFinderLinkComponent` asks it for its `place()` (how far down the results, which card link had the focus, which card lists were open) and hands that back when the same question returns,
   as the list keeps its scroll position and gives the focus back to the tile.
   Closed by the person, or opened on another question, it starts at the top.
-- **Closing a card goes back to where it was opened from.**
-  `DisplayComponent.returnUrl` is the last address of the router's that was not a card, so a card opened from a result closes onto `/rulings`, where the question the reader left is put back (see above).
-  `leaveCard()` navigates only when the person closed the dialog:
-  when `closeAll()` closed it the address has already moved on,
-  and navigating from there used to be harmless only because the list was the one place to be.
-  **The way back in the bar of a bird's or a hummingbird's page goes there too, and says so.**
-  `openPage()` tells the page whether it was opened from a rules question (`fromQuestion`:
-  whether `returnUrl` is that page's at that moment;
-  `returnUrl` cannot change while a page is open,
-  and `showCard()` keeps what the page was told).
-  On such a card the bar reads "Back to the question" and closes the page as the close button does,
-  so the bar,
-  the close button,
+- **Leaving a card goes back to where it was opened from.**
+  A card that was opened from a result is left by a step back in the history (see "Leaving a card"),
+  so its cross,
   Escape,
-  a click beside the sheet and Back all return to the question,
+  a click beside the sheet and Back all return to the entry of the question,
+  with the question in its address and the reader's place as it was,
   and the list is one press further,
   by the question's own Close.
-  On any other card the bar reads "All cards" and closes the page with a word of its own (`TO_THE_LIST`), on which `DisplayComponent` goes to the list.
-  The words change with the place because a control that read "All cards" and opened the question would be a false label.
-  "Back to the question" is a row of the translation sheets, like every text of the page it leads to.
-  A page that is loaded anew (a reload, a link) knows nothing of a question: it reads "All cards" and leads to the list, and the question is still behind it for Back.
+  No entry is added, so Back from the question does not lead to the card that was just left.
+  The bar of the card's page says nothing of where it leads: it has one cross on every card.
+  A card that is loaded anew is still a card that was opened on the site, because the mark that says so is the history entry's own: its cross leads to the question.
+  A card opened from a result in a tab of its own has nothing behind it, and its cross puts the list in its place.
 - **Its words are rows of the translation sheets; the rulings are English.**
   The page's own texts go through the lookup like every text of the site (see "Internationalization"),
   each a whole sentence with its places:
@@ -2296,6 +2371,45 @@ There is no compile-time locale build.
   `test/de-asia-bonus-cards.test.mjs` holds the eleven to that and says where the two lines were read,
   and `scripts/transform/de-asia-bonus-cards.py` is how the workbook was changed (a workbook cannot be merged, so it is a script that can be run again).
   The bonus search reads `VP` and not `Note`, so a word that stands only in a card's appendix entry does not find the card.
+- **A line whose numbers a script set to the English card's is on a record.**
+  The German and the Lithuanian Photographer (id 1023) said 4 points for 4 to 5 birds and 7 for 6+ birds, where every printed card that was read pays 3 and 6 (see `test/data-corrections.test.mjs`).
+  Each line had stood in the repository since the commit that brought the language's points lines (German in July 2023, Lithuanian in January 2025),
+  when the English card said 3 and 7;
+  the 4 was never the English number,
+  and nothing in the repository says where it was read.
+  Since 6 December 2026 both say 3 and 6, in the words the language's own cards use for such a line (those of Large Bird Specialist and Passerine Specialist, which score in the same bands).
+  The numbers are the English card's, and no printed German or Lithuanian card was read.
+  The Portuguese Photographer is the same kind of line and the first of them:
+  it said 3 and 7 as the English card's row did,
+  and was set to 3 and 6 in the commit that corrected that row to the printed cards,
+  with no Portuguese card read.
+  `i18n/aligned-with-english.json`,
+  beside the workbooks,
+  is the record of such lines:
+  the language,
+  the card,
+  the field,
+  the line as it was and as it is,
+  the English line its numbers were taken from,
+  the cards whose words it has,
+  "aligned with English, no printed card read",
+  and the date.
+  `scripts/transform/align-with-english.py` writes exactly the record's lines into the workbooks,
+  one cell each with every other part of the file kept,
+  and can be run again on a newer `master`'s workbooks;
+  it stops at a cell that somebody has changed since.
+  `test/aligned-with-english.test.mjs` holds the record to the workbooks, the language files and the English cards.
+  The site shows nothing of the record: a visitor gets the card with the line.
+  **A line leaves the record on the day a printed card of its language is read.**
+  Take its entry out of `i18n/aligned-with-english.json` and write where the line was read beside its key in `LINES` of that test, which fails until both are done.
+  It passes once they are, whichever line it was and also when the record is empty after it.
+  If the card prints another line,
+  change the cell with a script,
+  as that one changes it,
+  never by hand,
+  make the language file again,
+  and give `test/data-corrections.test.mjs` the new line where it holds the old one.
+  To align another line, add it to the record and to `LINES`, run the script and make the language files again.
 - **Every text of the interface goes through the lookup**,
   which is `TranslatePipe` ([src/app/translate.pipe.ts](src/app/translate.pipe.ts)):
   the English text is the key,
@@ -2329,6 +2443,7 @@ There is no compile-time locale build.
   On a button that closes a dialog (`matDialogClose`) `appLabel` also hands the name to that directive's own `aria-label` input:
   Material writes the attribute there itself and takes off one that was put on any other way,
   which left both Close buttons without a name until the browser tests said so.
+  Those two, the cross of a card's page and the cross of a bonus card's dialog, no longer close a dialog themselves (see "Leaving a card"), so no button of the site has both today.
   A text kept in a table in code is marked `phrase('…')` ([src/app/phrase.ts](src/app/phrase.ts)),
   which does nothing but name it for the test,
   and the template hands it over with `[appWords]="pack.display"`.
@@ -2358,11 +2473,11 @@ There is no compile-time locale build.
   and the first paragraph of the list of plate credits.
   `MARKED_BY_THE_COMPONENT` in the test names the first two with the test that holds them, and the test fails if the component stops marking them.
   A text that one component hands to another through an input brings with it whether it is English:
-  the way back in a card page's bar is the puzzle's sentence,
-  handed over as `wayBack` with `wayBackEnglish` beside it (`CardPageData` in `card-page-dialog.ts`).
+  a card's name is handed to the bar of its page and to the sign of a page that waits as `name`,
+  with `english` beside it (`englishOnly(card, 'Common name')`).
   The test does not follow a text through an input,
   so this is the one kind of place it cannot see;
-  the bar's is the one that was found,
+  the bar's and the sign's are the ones that were found,
   by reading every interpolation of the templates that is no call of the lookup.
 - **English shown inside another language says so.**
   Each of those directives marks its element `lang="en" dir="ltr"` when the language has no text for the row, and takes the mark off when it has; the English site gets neither attribute.
@@ -2550,17 +2665,10 @@ and a row holding only the English name that identifies it is indistinguishable 
 `app-routing.module.ts` defines a single route `card/:id` (served as a real file per card, see "A real page for every card") that renders `AppComponent` itself — the detail view is a Material dialog,
 not a routed component.
 `selectCard` in [src/app/store/router.ts](src/app/store/router.ts) resolves the route param against the card arrays;
-`DisplayComponent` subscribes and opens/updates/closes dialogs with fixed dialog ids (`'0'` bird, `'1'` bonus, `'2'` hummingbird),
-navigating on close back to the last address that was not a card (the list, or the rules question the card was opened from),
-and only when it was the visitor who closed the card (`leaveCard()`):
-a card that closed because the address had already left it,
-as on Back to a rules question or to the daily puzzle,
-stays where the address is.
+`DisplayComponent` subscribes and opens/updates/closes dialogs with fixed dialog ids (`'0'` bird, `'1'` bonus, `'2'` hummingbird).
+A dialog is open exactly while the address names its card: it does not close itself, and what a visitor closes it with is a step back to where the card was opened from (see "Leaving a card").
 A card opened from the daily puzzle is not one of these dialogs: the puzzle opens it over itself, at the puzzle's address (see "The daily puzzle").
-A link in such a card to another card leaves the puzzle for that card's address,
-and that card leads to the list when it is closed:
-the list is not on the page while the puzzle is,
-so the list that is drawn for that card has heard of no address before the card's.
+A link in such a card to another card leaves the puzzle for that card's address, and that card, when it is left, leads back to the puzzle with the first card open over it.
 A bird and a hummingbird card open the same component, `BirdCardDetailComponent`, as a dialog the size of the window (see "A bird's page"); a bonus card opens the smaller dialog it always had.
 A card of the same kind as the open one goes to the open dialog's `showCard()`,
 which replaces `data`,
@@ -2598,9 +2706,109 @@ the carousel and the close button turn it back on individually.
 That is what lets a click anywhere else in the panel reach the backdrop and navigate back,
 and it is the constraint on anything added to that dialog:
 a full-width wrapper that takes pointer events would silently stop the click-outside-to-close.
-A bird's page is the other case: its scroller covers the whole pane and has to take pointer events, so it closes itself on a click on its own background (next section).
+A bird's page is the other case: its scroller covers the whole pane and has to take pointer events, so it leaves the card itself on a click on its own background ("A bird's page").
 Below 600px the pane is widened to the viewport (`styles.scss`, `!important` because `MatDialog` writes the config's width inline) while the card keeps its own `80vw`,
 which is what puts the close button in a corner of the viewport rather than on the card's own corner.
+
+### Leaving a card
+
+A card's page has one control in its bar, the cross at the right end, and a bonus card's dialog has its cross in the corner.
+**The cross,
+Escape,
+a click beside the card and the browser's Back all lead to where the visitor came from**:
+the list as it was (its search, its filters, its place, the tile with the focus),
+the rules question,
+the daily puzzle with its guesses,
+or the card before this one.
+[src/app/way-back.service.ts](src/app/way-back.service.ts) is the one place that decides it, for every card that is open because the address names it.
+
+- **A card closes when the address leaves it, and in no other way.**
+  `DisplayComponent` opens a card's dialog with `disableClose` and closes it with `closeAll()` when the address stops naming a card.
+  What a visitor closes a card with asks `WayBackService.leave()` instead:
+  the cross of the page's bar and a click beside the sheet (`BirdCardDetailComponent.leave()`),
+  the bonus dialog's cross and a click beside its card,
+  and Escape and a click on the backdrop (`leftByTheVisitor()` in `DisplayComponent`).
+  Before, the dialog closed first and the app then navigated to an address it remembered, which added an entry: Back from there led onto the card that had just been closed.
+- **Leaving is the browser's own step back** (`Location.back()`) for a card that was opened on the site.
+  So the cross,
+  Escape and Back cannot disagree,
+  no entry is added,
+  Forward leads to the card again,
+  and where the step ends is the browser's to know:
+  nothing in the app remembers where a card was opened from.
+  From a card that was reached from another card's page the step ends at that card, and the page that is open shows it (`showCard()`).
+- **A card the visit started on has nothing of the site behind it** (a shared link, a search engine, a bookmark, a new tab): a step back would leave the site, or do nothing.
+  There the cross and Escape put the list in the card's place (`navigateByUrl('/', { replaceUrl: true })`): the list as a first visit shows it, or with the view the card's address held.
+  Back is left to the browser, and leaves the site.
+  The other way would be to add the list as a new entry, as the app did before; Back from the list then leads onto the card that was closed.
+- **Which of the two a card is,
+  is a mark in its history entry** (`fromSite`, in [src/app/browser-history.ts](src/app/browser-history.ts)):
+  `ownHistory.push` sets it,
+  `ownHistory.replace` keeps what the entry had,
+  and the entry a visit starts on has none.
+  A browser keeps an entry's state, so a card that is loaded again is still what it was, and so is one reached by Back or Forward.
+  It is read at the moment of the wish.
+  A count of the app's own navigations would be lost by a reload.
+- **A step back that is not heard of within a second ends at the list** (`NOWHERE_AFTER`):
+  a browser keeps a limited number of entries and a visitor can clear them,
+  and then the mark is there and the page behind it is not.
+- **One wish, one step.**
+  After a step from a card to the card before it the same cross is under the pointer, so the second press of a double press would go one card further than was meant.
+  `leave()` is handed the press,
+  and takes the second and later presses of a multiple press (`MouseEvent.detail`) and the repeats of an Escape that is held for the wish the first was;
+  a wish made again before the address has moved counts once as well.
+  Enter and Space on the cross come as clicks, which do not say what key they came from.
+  Space clicks once, when it is let go.
+  A browser clicks whatever button has the keyboard at every repeat of an Enter that is held.
+  When the repeats come the keyboard is on the cross of the card before, or back on the button the card was opened with.
+  So an Enter that pressed a cross presses nothing else while it is held: its repeats are cancelled wherever they land, until Enter is let go (`enterPressesOnce()` in `src/app/held-enter.ts`).
+  Both crosses hand their keys to it,
+  the one in the bar of a card's page and the one in the corner of a bonus card's dialog,
+  and it takes Enter with Shift held for the Enter it is:
+  a browser clicks at that too.
+  With Control, Alt or Meta held Enter clicks nothing in Chromium and the card stays; the rule is made for such an Enter all the same, and ends when Enter is let go.
+  Without that, an Enter held for a second went from the second of two cards to the list, and over the daily puzzle it left the card and opened it again from the guess's row.
+  From a bonus card that was reached from a bird's page it went past the page to the list where the key repeats fast: the dialog keeps the keyboard on its cross while it fades out.
+  No other button of the site has the rule.
+  What the rule for a multiple press costs: every press that a system counts together with the one before it (within half a second of it, on most) does nothing.
+  So of a quick run of presses only the first is a step, and a visitor who means two steps has to pause between them.
+- **A card over the daily puzzle is not open by an address** but by a mark in its entry's state (see "The daily puzzle").
+  So the puzzle hands the page its own way out (`leave` of `CardPageData`) and opens the dialog with `disableClose`, as the list does.
+  The cross, Escape and a click beside the sheet are then each the step back (`leaveCard()` in `daily-page.component.ts`), and the card closes when the browser has arrived at the entry before its own.
+  The rule of one wish is the list's (`ownWish`), and a step that is not heard of within the same second closes the card where it stands and takes the mark off its entry.
+  The puzzle's card used to close first and step back afterwards.
+  The two orders end at the same entry and,
+  on a puzzle that was drawn anew under the card (a page loaded again, the way back from a card that the puzzle's card links to),
+  not at the same place of the page:
+  the browser put the puzzle where it had been scrolled to after the cross and after Escape,
+  and Back left it at its top.
+  With one order the three end at one place, which on such a puzzle is its top.
+  A link in such a card to another card leaves the puzzle for that card's address;
+  that card is one of the list's,
+  opened on the site,
+  and its cross steps back to the puzzle with the first card open over it.
+- **What a page opens over itself is no step, and takes Escape first.**
+  A name of the row of the part about the bird scrolls the page,
+  a small "i" of that part and the mark beside a ruling each open a box,
+  and "Plate credits" opens a list over the page:
+  none of them adds an entry to the history.
+  While one of them is open Escape is its own, because the key ends there before the card hears it: the box or the list closes, the page stays, and the next Escape leaves the card.
+  Back leaves the card with a box, a note or the list still open, in one step, and so does the cross with a box or a note open; Forward shows the card with nothing open.
+  A click beside the sheet closes an open box of the part about the bird and leaves the page where it is (`boxOpen()`),
+  and the next click leaves the card;
+  with a note open the one click closes the note and leaves the card,
+  because a press anywhere else closes a note.
+  A place of the part about the bird that is opened by its address (`card/<id>#range`) is a card the visit started on: the cross and Escape put the list in its place, at the list's own address.
+  Every link of a page that leaves the site opens a tab of its own, so none is a step of the card's tab.
+- **Analytics hears nothing of it.**
+  The step back ends at the site's own listeners like any Back (see "View in the address"),
+  the list put in a card's place is a write through `ownHistory`,
+  and no event is sent for leaving a card;
+  `e2e/view-address.spec.ts` walks the ways out with its stand-in for the tag.
+- **The count without cookies is told what it is told at Back.**
+  A step back from a card to the card before it shows a card again, so with a views address it is one view of a card, by the cross and by Escape as by Back.
+  A card that is left for the list, the rules question or the puzzle it was opened over is none: that page never left (see "The count without cookies").
+  The build ships without a views address and sends none of it.
 
 ### A bird's page
 
@@ -2641,7 +2849,7 @@ A bonus card keeps its dialog.
   the arrows,
   Home and End on to the scroller (`forwardScrollKeys`).
   And a click beside the sheet no longer reaches the backdrop:
-  the scroller closes the page itself,
+  the scroller leaves the card itself (`leave()`, see "Leaving a card"),
   and only when the button was pressed and let go on its own background too (`onPress`, `onRelease`),
   because a browser reports a click on the nearest element that holds both ends of a drag:
   a selection dragged out of the sheet and let go beside it is a click on the scroller,
@@ -2711,6 +2919,23 @@ A bonus card keeps its dialog.
   Its words are rows the sheets had, read through `words()`, and its styles are in a stylesheet of its own, because the page's is near the size at which the build warns.
   That stylesheet writes the page's ink, its soft brown and its measure again, as the other parts of the page do theirs; `test/card-page.test.mjs` holds each copy to the page's value.
   The page written at build time says the same in one sentence of words, after the card's facts (`describePackBeak` in `tools/card-pages/card-pages.mjs`).
+- **The bar has one control: the cross at its right end.**
+  It is the character `×` in a font the device has (`system-ui`),
+  and not an icon of the icon font:
+  the icon font is a file,
+  and while it was on its way the bar stood without its control,
+  or spelt the icon's name out in letters,
+  so a page that waited for its files could not be left by it.
+  The cross is drawn with the bar, from the bar's first frame.
+  A screen reader is told `Close`, a row of the `Other` sheet, said with `appLabel`.
+  No language has that row translated, so in another language the name is English and the cross says so (`lang="en" dir="ltr"`).
+  The cross in the corner of a bonus card's dialog is named the same way.
+  The bar closes nothing: it tells the page that the cross was pressed (`left`), and the page leaves the card (see "Leaving a card").
+  The cross is a box of 48px above 760px and of 44px up to there, where the bar is 48px tall, and takes touches over Material's 48px either way.
+  Its middle is where the close icon had its middle at every width, and the bar is as tall as it was with two controls (52px, and 48px up to 760px).
+  `styles.scss` trims the corner button of the bonus card's dialog to 40px below 600px and leaves the page's bar out of that rule (`:not(.card-page-panel)`): it used to trim the bar's button too.
+  The bar had a way back in words at its left end ("All cards", "Back to the question", "Back to Birdle"); it is gone, and the card's name, when the bar shows it, begins at the bar's left edge.
+  `Back to the question` is still a row of the `Other` sheets, and no page shows it.
 - **The bar names the card only while the page's heading is out of view.**
   An `IntersectionObserver` rooted in the scroller,
   with the bar's height taken off the top,
@@ -2726,7 +2951,8 @@ A bonus card keeps its dialog.
   Every string the page hands over is a row of the `Other` sheet (`test/card-page.test.mjs` and `test/interface-words.test.mjs` read the templates and fail otherwise;
   the words of a plate's credit are the plates' own rows,
   see the plate below).
-  That includes the bar's "Back to the question" and the headings that used to be English in every language ("Appendix entry", "Official rulings", "Compatible bonus cards").
+  That includes the headings that used to be English in every language ("Appendix entry", "Official rulings", "Compatible bonus cards").
+  The bar hands over one, the name of its cross, and the sign of a page that waits one, its line.
 - **The plate is one question**: `PagePlates.plateOf(id)` ([src/app/page-plate/](src/app/page-plate/)) answers with a picture and its credit, or `null`.
   **It follows the "Bird display" choice**:
   the answer is `null` for every card,
@@ -2791,7 +3017,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (465 of the 491; see "The larger picture" under "The historical plates"):
+    where the plate has one (391 of the 491; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -2878,25 +3104,29 @@ A bonus card keeps its dialog.
     and the credit arrives after the page is drawn,
     so without the room the bonus cards and the rulings under the first rows moved down when it came.
     The room is the height of the longest credit in any language:
-    303px on a bird's page,
+    322px on a bird's page,
     in the 270px column (1200 to 1423px) and in the 320px one alike,
     and 201 and 182px on a hummingbird's page,
     whose credit has no sentence about a beak.
-    The longest of a bird's page is the credit of the Acorn Woodpecker's plate, 302.7px in both columns (in the wide one in German and Japanese only).
+    The longest of a bird's page is the credit of the Greater Roadrunner's plate, 321.5px in both columns (in the wide one in German and Japanese only).
     It is one of the six plates from Cassin's *Illustrations*: the book's title takes three lines, and after the ground comes the sentence about the copyright notice in the source's record of the book.
-    And it is the one of the six that was edited after the cut, which its credit says in a line more (21px; see "A plate can be edited after the cut" under "The historical plates").
-    The other five come to 281.8px, which was the room (282px) until that line.
+    And it is one of those of the six that were edited after the cut, which a credit says in a line more (21px; see "A plate can be edited after the cut" under "The historical plates").
+    The Roadrunner's line names two things that were done, "background removed, edges softened", and takes two lines in either column (19px more).
+    An edited plate of the six whose line is one line comes to 302.7px,
+    which was the room (303px) while the Acorn Woodpecker's was the one edited plate of the six,
+    and one that was not edited to 281.8px,
+    which was the room (282px) before that.
     Three plates whose scan is under a licence that asks for credit come to those 281.8px in the narrow column: such a credit has a line more than the others, two lines of text (38px) in either column.
-    So do two more of the edited plates, in Polish (the Asian Koel's and the Andean Condor's).
+    So do some of the plates that were edited after the cut, in Polish, Portuguese or Ukrainian, and the tallest of them, the Violet-Green Swallow's, comes to 283.8px in Spanish, Dutch and Polish.
     The longest of a hummingbird's page are the credits of the hummingbirds whose scan is under such a licence, 200.4px in the narrow column and 181.6px in the wide one.
     Before the plates from books the room of a bird's page was 244 and 223px,
     and it was 264px while their credit said in a shorter sentence that the source states no rights;
     a hummingbird's was 142 and 123px before the plates under a licence.
-    A usual credit is 100 to 135px shorter (on every eighth plate of the pack,
+    A usual credit is 120 to 155px shorter (on every eighth plate of the pack,
     in English and German,
     the middle one left 78px in the narrow column and 96px in the wide one,
     when the plates from books came and the room was 264px,
-    which is 117 and 135px of today's),
+    which is 136 and 154px of today's),
     and that much paper stays empty under it;
     under a hummingbird's credit without the licence's line it is 59px more than before those plates.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
@@ -2931,9 +3161,39 @@ A bonus card keeps its dialog.
   and two frames more,
   in which the texts are fitted.
   With that class,
-  what the sheet holds and the bar's "All cards" are laid out but `visibility: hidden` (not `display: none`: a font is only asked for by a text that is laid out),
+  what the sheet holds is laid out but `visibility: hidden` (not `display: none`: a font is only asked for by a text that is laid out),
   so a visitor sees the bar and the empty sheet,
-  and then the page as it will stay (Close is not held back: it is there from the start, drawn as soon as the icon font is).
+  and then the page as it will stay.
+  The bar is not held back: its cross is set in a font the device has, so it is there from the bar's first frame, and a page that waits can be left.
+  **A sheet that is still empty after half a second says so.**
+  While the sheet is held back the page has `app-card-page-sign` in it ([src/app/bird-card/card-page-sign/](src/app/bird-card/card-page-sign/)):
+  the card's name and "Loading…",
+  in a font the device has,
+  over the empty sheet.
+  It takes no room and no press (`position: absolute`, `pointer-events: none`), and goes with the class `arriving`, in the frame the page is shown in.
+  It is placed in the page's own box, which is a positioned box only while the sheet is held back (`:host:has(> .arriving)`).
+  Left positioned on a page that is shown, a phone's browser drew some hundred pixels at the edges of the card's pictures a shade off, with nothing in another place.
+  It is not seen at first.
+  The half second is the delay of an animation of its stylesheet (`SAYS_SO_AFTER`), which the browser counts by itself, and not a timer of the page's, which a busy page comes to late.
+  **It is counted from the first frame in which the page can be seen**: the sign gives itself the animation in its second frame (the class `counting`), not in its first.
+  A page is put into the document in a frame in which it is not seen yet (its dialog fades in from the frame after),
+  a stylesheet's animation counts from the frame its element is first given it in,
+  and how long the browser takes to draw that unseen frame is the device's:
+  with the processor slowed four times it was 0.3 to 0.5 s,
+  so the sign came 0.1 to 0.25 s after the bar was first seen,
+  and faintly on pages that were not late.
+  The sign then fades in over 0.4 s, slowly at first (`ease-in`), so a page that arrives just after the half second has shown next to nothing of it.
+  A page that is shown within the half second never shows it, and on an ordinary connection that is every page.
+  A screen reader is told "Loading…" once, when the sign begins to show (`animationstart` fills a `role="status"` line that was empty until then), and not the card's name, which the dialog is named by.
+  With reduced motion the sign does not fade: it is there when the half second is over.
+  "Loading…" is a row of the `Other` sheet.
+  The card's name,
+  the line and what a screen reader is told each say when they are English (`[appEnglish]`):
+  the name where the language file lacks it,
+  as the bar's does,
+  and the line where the language has no word for it,
+  which today is every language.
+  The sign has a stylesheet of its own, so that the page's does not grow past the size at which the build warns.
   One thing still changes a page that is shown: the words of another language, when they arrive after it (below).
   A page opened from the list whose files are all here is held for two or three frames.
   It waits like any other for a file the visit has not loaded yet:
@@ -2959,14 +3219,12 @@ A bonus card keeps its dialog.
   and it would need to be told when the file has failed,
   or every card of such a visit would be held for the three seconds.
   **While the next card is held back the keyboard focus is with the dialog.**
-  What is not shown cannot keep the focus:
-  with it on "All cards" or on a link of the sheet,
-  the browser handed it to the document when the page moved to another card,
-  where the keys that scroll do nothing.
+  What is not shown cannot keep the focus: with it on a link of the sheet, the browser handed it to the document when the page moved to another card, where the keys that scroll do nothing.
   `keepFocus()` gives it to the dialog's container for that time,
   as when a page opens,
   and the page gives it back when it is shown,
   if what had it is still in the page and the visitor has not moved it since.
+  The cross of the bar is never hidden, so a focus that is on the cross stays there.
   **The page also waits for the file of the players' pictures** (`assets/data/community-art.json`, asked for once a visit):
   the "Fan art" part draws those pictures from it,
   and until then a bird the site has no other picture of says that it has none,
@@ -3002,7 +3260,7 @@ A bonus card keeps its dialog.
   and then the faces the Polish words ask for:
   once the page is shown,
   no later frame may be without the sheet's content.
-  And it moves an open page to another card with the focus on "All cards", which must have it afterwards, and with the focus on a link of the sheet, after which it must be in the page.
+  And it moves an open page to another card with the focus on the cross, which must keep it, and with the focus on a link of the sheet, after which it must be in the page.
   It compares the place of every element before the links and after,
   because the browser's layout-shift entries are not enough alone:
   they leave out the first move of an element that was first drawn as the dialog began to fade in,
@@ -3628,15 +3886,17 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   with the dialog's settings from `cardPageDialog()` in `src/app/bird-card/card-page-dialog.ts`,
   which `DisplayComponent.openPage()` reads too.
   The puzzle's components are standalone and the card's page is the app module's, so the page is made by its class (`MatDialog.open`) and no template of the puzzle names it.
-  The way back in the page's bar reads "Back to Birdle" (`wayBack` of `CardPageData`, a row with the place `{name}`) and closes the page as Close does.
-  `wayBackEnglish` beside it says whether the language lacks that row, and the bar then marks the words as English, as it marks its own.
+  The page is handed its way out (`leave` of `CardPageData`),
+  and its dialog closes nothing by itself:
+  the cross of its bar,
+  a click beside the sheet and Escape each ask the puzzle to leave the card (see "Leaving a card").
   The page has no step to the bird before or after, here as on the list.
   - **The address stays `/birdle`, and the card is a history entry of its own.**
     `showCard()` in `daily-page.component.ts` adds an entry with the same address whose state names the bird (`CARD_MARK`).
     It goes through Angular's `Location`, which ends at the browser's own two functions, and it hears of Back and Forward through `Location` as well (see "View in the address" for why nothing else may).
     Back closes the card, Forward opens it again, and one more Back leaves the puzzle.
-    Close, Escape, the bar's way back and a click beside the sheet go Back (`cardClosed()`), so every way out ends on the puzzle's entry and none leaves an entry behind.
-    In a tab whose history begins on the card's entry there is nothing to go back to, and the mark is taken off that entry.
+    The cross, Escape and a click beside the sheet go Back (`leaveCard()`), and the entry that step ends at closes the card, so every way out ends on the puzzle's entry and none leaves an entry behind.
+    In a tab whose history begins on the card's entry there is nothing to go back to: the card closes where it stands and the mark is taken off that entry (`cardClosed()`).
     A page loaded again on the card's entry shows the puzzle with the card open, because a browser keeps an entry's state; the game is in `localStorage` either way.
     The card's own address, `/card/<id>`, is the list's: the puzzle is not on the page there, and a page loaded again on it would show the list.
     Nothing of the card is in the address, so a script that reads the address does not learn which bird was opened.
@@ -5079,12 +5339,12 @@ What keeps them out of the site, and in a local build:
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
 491 public-domain plates from old bird books (455 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-14.9 MB,
+14.7 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 491 of the 747 bird and hummingbird cards (65.7%).
-465 of the 491 plates have a larger picture for a card's page as well,
+391 of the 491 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-39.5 MB,
+33.6 MB,
 which no list names and only that page asks for ("The larger picture" below).
 409 are files of Wikimedia Commons and 82 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
@@ -5133,7 +5393,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts and the dialog's title are as they were.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (166 kB, 15 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (168 kB, 15 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
   artist · work · year (40 of the 491 show no work,
@@ -5486,14 +5746,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   pillow and scipy in the versions of `scripts/plates/requirements.txt`,
   which is why the data test runs it only with `PLATES_FETCHED` set and skips it where they are missing.
   **Every cut has to be looked at**: a white bird on white paper is cut away with the paper, and a bird in a painted scene has no paper behind it, so that the plain cut keeps the scene as a block.
-  At least twenty-three plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head,
-  the Pacific Sea-Eagle's shoulders,
-  the Maned Duck's flanks,
-  the Manx Shearwater's throat and breast),
-  thirteen of the plates from books that were cut plainly,
+  At least twenty-two plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Maned Duck's flanks, the Manx Shearwater's throat and breast),
+  twelve of the plates from books that were cut plainly,
   seven of the ten whose painted scene was left out and three of those under a licence:
   on the site's white ground the part reads as white,
   and on any other ground it would be a hole.
+  The Pacific Sea-Eagle's was a twenty-third until it was edited:
+  the cut had taken the feathers drawn on its white shoulder,
+  thigh and forehead with the white,
+  and in boxes round those parts the bird is now what its mask outlines.
   The Andean Condor's was a twenty-fourth until it was edited: the cut had taken the drawing of its ruff and of its pale wing feathers with the white, and the bird is now what its mask outlines.
   The folder's README says how each book's plates were cut and what was seen.
 - **A painted scene is left out, and the credit says so.**
@@ -5597,10 +5858,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  465 of the 491 plates have a larger picture: 465 from the scan's own pixels and none enlarged by an upscaler.
-  26 keep the card's picture: 14 whose scans have hardly more of the bird than the card's picture, and of which an enlarged picture did not pass what is below, and the 6 that were edited after the cut.
+  391 of the 491 plates have a larger picture: 391 from the scan's own pixels and none enlarged by an upscaler.
+  100 keep the card's picture:
+  10 whose scans have hardly more of the bird than the card's picture,
+  and of which an enlarged picture did not pass what is below,
+  and the 84 that were edited after the cut.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 39.5 MB, 85 kB a plate and 220 kB at the most.
+  Together they are 33.6 MB, 86 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -5816,8 +6080,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  Three plates of that kind have had their scene taken away since (the American White Pelican's, the Anhinga's and the American Bittern's; next point);
-  whether they were among the 22 was not written down.
+  Plates of that kind have had their scene taken away since (the American White Pelican's, the Anhinga's and the American Bittern's first; next point):
+  each is a row of the table of edited plates in the folder's README whose credit adds "background removed",
+  and whether they were among the 22 was not written down.
+  More plates of that kind have had their scene taken away after those three, the Common Kingfisher's among them, which the folder's README names as one of the 22.
+  More plates of that kind have had their scene taken away after those three, the Common Snipe's and the Black Swan's among them: the table of the folder's README names every plate that was edited.
+  More plates of that kind have had their scene taken away after those three,
+  the Snowy Owl's and the American Oystercatcher's among them:
+  the table of the folder's README names every plate that was edited.
   The others are the plain cut and their credits say nothing of an edit, which is why the list of credits speaks of a scene or a background that was taken away only where a credit says so.
   On the site a bird whose plate is held back is a bird without a plate.
 - **A plate can be edited after the cut**,
@@ -5838,13 +6108,24 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the Andean Condor's (604),
   whose pale ruff and wing feathers the cut had taken for paper.
   Three were looked at with them and left as they are (the Alpine Swift's, 498, the American Crow's, 6, and the American Robin's, 11).
+  The tool's checks were then run over every picture of the pack, and the plates they flag are gone through in batches, with plates whose fault only the eye had found.
+  A flag says where the code counts something and not what it is, so a plate whose mark lies on the picture's own drawing stays byte for byte.
+  The folder's README has a row of its table for every plate a batch edited,
+  a list of the plates a batch looked at and left as they are,
+  each with why,
+  and a list of the plates that are faulted and were not mended,
+  which are in the pack as they were.
   The tool, its rules with the numbers behind them, the checks and the tool's own tests are in [scripts/plates/style/](scripts/plates/style/README.md).
   - **An edit changes how much of a pixel shows, and nothing else.**
     `plate_style.py` loads `cut-plate.py` as a module (there is no second copy of the cutter) and has four operations the pack takes:
     `recut` (the cutter again, with a box or other numbers),
     `remove-frame` (cut from a box just inside a drawn frame),
     `remove-background` (what lies outside the bird's mask and a perch's is made clear;
-    a soft patch of ground may be kept under the feet) and `fade` (a straight cut edge fades to nothing over 28 pixels of the card).
+    a soft patch of ground may be kept under the feet) and `fade` (a straight cut edge fades to nothing over 28 pixels of the card,
+    or over a wider way on an edge where 28 does not give what the rules ask for,
+    or over fewer where the faded thing is narrower than that and the record says so:
+    the plate's row of the table in the folder's README then names the width,
+    and `test/plate-style.test.mjs` fails on a fade of another width that no row names).
     Every pixel that shows is a pixel of the scan, scaled; a fade ends in transparency and never in a paper tone, because the site draws a plate on two papers.
     Nothing is drawn, filled, repainted, recoloured or mirrored.
     The tool has a fifth operation, `levels`, which changes a colour: the import refuses a plate with it.
@@ -5880,7 +6161,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     "Where a background was taken away, a program marked the bird's outline and plain code removed the rest.
     Nothing was drawn, filled, repainted, recoloured or mirrored."
     `test/plate-style.test.mjs` holds the records to each of its sentences.
-    The two plates whose perch only fades use the bird's mask as well, to keep the fade off the bird; the paragraph does not say that, and the folder's README does.
+    A plate whose perch or ground only fades uses the bird's mask as well, to keep the fade off the bird; the paragraph does not say that, and the folder's README does.
   - **Someone who did not make the masks looks.**
     An edited picture comes into the pack only after a fresh look at the scan,
     the picture before and after,
@@ -5968,7 +6249,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Lithuanian and Turkish show them in English.
   The three strings about a licence (the credit's line, the sentence about the same licence and the list's third paragraph) came later and without translations:
   every language shows them in English until its translators have them.
-  So did the six about a plate that was edited after the cut: the line `Edited for Wingsearch: {what}`, the four things that can have been done and the list's first paragraph as it reads since.
+  So did the six about a plate that was edited after the cut: the line `Edited for Wingsearch: {what}`, the four things that can have been done and the list's first paragraph as it read then.
+  That paragraph was reworded once more, and again without translations, when the first plate came that was only cut again: it now names a new cut among the things this site did to some plates.
   And so did the three that came with the painted scenes:
   the sentence that a plate's painted scene was removed,
   the sentence about such plates that follows the list's first paragraph,
@@ -5991,6 +6273,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and it names no day now,
   because the table has the time of each file.
   That one came with a translation for each of the nine languages, so none of them lost the paragraph.
+  The first paragraph went that way a second time when a plate's credit first said "recut" and nothing else:
+  its sentence named three things this site did to some plates and a new cut was not among them,
+  and no language had translated it.
   `test/plates.test.mjs` fails if one of the old switch's two strings or a retired string comes back into a language file, or is still in the app.
 
 ## Data pipeline

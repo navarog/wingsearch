@@ -321,12 +321,13 @@ const boxFaults = (page: Page) => side(page).evaluate(part => {
 })
 
 /**
- * The ways out of a card's page: each bird's page is left by one of them, in turn. On a phone the sheet is as
- * wide as the screen, and there is nothing beside it to click.
+ * The ways out of a card's page: each bird's page is left by one of them, in turn. "Close" is the cross of the
+ * page's bar, the bar's one control. On a phone the sheet is as wide as the screen, and there is nothing beside
+ * it to click.
  */
-const WAYS_OUT = ['Escape', 'Close', 'All cards', 'a click beside the sheet'] as const
+const WAYS_OUT = ['Escape', 'Close', 'a click beside the sheet'] as const
 type WayOut = typeof WAYS_OUT[number]
-const waysOut = (isMobile: boolean) => WAYS_OUT.slice(0, isMobile ? 3 : 4)
+const waysOut = (isMobile: boolean) => WAYS_OUT.slice(0, isMobile ? 2 : 3)
 /** Two birds that follow each other in the list take the same way out, one from each of the two roads to a page (`road`). */
 const wayOut = (index: number, isMobile: boolean): WayOut => waysOut(isMobile)[(index >> 1) % waysOut(isMobile).length]
 /**

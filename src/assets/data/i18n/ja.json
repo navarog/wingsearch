@@ -1723,9 +1723,6 @@
     "Open the card of {bird}": {
       "Translated": null
     },
-    "Back to {name}": {
-      "Translated": null
-    },
     "The bird": {
       "Translated": null
     },
@@ -2093,9 +2090,6 @@
       "Translated": "\u958b\u3044\u305f\u30da\u30fc\u30b8\u306e\u7a2e\u985e\u3068\u3001{name} \u306e\u30b2\u30fc\u30e0\u306e\u958b\u59cb\u3068\u7d42\u4e86\u3082\u30ab\u30a6\u30f3\u30c8\u3057\u307e\u3059\u3002"
     },
     "Every game is counted without cookies at its start and its end, with the puzzle's number alone.": {
-      "Translated": null
-    },
-    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
       "Translated": null
     },
     "Edited for Wingsearch: {what}": {
@@ -2627,6 +2621,12 @@
       "Translated": null
     },
     "Birds of Canada": {
+      "Translated": null
+    },
+    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
+      "Translated": null
+    },
+    "Loading\u2026": {
       "Translated": null
     },
     "Critically Endangered: the Red List\u2019s name for a species at extremely high risk of dying out in the wild.": {
