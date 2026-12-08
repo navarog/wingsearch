@@ -321,7 +321,9 @@ and it holds the table of `i18n/README.md` that tells translators where the rows
 `test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
-`test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card, and says in its comments where each line was read.
+`test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card,
+and the points of one bird to a number that was read on no printed card,
+and says in its comments where each was read.
 Photographer pays 6 points for 6+ birds:
 the data said 7 from 2020 to December 2026,
 a number that no printed card that was read shows,
@@ -339,6 +341,15 @@ The German and the Lithuanian Photographer said 4 and 7 points until December 20
 and the test holds each to the 3 and 6 it says since:
 a script wrote the English card's numbers into the two lines,
 and no printed German or Lithuanian card was read (see "Internationalization").
+The bird is Horsfield's Bushlark (card 297),
+which the test holds to 3 points:
+a visitor reported 3 where the data said 2,
+the Wingspan Wiki's page for the card says 3,
+and this repository said 3 once before,
+from January to October 2025,
+until a spreadsheet that was brought in whole put the 2 back,
+which stood until December 2026.
+The printed card itself was not read, and the test's comment says so.
 `test/aligned-with-english.test.mjs` holds the record of the translated lines whose numbers a script set to the English card's,
 `i18n/aligned-with-english.json` (see "Internationalization"):
 the record names exactly the lines that are aligned,
