@@ -10,6 +10,7 @@ import { IconizePipe } from '../iconize.pipe'
 import { SafePipe } from '../safe.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
 import { CommunityArtService } from '../fan-art/community-art.service'
+import { PagePlates } from '../page-plate/page-plates.service'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
@@ -122,6 +123,9 @@ describe('species links', () => {
           // The page also asks for the file of the players' pictures before it shows itself, which is
           // not what is under test here: the only request these specs expect is the one for the links.
           { provide: CommunityArtService, useValue: { art: () => of({ pictures: {} }) } },
+          // Nor is the bird's historical plate, which the page shows where the site has one and then
+          // asks for the plates' credits: these birds' pages are drawn here without one.
+          { provide: PagePlates, useValue: { plateOf: () => of(null) } },
         ],
         // The card art, Material and the icon registry are not what is under test here.
         schemas: [NO_ERRORS_SCHEMA],
