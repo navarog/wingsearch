@@ -1566,8 +1566,8 @@ test('on paper a page with the part runs over as many sheets as it needs, with e
 
 // ---- under a historical plate ----
 
-// The historical plates are a choice of "Bird display" (e2e/plates.spec.ts holds them). A visitor who
-// has chosen them gets a bird's plate on its page: from 1200px in a column of its own, and below
+// The historical plates are a choice of "Bird display" (e2e/plates.spec.ts holds them). Whatever a
+// visitor has chosen there, a bird's plate is on its page: from 1200px in a column of its own, and below
 // that after everything the card says, where the part then stands under it. The plate's credit
 // is in a file that is fetched with the first plate a visitor is shown, so on a card's own address it
 // arrives after the page is drawn. Where something stands under the plate, the room of the credit
