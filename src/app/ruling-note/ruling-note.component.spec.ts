@@ -1,9 +1,14 @@
+import { provideHttpClient } from '@angular/common/http'
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { ChangeDetectorRef, Component, NO_ERRORS_SCHEMA } from '@angular/core'
 import { ComponentFixture, TestBed, fakeAsync, tick } from '@angular/core/testing'
 import { provideMockStore } from '@ngrx/store/testing'
 import { AnalyticsService } from '../analytics.service'
+import { CorrectionComponent, NEW_TAB } from '../correction/correction.component'
+import { RulingsFile } from '../ruling-texts.service'
 import { Ruling } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
+import { WORDS } from '../words.directive'
 import { LEAVE_DELAY, RulingNoteComponent } from './ruling-note.component'
 import { NOTE_WORDS } from './ruling-note-words'
 
@@ -30,16 +35,25 @@ describe('RulingNoteComponent', () => {
   let sent: jasmine.Spy
   let el: HTMLElement
 
-  const show = (ruling: Ruling, counted = false, more = '', translated: { [key: string]: string } = {}) => {
+  let tabs: jasmine.Spy
+
+  // `rulings`: the rulings file of a language of the specs' own, `zz`, whose language file says
+  // that it has one. Without it the site is as it is today: no language has a translated ruling.
+  const show = (ruling: Ruling, counted = false, more = '', translated: { [key: string]: string } = {}, rulings?: RulingsFile) => {
     sent = jasmine.createSpy('sendEvent')
+    tabs = jasmine.createSpy('new tab')
     TestBed.configureTestingModule({
-      declarations: [PlaceComponent, RulingNoteComponent],
+      declarations: [PlaceComponent, RulingNoteComponent, CorrectionComponent, ...WORDS],
       providers: [
         provideMockStore({ initialState: { app: {
           translatedContent: Object.fromEntries(Object.entries(translated).map(([key, to]) => [key, { Translated: to }])),
+          ...(rulings ? { language: 'zz', parameters: { 'Translated rulings': { Value: true } } } : {}),
         } } }),
+        provideHttpClient(),
+        provideHttpClientTesting(),
         TranslatePipe,
         { provide: AnalyticsService, useValue: { sendEvent: sent } },
+        { provide: NEW_TAB, useValue: tabs },
       ],
       // mat-icon is left unrendered: the font's own test holds the icon's name to the font.
       schemas: [NO_ERRORS_SCHEMA],
@@ -47,6 +61,11 @@ describe('RulingNoteComponent', () => {
     fixture = TestBed.createComponent(PlaceComponent)
     Object.assign(fixture.componentInstance, { ruling, counted, more })
     fixture.detectChanges()
+    if (rulings) {
+      // The note asks whether its ruling is translated, which is what asks for the file.
+      TestBed.inject(HttpTestingController).expectOne('assets/data/rulings/zz.json').flush(rulings)
+      fixture.detectChanges()
+    }
     el = fixture.nativeElement
     document.body.appendChild(el)
   }
@@ -145,6 +164,77 @@ describe('RulingNoteComponent', () => {
       show(FROM_A_BOOK, false, '', { [NOTE_WORDS.source]: 'Quelle' })
 
       expect(text('.origin')).toBe('Quelle: Oceania Expansion rulebook')
+    })
+  })
+
+  describe('of a ruling that is shown in translation', () => {
+    // A translation may have the markup of its English text and no other.
+    const MARKED: Ruling = { ...LINKED, text: 'A <b>bold</b> text.' }
+    const file = (row: object): RulingsFile => ({
+      rulings: { [LINKED.text]: { t: 'Zzz: ein Text.', ...row }, [MARKED.text]: { t: 'Zzz: ein <b>fetter</b> Text.', ...row } },
+      headings: {},
+    })
+
+    it('says nothing of a translation, and has no button to the form, where the ruling is shown in English', () => {
+      show(LINKED)
+      expect(box().querySelector('.translation')).toBeNull()
+      expect(box().querySelector('app-correction')).toBeNull()
+      TestBed.inject(HttpTestingController).expectNone(() => true)
+      // Also in a language with a rulings file that has no line for this ruling.
+      fixture.destroy()
+      el.remove()
+      TestBed.resetTestingModule()
+      show(LINKED, false, '', {}, { rulings: { 'Another text.': { t: 'Zzz', m: true } }, headings: {} })
+      expect(box().querySelector('.translation')).toBeNull()
+      expect(box().querySelector('app-correction')).toBeNull()
+    })
+
+    it('says that a machine translated it, after what the text is and who drafted it', () => {
+      show(DRAFTED, false, '', {}, file({ m: true }))
+      expect(text('.says')).toBe('This text is the site\'s summary of the ruling. It was drafted with a language model. '
+        + 'It is shown here in a machine translation, which may be wrong.')
+      // English inside another language says so.
+      expect(box().querySelector('.translation').getAttribute('lang')).toBe('en')
+    })
+
+    it('names the players who translated it, as text', () => {
+      show(LINKED, false, '', {}, file({ c: 'Vogelfreunde <b>Köln</b>' }))
+      expect(text('.translation')).toBe('It is shown here in a translation by players (Vogelfreunde <b>Köln</b>).')
+      expect(box().querySelector('.translation b')).toBeNull()
+    })
+
+    it('says only that it is a translation where the file names nobody for it', () => {
+      show(LINKED, false, '', {}, file({}))
+      expect(text('.translation')).toBe('It is shown here in translation.')
+    })
+
+    it('says the sentence in the visitor\'s language where the language has it', () => {
+      show(LINKED, false, '', { 'It is shown here in a machine translation, which may be wrong.': 'Zzz maschinell.' }, file({ m: true }))
+      expect(text('.translation')).toBe('Zzz maschinell.')
+      expect(box().querySelector('.translation').getAttribute('lang')).toBeNull()
+    })
+
+    it('has the button to the form, filled with the ruling, the first words of its English text and the translation as it is read', () => {
+      show(MARKED, false, '', {}, file({ m: true }))
+      const button = box().querySelector<HTMLButtonElement>('app-correction button')
+      expect(button.textContent.trim()).toBe('Suggest a better translation')
+      // It is about the text the note's sentences are about.
+      expect(button.getAttribute('aria-describedby')).toBe(box().querySelector('.says').id)
+      button.click()
+      expect(tabs).toHaveBeenCalledTimes(1)
+      const address = new URL(tabs.calls.mostRecent().args[0])
+      expect(Object.fromEntries(address.searchParams)).toEqual({
+        template: 'translation.yml', title: '[zz] Ruling 20210105', language: 'zz', card: 'ruling 20210105', field: 'A bold text.',
+        current: 'Zzz: ein fetter Text.',
+      })
+      // The box holds the source's link and no other: nothing in it holds the form's address.
+      expect(Array.from(box().querySelectorAll('[href]')).map(link => link.getAttribute('href'))).toEqual([LINKED.source])
+    })
+
+    it('is still described by its sentences, the translation\'s among them', () => {
+      show(LINKED, false, '', {}, file({ m: true }))
+      const says = document.getElementById(mark().getAttribute('aria-describedby'))
+      expect(says.textContent).toContain('It is shown here in a machine translation, which may be wrong.')
     })
   })
 

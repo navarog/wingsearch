@@ -83,6 +83,8 @@ const NOT_WORDS = {
   'Can I look through the discard pile?': 'an example question to the English rulings, as above',
   'CC BY 4.0': 'the name of a licence, which the credit of a player\'s picture prints as the licence writes it',
   'Bird art:': 'what the title of an issue begins with in the form a picture is sent with, on GitHub: part of an address, never shown',
+  'Ruling …': 'what the title of an issue about a ruling\'s translation is in the form for a better wording, on GitHub, where the '
+    + 'form is English: part of an address, never shown',
 };
 
 // Files of src/app that hold no text of the interface, each with its reason. They are not read.

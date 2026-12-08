@@ -55,11 +55,23 @@ export function correctionAddress({ language, title = '', card = '', field = '',
   return whole.length < ADDRESS_LIMIT ? whole : `${CORRECTION_ISSUES}?${address(false)}`
 }
 
+// A text without its markup, as a reader sees it: a ruling's links and its bold and italic words are tags.
+const plain = (text: string): string => text.replace(/<[^<>]*>/g, '').replace(/\s+/g, ' ').trim()
+
+/**
+ * What the form is told of a ruling that is shown in translation. A ruling's id can stand on
+ * several texts (a ruling filed under several cards, in each card's words), so the form is told
+ * which text by the first words of the English one, and the translation as it is read.
+ */
+export function rulingCorrection(language: string, id: string, english: string, translation: string): Correction {
+  return { language, title: `Ruling ${id}`, card: `ruling ${id}`, field: beginning(english), current: plain(translation) }
+}
+
 /** The first words of a text, without its markup: enough to tell one text of a ruling from another. */
 export function beginning(text: string, most = 60): string {
-  const plain = text.replace(/<[^<>]*>/g, '').replace(/\s+/g, ' ').trim()
-  if (plain.length <= most)
-    return plain
-  const cut = plain.slice(0, most + 1)
+  const words = plain(text)
+  if (words.length <= most)
+    return words
+  const cut = words.slice(0, most + 1)
   return `${cut.slice(0, Math.max(cut.lastIndexOf(' '), most / 2)).trim()}…`
 }

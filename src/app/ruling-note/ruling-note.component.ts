@@ -2,10 +2,13 @@ import {
   ChangeDetectionStrategy, Component, ElementRef, HostListener, Input, OnChanges, OnDestroy, SimpleChanges, ViewChild, inject
 } from '@angular/core'
 import { AnalyticsService } from '../analytics.service'
+import { Correction, rulingCorrection } from '../correction/correction-address'
+import { LANGUAGE_WORDS } from '../language-words'
 import { NoteBox } from '../note-box'
 import { Ruling } from '../store/app.interfaces'
 import { isAddress, rulingSite } from '../ruling-source.pipe'
-import { TranslatePipe } from '../translate.pipe'
+import { RulingTexts } from '../ruling-texts.service'
+import { Fill, TranslatePipe } from '../translate.pipe'
 import { NOTE_WORDS } from './ruling-note-words'
 
 /** How long the note stays once the mouse has left it: the box's own number, handed on for the specs. */
@@ -21,8 +24,10 @@ let notes = 0
  * a press. The box holds what the text is, that it was drafted with a language model or edited
  * with one where the repository's records show one of the two (`Ruling.modelDrafted`,
  * `Ruling.modelEdited`), and the source: a link where the source is an address, the document's
- * name where it is one. A place that has more to say about the text
- * (that it is a translation, say) puts a line of its own between the two as content.
+ * name where it is one. Of a ruling that is shown in translation it also says so, and who
+ * translated it where the language's rulings file names one, and has the button to the form for a
+ * better wording of that text. A place that has more to say about the text puts a line of its own
+ * after the note's sentences as content.
  *
  * How the box opens and closes is `NoteBox` (note-box.ts), which the note on a card's texts shares:
  * a `popover` that the browser draws over everything else, because the rulings of a bird's page
@@ -40,6 +45,7 @@ let notes = 0
 export class RulingNoteComponent implements OnChanges, OnDestroy {
   private translate = inject(TranslatePipe)
   private analytics = inject(AnalyticsService)
+  private rulingTexts = inject(RulingTexts)
   private host = inject<ElementRef<HTMLElement>>(ElementRef)
 
   @Input()
@@ -75,6 +81,37 @@ export class RulingNoteComponent implements OnChanges, OnDestroy {
 
   get site(): string {
     return rulingSite(this.ruling.source)
+  }
+
+  /** Whether the ruling is shown in a translation and not in its English text. */
+  get translated(): boolean {
+    return !this.rulingTexts.inEnglish(this.ruling.text)
+  }
+
+  /** What the note says of the translation: who made it, where the language's rulings file names one. */
+  private get translation(): { text: string, fill?: Fill } {
+    const writer = this.rulingTexts.writer(this.ruling.text)
+    if (writer?.by === 'machine') return { text: LANGUAGE_WORDS.ruling.machine }
+    if (writer?.by === 'people') return { text: LANGUAGE_WORDS.ruling.players, fill: { name: writer.credit } }
+    return { text: LANGUAGE_WORDS.ruling.translated }
+  }
+
+  // The sentence about the translation is a row of the languages' words and not one of the note's
+  // own (ruling-note-words.ts), so the template asks for it by these two and not through `words()`,
+  // which test/ruling-notes.test.mjs holds to the note's own table.
+  translationLine(): string {
+    const { text, fill } = this.translation
+    return this.translate.transform(text, fill)
+  }
+
+  /** Whether that sentence is shown in English inside another language. */
+  translationInEnglish(): boolean {
+    return this.translate.inEnglish(this.translation.text)
+  }
+
+  /** What the form for a better wording is told: the ruling, which of its texts, and the translation shown. */
+  get form(): Correction {
+    return rulingCorrection(this.translate.language(), this.ruling.id, this.ruling.text, this.rulingTexts.text(this.ruling.text))
   }
 
   // Through the pipe's own function and not `| translate`: the pipe is pure, and a card's page can
