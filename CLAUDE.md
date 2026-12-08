@@ -204,6 +204,7 @@ with the focus in the note and elsewhere,
 where its box stands on a ruling that is shown in translation (clear of the ruling where the window has the room on a side of it,
 clear of its "English original" where it has not,
 and under its mark as always on a ruling that is shown in English),
+its box on a page with a bar that stays at its top (under the bar's foot, and closed when its mark goes under the bar),
 and what Analytics hears.
 `src/app/store/ruling-notes.spec.ts` holds what the note is told (`modelDrafted`, `modelEdited`) to never being both,
 to being the same wherever one text of one ruling is shown and to reaching the list's panels and the rules question page.
@@ -225,6 +226,7 @@ the keyboard and a press,
 a box that stands beside its mark,
 a box that keeps to the column of the card's texts where that column is narrower than the box,
 a page that is lent room,
+a box that closes when its mark goes under a bar that stays over the page,
 and another card in its place.
 `src/app/translation-note/translation-footer.component.spec.ts` holds the footer's sentence to a language that has a machine's text and to no other, and its mark to having a name.
 `src/app/store/english-card.spec.ts` holds a card's texts that are not printed to their English text, in place, with the printed ones left alone.
@@ -1170,6 +1172,10 @@ the open note lying over none of its ruling and "English original" taking a pres
 with the English text closed and open,
 at three sizes of the window and on a phone,
 a mouse that crosses the mark on its way to "English original" on the rules question page,
+the open note of a bird's page keeping off the page's bar at six sizes of the window from 320 to 1280px wide,
+with the cross leaving the card while the note is open,
+the note closing when the page is scrolled until its mark is under the bar,
+on a ruling that is shown in translation and on one that is shown in English,
 a first visit with the cookie question unanswered at three sizes,
 the keyboard on a bird's page,
 and that Analytics is told nothing in each of the three states of the question.
@@ -1182,6 +1188,8 @@ the box inside the window and over none of the card's texts,
 and what each row hands to the form;
 the open box over none of the drawn card at four sizes of the window from 761 to 819px wide,
 where the column beside the card is narrower than the box;
+the open box closing when the page is scrolled until its mark is under the page's bar,
+and the cross leaving the card after it;
 no mark on a card that is printed throughout,
 none on a tile,
 and none on the build as it is;
@@ -2511,6 +2519,22 @@ So every ruling, in every place the site shows one, has a small mark after its s
   above the mark as well where the window has that much room.
   Only where the window has no room clear of "English original" at all is the box at its mark, as it is on a ruling that is shown in English.
   A ruling that is shown in English has its note where it always was.
+- **No box stands over the bar of a card's page** (`barOver()` in `note-box.ts`).
+  A box is drawn over everything, the page's bar and its cross too, and over the cross it takes the press that was to leave the card.
+  So where a bar stays over the page that the mark scrolls in,
+  the room for a box begins at the bar's foot and not at the window's top:
+  the box of a translated ruling's note stands over what is above its ruling only where that is under the bar.
+  The bar is found as it is drawn: a child of what scrolls the mark that stays at its top.
+  **A mark that the bar hides has no box**: none is shown for it, and an open box closes when the page is scrolled until its mark is under the bar.
+  Until then the box goes with its mark, as it always did.
+  Before,
+  an open box went on with its mark over the bar and out of the window,
+  on a ruling that is shown in English too,
+  and the placing of a translated ruling's note could put the box over the bar by itself;
+  on a phone the box then lay on the cross,
+  which took no press.
+  A place without such a bar (a bonus card's dialog, the list, the rules question page) is as it was: there an open box leaves the window with its mark.
+  The note on a card's texts opens its box with the same code, so the same holds for it.
 - **How the box opens and closes is `NoteBox`** ([src/app/note-box.ts](src/app/note-box.ts)).
   Everything this section says of the mouse,
   the focus,
@@ -3259,7 +3283,8 @@ No language file of the site has such a text today, so no card of today's eleven
   the mouse over it,
   the keyboard's focus and a press that pins it,
   Escape,
-  another card in its place.
+  another card in its place,
+  and a box that keeps off the bar of a card's page and closes when its mark goes under the bar (see "The note beside a ruling").
   This note asks for one thing more (`side: 'below'`), because a box over the mark would cover the card's texts.
   Where the window has no room under the mark and has it beside the mark,
   the box stands beside it,

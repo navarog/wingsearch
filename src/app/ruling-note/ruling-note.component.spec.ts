@@ -5,6 +5,7 @@ import { ComponentFixture, TestBed, fakeAsync, tick } from '@angular/core/testin
 import { provideMockStore } from '@ngrx/store/testing'
 import { AnalyticsService } from '../analytics.service'
 import { CorrectionComponent, NEW_TAB } from '../correction/correction.component'
+import { GAP } from '../note-box'
 import { RulingsFile } from '../ruling-texts.service'
 import { Ruling } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
@@ -324,6 +325,124 @@ describe('RulingNoteComponent', () => {
       const at = places(held(10, 60, 0, 30))
       expect(at.box.top).toBeGreaterThanOrEqual(at.mark.bottom - 6)
       expect(at.box.top).toBeLessThan(at.ruling.bottom)
+    })
+
+    // A card's page: what scrolls, with a bar that stays at its top and the place under it. The
+    // box is drawn over everything, so it has to keep off the bar, whose cross leaves the card.
+    describe('on a page with a bar that stays at its top', () => {
+      const BAR = 52
+      let page: HTMLElement
+      let bar: HTMLElement
+      const inPage = () => {
+        page = document.createElement('div')
+        page.style.cssText = 'position: fixed; inset: 0; overflow-y: auto'
+        bar = document.createElement('div')
+        bar.style.cssText = `position: sticky; top: 0; height: ${BAR}px`
+        page.append(bar, el)
+        document.body.appendChild(page)
+      }
+      // The ruling in the page's flow, `down` pixels under the bar, with a page's length after it.
+      const flowing = (down: number) => {
+        const ruling = held(0, 0, 0, 20)
+        ruling.style.cssText = `margin: ${down}px 0 2000px 60px; width: 320px`
+        return ruling
+      }
+      const height = () => {
+        mark().click()
+        const tall = box().offsetHeight
+        mark().click()
+        return tall
+      }
+      // The page scrolled on by `by` pixels, and the frame after it, in which the box follows.
+      const scrolled = async (by: number) => {
+        page.scrollTop += by
+        page.dispatchEvent(new Event('scroll'))
+        await new Promise(requestAnimationFrame)
+        await new Promise(requestAnimationFrame)
+      }
+      const foot = () => bar.getBoundingClientRect().bottom
+
+      afterEach(() => page?.remove())
+
+      it('stands under the bar where the only room clear of the ruling would be over the bar', () => {
+        show(LINKED, false, '', {}, file({ m: true }))
+        inPage()
+        // Over the ruling the window has the box's room, and the bar is in it; under the ruling it has none.
+        const at = places(held(height() + GAP + 10, 0, 0, tall()))
+        expect(at.ruling.top - GAP - at.box.height).withContext('the box would fit over the ruling, under the window\'s top')
+          .toBeGreaterThanOrEqual(8)
+        expect(at.box.top).toBeGreaterThanOrEqual(foot())
+        expect(at.box.top).toBeGreaterThanOrEqual(at.mark.bottom - 6)
+      })
+
+      it('stands under the ruling where the room over the ruling is the bar\'s', () => {
+        show(LINKED, false, '', {}, file({ m: true }))
+        inPage()
+        // A wider box is a lower one: the specs' low window then has the box's room on both sides of a ruling.
+        box().style.minWidth = `${Math.min(520, document.documentElement.clientWidth - 16)}px`
+        const lone = height()
+        const top = lone + GAP + 10
+        // The mark in the first line of a short ruling: it is nearer to the ruling's beginning.
+        const ruling = held(top, 0, 0, 20)
+        const room = tall() - 8 - (ruling.querySelector('app-ruling-original').getBoundingClientRect().bottom + GAP + lone)
+        expect(room).withContext('the specs\' window has the box\'s room under the ruling').toBeGreaterThanOrEqual(0)
+        const at = places(ruling)
+        expect(at.box.top).toBeGreaterThanOrEqual(at.ruling.bottom)
+        expect(at.box.top - at.ruling.bottom).toBeLessThan(8)
+      })
+
+      it('still stands over what is above the ruling where that is under the bar', () => {
+        show(LINKED, false, '', {}, file({ m: true }))
+        inPage()
+        const at = places(held(BAR + GAP + height() + GAP + 2, 0, 0, tall()))
+        expect(at.box.bottom).toBeLessThanOrEqual(at.ruling.top)
+        expect(at.box.top).toBeGreaterThanOrEqual(foot())
+      })
+
+      it('follows its mark while the page is scrolled, and closes when the mark goes under the bar', async () => {
+        show(LINKED, false, '', {}, file({ m: true }))
+        inPage()
+        flowing(60)
+        mark().click()
+        expect(open()).toBe(true)
+        const before = box().getBoundingClientRect().top
+        await scrolled(20)
+        expect(open()).toBe(true)
+        expect(Math.abs(box().getBoundingClientRect().top - (before - 20))).toBeLessThanOrEqual(1)
+        expect(box().getBoundingClientRect().top).toBeGreaterThanOrEqual(foot())
+        // The whole ruling is under the bar now, and its mark with it.
+        await scrolled(100)
+        expect(mark().getBoundingClientRect().bottom).toBeLessThan(foot())
+        expect(open()).toBe(false)
+        expect(mark().getAttribute('aria-expanded')).toBe('false')
+      })
+
+      it('closes a ruling\'s note that is shown in English in the same way', async () => {
+        show(LINKED)
+        inPage()
+        flowing(60)
+        mark().click()
+        expect(open()).toBe(true)
+        await scrolled(20)
+        expect(open()).toBe(true)
+        expect(box().getBoundingClientRect().top).toBeGreaterThanOrEqual(foot())
+        await scrolled(100)
+        expect(open()).toBe(false)
+      })
+
+      it('shows nothing for a mark that the bar hides, and shows the box again for a press once the mark is back', async () => {
+        show(LINKED)
+        inPage()
+        flowing(60)
+        await scrolled(120)
+        // The keyboard's focus can come to a mark that the bar hides.
+        mark().dispatchEvent(new FocusEvent('focusin', { bubbles: true }))
+        expect(open()).toBe(false)
+        await scrolled(-120)
+        mark().click()
+        expect(open()).toBe(true)
+        expect(box().getBoundingClientRect().top).toBeGreaterThanOrEqual(foot())
+      })
     })
   })
 

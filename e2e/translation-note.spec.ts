@@ -540,6 +540,60 @@ for (const [width, height] of [[761, 800], [768, 1024], [800, 800], [819, 800]])
   })
 }
 
+// A card's page has a bar that stays at its top, with the cross that leaves the card, and the box is
+// drawn over everything. An open box goes with its mark while the page is scrolled, never over the
+// bar, and closes when its mark goes under the bar. The cross then leaves the card.
+for (const name of ['a bird whose name is Wikidata\'s and whose other texts are a machine\'s', 'a hummingbird with a name from Wikidata']) {
+  test(`${name}: the open box closes when the page is scrolled until its mark is under the page's bar, and the cross leaves the card`, async ({
+    page, isMobile,
+  }) => {
+    await open(page, KINDS[name].id)
+    // A window's height more at the page's end, as a longer card's page has: the mark can then be scrolled under the bar.
+    await page.locator('.card-page').evaluate(el => {
+      const more = document.createElement('div')
+      more.style.cssText = 'flex: none; height: 100vh; pointer-events: none'
+      el.appendChild(more)
+    })
+    await mark(page).scrollIntoViewIfNeeded()
+    if (isMobile) await mark(page).tap()
+    else await mark(page).click()
+    await expect(box(page)).toBeVisible()
+    let gone = false
+    for (let step = 0; step < 80 && !gone; step++) {
+      // The page a little further, and the frame in which the box follows.
+      const at = await mark(page).evaluate(async el => {
+        const scroller = el.closest('.card-page')
+        scroller.scrollTop += 12
+        await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))
+        const bar = scroller.querySelector('app-card-page-bar').getBoundingClientRect()
+        const cross = scroller.querySelector('app-card-page-bar button')
+        const middle = cross.getBoundingClientRect()
+        const box = el.closest('app-translation-note').querySelector('.box')
+        const open = box.matches(':popover-open')
+        return {
+          // By how much the mark's foot is above the bar's.
+          under: Math.round(bar.bottom - el.getBoundingClientRect().bottom),
+          open,
+          overTheBar: open ? Math.max(0, Math.round(bar.bottom - box.getBoundingClientRect().top)) : 0,
+          crossFree: cross.contains(document.elementFromPoint(middle.left + middle.width / 2, middle.top + middle.height / 2)),
+        }
+      })
+      expect({ overTheBar: at.overTheBar, crossFree: at.crossFree }, `after ${step + 1} steps`).toEqual({ overTheBar: 0, crossFree: true })
+      if (at.under > 0) expect(at.open, 'the box of a mark that has gone under the bar').toBe(false)
+      if (at.under < -44) expect(at.open, 'the box of a mark that is whole under the bar\'s foot').toBe(true)
+      gone = at.under > 20
+    }
+    expect(gone, 'the mark went under the bar').toBe(true)
+    await expect(box(page)).toBeHidden()
+    await expect(mark(page)).toHaveAttribute('aria-expanded', 'false')
+    const cross = await page.locator('app-card-page-bar button').boundingBox()
+    if (isMobile) await page.touchscreen.tap(cross.x + cross.width / 2, cross.y + cross.height / 2)
+    else await page.mouse.click(cross.x + cross.width / 2, cross.y + cross.height / 2)
+    await expect(page).not.toHaveURL(/\/card\//)
+    await expect(page.locator('.card-page')).toHaveCount(0)
+  })
+}
+
 test.describe('the footer', () => {
   const sentence = (page: Page) => page.locator('footer .translated')
 

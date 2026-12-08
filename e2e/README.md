@@ -2020,6 +2020,24 @@ On the rules question page a mouse goes from the mark to "English original" step
 the button stands where a box hung under the mark would lie,
 is free under the mouse,
 and its press opens the English text.
+A card's page has a bar that stays at its top, with the cross that leaves the card, and a note's box is drawn over everything.
+At 320x568,
+360x740,
+390x844,
+768x1024,
+1000x800 and 1280x800 each translated ruling of a bird's page is put at eight places under the window's top,
+from 60 to 300px down,
+with its English text closed and open,
+and its note is opened:
+the box never begins over the bar's foot and the cross is what a press at its middle meets,
+and with a note open that press leaves the card.
+At the same sizes an open note is scrolled with its page,
+12px a step:
+the box is never over the bar,
+it is open while its mark is whole under the bar's foot and closed once the mark is under the bar,
+and the cross then leaves the card;
+a test for a ruling that is shown in translation and one for a ruling that is shown in English.
+For these the test gives the page a window's height more at its end, as a longer card's page has, so that every ruling can be scrolled up to the bar.
 On a bird's page the keyboard reaches the button after the ruling's note and opens and closes the English text with the focus staying on it.
 Three tests walk the rules question page with the stand-in for the tag, one for each state of the cookie question: nothing of it reaches an analytics host.
 
@@ -2051,6 +2069,11 @@ there the open box of a bird with three such texts,
 of the bird with four and of a hummingbird lies over none of the drawn card,
 is whole and inside the window,
 and its buttons take a press.
+On a bird's page and on a hummingbird's the open box is scrolled with its page,
+12px a step:
+it is never over the page's bar,
+it closes once its mark is under the bar,
+and the cross then leaves the card.
 The footer's sentence is there in a language with a machine's text and not in English, and its button opens the form with the language alone.
 One test lets the browser open the tab itself, in a browser profile of its own where the form's address is answered by the test: the tab is told nothing of the page it came from.
 Three tests hold that Analytics is told nothing of the note, one for each state of the cookie question.

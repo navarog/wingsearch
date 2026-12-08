@@ -179,7 +179,7 @@ export class NoteBox {
 
   /** What the box holds has changed, and it may be taller or lower than it was: it is put in its place again. */
   again() {
-    if (this.open()) this.place(false)
+    if (this.open() && !this.place(false)) this.hide()
   }
 
   hide() {
@@ -221,7 +221,7 @@ export class NoteBox {
   private show(asked: boolean) {
     if (this.open()) {
       // Shown under the mouse, and now asked for: a box that opens downward gets the room it lacked.
-      if (asked && this.parts.side === 'below') this.place(true)
+      if (asked && this.parts.side === 'below' && !this.place(true)) this.hide()
       return
     }
     const box = this.parts.box()
@@ -230,7 +230,8 @@ export class NoteBox {
     if (typeof box.showPopover === 'function') box.showPopover()
     box.classList.add('shown')
     if (!this.place(asked)) {
-      // Under the mouse, with no room under the mark: nothing is shown, and a press shows it.
+      // Under the mouse, with no room under the mark: nothing is shown, and a press shows it. Nor
+      // is anything shown for a mark that a page's bar hides.
       box.classList.remove('shown')
       if (typeof box.hidePopover === 'function' && box.matches(':popover-open')) box.hidePopover()
       return
@@ -245,7 +246,9 @@ export class NoteBox {
 
   private placeSoon() {
     cancelAnimationFrame(this.frame)
-    this.frame = requestAnimationFrame(() => { this.place(false) })
+    // The page was scrolled or the window changed: the box goes with its mark, and closes where
+    // it has no place left.
+    this.frame = requestAnimationFrame(() => { if (!this.place(false)) this.hide() })
   }
 
   /**
@@ -265,6 +268,12 @@ export class NoteBox {
    * far as the mark stays in sight, and the box is cut to what is left and scrolls inside. Under
    * the mouse nothing is moved, and a box that would have no room to speak of is not shown (the
    * answer says so).
+   *
+   * A box is drawn over everything, so it has to keep off a bar that stays over the page its mark
+   * scrolls in, which the page of a card has: over the bar it would take the presses that are
+   * meant for the bar's cross. Under such a bar the room for a box begins at the bar's foot and
+   * not at the window's top. And a mark that the bar hides has no box (the answer says so): none
+   * is shown for it, and one that was open closes when the page is scrolled that far.
    */
   private place(asked: boolean): boolean {
     const box = this.parts.box()
@@ -272,6 +281,11 @@ export class NoteBox {
     const icon = (mark.querySelector('mat-icon') ?? mark).getBoundingClientRect()
     const wide = document.documentElement.clientWidth
     const tall = window.innerHeight
+    // Where the room for a box begins: under a bar that stays over the page, or inside the window's edge.
+    const bar = this.barOver(mark)
+    const first = bar > 0 ? bar + GAP : EDGE
+    // The mark has gone under the bar: a box that went on with it would be drawn over the bar.
+    if (bar > 0 && icon.bottom < bar) return false
     // As wide as its stylesheet makes it, whatever an earlier placing left on it.
     box.style.maxWidth = ''
     const width = box.offsetWidth
@@ -282,7 +296,7 @@ export class NoteBox {
       const height = box.offsetHeight
       const lacks = top + height - (tall - EDGE)
       const edge = Math.max(icon.right + GAP, this.parts.clear?.().getBoundingClientRect().right ?? 0)
-      if (lacks > 0 && edge + width <= wide - EDGE && height <= tall - 2 * EDGE) {
+      if (lacks > 0 && edge + width <= wide - EDGE && height <= tall - EDGE - first) {
         // Beside the mark, as far down as the window goes, so that the mark is at its side and the
         // mouse crosses from one to the other.
         left = edge
@@ -313,7 +327,7 @@ export class NoteBox {
     } else {
       const height = box.offsetHeight
       const kept = this.parts.around?.()
-      const fits = (from: number) => from >= EDGE && from + height <= tall - EDGE
+      const fits = (from: number) => from >= first && from + height <= tall - EDGE
       let clear: number | undefined
       if (kept) {
         // Clear of all the note is about: on the side its mark is nearer to, or on the one with the room.
@@ -331,12 +345,30 @@ export class NoteBox {
         top = clear
       } else {
         const above = icon.top - GAP - height
-        if (top + height > tall - EDGE && above >= EDGE) top = above
+        if (top + height > tall - EDGE && above >= first) top = above
       }
     }
     box.style.left = `${Math.round(left)}px`
     box.style.top = `${Math.round(top)}px`
     return true
+  }
+
+  /**
+   * The foot of a bar that stays over what the mark scrolls with: of what scrolls the mark, a
+   * child that stays at its top, as the bar of a card's page does. 0 where nothing stays there.
+   */
+  private barOver(mark: HTMLElement): number {
+    let foot = 0
+    for (let scroller = mark.parentElement; scroller; scroller = scroller.parentElement) {
+      if (!/auto|scroll/.test(getComputedStyle(scroller).overflowY)) continue
+      const top = scroller.getBoundingClientRect().top
+      for (const child of Array.from(scroller.children)) {
+        if (child.contains(mark) || getComputedStyle(child).position !== 'sticky') continue
+        const stays = child.getBoundingClientRect()
+        if (stays.top - top < 1) foot = Math.max(foot, stays.bottom)
+      }
+    }
+    return foot
   }
 
   /**

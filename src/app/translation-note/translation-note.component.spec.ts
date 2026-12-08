@@ -448,6 +448,34 @@ describe('TranslationNoteComponent', () => {
       expect(page.children.length).toBe(held - 1)
       expect(page.contains(lent)).toBeFalse()
     })
+
+    it('goes with its mark while the page is scrolled, and closes when the mark goes under a bar that stays over the page', async () => {
+      show(MACAW)
+      // A card's page: what scrolls, with a bar that stays at its top. The box is drawn over
+      // everything, so over the bar it would take the presses meant for the bar's cross.
+      const page = el.querySelector<HTMLElement>('.page')
+      page.style.cssText = `height: ${window.innerHeight}px; overflow-y: auto`
+      const bar = Object.assign(document.createElement('div'), { style: 'position: sticky; top: 0; height: 52px' })
+      page.prepend(bar)
+      note().style.cssText = 'display: flex; margin: 60px 0 2000px'
+      const scrolled = async (by: number) => {
+        page.scrollTop += by
+        page.dispatchEvent(new Event('scroll'))
+        await new Promise(requestAnimationFrame)
+        await new Promise(requestAnimationFrame)
+      }
+      const foot = () => bar.getBoundingClientRect().bottom
+      press()
+      expect(isOpen()).toBe(true)
+      expect(box().getBoundingClientRect().top).toBeGreaterThanOrEqual(foot())
+      await scrolled(12)
+      expect(isOpen()).toBe(true)
+      expect(box().getBoundingClientRect().top).toBeGreaterThanOrEqual(foot())
+      await scrolled(140)
+      expect(mark().getBoundingClientRect().bottom).toBeLessThan(foot())
+      expect(isOpen()).toBe(false)
+      expect(mark().getAttribute('aria-expanded')).toBe('false')
+    })
   })
 
   describe('another card in its place', () => {
