@@ -3,16 +3,22 @@
     <!-- The rulings toggle used to live here, but at 71px it was what pushed the habitat
          column out of the 652px panel header. It is in the search form's right-hand column
          now (`.rulings-wrapper`), which had room. -->
-    <span appAnalyticsEvent="Toggle bonuses" class="stats-entry" [ngClass]="{inactive: !statsControls.bonuses}"
-      (click)="toggleCards('bonuses', $event)"
+    <!-- Each count is a button: the keyboard reaches it, Space and Enter press it, and a screen
+         reader is told its count and its picture's name, and whether it is pressed. A count of a
+         kind of card is pressed while that kind is in the list. Its tooltip says what the next
+         press does, and is the button's description. -->
+    <button type="button" appAnalyticsEvent="Toggle bonuses" class="stats-entry" [ngClass]="{inactive: !statsControls.bonuses}"
+      [attr.aria-pressed]="statsControls.bonuses"
+      (click)="toggleCards('bonuses', $event)" (keydown.enter)="once($event)"
       [appTip]="statsControls.bonuses ? 'Filter out all bonuses' : 'Count in all bonuses'">
       {{stats.bonusCards}}
       <picture>
         <img src="assets/cards/backgrounds/bonus-background.webp" appAlt="bonus cards">
       </picture>
-    </span>
-    <span appAnalyticsEvent="Toggle hummingbirds" class="stats-entry" [ngClass]="{inactive: !statsControls.hummingbirds}"
-      (click)="toggleCards('hummingbirds', $event)"
+    </button>
+    <button type="button" appAnalyticsEvent="Toggle hummingbirds" class="stats-entry" [ngClass]="{inactive: !statsControls.hummingbirds}"
+      [attr.aria-pressed]="statsControls.hummingbirds"
+      (click)="toggleCards('hummingbirds', $event)" (keydown.enter)="once($event)"
       [appTip]="statsControls.hummingbirds ? 'Filter out all hummingbirds' : 'Count in all hummingbirds'">
       {{stats.hummingbirdCards}}
       <picture>
@@ -22,50 +28,69 @@
              swapped the artwork every real browser had been showing. -->
         <img src="assets/cards/backgrounds/hummingbird-background.webp" appAlt="hummingbirds">
       </picture>
-    </span>
-    <span appAnalyticsEvent="Toggle birds" class="stats-entry" [ngClass]="{inactive: !statsControls.birds}"
-      (click)="toggleCards('birds', $event)"
+    </button>
+    <button type="button" appAnalyticsEvent="Toggle birds" class="stats-entry" [ngClass]="{inactive: !statsControls.birds}"
+      [attr.aria-pressed]="statsControls.birds"
+      (click)="toggleCards('birds', $event)" (keydown.enter)="once($event)"
       [appTip]="statsControls.birds ? 'Filter out all birds' : 'Count in all birds'">
       {{stats.birdCards}}
       <picture>
         <img src="assets/icons/png/bird.webp" appAlt="birds">
       </picture>
-    </span>
-    <div class="habitat-container" [ngClass]="{mobile: mobile}"
+    </button>
+    <!-- A habitat has three states (search/three-states.ts): it is pressed while it filters, its
+         name says "excluded" where the birds must not live there, as a food's does, and it is
+         described by the line of its state, which also says what the next press does. -->
+    <div class="habitat-container" [ngClass]="{mobile: mobile}" role="group"
+      [attr.aria-label]="words('Filter birds that can live in a specific habitat')"
       appTip="Filter birds that can live in a specific habitat">
-      <span appAnalyticsEvent="Toggle habitat" eventLabel="forest" class="stats-entry"
+      <button type="button" appAnalyticsEvent="Toggle habitat" eventLabel="forest" class="stats-entry"
             [ngClass]="{
               inactive: statsControls.habitat.forest === 0,
               exclude: statsControls.habitat.forest === 2,
               ignore: !statsControls.birds
-            }" (click)="toggleHabitat('forest', $event)">
+            }" [attr.aria-pressed]="statsControls.habitat.forest !== 0"
+            [attr.aria-label]="excluded('forest birds', stats.habitat.forest, statsControls.habitat.forest)"
+            [attr.aria-describedby]="lineId(statsControls.habitat.forest)"
+            (click)="toggleHabitat('forest', $event)" (keydown.enter)="once($event)">
         {{stats.habitat.forest}}
         <picture>
           <img src="assets/icons/png/forest.webp" appAlt="forest birds">
         </picture>
-      </span>
-      <span appAnalyticsEvent="Toggle habitat" eventLabel="grassland" class="stats-entry"
+      </button>
+      <button type="button" appAnalyticsEvent="Toggle habitat" eventLabel="grassland" class="stats-entry"
             [ngClass]="{
               inactive: statsControls.habitat.grassland === 0,
               exclude: statsControls.habitat.grassland === 2,
               ignore: !statsControls.birds
-            }" (click)="toggleHabitat('grassland', $event)">
+            }" [attr.aria-pressed]="statsControls.habitat.grassland !== 0"
+            [attr.aria-label]="excluded('grassland birds', stats.habitat.grassland, statsControls.habitat.grassland)"
+            [attr.aria-describedby]="lineId(statsControls.habitat.grassland)"
+            (click)="toggleHabitat('grassland', $event)" (keydown.enter)="once($event)">
         {{stats.habitat.grassland}}
         <picture>
           <img src="assets/icons/png/grassland.webp" appAlt="grassland birds">
         </picture>
-      </span>
-      <span appAnalyticsEvent="Toggle habitat" eventLabel="wetland" class="stats-entry"
+      </button>
+      <button type="button" appAnalyticsEvent="Toggle habitat" eventLabel="wetland" class="stats-entry"
             [ngClass]="{
               inactive: statsControls.habitat.wetland === 0,
               exclude: statsControls.habitat.wetland === 2,
               ignore: !statsControls.birds
-            }" (click)="toggleHabitat('wetland', $event)">
+            }" [attr.aria-pressed]="statsControls.habitat.wetland !== 0"
+            [attr.aria-label]="excluded('wetland birds', stats.habitat.wetland, statsControls.habitat.wetland)"
+            [attr.aria-describedby]="lineId(statsControls.habitat.wetland)"
+            (click)="toggleHabitat('wetland', $event)" (keydown.enter)="once($event)">
         {{stats.habitat.wetland}}
         <picture>
           <img src="assets/icons/png/wetland.webp" appAlt="wetland birds">
         </picture>
-      </span>
+      </button>
     </div>
   </div>
+  <!-- The lines that describe a habitat's count, one for each state. Not drawn: a button names the
+       line of its state, and a screen reader reads it after the button's name. -->
+  <span hidden [id]="lineId(0)" appEnglish>{{ line(0) }}</span>
+  <span hidden [id]="lineId(1)" appEnglish>{{ line(1) }}</span>
+  <span hidden [id]="lineId(2)" appEnglish>{{ line(2) }}</span>
 }

@@ -83,6 +83,12 @@ const NOT_WORDS = {
   'Can I look through the discard pile?': 'an example question to the English rulings, as above',
   'CC BY 4.0': 'the name of a licence, which the credit of a player\'s picture prints as the licence writes it',
   'Bird art:': 'what the title of an issue begins with in the form a picture is sent with, on GitHub: part of an address, never shown',
+  // The three lines below are said to a screen reader and are English in every language, on
+  // elements that say so, until they are rows of the sheets: src/app/search/three-states.ts.
+  'Not used as a filter. Press to keep only the birds that match.': 'a line that describes a filter button of three states to a '
+    + 'screen reader: no row of the sheets yet, so it is English in every language and its element says so',
+  'Keeps only the birds that match. Press to leave those birds out instead.': 'a line of a button of three states, as above',
+  'Leaves out the birds that match. Press to stop filtering by it.': 'a line of a button of three states, as above',
 };
 
 // Files of src/app that hold no text of the interface, each with its reason. They are not read.
