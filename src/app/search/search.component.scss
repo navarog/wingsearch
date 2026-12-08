@@ -75,6 +75,15 @@ mat-panel-title {
     margin-right: 8px;
 }
 
+// On the narrowest phones the field's label needs those margins too: the button is the globe in a
+// finger's 44px there, and its own padding keeps the globe clear of the field and of the arrow.
+@media (max-width: 343px) {
+    mat-panel-title,
+    mat-panel-title > mat-form-field {
+        margin-right: 0;
+    }
+}
+
 .long-field {
     width: 100%;
 }

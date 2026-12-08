@@ -64,6 +64,23 @@ test.beforeEach(async ({ context, baseURL }) => {
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
 })
 
+/**
+ * How many pixels of the search field's label are cut off: where its words end against where the
+ * field, which hides what runs out of it, ends. The label's own box says nothing: it ends with its field.
+ */
+const labelLoses = (page: Page) => page.evaluate(() => {
+  const field = document.querySelector('mat-panel-title > mat-form-field')
+  const label = field.querySelector('label')
+  const words = document.createRange()
+  words.selectNodeContents(label)
+  let edge = field.getBoundingClientRect().right
+  for (let el: Element = label; el !== field; el = el.parentElement) {
+    const style = getComputedStyle(el)
+    if (style.overflowX !== 'visible' || style.textOverflow === 'ellipsis') edge = Math.min(edge, el.getBoundingClientRect().right)
+  }
+  return Math.max(0, Math.round((words.getBoundingClientRect().right - edge) * 10) / 10)
+})
+
 test('the button is at the end of the search row, before the arrow, and names the language', async ({ page, isMobile }) => {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
@@ -85,6 +102,7 @@ test('the button is at the end of the search row, before the arrow, and names th
   expect(at.button.right).toBeLessThanOrEqual(at.arrow.left)
   // The field's label is whole beside it.
   expect(at.label.right).toBeLessThanOrEqual(at.button.left)
+  expect(await labelLoses(page), 'pixels of the label\'s words that are cut off').toBeLessThan(0.5)
   expect(at.button.top).toBeGreaterThanOrEqual(at.row.top)
   expect(at.button.bottom).toBeLessThanOrEqual(at.row.bottom)
   // A finger gets 44 by 44 pixels.
@@ -101,6 +119,38 @@ test('the button is at the end of the search row, before the arrow, and names th
   await expect(languagePanel(page)).toHaveCount(0)
   await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'false')
 })
+
+// The narrowest phones. Below 344px the button is the globe alone, and the row gives the field the
+// margins it keeps on a wider one: the label of the search field was whole there before the button came.
+for (const width of [320, 325, 330, 343, 344, 360]) {
+  test(`on a phone ${width}px wide the search field's label is whole beside the language's button`, async ({ page, isMobile }) => {
+    test.skip(!isMobile, 'a phone\'s width')
+    await page.setViewportSize({ width, height: 700 })
+    await page.goto('./')
+    await expect(tiles(page)).toHaveCount(18)
+    await page.evaluate(() => document.fonts.ready)
+    const button = languageButton(page)
+    await expect(button.locator('mat-icon')).toHaveText('language')
+    await expect(button.locator('.code')).toBeVisible({ visible: width >= 344 })
+    expect(await labelLoses(page), 'pixels of the label\'s words that are cut off').toBeLessThan(0.5)
+
+    const at = await page.evaluate(() => {
+      const box = (selector: string) => { const b = document.querySelector(selector).getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, bottom: b.bottom } }
+      return { button: box('app-language-picker .language-button'), field: box('mat-panel-title mat-form-field'), arrow: box('.mat-expansion-indicator'),
+        sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth }
+    })
+    // The field, the button and the arrow one after the other, the button a finger's size, and nothing wider than the window.
+    expect(at.button.left).toBeGreaterThanOrEqual(at.field.right)
+    expect(at.button.right).toBeLessThanOrEqual(at.arrow.left)
+    expect(at.button.right - at.button.left).toBeGreaterThanOrEqual(44)
+    expect(at.button.bottom - at.button.top).toBeGreaterThanOrEqual(44)
+    expect(at.sideways).toBe(0)
+    // A press on it opens the picker and not the filters.
+    await button.click()
+    await expect(languagePanel(page)).toBeVisible()
+    await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'false')
+  })
+}
 
 test('72 languages: the panel hangs from the button with two columns that read across, then down, and scrolls by itself', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the desktop\'s panel; the phone has the sheet')
