@@ -4,6 +4,9 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, birdTile } from './fixtures'
+import { visitor, leave, events, heard } from './analytics-stand-in'
+import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
+import { beginning } from '../src/app/correction/correction-address'
 
 // A language's translated rulings: a file of its own, which the site asks for when a ruling is
 // first shown in a language that has one (src/app/ruling-texts.service.ts), and not before.
@@ -12,6 +15,10 @@ import { test, expect, searchBox, tiles, birdTile } from './fixtures'
 // memory is lines written here, the repository's own builder (scripts/i18n/build.mjs, run as the
 // command it is) makes its language file and its rulings file from them, and the tests answer the
 // requests for the German files with the two. It stands in no file of the repository and in no build.
+//
+// A ruling that is shown in translation has a button under it, "English original", which opens the
+// English text beneath it, and its note says that it is a translation, by whom, and has the button
+// to the form for a better wording. The tests of both are a place a test.
 //
 // The last tests are about the build as it is: a language asks for a rulings file exactly when its
 // language file says that it has one, which today is no language. They are a test a language, so
@@ -37,6 +44,7 @@ const DISCARD = 'Players may look through the discard pile at any time.'
 const REROLL = general.filter(ruling => /reroll/i.test(ruling.text))
 
 const NAME = 'Zzz Bussard'
+const PLAYERS = 'Vogelfreunde Köln'
 // The made-up language's translations, by the English text: one ruling of each place, and two headings.
 // (A heading stands over several rulings, and one ruling can be shown in several places.)
 const TEXTS = new Map<string, string>()
@@ -57,6 +65,8 @@ const KNOWN = new Set([...TEXTS.values(), ...HEADINGS.values()])
 /** The made-up language as the builder makes it: its language file and its rulings file. */
 function madeUp(): { language: string, rulings: string } {
   const machine = { from: 'machine', by: 'a model', run: 'a run', glossary: 1 }
+  // One ruling, the bonus card's, is a translation by players, who are named.
+  const writer = (en: string) => en === BONUS.rulings[0].text ? { from: 'community', by: PLAYERS } : machine
   // A memory is a header and a line for every text (scripts/i18n/memory.mjs).
   const memoryOf = (header: object, lines: object[]) =>
     [{ tm: 1, site: 'wingsearch', language: 'zz', ...header }, ...lines].map(row => `${JSON.stringify(row)}\n`).join('')
@@ -70,7 +80,7 @@ function madeUp(): { language: string, rulings: string } {
       { kind: 'name', en: BIRD['Common name'], t: NAME, ...machine },
     ]))
     writeFileSync(join(memories, 'zz.rulings.jsonl'), memoryOf({ part: 'rulings' }, [
-      ...[...TEXTS].map(([en, t]) => ({ kind: about.has(en) ? 'ruling' : 'ruling.general', en, t, ...machine })),
+      ...[...TEXTS].map(([en, t]) => ({ kind: about.has(en) ? 'ruling' : 'ruling.general', en, t, ...writer(en) })),
       ...[...HEADINGS].map(([en, t]) => ({ kind: 'ruling.heading', en, t, ...machine })),
     ]))
     const builder = [join('scripts', 'i18n', 'build.mjs'), 'zz', '--tm', memories, '--out', out]
@@ -168,6 +178,7 @@ test('the made-up language has a ruling with a translation and one without in ea
   expect(JSON.parse(MADE_UP.language).parameters[HAS_RULINGS]).toEqual({ Value: true })
   expect(JSON.parse(MADE_UP.rulings).rulings[OWN[0].text]).toEqual({ t: TRANSLATED.own, m: true })
   expect(JSON.parse(MADE_UP.rulings).headings[SHARED[0].name]).toEqual({ t: TRANSLATED.heading, m: true })
+  expect(JSON.parse(MADE_UP.rulings).rulings[BONUS.rulings[0].text]).toEqual({ t: TRANSLATED.bonus, c: PLAYERS })
 })
 
 test('a language\'s rulings file is asked for when a ruling is first shown, once, and not before', async ({
@@ -299,6 +310,259 @@ test('a rulings file with a tag that is opened and not closed: its ruling is sho
   expect(await page.evaluate(() => 'ranFromARuling' in window)).toBe(false)
 })
 
+// ---- "English original", and the note of a translated ruling ----
+
+const ORIGINAL = 'English original'
+const OFFICIAL = 'Translated from the English ruling. The English text is the official one.'
+const BY_MACHINE = 'It is shown here in a machine translation, which may be wrong.'
+const BY_PLAYERS = `It is shown here in a translation by players (${PLAYERS}).`
+const SUGGEST = 'Suggest a better translation'
+/** The English text of a translation of the made-up language, and the id of the ruling that has that text. */
+const ENGLISH_OF = new Map([...TEXTS].map(([english, translation]) => [translation, english]))
+const EVERY: Ruling[] = [...general, ...[...json('master.json'), ...json('bonus.json')].flatMap(card => card.rulings ?? [])]
+const idOf = (english: string) => EVERY.find(ruling => ruling.text === english).id
+/** A ruling's text as a page draws it: its symbols are pictures, and its markup is gone. */
+const drawn = (text: string) => text.replace(/\[[^\]]+\]/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
+
+// The address of each place with the language in it, which shows the place in the language to a
+// visitor who has answered the cookie question and to one who has not.
+const WHERE: { [place: string]: string } = {
+  'a bird\'s page': `./card/${BIRD.id}?lang=de`,
+  'a bonus card\'s dialog': `./card/${BONUS.id}?lang=de`,
+  'the list': './?find=reroll&rulings=on&lang=de',
+  'the rules question page': `./rulings?ask=${encodeURIComponent(QUESTION)}&lang=de`,
+}
+
+/** The made-up language in the place of German, for any visitor: answered by the test, with no cookie of its own. */
+async function madeUpSite(context: BrowserContext) {
+  await context.route(LANGUAGE_FILE, route => route.fulfill({ contentType: 'application/json', body: MADE_UP.language }))
+  await context.route(DE_RULINGS, route => route.fulfill({ contentType: 'application/json', body: MADE_UP.rulings }))
+}
+
+/**
+ * Opens a place in the made-up language and gives the "English original" of each ruling that is
+ * shown in translation there, with the ruling it stands in.
+ */
+async function originals(page: Page, place: string) {
+  await noTabs(page)
+  await page.goto(WHERE[place])
+  await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+  const all = page.locator('app-ruling-original')
+  await expect(all).toHaveCount(SHOWN[place].texts.length)
+  // A card's page is held back until it is whole, and what is not shown takes no focus and no press.
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+  // On a phone the rulings a card shares are folded under their heading: opened, as a reader opens them.
+  for (const line of await page.locator('details.related:not([open]) > summary').all()) await line.click()
+  const of = (at: number) => {
+    const original = all.nth(at)
+    const ruling = original.locator('xpath=..')
+    return {
+      original, ruling,
+      button: original.getByRole('button'),
+      english: original.locator('.english'),
+      // The ruling's text as the place shows it: the translation.
+      text: ruling.locator('.ruling-text, :scope > span:not(.marks)').first(),
+      note: ruling.locator('app-ruling-note'),
+    }
+  }
+  return { all, of }
+}
+
+test.describe('"English original"', () => {
+  test.beforeEach(async ({ context, baseURL }) => {
+    await madeUpSite(context)
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+  })
+
+  for (const place of Object.keys(PLACES)) {
+    test(`${place}: is under each ruling that is shown in translation and under no other, and opens that ruling's English text`, async ({
+      page, guard,
+    }) => {
+      const { all, of } = await originals(page, place)
+      const first = of(0)
+      const translation = await said(first.text)
+      expect(SHOWN[place].texts).toContain(translation)
+
+      // A button, closed, under the ruling's text; its words are English in a language that has none of them.
+      await first.button.scrollIntoViewIfNeeded()
+      await expect(first.button).toHaveText(ORIGINAL)
+      await expect(first.button).toHaveAttribute('aria-expanded', 'false')
+      expect(await says(first.button)).toBe('en ltr')
+      await expect(first.english).toBeHidden()
+      const before = { text: await first.text.boundingBox(), button: await first.button.boundingBox() }
+      expect(before.button.y).toBeGreaterThanOrEqual(before.text.y + before.text.height - 1)
+      await page.waitForLoadState('networkidle')
+      const asked = guard.requests.length
+
+      await first.button.click()
+      await expect(first.button).toHaveAttribute('aria-expanded', 'true')
+      await expect(first.english).toBeVisible()
+      // Which of the two counts, and then the English text, said to be English.
+      await expect(first.english.locator('.official')).toHaveText(OFFICIAL)
+      expect(await says(first.english.locator('.text'))).toBe('en ltr')
+      expect(await said(first.english.locator('.text'))).toBe(drawn(ENGLISH_OF.get(translation)))
+      // Beneath the button, inside the window from side to side, with the translation still over it.
+      const open = { button: await first.button.boundingBox(), english: await first.english.boundingBox() }
+      expect(open.english.y).toBeGreaterThanOrEqual(open.button.y + open.button.height - 1)
+      expect(open.english.x).toBeGreaterThanOrEqual(0)
+      expect(open.english.x + open.english.width).toBeLessThanOrEqual(page.viewportSize().width)
+      expect(await said(first.text)).toBe(translation)
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBe(0)
+      // It asked no server for anything: the English text is the card data's.
+      expect(guard.requests.slice(asked)).toEqual([])
+
+      // Each ruling has its own: the next one's is still closed.
+      for (let at = 1; at < await all.count(); at++) {
+        await expect(of(at).button).toHaveAttribute('aria-expanded', 'false')
+        await expect(of(at).english).toBeHidden()
+      }
+
+      await first.button.click()
+      await expect(first.button).toHaveAttribute('aria-expanded', 'false')
+      await expect(first.english).toBeHidden()
+    })
+
+    test(`${place}: the note of a translated ruling says who translated it, and its button fills the form with that ruling`, async ({ page }) => {
+      const { of } = await originals(page, place)
+      const { ruling, text, note } = of(0)
+      const translation = await said(text)
+      const english = ENGLISH_OF.get(translation)
+
+      await note.locator('button.mark').scrollIntoViewIfNeeded()
+      await note.locator('button.mark').click()
+      const box = note.locator('.box')
+      await expect(box).toBeVisible()
+      // After what the text is: that it is a translation, and whose.
+      await expect(box.locator('.translation')).toHaveText(place === 'a bonus card\'s dialog' ? BY_PLAYERS : BY_MACHINE)
+      expect(await says(box.locator('.translation'))).toBe('en ltr')
+      const within = await box.evaluate(el => {
+        const at = el.getBoundingClientRect()
+        return at.left >= 0 && at.top >= 0 && at.right <= document.documentElement.clientWidth && at.bottom <= innerHeight
+      })
+      expect(within, 'the box is inside the window').toBe(true)
+
+      // The button to the form, filled with the ruling, the first words of its English text and the translation.
+      const suggest = box.getByRole('button', { name: SUGGEST })
+      await expect(suggest).toBeVisible()
+      await suggest.click()
+      expect((await tabs(page)).map(tab => form(tab[0]))).toEqual([{
+        at: FORM_ADDRESS, template: 'translation.yml', title: `[de] Ruling ${idOf(english)}`, language: 'de',
+        card: `ruling ${idOf(english)}`, field: beginning(english), current: translation,
+      }])
+      // No element of the page holds the form's address.
+      expect(await page.evaluate(() => document.documentElement.outerHTML.includes('translation.yml'))).toBe(false)
+      await expect(ruling).toBeVisible()
+
+      // A ruling that is shown in English says nothing of a translation and has no such button.
+      const inEnglish = await page.evaluate(() => Array.from(document.querySelectorAll('app-ruling-note'))
+        .filter(found => !found.parentElement.closest('.ruling, .ruling-wrapper').querySelector('app-ruling-original'))
+        .map(found => found.querySelectorAll('.translation, app-correction').length))
+      expect(inEnglish.length, 'rulings shown in English in this place').toBeGreaterThan(0)
+      expect(inEnglish.every(count => count === 0)).toBe(true)
+    })
+
+    test(`${place}: on a first visit "English original" and the note's button to the form take a press at their middle`, async ({
+      page, context,
+    }) => {
+      await context.clearCookies()
+      const { of } = await originals(page, place)
+      const { button, english, note } = of(0)
+      await expect(page.locator('app-consent mat-card')).toBeVisible()
+
+      await button.scrollIntoViewIfNeeded()
+      expect(await takesPress(button), '"English original" takes a press at its middle').toBe(true)
+      await button.click()
+      await expect(english).toBeVisible()
+      await button.scrollIntoViewIfNeeded()
+      expect(await takesPress(button), 'and again once the English text is open').toBe(true)
+
+      await note.locator('button.mark').scrollIntoViewIfNeeded()
+      await note.locator('button.mark').click()
+      const suggest = note.locator('.box').getByRole('button', { name: SUGGEST })
+      await expect(suggest).toBeVisible()
+      expect(await takesPress(suggest), 'the button to the form takes a press at its middle').toBe(true)
+      // The question is still there, unanswered, and no cookie was written.
+      await expect(page.locator('app-consent mat-card')).toBeVisible()
+      expect(await context.cookies()).toEqual([])
+    })
+  }
+
+  test.describe('at 1000px wide', () => {
+    test.use({ viewport: { width: 1000, height: 800 } })
+    for (const place of Object.keys(PLACES)) {
+      test(`${place}: on a first visit "English original" and the note's button to the form take a press at their middle`, async ({
+        page, context, isMobile,
+      }) => {
+        test.skip(isMobile, 'a window of this width is a desktop\'s')
+        await context.clearCookies()
+        const { of } = await originals(page, place)
+        const { button, english, note } = of(0)
+        await expect(page.locator('app-consent mat-card')).toBeVisible()
+        await button.scrollIntoViewIfNeeded()
+        expect(await takesPress(button)).toBe(true)
+        await button.click()
+        await expect(english).toBeVisible()
+        await note.locator('button.mark').scrollIntoViewIfNeeded()
+        await note.locator('button.mark').click()
+        const suggest = note.locator('.box').getByRole('button', { name: SUGGEST })
+        await expect(suggest).toBeVisible()
+        expect(await takesPress(suggest)).toBe(true)
+      })
+    }
+  })
+
+  test('a bird\'s page: the keyboard opens and closes the English text, and the focus stays on the button', async ({ page }) => {
+    const { of } = await originals(page, 'a bird\'s page')
+    const { button, english, note } = of(0)
+    // Tab reaches it after the ruling's note: from the mark through the note's box, whose link and
+    // button are written after the mark, and then on to "English original", with the box closed again.
+    await note.locator('button.mark').focus()
+    const focused = () => button.evaluate(el => el === document.activeElement)
+    for (let presses = 0; presses < 4 && !await focused(); presses++) await page.keyboard.press('Tab')
+    await expect(button).toBeFocused()
+    await expect(note.locator('.box')).toBeHidden()
+    await page.keyboard.press('Enter')
+    await expect(english).toBeVisible()
+    await expect(button).toBeFocused()
+    await page.keyboard.press('Space')
+    await expect(english).toBeHidden()
+    await expect(button).toBeFocused()
+    // The card's page is still open: Escape was not needed, and nothing closed it.
+    await expect(dialog(page)).toBeVisible()
+  })
+})
+
+// Analytics hears nothing of either: the rules question page is the place whose rulings report the
+// most (a source that is followed, a card's link), so it is the place that is walked.
+for (const consent of [undefined, 'denied', 'granted'] as const) {
+  test(`Analytics is told nothing of "English original" and of the note's button to the form: ${consent ?? 'unanswered'}`, async ({
+    browser, baseURL,
+  }) => {
+    const told = await visitor(browser, baseURL, consent)
+    await madeUpSite(told.context)
+    const { of } = await originals(told.page, 'the rules question page')
+    const { button, english, note } = of(0)
+    await told.page.waitForLoadState('networkidle')
+    const before = { attempts: told.attempts.length, events: events(told) }
+
+    await button.click()
+    await expect(english).toBeVisible()
+    await note.locator('button.mark').click()
+    await note.locator('.box').getByRole('button', { name: SUGGEST }).click()
+    await told.page.keyboard.press('Escape')
+    await button.click()
+    await expect(english).toBeHidden()
+    await told.page.waitForTimeout(300)
+
+    expect((await tabs(told.page)).length).toBe(1)
+    expect(told.attempts.length, 'requests to an analytics host because of them').toBe(before.attempts)
+    expect(events(told)).toEqual(before.events)
+    if (consent !== 'granted') expect(told.attempts, 'nothing reaches an analytics host without a yes').toEqual([])
+    expect(heard(told.hits), 'changes of the address the tag heard of').toEqual([])
+    await leave(told)
+  })
+}
+
 // ---- the build as it is ----
 
 /** The languages of the build under test, read when the tests are listed, so that the tests follow them. */
@@ -336,6 +600,8 @@ for (const code of ['en', ...LANGUAGES]) {
       const asked = guard.requests.slice(before).filter(url => RULINGS_FILE.test(url)).map(url => new URL(url).pathname)
       expect(asked, `${place}: the rulings files asked for`)
         .toEqual(code !== 'en' && has(code) ? [`/wingsearch/assets/data/rulings/${code}.json`] : [])
+      // A language without translated rulings has no "English original" anywhere, and no note says anything of a translation.
+      if (code === 'en' || !has(code)) await expect(page.locator('app-ruling-original, app-ruling-note .translation, app-ruling-note app-correction')).toHaveCount(0)
     }
   })
 }

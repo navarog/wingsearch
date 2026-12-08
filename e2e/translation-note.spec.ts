@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { Locator, Page } from '@playwright/test'
 import { test, expect, tiles, birdTile, searchBox } from './fixtures'
 import { visitor, leave, events, heard } from './analytics-stand-in'
+import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
 import { withLanguages } from './made-up-languages'
 import { BEHAVIORIST, CUCKOO, HUMMINGBIRD, LIST, MACAW, OSPREY, OWL, TEXTS, WEAVER, WORDS, german } from './translated-cards'
 
@@ -17,8 +18,8 @@ import { BEHAVIORIST, CUCKOO, HUMMINGBIRD, LIST, MACAW, OSPREY, OWL, TEXTS, WEAV
 // with one that has (translated-cards.ts): one card of each kind.
 //
 // The form is on GitHub and no test goes there: the page's `window.open` is the test's own, which
-// writes down what it was asked to open. One test lets the browser open the tab, in a browser of
-// its own where the address is answered by the test.
+// writes down what it was asked to open (correction-form.ts). One test lets the browser open the
+// tab, in a browser of its own where the address is answered by the test.
 
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 const FILE = JSON.parse(german().de)
@@ -100,20 +101,8 @@ const words = async (part: Locator) => (await part.textContent()).replace(/\s+/g
 /** A text of the card data as a page draws it: its symbols are pictures, and its markup is gone. */
 const drawn = (text: string) => text.replace(/\[[^\]]+\]/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
 
-/** The page's `window.open` writes down what it is asked for and opens nothing. */
-const noTabs = (page: Page) => page.addInitScript(() => {
-  const tabs: string[][] = []
-  Object.assign(window, { tabsAskedFor: tabs })
-  window.open = (...asked: unknown[]) => { tabs.push(asked.map(String)); return null }
-})
-const tabs = (page: Page) => page.evaluate(() => (window as unknown as { tabsAskedFor: string[][] }).tabsAskedFor)
-/** An address of the form as its parts: where it is, and what it fills in. */
-const form = (address: string) => {
-  const url = new URL(address)
-  return { at: url.origin + url.pathname, ...Object.fromEntries(url.searchParams) }
-}
 const formOf = (kind: Kind, found: Row) => ({
-  at: 'https://github.com/navarog/wingsearch/issues/new', template: 'translation.yml', title: `[de] ${kind.english}`,
+  at: FORM_ADDRESS, template: 'translation.yml', title: `[de] ${kind.english}`,
   language: 'de', card: String(kind.id), field: found.field, current: found.current,
 })
 
@@ -164,13 +153,6 @@ const placed = (page: Page) => page.evaluate(tint => {
     sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth,
   }
 }, TINT)
-
-/** Whether a press at the middle of the control would be the control's. */
-const takesPress = (control: Locator) => control.evaluate(el => {
-  const at = el.getBoundingClientRect()
-  const hit = document.elementFromPoint(at.left + at.width / 2, at.top + at.height / 2)
-  return !!hit && el.contains(hit)
-})
 
 test.beforeEach(async ({ context, baseURL }) => {
   // A visitor who has answered the cookie question; the tests of a first visit take the cookie away.
@@ -548,7 +530,7 @@ test.describe('the footer', () => {
     await sentence(page).getByRole('button').click()
     // The language alone: no card and no text.
     expect((await tabs(page)).map(tab => form(tab[0]))).toEqual([
-      { at: 'https://github.com/navarog/wingsearch/issues/new', template: 'translation.yml', title: '[de]', language: 'de' }])
+      { at: FORM_ADDRESS, template: 'translation.yml', title: '[de]', language: 'de' }])
   })
 
   test('says nothing of translations in English', async ({ page }) => {
@@ -583,7 +565,7 @@ test('a press on a row\'s button opens the form in a tab of its own, which canno
   const left: string[] = []
   await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => {
     left.push(route.request().url())
-    return route.request().url().startsWith('https://github.com/navarog/wingsearch/issues/new?')
+    return route.request().url().startsWith(`${FORM_ADDRESS}?`)
       ? route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>A stand-in for the form</title>' })
       : route.abort('blockedbyclient')
   })
