@@ -4,6 +4,7 @@ import { Browser, BrowserContext, Page } from '@playwright/test'
 import { QUESTION } from './count-lines'
 import { ZONE, answerOf, at, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
 import { test, expect, openFilters, searchBox, tiles } from './fixtures'
+import { fromOwnServer } from './own-server'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
 import { linksOf, picturesOf } from './pdf-pictures.mjs'
@@ -79,7 +80,8 @@ async function withMadeUp(context: BrowserContext) {
   if (!MADE_UP.length || told.has(context)) return
   told.add(context)
   await context.route(/\/assets\/data\/plates\.json$/, async route => {
-    const response = await route.fetch()
+    const response = await fromOwnServer(route)
+    if (!response) return
     const file = await response.json()
     for (const id of MADE_UP) file.plates[id].large = 'upscaled'
     await route.fulfill({ response, json: file })

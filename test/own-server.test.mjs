@@ -1,20 +1,27 @@
 // The browser tests are served by a server of their own, e2e/pages-server.mjs, and some of their handlers ask
 // that server themselves, for a file they answer a page with. On 7 Dec 2026 such a request was lost: the
 // server closed a connection that had been kept open for five seconds without work, in the moment the next
-// request was written on it, and the deploy of that day failed.
+// request was written on it, and the deploy of that day failed (e2e/README.md, "When the tests' own server
+// does not answer"). Two things keep that from coming back, and this holds both:
 //
-// So the server never closes a connection that is kept open and has nothing to do, and this holds it to that:
-// it says so by not naming a time (`Keep-Alive: timeout=5` is what Node's server says by default), and a
-// connection that has waited longer than the default's time is still open and takes the next request.
+// 1. The server never closes a connection that is kept open and has nothing to do. It says so by not naming a
+//    time (`Keep-Alive: timeout=5` is what Node's server says by default), and a connection that has waited
+//    longer than the default's time is still open and takes the next request.
+// 2. No handler asks the server with `route.fetch` itself. Each asks through `fromOwnServer` of
+//    e2e/own-server.ts, which tells the page that its request failed and fails the test with one sentence when
+//    the server does not answer. e2e/own-server.spec.ts holds that helper to what it does, in a browser.
 //
 // Run with `npm run test:data`.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { mkdtempSync, rmdirSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdtempSync, readdirSync, readFileSync, rmdirSync, rmSync, writeFileSync } from 'node:fs'
 import { connect } from 'node:net'
 import { tmpdir } from 'node:os'
-import { join } from 'node:path'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { serve } from '../e2e/pages-server.mjs'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 
 /** Node's server closes a kept connection after 5 s without work, or after 6 s where it adds its second of margin. */
 const LONGER_THAN_THE_DEFAULT = 7000
@@ -55,4 +62,19 @@ test('the server keeps a connection that has nothing to do', async () => {
     rmSync(join(site, 'index.html'))
     rmdirSync(site)
   }
+})
+
+test('no handler of the browser tests asks the server with route.fetch itself', () => {
+  const HELPER = 'own-server.ts'
+  const found = []
+  for (const name of readdirSync(join(root, 'e2e')).filter(name => /\.(ts|mjs)$/.test(name) && name !== HELPER)) {
+    readFileSync(join(root, 'e2e', name), 'utf8').split('\n').forEach((line, at) => {
+      if (/\.fetch\(/.test(line)) found.push(`e2e/${name}:${at + 1}: ${line.trim()}`)
+    })
+  }
+  assert.deepEqual(found, [], 'a handler asks the tests\' own server through fromOwnServer of e2e/own-server.ts, '
+    + 'which fails the test with one sentence when the server does not answer: `const response = await fromOwnServer(route); if (!response) return`')
+  assert.match(readFileSync(join(root, 'e2e', HELPER), 'utf8'), /await route\.fetch\(asked\)/, 'the helper is where the server is asked')
+  assert.match(readFileSync(join(root, 'e2e', 'fixtures.ts'), 'utf8'), /await use\(guard\)\n\n {4}ownServerAnswered\(testInfo\)\n/,
+    'the guard of every test asks, before anything else at the test\'s end, whether the server answered')
 })
